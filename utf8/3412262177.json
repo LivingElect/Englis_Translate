@@ -1,0 +1,254 @@
+[
+  {
+    "key": "IGUI_TheStar_AmmoCount",
+    "original": "%1 / %2",
+    "translation": "%1 / %2",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TheStar_AmmoCountChambered",
+    "original": "%1+%3 / %2",
+    "translation": "%1+%3 / %2",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TheStar_Notification_ItemFall",
+    "original": "Dropped %1",
+    "translation": "降低 %1",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_TheStar_AmmoCount",
+    "original": "Ammo In Inventory",
+    "translation": "库存弹药",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_TheStar_AmmoCount_Total",
+    "original": "TOTAL: %1",
+    "translation": "总计: %1",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_TheStar_BatteryCharge",
+    "original": "Charge remaining: ~ %1 h %2 min",
+    "translation": "剩余电量: ~ %1 小时 %2 分钟",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_Ammo",
+    "original": "Show Ammo Count",
+    "translation": "显示弹药数量",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_AmmoInventory",
+    "original": "Show Ammo In Inventory Count",
+    "translation": "显示库存中的弹药数量",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_AmmoInventory_Tooltip",
+    "original": "Shows total ammo in the inventory for equipped weapon. Includes bullets, ammo boxes and magazines, doesn't include loaded ammo in the equipped weapon.",
+    "translation": "显示装备武器的库存弹药总量.包括子弹、弹药盒和弹匣,不包括已装填弹药.",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_BatteryCharge",
+    "original": "Show Battery Charge",
+    "translation": "显示电池电量",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_BlinkConditionPercent",
+    "original": "Blink On Condition Drop",
+    "translation": "状态下降时闪烁",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_BlinkConditionPercent_Tooltip",
+    "original": "The background of the item slot will blink every time the item's condition falls below the specified percentage.",
+    "translation": "当物品状态低于指定百分比时,物品槽的背景将闪烁.",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_Dropdown_Always",
+    "original": "Always",
+    "translation": "总是",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_Dropdown_EquippedItemOnly",
+    "original": "Equipped Item Only",
+    "translation": "仅装备物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_Dropdown_HotbarEquippedItem",
+    "original": "Hotbar + Equipped Item",
+    "translation": "快捷栏 + 装备物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_Dropdown_HotbarOnly",
+    "original": "Hotbar Only",
+    "translation": "仅快捷栏",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_Dropdown_Off",
+    "original": "Off",
+    "translation": "关闭",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_EquippedItemIconPosition",
+    "original": "Icon Position in Equipped Item Circle",
+    "translation": "装备物品圆圈中的图标位置",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_EquippedItemIconPosition_TopLeft",
+    "original": "Top Left",
+    "translation": "左上",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_EquippedItemIconPosition_TopRight",
+    "original": "Top Right",
+    "translation": "右上",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_EquippedItemOnly",
+    "original": "Show Condition of Equipped Item Only",
+    "translation": "仅显示已装备物品的状态",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_Icon",
+    "original": "Show Icon",
+    "translation": "显示图标",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_Icon_Tooltip",
+    "original": "Displays an icon in the hotbar and in the primary hand equipped item circle (top left corner of the screen).",
+    "translation": "在快捷栏和主手装备物品圆圈 (屏幕左上角) 中显示图标.",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_Icon_Type",
+    "original": "Icon Type",
+    "translation": "图标类型",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_Icon_Type_Bubble",
+    "original": "Bubble",
+    "translation": "气泡",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_Icon_Type_Star",
+    "original": "Star",
+    "translation": "星星",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_ItemTooltip",
+    "original": "Show Item Tooltip",
+    "translation": "显示物品提示",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_ItemTooltip_Tooltip",
+    "original": "Displays a tooltip (like in the inventory) when you hover mouse over the hotbar slot or equipped item icon.",
+    "translation": "当鼠标悬停在快捷栏槽或装备物品图标上时,显示提示 (如库存中所示) .",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_OverheadNotification",
+    "original": "Show Overhead Notification On Condition Drop",
+    "translation": "状态下降时显示头顶通知",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_OverheadNotificationItemFall",
+    "original": "Show Overhead Notification When Dropped Item",
+    "translation": "掉落物品时显示头顶通知",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_OverheadNotificationItemFall_Tooltip",
+    "original": "The notification will be shown if your character drops the equipped item after falling on the ground (e.g. when jumping over a fence or running through a crowd of zeds).",
+    "translation": "如果你的角色在倒地后掉落了装备物品 (例如翻越栅栏或穿过僵尸群时) ,将显示通知.",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_OverheadNotification_Tooltip",
+    "original": "The notification will be shown every time the item's condition falls below the specified percentage.",
+    "translation": "当物品状态低于指定百分比时,将显示通知.",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_ProgressBar",
+    "original": "Show Progress Bar",
+    "translation": "显示进度条",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_ProgressBar_Horizontal",
+    "original": "Horizontal",
+    "translation": "水平",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_ProgressBar_Multicolor",
+    "original": "Multicolor Progress Bar",
+    "translation": "多色进度条",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_ProgressBar_Multicolor_Tooltip",
+    "original": "Progress bar's color changes depending on an item's condition:<br>green - good,<br>yellow - medium,<br>red - bad.",
+    "translation": "进度条的颜色会根据物品的状态变化：<br>绿色 - 良好,<br>黄色 - 中等,<br>红色 - 差.",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_ProgressBar_Opacity",
+    "original": "Progress Bar Opacity (Hotbar)",
+    "translation": "进度条透明度 (快捷栏)",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_ProgressBar_OpacityEquipped",
+    "original": "Progress Bar Opacity (Equipped Item)",
+    "translation": "进度条透明度 (装备物品)",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_ProgressBar_Opacity_Tooltip",
+    "original": "How transparent the background is. Higher values are less transparent.",
+    "translation": "背景的透明度.值越高透明度越低.",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_ProgressBar_Orientation",
+    "original": "Progress Bar Orientation",
+    "translation": "进度条方向",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_ProgressBar_Tooltip",
+    "original": "Displays weapon's condition using a progress bar as a background of an item's slot.",
+    "translation": "使用进度条作为物品槽的背景来显示武器的状态.",
+    "stage": 1
+  },
+  {
+    "key": "UI_TheStar_ProgressBar_Vertical",
+    "original": "Vertical",
+    "translation": "垂直",
+    "stage": 1
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "key": "IGUI_perks_BonusExp",
+    "original": "Bonus exp",
+    "translation": "经验加成",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_perks_TalentPoints",
+    "original": "Talent points",
+    "translation": "天赋点数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BonusExp",
+    "original": "Bonus exp",
+    "translation": "经验加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BonusExp_AmountPercent",
+    "original": "Percentage of experience",
+    "translation": "经验百分比",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BonusExp_IsUseXpBoost",
+    "original": "Use perks and professions boost when distributing skill points",
+    "translation": "分配技能点时使用特性和职业加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BonusExp_IsUseXpMultiplyer",
+    "original": "Use book multiplier when distributing skill points",
+    "translation": "分配技能点时使用书籍倍率",
+    "stage": 1
+  }
+]

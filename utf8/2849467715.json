@@ -1,0 +1,116 @@
+[
+  {
+    "key": "ItemName_WaterGoesBad.TapFilter",
+    "original": "Tap Filter",
+    "translation": "水龙头过滤器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeTapFilter",
+    "original": "Make Tap Filter",
+    "translation": "制作过滤器",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_WaterGoesBad_AddFilter",
+    "original": "======Original Text Missing====",
+    "translation": "为 %1 添加过滤器",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_WaterGoesBad_RemoveFilter",
+    "original": "======Original Text Missing====",
+    "translation": "从 %1 移除过滤器",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_WaterGoesBad",
+    "original": "======Original Text Missing====",
+    "translation": "水质变质",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_WaterGoesBad_ExpirationMax",
+    "original": "======Original Text Missing====",
+    "translation": "水质变质最长天数",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_WaterGoesBad_ExpirationMax_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "水质开始变质的最长天数 (以天为单位). 此计时仅在水源切断后开始.",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_WaterGoesBad_ExpirationMin",
+    "original": "======Original Text Missing====",
+    "translation": "水质变质最短天数",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_WaterGoesBad_ExpirationMin_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "水质开始变质的最短天数 (以天为单位). 此计时仅在水源切断后开始.",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_WaterGoesBad_MinimumWaterLeft",
+    "original": "======Original Text Missing====",
+    "translation": "最低剩余水量",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_WaterGoesBad_MinimumWaterLeft_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "水量消耗后水龙头中剩余的最低水量 (以升为单位).",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_WaterGoesBad_NeedFilterWater",
+    "original": "======Original Text Missing====",
+    "translation": "管道水槽需要过滤器",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_WaterGoesBad_NeedFilterWater_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "玩家必须为管道水槽添加过滤器以净化水质. 否则, 管道水槽将始终提供安全用水, 即使其水源不安全 (与原版设定相同).",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_WaterGoesBad_ReduceWaterOverTime",
+    "original": "======Original Text Missing====",
+    "translation": "随时间流逝消耗水量",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_WaterGoesBad_ReduceWaterOverTime_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "水源切断后, 水龙头中的存水将逐渐减少.",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_WaterGoesBad_ScaleWaterLoss",
+    "original": "======Original Text Missing====",
+    "translation": "按比例消耗水量",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_WaterGoesBad_ScaleWaterLoss_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "较大的储水容器 (如浴缸) 将比较小的容器 (如水槽) 消耗得更快.",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_WaterGoesBad_WaterReductionRate",
+    "original": "======Original Text Missing====",
+    "translation": "水量消耗速率",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_WaterGoesBad_WaterReductionRate_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "每天从水龙头中减少的水量 (以升为单位). 单个水龙头的实际消耗量会在此值基础上略有随机波动.",
+    "stage": 2
+  }
+]

@@ -1,0 +1,518 @@
+[
+  {
+    "key": "IGUI_VehicleName92jeepYJjp",
+    "original": "'92 Jeep Wrangler YJ JP18",
+    "translation": "'92款吉普牧马人YJ JP18版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92jeepYJranger",
+    "original": "'92 Jeep Wrangler YJ Ranger",
+    "translation": "'92款吉普牧马人YJ护林员版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92jeepYJs",
+    "original": "'92 Jeep Wrangler YJ",
+    "translation": "'92款吉普牧马人YJ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92jeepYJse",
+    "original": "'92 Jeep Wrangler YJ",
+    "translation": "'92款吉普牧马人YJ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartJP92Bodykit",
+    "original": "Bodykit",
+    "translation": "车身套件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartJP92HardTop",
+    "original": "Hard Top Roof",
+    "translation": "硬质车顶",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartJP92Jack",
+    "original": "Jack",
+    "translation": "千斤顶",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartJP92Lightbar",
+    "original": "Lightbar",
+    "translation": "警示灯条",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartJP92RollBar",
+    "original": "Rollbar",
+    "translation": "防滚架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartJP92Roofrack",
+    "original": "Roofrack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartJP92Snorkel",
+    "original": "Snorkel",
+    "translation": "涉水喉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartJP92SoftTop",
+    "original": "Soft Top Roof",
+    "translation": "软质车顶",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartJP92Trunk",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartJP92Winch",
+    "original": "Winch",
+    "translation": "绞盘",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartJP92WindowFrontLeftFrame",
+    "original": "Front Left Window Frame",
+    "translation": "左前车窗框架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartJP92WindowFrontRightFrame",
+    "original": "Front Right Window Frame",
+    "translation": "右前车窗框架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartJP92WindshieldFrame",
+    "original": "Windshield Frame",
+    "translation": "挡风玻璃框架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJBodykitA2",
+    "original": "92 Jeep Wrangler YJ Bodykit A",
+    "translation": "92款吉普牧马人YJ车身套件A型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJBodykitB2",
+    "original": "92 Jeep Wrangler YJ Bodykit B",
+    "translation": "92款吉普牧马人YJ车身套件B型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJBullbarFrontA",
+    "original": "92 Jeep Wrangler YJ Front Bullbar",
+    "translation": "92款吉普牧马人YJ前防撞杆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJBumperFront0",
+    "original": "92 Jeep Wrangler YJ Stock Front Bumper",
+    "translation": "92款吉普牧马人YJ标准前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJBumperFront1",
+    "original": "92 Jeep Wrangler YJ Small Front Bumper",
+    "translation": "92款吉普牧马人YJ小型前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJBumperRear0",
+    "original": "92 Jeep Wrangler YJ Stock Rear Bumper",
+    "translation": "92款吉普牧马人YJ标准后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJBumperRear1",
+    "original": "92 Jeep Wrangler YJ Rear Bumperettes",
+    "translation": "92款吉普牧马人YJ后保险杠护块",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJEngineDoor2",
+    "original": "92 Jeep Wrangler YJ Hood",
+    "translation": "92款吉普牧马人YJ引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJFamilyRollbar2",
+    "original": "92 Jeep Wrangler YJ Family Rollbar",
+    "translation": "92款吉普牧马人YJ家用防滚架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJFrontDoor2",
+    "original": "92 Jeep Wrangler YJ Front Door",
+    "translation": "92款吉普牧马人YJ前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJFrontSideWindow2",
+    "original": "92 Jeep Wrangler YJ Front Side Window",
+    "translation": "92款吉普牧马人YJ前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJFrontSideWindowFrame2",
+    "original": "92 Jeep Wrangler YJ Front Side Window Frame",
+    "translation": "92款吉普牧马人YJ前侧窗框架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJFrontWindowArmor",
+    "original": "92 Jeep Wrangler YJ Front Window Armor",
+    "translation": "92款吉普牧马人YJ前车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJHardTop2",
+    "original": "92 Jeep Wrangler YJ Hard Top",
+    "translation": "92款吉普牧马人YJ硬质车顶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJLightbar2",
+    "original": "92 Jeep Wrangler YJ Lightbar",
+    "translation": "92款吉普牧马人YJ警示灯条",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJMagazine",
+    "original": "92 Jeep Wrangler YJ Auto Manual",
+    "translation": "92款吉普牧马人YJ汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJRearSideWindow2",
+    "original": "92 Jeep Wrangler YJ Rear Side Window",
+    "translation": "92款吉普牧马人YJ后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJRearWindowArmor",
+    "original": "92 Jeep Wrangler YJ Rear Window Armor",
+    "translation": "92款吉普牧马人YJ后车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJRoofrack2",
+    "original": "92 Jeep Wrangler YJ Roofrack",
+    "translation": "92款吉普牧马人YJ车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJSeatFront2",
+    "original": "92 Jeep Wrangler YJ Front Seat",
+    "translation": "92款吉普牧马人YJ前座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJSeatRear2",
+    "original": "92 Jeep Wrangler YJ Rear Seat",
+    "translation": "92款吉普牧马人YJ后座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJSnorkel2",
+    "original": "92 Jeep Wrangler YJ Snorkel",
+    "translation": "92款吉普牧马人YJ涉水喉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJSoftTop2",
+    "original": "92 Jeep Wrangler YJ Soft Top",
+    "translation": "92款吉普牧马人YJ软质车顶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJSportRollbar2",
+    "original": "92 Jeep Wrangler YJ Sport Rollbar",
+    "translation": "92款吉普牧马人YJ运动防滚架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJTrunkDoor2",
+    "original": "92 Jeep Wrangler YJ Trunk Lid",
+    "translation": "92款吉普牧马人YJ后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJWinch2",
+    "original": "92 Jeep Wrangler YJ Winch",
+    "translation": "92款吉普牧马人YJ绞盘",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJWindshield2",
+    "original": "92 Jeep Wrangler YJ Windshield",
+    "translation": "92款吉普牧马人YJ挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJWindshieldArmor",
+    "original": "92 Jeep Wrangler YJ Windshield Armor",
+    "translation": "92款吉普牧马人YJ挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJWindshieldFrame2",
+    "original": "92 Jeep Wrangler YJ Windshield Frame",
+    "translation": "92款吉普牧马人YJ挡风玻璃框架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJWindshieldRear2",
+    "original": "92 Jeep Wrangler YJ Rear Windshield",
+    "translation": "92款吉普牧马人YJ后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJWindshieldRearArmor",
+    "original": "92 Jeep Wrangler YJ Rear Windshield Armor",
+    "translation": "92款吉普牧马人YJ后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.YJRubberduckyBlack",
+    "original": "Black Rubber Duck",
+    "translation": "黑色橡胶鸭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.YJRubberduckyBlue",
+    "original": "Blue Rubber Duck",
+    "translation": "蓝色橡胶鸭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.YJRubberduckyBrown",
+    "original": "Brown Rubber Duck",
+    "translation": "棕色橡胶鸭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.YJRubberduckyGreen",
+    "original": "Green Rubber Duck",
+    "translation": "绿色橡胶鸭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.YJRubberduckyPink",
+    "original": "Pink Rubber Duck",
+    "translation": "粉色橡胶鸭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.YJRubberduckyPurple",
+    "original": "Purple Rubber Duck",
+    "translation": "紫色橡胶鸭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.YJRubberduckyRed",
+    "original": "Red Rubber Duck",
+    "translation": "红色橡胶鸭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.YJRubberduckyTeal",
+    "original": "Teal Rubber Duck",
+    "translation": "青色橡胶鸭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.YJRubberduckyWhite",
+    "original": "White Rubber Duck",
+    "translation": "白色橡胶鸭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.YJRubberduckyYellow",
+    "original": "Yellow Rubber Duck",
+    "translation": "黄色橡胶鸭",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeDoorFrame",
+    "original": "Make 92 Jeep Wrangler YJ Door Frame",
+    "translation": "制造92款吉普牧马人YJ车门框架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeFamilyRollbar",
+    "original": "Make 92 Jeep Wrangler YJ Family Rollbar",
+    "translation": "制造92款吉普牧马人YJ家用防滚架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeFrontBullbar",
+    "original": "Make 92 Jeep Wrangler YJ Front Bullbar",
+    "translation": "制造92款吉普牧马人YJ前防撞杆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeFrontBumper",
+    "original": "Make 92 Jeep Wrangler YJ Stock Front Bumper",
+    "translation": "制造92款吉普牧马人YJ标准前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeFrontBumper2",
+    "original": "Make 92 Jeep Wrangler YJ Small Front Bumper",
+    "translation": "制造92款吉普牧马人YJ小型前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeFrontDoor",
+    "original": "Make 92 Jeep Wrangler YJ Front Door",
+    "translation": "制造92款吉普牧马人YJ前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeFrontSeat",
+    "original": "Make 92 Jeep Wrangler YJ Front Seat",
+    "translation": "制造92款吉普牧马人YJ前座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeFrontSideWindow",
+    "original": "Make 92 Jeep Wrangler YJ Front Side Window",
+    "translation": "制造92款吉普牧马人YJ前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeFrontWindowArmor",
+    "original": "Make 92 Jeep Wrangler YJ Front Window Armor",
+    "translation": "制造92款吉普牧马人YJ前车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeFrontWindshield",
+    "original": "Make 92 Jeep Wrangler YJ Front Windshield",
+    "translation": "制造92款吉普牧马人YJ前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeFrontWindshieldArmor",
+    "original": "Make 92 Jeep Wrangler YJ Front Windshield Armor",
+    "translation": "制造92款吉普牧马人YJ前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeHardTop",
+    "original": "Make 92 Jeep Wrangler YJ Hard Top",
+    "translation": "制造92款吉普牧马人YJ硬质车顶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeHood",
+    "original": "Make 92 Jeep Wrangler YJ Hood",
+    "translation": "制造92款吉普牧马人YJ引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeLightbar",
+    "original": "Make 92 Jeep Wrangler YJ Lightbar",
+    "translation": "制造92款吉普牧马人YJ警示灯条",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeRearBumper",
+    "original": "Make 92 Jeep Wrangler YJ Stock Rear Bumper",
+    "translation": "制造92款吉普牧马人YJ标准后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeRearBumper2",
+    "original": "Make 92 Jeep Wrangler YJ Rear Bumperettes",
+    "translation": "制造92款吉普牧马人YJ后保险杠护块",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeRearSeat",
+    "original": "Make 92 Jeep Wrangler YJ Rear Seat",
+    "translation": "制造92款吉普牧马人YJ后座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeRearSideWindow",
+    "original": "Make 92 Jeep Wrangler YJ Rear Side Window",
+    "translation": "制造92款吉普牧马人YJ后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeRearWindowArmor",
+    "original": "Make 92 Jeep Wrangler YJ Rear Window Armor",
+    "translation": "制造92款吉普牧马人YJ后车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeRearWindshield",
+    "original": "Make 92 Jeep Wrangler YJ Rear Windshield",
+    "translation": "制造92款吉普牧马人YJ后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeRearWindshieldArmor",
+    "original": "Make 92 Jeep Wrangler YJ Rear Windshield Armor",
+    "translation": "制造92款吉普牧马人YJ后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeRoofrack",
+    "original": "Make 92 Jeep Wrangler YJ Roofrack",
+    "translation": "制造92款吉普牧马人YJ车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeSoftTop",
+    "original": "Make 92 Jeep Wrangler YJ Soft Top",
+    "translation": "制造92款吉普牧马人YJ软质车顶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeSportRollbar",
+    "original": "Make 92 Jeep Wrangler YJ Sport Rollbar",
+    "translation": "制造92款吉普牧马人YJ运动防滚架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeTire",
+    "original": "Make 92 Jeep Wrangler YJ Tire",
+    "translation": "制造92款吉普牧马人YJ轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeTrunkLid",
+    "original": "Make 92 Jeep Wrangler YJ Trunk Lid",
+    "translation": "制造92款吉普牧马人YJ后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeWinch",
+    "original": "Make 92 Jeep Wrangler YJ Winch",
+    "translation": "制造92款吉普牧马人YJ绞盘",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92jeepYJ.MakeWindshieldFrame",
+    "original": "Make 92 Jeep Wrangler YJ Windshield Frame",
+    "translation": "制造92款吉普牧马人YJ挡风玻璃框架",
+    "stage": 1
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "key": "IGUI_Set_Collected",
+    "original": "Set Collected",
+    "translation": "设置已收集",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Set_Not_Collected",
+    "original": "Forget Collected",
+    "translation": "忘记已收集",
+    "stage": 1
+  },
+  {
+    "key": "UI_Enable_Focus",
+    "original": "Enable set focus items option",
+    "translation": "启用 设置焦点物品选项",
+    "stage": 1
+  },
+  {
+    "key": "UI_Enable_Media_Mods_Support",
+    "original": "Multi skill CODES support for VHS/CD mods (slower)",
+    "translation": "支持 VHS/CD 模块的多技能编码 (较慢)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Enable_Media_Mods_Support_tooltip",
+    "original": "Will be slower first render. Use only if VHS/CD mods are not shown as unknown",
+    "translation": "首次渲染将较慢. 仅当 VHS/CD 模块未显示为未知时使用",
+    "stage": 1
+  },
+  {
+    "key": "UI_Enable_Onload_Parse_Media",
+    "original": "Parse all media once on a world load (faster)",
+    "translation": "在游戏世界加载时解析所有媒体一次 (更快)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Enable_Onload_Parse_Media_tooltip",
+    "original": "Instead of each first VHS render",
+    "translation": "而不是每次首次的 VHS 渲染",
+    "stage": 1
+  },
+  {
+    "key": "UI_Enable_Set_Collected",
+    "original": "Enable Set/Unset Collected options",
+    "translation": "启用 设置/取消 已收集选项",
+    "stage": 1
+  },
+  {
+    "key": "UI_Reset_All_Colletcted",
+    "original": "Reset all collected",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_Reset_All_Colletcted_tooltip",
+    "original": "Current loaded character will forget all collected",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_Track_Collected_Flyers",
+    "original": "Track collected flyers",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_Track_Everything_Is_Collected",
+    "original": "Track everything is collected",
+    "translation": "跟踪收集的所有",
+    "stage": 1
+  },
+  {
+    "key": "UI_Track_Known_Flyers",
+    "original": "Track known flyers",
+    "translation": "",
+    "stage": 0
+  }
+]

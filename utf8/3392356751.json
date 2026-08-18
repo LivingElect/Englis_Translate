@@ -1,0 +1,32 @@
+[
+  {
+    "key": "ContextMenu_WhatCanICraft_Output",
+    "original": "Check Crafting Materials",
+    "translation": "检查制作材料",
+    "stage": 1
+  },
+  {
+    "key": "UI_WCIC_Notice",
+    "original": "The changes will take effect after reconnecting.",
+    "translation": "更改将在重连后生效.",
+    "stage": 1
+  },
+  {
+    "key": "UI_WCIC_Override_WCIC_Icon",
+    "original": "Add Icon",
+    "translation": "添加图标",
+    "stage": 1
+  },
+  {
+    "key": "UI_WCIC_Override_WCIC_Icon_tooltip",
+    "original": "'What can I craft?' Add context icon",
+    "translation": "'我能制作什么东西?' 添加上下文图标",
+    "stage": 1
+  },
+  {
+    "key": "UI_WCIC_SeeAllRecipes_tooltip",
+    "original": "There is an issue with crafting directly from the inventory with an inappropriate entity.",
+    "translation": "使用物品栏的不合适的实体直接制作时存在问题.",
+    "stage": 1
+  }
+]

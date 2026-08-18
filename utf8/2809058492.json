@@ -1,0 +1,2288 @@
+[
+  {
+    "key": "IGUI_VehicleName77caprice",
+    "original": "Chervolet Caprice",
+    "translation": "雪佛兰随想曲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName77capricetaxi1",
+    "original": "Chervolet Caprice Taxi 1",
+    "translation": "'77 雪佛兰随想曲 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName77capricetaxi2",
+    "original": "Chervolet Caprice Taxi 2",
+    "translation": "'77 雪佛兰随想曲 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName77delta88",
+    "original": "Oldsmobile Delta 88",
+    "translation": "奥兹莫比尔三角洲 88",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName77lemanns",
+    "original": "Pontiac LeManns Sedan",
+    "translation": "庞蒂亚克勒芒轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName77lesabre",
+    "original": "Buick LeSabre",
+    "translation": "别克君威",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName78Diplomat",
+    "original": "Dodge Diplomat Mk1",
+    "translation": "道奇外交官Mk1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName78Diplomattaxi1",
+    "original": "Dodge Diplomat Taxi 1",
+    "translation": "道奇外交官Mk1 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName78Diplomattaxi2",
+    "original": "Dodge Diplomat Taxi 2",
+    "translation": "道奇外交官Mk1 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName78LTD",
+    "original": "Ford LTD",
+    "translation": "福特公司",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName78LTDlandau",
+    "original": "Ford LTD Landau",
+    "translation": "福特公司 朗道",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName78coronethazard",
+    "original": "Dodge Coronet Hazzard County",
+    "translation": "道奇皇冠 哈扎德县",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName78coronettaxi2",
+    "original": "Dodge Coronet Taxi 2",
+    "translation": "道奇皇冠 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName78monacohazzard",
+    "original": "Dodge Monaco Hazzard County",
+    "translation": "道奇摩纳哥 哈扎德县",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName78monacotaxi1",
+    "original": "Dodge Monaco Taxi 1",
+    "translation": "道奇摩纳哥 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName78monacotaxi2",
+    "original": "Dodge Monaco Taxi 2",
+    "translation": "道奇摩纳哥 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName80crownvictorialtd",
+    "original": "Ford Crown Victoria LTD L",
+    "translation": "福特皇冠维多利亚LTD L",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName80crownvictoriapolice",
+    "original": "Ford LTD Cruiser",
+    "translation": "福特 LTD 巡洋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName81catalina",
+    "original": "Pontiac Catalina",
+    "translation": "庞蒂亚克卡塔利娜",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName81fury",
+    "original": "Plymouth Grand Fury",
+    "translation": "普利茅斯煞星",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName81furysheriff",
+    "original": "Plymouth Grand Fury Sheriff Cruiser",
+    "translation": "普利茅斯 大怒警巡洋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName81newport",
+    "original": "Chrysler Newport",
+    "translation": "克莱斯勒纽波特",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName81newportstate",
+    "original": "Chrysler Newport State Cruiser",
+    "translation": "克莱斯勒纽波特州巡洋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName81stregis",
+    "original": "Dodge St Regis",
+    "translation": "道奇瑞吉酒店",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName81stregispolice",
+    "original": "Dodge St Regis Cruiser",
+    "translation": "道奇瑞吉 巡洋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName81stregistaxi1",
+    "original": "Dodge St Regis Taxi 1",
+    "translation": "道奇瑞吉 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName81stregistaxi2",
+    "original": "Dodge St Regis Taxi 2",
+    "translation": "道奇瑞吉 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName82lebaron",
+    "original": "Chrysler LeBaron (sedan)",
+    "translation": "克莱斯勒LeBaron 轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName82lebaronpolice",
+    "original": "Chrysler LeBaron Crusier",
+    "translation": "克莱斯勒勒巴龙 巡洋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName82lebarontaxi1",
+    "original": "Chrysler LeBaron Taxi 1",
+    "translation": "克莱斯勒勒巴龙 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName82lebarontaxi2",
+    "original": "Chrysler LeBaron Taxi 2",
+    "translation": "克莱斯勒勒巴龙 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName82marathontaxi1",
+    "original": "Checker Marathon Taxi R11 1",
+    "translation": "棋盘格马拉松 出租车R11",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName82marathontaxi2",
+    "original": "Checker Marathon Taxi R11 2",
+    "translation": "棋盘格马拉松 出租车R11",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName83malibu",
+    "original": "Chevrolet Malibu",
+    "translation": "雪佛兰迈锐宝",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName8484regency",
+    "original": "Oldsmobile 98 Regency",
+    "translation": "奥兹莫比尔 98 摄政",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName84Caravelle",
+    "original": "Plymouth Caravelle",
+    "translation": "普利茅斯卡拉维尔",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName84continental",
+    "original": "Lincoln Continetal",
+    "translation": "林肯大陆",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName84electra",
+    "original": "Buick Electra",
+    "translation": "别克伊莱克特",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName84electraparkavenew",
+    "original": "Buick Electra Park Avenew",
+    "translation": "别克伊莱克特 公园",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName84grandmarquis",
+    "original": "Mercury Grand Marquis S",
+    "translation": "水星侯爵 S",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName84ramvan",
+    "original": "Dodge Ram Van",
+    "translation": "道奇公羊面包",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName84ramvanutility",
+    "original": "Dodge Ram Van Utility",
+    "translation": "道奇实用公羊面包",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName84towncar",
+    "original": "Lincoln Towncar",
+    "translation": "林肯公车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName85LTDLXsedan",
+    "original": "Ford LTD LX",
+    "translation": "福特LTD LX",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName85LTXpolice",
+    "original": "Ford LTD LX Police Cruiser",
+    "translation": "福特LTD LX 警察巡洋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName85LTXtaxi1",
+    "original": "Ford LTD LX Taxi",
+    "translation": "福特LTD LX 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName85LTXtaxi2",
+    "original": "Ford LTD LX Taxi",
+    "translation": "福特LTD LX 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName85delta88",
+    "original": "Oldsmobile Delta 88",
+    "translation": "奥兹莫比尔三角洲88",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName85delta88police",
+    "original": "Oldsmobile Delta 88 Police Cruiser",
+    "translation": "奥兹莫比尔三角洲88 警车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName85delta88taxi1",
+    "original": "Oldsmobile Delta 88 Taxi 1",
+    "translation": "奥兹莫比尔三角洲88 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName85delta88taxi2",
+    "original": "Oldsmobile Delta 88 Taxi 2",
+    "translation": "奥兹莫比尔三角洲88 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName85fifthavenue",
+    "original": "Chrysler Fifth Avenue",
+    "translation": "克莱斯勒第五大道",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName85impala",
+    "original": "Chervolet Impala",
+    "translation": "雪佛兰黑斑羚",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName85impalacruiser",
+    "original": "Chervolet Impala Police",
+    "translation": "雪佛兰黑斑羚 警车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName85impalastate",
+    "original": "Chervolet Impala State Police",
+    "translation": "雪佛兰黑斑羚 州警",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName85impalataxi",
+    "original": "Chervolet Impala Taxi",
+    "translation": "雪佛兰黑斑羚 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName85impalataxi1",
+    "original": "Chervolet Impala Taxi 2",
+    "translation": "雪佛兰黑斑羚 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName85impalawagon",
+    "original": "Chervolet Impala Wagon",
+    "translation": "雪佛兰黑斑羚 旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName85lesabre",
+    "original": "Buick LeSabre LX",
+    "translation": "别克LeSabre LX",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName85lesabrepolice",
+    "original": "Buick LeSabre Police",
+    "translation": "别克LeSabre 警车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName85lesabretaxi1",
+    "original": "Buick LeSabre Taxi 1",
+    "translation": "别克LeSabre 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName85lesabretaxi2",
+    "original": "Buick LeSabre Taxi 2",
+    "translation": "别克LeSabre 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86Diplomatcoupe",
+    "original": "Dodge Diplomat Coupe",
+    "translation": "道奇外交官轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86caprice9c1police",
+    "original": "Chevrolet Caprice 9c1",
+    "translation": "'86 雪佛兰卡普里 9c1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86capricecoupe",
+    "original": "Chevrolet Caprice Coupe",
+    "translation": "雪佛兰卡普里 轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86capricetaxi1",
+    "original": "Chevrolet Caprice Taxi 1",
+    "translation": "雪佛兰卡普里 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86capricetaxi2",
+    "original": "Chevrolet Caprice Taxi 2",
+    "translation": "雪佛兰卡普里 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86capricewagon",
+    "original": "Chevrolet Caprice Wagon",
+    "translation": "'86 雪佛兰卡普里 轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86crownvictoria",
+    "original": "Ford Crown Victoria LTD",
+    "translation": "'86 福特皇冠维多利亚LTD",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86crownvictorialtdpolice",
+    "original": "Ford Crown Victoria LTD Cruiser",
+    "translation": "福特皇冠维多利亚巡洋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86crownvictorialtdtaxi1",
+    "original": "Ford LTD Taxi 1",
+    "translation": "'86 福特LTD 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86crownvictorialtdtaxi2",
+    "original": "Ford LTD Taxi 2",
+    "translation": "'86 福特LTD 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86parisienne",
+    "original": "Pontiac Parisienne",
+    "translation": "巴黎庞蒂亚克",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86parisienneelegance",
+    "original": "Pontiac Parisienne Du Elegance",
+    "translation": "巴黎庞蒂亚克 DU优雅",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86parisiennepolice",
+    "original": "Pontiac Parisienne Police",
+    "translation": "巴黎庞蒂亚克 警察",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86parisiennetaxi1",
+    "original": "Pontiac Parisienne Taxi",
+    "translation": "巴黎庞蒂亚克 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86parisiennetaxi2",
+    "original": "Pontiac Parisienne Taxi",
+    "translation": "巴黎庞蒂亚克 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName87crownvictoriacoupe",
+    "original": "Ford Crown LTD Coupe",
+    "translation": "福特皇冠LTD 双门轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName87fordthunderbird",
+    "original": "Ford Thunderbird Turbo",
+    "translation": "福特雷鸟涡轮",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName87gmcarmouredcar",
+    "original": "GMC Armored Car",
+    "translation": "GMC 装甲车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName87gmcc7000ambulance",
+    "original": "GMC C7000 Ambulance",
+    "translation": "GMC C7000 救护车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName87gmcc7000pickup",
+    "original": "GMC C7000 Pickup",
+    "translation": "GMC C7000 敞篷",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName87mackd680box",
+    "original": "Mack D680 Box truck",
+    "translation": "麦克D680 厢式货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName87macktrucklflatbed",
+    "original": "Mack D680 Flatbed",
+    "translation": "麦克D680 货运平板车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName87macktrucklogcarrier",
+    "original": "Mack D680 Log Carrier",
+    "translation": "麦克D680 原木运输车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName87macktrucklogcarrier2",
+    "original": "Mack D680 Log Carrier Empty",
+    "translation": "麦克D680 原木运输车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName87macktruckswat",
+    "original": "Mack D680 Swat",
+    "translation": "麦克D680 特警",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName87rtsbus",
+    "original": "GMC RTS Bus Long",
+    "translation": "GMC RTS 长途巴士",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName87rtsbusshort",
+    "original": "GMC RTS Bus Short",
+    "translation": "GMC RTS 短途巴士",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName88W900swat",
+    "original": "Kenwood W900 Swat Truck",
+    "translation": "建伍W900救援车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName88electrawagon",
+    "original": "Buick Electra Station Wagon",
+    "translation": "别克伊莱特旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName88electrawagon2",
+    "original": "Buick Electra Station Wagon",
+    "translation": "别克伊莱特旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName88lebaron",
+    "original": "Chrysler LeBaron",
+    "translation": "克莱斯勒勒伦",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName88lesabrecoupe",
+    "original": "Buick LeSabre Coupe",
+    "translation": "别克马刀 轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName88navistarbox",
+    "original": "Navistar International 9800",
+    "translation": "纳威司达国际9800",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName88navistarboxknoxdistillery",
+    "original": "Navistar International 9800 Knox Distillery",
+    "translation": "纳威司达国际9800 诺克斯酒厂",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName88navistarboxlectromax",
+    "original": "Navistar International 9800 Lectromax",
+    "translation": "纳威司达国际9800 莱克特罗梅斯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName88navistarboxmail",
+    "original": "Navistar International 9800 Mail Truck",
+    "translation": "纳威司达国际9800 邮件卡车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName88navistarboxspiffo",
+    "original": "Navistar International 9800 Spiffo",
+    "translation": "纳威司达国际9800 斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName88navistarlogging1",
+    "original": "Navistar International 9800 Log Carrier",
+    "translation": "纳威司达国际9800 原木运输车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName88navistarlogging2",
+    "original": "Navistar International 9800 Log Carrier",
+    "translation": "纳威司达国际9800 原木运输车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName88riviera",
+    "original": "Buick Riviera",
+    "translation": "别克Riviera",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName88w900",
+    "original": "Kenwood W900 Box Truck",
+    "translation": "建武W900箱式货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName88w900firedept",
+    "original": "Kenwood W900 Fire Dept Rescue",
+    "translation": "建伍W900消防队救援",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName88w900fossoil",
+    "original": "Kenwood W900 Fossoil Box Truck",
+    "translation": "建伍W900 福赛尔箱式货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName88w900logcarrier1",
+    "original": "Kenwood W900 Log Carrier",
+    "translation": "建伍W900原木运输车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName88w900logcarrier2",
+    "original": "Kenwood W900 Log Carrier",
+    "translation": "建伍W900原木运输车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName88w900massgenfacvo",
+    "original": "Kenwood W900 Gen Fac Box Truck",
+    "translation": "建伍W900 遗传学箱式货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName88w900scarletdist",
+    "original": "Kenwood W900 Scarlet Distro Box Truck",
+    "translation": "建伍W900 猩红公司箱式货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89Diplomatstate",
+    "original": "Dodge Diplomat State Interceptor",
+    "translation": "道奇外交官 拦截",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89Diplomatwagon",
+    "original": "Dodge Diplomat Wagon",
+    "translation": "道奇外交官 旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89FLC112boxtruck",
+    "original": "Frieghtliner FLC112 Boxtruck",
+    "translation": "福莱纳FLC112 箱式卡车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89FLC112flatbed",
+    "original": "Frieghtliner FLC112 Flatbed",
+    "translation": "福莱纳FLC112 平板车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89FLC112logcarrier",
+    "original": "Frieghtliner FLC112 Log Carrier",
+    "translation": "福莱纳FLC112 原木运输车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89LeSabreWagon",
+    "original": "Buick LeSabre Wagon",
+    "translation": "别克LeSabre 货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89cougar",
+    "original": "Mercury Cougar LX",
+    "translation": "水星美洲狮 LX",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89crownvictoriastate",
+    "original": "Ford Crown Victoria State Interceptor LTD",
+    "translation": "福特皇冠维多利亚州 拦截LTD",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89diplomat",
+    "original": "Dodge Diplomat",
+    "translation": "道奇外交官",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89diplomatpolice",
+    "original": "Dodge Diplomat Cruiser",
+    "translation": "道奇外交官 巡洋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89diplomattaxi1",
+    "original": "Dodge Diplomat Taxi 1",
+    "translation": "道奇外交官 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89diplomattaxi2",
+    "original": "Dodge Diplomat Taxi 2",
+    "translation": "道奇外交官 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89fleetwood",
+    "original": "Cadillac Fleetwood",
+    "translation": "凯迪拉克弗利特伍德",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89fury",
+    "original": "Plymouth Fury",
+    "translation": "普利茅斯·复仇女神",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89furypolice",
+    "original": "Plymouth Fury Police",
+    "translation": "普利茅斯·复仇女神 警车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89furytaxi1",
+    "original": "Plymouth Fury Taxi 1",
+    "translation": "普利茅斯·复仇女神 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89furytaxi2",
+    "original": "Plymouth Fury Taxi 2",
+    "translation": "普利茅斯·复仇女神 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89grandmarquis",
+    "original": "Mercury Grand Marquis L",
+    "translation": "水星大侯爵 L",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89sedandeville",
+    "original": "Cadillac Sedan Deville",
+    "translation": "凯迪拉克轿车 德维尔",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89touringdeville",
+    "original": "Cadillac Touring Sedan",
+    "translation": "凯迪拉克旅行轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89towncar",
+    "original": "Lincoln Towncar",
+    "translation": "林肯城市",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90F150",
+    "original": "Ford F150",
+    "translation": "福特 F150",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90beretta",
+    "original": "Chevrolet Beretta",
+    "translation": "雪佛兰贝雷塔",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90bonnevillesse",
+    "original": "Pontiac Bonneville SSE",
+    "translation": "庞蒂亚克邦纳维尔 SSE号",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90caprice",
+    "original": "Chevrolet Caprice",
+    "translation": "雪佛兰卡普里",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90caprice9c1police",
+    "original": "Chevrolet 9c1 Police Car",
+    "translation": "雪佛兰9c1 警车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90caprice9c1state",
+    "original": "Chevrolet 9c1 State Police Interceptor",
+    "translation": "雪佛兰9C1州警车 拦截",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90capricetaxi1",
+    "original": "Chevrolet Caprice Taxi",
+    "translation": "雪佛兰卡普里 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90capricetaxi2",
+    "original": "Chevrolet Caprice Taxi",
+    "translation": "雪佛兰卡普里 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90capricewagon",
+    "original": "Chervolet Caprice Wagon",
+    "translation": "'90 雪佛兰卡普里 货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90century",
+    "original": "Buick Century",
+    "translation": "别克世纪",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90crownvictoria",
+    "original": "Ford Crown Victoria LTD",
+    "translation": "福特皇冠维多利亚LTD",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90crownvictorialtdpolice",
+    "original": "Ford Crown Victoria Police LTD",
+    "translation": "福特皇冠维多利亚LTD 警车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90crownvictoriataxi1",
+    "original": "Ford Crown Victoria Taxi",
+    "translation": "福特皇冠维多利亚出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90crownvictoriataxi2",
+    "original": "Ford Crown Victoria Taxi 2",
+    "translation": "福特皇冠维多利亚出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90crownvictoriawagon",
+    "original": "Ford Crown Victoria LTD Wagon",
+    "translation": "福特皇冠维多利亚LTD 货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90cutlasscalais",
+    "original": "Oldsmobile Cutless Calais",
+    "translation": "奥兹莫弯刀 加来",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90cutlessciera",
+    "original": "Oldsmobile Cutless Ciera",
+    "translation": "奥兹莫弯刀 电源",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90devillecoupe",
+    "original": "Cadillac Deville Coupe",
+    "translation": "凯迪拉克德维尔 双门",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90electra",
+    "original": "Buick Electra T-Type",
+    "translation": "别克伊莱特 T型",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90grandamsedan",
+    "original": "Pontiac Gran Am Sedan",
+    "translation": "庞蒂亚克Gran Am轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90laser",
+    "original": "Plymouth Laser",
+    "translation": "普利茅斯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90ninetyeight",
+    "original": "Oldsmobile Ninety-Eight",
+    "translation": "奥兹莫比尔九十八",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90pontiac6000",
+    "original": "Pontiac 6000",
+    "translation": "庞蒂亚克6000",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90regalsedan",
+    "original": "Buick Regal Sedan",
+    "translation": "别克瑞格 轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90sixtyspecial",
+    "original": "Cadilac Sixty Special",
+    "translation": "凯迪拉克六十特别",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90skylark",
+    "original": "Buick Skylark",
+    "translation": "别克云雀",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90supreme",
+    "original": "Oldsmobile Cutless Supreme",
+    "translation": "奥斯莫比 至尊弯刀",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90supremesedan",
+    "original": "Oldsmobile Cutless Supreme Sedan",
+    "translation": "奥兹莫弯刀 至尊轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90tornado",
+    "original": "Oldsmobile Tornado",
+    "translation": "奥斯莫比 龙卷风",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName919c1police",
+    "original": "Chevrolet Caprice 9c1",
+    "translation": "'91 雪佛兰卡普里 9c1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName919c1taxi1",
+    "original": "Chevrolet Taxi 9c6 1",
+    "translation": "'91 雪佛兰9c6 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName919c1taxi2",
+    "original": "Chevrolet Taxi 9c6 2",
+    "translation": "'91 雪佛兰9c6 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91buickroadmaster",
+    "original": "Buick Roadmaster (Wagon)",
+    "translation": "别克路霸 旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91caprice",
+    "original": "91 Chevrolet Caprice",
+    "translation": "'91 雪佛兰卡普里",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91caprice9c1state",
+    "original": "Chevrolet Caprice 9c1 State Trooper",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehicleName91caprice9c6taxiV2_0",
+    "original": "Chevrolet Caprice 9c6 Taxi",
+    "translation": "雪佛兰 随想9c6 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91caprice9c6taxiV2_1",
+    "original": "Chevrolet Caprice 9c6 Taxi",
+    "translation": "雪佛兰 随想9c6 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91caprice9c6taxiV2_2",
+    "original": "Chevrolet Caprice 9c6 Taxi",
+    "translation": "雪佛兰 随想9c6 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91capricefirewagonV2",
+    "original": "Chevrolet Caprice 9c2 Fire Wagon",
+    "translation": "雪佛兰 随想 9c2 消防",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91capriceltzV2",
+    "original": "Chevrolet Caprice LTZ",
+    "translation": "雪佛兰 随想 LTZ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91capriceranger",
+    "original": "Chevrolet Caprice 9c1 Ranger",
+    "translation": "雪佛兰 随想 9c1 护林",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91capricerangerV2",
+    "original": "Chevrolet Caprice 9c1 KY Ranger",
+    "translation": "雪佛兰 随想 9c1 KY 护林",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91capricev2",
+    "original": "Chevrolet Caprice Classic",
+    "translation": "雪佛兰 随想 经典",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91capricewagonV2",
+    "original": "Chevrolet Caprice Classic Wagon",
+    "translation": "雪佛兰 随想 经典马车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91capricewagontaxiV2",
+    "original": "Chevrolet Caprice Taxi 9c6 Wagon",
+    "translation": "雪佛兰 随想 Taxi9c6 货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91chevysuburban",
+    "original": "Chevrolet Suburban 4x4",
+    "translation": "雪佛兰郊区 4x4",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91chevytahoe",
+    "original": "Chevrolet Tahoe",
+    "translation": "雪佛兰塔荷",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91chevytahoeranger",
+    "original": "Chevrolet Tahoe KY Ranger",
+    "translation": "雪佛兰塔荷 KY 护林",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91customcruiserV2",
+    "original": "Oldsmobile Custom Crusier",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehicleName91dynasty",
+    "original": "Dodge Dynasty",
+    "translation": "道奇王朝",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91grandpresedan",
+    "original": "Pontiac Grand Prix Sedan",
+    "translation": "庞蒂亚克 大奖赛轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91newyorker",
+    "original": "Chryler Newyorker",
+    "translation": "克莱斯勒纽约客",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91oldsmobilecustomcrusier",
+    "original": "Oldsmobile Custom Cruiser",
+    "translation": "91 奥斯莫比Custom 巡洋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91ram",
+    "original": "Dodge Ram D150",
+    "translation": "道奇公羊 D150",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91ramD150covered",
+    "original": "Dodge Ram D150",
+    "translation": "道奇公羊 D150",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91ramD250",
+    "original": "Dodge Ram D250",
+    "translation": "道奇公羊 D250",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91ramD350",
+    "original": "Dodge Ram D350",
+    "translation": "道奇公羊 D350",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91ramranger",
+    "original": "Dodge Ram D150",
+    "translation": "道奇公羊 D150",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91roadmasterwagonV2",
+    "original": "Buick Roadmaster Wagon",
+    "translation": "别克公路大师 货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91silvarado",
+    "original": "Chevrolet Silverado 1500",
+    "translation": "雪佛兰西维拉多 1500",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName91spirit",
+    "original": "Dodge Spirit",
+    "translation": "道奇精神",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92Colony",
+    "original": "Mercury Colony Park",
+    "translation": "水星殖民地公园",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92F150",
+    "original": "Ford F150 Pickup",
+    "translation": "福特F150 皮卡",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92F1504x4",
+    "original": "Ford F150 4X4",
+    "translation": "福特F150 4X4",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92F150dual",
+    "original": "Ford F250 Pickup",
+    "translation": "福特F150 皮卡 D",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92F150duallong",
+    "original": "Ford F350 Dual Cab Long",
+    "translation": "福特F150 双驾驶室",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92F150duallong4x4",
+    "original": "Ford F150 4X4 Dual",
+    "translation": "福特F150 4X4 双重",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92F150long",
+    "original": "Ford F350 Pickup",
+    "translation": "福特F150 加长皮卡",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92F150sheriff",
+    "original": "Ford F150 Sheriff",
+    "translation": "福特F150 治安",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92F150utility",
+    "original": "Ford F150 Utility",
+    "translation": "福特F150 多功能车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92GMCJimmy",
+    "original": "GMC Jimmy",
+    "translation": "GMC吉米",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92Jimmy",
+    "original": "Chevrolet Jimmy",
+    "translation": "雪佛兰 吉米",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92bronco",
+    "original": "Ford Bronco",
+    "translation": "福特野马",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92broncopolice",
+    "original": "Ford Bronco Sheriff",
+    "translation": "福特野马RANGER",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92cherokee",
+    "original": "Jeep Cherokee",
+    "translation": "吉普切诺基",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92cherokee4X4",
+    "original": "Jeep Cherokee 4X4",
+    "translation": "吉普切诺基 4X4",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92cherokeefire",
+    "original": "Jeep Cherokee Fire",
+    "translation": "吉普切诺基 Fire",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92cherokeeranger",
+    "original": "Jeep Cherokee Ranger",
+    "translation": "吉普切诺基 游侠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92colonyparkV2",
+    "original": "Mercury Colony Park",
+    "translation": "Mercury Colony Park",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92concord",
+    "original": "Chrysler Concord",
+    "translation": "克莱斯勒康科德",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92crownvicp71V2_0",
+    "original": "Ford Crown Victoria P71 Interceptor",
+    "translation": "福特皇冠维多利亚P71 拦截",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92crownvicp71V2_1",
+    "original": "Ford Crown Victoria P71 Crusier",
+    "translation": "福特皇冠维多利亚P71 破碎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92crownvictoria",
+    "original": "Ford Crown Victoria",
+    "translation": "'92 福特皇冠维多利亚",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92crownvictoriaP71stateV2",
+    "original": "Ford Crown Victoria P71 State Interceptor",
+    "translation": "福特皇冠维多利亚P71 拦截状态",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92crownvictoriaP72V2",
+    "original": "Ford Crown Victoria P72 Taxi",
+    "translation": "福特皇冠维多利亚P72 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92crownvictoriaP72V2_0",
+    "original": "Ford Crown Victoria P72 Taxi",
+    "translation": "福特皇冠维多利亚P72 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92crownvictoriaP72V2_1",
+    "original": "Ford Crown Victoria P72 Taxi",
+    "translation": "福特皇冠维多利亚P72 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92crownvictoriaV2",
+    "original": "Ford Crown Victoria Wagon",
+    "translation": "福特皇冠维多利亚货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92crownvictoriap71police",
+    "original": "Ford Crown Victoria Police P71",
+    "translation": "92 福特皇冠维多利亚警车P71",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92crownvictoriaranger",
+    "original": "Ford Crown Victoria Ranger P71",
+    "translation": "福特皇冠维多利亚P71 游侠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92crownvictoriastate",
+    "original": "Ford Crown Victoria State Interceptor",
+    "translation": "福特皇冠维多利亚拦截",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92crownvictoriataxi1",
+    "original": "Ford Crown Victoria P72 Taxi 1",
+    "translation": "'92 福特皇冠维多利亚P72 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92crownvictoriataxi2",
+    "original": "Ford Crown Victoria P72 Taxi 2",
+    "translation": "'92 福特皇冠维多利亚P72 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92crownvictoriataxi3",
+    "original": "Ford Crown Victoria P72 Taxi 3",
+    "translation": "'92 福特皇冠维多利亚P72 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92crownvictoriawagon",
+    "original": "Ford Crown Victoria Wagon",
+    "translation": "92 福特皇冠维多利亚货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92cyclone4x4",
+    "original": "GMC Syclone 4X4",
+    "translation": "GMC 赛克龙4X4",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92dakota",
+    "original": "Dodge Dakota",
+    "translation": "道奇达科塔",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92dakota4X4",
+    "original": "Dodge Dakota 4X4",
+    "translation": "道奇达科塔 4X4",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92dakotaLE",
+    "original": "Dodge Dakota LE",
+    "translation": "道奇达科塔 LE",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92deville",
+    "original": "Cadillac Deville",
+    "translation": "凯迪拉克德维尔",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92explorer",
+    "original": "Ford Explorer",
+    "translation": "福特探险者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92explorer4x4",
+    "original": "Ford Explorer",
+    "translation": "福特探险者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92explorerfire",
+    "original": "Ford Explorer Fire",
+    "translation": "福特探险者 Fire",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92explorerpolice",
+    "original": "Ford Explorer Cruiser",
+    "translation": "福特探险者 巡洋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92explorerranger",
+    "original": "Ford Explorer Cruiser",
+    "translation": "福特探险者 巡洋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92gmcserria",
+    "original": "GMC Serria 1500",
+    "translation": "GMC塞拉 1500",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92gmcserriacovered",
+    "original": "GMC Serria 1500",
+    "translation": "GMC塞拉 1500",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92gmcserriadual",
+    "original": "GMC Serria 1500 Dual LX",
+    "translation": "GMC塞拉1500 双重LX",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92gmcserriadualsmall",
+    "original": "GMC Serria 1500 Dual L",
+    "translation": "GMC塞拉1500 双重L",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92gmcserriafiredept",
+    "original": "GMC Serria Fire Department",
+    "translation": "GMC塞拉 消防",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92gmcserriamedium",
+    "original": "GMC Serria 1500 M",
+    "translation": "GMC塞拉1500 M",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92gmcserriasheriff",
+    "original": "GMC Serria Sheriff",
+    "translation": "GMC塞拉 治安",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92gmcserriautlity",
+    "original": "GMC Serria 1500 Utility",
+    "translation": "GMC塞拉1500 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92grandmarquepoliceV2_01",
+    "original": "Mercury Grand Marquis Cruiser",
+    "translation": "水星大侯爵 巡洋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92grandmarquetaxiV2_01",
+    "original": "Mercury Grand Marquis Taxi",
+    "translation": "水星大侯爵 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92grandmarquetaxiV2_02",
+    "original": "Mercury Grand Marquis Taxi",
+    "translation": "水星大侯爵 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92grandmarquis",
+    "original": "Mercury Grand Marquis",
+    "translation": "水星大侯爵",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92grandmarquisV2",
+    "original": "Mercury Grand Marquis",
+    "translation": "水星大侯爵",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92grandmarquispolice",
+    "original": "Mercury Grand Marquis LVPD",
+    "translation": "水星大侯爵LVPD",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92grandmarquissheriff",
+    "original": "Mercury Grand Marquis Sheriff",
+    "translation": "水星大侯爵 治安",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92grandmarquistaxi1",
+    "original": "Mercury Grand Marquis Taxi 1",
+    "translation": "水星大侯爵 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92grandmarquistaxi2",
+    "original": "Mercury Grand Marquis Taxi 2",
+    "translation": "水星大侯爵 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92grandprix",
+    "original": "Pontiac Gran Prix",
+    "translation": "庞蒂亚克大奖赛车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92imperial",
+    "original": "Chrysler Imperial",
+    "translation": "克莱斯勒帝国",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92intrepid",
+    "original": "Dodge Intrepid",
+    "translation": "道奇无畏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92intrepidpolice",
+    "original": "Dodge Intrepid Cruiser",
+    "translation": "道奇无畏 巡洋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92intrepidstatepolice",
+    "original": "Dodge Intrepid State Police",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehicleName92intrepidtaxi",
+    "original": "Dodge Intrepid Taxi",
+    "translation": "道奇无畏 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92lesaber",
+    "original": "Buick Lesabre",
+    "translation": "别克 Lesabre",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92lumiacoupe",
+    "original": "Chevrolet Lumia Monte Carlo",
+    "translation": "雪佛兰Lumia 蒙特卡洛",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92premiersts",
+    "original": "Eagle Premier STS",
+    "translation": "鹰牌总理 STS",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92roadmaster",
+    "original": "Buick Roadmaster (Sedan)",
+    "translation": "别克路霸 轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92silvarado",
+    "original": "Chervolet C1500 Silvarado",
+    "translation": "雪佛兰C1500 西尔维拉多",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92silvarado4x4",
+    "original": "Chervolet C1500 Silvarado 4 X 4",
+    "translation": "雪佛兰C1500 西尔维拉多4X4",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92silvaradolong",
+    "original": "Chervolet C1500 Silvarado L",
+    "translation": "雪佛兰C1500 西尔维拉多L",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92syclone",
+    "original": "GMC Syclone",
+    "translation": "GMC 赛克龙",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92towncar",
+    "original": "Lincoln Towncar",
+    "translation": "林肯轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92towncartaxi",
+    "original": "Lincoln Towncar Taxi",
+    "translation": "林肯轿车 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92typhoon",
+    "original": "GMC Typhoon",
+    "translation": "GMC 台风",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92vision",
+    "original": "Eagle Vision",
+    "translation": "鹰眼",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName9393capricev2ranger",
+    "original": "Chevrolet Caprice 9c6 Ranger",
+    "translation": "雪佛兰卡普瑞9c6 护林",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName939c1fire",
+    "original": "Chevrolet Fire Vehicle 9c2",
+    "translation": "'93 雪佛兰 9c2 消防车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName939c1policecruiser",
+    "original": "Chevrolet 9c1 Police Cruiser",
+    "translation": "雪佛兰9c1 警用巡洋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName939c1policecruiser2",
+    "original": "Chevrolet 9c1 Police Patrol",
+    "translation": "雪佛兰9c1 警用巡逻队",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName939c1taxi1",
+    "original": "Chevrolet Taxi 9c6 1",
+    "translation": "雪佛兰9c6 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName939c1taxi2",
+    "original": "Chevrolet Taxi 9c6 2",
+    "translation": "雪佛兰9c6 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93D60HF2",
+    "original": "New Flyer D60HF High Floor Upgraded",
+    "translation": "新飞扬D60HF高层 升级版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93D60HFlow",
+    "original": "New Flyer D60LF Low Floor",
+    "translation": "新飞扬D60LF低层",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93D60HFmod",
+    "original": "New Flyer D60HF High Floor",
+    "translation": "新飞扬D60HF高层",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93FL70swat",
+    "original": "Frieghtliner FL70 Swat",
+    "translation": "芙瑞格林纳FL70 特警",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93G10KnoxDisti",
+    "original": "Chevrolet G10 Van Knox Dis",
+    "translation": "雪佛兰G10货车 诺克斯迪斯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93G10Scarlet",
+    "original": "Chevrolet G10 Van Scarlet Dis",
+    "translation": "雪佛兰G10货车 猩红迪斯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93G10fossoil",
+    "original": "Chevrolet G10 Van Fossoil",
+    "translation": "雪佛兰G10货车 化石",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93G10massgenfacvo",
+    "original": "Chevrolet G10 Mass Gen",
+    "translation": "雪佛兰G10 大众",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93G10van",
+    "original": "Chevrolet G10 Van",
+    "translation": "雪佛兰G10货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93G10vanlectromax",
+    "original": "Chevrolet G10 Van Lectromax",
+    "translation": "雪佛兰G10货车 麦克斯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93Voyager",
+    "original": "Chyrsler Voyager",
+    "translation": "克莱斯勒航行者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93aerostar",
+    "original": "Ford Aerostar Minivan",
+    "translation": "福特航空之星 小型货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93aerostarlong",
+    "original": "Ford Aerostar XL Minivan",
+    "translation": "福特宇宙之星 XL小型货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93arrow",
+    "original": "Pierce Arrow Fire Truck",
+    "translation": "皮尔斯箭 消防车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93aurora",
+    "original": "Oldsmobile Aurora",
+    "translation": "奥斯莫比 极光",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93blazer",
+    "original": "Chevrolet Blazer",
+    "translation": "雪佛兰开拓者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93c10boxambulance",
+    "original": "Chevrolet G10 Box Ambulance",
+    "translation": "雪佛兰G10箱式救护车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93c10van",
+    "original": "Chevrolet G10 Van Long",
+    "translation": "雪佛兰G10长式货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93c10vanambulance",
+    "original": "Chevrolet G10 Ambulance",
+    "translation": "雪佛兰G10救护车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93c10vanshort",
+    "original": "Chevrolet G10 Van",
+    "translation": "雪佛兰G10货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93c10vanshortlectromax",
+    "original": "Chevrolet G10 Van Lectromax",
+    "translation": "雪佛兰G10货车 麦克斯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93camaro",
+    "original": "Chevrolet Camaro",
+    "translation": "雪佛兰Camaro",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93camarostate",
+    "original": "Chevrolet Camaro State Trooper",
+    "translation": "雪佛兰科迈罗 正规骑兵",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93caprice2V1",
+    "original": "Chevrolet Caprice Classic",
+    "translation": "雪佛兰卡普瑞 经典",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93caprice2fireV2",
+    "original": "Chevrolet Caprice 9c2 Fire",
+    "translation": "雪佛兰卡普瑞 9c2 Fire",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93caprice9c1",
+    "original": "Chevrolet Caprice 9c1 Cruiser",
+    "translation": "雪佛兰卡普瑞 9c1 巡洋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93caprice9c1_1",
+    "original": "Chevrolet Caprice 9c1 Interceptor",
+    "translation": "雪佛兰卡普瑞 9c1 拦截",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93caprice9c1state",
+    "original": "Chevrolet 9c1 State Interceptor",
+    "translation": "雪佛兰9c1 拦截状态",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93caprice9c1state1",
+    "original": "Chevrolet 9c1 State Cruiser",
+    "translation": "雪佛兰9c1 国家巡洋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93caprice9c6taxi",
+    "original": "Chevrolet Caprice 9c6 Taxi",
+    "translation": "雪佛兰卡普瑞9c6 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93caprice9c6taxi1",
+    "original": "Chevrolet Caprice 9c6 Taxi",
+    "translation": "雪佛兰卡普瑞9c6 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93caprice9c6taxi2",
+    "original": "Chevrolet Caprice 9c6 Taxi",
+    "translation": "雪佛兰卡普瑞9c6 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93capriceLTZ",
+    "original": "Chevrolet Caprice LTZ",
+    "translation": "'93 雪佛兰卡普里 LTZ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93capriceLTZV2",
+    "original": "Chevrolet Caprice LTZ",
+    "translation": "雪佛兰卡普瑞 LTZ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93capriceV2",
+    "original": "Chevrolet Caprice",
+    "translation": "雪佛兰卡普瑞",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93capriceclassic",
+    "original": "Chevrolet Caprice Classic",
+    "translation": "'93 雪佛兰卡普里 经典",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93capricestatepolice1",
+    "original": "Chevrolet 9c1 State Cruiser",
+    "translation": "雪佛兰9c1 巡洋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93capricestatepolice2",
+    "original": "Chevrolet 9c1 State Interceptor",
+    "translation": "雪佛兰9c1 拦截",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93capricetaxi1",
+    "original": "Chevrolet Taxi 9c6 1",
+    "translation": "雪佛兰9c6 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93capricetaxi2",
+    "original": "Chevrolet Taxi 9c6 2",
+    "translation": "雪佛兰9c6 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93capricetaxi3",
+    "original": "Chevrolet Taxi 9c6 3",
+    "translation": "雪佛兰9c6 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93capricewagonfire",
+    "original": "Chevrolet Fire Vehicle 9c2 Wagon",
+    "translation": "雪佛兰 9c2 消防货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93continental",
+    "original": "Lincoln Continetal",
+    "translation": "林肯大陆",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93corvette",
+    "original": "Chevrolet Corvette C4",
+    "translation": "雪佛兰克尔维特 C4",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93crownvicp71V2_0",
+    "original": "Ford Crown Victoria P71 Interceptor",
+    "translation": "福特皇冠维多利亚 P71 拦截",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93crownvicp71V2_1",
+    "original": "Ford Crown Victoria P71 Crusier",
+    "translation": "福特皇冠维多利亚 P71 破碎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93crownvictoria",
+    "original": "Ford Crown Victoria",
+    "translation": "'93 福特皇冠维多利亚",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93crownvictoriaP71rangerV2",
+    "original": "Ford Crown Victoria Park Ranger P71",
+    "translation": "福特皇冠维多利亚P71 公园管理员",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93crownvictoriaP72V2_0",
+    "original": "Ford Crown Victoria P72 Taxi",
+    "translation": "福特皇冠维多利亚P72 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93crownvictoriaP72V2_1",
+    "original": "Ford Crown Victoria P72 Taxi",
+    "translation": "福特皇冠维多利亚P72 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93crownvictoriaP72V2_2",
+    "original": "Ford Crown Victoria P72 Taxi",
+    "translation": "福特皇冠维多利亚P72 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93crownvictoriaP72stateV2",
+    "original": "Ford Crown Victoria State Interceptor P71",
+    "translation": "福特皇冠维多利亚P71 拦截状态",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93crownvictoriaV2",
+    "original": "Ford Crown Victoria",
+    "translation": "福特皇冠维多利亚",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93crownvictoriap71state",
+    "original": "Ford Crown Victoria P71 State Interceptor",
+    "translation": "福特皇冠维多利亚P71拦截者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93crownvictoriataxi1",
+    "original": "Ford Crown Victoria P72 Taxi 1",
+    "translation": "福特皇冠维多利亚P72 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93crownvictoriataxi2",
+    "original": "Ford Crown Victoria P72 Taxi 2",
+    "translation": "福特皇冠维多利亚P72 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93crownvictoriataxi3",
+    "original": "Ford Crown Victoria P72 Taxi 3",
+    "translation": "福特皇冠维多利亚P72 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93dodgeviper",
+    "original": "Dodge Viper GTS",
+    "translation": "道奇蝰蛇GTS",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93dodgeviperAR10",
+    "original": "Dodge Viper AR10",
+    "translation": "道奇毒蛇 AR10",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93dodgeviperSRT10state",
+    "original": "Dodge Viper SRT10 State Police ",
+    "translation": "道奇毒蛇SRT10州 警察",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93elderado",
+    "original": "Cadillac Elderado",
+    "translation": "凯迪拉克 Elderado",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93fl70box",
+    "original": "Frieghtliner FL70 Box Truck",
+    "translation": "芙瑞格林纳FL70 箱式货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93fl70dump",
+    "original": "Frieghtliner FL70 Dump Long",
+    "translation": "福莱纳 FL70 自卸长",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93fl70flatbed",
+    "original": "Frieghtliner FL70 Flatbed",
+    "translation": "芙瑞格林纳FL70 平板货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93fl70logcarrier",
+    "original": "Frieghtliner FL70 Log Carrier",
+    "translation": "芙瑞格林纳FL70 原木运输车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93fl70logcarrier2",
+    "original": "Frieghtliner FL70 Log Carrier Empty",
+    "translation": "芙瑞格林纳FL70 原木运输车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93fleetwood",
+    "original": "Cadillac Fleetwood ",
+    "translation": "凯迪拉克 弗利特伍德",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93fordthunderbird",
+    "original": "Ford Thunderbird",
+    "translation": "福特雷鸟",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93frieghtlignerambulance",
+    "original": "Frieghtliner FL70 Ambulance",
+    "translation": "芙瑞格林纳FL70 救护车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93frieghtlignerambulancefire",
+    "original": "Frieghtliner FL70 Fire Department Ambulance",
+    "translation": "芙瑞格林纳FL70 消防救护车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93frieghtlinerlfiretruck",
+    "original": "Frieghtliner FL70 Fire Truck ",
+    "translation": "福莱纳FL70 消防车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93gmcblazer",
+    "original": "GMC Blazer",
+    "translation": "GMC开拓者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93gmcsuburban",
+    "original": "GMC Suburban",
+    "translation": "GMC郊区",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93grandamcoupe",
+    "original": "Pontiac Grand Am Coupe",
+    "translation": "庞蒂亚克Grand Am 轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93grandamsedan",
+    "original": "Pontiac Grand Am",
+    "translation": "庞蒂亚克",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93interceptor2p71",
+    "original": "Ford Crown Victoria Interceptor P71",
+    "translation": "福特皇冠维多利亚警车P71",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93interceptorp71",
+    "original": "Ford Crown Victoria Patrol P71",
+    "translation": "福特皇冠维多利亚警车P71",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93lefrance",
+    "original": "American Lefrance Fire Engine",
+    "translation": "美国拉弗朗斯消防车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93lefrance2",
+    "original": "American Lefrance Fire Engine",
+    "translation": "美国拉弗朗斯消防车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93lefranceladder",
+    "original": "American Lefrance Ladder Truck",
+    "translation": "美国拉弗朗斯云梯车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93lhs",
+    "original": "Chrysler LHS",
+    "translation": "克莱斯勒 LHS",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93lhstaxi",
+    "original": "Chrysler LHS Taxi",
+    "translation": "克莱斯勒 LHS 出租",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93lumiasedan",
+    "original": "Chevrolet Lumia",
+    "translation": "雪佛兰Lumia",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93markviii",
+    "original": "Lincoln Mark VIII",
+    "translation": "林肯 Mark VIII",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93sevillests",
+    "original": "Cadillac Seville STS",
+    "translation": "凯迪拉克塞维利亚 STS",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93suburban",
+    "original": "Chevrolet Suburban",
+    "translation": "雪佛兰郊区",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93tahoe",
+    "original": "Chevrolet Tahoe",
+    "translation": "雪佛兰Tahoe",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93transam",
+    "original": "Pontiac Trans Am Firebird",
+    "translation": "庞蒂亚克Trans Am火鸟",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93vandura",
+    "original": "GMC Vandura",
+    "translation": "GMC万杜拉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93vanduraKnoxDisti",
+    "original": "GMC Vandura Knox",
+    "translation": "GMC万杜拉 诺克斯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93vanduraScarlet",
+    "original": "GMC Vandura Scarlet",
+    "translation": "GMC万杜拉 猩红",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93vandurafossoil",
+    "original": "GMC Vandura Fossoil",
+    "translation": "GMC万杜拉 化石",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93vanduramassgenfacvo",
+    "original": "GMC Vandura Mass Gen Fac",
+    "translation": "GMC万杜拉 大众",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93vandurashort",
+    "original": "GMC Vandura SL",
+    "translation": "GMC万杜拉 SL",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93vandurashortspiffo",
+    "original": "GMC Vandura Spiffo SL",
+    "translation": "GMC万杜拉 斯皮福SL",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93vanduraspiffo",
+    "original": "GMC Vandura Spiffo",
+    "translation": "GMC万杜拉 斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93voyagerdodge",
+    "original": "Dodge Voyager",
+    "translation": "道奇航行者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93yukon",
+    "original": "GMC Yukon",
+    "translation": "GMC育空",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93yukonpolice",
+    "original": "GMC Yukon Police",
+    "translation": "GMC育空 警车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName95caprice9c1",
+    "original": "Chevrolet Caprice 9c1 Interceptor",
+    "translation": "雪佛兰卡普瑞 9c1 拦截",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90crownvictoriastate",
+    "original": "======Original Text Missing====",
+    "translation": "福特皇冠维多利亚LTD 警察",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehicleName9292intrepidstatepolice",
+    "original": "======Original Text Missing====",
+    "translation": "道奇无畏 警车",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehicleName939c1police",
+    "original": "======Original Text Missing====",
+    "translation": "雪佛兰9c1 卡普里",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehicleName93crownvictoriap71police",
+    "original": "======Original Text Missing====",
+    "translation": "'93 福特皇冠维多利亚警车P71",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehicleName93taurus",
+    "original": "======Original Text Missing====",
+    "translation": "福特金牛",
+    "stage": 2
+  }
+]

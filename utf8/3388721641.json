@@ -1,0 +1,230 @@
+[
+  {
+    "key": "ContextMenu_AutoCook_From_Category",
+    "original": "Auto Cook %1",
+    "translation": "自动烹饪 %1",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_AutoCook_Tooltip",
+    "original": "Use %1 suitable ingredients in the vicinity to cook a %2 according to your configured cooking diet.",
+    "translation": "使用附近合适的食材根据配置的饮食进行烹饪 %2.",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_AutoCook_Tooltip_No_Mats",
+    "original": "No suitable ingredients around...",
+    "translation": "附近没有合适的食材...",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookAll",
+    "original": "All",
+    "translation": "全部",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookAutoCraftIngredients",
+    "original": "Auto Craft Ingredients",
+    "translation": "自动制作食材",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookAutoCraftIngredientsTooltip",
+    "original": "Automatically craft available food items to use in your cooking.",
+    "translation": "自动制作可用食材用于烹饪.",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookCarbsHighWarning1",
+    "original": "You need to reduce carbs.",
+    "translation": "你需要减少碳水化合物摄入.",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookCarbsHighWarning2",
+    "original": "Reduce carbs or you'll overweight.",
+    "translation": "减少碳水化合物摄入,否则你会超重.",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookCompleteExistingMeal",
+    "original": "Complete Started Recipes",
+    "translation": "完成已开始的食谱",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookCompleteExistingMealTooltip",
+    "original": "If active: <LINE> Previously added ingredients are not counted. <LINE> Food variety is likely to be bad. <LINE> This will decrease your Happyness. <LINE> In doubt, keep this off.",
+    "translation": "如果启用：<LINE> 之前添加的食材不会被计算.<LINE> 食物多样性可能会较差.<LINE> 这会降低你的幸福感.<LINE> 如有疑问,请保持关闭.",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookFatHighWarning1",
+    "original": "You need to reduce lipids.",
+    "translation": "你需要减少脂肪摄入.",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookFatHighWarning2",
+    "original": "Reduce lipids or you'll overweight.",
+    "translation": "减少脂肪摄入,否则你会超重.",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookFatLowWarning1",
+    "original": "You need more lipids.",
+    "translation": "你需要更多的脂肪.",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookFatLowWarning2",
+    "original": "You really need more lipids.",
+    "translation": "你真的需要更多的脂肪.",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookFatLowWarning3",
+    "original": "You are likely to die by lack of proteins.",
+    "translation": "你可能会因蛋白质不足而死亡.",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookFreshness",
+    "original": "Freshness",
+    "translation": "新鲜度",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookLeftovers",
+    "original": "Leftovers",
+    "translation": "剩菜",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookMaxDuplicate",
+    "original": "Duplicate Ingredients:",
+    "translation": "重复食材：",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookMaxDuplicateTooltip",
+    "original": "How many ingredients of the same type are allowed.",
+    "translation": "允许使用相同类型的食材数量.",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookMaxSpices",
+    "original": "Spices used:",
+    "translation": "使用的香料：",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookMaxSpicesTooltip",
+    "original": "How many spices are used. <LINE>If smart spices is active, this is overridden when close to under/overweight.",
+    "translation": "使用的香料数量.<LINE>如果智能香料启用,接近体重不足/超重时会覆盖此设置.",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookMode",
+    "original": "Cooking diet: ",
+    "translation": "烹饪饮食：",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookNutritionist",
+    "original": "Nutritionist",
+    "translation": "营养师",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookPrioVariety",
+    "original": "Food Variety",
+    "translation": "食物多样性",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookPrioVarietyTooltip",
+    "original": "Keep it on to maintain your happiness.",
+    "translation": "保持开启以维持你的幸福感.",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookProteinsHighWarning1",
+    "original": "You should reduce proteins.",
+    "translation": "你应该减少蛋白质摄入.",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookProteinsLowWarning1",
+    "original": "You may need more proteins.",
+    "translation": "你可能需要更多蛋白质.",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookProteinsLowWarning2",
+    "original": "You need more proteins.",
+    "translation": "你需要更多蛋白质.",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookProteinsLowWarning3",
+    "original": "You really need more proteins.",
+    "translation": "你真的需要更多蛋白质.",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookProteinsLowWarning4",
+    "original": "You are likely to die by lack of proteins.",
+    "translation": "你可能会因蛋白质不足而死亡.",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookSmartSpices",
+    "original": "Smart Spices",
+    "translation": "智能香料",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookSmartSpicesTooltip",
+    "original": "Overrides spices used when close to under/overweight.",
+    "translation": "接近体重不足/超重时覆盖香料使用量.",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookUseRotten",
+    "original": "Use Rotten Ingredients",
+    "translation": "使用腐烂食材",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookUseRottenTooltip",
+    "original": "Enables using rotten ingredients for AutoCook, if character is able to.",
+    "translation": "启用使用腐烂食材进行自动烹饪,如果角色能够食用.",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookWeightGain",
+    "original": "Weight gain",
+    "translation": "增重",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoCookWeightLoss",
+    "original": "Weight loss",
+    "translation": "减重",
+    "stage": 1
+  },
+  {
+    "key": "UI_Cook",
+    "original": "Cook",
+    "translation": "烹饪",
+    "stage": 1
+  },
+  {
+    "key": "UI_CookPanel",
+    "original": "Choose your auto cook preferences. <LINE>Have you tried with Nutritionist trait ?",
+    "translation": "选择自动烹饪偏好.<LINE>你尝试过营养专家特质吗？",
+    "stage": 1
+  }
+]

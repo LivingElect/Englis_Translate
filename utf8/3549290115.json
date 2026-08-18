@@ -1,0 +1,86 @@
+[
+  {
+    "key": "Sandbox_AllowUndergroundWell",
+    "original": "Allow Underground Wells",
+    "translation": "允许地下放置水井",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AllowUndergroundWell_tooltip",
+    "original": "If enabled, players can build/place wells in underground. Disable to restrict well placement to ground level.",
+    "translation": "启用后，玩家可在地下建造/放置水井。禁用则限制水井只能建于地面层。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MaxWellWaterPerCycle",
+    "original": "Maximum Water per Cycle",
+    "translation": "每小时最高补水量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MaxWellWaterPerCycle_tooltip",
+    "original": "The maximum amount of water (in units) the well will produce per refill cycle.",
+    "translation": "水井每小时最多产出的水量。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MinWellWaterPerCycle",
+    "original": "Minimum Water per Cycle",
+    "translation": "每小时最低补水量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MinWellWaterPerCycle_tooltip",
+    "original": "The minimum amount of water (in units) the well will produce per refill cycle.",
+    "translation": "水井每小时至少产出的水量。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MyOwnWell",
+    "original": "My Own Well",
+    "translation": "我的专属水井",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WellMinBetweenDistanceToFullRefil",
+    "original": "Min Distance Between Wells to Refill",
+    "translation": "水井间最小补充距离",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WellMinBetweenDistanceToFullRefil_tooltip",
+    "original": "Minimum distance (in tiles) required between wells in order for them to fully refill. Prevents clustering multiple wells too close together for resource gain.",
+    "translation": "水井之间需要保持的最小格数距离才能完全补充。防止为获取资源而过度密集建造水井。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WellWaterPerCycleMultiplier",
+    "original": "Water Refill Multiplier",
+    "translation": "水源补充倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WellWaterPerCycleMultiplier_tooltip",
+    "original": "Multiplier applied to the water refill rate of the well. Higher values increase the total water generated per cycle.",
+    "translation": "水井补充速率的倍率系数。数值越高，每小时生成的总水量越多。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_WellsConstruction",
+    "original": "Long term water storage",
+    "translation": "长期储水设施",
+    "stage": 1
+  },
+  {
+    "key": "UI_MSG_MyOwnWell_Abort_NewWell",
+    "original": "I can't build a well on this floor, it must be on the ground level!",
+    "translation": "无法在此层修建水井，必须建造在地面层！",
+    "stage": 1
+  },
+  {
+    "key": "WellsConstructionDisplay",
+    "original": "Rustic Well",
+    "translation": "建造水井",
+    "stage": 1
+  }
+]

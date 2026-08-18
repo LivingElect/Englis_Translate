@@ -1,0 +1,68 @@
+[
+  {
+    "key": "Sandbox_LowConditionGuns",
+    "original": "Low Condition Guns",
+    "translation": "低耐久度枪械",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LowConditionGunsAffectMelee",
+    "original": "Affect Melee Weapons",
+    "translation": "影响近战武器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LowConditionGunsMilitaryMaxCondition",
+    "original": "Military Loot: Maximum Condition (%)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_LowConditionGunsMilitaryMinCondition",
+    "original": "Military Loot: Minimum Condition (%)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_LowConditionGunsNormalMaxCondition",
+    "original": "Normal Loot: Maximum Condition (%)",
+    "translation": "普通战利品: 最高耐久度 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LowConditionGunsNormalMinCondition",
+    "original": "Normal Loot: Minimum Condition (%)",
+    "translation": "普通战利品: 最低耐久度 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LowConditionGunsPerfectConditionChance",
+    "original": "Rare Perfect Condition Chance (‰)",
+    "translation": "稀有完美耐久度几率 (‰)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LowConditionGunsPoliceMaxCondition",
+    "original": "Police Loot: Maximum Condition (%)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_LowConditionGunsPoliceMinCondition",
+    "original": "Police Loot: Minimum Condition (%)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_LowConditionGunsStoreMaxCondition",
+    "original": "Gun Store: Maximum Condition (%)",
+    "translation": "枪店: 最高耐久度 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LowConditionGunsStoreMinCondition",
+    "original": "Gun Store: Minimum Condition (%)",
+    "translation": "枪店: 最低耐久度 (%)",
+    "stage": 1
+  }
+]

@@ -1,0 +1,944 @@
+[
+  {
+    "key": "IGUI_Hair_F_Agent",
+    "original": "Agent",
+    "translation": "里昂 (特工)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Aigis",
+    "original": "Aeon",
+    "translation": "埃癸斯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_AigisAlt",
+    "original": "Aeon Alt",
+    "translation": "埃癸斯之星",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_AlanWake",
+    "original": "Wake",
+    "translation": "艾伦威克",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Ash",
+    "original": "Groovy",
+    "translation": "艾许-时髦",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_AshBowl",
+    "original": "Thick Bowl Cut",
+    "translation": "艾许-碗盖头 (厚)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_AshShort",
+    "original": "Groovy Short",
+    "translation": "艾许-时髦 (短)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_AshSlick",
+    "original": "Groovy Slick",
+    "translation": "艾许-时髦 (滑)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Ashley",
+    "original": "Ashley",
+    "translation": "阿什莉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_BobSlick",
+    "original": "Slicked Back Bob",
+    "translation": "鲍勃大背头",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Carlos",
+    "original": "Oliveira",
+    "translation": "卡洛斯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Curtains",
+    "original": "Curtains",
+    "translation": "窗帘",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_CurtainsHigh",
+    "original": "High Curtains",
+    "translation": "高窗帘",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Dante",
+    "original": "Dante Messy",
+    "translation": "但丁 (凌乱)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_DanteParted",
+    "original": "Dante Parted",
+    "translation": "但丁 (中分)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_ErenBun",
+    "original": "Yeager Bun",
+    "translation": "艾伦 (发髻)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_ErenParted",
+    "original": "Parted Long",
+    "translation": "艾伦 (长)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_ErenPartedG1",
+    "original": "Parted Long Flat",
+    "translation": "艾伦 (长分)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Goth2",
+    "original": "Goth Tails",
+    "translation": "Goth Tails",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Hero",
+    "original": "Hero",
+    "translation": "林克 (英雄)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_HeroBun",
+    "original": "Hero Bun",
+    "translation": "林克 (发髻)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_HeroTail",
+    "original": "林克 (马尾)",
+    "translation": "林克 (马尾)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Jeanette",
+    "original": "Jeanette",
+    "translation": "珍妮特",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Kotone",
+    "original": "Fool XXII",
+    "translation": "笨蛋XXII",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_KotonePonytail",
+    "original": "Fool XXII Tail",
+    "translation": "笨蛋XXII (捆)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Kusanagi",
+    "original": "Kusanagi",
+    "translation": "草薙素子",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Leon",
+    "original": "Kennedy",
+    "translation": "里昂",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_LeonLong",
+    "original": "Kennedy Longer",
+    "translation": "里昂 (更长)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_LeonRE4",
+    "original": "Kennedy Long",
+    "translation": "里昂 (长)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Logan",
+    "original": "Logan",
+    "translation": "罗根 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Marie",
+    "original": "Marie",
+    "translation": "玛丽",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_MessyBob",
+    "original": "Messy Bob",
+    "translation": "鲍勃凌乱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_MessyParted",
+    "original": "Messy Parted",
+    "translation": "凌乱 (分)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Mikasa",
+    "original": "Mikasa",
+    "translation": "三笠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_MikasaG1",
+    "original": "Mikasa Flat",
+    "translation": "三笠 (平) ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_MikasaShort",
+    "original": "Mikasa Short",
+    "translation": "三笠 (短)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Mitsuru",
+    "original": "Empress",
+    "translation": "美鹤",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_MitsuruPonytail",
+    "original": "Empress Tail",
+    "translation": "美鹤 (马尾)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_OvereyeShaggy",
+    "original": "Over Eye Shaggy",
+    "translation": "覆眼蓬松",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_OvereyeShaggyG1",
+    "original": "Over Eye Shaggy Flat",
+    "translation": "覆眼蓬松平",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_OvereyeShaggyLeft",
+    "original": "Over Eye Shaggy Left",
+    "translation": "覆眼蓬松左",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_OvereyeShaggyLeftG1",
+    "original": "Over Eye Shaggy Left Flat",
+    "translation": "覆眼蓬松平左",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_P3Hero",
+    "original": "Fool",
+    "translation": "笨蛋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Parted",
+    "original": "Charming",
+    "translation": "令人着迷",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_PartedMedium",
+    "original": "Charming Medium",
+    "translation": "令人着迷 (中)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_PartedSide",
+    "original": "Side Parted",
+    "translation": "侧分",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_PartedSideMedium",
+    "original": "Side Parted Medium",
+    "translation": "侧分 (中)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_PartedTail",
+    "original": "Parted Tail",
+    "translation": "分尾",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Power",
+    "original": "Power",
+    "translation": "帕瓦",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_PowerTied",
+    "original": "Power Tied",
+    "translation": "帕瓦 (捆)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Princely",
+    "original": "Princely",
+    "translation": "王子",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_PrincelyShort",
+    "original": "Princely Cropped",
+    "translation": "王子 (裁剪)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Redfield",
+    "original": "Redfield Tail",
+    "translation": "克莱尔",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_RedfieldLow",
+    "original": "Redfield Low Tail",
+    "translation": "克莱尔 (低尾)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_RedfieldMessy",
+    "original": "Redfield Messy Tail",
+    "translation": "克莱尔 (乱尾)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Rei",
+    "original": "Rei",
+    "translation": "绫波丽",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_ReiG1",
+    "original": "Rei Flat",
+    "translation": "绫波丽 (平)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Rick",
+    "original": "Grimes",
+    "translation": "瑞克",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_RickShow",
+    "original": "Scruffy Greased Back",
+    "translation": "瑞克 (油头)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Shaggy",
+    "original": "Shaggy",
+    "translation": "毛茸茸",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_ShaggyCurly",
+    "original": "Shaggy (Curly)",
+    "translation": "毛茸茸 (卷)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Sideswept",
+    "original": "Side Swept",
+    "translation": "侧扫",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_SpikedForward",
+    "original": "Spiked Forward",
+    "translation": "刺头 (前)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_SpikedMessy",
+    "original": "Spiked Messy",
+    "translation": "刺头 (凌乱)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_SpikedUp",
+    "original": "Spiked Up",
+    "translation": "刺头",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_StraightCutBob",
+    "original": "Straight Cut Bob",
+    "translation": "鲍勃直剪",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Surfer",
+    "original": "Surfer",
+    "translation": "冲浪者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Touka",
+    "original": "Over Eye Fluffy",
+    "translation": "过眼蓬松",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_ToukaStraight",
+    "original": "Over Eye Straight",
+    "translation": "过眼直发",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Valentine",
+    "original": "Valentine",
+    "translation": "吉尔",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Vergil",
+    "original": "Vergil",
+    "translation": "维吉尔",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Vi",
+    "original": "Vi",
+    "translation": "薇",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Yu",
+    "original": "Bowl Cut",
+    "translation": "鸣上悠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Yukari",
+    "original": "Lovers",
+    "translation": "岳羽由加莉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_YukariAlt",
+    "original": "Lovers Short",
+    "translation": "岳羽由加莉 (短)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_YukariBun",
+    "original": "Lovers Bun",
+    "translation": "岳羽由加莉 (捆) ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Zarina",
+    "original": "Zarina",
+    "translation": "瑟琳娜",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_ZarinaCurly",
+    "original": "Zarina (Curly)",
+    "translation": "瑟琳娜 (卷)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Agent",
+    "original": "Agent",
+    "translation": "里昂 (特工)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Aigis",
+    "original": "Aeon",
+    "translation": "埃癸斯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_AigisAlt",
+    "original": "Aeon Alt",
+    "translation": "埃癸斯之星",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_AlanWake",
+    "original": "Wake",
+    "translation": "艾伦威克",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Ash",
+    "original": "Groovy",
+    "translation": "艾许-时髦",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_AshBowl",
+    "original": "Thick Bowl Cut",
+    "translation": "艾许-碗盖头 (厚)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_AshShort",
+    "original": "Groovy Short",
+    "translation": "艾许-时髦 (短)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_AshSlick",
+    "original": "Groovy Slick",
+    "translation": "艾许-时髦 (滑)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Ashley",
+    "original": "Ashley",
+    "translation": "阿什莉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_BobSlick",
+    "original": "Slicked Back Bob",
+    "translation": "鲍勃大背头",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Carlos",
+    "original": "Oliveira",
+    "translation": "卡洛斯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Curtains",
+    "original": "Curtains",
+    "translation": "窗帘",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_CurtainsHigh",
+    "original": "High Curtains",
+    "translation": "高窗帘",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Dante",
+    "original": "Dante Messy",
+    "translation": "但丁 (凌乱)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_DanteParted",
+    "original": "Dante Parted",
+    "translation": "但丁 (中分)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_ErenBun",
+    "original": "Yeager Bun",
+    "translation": "艾伦 (发髻)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_ErenParted",
+    "original": "Parted Long",
+    "translation": "艾伦 (长)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_ErenPartedG1",
+    "original": "Parted Long Flat",
+    "translation": "艾伦 (长分)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Goth",
+    "original": "Goth Tails",
+    "translation": "哥特",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Hero",
+    "original": "Hero",
+    "translation": "林克 (英雄)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_HeroBun",
+    "original": "Hero Bun",
+    "translation": "林克 (发髻)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_HeroTail",
+    "original": "林克 (马尾)",
+    "translation": "林克 (马尾)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Jeanette",
+    "original": "Jeanette",
+    "translation": "珍妮特",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Kotone",
+    "original": "Fool XXII",
+    "translation": "笨蛋XXII",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_KotonePonytail",
+    "original": "Fool XXII Tail",
+    "translation": "笨蛋XXII (捆)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Kusanagi",
+    "original": "Kusanagi",
+    "translation": "草薙素子",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Leon",
+    "original": "Kennedy",
+    "translation": "里昂",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_LeonLong",
+    "original": "Kennedy Longer",
+    "translation": "里昂 (更长)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_LeonRE4",
+    "original": "Kennedy Long",
+    "translation": "里昂 (长)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Logan",
+    "original": "Logan",
+    "translation": "罗根",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Marie",
+    "original": "Marie",
+    "translation": "玛丽",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_MessyBob",
+    "original": "Messy Bob",
+    "translation": "鲍勃凌乱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_MessyParted",
+    "original": "Messy Parted",
+    "translation": "凌乱 (分)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Mikasa",
+    "original": "Mikasa",
+    "translation": "三笠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_MikasaG1",
+    "original": "Mikasa Flat",
+    "translation": "三笠 (平) ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_MikasaShort",
+    "original": "Mikasa Short",
+    "translation": "三笠 (短)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Mitsuru",
+    "original": "Empress",
+    "translation": "美鹤",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_MitsuruPonytail",
+    "original": "Empress Tail",
+    "translation": "美鹤 (马尾)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_OvereyeShaggy",
+    "original": "Over Eye Shaggy",
+    "translation": "覆眼蓬松",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_OvereyeShaggyG1",
+    "original": "Over Eye Shaggy Flat",
+    "translation": "覆眼蓬松平",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_OvereyeShaggyLeft",
+    "original": "Over Eye Shaggy Left",
+    "translation": "覆眼蓬松左",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_OvereyeShaggyLeftG1",
+    "original": "Over Eye Shaggy Left Flat",
+    "translation": "覆眼蓬松平左",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_P3Hero",
+    "original": "Fool",
+    "translation": "笨蛋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Parted",
+    "original": "Charming",
+    "translation": "令人着迷",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_PartedMedium",
+    "original": "Charming Medium",
+    "translation": "令人着迷 (中)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_PartedSide",
+    "original": "Side Parted",
+    "translation": "侧分",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_PartedSideMedium",
+    "original": "Side Parted Medium",
+    "translation": "侧分 (中)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_PartedTail",
+    "original": "Parted Tail",
+    "translation": "分尾",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Power",
+    "original": "Power",
+    "translation": "帕瓦",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_PowerTied",
+    "original": "Power Tied",
+    "translation": "帕瓦 (捆)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Princely",
+    "original": "Princely",
+    "translation": "王子",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_PrincelyShort",
+    "original": "Princely Cropped",
+    "translation": "王子 (裁剪)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Redfield",
+    "original": "Redfield Tail",
+    "translation": "克莱尔",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_RedfieldLow",
+    "original": "Redfield Low Tail",
+    "translation": "克莱尔 (低尾)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_RedfieldMessy",
+    "original": "Redfield Messy Tail",
+    "translation": "克莱尔 (乱尾)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Rei",
+    "original": "Rei",
+    "translation": "绫波丽",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_ReiG1",
+    "original": "Rei Flat",
+    "translation": "绫波丽 (平)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Rick",
+    "original": "Grimes",
+    "translation": "瑞克",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_RickShow",
+    "original": "Scruffy Greased Back",
+    "translation": "瑞克 (油头)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Shaggy",
+    "original": "Shaggy",
+    "translation": "毛茸茸",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_ShaggyCurly",
+    "original": "Shaggy (Curly)",
+    "translation": "毛茸茸 (卷)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Sideswept",
+    "original": "Side Swept",
+    "translation": "侧扫",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_SpikedForward",
+    "original": "Spiked Forward",
+    "translation": "刺头 (前)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_SpikedMessy",
+    "original": "Spiked Messy",
+    "translation": "刺头 (凌乱)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_SpikedUp",
+    "original": "Spiked Up",
+    "translation": "刺头",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_StraightCutBob",
+    "original": "Straight Cut Bob",
+    "translation": "鲍勃直剪",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Surfer",
+    "original": "Surfer",
+    "translation": "冲浪者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Touka",
+    "original": "Over Eye Fluffy",
+    "translation": "过眼蓬松",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_ToukaStraight",
+    "original": "Over Eye Straight",
+    "translation": "过眼直发",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Valentine",
+    "original": "Valentine",
+    "translation": "吉尔",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Vergil",
+    "original": "Vergil",
+    "translation": "维吉尔",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Vi",
+    "original": "Vi",
+    "translation": "薇",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Yu",
+    "original": "Bowl Cut",
+    "translation": "鸣上悠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Yukari",
+    "original": "Lovers",
+    "translation": "岳羽由加莉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_YukariAlt",
+    "original": "Lovers Short",
+    "translation": "岳羽由加莉 (短)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_YukariBun",
+    "original": "Lovers Bun",
+    "translation": "岳羽由加莉 (捆) ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_Zarina",
+    "original": "Zarina",
+    "translation": "瑟琳娜",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_M_ZarinaCurly",
+    "original": "Zarina (Curly)",
+    "translation": "瑟琳娜 (卷)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hair_F_Goth",
+    "original": "======Original Text Missing====",
+    "translation": "哥特",
+    "stage": 2
+  }
+]

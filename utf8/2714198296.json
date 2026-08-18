@@ -1,0 +1,68 @@
+[
+  {
+    "key": "ContextMenu_CarLighter",
+    "original": "Car Lighter",
+    "translation": "汽车打火机",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_CarNoBattery",
+    "original": "<br> Battery is out or missing ",
+    "translation": "<br> 电池没电或丢失",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_CarNoKeyOrWire",
+    "original": "<br> Key or wire missing",
+    "translation": "<br> 缺少钥匙或电线",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_CarOutOfCigarette",
+    "original": " <br> Nothing to smoke",
+    "translation": " <br> 没什么可抽烟的",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LightCigaretteWithBarbecue",
+    "original": "Light a cigarette on the barbecue",
+    "translation": "用烧烤点烟",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LightCigaretteWithCampFire",
+    "original": "Light a cigarette on the campfire",
+    "translation": "用篝火点燃一支烟",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LightCigaretteWithFire",
+    "original": "Light a cigarette with fire",
+    "translation": "用火点燃一支烟",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LightCigaretteWithFireplace",
+    "original": "Light a cigarette on the wood stove",
+    "translation": "用炉子点一支烟",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LightCigaretteWithOven",
+    "original": "Light a cigarette on the gas stove",
+    "translation": "在煤气炉上点一支烟",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Smoke",
+    "original": "Smoke",
+    "translation": "Smoke",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_StartCarSmoking",
+    "original": "Use the cigarette lighter ",
+    "translation": "使用点烟器",
+    "stage": 1
+  }
+]

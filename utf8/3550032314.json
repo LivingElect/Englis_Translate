@@ -1,0 +1,38 @@
+[
+  {
+    "key": "ContextMenu_DigMoats",
+    "original": "Dig Moats",
+    "translation": "挖护城河",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Moats",
+    "original": "Mod Moats",
+    "translation": "护城河模组",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Moats_FloodingSpeed",
+    "original": "Moats Filling speed",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_Moats_FloodingSpeed_tooltip",
+    "original": "Gain to apply if you wanna change the speed at which moats fill from rain and contiguous water tile.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_Moats_RemoveShores",
+    "original": "Hide Shores",
+    "translation": "隐藏岸线",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Moats_RemoveShores_tooltip",
+    "original": "<IMAGE:media/ui/SBOMoatsHideShore.png> <LINE>River-like (left picture) default, shows shores, hides paths between two water tiles, allows fishing. <LINE>Swimming pool-like (right picture) hides shores around moats, inhibits fishing. <LINE> Quit and reload for a change to take effect.",
+    "translation": "<IMAGE:media/ui/SBOMoatsHideShore.png> <LINE> 河流状 (左图) ：默认显示岸线，隐藏水域间的路径，允许钓鱼。 <LINE> 泳池状 (右图) ：隐藏护城河岸线，禁止钓鱼。 <LINE> 需退出重载游戏使变更生效。",
+    "stage": 1
+  }
+]

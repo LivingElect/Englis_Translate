@@ -1,0 +1,26 @@
+[
+  {
+    "key": "MakeCharcoalLogKiln",
+    "original": "Make charcoal from a log",
+    "translation": "使用原木烧制木炭",
+    "stage": 1
+  },
+  {
+    "key": "MakeCharcoalPlankKiln",
+    "original": "Make charcoal from 3 planks",
+    "translation": "使用 3 个木板烧制木炭",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCharcoalLogKiln",
+    "original": "Make Charcoal Log Kiln",
+    "translation": "制作木炭原木窑",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCharcoalPlankKiln",
+    "original": "Make Charcoal Plank Kiln",
+    "translation": "制作木炭木板窑",
+    "stage": 1
+  }
+]

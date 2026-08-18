@@ -1,0 +1,362 @@
+[
+  {
+    "key": "ContextMenu_KnifeSheath_WearBack",
+    "original": "Wear (Back)",
+    "translation": "佩戴 (背部)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_KnifeSheath_WearLeg",
+    "original": "Wear (Thigh)",
+    "translation": "佩戴 (腿部)",
+    "stage": 1
+  },
+  {
+    "key": "Forge_Katana_Blade",
+    "original": "Forge Katana Blade",
+    "translation": "锻造武士刀刀片",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HotbarAttachment_KnifeSheathBack",
+    "original": "Sheath (Back)",
+    "translation": "刀鞘 (背部)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HotbarAttachment_KnifeSheathLeg",
+    "original": "Sheath (Thigh)",
+    "translation": "刀鞘 (腿部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KatanaSheath",
+    "original": "Katana Sheath",
+    "translation": "武士刀鞘",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KatanaSheathBlack",
+    "original": "Katana Sheath Black",
+    "translation": "武士刀鞘-黑色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KatanaSheathBlue",
+    "original": "Katana Sheath Blue",
+    "translation": "武士刀鞘-蓝色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KatanaSheathEnma",
+    "original": "Katana Sheath Enma",
+    "translation": "武士刀鞘-阎魔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KatanaSheathGalaxy",
+    "original": "Katana Sheath Galaxy",
+    "translation": "武士刀鞘-银河",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KatanaSheathGreen",
+    "original": "Katana Sheath Green",
+    "translation": "武士刀鞘-绿色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KatanaSheathHearts",
+    "original": "Katana Sheath Hearts",
+    "translation": "武士刀鞘-爱心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KatanaSheathHip",
+    "original": "Katana Sheath Hip",
+    "translation": "武士刀鞘 (腰部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KatanaSheathHipBlack",
+    "original": "Katana Sheath Hip Black",
+    "translation": "武士刀鞘-黑色 (腰部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KatanaSheathHipBlue",
+    "original": "Katana Sheath Hip Blue",
+    "translation": "武士刀鞘-蓝色 (腰部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KatanaSheathHipEnma",
+    "original": "Katana Sheath Hip Enma",
+    "translation": "武士刀鞘-阎魔 (腰部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KatanaSheathHipGalaxy",
+    "original": "Katana Sheath Hip Galaxy",
+    "translation": "武士刀鞘-银河 (腰部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KatanaSheathHipGreen",
+    "original": "Katana Sheath Hip Green",
+    "translation": "武士刀鞘-绿色 (腰部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KatanaSheathHipHearts",
+    "original": "Katana Sheath Hip Hearts",
+    "translation": "武士刀鞘-爱心 (腰部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KatanaSheathHipPink",
+    "original": "Katana Sheath Hip Pink",
+    "translation": "武士刀鞘-粉色 (腰部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KatanaSheathHipRed",
+    "original": "Katana Sheath Hip Red",
+    "translation": "武士刀鞘-红色 (腰部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KatanaSheathHipShusui",
+    "original": "Katana Sheath Hip Shusui",
+    "translation": "武士刀鞘-秋水 (腰部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KatanaSheathHipWhite",
+    "original": "Katana Sheath Hip White",
+    "translation": "武士刀鞘-白色 (腰部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KatanaSheathPink",
+    "original": "Katana Sheath Pink",
+    "translation": "武士刀鞘-粉色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KatanaSheathRed",
+    "original": "Katana Sheath Red",
+    "translation": "武士刀鞘-红色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KatanaSheathShusui",
+    "original": "Katana Sheath Shusui",
+    "translation": "武士刀鞘-秋水",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KatanaSheathWhite",
+    "original": "Katana Sheath White",
+    "translation": "武士刀鞘-白色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KnifeSheathBack",
+    "original": "Knife Sheath Back",
+    "translation": "刀鞘 (背部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KnifeSheathLeg",
+    "original": "Knife Sheath Leg",
+    "translation": "刀鞘 (腿部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KnifeSheathMidnightBack",
+    "original": "Knife Sheath Midnight Back",
+    "translation": "午夜刀鞘 (背部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KnifeSheathMidnightLeg",
+    "original": "Knife Sheath Midnight Leg",
+    "translation": "午夜刀鞘 (腿部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KnifeSheathMilitaryBack",
+    "original": "Knife Sheath Military Back",
+    "translation": "军用刀鞘 (背部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KnifeSheathMilitaryLeg",
+    "original": "Knife Sheath Military Leg",
+    "translation": "军用刀鞘 (腿部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KnifeSheathPoliceBack",
+    "original": "Knife Sheath Police Back",
+    "translation": "警用刀鞘 (背部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KnifeSheathPoliceLeg",
+    "original": "Knife Sheath Police Leg",
+    "translation": "警用刀鞘 (腿部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KnifeSheathTacticalBack",
+    "original": "Knife Sheath Tactical Back",
+    "translation": "战术刀鞘 (背部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KnifeSheathTacticalLeg",
+    "original": "Knife Sheath Tactical Leg",
+    "translation": "战术刀鞘 (腿部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TKS.Forge4Dum",
+    "original": "Forging For Dummies (Katana)",
+    "translation": "武士刀锻造入门指南",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TKS.TacticalKnife",
+    "original": "Tactical Knife",
+    "translation": "战术刀",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Forge_Katana_Blade",
+    "original": "Forge_Katana_Blade",
+    "translation": "锻造武士刀刀片",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Katana",
+    "original": "Make Katana",
+    "translation": "制作武士刀",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Katana_Handle",
+    "original": "Make Katana Handle",
+    "translation": "制作武士刀柄",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Katana_Sheath",
+    "original": "Make Katana Sheath",
+    "translation": "制作武士刀鞘",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Knife_Sheath",
+    "original": "Make Knife Sheath",
+    "translation": "制作刀鞘",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Midnight_Knife_Sheath",
+    "original": "Make Midnight Knife Sheath",
+    "translation": "制作午夜刀鞘",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Military_Knife_Sheath",
+    "original": "Make Military Knife Sheath",
+    "translation": "制作军用刀鞘",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Police_Knife_Sheath",
+    "original": "Make Police Knife Sheath",
+    "translation": "制作警用刀鞘",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Tactical_Knife_Sheath",
+    "original": "Make Tactical Knife Sheath",
+    "translation": "制作战术刀鞘",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Paint_Katana_Sheath_Black",
+    "original": "Paint Katana Sheath Black",
+    "translation": "将武士刀鞘喷涂成黑色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Paint_Katana_Sheath_Blue",
+    "original": "Paint Katana Sheath Blue",
+    "translation": "将武士刀鞘喷涂成蓝色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Paint_Katana_Sheath_Enma",
+    "original": "Paint Katana Sheath Enma",
+    "translation": "将武士刀鞘喷涂成阎魔",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Paint_Katana_Sheath_Galaxy",
+    "original": "Paint Katana Sheath Galaxy",
+    "translation": "将武士刀鞘喷涂成银河",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Paint_Katana_Sheath_Green",
+    "original": "Paint Katana Sheath Green",
+    "translation": "将武士刀鞘喷涂成绿色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Paint_Katana_Sheath_Hearts",
+    "original": "Paint Katana Sheath Hearts",
+    "translation": "将武士刀鞘喷涂成爱心",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Paint_Katana_Sheath_Pink",
+    "original": "Paint Katana Sheath Pink",
+    "translation": "将武士刀鞘喷涂成粉色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Paint_Katana_Sheath_Red",
+    "original": "Paint Katana Sheath Red",
+    "translation": "将武士刀鞘喷涂成红色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Paint_Katana_Sheath_Shusui",
+    "original": "Paint Katana Sheath Shusui",
+    "translation": "将武士刀鞘喷涂成秋水",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Paint_Katana_Sheath_White",
+    "original": "Paint Katana Sheath White",
+    "translation": "将武士刀鞘喷涂成白色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Wash_Off_the_Paint",
+    "original": "Wash Off the Paint",
+    "translation": "洗掉喷漆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TacticalKnife",
+    "original": "======Original Text Missing====",
+    "translation": "战术刀",
+    "stage": 2
+  }
+]

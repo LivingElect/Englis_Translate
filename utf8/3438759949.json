@@ -1,0 +1,794 @@
+[
+  {
+    "key": "Sandbox_HydeCoAirportHotelOptions",
+    "original": "HydeCo Unlimited Cars Airport and Havisham Hotel Settings",
+    "translation": "海德公司无限车辆-机场酒店区设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoBurntVehicleOptions",
+    "original": "HydeCo Unlimited Cars Burnt Vehicle Settings",
+    "translation": "海德公司无限车辆-烧毁车辆设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoCommercialBusinessOptions",
+    "original": "HydeCo Unlimited Cars Commercial and Business Settings",
+    "translation": "海德公司无限车辆-商业区设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoEmergencyServiceOptions",
+    "original": "HydeCo Unlimited Cars Emergency and Service Settings",
+    "translation": "海德公司无限车辆-紧急服务区设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoFarmOptions",
+    "original": "HydeCo Unlimited Cars Farm Settings",
+    "translation": "海德公司无限车辆-农场区设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoJunkyardOptions",
+    "original": "HydeCo Unlimited Cars Junkyard Settings",
+    "translation": "海德公司无限车辆-废车场设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoResidentialOptions",
+    "original": "HydeCo Unlimited Cars Residential Settings",
+    "translation": "海德公司无限车辆-住宅区设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoTrafficJamOptions",
+    "original": "HydeCo Unlimited Cars Traffic Jam Settings",
+    "translation": "海德公司无限车辆-交通堵塞设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_BaseVehicleQualityAirportHotel",
+    "original": "Vehicle Quality in Airport and Hotel Areas",
+    "translation": "机场酒店区车辆质量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_BaseVehicleQualityAirportHotel_tooltip",
+    "original": "Set how good cars are in airport and hotel areas. Higher values mean better condition.",
+    "translation": "设置机场酒店区车辆的品质。数值越高，车况越好。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_BaseVehicleQualityBurnt",
+    "original": "Vehicle Quality in Burnt Vehicle Areas",
+    "translation": "烧毁区域车辆质量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_BaseVehicleQualityBurnt_tooltip",
+    "original": "Set how good cars are in burnt vehicle areas. Higher values mean better condition.",
+    "translation": "设置烧毁区域车辆的品质。数值越高，车况越好。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_BaseVehicleQualityCommercial",
+    "original": "Vehicle Quality in Commercial and Business Areas",
+    "translation": "商业区车辆质量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_BaseVehicleQualityCommercial_tooltip",
+    "original": "Set how good cars are in shopping or business areas. Higher values mean better condition.",
+    "translation": "设置商业区车辆的品质。数值越高，车况越好。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_BaseVehicleQualityEmergency",
+    "original": "Vehicle Quality in Emergency and Service Areas",
+    "translation": "紧急服务区车辆质量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_BaseVehicleQualityEmergency_tooltip",
+    "original": "Set how good cars are in emergency and service areas. Higher values mean better condition.",
+    "translation": "设置紧急服务区车辆的品质。数值越高，车况越好。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_BaseVehicleQualityFarm",
+    "original": "Vehicle Quality in Farm Areas",
+    "translation": "农场区车辆质量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_BaseVehicleQualityFarm_tooltip",
+    "original": "Set how good cars are in farm areas. Higher values mean better condition.",
+    "translation": "设置农场区车辆的品质。数值越高，车况越好。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_BaseVehicleQualityJunkyard",
+    "original": "Vehicle Quality in Junkyards",
+    "translation": "废车场车辆质量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_BaseVehicleQualityJunkyard_tooltip",
+    "original": "Set how good cars are in junkyards. Higher values mean better condition.",
+    "translation": "设置废车场车辆的品质。数值越高，车况越好。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_BaseVehicleQualityResidential",
+    "original": "Vehicle Quality in Residential Areas",
+    "translation": "住宅区车辆质量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_BaseVehicleQualityResidential_tooltip",
+    "original": "Set how good cars are in neighborhoods. Higher values mean better condition.",
+    "translation": "设置住宅区车辆的品质。数值越高，车况越好。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_BaseVehicleQualityTrafficJam",
+    "original": "Vehicle Quality in Traffic Jams",
+    "translation": "交通堵塞中车辆质量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_BaseVehicleQualityTrafficJam_tooltip",
+    "original": "Set how good cars are in traffic jams. Higher values mean better condition.",
+    "translation": "设置交通堵塞中车辆的品质。数值越高，车况越好。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToPartDamageAirportHotel",
+    "original": "Chance of Part Damage in Airport and Hotel Areas",
+    "translation": "机场酒店区零件损坏概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToPartDamageAirportHotel_tooltip",
+    "original": "Decide how often cars have broken parts. Higher values mean more damage.",
+    "translation": "设置车辆零件损坏几率。数值越高，损坏概率越大。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToPartDamageBurnt",
+    "original": "Chance of Part Damage in Burnt Vehicle Areas",
+    "translation": "烧毁区域零件损坏概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToPartDamageBurnt_tooltip",
+    "original": "Decide how often cars have broken parts. Higher values mean more damage.",
+    "translation": "设置车辆零件损坏几率。数值越高，损坏概率越大。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToPartDamageCommercial",
+    "original": "Chance of Part Damage in Commercial and Business Areas",
+    "translation": "商业区零件损坏概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToPartDamageCommercial_tooltip",
+    "original": "Decide how often cars have broken parts. Higher values mean more damage.",
+    "translation": "设置车辆零件损坏几率。数值越高，损坏概率越大。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToPartDamageEmergency",
+    "original": "Chance of Part Damage in Emergency and Service Areas",
+    "translation": "紧急服务区零件损坏概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToPartDamageEmergency_tooltip",
+    "original": "Decide how often cars have broken parts. Higher values mean more damage.",
+    "translation": "设置车辆零件损坏几率。数值越高，损坏概率越大。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToPartDamageFarm",
+    "original": "Chance of Part Damage in Farm Areas",
+    "translation": "农场区零件损坏概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToPartDamageFarm_tooltip",
+    "original": "Decide how often cars have broken parts. Higher values mean more damage.",
+    "translation": "设置车辆零件损坏几率。数值越高，损坏概率越大。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToPartDamageJunkyard",
+    "original": "Chance of Part Damage in Junkyards",
+    "translation": "废车场零件损坏概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToPartDamageJunkyard_tooltip",
+    "original": "Decide how often cars have broken parts. Higher values mean more damage.",
+    "translation": "设置车辆零件损坏几率。数值越高，损坏概率越大。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToPartDamageResidential",
+    "original": "Chance of Part Damage in Residential Areas",
+    "translation": "住宅区零件损坏概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToPartDamageResidential_tooltip",
+    "original": "Decide how often cars have broken parts. Higher values mean more damage.",
+    "translation": "设置车辆零件损坏几率。数值越高，损坏概率越大。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToPartDamageTrafficJam",
+    "original": "Chance of Part Damage in Traffic Jams",
+    "translation": "交通堵塞中零件损坏概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToPartDamageTrafficJam_tooltip",
+    "original": "Decide how often cars have broken parts. Higher values mean more damage.",
+    "translation": "设置车辆零件损坏几率。数值越高，损坏概率越大。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnBurnt",
+    "original": "Chance of Burnt Vehicles in Burnt Vehicle Areas",
+    "translation": "烧毁车辆生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnBurntAirportHotel",
+    "original": "Chance of Burnt Vehicles in Airport and Hotel Areas",
+    "translation": "机场酒店区烧毁车辆生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnBurntAirportHotel_tooltip",
+    "original": "Choose how often burnt cars appear. Higher values mean more burnt cars.",
+    "translation": "设置烧毁车辆出现几率。数值越高，烧毁车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnBurntCommercial",
+    "original": "Chance of Burnt Vehicles in Commercial Areas",
+    "translation": "商业区烧毁车辆生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnBurntCommercial_tooltip",
+    "original": "Choose how often burnt cars appear in commercial areas. Higher values mean more burnt cars.",
+    "translation": "设置烧毁车辆出现几率。数值越高，烧毁车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnBurntEmergency",
+    "original": "Chance of Burnt Vehicles in Emergency and Service Areas",
+    "translation": "紧急服务区烧毁车辆生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnBurntEmergency_tooltip",
+    "original": "Choose how often burnt cars appear. Higher values mean more burnt cars.",
+    "translation": "设置烧毁车辆出现几率。数值越高，烧毁车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnBurntFarm",
+    "original": "Chance of Burnt Vehicles in Farm Areas",
+    "translation": "农场区烧毁车辆生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnBurntFarm_tooltip",
+    "original": "Choose how often burnt cars appear. Higher values mean more burnt cars.",
+    "translation": "设置烧毁车辆出现几率。数值越高，烧毁车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnBurntJunkyard",
+    "original": "Chance of Burnt Vehicles in Junkyards",
+    "translation": "废车场烧毁车辆生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnBurntJunkyard_tooltip",
+    "original": "Choose how often burnt cars appear. Higher values mean more burnt cars.",
+    "translation": "设置烧毁车辆出现几率。数值越高，烧毁车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnBurntResidential",
+    "original": "Chance of Burnt Vehicles in Residential Areas",
+    "translation": "住宅区烧毁车辆生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnBurntResidential_tooltip",
+    "original": "Choose how often burnt cars appear. Higher values mean more burnt cars.",
+    "translation": "设置烧毁车辆出现几率。数值越高，烧毁车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnBurntTrafficJam",
+    "original": "Chance of Burnt Vehicles in Traffic Jams",
+    "translation": "交通堵塞中烧毁车辆生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnBurntTrafficJam_tooltip",
+    "original": "Pick how often burnt cars appear. Higher values mean more burnt cars.",
+    "translation": "设置烧毁车辆出现几率。数值越高，烧毁车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnBurnt_tooltip",
+    "original": "Choose how often burnt cars appear. Higher values mean more burnt cars.",
+    "translation": "设置烧毁车辆出现几率。数值越高，烧毁车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnKeyAirportHotel",
+    "original": "Chance of Vehicles with Keys in Airport and Hotel Areas",
+    "translation": "机场酒店区带钥匙车辆概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnKeyAirportHotel_tooltip",
+    "original": "Pick how often cars come with keys. Higher values mean more cars with keys.",
+    "translation": "设置带钥匙车辆出现几率。数值越高，带钥匙车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnKeyBurnt",
+    "original": "Chance of Vehicles with Keys in Burnt Vehicle Areas",
+    "translation": "烧毁区域带钥匙车辆概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnKeyBurnt_tooltip",
+    "original": "Pick how often cars come with keys. Higher values mean more cars with keys.",
+    "translation": "设置带钥匙车辆出现几率。数值越高，带钥匙车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnKeyCommercial",
+    "original": "Chance of Vehicles with Keys in Commercial and Business Areas",
+    "translation": "商业区带钥匙车辆概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnKeyCommercial_tooltip",
+    "original": "Pick how often cars come with keys. Higher values mean more cars with keys.",
+    "translation": "设置带钥匙车辆出现几率。数值越高，带钥匙车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnKeyEmergency",
+    "original": "Chance of Vehicles with Keys in Emergency and Service Areas",
+    "translation": "紧急服务区带钥匙车辆概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnKeyEmergency_tooltip",
+    "original": "Pick how often cars come with keys. Higher values mean more cars with keys.",
+    "translation": "设置带钥匙车辆出现几率。数值越高，带钥匙车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnKeyFarm",
+    "original": "Chance of Vehicles with Keys in Farm Areas",
+    "translation": "农场区带钥匙车辆概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnKeyFarm_tooltip",
+    "original": "Pick how often cars come with keys. Higher values mean more cars with keys.",
+    "translation": "设置带钥匙车辆出现几率。数值越高，带钥匙车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnKeyJunkyard",
+    "original": "Chance of Vehicles with Keys in Junkyards",
+    "translation": "废车场带钥匙车辆概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnKeyJunkyard_tooltip",
+    "original": "Pick how often cars come with keys. Higher values mean more cars with keys.",
+    "translation": "设置带钥匙车辆出现几率。数值越高，带钥匙车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnKeyResidential",
+    "original": "Chance of Vehicles with Keys in Residential Areas",
+    "translation": "住宅区带钥匙车辆概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnKeyResidential_tooltip",
+    "original": "Pick how often cars come with keys. Higher values mean more cars with keys.",
+    "translation": "设置带钥匙车辆出现几率。数值越高，带钥匙车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnKeyTrafficJam",
+    "original": "Chance of Vehicles with Keys in Traffic Jams",
+    "translation": "交通堵塞中带钥匙车辆概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnKeyTrafficJam_tooltip",
+    "original": "Decide how often cars come with keys. Higher values mean more cars with keys.",
+    "translation": "设置带钥匙车辆出现几率。数值越高，带钥匙车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnNormalAirportHotel",
+    "original": "Chance of Normal Vehicles in Airport and Hotel Areas",
+    "translation": "机场酒店区普通车辆生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnNormalAirportHotel_tooltip",
+    "original": "Set how often regular cars appear. Higher values mean more normal cars.",
+    "translation": "设置普通车辆出现几率。数值越高，常规车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnNormalBurnt",
+    "original": "Chance of Normal Vehicles in Burnt Vehicle Areas",
+    "translation": "烧毁区域普通车辆生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnNormalBurnt_tooltip",
+    "original": "Set how often regular cars appear. Higher values mean more normal cars.",
+    "translation": "设置普通车辆出现几率。数值越高，常规车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnNormalCommercial",
+    "original": "Chance of Normal Vehicles in Commercial and Business Areas",
+    "translation": "商业区普通车辆生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnNormalCommercial_tooltip",
+    "original": "Set how often regular cars appear. Higher values mean more normal cars.",
+    "translation": "设置普通车辆出现几率。数值越高，常规车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnNormalEmergency",
+    "original": "Chance of Normal Vehicles in Emergency and Service Areas",
+    "translation": "紧急服务区普通车辆生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnNormalEmergency_tooltip",
+    "original": "Set how often regular cars appear. Higher values mean more normal cars.",
+    "translation": "设置普通车辆出现几率。数值越高，常规车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnNormalFarm",
+    "original": "Chance of Normal Vehicles in Farm Areas",
+    "translation": "农场区普通车辆生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnNormalFarm_tooltip",
+    "original": "Set how often regular cars appear. Higher values mean more normal cars.",
+    "translation": "设置普通车辆出现几率。数值越高，常规车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnNormalJunkyard",
+    "original": "Chance of Normal Vehicles in Junkyards",
+    "translation": "废车场普通车辆生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnNormalJunkyard_tooltip",
+    "original": "Set how often regular cars appear. Higher values mean more normal cars.",
+    "translation": "设置普通车辆出现几率。数值越高，常规车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnNormalResidential",
+    "original": "Chance of Normal Vehicles in Residential Areas",
+    "translation": "住宅区普通车辆生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnNormalResidential_tooltip",
+    "original": "Set how often regular cars appear. Higher values mean more normal cars.",
+    "translation": "设置普通车辆出现几率。数值越高，常规车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnNormalTrafficJam",
+    "original": "Chance of Normal Vehicles in Traffic Jams",
+    "translation": "交通堵塞中普通车辆的刷新几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnNormalTrafficJam_tooltip",
+    "original": "Set how often regular cars appear. Higher values mean more normal cars.",
+    "translation": "设置普通车辆出现几率。数值越高，常规车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnSpecialAirportHotel",
+    "original": "Chance of Special Vehicles in Airport and Hotel Areas",
+    "translation": "机场酒店区特殊车辆生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnSpecialAirportHotel_tooltip",
+    "original": "Choose how often rare cars appear. Higher values mean more special cars.",
+    "translation": "设置稀有车辆出现几率。数值越高，特殊车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnSpecialBurnt",
+    "original": "Chance of Special Vehicles in Burnt Vehicle Areas",
+    "translation": "烧毁区域特殊车辆生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnSpecialBurnt_tooltip",
+    "original": "Choose how often rare cars appear. Higher values mean more special cars.",
+    "translation": "设置稀有车辆出现几率。数值越高，特殊车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnSpecialCommercial",
+    "original": "Chance of Special Vehicles in Commercial and Business Areas",
+    "translation": "商业区特殊车辆生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnSpecialCommercial_tooltip",
+    "original": "Choose how often rare cars appear. Higher values mean more special cars.",
+    "translation": "设置稀有车辆出现几率。数值越高，特殊车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnSpecialEmergency",
+    "original": "Chance of Special Vehicles in Emergency and Service Areas",
+    "translation": "紧急服务区特殊车辆生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnSpecialEmergency_tooltip",
+    "original": "Choose how often rare cars appear. Higher values mean more special cars.",
+    "translation": "设置稀有车辆出现几率。数值越高，特殊车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnSpecialFarm",
+    "original": "Chance of Special Vehicles in Farm Areas",
+    "translation": "农场区特殊车辆生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnSpecialFarm_tooltip",
+    "original": "Choose how often rare cars appear. Higher values mean more special cars.",
+    "translation": "设置稀有车辆出现几率。数值越高，特殊车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnSpecialJunkyard",
+    "original": "Chance of Special Vehicles in Junkyards",
+    "translation": "废车场特殊车辆生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnSpecialJunkyard_tooltip",
+    "original": "Choose how often rare cars appear in junkyards. Higher values mean more special cars.",
+    "translation": "设置稀有车辆出现几率。数值越高，特殊车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnSpecialResidential",
+    "original": "Chance of Special Vehicles in Residential Areas",
+    "translation": "住宅区特殊车辆生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnSpecialResidential_tooltip",
+    "original": "Choose how often rare cars appear in residential areas. Higher values mean more special cars.",
+    "translation": "设置稀有车辆出现几率。数值越高，特殊车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnSpecialTrafficJam",
+    "original": "Chance of Special Vehicles in Traffic Jams",
+    "translation": "交通堵塞中特殊车辆生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnSpecialTrafficJam_tooltip",
+    "original": "Choose how often rare cars appear. Higher values mean more special cars.",
+    "translation": "设置稀有车辆出现几率。数值越高，特殊车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_SpawnRateAirportHotel",
+    "original": "Vehicle Spawn Frequency in Airport and Hotel Areas",
+    "translation": "机场酒店区车辆生成频率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_SpawnRateAirportHotel_tooltip",
+    "original": "Control how many cars appear in airport and hotel areas. Higher values mean more cars.",
+    "translation": "控制机场酒店区车辆的数量。数值越高，车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_SpawnRateBurnt",
+    "original": "Vehicle Spawn Frequency in Burnt Vehicle Areas",
+    "translation": "烧毁区域车辆生成频率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_SpawnRateBurnt_tooltip",
+    "original": "Control how many cars appear in burnt vehicle areas. Higher values mean more cars.",
+    "translation": "控制烧毁区域车辆的数量。数值越高，车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_SpawnRateCommercial",
+    "original": "Vehicle Spawn Frequency in Commercial and Business Areas",
+    "translation": "商业区车辆生成频率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_SpawnRateCommercial_tooltip",
+    "original": "Control how many cars appear in shopping or business areas. Higher values mean more cars.",
+    "translation": "控制商业区车辆的数量。数值越高，车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_SpawnRateEmergency",
+    "original": "Vehicle Spawn Frequency in Emergency and Service Areas",
+    "translation": "紧急服务区车辆生成频率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_SpawnRateEmergency_tooltip",
+    "original": "Control how many cars appear in emergency and service areas. Higher values mean more cars.",
+    "translation": "控制紧急服务区车辆的数量。数值越高，车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_SpawnRateFarm",
+    "original": "Vehicle Spawn Frequency in Farm Areas",
+    "translation": "农场区车辆生成频率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_SpawnRateFarm_tooltip",
+    "original": "Control how many cars appear in farm areas. Higher values mean more cars.",
+    "translation": "控制农场区车辆的数量。数值越高，车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_SpawnRateJunkyard",
+    "original": "Vehicle Spawn Frequency in Junkyards",
+    "translation": "废车场车辆生成频率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_SpawnRateJunkyard_tooltip",
+    "original": "Control how many cars appear in junkyards. Higher values mean more cars.",
+    "translation": "控制废车场车辆的数量。数值越高，车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_SpawnRateResidential",
+    "original": "Vehicle Spawn Frequency in Residential Areas",
+    "translation": "住宅区车辆生成频率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_SpawnRateResidential_tooltip",
+    "original": "Control how many cars appear in neighborhoods. Higher values mean more cars.",
+    "translation": "控制住宅区车辆的数量。数值越高，车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_SpawnRateTrafficJam",
+    "original": "Vehicle Spawn Frequency in Traffic Jams",
+    "translation": "交通堵塞中的车辆刷新频率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_SpawnRateTrafficJam_tooltip",
+    "original": "Control how many cars appear in traffic jams. Higher values mean more cars.",
+    "translation": "控制交通堵塞中车辆的数量。数值越高，车辆越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCarsOptions",
+    "original": "======Original Text Missing====",
+    "translation": "海德公司无限车辆设置",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_BaseVehicleQuality",
+    "original": "======Original Text Missing====",
+    "translation": "基础车辆质量",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_BaseVehicleQuality_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "调整生成车辆的基础质量等级。",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToPartDamage",
+    "original": "======Original Text Missing====",
+    "translation": "部件损坏概率",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToPartDamage_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "车辆部件出现损坏的几率。",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnKey",
+    "original": "======Original Text Missing====",
+    "translation": "钥匙生成概率",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnKey_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "车辆内留有钥匙的几率。",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnNormal",
+    "original": "======Original Text Missing====",
+    "translation": "普通车辆生成概率",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnNormal_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "生成完好无损车辆的几率。",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_ChanceToSpawnSpecial_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "生成特殊型号车辆的几率。",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_SpawnRate",
+    "original": "======Original Text Missing====",
+    "translation": "生成频率",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_HydeCoUnlimitedCars_SpawnRate_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "设置车辆在地图中的生成频率。",
+    "stage": 2
+  }
+]

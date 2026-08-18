@@ -1,0 +1,38 @@
+[
+  {
+    "key": "Sandbox_ChangeSandboxOptions_Pause",
+    "original": "Change Sandbox Options",
+    "translation": "更改沙盒选项",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ChangeSandboxOptions_PauseLevels_option1",
+    "original": "No effect",
+    "translation": "无效果",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ChangeSandboxOptions_PauseLevels_option2",
+    "original": "Auto pause",
+    "translation": "自动暂停",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ChangeSandboxOptions_Pause_tooltip",
+    "original": "The action after sandbox options window has been opened.",
+    "translation": "打开沙盒选项窗口后的操作。",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_ChangeSandboxOptions_keyBind_sandbox_options",
+    "original": "Sandbox Options",
+    "translation": "沙盒选项",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Mods",
+    "original": "======Original Text Missing====",
+    "translation": "更改沙盒选项",
+    "stage": 2
+  }
+]

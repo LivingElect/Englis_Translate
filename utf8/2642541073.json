@@ -1,0 +1,356 @@
+[
+  {
+    "key": "IGUI_VehicleName92amgeneralM998",
+    "original": "'92 AM General M998 HMMWV",
+    "translation": "'92款AM通用M998悍马",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92amgeneralM998Burnt",
+    "original": "'92 AM General M998 HMMWV Burnt",
+    "translation": "'92款AM通用M998悍马烧毁版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailerM101A3cargo",
+    "original": "'92 M101A3 Cargo Trailer",
+    "translation": "'92款M101A3货运拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM101A3Cover",
+    "original": "Trailer hard cover",
+    "translation": "拖车硬质顶盖",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM101A3Tarp",
+    "original": "Trailer Tarp cover",
+    "translation": "拖车防水篷布",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM101A3Trunk",
+    "original": "Trailer storage",
+    "translation": "拖车储物空间",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM998BackCover",
+    "original": "Back Cover",
+    "translation": "后舱盖",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM998Mudflaps",
+    "original": "Mudflaps",
+    "translation": "挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM998Muffler",
+    "original": "Muffler",
+    "translation": "消音器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM998Roofrack",
+    "original": "Roofrack storage",
+    "translation": "车顶储物架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM998Trunk",
+    "original": "Trunk storage",
+    "translation": "后部储物空间",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM998TrunkBarrier",
+    "original": "Trunk Barrier",
+    "translation": "储物舱隔板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartTrunkDoorTwo",
+    "original": "Top Trunk Lid ",
+    "translation": "顶部储物舱门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92amgeneralM998BackCover2",
+    "original": "92 AM General M998 Sloped Back Cover",
+    "translation": "92款AM通用M998倾斜后舱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92amgeneralM998BullbarA",
+    "original": "92 AM General M998 Small Bullbar",
+    "translation": "92款AM通用M998小型防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92amgeneralM998BullbarB",
+    "original": "92 AM General M998 Big Bullbar",
+    "translation": "92款AM通用M998大型防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92amgeneralM998EngineDoor2",
+    "original": "92 AM General M998 Hood",
+    "translation": "92款AM通用M998引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92amgeneralM998FrontArmor",
+    "original": "92 AM General M998 Front Door Armor",
+    "translation": "92款AM通用M998前车门装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92amgeneralM998FrontDoor2",
+    "original": "92 AM General M998 Door",
+    "translation": "92款AM通用M998前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92amgeneralM998Magazine",
+    "original": "92 AM General M998 Auto Manual",
+    "translation": "92款AM通用M998汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92amgeneralM998Mudflap0",
+    "original": "92 AM General M998 Mudflaps",
+    "translation": "92款AM通用M998挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92amgeneralM998Muffler1",
+    "original": "92 AM General M998 Small Muffler",
+    "translation": "92款AM通用M998小型消音器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92amgeneralM998Muffler2",
+    "original": "92 AM General M998 Big Muffler",
+    "translation": "92款AM通用M998大型消音器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92amgeneralM998RearArmor",
+    "original": "92 AM General M998 Rear Door Armor",
+    "translation": "92款AM通用M998后车门装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92amgeneralM998RearDoor2",
+    "original": "92 AM General M998 Door",
+    "translation": "92款AM通用M998后车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92amgeneralM998Roofrack",
+    "original": "92 AM General M998 Roofrack",
+    "translation": "92款AM通用M998车顶架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92amgeneralM998SideWindow2",
+    "original": "92 AM General M998 Side Window",
+    "translation": "92款AM通用M998侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92amgeneralM998TrunkBarrier1",
+    "original": "92 AM General M998 Net Trunk Barrier",
+    "translation": "92款AM通用M998网状储物舱隔板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92amgeneralM998TrunkBarrier2",
+    "original": "92 AM General M998 Metal Trunk Barrier",
+    "translation": "92款AM通用M998金属储物舱隔板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92amgeneralM998TrunkDoor2",
+    "original": "92 AM General M998 Trunk Lid",
+    "translation": "92款AM通用M998储物舱门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92amgeneralM998Windshield2",
+    "original": "92 AM General M998 Windshield",
+    "translation": "92款AM通用M998挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92amgeneralM998WindshieldArmor0",
+    "original": "92 AM General M998 Makeshift Windshield Armor",
+    "translation": "92款AM通用M998临时挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92amgeneralM998WindshieldArmor1",
+    "original": "92 AM General M998 Windshield Armor",
+    "translation": "92款AM通用M998挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M101A3Cover2",
+    "original": "M101A3 Hard Cover",
+    "translation": "M101A3硬质顶盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M101A3TrunkDoorTwo2",
+    "original": "M101A3 Hard Cover Door",
+    "translation": "M101A3硬质顶盖舱门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92amgeneralM998.MakeBackCover",
+    "original": "Make 92 AM General M998 Back Cover",
+    "translation": "制造92款AM通用M998后舱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92amgeneralM998.MakeFrontBullbar",
+    "original": "Make 92 AM General M998 Front Bullbar",
+    "translation": "制造92款AM通用M998标准前防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92amgeneralM998.MakeFrontDoor",
+    "original": "Make 92 AM General M998 Front Door",
+    "translation": "制造92款AM通用M998前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92amgeneralM998.MakeFrontMakeshiftWindshieldArmor",
+    "original": "Make 92 AM General M998 Front Makeshift Windshield Armor",
+    "translation": "制造92款AM通用M998临时前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92amgeneralM998.MakeFrontSmallBullbar",
+    "original": "Make 92 AM General M998 Front Small Bullbar",
+    "translation": "制造92款AM通用M998小型前防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92amgeneralM998.MakeFrontWindowArmor",
+    "original": "Make 92 AM General M998 Front Window Armor",
+    "translation": "制造92款AM通用M998前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92amgeneralM998.MakeFrontWindshield",
+    "original": "Make 92 AM General M998 Front Windshield",
+    "translation": "制造92款AM通用M998前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92amgeneralM998.MakeFrontWindshieldArmor",
+    "original": "Make 92 AM General M998 Front Windshield Armor",
+    "translation": "制造92款AM通用M998前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92amgeneralM998.MakeHood",
+    "original": "Make 92 AM General M998 Hood",
+    "translation": "制造92款AM通用M998引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92amgeneralM998.MakeLargeMuffler",
+    "original": "Make 92 AM General M998 Large Muffler",
+    "translation": "制造92款AM通用M998大型消音器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92amgeneralM998.MakeMetalTrunkBarrier",
+    "original": "Make 92 AM General M998 Metal Trunk Barrier",
+    "translation": "制造92款AM通用M998金属储物舱隔板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92amgeneralM998.MakeMudflaps",
+    "original": "Make 92 AM General M998 Mudflaps",
+    "translation": "制造92款AM通用M998挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92amgeneralM998.MakeNetTrunkBarrier",
+    "original": "Make 92 AM General M998 Net Trunk Barrier",
+    "translation": "制造92款AM通用M998网状储物舱隔板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92amgeneralM998.MakeRearDoor",
+    "original": "Make 92 AM General M998 Rear Door",
+    "translation": "制造92款AM通用M998后车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92amgeneralM998.MakeRearWindowArmor",
+    "original": "Make 92 AM General M998 Rear Window Armor",
+    "translation": "制造92款AM通用M998后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92amgeneralM998.MakeRoofrack",
+    "original": "Make 92 AM General M998 Roofrack",
+    "translation": "制造92款AM通用M998车顶架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92amgeneralM998.MakeSideWindow",
+    "original": "Make 92 AM General M998 Side Window",
+    "translation": "制造92款AM通用M998侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92amgeneralM998.MakeSmallMuffler",
+    "original": "Make 92 AM General M998 Small Muffler",
+    "translation": "制造92款AM通用M998小型消音器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92amgeneralM998.MakeTrunkLid",
+    "original": "Make 92 AM General M998 Trunk Lid",
+    "translation": "制造92款AM通用M998储物舱门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_M101A3.MakeHardCover",
+    "original": "Make M101A3 Trailer Hard Cover",
+    "translation": "制造M101A3拖车硬质顶盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_M101A3.MakeTarp",
+    "original": "Make M101 Trailer Tarp",
+    "translation": "制造M101拖车防水篷布",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_M101A3.MakeTopTrunkLid",
+    "original": "Make M101A3 Trailer Top Trunk Lid",
+    "translation": "制造M101A3拖车顶部舱门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_M101A3.MakeTrunkLid",
+    "original": "Make M101 Trailer Trunk Lid",
+    "translation": "制造M101拖车储物舱门",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Tailoring",
+    "original": "Tailoring",
+    "translation": "缝纫",
+    "stage": 5
+  }
+]

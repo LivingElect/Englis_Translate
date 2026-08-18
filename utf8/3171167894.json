@@ -1,0 +1,2672 @@
+[
+  {
+    "key": "Fluid_Container_MilitaryGasCan",
+    "original": "Military Gas Can",
+    "translation": "军用汽油罐",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_MilitaryWaterCan",
+    "original": "Military Water Can",
+    "translation": "军用水罐",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNBackLeftArmor",
+    "original": "Back Left Window Armor",
+    "translation": "左后车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNBackRightArmor",
+    "original": "Back Right Window Armor",
+    "translation": "右后车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNBarrier",
+    "original": "Cab Barrier",
+    "translation": "驾驶室隔板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNBumperFront",
+    "original": "Front Bumper",
+    "translation": "前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNBumperRear",
+    "original": "Rear Bumper",
+    "translation": "后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNFenderFrontLeft",
+    "original": "Fender Front Left",
+    "translation": "左前翼子板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNFenderFrontRight",
+    "original": "Fender Front Right",
+    "translation": "右前翼子板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNFenderRearLeft",
+    "original": "Fender Rear Left",
+    "translation": "左后翼子板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNFenderRearRight",
+    "original": "Fender Rear Right",
+    "translation": "右后翼子板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNFrontLeftArmor",
+    "original": "Front Left Window Armor",
+    "translation": "左前车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNFrontRightArmor",
+    "original": "Front Right Window Armor",
+    "translation": "右前车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNGasCanFour",
+    "original": "Gas Can",
+    "translation": "汽油桶",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNGasCanOne",
+    "original": "Gas Can",
+    "translation": "汽油罐",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNGasCanThree",
+    "original": "Gas Can",
+    "translation": "汽油罐",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNGasCanTwo",
+    "original": "Gas Can",
+    "translation": "汽油罐",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNGenerator",
+    "original": "Generator",
+    "translation": "发电机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNGunrack",
+    "original": "Gun Rack",
+    "translation": "枪架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNMiddleLeftArmor",
+    "original": "Middle Left Window Armor",
+    "translation": "左中车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNMiddleRightArmor",
+    "original": "Middle Right Window Armor",
+    "translation": "右中车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNMudflaps",
+    "original": "Mudflaps",
+    "translation": "挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNPropaneTankOne",
+    "original": "Propane Tank",
+    "translation": "丙烷罐",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNPropaneTankThree",
+    "original": "Propane Tank",
+    "translation": "丙烷罐",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNPropaneTankTwo",
+    "original": "Propane Tank",
+    "translation": "丙烷罐",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNRearLeftArmor",
+    "original": "Rear Left Window Armor",
+    "translation": "左后车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNRearRightArmor",
+    "original": "Rear Right Window Armor",
+    "translation": "右后车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNRoofLights",
+    "original": "Roof Lights",
+    "translation": "车顶灯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNRoofrack",
+    "original": "Roofrack Storage",
+    "translation": "车顶储物架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNSearchlight",
+    "original": "Searchlight",
+    "translation": "探照灯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNSideSteps",
+    "original": "Side Steps",
+    "translation": "侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNSideskirts",
+    "original": "Sideskirts",
+    "translation": "侧裙",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNSnorkel",
+    "original": "Snorkel",
+    "translation": "涉水喉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNSpareTire",
+    "original": "Spare Tire",
+    "translation": "备胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNSpareTireBed",
+    "original": "Bed Spare Tire",
+    "translation": "货斗备胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNSpareTireFront",
+    "original": "Front Spare Tire",
+    "translation": "前置备胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNSpareTireRoof",
+    "original": "Roof Spare Tire",
+    "translation": "车顶备胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNSpareTireTrunk",
+    "original": "Trunk Spare Tire",
+    "translation": "后备箱备胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNSpoiler",
+    "original": "Spoiler",
+    "translation": "尾翼",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNSpoilerRoof",
+    "original": "Roof Spoiler",
+    "translation": "车顶尾翼",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNSunRoof",
+    "original": "Sunroof",
+    "translation": "天窗",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNSunVisor",
+    "original": "Sun Visor",
+    "translation": "遮阳板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNTent",
+    "original": "Tent",
+    "translation": "车顶帐篷",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNTruckBedCover",
+    "original": "TruckBed Cap",
+    "translation": "货斗盖",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNTrunk",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNWindshieldArmor",
+    "original": "Windshield Armor",
+    "translation": "挡风装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNWindshieldRearArmor",
+    "original": "Rear Windshield Armor",
+    "translation": "后挡风装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatFrontMiddle",
+    "original": "Front Middle Seat",
+    "translation": "前排中座",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatRearMiddle",
+    "original": "Rear Middle Seat",
+    "translation": "后排中座",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartToolboxLidLeft",
+    "original": "Left Toolbox Lid",
+    "translation": "左侧工具箱盖",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartToolboxLidRight",
+    "original": "Right Toolbox Lid",
+    "translation": "右侧工具箱盖",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartWindowBackLeft",
+    "original": "Back Left Window",
+    "translation": "左后车窗",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartWindowBackRight",
+    "original": "Back Right Window",
+    "translation": "右后车窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.3rdGenChevyCKseriesBackSideWindow2",
+    "original": "3rd Gen Chevrolet C/K Series Back Side Window",
+    "translation": "第三代雪佛兰C/K系尾侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.3rdGenChevyCKseriesBumperFront0",
+    "original": "3rd Gen Chevrolet C/K Series Front Bumper Mk1",
+    "translation": "第三代雪佛兰C/K系前保险杠Mk1",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.3rdGenChevyCKseriesBumperFront1",
+    "original": "3rd Gen Chevrolet C/K Series Front Bumper Mk2",
+    "translation": "第三代雪佛兰C/K系前保险杠Mk2",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.3rdGenChevyCKseriesBumperRear0",
+    "original": "3rd Gen Chevrolet C/K Series Rear Bumper",
+    "translation": "第三代雪佛兰C/K系后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.3rdGenChevyCKseriesFrontDoor2",
+    "original": "3rd Gen Chevrolet C/K Series Front Door",
+    "translation": "第三代雪佛兰C/K系前门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.3rdGenChevyCKseriesFrontSideWindow2",
+    "original": "3rd Gen Chevrolet C/K Series Front Side Window",
+    "translation": "第三代雪佛兰C/K系前侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.3rdGenChevyCKseriesRearDoor2",
+    "original": "3rd Gen Chevrolet C/K Series Rear Door",
+    "translation": "第三代雪佛兰C/K系后门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.3rdGenChevyCKseriesRearSideWindow2",
+    "original": "3rd Gen Chevrolet C/K Series Rear Side Window",
+    "translation": "第三代雪佛兰C/K系后侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.3rdGenChevyCKseriesRearWindshield2",
+    "original": "3rd Gen Chevrolet C/K Series Rear Windshield",
+    "translation": "第三代雪佛兰C/K系后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.3rdGenChevyCKseriesSideSteps2",
+    "original": "3rd Gen Chevrolet C/K Series Side Steps",
+    "translation": "第三代雪佛兰C/K系侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.3rdGenChevyCKseriesSunVisor2",
+    "original": "3rd Gen Chevrolet C/K Series Sun Visor",
+    "translation": "第三代雪佛兰C/K系遮阳板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.3rdGenChevyCKseriesWindshield2",
+    "original": "3rd Gen Chevrolet C/K Series Windshield",
+    "translation": "第三代雪佛兰C/K系挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63vwStockTire1",
+    "original": "63 VW Type 1 Tire",
+    "translation": "63款大众甲壳虫原厂轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.75grandPrixR215Tire1",
+    "original": "Pontiac Rally II R15 Tire",
+    "translation": "庞蒂亚克拉力II型R15轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.75grandPrixR217Tire3",
+    "original": "Pontiac Rally II R17 Tire",
+    "translation": "庞蒂亚克拉力II型R17轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesTire2",
+    "original": "76 Chevrolet K Series Tire",
+    "translation": "76款雪佛兰K系轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80chevyCKBackSideWindow2",
+    "original": "80s Chevrolet C/K Back Side Window (Obsolete)",
+    "translation": "80年代雪佛兰C/K尾侧车窗 (停产)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80chevyCKBumperFront0",
+    "original": "80s Chevrolet C/K Front Bumper Mk1 (Obsolete)",
+    "translation": "80年代雪佛兰C/K前保险杠Mk1 (停产)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80chevyCKBumperFront1",
+    "original": "80s Chevrolet C/K Front Bumper Mk2 (Obsolete)",
+    "translation": "80年代雪佛兰C/K前保险杠Mk2 (停产)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80chevyCKBumperRear0",
+    "original": "80s Chevrolet C/K Rear Bumper (Obsolete)",
+    "translation": "80年代雪佛兰C/K后保险杠 (停产)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80chevyCKEngineDoor2",
+    "original": "80s Chevrolet C/K Hood (Obsolete)",
+    "translation": "80年代雪佛兰C/K引擎盖 (停产)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80chevyCKFrontDoor2",
+    "original": "80s Chevrolet C/K Front Door (Obsolete)",
+    "translation": "80年代雪佛兰C/K前门 (停产)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80chevyCKFrontSideWindow2",
+    "original": "80s Chevrolet C/K Front Side Window (Obsolete)",
+    "translation": "80年代雪佛兰C/K前侧车窗 (停产)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80chevyCKRearWindshield2",
+    "original": "80s Chevrolet C/K Rear Windshield (Obsolete)",
+    "translation": "80年代雪佛兰C/K后挡风玻璃 (停产)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80chevyCKSideSteps2",
+    "original": "80s Chevrolet C/K Side Steps (Obsolete)",
+    "translation": "80年代雪佛兰C/K侧踏板 (停产)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80chevyCKWindshield2",
+    "original": "80s Chevrolet C/K Windshield (Obsolete)",
+    "translation": "80年代雪佛兰C/K挡风玻璃 (停产)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80chevyCKseriesTire1",
+    "original": "80s Chevrolet C/K Series Tire",
+    "translation": "80年代雪佛兰C/K系轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80chevyCKseriesTire2",
+    "original": "80s Chevrolet C/K Series Tire",
+    "translation": "80年代雪佛兰C/K系轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80chevySunVisor2",
+    "original": "80 Chevrolet C/K Sun Visor (Obsolete)",
+    "translation": "80年代雪佛兰C/K遮阳板 (停产)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80sOffroadTireA",
+    "original": "80s Offroad Tire Type A",
+    "translation": "80年代越野轮胎A型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80sPickupBullbarFront",
+    "original": "80s Pickup Front Bullbar",
+    "translation": "80年代皮卡前防撞杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80sPickupBullbarRear",
+    "original": "80s Pickup Rear Bullbar",
+    "translation": "80年代皮卡后防撞杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80sPickupRollbarA",
+    "original": "80s Pickup Rollbar Type A",
+    "translation": "80年代皮卡防滚架A型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80sPickupRollbarB",
+    "original": "80s Pickup Rollbar Type B",
+    "translation": "80年代皮卡防滚架B型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80sPickupRoofrackA",
+    "original": "80s Pickup Roofrack",
+    "translation": "80年代皮卡车顶架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80sPickupSeatFront2",
+    "original": "80s Pickup Front Seat",
+    "translation": "80年代皮卡前座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80sPickupSeatRear2",
+    "original": "80s Pickup Rear Seat",
+    "translation": "80年代皮卡后座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80sPickupWindowFrontArmor",
+    "original": "80s Pickup Front Window Armor",
+    "translation": "80年代皮卡前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80sPickupWindowRearArmor",
+    "original": "80s Pickup Rear Window Armor",
+    "translation": "80年代皮卡后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80sPickupWindshieldArmor",
+    "original": "80s Pickup Windshield Armor",
+    "translation": "80年代皮卡挡风装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.84jeepXJTire2",
+    "original": "84 Jeep Cherokee XJ Tire",
+    "translation": "84款吉普切诺基XJ轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyBullbarFrontA",
+    "original": "85 GM B-body Front Bullbar",
+    "translation": "85款GM B型车前防撞杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyCoupeRearSideWindow1",
+    "original": "85 GM B-body Coupe Rear Side Window",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyFrontDoor1",
+    "original": "85 GM B-body Front Door",
+    "translation": "85款GM B型车前门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyFrontSideWindow1",
+    "original": "85 GM B-body Front Side Window",
+    "translation": "85款GM B型车前侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyFrontWindowArmorM",
+    "original": "85 GM B-body Front Window Metal Armor",
+    "translation": "85款GM B型车前窗金属装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyFrontWindowArmorW",
+    "original": "85 GM B-body Front Window Wooden Armor",
+    "translation": "85款GM B型车前窗木装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyRearDoor1",
+    "original": "85 GM B-body Rear Door",
+    "translation": "85款GM B型车后门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyRearSideWindow1",
+    "original": "85 GM B-body Rear Side Window",
+    "translation": "85款GM B型车后侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyRearWindowArmorM",
+    "original": "85 GM B-body Rear Window Metal Armor",
+    "translation": "85款GM B型车后窗金属装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyRearWindowArmorW",
+    "original": "85 GM B-body Rear Window Wooden Armor",
+    "translation": "85款GM B型车后窗木装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyRearWindshield1",
+    "original": "85 GM B-body Rear Windshield",
+    "translation": "85款GM B型车后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyRoofrack1",
+    "original": "85 GM B-body Roofrack",
+    "translation": "85款GM B型车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyTire0",
+    "original": "85 GM B-body Tire Type 1",
+    "translation": "85款GM B型车轮胎1类",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyTire1",
+    "original": "85 GM B-body Tire Type 2",
+    "translation": "85款GM B型车轮胎2类",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyTire2",
+    "original": "85 GM B-body Tire Type 3",
+    "translation": "85款GM B型车轮胎3类",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyTire3",
+    "original": "Vintage Universal Tire",
+    "translation": "复古通用轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyTire4",
+    "original": "Vintage Universal Tire",
+    "translation": "复古通用轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyTire5",
+    "original": "85 GM B-body Tire Type 5",
+    "translation": "85款GM B型车轮胎5类",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyTire6",
+    "original": "85 GM B-body Tire Type 4",
+    "translation": "85款GM B型车轮胎4类",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyVinylRoofBlack",
+    "original": "85 GM B/C-body Black Vinyl Roof",
+    "translation": "85款GM B型车黑色乙烯车顶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyVinylRoofBlue",
+    "original": "85 GM B/C-body Blue Vinyl Roof",
+    "translation": "85款GM B型车蓝色乙烯车顶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyVinylRoofBrown",
+    "original": "85 GM B/C-body Brown Vinyl Roof",
+    "translation": "85款GM B型车棕色乙烯车顶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyVinylRoofMaroon",
+    "original": "85 GM B/C-body Maroon Vinyl Roof",
+    "translation": "85款GM B型车栗色乙烯车顶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyVinylRoofQuarterBlack",
+    "original": "85 GM B/C-body Black Quarter Vinyl Roof",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyVinylRoofQuarterBlue",
+    "original": "85 GM B/C-body Blue Quarter Vinyl Roof",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyVinylRoofQuarterBrown",
+    "original": "85 GM B/C-body Brown Quarter Vinyl Roof",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyVinylRoofQuarterMaroon",
+    "original": "85 GM B/C-body Maroon Quarter Vinyl Roof",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyVinylRoofQuarterWhite",
+    "original": "85 GM B/C-body White Quarter Vinyl Roof",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyVinylRoofWhite",
+    "original": "85 GM B/C-body White Vinyl Roof",
+    "translation": "85款GM B型车白色乙烯车顶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyWagonBackSideWindow1",
+    "original": "85 GM B-body Wagon Back Side Window",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyWagonBackWindowArmorM",
+    "original": "85 GM B-body Wagon Back Window Metal Armor",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyWagonBackWindowArmorW",
+    "original": "85 GM B-body Wagon Back Window Wooden Armor",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyWagonBumperRear1",
+    "original": "85 GM B-body Wagon Rear Bumper",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyWagonBumperRear2",
+    "original": "85 GM B-body Wagon Rear Bumper",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyWagonRearWindshield1",
+    "original": "85 GM B-body Wagon Rear Windshield",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyWagonRoofRails1",
+    "original": "85 GM B-body Wagon Roof Rails",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyWagonRoofrack1",
+    "original": "85 GM B-body Wagon Roofrack",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyWagonTrunkDoor1",
+    "original": "85 GM B-body Wagon Trunk Lid",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyWindshield1",
+    "original": "85 GM B-body Windshield",
+    "translation": "85款GM B型车挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyWindshieldArmorM",
+    "original": "85 GM B-body Windshield Metal Armor",
+    "translation": "85款GM B型车挡风金属装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyWindshieldArmorW",
+    "original": "85 GM B-body Windshield Wooden Armor",
+    "translation": "85款GM B型车挡风木装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyWindshieldRearArmorM",
+    "original": "85 GM B-body Rear Windshield Metal Armor",
+    "translation": "85款GM B型车后挡风金属装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85gmBbodyWindshieldRearArmorW",
+    "original": "85 GM B-body Rear Windshield Wooden Armor",
+    "translation": "85款GM B型车后挡风木装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.86chevyCUCVBullbarFrontA",
+    "original": "Chevrolet CUCV Bullbar",
+    "translation": "雪佛兰CUCV防撞杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.86chevyCUCVDoubleTires2",
+    "original": "Chevrolet CUCV Double Tires",
+    "translation": "雪佛兰CUCV双联轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.86chevyCUCVTire1",
+    "original": "Chevrolet CUCV Tire",
+    "translation": "雪佛兰CUCV轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.86chevyCUCVTire2",
+    "original": "Chevrolet CUCV Tire",
+    "translation": "雪佛兰CUCV轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.8thGenFordFseriesEngineDoor2",
+    "original": "8th Gen Ford F Series Hood",
+    "translation": "第八代福特F系引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.8thGenFordFseriesFrontDoor2",
+    "original": "8th Gen Ford F Series Front Door",
+    "translation": "第八代福特F系前门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.8thGenFordFseriesSeatFront2",
+    "original": "8th Gen Ford F Series Front Seat",
+    "translation": "第八代福特F系前座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.8thGenFordFseriesWindowFrontSide2",
+    "original": "8th Gen Ford F Series Front Side Window",
+    "translation": "第八代福特F系前侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.8thGenFordFseriesWindshield2",
+    "original": "8th Gen Ford F Series Windshield",
+    "translation": "第八代福特F系挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90chevyCKseriesTire1",
+    "original": "90s Chevrolet C/K Series Tire",
+    "translation": "90年代雪佛兰C/K系轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90chevyCKseriesTire2",
+    "original": "90s Chevrolet C/K Series Tire",
+    "translation": "90年代雪佛兰C/K系轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92jeepYJTire2",
+    "original": "92 Jeep Wrangler YJ Tire",
+    "translation": "92款吉普牧马人YJ轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CUDAtire3",
+    "original": "70 Barracuda Tire",
+    "translation": "70款梭鱼轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CamaroSStire3",
+    "original": "69 Camaro Tire",
+    "translation": "69款科迈罗轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DodgeRTtire3",
+    "original": "70 Challenger Tire",
+    "translation": "70款挑战者轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KI5trailersTarp2",
+    "original": "Small Trailer Tarp",
+    "translation": "小型拖车防水布",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M101TrunkDoor2",
+    "original": "M101 Trunk Lid",
+    "translation": "M101拖车尾门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ModernLargeRoofrack3",
+    "original": "Large Modern Roofrack",
+    "translation": "大型现代车顶架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ModernSmallRoofrack3",
+    "original": "Small Modern Roofrack",
+    "translation": "小型现代车顶架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.OldSmallRoofrack3",
+    "original": "Small Vintage Roofrack",
+    "translation": "小型复古车顶架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PickupLargeRoofrack2",
+    "original": "Large Pickup Roofrack",
+    "translation": "大型皮卡车顶架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fordCVPIFrontWindowArmor",
+    "original": "Ford CVPI Front Window Armor",
+    "translation": "福特CVPI前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fordCVPIRearWindowArmor",
+    "original": "Ford CVPI Rear Window Armor",
+    "translation": "福特CVPI后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fordCVPITire1",
+    "original": "Ford CVPI Tire",
+    "translation": "福特CVPI轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fordCVPIWindshieldArmor",
+    "original": "Ford CVPI Windshield Armor",
+    "translation": "福特CVPI挡风装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fordCVPIWindshieldRearArmor",
+    "original": "Ford CVPI Rear Windshield Armor",
+    "translation": "福特CVPI后挡风装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fordCVPIpoliceSearchlight",
+    "original": "Police Searchlight",
+    "translation": "警用探照灯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.pontiac8L15Tire1",
+    "original": "Pontiac 8 Lug R15 Tire",
+    "translation": "庞蒂亚克 8孔 R15轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.pontiac8L17Tire3",
+    "original": "Pontiac 8 Lug R17 Tire",
+    "translation": "庞蒂亚克 8孔 R17轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.pontiacR115Tire1",
+    "original": "Pontiac Rally I R15 Tire",
+    "translation": "庞蒂亚克Rally I型 R15轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.pontiacR117Tire3",
+    "original": "Pontiac Rally I R17 Tire",
+    "translation": "庞蒂亚克Rally I型 R17轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.utilityBoxBumperRear2",
+    "original": "Utility Rear Bumper",
+    "translation": "工具车后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.utilityBoxStorageLids2",
+    "original": "Utility Storage Lids",
+    "translation": "工具车储物盖板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.utilityBoxTrunkDoor2",
+    "original": "Utility Trunk Lid",
+    "translation": "工具车尾门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.utilityBoxWindshieldRearArmor",
+    "original": "Utility Rear Windshield Armor",
+    "translation": "工具车后挡风装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_USMIL.Crate0",
+    "original": "Wooden Crate",
+    "translation": "木箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_USMIL.Crate0Open",
+    "original": "Open Wooden Crate",
+    "translation": "敞口木箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_USMIL.Crate0military",
+    "original": "Mlitary Wooden Crate",
+    "translation": "军用木箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_USMIL.Crate0militaryOpen",
+    "original": "Open Mlitary Wooden Crate",
+    "translation": "敞口军用木箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_USMIL.GasCan0",
+    "original": "Military Gas Can",
+    "translation": "军用油桶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_USMIL.LargeViewport0",
+    "original": "Large Viewport",
+    "translation": "大型观察窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_USMIL.LargeViewportPack0",
+    "original": "Large Viewport Pack",
+    "translation": "大型观察窗包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_USMIL.Seat0",
+    "original": "Military Vehicle Seat ST1",
+    "translation": "军用载具座椅 ST1型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_USMIL.Seat1front",
+    "original": "Military Vehicle Seat ST2",
+    "translation": "军用载具座椅 ST2型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_USMIL.Seat1rear",
+    "original": "Military Vehicle Seat ST2R",
+    "translation": "军用载具座椅 ST2R型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_USMIL.Seat2",
+    "original": "Military Vehicle Seat ST3",
+    "translation": "军用载具座椅 ST3型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_USMIL.SmallViewport0",
+    "original": "Small Viewport",
+    "translation": "小型观察窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_USMIL.SmallViewportPack0",
+    "original": "Small Viewport Pack",
+    "translation": "小型观察窗包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_USMIL.Stretcher0",
+    "original": "Military Stretcher",
+    "translation": "军用担架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_USMIL.Stretcher1",
+    "original": "Ambulance Stretcher",
+    "translation": "救护车担架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_USMIL.WaterCan0",
+    "original": "Military Water Can",
+    "translation": "军用水桶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.BucketStyrofoamPaste",
+    "original": "Bucket of Styrofoam Paste",
+    "translation": "泡沫糊剂桶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.HandleClassic",
+    "original": "Classic Vehicle Handle",
+    "translation": "经典车门把手",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.HandleModern",
+    "original": "Modern Vehicle Handle",
+    "translation": "现代车门把手",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.HingeLarge",
+    "original": "Large Vehicle Hinge",
+    "translation": "大型车门铰链",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.HingeSmall",
+    "original": "Small Vehicle Hinge",
+    "translation": "小型车门铰链",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.PlasticWeldingGun",
+    "original": "Plastic Welding Gun",
+    "translation": "塑料焊枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.PlasticWeldingKit",
+    "original": "Plastic Welding Kit",
+    "translation": "塑料焊接工具包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.PlasticWeldingStaples100Pack",
+    "original": "Plastic Welding Staples 100 Pack",
+    "translation": "塑料焊钉 (100枚装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.RubberStrip",
+    "original": "Rubber Strip",
+    "translation": "橡胶条",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.SeatFabric",
+    "original": "Seat Fabric",
+    "translation": "座椅布料",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.SeatFoam",
+    "original": "Seat Foam",
+    "translation": "座椅海绵",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.SeatFrameLarge",
+    "original": "Large Seat Frame",
+    "translation": "大型座椅框架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.SeatFrameSmall",
+    "original": "Small Seat Frame",
+    "translation": "小型座椅框架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.SmallTire1",
+    "original": "Small Universal Tire",
+    "translation": "小型通用轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.SmallTire2",
+    "original": "Small Universal Tire",
+    "translation": "小型通用轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.SteelRimLarge",
+    "original": "Large Steel Rim",
+    "translation": "大型钢轮圈",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.SteelRimMedium",
+    "original": "Medium Steel Rim",
+    "translation": "中型钢轮圈",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.SteelRimSmall",
+    "original": "Small Steel Rim",
+    "translation": "小型钢轮圈",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.SteelTire1",
+    "original": "Steel Tire",
+    "translation": "钢制轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.TireRepairKit",
+    "original": "Tire Repair Kit",
+    "translation": "补胎工具包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.TireRepairRubberSolution",
+    "original": "Tire Repair Rubber Solution",
+    "translation": "补胎胶水",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.TireRepairStrips",
+    "original": "Tire Repair Strips",
+    "translation": "补胎胶条",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.TireRepairTools",
+    "original": "Tire Repair Tools",
+    "translation": "补胎工具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.TireRubberDestroyedLarge",
+    "original": "Large Destroyed Tire Rubber",
+    "translation": "大型损毁橡胶胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.TireRubberDestroyedSmall",
+    "original": "Small Destroyed Tire Rubber",
+    "translation": "小型损毁橡胶胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.TireRubberMountLarge",
+    "original": "Large Tire Rubber Mount",
+    "translation": "大型轮胎基座",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.TireRubberMountSmall",
+    "original": "Small Tire Rubber Mount",
+    "translation": "小型轮胎基座",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.TireRubberMountedLarge",
+    "original": "Large Tire Rubber on Mount",
+    "translation": "大型基座轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.TireRubberMountedSmall",
+    "original": "Small Tire Rubber on Mount",
+    "translation": "小型基座轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.TireRubberNewLarge",
+    "original": "Large New Tire Rubber",
+    "translation": "大型新橡胶胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.TireRubberNewSmall",
+    "original": "Small New Tire Rubber",
+    "translation": "小型新橡胶胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.TireRubberUsedLarge",
+    "original": "Large Used Tire Rubber",
+    "translation": "大型旧橡胶胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.TireRubberUsedSmall",
+    "original": "Small Used Tire Rubber",
+    "translation": "小型旧橡胶胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.Trunk1",
+    "original": "no",
+    "translation": "no",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.Trunk2",
+    "original": "no",
+    "translation": "no",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.Trunk3",
+    "original": "no",
+    "translation": "no",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.acetoneCan",
+    "original": "Acetone Can",
+    "translation": "丙酮罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.acetoneJug",
+    "original": "Acetone Jug",
+    "translation": "丙酮桶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.dontusethis",
+    "original": "debug and fallback item dont spawn",
+    "translation": "调试备用物品 (勿生成)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.genericFilledMold",
+    "original": "Filled Negative Mold",
+    "translation": "注料阴模",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.genericMold",
+    "original": "Failed Mold",
+    "translation": "失败模具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.genericNegativeMold",
+    "original": "Failed Negative Mold",
+    "translation": "失败阴模",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.leafSuspension2",
+    "original": "Leaf Suspension",
+    "translation": "钢板弹簧悬挂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.styrofoamScraps",
+    "original": "Styrofoam Scraps",
+    "translation": "泡沫碎料",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.styrofoamSheet",
+    "original": "Styrofoam Sheet",
+    "translation": "泡沫板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_damnCraft.woodenMoldBox",
+    "original": "Wooden Mold Box",
+    "translation": "木制模具盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_runFlat.Large2TireAxle",
+    "original": "RunFlat Large 2 Tire Axle",
+    "translation": "防爆双轮车轴",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_runFlat.Large4TireAxle",
+    "original": "RunFlat Large 4 Tire Axle",
+    "translation": "防爆四轮车轴",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_runFlat.LargeDoubleTires",
+    "original": "RunFlat Large Double Tires",
+    "translation": "防爆双联轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_runFlat.LargeTire",
+    "original": "RunFlat Large Tire",
+    "translation": "防爆大型轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_runFlat.Medium4TireAxle",
+    "original": "RunFlat Medium 4 Tire Axle",
+    "translation": "防爆四轮中型车轴",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_runFlat.MediumTire",
+    "original": "RunFlat Medium Tire",
+    "translation": "防爆中型轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_runFlat.ModernTire",
+    "original": "RunFlat Modern Tire",
+    "translation": "防爆现代轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_runFlat.SmallTire",
+    "original": "RunFlat Small Tire",
+    "translation": "防爆小型轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_3rdGenChevyCKseries.MakeBackSideWindow",
+    "original": "Make 3rd Gen Chevrolet C/K Series Back Side Window",
+    "translation": "制作第三代雪佛兰C/K系尾侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_3rdGenChevyCKseries.MakeFrontDoor",
+    "original": "Make 3rd Gen Chevrolet C/K Series Front Door",
+    "translation": "制作第三代雪佛兰C/K系前门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_3rdGenChevyCKseries.MakeFrontSideWindow",
+    "original": "Make 3rd Gen Chevrolet C/K Series Front Side Window",
+    "translation": "制作第三代雪佛兰C/K系前侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_3rdGenChevyCKseries.MakeFrontWindshield",
+    "original": "Make 3rd Gen Chevrolet C/K Series Windshield",
+    "translation": "制作第三代雪佛兰C/K系挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_3rdGenChevyCKseries.MakeRearDoor",
+    "original": "Make 3rd Gen Chevrolet C/K Series Rear Door",
+    "translation": "制作第三代雪佛兰C/K系后门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_3rdGenChevyCKseries.MakeRearSideWindow",
+    "original": "Make 3rd Gen Chevrolet C/K Series Rear Side Window",
+    "translation": "制作第三代雪佛兰C/K系后侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_3rdGenChevyCKseries.MakeRearWindshield",
+    "original": "Make 3rd Gen Chevrolet C/K Series Rear Windshield",
+    "translation": "制作第三代雪佛兰C/K系后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_3rdGenChevyCKseries.MakeSidesteps",
+    "original": "Make 3rd Gen Chevrolet C/K Series Sidesteps",
+    "translation": "制作第三代雪佛兰C/K系侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_3rdGenChevyCKseries.MakeSunVisor",
+    "original": "Make 3rd Gen Chevrolet C/K Series Sun Visor",
+    "translation": "制作第三代雪佛兰C/K系遮阳板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80sPickup.MakeFrontBullbar",
+    "original": "Make 80s Pickup Front Bullbar",
+    "translation": "制造80年代皮卡前防撞杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80sPickup.MakeFrontSeat",
+    "original": "Make 80s Pickup Front Seat",
+    "translation": "制造80年代皮卡前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80sPickup.MakeFrontWindowArmor",
+    "original": "Make 80s Pickup Front Window Armor",
+    "translation": "制造80年代皮卡前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80sPickup.MakeFrontWindshieldArmor",
+    "original": "Make 80s Pickup Front Windshield Armor",
+    "translation": "制造80年代皮卡前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80sPickup.MakeRearBullbar",
+    "original": "Make 80s Pickup Rear Bullbar",
+    "translation": "制造80年代皮卡后防撞杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80sPickup.MakeRearSeat",
+    "original": "Make 80s Pickup Rear Seat",
+    "translation": "制造80年代皮卡后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80sPickup.MakeRearWindowArmor",
+    "original": "Make 80s Pickup Rear Window Armor",
+    "translation": "制造80年代皮卡后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80sPickup.MakeRollbarA",
+    "original": "Make 80s Pickup Rollbar A",
+    "translation": "制造80年代皮卡A型防滚架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80sPickup.MakeRollbarB",
+    "original": "Make 80s Pickup Rollbar B",
+    "translation": "制造80年代皮卡B型防滚架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80sPickup.MakeRoofrack",
+    "original": "Make 80s Pickup Roofrack",
+    "translation": "制造80年代皮卡车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80sPickup.MakeTire",
+    "original": "Make 80s Pickup Tire",
+    "translation": "制造80年代皮卡轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeBackWindowArmor",
+    "original": "Make 85 GM B-body Back Window Metal Armor",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeBackWindowWoodenArmor",
+    "original": "Make 85 GM B-body Back Window Wooden Armor",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeCoupeRearSideWindow",
+    "original": "Make 85 GM B-body Coupe Rear Side Window",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeFrontBullbar",
+    "original": "Make 85 GM B-body Front Bullbar",
+    "translation": "制作85款GM B型车前防撞杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeFrontDoor",
+    "original": "Make 85 GM B-body Front Door",
+    "translation": "制作85款GM B型车前门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeFrontSideWindow",
+    "original": "Make 85 GM B-body Front Side Window",
+    "translation": "制作85款GM B型车前侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeFrontWindowArmor",
+    "original": "Make 85 GM B-body Front Window Metal Armor",
+    "translation": "制作85款GM B型车前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeFrontWindowWoodenArmor",
+    "original": "Make 85 GM B-body Front Window Wooden Armor",
+    "translation": "制作85款GM B型车前窗木装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeFrontWindshield",
+    "original": "Make 85 GM B-body Front Windshield",
+    "translation": "制作85款GM B型车前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeFrontWindshieldArmor",
+    "original": "Make 85 GM B-body Front Windshield Metal Armor",
+    "translation": "制作85款GM B型车前挡风装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeFrontWindshieldWoodenArmor",
+    "original": "Make 85 GM B-body Front Windshield Wooden Armor",
+    "translation": "制作85款GM B型车前挡风木装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeRearDoor",
+    "original": "Make 85 GM B-body Rear Door",
+    "translation": "制作85款GM B型车后门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeRearSideWindow",
+    "original": "Make 85 GM B-body Rear Side Window",
+    "translation": "制作85款GM B型车后侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeRearWagonBumper1",
+    "original": "Make 85 GM B-body Rear Wagon Bumper Standard",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeRearWagonBumper2",
+    "original": "Make 85 GM B-body Rear Wagon Bumper Heavy Duty",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeRearWindowArmor",
+    "original": "Make 85 GM B-body Rear Window Metal Armor",
+    "translation": "制作85款GM B型车后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeRearWindowWoodenArmor",
+    "original": "Make 85 GM B-body Rear Window Wooden Armor",
+    "translation": "制作85款GM B型车后窗木装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeRearWindshield",
+    "original": "Make 85 GM B-body Rear Windshield",
+    "translation": "制作85款GM B型车后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeRearWindshieldArmor",
+    "original": "Make 85 GM B-body Rear Windshield Armor",
+    "translation": "制作85款GM B型车后挡风装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeRearWindshieldWoodenArmor",
+    "original": "Make 85 GM B-body Rear Windshield Wooden Armor",
+    "translation": "制作85款GM B型车后挡风木装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeRoofRails",
+    "original": "Make 85 GM B-body Wagon Roof Rails",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeRoofrack",
+    "original": "Make 85 GM B-body Roofrack",
+    "translation": "制作85款GM B型车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeTire0",
+    "original": "Make 85 GM B-body Tire Type 1",
+    "translation": "制作85款GM B型车轮胎1类",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeTire1",
+    "original": "Make 85 GM B-body Tire Type 2",
+    "translation": "制作85款GM B型车轮胎2类",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeTire2",
+    "original": "Make 85 GM B-body Tire Type 3",
+    "translation": "制作85款GM B型车轮胎3类",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeTire3",
+    "original": "Make Standard Vintage Universal Tire",
+    "translation": "制作复古标准通用轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeTire4",
+    "original": "Make Heavy Duty Vintage Universal Tire",
+    "translation": "制作复古重型通用轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeTire5",
+    "original": "Make 85 GM B-body Tire Type 5",
+    "translation": "制作85款GM B型车轮胎5类",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeTire6",
+    "original": "Make 85 GM B-body Tire Type 4",
+    "translation": "制作85款GM B型车轮胎4类",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeTrunkLid",
+    "original": "Make 85 GM B-body Wagon Trunk Lid",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeWagonBackSideWindow",
+    "original": "Make 85 GM B-body Wagon Back Side Window",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeWagonRearWindshield",
+    "original": "85gm Bbody. Make Wagon Rear Windshield",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeWagonRearWindshieldArmor",
+    "original": "Make 85 GM B-body Wagon Rear Windshield Armor",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeWagonRoofrack",
+    "original": "Make 85 GM B-body Wagon Roofrack",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_85gmBbody.MakeWagonRoofrack2",
+    "original": "Make 85 GM B-body Wagon Roofrack with rails",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_8thGenFordFseries.MakeFrontDoor",
+    "original": "Make 8th Gen Ford F Series Front Door",
+    "translation": "制作第八代福特F系前门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_8thGenFordFseries.MakeFrontSeat",
+    "original": "Make 8th Gen Ford F Series Front Seat",
+    "translation": "制作第八代福特F系前座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_8thGenFordFseries.MakeFrontSideWindow",
+    "original": "Make 8th Gen Ford F Series Front Side Window",
+    "translation": "制作第八代福特F系前侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_8thGenFordFseries.MakeFrontWindshield",
+    "original": "Make 8th Gen Ford F Series Windshield",
+    "translation": "制作第八代福特F系挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_8thGenFordFseries.MakeHood",
+    "original": "Make 8th Gen Ford F Series Hood",
+    "translation": "制作第八代福特F系引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_USMIL.DismantleCrate",
+    "original": "Dismantle Crate",
+    "translation": "拆除木箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_USMIL.DismantleGasCan",
+    "original": "Dismantle Can",
+    "translation": "拆除桶罐",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_USMIL.DismantleViewport",
+    "original": "Dismantle Viewport",
+    "translation": "拆除观察窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_USMIL.MakeLargeViewport",
+    "original": "Make Large Viewport",
+    "translation": "制作大型观察窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_USMIL.MakeMilitaryGasCan",
+    "original": "Make Military Gas Can",
+    "translation": "制作军用油桶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_USMIL.MakeMilitaryVehicleSeatST1",
+    "original": "Make Military Vehicle Seat ST1",
+    "translation": "制作军用载具座椅 ST1型",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_USMIL.MakeMilitaryVehicleSeatST2",
+    "original": "Make Military Vehicle Seat ST2",
+    "translation": "制作军用载具座椅 ST2型",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_USMIL.MakeMilitaryVehicleSeatST2R",
+    "original": "Make Military Vehicle Seat ST2R",
+    "translation": "制作军用载具座椅 ST2R型",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_USMIL.MakeMilitaryVehicleSeatST3",
+    "original": "Make Military Vehicle Seat ST3",
+    "translation": "制作军用载具座椅 ST3型",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_USMIL.MakeMilitaryWaterCan",
+    "original": "Make Military Water Can",
+    "translation": "制作军用水桶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_USMIL.MakeMilitaryWoodenCrate",
+    "original": "Paint Wooden Crate Green",
+    "translation": "木箱喷涂军用绿",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_USMIL.MakeOpenMilitaryWoodenCrate",
+    "original": "Paint Open Wooden Crate Green",
+    "translation": "敞口木箱喷涂军用绿",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_USMIL.MakeSmallViewport",
+    "original": "Make Small Viewport",
+    "translation": "制作小型观察窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_USMIL.MakeWoodenCrate",
+    "original": "Make Wooden Crate",
+    "translation": "制作木箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_USMIL.PackLargeViewports",
+    "original": "Pack Large Viewports",
+    "translation": "打包大型观察窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_USMIL.PackSmallViewports",
+    "original": "Pack Small Viewports",
+    "translation": "打包小型观察窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_USMIL.PryOpenMilitaryWoodenCrate",
+    "original": "Pry Open Military Wooden Crate",
+    "translation": "撬开军用木箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_USMIL.PryOpenWoodenCrate",
+    "original": "Pry Open Wooden Crate",
+    "translation": "撬开木箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_USMIL.UnpackLargeViewports",
+    "original": "Unpack Large Viewports",
+    "translation": "拆包大型观察窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_USMIL.UnpackSmallViewports",
+    "original": "Unpack Small Viewports",
+    "translation": "拆包小型观察窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_XXfordCVPI.MakeFrontWindowArmor",
+    "original": "Make Ford CVPI Front Window Armor",
+    "translation": "制作福特CVPI前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_XXfordCVPI.MakeFrontWindshieldArmor",
+    "original": "Make Ford CVPI Front Windshield Armor",
+    "translation": "制作福特CVPI前挡风装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_XXfordCVPI.MakeRearWindowArmor",
+    "original": "Make Ford CVPI Rear Window Armor",
+    "translation": "制作福特CVPI后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_XXfordCVPI.MakeRearWindshieldArmor",
+    "original": "Make Ford CVPI Rear Windshield Armor",
+    "translation": "制作福特CVPI后挡风装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_XXfordCVPI.MakeTire",
+    "original": "Make Ford CVPI Tire",
+    "translation": "制作福特CVPI轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_chevyCUCV.DismantleDoubleTires",
+    "original": "Dismantle Chevrolet CUCV Double Tires",
+    "translation": "拆除雪佛兰CUCV双联轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_chevyCUCV.MakeDoubleTires",
+    "original": "Make Chevrolet CUCV Double Tires",
+    "translation": "制作雪佛兰CUCV双联轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_chevyCUCV.MakeFrontBullbar",
+    "original": "Make Chevrolet CUCV Bullbar",
+    "translation": "制作雪佛兰CUCV前防撞杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_chevyCUCV.MakeTire1",
+    "original": "Make Chevrolet CUCV Standard Tire",
+    "translation": "制作雪佛兰CUCV标准轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_chevyCUCV.MakeTire2",
+    "original": "Make Chevrolet CUCV Heavy Duty Tire",
+    "translation": "制作雪佛兰CUCV重型轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.AddLargeTireRubberToMount",
+    "original": "Add Tire Rubber To Mount",
+    "translation": "安装大型轮胎橡胶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.AddSmallTireRubberToMount",
+    "original": "Add Tire Rubber To Mount",
+    "translation": "安装小型轮胎橡胶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.CrushStyrofoamPackage",
+    "original": "Crush Styrofoam Box",
+    "translation": "粉碎泡沫箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.CrushStyrofoamSheet",
+    "original": "Crush Styrofoam Sheet",
+    "translation": "粉碎泡沫板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.DismantleArmor",
+    "original": "Dismantle Armor",
+    "translation": "拆除装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.DismantleBedCap",
+    "original": "Dismantle Bed Cap",
+    "translation": "拆除货斗盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.DismantleDoorClassic",
+    "original": "Dismantle Door",
+    "translation": "拆除车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.DismantleDoorModern",
+    "original": "Dismantle Door",
+    "translation": "拆除车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.DismantleHood",
+    "original": "Dismantle Hood",
+    "translation": "拆除引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.DismantleLargeSeat",
+    "original": "Dismantle Seat",
+    "translation": "拆除座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.DismantleMetalPart",
+    "original": "Dismantle Metal Part",
+    "translation": "拆解金属零件",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.DismantleRubberMount",
+    "original": "Dismantle Rubber Mount",
+    "translation": "拆除橡胶基座",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.DismantleSmallSeat",
+    "original": "Dismantle Seat",
+    "translation": "拆除座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.DismantleSteelRim",
+    "original": "Dismantle Steel Rim",
+    "translation": "拆除钢轮圈",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.DismantleTarpLarge",
+    "original": "Dismantle Tarp",
+    "translation": "拆除防水布",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.DismantleTarpSmall",
+    "original": "Dismantle Tarp",
+    "translation": "拆除防水布",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.DismantleTire",
+    "original": "Dismantle Tire",
+    "translation": "拆除轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.DismantleTireLarge",
+    "original": "Dismantle Tire",
+    "translation": "拆除轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.DismantleTireLargeFour",
+    "original": "Dismantle Tires",
+    "translation": "拆除四轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.DismantleTireLargeTwo",
+    "original": "Dismantle Tires",
+    "translation": "拆除双轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.DismantleTireMedium",
+    "original": "Dismantle Tire",
+    "translation": "拆除轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.DismantleTireMediumFour",
+    "original": "Dismantle Tires",
+    "translation": "拆除四轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.DismantleTireMediumTwo",
+    "original": "damn Craft. Dismantle Tire Medium Two",
+    "translation": "拆解中型轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.DismantleTireTwo",
+    "original": "Dismantle Tires",
+    "translation": "拆除双轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.DismantleToolbox",
+    "original": "Dismantle Toolbox",
+    "translation": "拆除工具箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.DismantleTrunkLid",
+    "original": "Dismantle Trunk Lid",
+    "translation": "拆除后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.DismantleTrunkLids",
+    "original": "Dismantle Trunk Lids",
+    "translation": "拆除后备箱盖组",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.DismantleWindow",
+    "original": "Dismantle Window",
+    "translation": "拆除车窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.DismantleWindshield",
+    "original": "Dismantle Windshield",
+    "translation": "拆除挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.InsertBatteryIntoPlasticWeldingGun",
+    "original": "Insert Battery",
+    "translation": "装入电池",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.MakeClassicVehicleHandle",
+    "original": "Make Classic Vehicle Handle",
+    "translation": "制作经典车辆把手",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.MakeLargeSeatFrame",
+    "original": "Make Large Seat Frame",
+    "translation": "制作大型座椅框架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.MakeLargeSteelRim",
+    "original": "Make Large Steel Rim",
+    "translation": "制作大型钢轮圈",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.MakeLargeTireRubberMount",
+    "original": "Make Large Tire Rubber Mount",
+    "translation": "制作大型轮胎橡胶基座",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.MakeLargeVehicleHinge",
+    "original": "Make Large Vehicle Hinge",
+    "translation": "制作大型车门铰链",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.MakeMediumSteelRim",
+    "original": "Make Medium Steel Rim",
+    "translation": "制作中型钢轮圈",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.MakeModernVehicleHandle",
+    "original": "Make Modern Vehicle Handle",
+    "translation": "制作现代车辆把手",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.MakePlasterMold",
+    "original": "Make Plaster Mold",
+    "translation": "制作石膏模具",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.MakeRubberStrips",
+    "original": "Make Rubber Strips",
+    "translation": "制作橡胶条",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.MakeSmallSeatFrame",
+    "original": "Make Small Seat Frame",
+    "translation": "制作小型座椅框架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.MakeSmallSteelRim",
+    "original": "Make Small Steel Rim",
+    "translation": "制作小型钢轮圈",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.MakeSmallTire1",
+    "original": "Make Standard Universal Tire",
+    "translation": "制作标准通用轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.MakeSmallTire2",
+    "original": "Make Heavy Duty Universal Tire",
+    "translation": "制作重型通用轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.MakeSmallTireRubberMount",
+    "original": "Make Small Tire Rubber Mount",
+    "translation": "制作小型轮胎橡胶基座",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.MakeSmallVehicleHinge",
+    "original": "Make Small Vehicle Hinge",
+    "translation": "制作小型车门铰链",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.MakeStyrofoamPaste",
+    "original": "Make Styrofoam Paste",
+    "translation": "制作泡沫糊剂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.MakeTirePiece",
+    "original": "Make Tire Piece",
+    "translation": "制作轮胎碎片",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.MakeWoodenMoldBox",
+    "original": "Make Wooden Mold Box",
+    "translation": "制作木制模具盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.OpenPlasticWeldingKit",
+    "original": "Open Plastic Welding Kit",
+    "translation": "打开塑料焊接工具包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.OpenTireRepairKit",
+    "original": "Open Tire Repair Kit",
+    "translation": "打开补胎工具包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.PourPasteInMold",
+    "original": "Pour Paste In Mold",
+    "translation": "浇注糊剂入模",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.RemoveBatteryFromPlasticWeldingGun",
+    "original": "Remove Battery",
+    "translation": "取出电池",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.RemoveLargeRubberFromMount",
+    "original": "Remove Rubber From Mount",
+    "translation": "卸除大型橡胶胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.RemoveNewPartFromMold",
+    "original": "Remove New Part From Mold",
+    "translation": "取出模具新件",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.RemoveOldPartFromMold",
+    "original": "Remove Old Part From The Mold",
+    "translation": "取出模具旧件",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.RemoveSmallRubberFromMount",
+    "original": "Remove Rubber From Mount",
+    "translation": "卸除小型橡胶胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.RepairFourTires",
+    "original": "Repair Tires",
+    "translation": "修理四轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.RepairMetal",
+    "original": "Repair Metal Part",
+    "translation": "修理金属部件",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.RepairPlatic",
+    "original": "Repair Plastic Part",
+    "translation": "修理塑料部件",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.RepairTarpLarge",
+    "original": "Repair Tarp",
+    "translation": "修理防水布",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.RepairTarpSmall",
+    "original": "Repair Tarp",
+    "translation": "修理防水布",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.RepairTire",
+    "original": "Repair Tire",
+    "translation": "修理轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_damnCraft.RepairTwoTires",
+    "original": "Repair Tires",
+    "translation": "修理双轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_runFlat.MakeLarge2TireAxle",
+    "original": "Make Large 2 Tire runFlat Axle",
+    "translation": "制作双轮防爆车轴",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_runFlat.MakeLarge4TireAxle",
+    "original": "Make Large 4 Tire runFlat Axle",
+    "translation": "制作四轮防爆车轴",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_runFlat.MakeLargeDoubleTires",
+    "original": "Make Large Double runFlat Tire",
+    "translation": "制作防爆双联轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_runFlat.MakeLargeTire",
+    "original": "Make Large runFlat Tire",
+    "translation": "制作大型防爆轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_runFlat.MakeMedium4TireAxle",
+    "original": "Make Medium 4 Tire runFlat Axle",
+    "translation": "制作四轮中型防爆车轴",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_runFlat.MakeMediumTire",
+    "original": "Make Medium runFlat Tire",
+    "translation": "制作中型防爆轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_runFlat.MakeModernTire",
+    "original": "Make Modern runFlat Tire",
+    "translation": "制作现代防爆轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_runFlat.MakeSmallTire",
+    "original": "Make Small runFlat Tire",
+    "translation": "制作小型防爆轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_utilityBedBox.MakeRearBumper",
+    "original": "Make Utility Box Rear Bumper",
+    "translation": "制作工具车后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_utilityBedBox.MakeRearWindshieldArmor",
+    "original": "Make Utility Box Rear Windshield Armor",
+    "translation": "制作工具车后挡风装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_utilityBedBox.MakeTrunkLid",
+    "original": "Make Utility Box Tailgate",
+    "translation": "制作工具车尾门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_utilityBedBox.StorageLids",
+    "original": "Make Utility Box Storage Lids",
+    "translation": "制作工具车储物盖板",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DAMN_AllowVanillaVehicleDismantling",
+    "original": "Enable vanilla vehicle part recycling",
+    "translation": "允许原版车辆部件回收",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DAMN_AllowVanillaWorldItemDismantling",
+    "original": "Enable house windows and mirrors recycling",
+    "translation": "允许原版房屋窗户和镜子回收",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DAMN_Options",
+    "original": "damnlib | Options",
+    "translation": "damnlib | 选项",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DAMN_Spawns",
+    "original": "KI5 | Preset spawns",
+    "translation": "KI5 | 预设生成点",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnAutoManual",
+    "original": "Manual containing crafting schematics for specific vehicle",
+    "translation": "包含特定车辆制作图纸的手册",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnBullbarFront",
+    "original": "Offers significant protection for headlights, hood and engine",
+    "translation": "为大灯、引擎盖和引擎提供强力防护",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnBullbarRear",
+    "original": "Offers significant protection for taillights, trunk lid and trunk storage",
+    "translation": "为尾灯、后备箱盖和后备箱储物区提供强力防护",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnBumperFront",
+    "original": "Offers basic protection for headlights, hood and engine",
+    "translation": "为基础大灯、引擎盖和引擎提供防护",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnBumperRear",
+    "original": "Offers basic protection for taillights, trunk lid and trunk storage",
+    "translation": "为基础尾灯、后备箱盖和后备箱储物区提供防护",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnGlassPane",
+    "original": "Glass pane is used with scalpel to craft vehicle windows.",
+    "translation": "玻璃板需配合手术刀制作车辆车窗。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnHandle",
+    "original": "Handle is used for vehicle door crafting.",
+    "translation": "把手用于制作车辆车门。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnHinge",
+    "original": "Hinge is used for vehicle door crafting.",
+    "translation": "铰链用于制作车辆车门。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnPlasticWeldingGun",
+    "original": "Main tool from plastic welding kit, requires battery and welding staples.",
+    "translation": "塑料焊接套装的核心工具，需配合电池和焊接钉使用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnPlasticWeldingKit",
+    "original": "Set of tools for plastic part repair on the go.",
+    "translation": "便携式塑料部件维修工具套装。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnPlasticWeldingStaples",
+    "original": "One of two plastic welding kit components, requires battery powered welding gun to be used for plastic part repair.",
+    "translation": "塑料焊接套装的两大组件之一，需配合电池驱动的焊接枪维修塑料部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnRubberStrip",
+    "original": "Rubber strips are used for windshield and vehicle door crafting.",
+    "translation": "橡胶条用于制作挡风玻璃和车辆车门。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnSeatFabric",
+    "original": "Seat fabric is used for vehicle seat crafting.",
+    "translation": "座椅面料用于制作车辆座椅。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnSeatFoam",
+    "original": "Seat foam is used for vehicle seat crafting.",
+    "translation": "座椅泡沫用于制作车辆座椅。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnSeatFrame",
+    "original": "Seat frame is used for vehicle seat crafting.",
+    "translation": "座椅框架用于制作车辆座椅。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnSideArmor",
+    "original": "Armor elements that protect side windows",
+    "translation": "保护侧窗的装甲组件",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnSteelRim",
+    "original": "Basic rim type used for tire crafting.",
+    "translation": "用于制作轮胎的基础轮辋类型。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnTireMount",
+    "original": "Tire rubber mount saves space when storing tire rubber.",
+    "translation": "橡胶轮胎支架可在存放橡胶时节省空间。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnTireRepairKit",
+    "original": "Set of tools for tire repair on the go.",
+    "translation": "便携式轮胎维修工具套装。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnTireRepairSolution",
+    "original": "One of three tire repair kit components, requires repair tools and repair strips to patch tires.",
+    "translation": "轮胎维修套装三大组件之一，需配合维修工具和修补条修补轮胎。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnTireRepairStrips",
+    "original": "One of three tire repair kit components, requires repair tools and rubber solution to patch tires.",
+    "translation": "轮胎维修套装三大组件之一，需配合维修工具和橡胶溶液修补轮胎。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnTireRepairTools",
+    "original": "Main tool from tire repair kit, requires rubber solution and repair strips to patch tires.",
+    "translation": "轮胎维修套装的核心工具，需配合橡胶溶液和修补条修补轮胎。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnTireRubber",
+    "original": "Tire rubber is used for tire crafting. Condition of tire rubber will affect condition of crafted tire.",
+    "translation": "轮胎橡胶用于制作轮胎。橡胶的损耗程度会影响制作出轮胎的损耗状态。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnWindshieldFrontArmor",
+    "original": "Armor elements that protect front windshield",
+    "translation": "保护前挡风玻璃的装甲组件",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnWindshieldRearArmor",
+    "original": "Armor elements that protect rear windshield",
+    "translation": "保护后挡风玻璃的装甲组件",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnacetone",
+    "original": "Container of acetone, used to make styrofoam paste.",
+    "translation": "丙酮容器，用于制作泡沫糊。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damngenericFilledMold",
+    "original": "Plaster mold filled with styrofoam paste.",
+    "translation": "填充了泡沫糊的石膏模具。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damngenericMold",
+    "original": "Wooden box containing plastic part submerged in plaster",
+    "translation": "内含浸入石膏的塑料部件的木箱。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damngenericNegativeMold",
+    "original": "Negative plaster mold that can be used with styrofoam paste to produce new plastic part.",
+    "translation": "可用于配合泡沫糊制作新塑料部件的石膏阴模。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnmoldBox",
+    "original": "Wooden box used for plaster molds.",
+    "translation": "用于制作石膏模具的木箱。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnstyrofoam",
+    "original": "Styrofoam is used with acetone to create styrofoam paste.",
+    "translation": "泡沫塑料需配合丙酮制作泡沫糊。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_damnstyrofoamPaste",
+    "original": "Container of styrofoam paste, used to create new plastic parts in molds.",
+    "translation": "泡沫糊容器，用于在模具中制作新塑料部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_runFlatTire",
+    "original": "Military grade tire that will never pop but will lose traction when condition is low.",
+    "translation": "军用级轮胎，永远不会爆胎，但在损耗严重时会失去抓地力。",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Recycling",
+    "original": "Recycling",
+    "translation": "",
+    "stage": 0
+  }
+]

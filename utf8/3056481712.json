@@ -1,0 +1,50 @@
+[
+  {
+    "key": "UI_P4OnTheDoor_B42Alert_confirm",
+    "original": "Do not show this message again.",
+    "translation": "下次不再显示此消息",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4OnTheDoor_B42Alert_message",
+    "original": "In Build 42, keys no longer spawn on doors.<br>However, the logic for obtaining keys from doors remains intact.<br>Therefore, this mod has been updated to be compatible with<br>Build 42 in case door key spawning is reintroduced in the future.",
+    "translation": "从Build42开始，门上将不再生成钥匙。<br>但获取门锁的逻辑代码仍然保留，<br>本MOD已适配Build42，以备将来门锁生成功能恢复使用。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4OnTheDoor_B42Alert_title",
+    "original": "Regarding Door Key Spawning",
+    "translation": "关于门锁生成机制变更",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4OnTheDoor_Messages_Found",
+    "original": "Found the car key on the door.",
+    "translation": "发现门上有钥匙",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4OnTheDoor_Options_EnableMessage_Name",
+    "original": "Finding Message Notification",
+    "translation": "启用发现提示",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4OnTheDoor_Options_EnableMessage_Tooltip",
+    "original": "Select the check box to be notified with a message upon finding.",
+    "translation": "勾选此项将在发现钥匙时显示通知消息",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4OnTheDoor_Options_SoundVolumeRemove_Name",
+    "original": "Sound Volume (Found)",
+    "translation": "音效音量 (获取时)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4OnTheDoor_Options_SoundVolumeRemove_Tooltip",
+    "original": "You can adjust the sound volume when you find the key on the door.",
+    "translation": "可调整从门获取钥匙时的音效音量",
+    "stage": 1
+  }
+]

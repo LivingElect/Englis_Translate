@@ -1,0 +1,206 @@
+[
+  {
+    "key": "ContextMenu_ProneAction",
+    "original": "Prone Position",
+    "translation": "卧倒",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ProneAction_GetUp",
+    "original": "Get up",
+    "translation": "起身",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ProneVehicleCrawlAction",
+    "original": "Pass under the vehicle",
+    "translation": "爬过车底",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RET_LTS",
+    "original": "Lethal Stealth",
+    "translation": "致命潜行",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RET_LTS_AllowProne",
+    "original": "Enable Prone position:",
+    "translation": "启用卧倒姿势:",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RET_LTS_AllowProne_tooltip",
+    "original": "Enable Prone position, disable this option if you want to use another mod that implements this position (compatibility not guaranteed), Default: enabled.",
+    "translation": "启用卧倒姿势。如果你想使用其他实现此姿势的模组 (兼容性不保证) ，请禁用此选项。默认：启用。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RET_LTS_CrouchAimBonus",
+    "original": "Crouching Aim Bonus:",
+    "translation": "蹲伏瞄准加成:",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RET_LTS_CrouchAimBonus_tooltip",
+    "original": "Aim Bonus while in Crouching position.",
+    "translation": "处于蹲伏姿势时的瞄准精度加成。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RET_LTS_EnduraceUseWhenAccelerating",
+    "original": "Energy used when Accelerating:",
+    "translation": "加速时能量消耗:",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RET_LTS_EnduraceUseWhenAccelerating_tooltip",
+    "original": "Pressing <Run/Sprint + Getting Up/Down> to get up faster will consume this energy in exchange for increasing speed, a higher value will increase energy used.",
+    "translation": "按住<奔跑/冲刺键 + 起身/卧倒键>来更快起身/卧倒会消耗此数值的能量以换取速度提升。数值越高，消耗能量越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RET_LTS_ProneAimBonus",
+    "original": "Prone Aim Bonus:",
+    "translation": "卧倒瞄准加成:",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RET_LTS_ProneAimBonus_tooltip",
+    "original": "Aim Bonus while in Prone position.",
+    "translation": "处于卧倒姿势时的瞄准精度加成。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RET_LTS_VelocityPercent",
+    "original": "Base Speed for Getting Up/Down:",
+    "translation": "起身/卧倒基础速度:",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RET_LTS_VelocityPercentAcceleration",
+    "original": "Bonus Speed for Getting Up/Down:",
+    "translation": "起身/卧倒加速倍率:",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RET_LTS_VelocityPercentAcceleration_tooltip",
+    "original": "Pressing <Run/Sprint + Getting Up/Down> will increase speed in exchange for increased effort.",
+    "translation": "按住<奔跑/冲刺键 + 起身/卧倒键>会提高速度，代价是消耗更多体力。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RET_LTS_VelocityPercent_tooltip",
+    "original": "Base Speed when Getting Up/Down in Prone position, a higher value increases the speed.",
+    "translation": "卧倒姿势下起身或卧倒的基础速度。数值越高，速度越快。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SnakeModPack",
+    "original": "Snake's Modpack",
+    "translation": "Snake的模组包",
+    "stage": 1
+  },
+  {
+    "key": "UI_LTSProneMessage_ICantDoThis",
+    "original": "I can't do that while I'm in the prone position.",
+    "translation": "我在卧倒状态下无法这么做。",
+    "stage": 1
+  },
+  {
+    "key": "UI_LTSProneMessage_ICantDoThisCrawling",
+    "original": "I can't do that while I'm Crawling.",
+    "translation": "我无法在匍匐状态下做这个",
+    "stage": 1
+  },
+  {
+    "key": "UI_LTSProneMessage_ICantEquipMeleeWhileProne",
+    "original": "I can't use that type of weapon while I'm in a prone position.",
+    "translation": "我在卧倒状态下无法使用此类近战武器。",
+    "stage": 1
+  },
+  {
+    "key": "UI_LTS_Error01",
+    "original": "Error 01: Corrupted Data in Lethal Stealth Mod",
+    "translation": "错误 01: 致命潜行模组数据损坏",
+    "stage": 1
+  },
+  {
+    "key": "UI_LTS_toolti_hud_AimBonusPlayer",
+    "original": "Aim Buffed while %1",
+    "translation": "%1 状态下瞄准获得增益",
+    "stage": 1
+  },
+  {
+    "key": "UI_LTS_tooltip_hud_AimTypeBonusProne",
+    "original": "Prone Position",
+    "translation": "卧倒姿态",
+    "stage": 1
+  },
+  {
+    "key": "UI_LTS_tooltip_hud_AimTypeBonusSneaking",
+    "original": "Crouching",
+    "translation": "蹲伏姿态",
+    "stage": 1
+  },
+  {
+    "key": "UI_LTS_tooltipxp_AimBonusPlayer",
+    "original": "Buffed while %1",
+    "translation": "%1 状态下获得增益",
+    "stage": 1
+  },
+  {
+    "key": "UI_LTS_tooltipxp_AimPointsLeft",
+    "original": "Required: %1 Points",
+    "translation": "需求: %1 点数",
+    "stage": 1
+  },
+  {
+    "key": "UI_LTS_tooltipxp_AimTypeBonusProne",
+    "original": "Prone Position",
+    "translation": "卧倒姿态",
+    "stage": 1
+  },
+  {
+    "key": "UI_LTS_tooltipxp_AimTypeBonusSneaking",
+    "original": "Crouching",
+    "translation": "蹲伏姿态",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_SMP_LethalStealth_PronekeyBind",
+    "original": "Prone",
+    "translation": "卧倒键位",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_SMP_LethalStealth_PronekeyBind_tooltip",
+    "original": "Sets the key to prone.",
+    "translation": "设置卧倒动作的按键。",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_SMP_LethalStealth_ShowHud",
+    "original": "Show Posture Hud",
+    "translation": "显示姿态HUD",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_SMP_LethalStealth_ShowHud_tooltip",
+    "original": "Choose if you want to see the posture hud.",
+    "translation": "选择是否显示姿态信息HUD。",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_SMP_LethalStealth_TransparencyHud",
+    "original": "% Transparency of the Posture Hud",
+    "translation": "% 姿态界面透明度",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_SMP_LethalStealth_TransparencyHud_tooltip",
+    "original": "A higher value will increase the Hud transparency.",
+    "translation": "数值越高，界面越透明",
+    "stage": 1
+  }
+]

@@ -1,0 +1,4070 @@
+[
+  {
+    "key": "IGUI_ContainerTitle_ammomaker_BirdFeeder",
+    "original": "Bird Feeder",
+    "translation": "鸟食投放器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CraftCategory_AmmoMaker",
+    "original": "Ammo Maker",
+    "translation": "弹药制造机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CraftCategory_AmmoMakerAmmo",
+    "original": "Ammo Maker Ammo",
+    "translation": "弹药制造机弹药",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CraftCategory_AmmoMakerParts",
+    "original": "Ammo Maker Parts",
+    "translation": "弹药制造机零件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CraftCategory_AmmoMakerRecycle",
+    "original": "Ammo Maker Recycle",
+    "translation": "弹药制造机回收",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SearchMode_Categories_BirdProducts",
+    "original": "Bird Products",
+    "translation": "鸟类产物",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SearchMode_Categories_Casings",
+    "original": "Casings",
+    "translation": "弹壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BagCasingsBottleneckLOld",
+    "original": "Bag Casings Bottleneck L Old",
+    "translation": "旧瓶颈式大口径弹壳包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BagCasingsBottleneckMOld",
+    "original": "Bag Casings Bottleneck M Old",
+    "translation": "旧瓶颈式中口径弹壳包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BagCasingsBottleneckMRimOld",
+    "original": "Bag Casings Bottleneck M Rim Old",
+    "translation": "旧瓶颈式底缘弹壳包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BagCasingsBottleneckSOld",
+    "original": "Bag Casings Bottleneck S Old",
+    "translation": "旧瓶颈式小口径弹壳包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BagCasingsStraightLOld",
+    "original": "Bag Casings Straight L Old",
+    "translation": "旧直筒式大口径弹壳包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BagCasingsStraightLRimOld",
+    "original": "Bag Casings Straight L Rim Old",
+    "translation": "旧直筒式大口径底缘弹壳包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BagCasingsStraightMOld",
+    "original": "Bag Casings Straight M Old",
+    "translation": "旧直筒式中口径弹壳包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BagCasingsStraightMRimOld",
+    "original": "Bag Casings Straight M Rim Old",
+    "translation": "旧直筒式中口径底缘弹壳包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BagCasingsStraightSOld",
+    "original": "Bag Casings Straight S Old",
+    "translation": "旧直筒式小口径弹壳包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BagCasingsStraightSRimOld",
+    "original": "Bag Casings Straight S Rim Old",
+    "translation": "旧直筒式小口径底缘弹壳包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BagHullsFiredShotgunL",
+    "original": "Bag Hulls Fired Shotgun L",
+    "translation": "大口径霰弹枪弹壳包 (已发射)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BagHullsFiredShotgunS",
+    "original": "Bag Hulls Fired Shotgun S",
+    "translation": "小口径霰弹枪弹壳包 (已发射)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_Ball00",
+    "original": "Ball 00",
+    "translation": "00号弹丸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_Balls00",
+    "original": "Balls 00",
+    "translation": "00号鹿弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BirdExcrement",
+    "original": "Bird Excrement",
+    "translation": "鸟粪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BirdFeather",
+    "original": "Bird Feather",
+    "translation": "鸟类羽毛",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BoxBalls00",
+    "original": "Box Balls 00",
+    "translation": "00号鹿弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BoxBulletsHandgunL",
+    "original": "Box Bullets Handgun L",
+    "translation": "大口径手枪子弹盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BoxBulletsHandgunM",
+    "original": "Box Bullets Handgun M",
+    "translation": "中口径手枪子弹盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BoxBulletsHandgunS",
+    "original": "Box Bullets Handgun S",
+    "translation": "小口径手枪子弹盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BoxBulletsRifleL",
+    "original": "Box Bullets Rifle L",
+    "translation": "大口径步枪子弹盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BoxBulletsRifleM",
+    "original": "Box Bullets Rifle M",
+    "translation": "中口径步枪子弹盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BoxBulletsRifleS",
+    "original": "Box Bullets Rifle S",
+    "translation": "小口径步枪子弹盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BoxCasingsBottleneckL",
+    "original": "Box Casings Bottleneck L",
+    "translation": "瓶颈式大口径弹壳盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BoxCasingsBottleneckM",
+    "original": "Box Casings Bottleneck M",
+    "translation": "瓶颈式中口径弹壳盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BoxCasingsBottleneckMRim",
+    "original": "Box Casings Bottleneck M Rim",
+    "translation": "瓶颈式中口径底缘弹壳盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BoxCasingsBottleneckS",
+    "original": "Box Casings Bottleneck S",
+    "translation": "瓶颈式小口径弹壳盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BoxCasingsStraightL",
+    "original": "Box Casings Straight L",
+    "translation": "直筒式大口径弹壳盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BoxCasingsStraightLRim",
+    "original": "Box Casings Straight L Rim",
+    "translation": "直筒式大口径底缘弹壳盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BoxCasingsStraightM",
+    "original": "Box Casings Straight M",
+    "translation": "直筒式中口径弹壳盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BoxCasingsStraightMRim",
+    "original": "Box Casings Straight M Rim",
+    "translation": "直筒式中口径底缘弹壳盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BoxCasingsStraightS",
+    "original": "Box Casings Straight S",
+    "translation": "直筒式小口径弹壳盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BoxCasingsStraightSRim",
+    "original": "Box Casings Straight S Rim",
+    "translation": "直筒式小口径底缘弹壳盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BoxHullsShotgunL",
+    "original": "Box Hulls Shotgun L",
+    "translation": "大口径霰弹枪弹壳盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BoxHullsShotgunS",
+    "original": "Box Hulls Shotgun S",
+    "translation": "小口径霰弹枪弹壳盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BoxSlugs12",
+    "original": "Box Slugs 12",
+    "translation": "12号 霰弹枪独头子弹弹盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BrassCatcherAdvanced",
+    "original": "Brass Catcher Advanced",
+    "translation": "高级弹壳收集器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BrassCatcherImprovised",
+    "original": "Brass Catcher Improvised",
+    "translation": "简易弹壳收集器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BulletHandgunL",
+    "original": "Bullet Handgun L",
+    "translation": "大口径手枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BulletHandgunM",
+    "original": "Bullet Handgun M",
+    "translation": "中口径手枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BulletHandgunS",
+    "original": "Bullet Handgun S",
+    "translation": "小口径手枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BulletRifleL",
+    "original": "Bullet Rifle L",
+    "translation": "大口径步枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BulletRifleM",
+    "original": "Bullet Rifle M",
+    "translation": "中口径步枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BulletRifleS",
+    "original": "Bullet Rifle S",
+    "translation": "小口径步枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_CasingBottleneckL",
+    "original": "Casing Bottleneck L",
+    "translation": "大口径瓶颈弹壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_CasingBottleneckLOld",
+    "original": "Casing Bottleneck L Old",
+    "translation": "旧瓶颈式大口径弹壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_CasingBottleneckM",
+    "original": "Casing Bottleneck M",
+    "translation": "中口径瓶颈弹壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_CasingBottleneckMOld",
+    "original": "Casing Bottleneck M Old",
+    "translation": "旧瓶颈式中口径弹壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_CasingBottleneckMRim",
+    "original": "Casing Bottleneck M Rim",
+    "translation": "中口径带缘瓶颈弹壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_CasingBottleneckMRimOld",
+    "original": "Casing Bottleneck M Rim Old",
+    "translation": "旧瓶颈式中口径底缘弹壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_CasingBottleneckS",
+    "original": "Casing Bottleneck S",
+    "translation": "小口径瓶颈弹壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_CasingBottleneckSOld",
+    "original": "Casing Bottleneck S Old",
+    "translation": "旧瓶颈式小口径弹壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_CasingGrenade",
+    "original": "Casing Grenade",
+    "translation": "榴弹弹壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_CasingGrenadeOld",
+    "original": "Casing Grenade Old",
+    "translation": "旧榴弹弹壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_CasingStraightL",
+    "original": "Casing Straight L",
+    "translation": "大口径直筒弹壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_CasingStraightLOld",
+    "original": "Casing Straight L Old",
+    "translation": "旧直筒式大口径弹壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_CasingStraightLRim",
+    "original": "Casing Straight L Rim",
+    "translation": "大口径带缘直筒弹壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_CasingStraightLRimOld",
+    "original": "Casing Straight L Rim Old",
+    "translation": "旧直筒式大口径底缘弹壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_CasingStraightM",
+    "original": "Casing Straight M",
+    "translation": "中口径直筒弹壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_CasingStraightMOld",
+    "original": "Casing Straight M Old",
+    "translation": "旧直筒式中口径弹壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_CasingStraightMRim",
+    "original": "Casing Straight M Rim",
+    "translation": "中口径带缘直筒弹壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_CasingStraightMRimOld",
+    "original": "Casing Straight M Rim Old",
+    "translation": "旧直筒式中口径底缘弹壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_CasingStraightS",
+    "original": "Casing Straight S",
+    "translation": "小口径直筒弹壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_CasingStraightSOld",
+    "original": "Casing Straight S Old",
+    "translation": "旧直筒式小口径弹壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_CasingStraightSRim",
+    "original": "Casing Straight S Rim",
+    "translation": "小口径带缘直筒弹壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_CasingStraightSRimOld",
+    "original": "Casing Straight S Rim Old",
+    "translation": "旧直筒式小口径底缘弹壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_CharcoalPowder",
+    "original": "Charcoal Powder",
+    "translation": "木炭粉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_FilterPaper",
+    "original": "Filter Paper",
+    "translation": "滤纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_GunPowderGrains",
+    "original": "Gunpowder Grains",
+    "translation": "火药颗粒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_GunPowderScale",
+    "original": "Gunpowder Scale",
+    "translation": "火药秤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_HullFiredShotgunL",
+    "original": "Hull Fired Shotgun L",
+    "translation": "已发射的大口径霰弹壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_HullFiredShotgunS",
+    "original": "Hull Fired Shotgun S",
+    "translation": "已发射的小口径霰弹壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_HullShotgunL",
+    "original": "Hull Shotgun L",
+    "translation": "霰弹壳 L型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_HullShotgunS",
+    "original": "Hull Shotgun S",
+    "translation": "霰弹壳 S型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_JewelryChain",
+    "original": "Jewelry Chain",
+    "translation": "珠宝链条",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_Mold",
+    "original": "Mold",
+    "translation": "模具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_MoldBalls00",
+    "original": "Mold Balls 00",
+    "translation": "00号弹丸模具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_MoldBulletsHandgunL",
+    "original": "Mold Bullets Handgun L",
+    "translation": "手枪大口径子弹模具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_MoldBulletsHandgunM",
+    "original": "Mold Bullets Handgun M",
+    "translation": "手枪中口径子弹模具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_MoldBulletsHandgunS",
+    "original": "Mold Bullets Handgun S",
+    "translation": "手枪小口径子弹模具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_MoldBulletsRifleL",
+    "original": "Mold Bullets Rifle L",
+    "translation": "步枪大口径子弹模具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_MoldBulletsRifleM",
+    "original": "Mold Bullets Rifle M",
+    "translation": "步枪中口径子弹模具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_MoldBulletsRifleS",
+    "original": "Mold Bullets Rifle S",
+    "translation": "步枪小口径子弹模具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_MoldSlugs12",
+    "original": "Mold Slugs 12",
+    "translation": "12号独头弹模具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_NA",
+    "original": "N/A",
+    "translation": "无",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_Nitre",
+    "original": "Nitre",
+    "translation": "硝石",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_PolishingCompound",
+    "original": "Polishing Compound",
+    "translation": "抛光剂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_PotForgedOfBirdExcrement",
+    "original": "Pot of Bird Excrement",
+    "translation": "鸟粪罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_PotOfBirdExcrement",
+    "original": "Pot of Bird Excrement",
+    "translation": "鸟类排泄物罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_Projectile40HE",
+    "original": "Projectile 40 HE",
+    "translation": "40mm 高爆弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_Projectile40INC",
+    "original": "Projectile 40 INC",
+    "translation": "40mm 燃烧弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_RecPlastic",
+    "original": "Recycled Plastic",
+    "translation": "再生塑料",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_ReloadingPressBase",
+    "original": "Reloading Press Base",
+    "translation": "重装底座",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_ReloadingPressBlack",
+    "original": "Reloading Press Black",
+    "translation": "重装台 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_ReloadingPressBlue",
+    "original": "Reloading Press Blue",
+    "translation": "重装台 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_ReloadingPressBrown",
+    "original": "Reloading Press Brown",
+    "translation": "重装台 (棕)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_ReloadingPressCyan",
+    "original": "Reloading Press Cyan",
+    "translation": "重装台 (青)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_ReloadingPressDiePlate",
+    "original": "Reloading Press Die Plate",
+    "translation": "重装模具板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_ReloadingPressDieSet",
+    "original": "Reloading Press Die Set",
+    "translation": "重装模具组",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_ReloadingPressGreen",
+    "original": "Reloading Press Green",
+    "translation": "重装台 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_ReloadingPressGrey",
+    "original": "Reloading Press Grey",
+    "translation": "重装台 (灰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_ReloadingPressHandle",
+    "original": "Reloading Press Handle",
+    "translation": "重装手柄",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_ReloadingPressLightBlue",
+    "original": "Reloading Press Light Blue",
+    "translation": "重装台 (浅蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_ReloadingPressLightBrown",
+    "original": "Reloading Press Light Brown",
+    "translation": "重装台 (浅棕)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_ReloadingPressLinkage",
+    "original": "Reloading Press Linkage",
+    "translation": "重装连杆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_ReloadingPressOrange",
+    "original": "Reloading Press Orange",
+    "translation": "重装台 (橙)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_ReloadingPressPink",
+    "original": "Reloading Press Pink",
+    "translation": "重装台 (粉)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_ReloadingPressPurple",
+    "original": "Reloading Press Purple",
+    "translation": "重装台 (紫)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_ReloadingPressRed",
+    "original": "Reloading Press Red",
+    "translation": "重装台 (红)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_ReloadingPressTurquoise",
+    "original": "Reloading Press Turquoise",
+    "translation": "重装台 (青绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_ReloadingPressWhite",
+    "original": "Reloading Press White",
+    "translation": "重装台 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_ReloadingPressYellow",
+    "original": "Reloading Press Yellow",
+    "translation": "重装台 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_Slug12",
+    "original": "Slug 12",
+    "translation": "12号独头弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_Sulfur",
+    "original": "Sulfur",
+    "translation": "硫磺",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Convert100Ball00ToBalls00",
+    "original": "Convert 100 'Ball 00' to 'Balls 00'",
+    "translation": "将 100个 00号鹿弹 转换为 00号鹿弹堆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Convert1Ball00ToBalls00",
+    "original": "Convert 1 'Ball 00' to 'Balls 00'",
+    "translation": "将 1个 00号鹿弹堆 转换为 00号鹿弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DisassembleAmmo",
+    "original": "Disassemble Ammo",
+    "translation": "拆解弹药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DissolveBirdExcrement",
+    "original": "Dissolve Bird Excrement",
+    "translation": "溶解鸟粪",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ExtractNitre",
+    "original": "Extract Nitre",
+    "translation": "提取硝石",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ExtractSulfurFromStones",
+    "original": "Extract Sulfur from Stones",
+    "translation": "从石头中提取硫磺",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make10Buck00",
+    "original": "Make 10 bore 00 buckshot",
+    "translation": "制作 10号口径 00号鹿弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make10x25Auto",
+    "original": "Make 10mm Auto",
+    "translation": "制作 10mm 自动手枪弹药药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make12Buck00",
+    "original": "Make 12 bore 00 buckshot",
+    "translation": "制作 12号铅径 00号鹿弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make12Slug",
+    "original": "Make 12 bore slug shell",
+    "translation": "制作 12号铅径 独头子弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make20Buck00",
+    "original": "Make 20 bore 00 buckshot",
+    "translation": "制作 20号口径 00号鹿弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make223Rem",
+    "original": "Make .223 Remington",
+    "translation": "制作 .223 Rem",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make22LR",
+    "original": "Make .22 LR",
+    "translation": "制作 .22 LR",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make25ACP",
+    "original": "Make .25 ACP",
+    "translation": "制作 .25 ACP",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make3006Spring",
+    "original": "Make .30-06 Springfield",
+    "translation": "制作 .30-06 Spring",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make3030Win",
+    "original": "Make .30-30 Winchester",
+    "translation": "制作 .30-30 Win",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make303British",
+    "original": "Make .303 British",
+    "translation": "制作 .303 British",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make308Win",
+    "original": "Make .308 Winchester",
+    "translation": "制作 .308 Win",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make30Carbine",
+    "original": "Make .30 Carbine",
+    "translation": "制作 .30 Carbine",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make32ACP",
+    "original": "Make .32 ACP",
+    "translation": "制作 .32 ACP",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make357Mag",
+    "original": "Make .357 Magnum",
+    "translation": "制作 .357 Mag",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make380ACP",
+    "original": "Make .380 ACP",
+    "translation": "制作 .380 ACP",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make38SP",
+    "original": "Make .38 Special",
+    "translation": "制作 .38 SP",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make40SW",
+    "original": "Make .40 S&W",
+    "translation": "制作 .40 S&W",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make40mmHE",
+    "original": "Make 40mm HE grenade",
+    "translation": "制作 40mm高爆弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make40mmINC",
+    "original": "Make 40mm INC grenade",
+    "translation": "制作 40mm燃烧弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make410Buck00",
+    "original": "Make .410 bore 00 buckshot",
+    "translation": "制作 .410口径 00号鹿弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make4440WCF",
+    "original": "Make .44-40 Winchester",
+    "translation": "制作 .44-40 WCF",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make44Mag",
+    "original": "Make .44 Magnum",
+    "translation": "制作 .44 Mag",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make4570Gov",
+    "original": "Make .45-70 Government",
+    "translation": "制作 .45-70 Gov",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make45ACP",
+    "original": "Make .45 ACP",
+    "translation": "制作 .45 ACP",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make45LC",
+    "original": "Make .45 Colt",
+    "translation": "制作 .45 LC",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make4Buck00",
+    "original": "Make 4 bore 00 buckshot",
+    "translation": "制作 4号铅径 00号鹿弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make50AE",
+    "original": "Make .50 Action Express",
+    "translation": "制作 .50 AE",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make50BMG",
+    "original": "Make .50 BMG",
+    "translation": "制作 .50 BMG",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make545x39",
+    "original": "Make 5.45x39mm",
+    "translation": "制作 5.45x39",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make556x45NATO",
+    "original": "Make 5.56x45mm NATO",
+    "translation": "制作 5.56x45 NATO",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make57x28",
+    "original": "Make 5.7x28mm",
+    "translation": "制作 5.7x28",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make58x42",
+    "original": "Make 5.8x42mm",
+    "translation": "制作 5.8x42mm子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make65x50SRAris",
+    "original": "Make 6.5x50mmSR Arisaka",
+    "translation": "制作 6.5x50SR Aris",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make65x52Carc",
+    "original": "Make 6.5x52mm Carcano",
+    "translation": "制作 6.5x52 Carc",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make75x54",
+    "original": "Make 7.5x54mm",
+    "translation": "制作 7.5x54mm子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make762x25Tok",
+    "original": "Make 7.62x25mm Tokarev",
+    "translation": "制作 7.62x25 Tok",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make762x38RNag",
+    "original": "Make 7.62x38mmR",
+    "translation": "制作 7.62x38 R Nag",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make762x39",
+    "original": "Make 7.62x39mm",
+    "translation": "制作 7.62x39",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make762x51NATO",
+    "original": "Make 7.62x51mm NATO",
+    "translation": "制作 7.62x51 NATO",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make762x54R",
+    "original": "Make 7.62x54mmR",
+    "translation": "制作 7.62x54 R",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make792x33Kurz",
+    "original": "Make 7.92x33mm Kurz",
+    "translation": "制作 7.92x33 Kurz",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make792x57Maus",
+    "original": "Make 7.92x57mm Mauser",
+    "translation": "制作 7.92x57 Maus",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make86x43BLK",
+    "original": "Make 8.6mm Blackout",
+    "translation": "制作 8.6mm 消音弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make8x27RLeb",
+    "original": "Make 8x27mmR Lebel",
+    "translation": "制作 8x27mm 凸缘 勒贝尔弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make8x50RLeb",
+    "original": "Make 8x50mmR Lebel",
+    "translation": "制作 8x50mm 凸缘 勒贝尔弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make9x18Mak",
+    "original": "Make 9x18mm Makarov",
+    "translation": "制作 9x18 Mak",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make9x19Para",
+    "original": "Make 9mm Luger",
+    "translation": "制作 9mm 鲁格弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make9x25Maus",
+    "original": "Make 9x25mm Mauser",
+    "translation": "制作 9x25 Maus",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make9x39",
+    "original": "Make 9x39mm",
+    "translation": "制作 9x39",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBalls00",
+    "original": "Make Balls 00",
+    "translation": "制作 00号鹿弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBrassCatcherAdvanced",
+    "original": "Make Brass Catcher Advanced",
+    "translation": "制作高级弹壳收集器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBrassCatcherImprovised",
+    "original": "Make Brass Catcher Improvised",
+    "translation": "制作简易弹壳收集器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBulletsHandgunL",
+    "original": "Make Bullets Handgun L",
+    "translation": "制作 大口径手枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBulletsHandgunM",
+    "original": "Make Bullets Handgun M",
+    "translation": "制作 中口径手枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBulletsHandgunS",
+    "original": "Make Bullets Handgun S",
+    "translation": "制作 小口径手枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBulletsRifleL",
+    "original": "Make Bullets Rifle L",
+    "translation": "制作 大口径步枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBulletsRifleM",
+    "original": "Make Bullets Rifle M",
+    "translation": "制作 中口径步枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBulletsRifleS",
+    "original": "Make Bullets Rifle S",
+    "translation": "制作 小口径步枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCasingGrenade",
+    "original": "Make Casing Grenade",
+    "translation": "制作榴弹弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCasingsBottleneckL",
+    "original": "Make Casings Bottleneck L",
+    "translation": "制作 瓶颈式大口径弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCasingsBottleneckM",
+    "original": "Make Casings Bottleneck M",
+    "translation": "制作 瓶颈式中口径弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCasingsBottleneckMRim",
+    "original": "Make Casings Bottleneck M Rim",
+    "translation": "制作 瓶颈式中口径底缘弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCasingsBottleneckS",
+    "original": "Make Casings Bottleneck S",
+    "translation": "制作 瓶颈式小口径弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCasingsStraightL",
+    "original": "Make Casings Straight L",
+    "translation": "制作 直筒式大口径弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCasingsStraightLRim",
+    "original": "Make Casings Straight L Rim",
+    "translation": "制作 直筒式大口径底缘弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCasingsStraightM",
+    "original": "Make Casings Straight M",
+    "translation": "制作 直筒式中口径弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCasingsStraightMRim",
+    "original": "Make Casings Straight M Rim",
+    "translation": "制作 直筒式中口径底缘弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCasingsStraightS",
+    "original": "Make Casings Straight S",
+    "translation": "制作 直筒式小口径弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCasingsStraightSRim",
+    "original": "Make Casings Straight S Rim",
+    "translation": "制作 直筒式小口径底缘弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCharcoalPowder",
+    "original": "Make Charcoal Powder",
+    "translation": "制作木炭粉",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeFilterPaper",
+    "original": "Make Filter Paper",
+    "translation": "制作滤纸",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeGunpowder",
+    "original": "Make Gunpowder",
+    "translation": "制作火药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeGunpowderScale",
+    "original": "Make Gunpowder Scale",
+    "translation": "制作火药秤",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeHullsShotgunL",
+    "original": "Make Hulls Shotgun L",
+    "translation": "制作 大口径霰弹枪弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeHullsShotgunS",
+    "original": "Make Hulls Shotgun S",
+    "translation": "制作 小口径霰弹枪弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeMold",
+    "original": "Make Mold",
+    "translation": "制作模具",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeMoldBullets",
+    "original": "Make Mold Bullets",
+    "translation": "制作子弹模具",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePolishingCompound",
+    "original": "Make Polishing Compound",
+    "translation": "制作 抛光剂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeProjectile40HE",
+    "original": "Make Projectile 40 HE",
+    "translation": "制作 40mm 高爆弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeProjectile40INC",
+    "original": "Make Projectile 40 INC",
+    "translation": "制作 40mm 燃烧弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeReloadingPress",
+    "original": "Make Reloading Press",
+    "translation": "制作 重装台",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeReloadingPressBase",
+    "original": "Make Reloading Press Base",
+    "translation": "制作 重装底座",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeReloadingPressDiePlate",
+    "original": "Make Reloading Press Die Plate",
+    "translation": "制作 重装模具板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeReloadingPressDieSet",
+    "original": "Make Reloading Press Die Set",
+    "translation": "制作 重装模具组",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeReloadingPressHandle",
+    "original": "Make Reloading Press Handle",
+    "translation": "制作 重装手柄",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeReloadingPressLinkage",
+    "original": "Make Reloading Press Linkage",
+    "translation": "制作 重装连杆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSlugs12",
+    "original": "Make Slugs 12",
+    "translation": "制作 12号铅径 霰弹枪独头子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PackAmmoParts",
+    "original": "Pack Ammo Parts",
+    "translation": "打包弹药部件",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PolishCasing",
+    "original": "Polish Casing",
+    "translation": "刨光弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce10Buck00",
+    "original": "Produce 10 bore 00 buckshots",
+    "translation": "制作 10号口径 00号鹿弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce10x25Auto",
+    "original": "Produce 10mm Auto",
+    "translation": "制作 10mm 自动手枪弹药药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce12Buck00",
+    "original": "Produce 12 bore 00 buckshots",
+    "translation": "制作 12号铅径 00号鹿弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce12Slug",
+    "original": "Produce 12 bore slug shells",
+    "translation": "制作 12号铅径 独头子弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce20Buck00",
+    "original": "Produce 20 bore 00 buckshots",
+    "translation": "制作 20号口径 00号鹿弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce223Rem",
+    "original": "Produce .223 Remington",
+    "translation": "制作 .223 雷明顿子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce22LR",
+    "original": "Produce .22 LR",
+    "translation": "制作 .22 长步枪弹药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce25ACP",
+    "original": "Produce .25 ACP",
+    "translation": "制作 .25 自动手枪弹药药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce3006Spring",
+    "original": "Produce .30-06 Springfield",
+    "translation": "制作 .30-06 斯普林菲尔德子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce3030Win",
+    "original": "Produce .30-30 Winchester",
+    "translation": "制作 .30-30 温彻斯特子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce303British",
+    "original": "Produce .303 British",
+    "translation": "制作 .303 英国制式子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce308Win",
+    "original": "Produce .308 Winchester",
+    "translation": "制作 .308 温彻斯特子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce30Carbine",
+    "original": "Produce .30 Carbine",
+    "translation": "制作 .30 卡宾枪弹药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce32ACP",
+    "original": "Produce .32 ACP",
+    "translation": "制作 .32 自动手枪弹药药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce357Mag",
+    "original": "Produce .357 Magnum",
+    "translation": "制作 .357 马格南子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce380ACP",
+    "original": "Produce .380 ACP",
+    "translation": "制作 .380 自动手枪弹药药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce38SP",
+    "original": "Produce .38 Special",
+    "translation": "制作 .38 特种弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce40SW",
+    "original": "Produce .40 S&W",
+    "translation": "制作 .40 史密斯威森子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce410Buck00",
+    "original": "Produce .410 bore 00 buckshots",
+    "translation": "制作 .410口径 00号鹿弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce4440WCF",
+    "original": "Produce .44-40 Winchester",
+    "translation": "制作 .40-44 温彻斯特子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce44Mag",
+    "original": "Produce .44 Magnum",
+    "translation": "制作 .44 马格南子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce4570Gov",
+    "original": "Produce .45-70 Government",
+    "translation": "制作 .45-70 政府弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce45ACP",
+    "original": "Produce .45 ACP",
+    "translation": "制作 .45 自动手枪弹药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce45LC",
+    "original": "Produce .45 Colt",
+    "translation": "制作 .45 柯尔特子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce4Buck00",
+    "original": "Produce 4 bore 00 buckshots",
+    "translation": "制作 4号铅径 00号鹿弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce50AE",
+    "original": "Produce .50 Action Express",
+    "translation": "制作 .50 动作快枪弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce50BMG",
+    "original": "Produce .50 BMG",
+    "translation": "制作 .50 勃朗宁机枪弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce545x39",
+    "original": "Produce 5.45x39mm",
+    "translation": "制作 5.45x39mm 子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce556x45NATO",
+    "original": "Produce 5.56x45mm NATO",
+    "translation": "制作 5.56x45mm 北约弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce57x28",
+    "original": "Produce 5.7x28mm",
+    "translation": "制作 5.7x28mm 子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce58x42",
+    "original": "Produce 5.8x42mm",
+    "translation": "制作 5.8x42mm 子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce65x50SRAris",
+    "original": "Produce 6.5x50mmSR Arisaka",
+    "translation": "制作 6.5x50mmSR 有坂弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce65x52Carc",
+    "original": "Produce 6.5x52mm Carcano",
+    "translation": "制作 6.5x52mm 卡尔卡诺弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce75x54",
+    "original": "Produce 7.5x54mm",
+    "translation": "制作 7.5x54mm 子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce762x25Tok",
+    "original": "Produce 7.62x25mm Tokarev",
+    "translation": "制作 7.62x25mm 诺卡列夫弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce762x38RNag",
+    "original": "Produce 7.62x38mmR",
+    "translation": "制作 7.62x38mm 凸缘弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce762x39",
+    "original": "Produce 7.62x39mm",
+    "translation": "制作 7.62x39mm 子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce762x51NATO",
+    "original": "Produce 7.62x51mm NATO",
+    "translation": "制作 7.62x51mm 北约弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce762x54R",
+    "original": "Produce 7.62x54mmR",
+    "translation": "制作 7.62x54mm 凸缘弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce792x33Kurz",
+    "original": "Produce 7.92x33mm Kurz",
+    "translation": "制作 7.92x33mm 短弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce792x57Maus",
+    "original": "Produce 7.92x57mm Mauser",
+    "translation": "制作 7.92x57mm 毛瑟弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce86x43BLK",
+    "original": "Produce 8.6mm Blackout",
+    "translation": "制作 8.6mm 消音弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce8x27RLeb",
+    "original": "Produce 8x27mmR Lebel",
+    "translation": "制作 8x27mm 凸缘 勒贝尔弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce8x50RLeb",
+    "original": "Produce 8x50mmR Lebel",
+    "translation": "制作 8x50mm 凸缘 勒贝尔弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce9x18Mak",
+    "original": "Produce 9x18mm Makarov",
+    "translation": "制作 9x18mm 马卡洛夫弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce9x19Para",
+    "original": "Produce 9mm Luger",
+    "translation": "制作 9mm 鲁格弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce9x25Maus",
+    "original": "Produce 9x25mm Mauser",
+    "translation": "制作 9x25mm 毛瑟弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Produce9x39",
+    "original": "Produce 9x39mm",
+    "translation": "制作 9x39mm 子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecycleBalls00",
+    "original": "Recycle Balls 00",
+    "translation": "回收 00号鹿弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecycleBulletsHandgunL",
+    "original": "Recycle Bullets Handgun L",
+    "translation": "回收 大口径手枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecycleBulletsHandgunM",
+    "original": "Recycle Bullets Handgun M",
+    "translation": "回收 中口径手枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecycleBulletsHandgunS",
+    "original": "Recycle Bullets Handgun S",
+    "translation": "回收 小口径手枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecycleBulletsRifleL",
+    "original": "Recycle Bullets Rifle L",
+    "translation": "回收 大口径步枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecycleBulletsRifleM",
+    "original": "Recycle Bullets Rifle M",
+    "translation": "回收 中口径步枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecycleBulletsRifleS",
+    "original": "Recycle Bullets Rifle S",
+    "translation": "回收 小口径步枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecycleCasingGrenade",
+    "original": "Recycle Casing Grenade",
+    "translation": "回收榴弹弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecycleCasingsBottleneckL",
+    "original": "Recycle Casings Bottleneck L",
+    "translation": "回收 瓶颈式大口径底缘弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecycleCasingsBottleneckM",
+    "original": "Recycle Casings Bottleneck M",
+    "translation": "回收 瓶颈式中口径弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecycleCasingsBottleneckMRim",
+    "original": "Recycle Casings Bottleneck M Rim",
+    "translation": "回收 瓶颈式小口径底缘弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecycleCasingsBottleneckS",
+    "original": "Recycle Casings Bottleneck S",
+    "translation": "回收 瓶颈式小口径弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecycleCasingsStraightL",
+    "original": "Recycle Casings Straight L",
+    "translation": "回收 直筒式大口径弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecycleCasingsStraightLRim",
+    "original": "Recycle Casings Straight L Rim",
+    "translation": "回收 直筒式大口径底缘弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecycleCasingsStraightM",
+    "original": "Recycle Casings Straight M",
+    "translation": "回收 直筒式中口径弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecycleCasingsStraightMRim",
+    "original": "Recycle Casings Straight M Rim",
+    "translation": "回收 直筒式中口径底缘弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecycleCasingsStraightS",
+    "original": "Recycle Casings Straight S",
+    "translation": "回收 直筒式小口径弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecycleCasingsStraightSRim",
+    "original": "Recycle Casings Straight S Rim",
+    "translation": "回收 直筒式小口径底缘弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecycleHullsShotgunL",
+    "original": "Recycle Hulls Shotgun L",
+    "translation": "回收 大口径霰弹枪弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecycleHullsShotgunS",
+    "original": "Recycle Hulls Shotgun S",
+    "translation": "回收 小口径霰弹枪弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecycleJewelryChain",
+    "original": "Recycle Jewelry Chain",
+    "translation": "回收珠宝链",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecyclePlastic",
+    "original": "Recycle Plastic",
+    "translation": "回收塑料",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecycleSlugs12",
+    "original": "Recycle Slugs 12",
+    "translation": "回收 12号 霰弹枪独头子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RepaintReloadingPress",
+    "original": "Repaint Reloading Press",
+    "translation": "重新喷涂重装台",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RepairHullsFiredShotgunL",
+    "original": "Repair Hulls Fired Shotgun L",
+    "translation": "修复 已发射大口径霰弹枪弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RepairHullsFiredShotgunS",
+    "original": "Repair Hulls Fired Shotgun S",
+    "translation": "修复 已发射小口径霰弹枪弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnpackAmmoParts",
+    "original": "Unpack Ammo Parts",
+    "translation": "拆包弹药部件",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WeighGunpowderGrains",
+    "original": "Weigh Gunpowder Grains",
+    "translation": "称量火药颗粒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WeighGunpowderUnit",
+    "original": "Weigh Gunpowder Unit",
+    "translation": "称量火药单位",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker",
+    "original": "Ammo Maker Options",
+    "translation": "弹药制造机选项",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_AllowConvertRecipes",
+    "original": "Allow Convert Recipes",
+    "translation": "允许转换配方",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_AllowConvertRecipes_tooltip",
+    "original": "Allow ammo conversion recipes of supported mods",
+    "translation": "允许支持的模组中的弹药转换配方",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_BirdExSpawnMax",
+    "original": "Bird Excrement Spawn Max",
+    "translation": "鸟粪生成最大值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_BirdExSpawnMax_tooltip",
+    "original": "Maximum spawn amount per pile (foraging)",
+    "translation": "每堆鸟粪的最大生成数量 (搜寻)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_BirdExSpawnMin",
+    "original": "Bird Excrement Spawn Min",
+    "translation": "鸟粪生成最小值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_BirdExSpawnMin_tooltip",
+    "original": "Minimum spawn amount per pile (foraging)",
+    "translation": "每堆鸟粪的最小生成数量 (搜寻)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_BirdExYield",
+    "original": "Bird Excrement Yield",
+    "translation": "鸟粪产量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_BirdExYield_tooltip",
+    "original": "Bird excrement per seed (bird feeder)",
+    "translation": "每颗种子的鸟粪产量 (喂鸟器)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_BirdFeatherSpawnMax",
+    "original": "Bird Feather Spawn Max",
+    "translation": "羽毛最大生成量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_BirdFeatherSpawnMax_tooltip",
+    "original": "Maximum spawn amount per pile (foraging)",
+    "translation": "每堆最大生成量 (搜寻)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_BirdFeatherSpawnMin",
+    "original": "Bird Feather Spawn Min",
+    "translation": "羽毛最小生成量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_BirdFeatherSpawnMin_tooltip",
+    "original": "Minimum spawn amount per pile (foraging)",
+    "translation": "每堆最小生成量 (搜寻)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_CasingsSpawnMax",
+    "original": "Casings Spawn Max",
+    "translation": "弹壳生成最大值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_CasingsSpawnMax_tooltip",
+    "original": "Maximum spawn amount per stack (foraging)",
+    "translation": "每堆弹壳的最大生成数量 (搜寻)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_CasingsSpawnMin",
+    "original": "Casings Spawn Min",
+    "translation": "弹壳生成最小值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_CasingsSpawnMin_tooltip",
+    "original": "Minimum spawn amount per stack (foraging)",
+    "translation": "每堆弹壳的最小生成数量 (搜寻)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceArmyBunkerStorage",
+    "original": "Chance Army Bunker Storage",
+    "translation": "军用掩体生成内容物概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceArmyBunkerStorage_tooltip",
+    "original": "Spawns all old casings and shotgun hulls",
+    "translation": "生成所有旧弹壳盒霰弹枪弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceArmyStorageAmmunition",
+    "original": "Chance Army Storage Ammunition",
+    "translation": "军用储物箱包含弹药概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceArmyStorageAmmunition_tooltip",
+    "original": "Spawns all ammo parts",
+    "translation": "生成所有弹药部件",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceArmySurplusMisc",
+    "original": "Chance Army Surplus Misc",
+    "translation": "军用物资包含杂物概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceArmySurplusMisc_tooltip",
+    "original": "Spawns all ammo parts",
+    "translation": "生成所有弹药部件",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceBedroomDresserRedneck",
+    "original": "Chance Bedroom Dresser Redneck",
+    "translation": "乡村风格卧室梳妆台概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceBedroomDresserRedneck_tooltip",
+    "original": "Spawns all old casings and shotgun hulls except grenade category",
+    "translation": "生成所有旧弹壳和霰弹枪弹壳 (榴弹类除外)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceBedroomSidetable",
+    "original": "Chance Bedroom Sidetable",
+    "translation": "卧室边桌概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceBedroomSidetableClassy",
+    "original": "Chance Bedroom Sidetable Classy",
+    "translation": "高档卧室边桌概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceBedroomSidetableClassy_tooltip",
+    "original": "Spawns old pistol and revolver casings",
+    "translation": "生成旧手枪和左轮手枪弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceBedroomSidetableRedneck",
+    "original": "Chance Bedroom Sidetable Redneck",
+    "translation": "乡村风格卧室边桌概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceBedroomSidetableRedneck_tooltip",
+    "original": "Spawns old pistol and revolver casings",
+    "translation": "生成旧手枪和左轮手枪弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceBedroomSidetable_tooltip",
+    "original": "Spawns old pistol and revolver casings",
+    "translation": "生成旧手枪和左轮手枪弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceDresserGeneric",
+    "original": "Chance Dresser Generic",
+    "translation": "普通梳妆台概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceDresserGeneric_tooltip",
+    "original": "Spawns old pistol and revolver casings",
+    "translation": "生成旧手枪和左轮手枪弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceDrugLabGuns",
+    "original": "Chance Drug Lab Guns",
+    "translation": "毒品实验室生成枪械概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceDrugLabGuns_tooltip",
+    "original": "Spawns all ammo parts except grenade category",
+    "translation": "生成所有弹药部件 (榴弹类除外)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceDrugShackWeapons",
+    "original": "Chance Drug Shack Weapons",
+    "translation": "毒品窝点武器概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceDrugShackWeapons_tooltip",
+    "original": "Spawns all old casings and shotgun hulls except grenade category",
+    "translation": "生成所有旧弹壳和霰弹枪弹壳 (榴弹类除外)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceFirearmWeapons",
+    "original": "Chance Firearm Weapons",
+    "translation": "枪械武器概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceFirearmWeapons_Late",
+    "original": "Chance Firearm Weapons Late",
+    "translation": "后期枪械概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceFirearmWeapons_Late_tooltip",
+    "original": "Spawns all ammo parts except grenade category",
+    "translation": "生成所有弹药部件 (榴弹类除外)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceFirearmWeapons_Mid",
+    "original": "Chance Firearm Weapons Mid",
+    "translation": "中期枪械概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceFirearmWeapons_Mid_tooltip",
+    "original": "Spawns all ammo parts except grenade category",
+    "translation": "生成所有弹药部件 (榴弹类除外)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceFirearmWeapons_tooltip",
+    "original": "Spawns all ammo parts except grenade category",
+    "translation": "生成所有弹药部件 (榴弹类除外)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceGarageFirearms",
+    "original": "Chance Garage Firearms",
+    "translation": "车库生成枪械概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceGarageFirearms_tooltip",
+    "original": "Spawns all old casings and shotgun hulls except grenade category",
+    "translation": "生成所有旧弹壳和霰弹枪弹壳 (榴弹类除外)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceGunStoreAmmunition",
+    "original": "Chance Gun Store Ammunition",
+    "translation": "枪械商店生成弹药概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceGunStoreAmmunition_tooltip",
+    "original": "Spawns all ammo parts except grenade category",
+    "translation": "生成所有弹药部件 (榴弹类除外)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceGunStoreGuns",
+    "original": "Chance Gun Store Guns",
+    "translation": "枪械商店生成枪械概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceGunStoreGuns_tooltip",
+    "original": "Spawns all ammo parts except grenade category",
+    "translation": "生成所有弹药部件 (榴弹类除外)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceGunStoreMagsAmmo",
+    "original": "Chance Gun Store Mags Ammo",
+    "translation": "枪械商店生成弹匣概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceGunStoreMagsAmmo_tooltip",
+    "original": "Spawns all ammo parts except grenade category",
+    "translation": "生成所有弹药部件 (榴弹类除外)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceGunStorePistols",
+    "original": "Chance Gun Store Pistols",
+    "translation": "枪械商店生成手枪概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceGunStorePistols_tooltip",
+    "original": "Spawns pistol and revolver related ammo parts",
+    "translation": "生成手枪和左轮手枪相关弹药部件",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceGunStoreRifles",
+    "original": "Chance Gun Store Rifles",
+    "translation": "枪械商店步枪概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceGunStoreRifles_tooltip",
+    "original": "Spawns rifle related ammo parts",
+    "translation": "生成步枪相关弹药部件",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceGunStoreShotguns",
+    "original": "Chance Gun Store Shotguns",
+    "translation": "枪械商店生成霰弹枪概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceGunStoreShotguns_tooltip",
+    "original": "Spawns shotgun related ammo parts",
+    "translation": "生成霰弹枪相关弹药部件",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceHunter",
+    "original": "Chance Hunter",
+    "translation": "猎人元事件概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceHunter_tooltip",
+    "original": "Spawns old rifle casings and shotgun hulls",
+    "translation": "生成旧步枪弹壳和霰弹枪弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceHuntingLockers",
+    "original": "Chance Hunting Lockers",
+    "translation": "狩猎储物柜概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceHuntingLockers_tooltip",
+    "original": "Spawns rifle and shotgun related ammo parts",
+    "translation": "生成步枪和霰弹枪相关弹药部件",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceLockerArmyBedroomHome",
+    "original": "Chance Locker Army Bedroom Home",
+    "translation": "军队卧室家用储物柜概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceLockerArmyBedroomHome_tooltip",
+    "original": "Spawns all old casings and shotgun hulls",
+    "translation": "生成所有旧弹壳和霰弹枪弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChancePlankStashGun",
+    "original": "Chance Plank Stash Gun",
+    "translation": "木板箱藏匿枪械概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChancePlankStashGun_tooltip",
+    "original": "Spawns old pistol and revolver casings",
+    "translation": "生成旧手枪和左轮手枪弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChancePoliceEvidence",
+    "original": "Chance Police Evidence",
+    "translation": "警察证物概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChancePoliceEvidence_tooltip",
+    "original": "Spawns all old casings and shotgun hulls",
+    "translation": "生成所有旧弹壳和霰弹枪弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChancePoliceStorageAmmunition",
+    "original": "Chance Police Storage Ammunition",
+    "translation": "警用储物柜生成弹药概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChancePoliceStorageAmmunition_tooltip",
+    "original": "Spawns all ammo parts except grenade category",
+    "translation": "生成所有弹药部件 (榴弹类除外)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChancePoliceStorageGuns",
+    "original": "Chance Police Storage Guns",
+    "translation": "警用储物柜生成枪械概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChancePoliceStorageGuns_tooltip",
+    "original": "Spawns all ammo parts except grenade category",
+    "translation": "生成所有弹药部件 (榴弹类除外)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChancePrisonArmoryShotguns",
+    "original": "Chance Prison Armory Shotguns",
+    "translation": "监狱军械库生成霰弹枪概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChancePrisonArmoryShotguns_tooltip",
+    "original": "Spawns old shotgun hulls",
+    "translation": "生成旧霰弹枪弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceSecurityDesk",
+    "original": "Chance Security Desk",
+    "translation": "安保办公桌概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceSecurityDesk_tooltip",
+    "original": "Spawns old pistol and revolver casings",
+    "translation": "生成旧手枪和左轮手枪弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceSecurityLockers",
+    "original": "Chance Security Lockers",
+    "translation": "安保储物柜概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceSecurityLockers_tooltip",
+    "original": "Spawns old pistol and revolver casings",
+    "translation": "生成旧手枪和左轮手枪弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceWardrobeRedneck",
+    "original": "Chance Wardrobe Redneck",
+    "translation": "乡村风格衣柜概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ChanceWardrobeRedneck_tooltip",
+    "original": "Spawns all ammo parts except grenade category",
+    "translation": "生成所有弹药部件 (榴弹类除外)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_DroppedCasingsLifetime",
+    "original": "Dropped Casings Lifetime",
+    "translation": "掉落弹壳存在时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_DroppedCasingsLifetime_tooltip",
+    "original": "Hours until dropped casings are removed",
+    "translation": "掉落弹壳被移除前的小时数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_NitreYield",
+    "original": "Nitre Yield",
+    "translation": "硝石产量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_NitreYield_tooltip",
+    "original": "Nitre per pot of bird excrement",
+    "translation": "每罐鸟粪产生的硝石量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ProduceAmmoBulkSize",
+    "original": "Produce Ammo Bulk Size",
+    "translation": "制作弹药数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ammomaker_ProduceAmmoBulkSize_tooltip",
+    "original": "Bulk size for produce ammo recipes (reloading press)",
+    "translation": "制作弹药配方的数量 (重装台)",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Craft_BirdFeeder",
+    "original": "Build a bird feeder to turn seeds into bird excrement during daytime.",
+    "translation": "制造喂鸟器，可以在白天将种子转化为鸟粪。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BagCasingsBottleneckLOld",
+    "original": "Bag of 25 Casings Bottleneck L Old",
+    "translation": "旧瓶颈式大口径弹壳包",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BagCasingsBottleneckMOld",
+    "original": "Bag of 25 Casings Bottleneck M Old",
+    "translation": "旧瓶颈式中口径弹壳包",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BagCasingsBottleneckMRimOld",
+    "original": "Bag of 25 Casings Bottleneck M Rim Old",
+    "translation": "旧瓶颈式中口径底缘弹壳包",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BagCasingsBottleneckSOld",
+    "original": "Bag of 25 Casings Bottleneck S Old",
+    "translation": "旧瓶颈式小口径弹壳包",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BagCasingsStraightLOld",
+    "original": "Bag of 25 Casings Straight L Old",
+    "translation": "旧直筒式大口径弹壳包",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BagCasingsStraightLRimOld",
+    "original": "Bag of 25 Casings Straight L Rim Old",
+    "translation": "旧直筒式大口径底缘弹壳包",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BagCasingsStraightMOld",
+    "original": "Bag of 25 Casings Straight M Old",
+    "translation": "旧直筒式中口径弹壳包",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BagCasingsStraightMRimOld",
+    "original": "Bag of 25 Casings Straight M Rim Old",
+    "translation": "旧直筒式中口径底缘弹壳包",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BagCasingsStraightSOld",
+    "original": "Bag of 25 Casings Straight S Old",
+    "translation": "旧直筒式小口径弹壳包",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BagCasingsStraightSRimOld",
+    "original": "Bag of 25 Casings Straight S Rim Old",
+    "translation": "旧直筒式小口径底缘弹壳包",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BagHullsFiredShotgunL",
+    "original": "Bag of 25 Hulls Fired Shotgun L",
+    "translation": "已发射大口径霰弹枪弹壳包",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BagHullsFiredShotgunS",
+    "original": "Bag of 25 Hulls Fired Shotgun S",
+    "translation": "已发射小口径霰弹枪弹壳包",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_Ball00",
+    "original": "! This item is obsolete ! Use the temporary conversion recipes to update it !",
+    "translation": "! 此物品已过时 ! 请使用临时转换配方进行更新 !",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_Balls00",
+    "original": "00 buckshot balls for shotguns. Castable with any furnace",
+    "translation": "用于霰弹枪的00号鹿弹，可在任意熔炉中铸造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BirdExcrement",
+    "original": "Nitre-rich raw material",
+    "translation": "富含硝石的原材料",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BirdFeather",
+    "original": "Similar to chicken and turkey feathers",
+    "translation": "类似于鸡和火鸡的羽毛",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BoxBalls00",
+    "original": "Box of 25 Balls 00",
+    "translation": "00号鹿弹盒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BoxBulletsHandgunL",
+    "original": "Box of 25 Bullets Handgun L",
+    "translation": "大口径手枪子弹盒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BoxBulletsHandgunM",
+    "original": "Box of 25 Bullets Handgun M",
+    "translation": "中口径手枪子弹盒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BoxBulletsHandgunS",
+    "original": "Box of 25 Bullets Handgun S",
+    "translation": "小口径手枪子弹盒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BoxBulletsRifleL",
+    "original": "Box of 25 Bullets Rifle L",
+    "translation": "大口径步枪子弹盒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BoxBulletsRifleM",
+    "original": "Box of 25 Bullets Rifle M",
+    "translation": "中口径步枪子弹盒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BoxBulletsRifleS",
+    "original": "Box of 25 Bullets Rifle S",
+    "translation": "小口径步枪子弹盒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BoxCasingsBottleneckL",
+    "original": "Box of 25 Casings Bottleneck L",
+    "translation": "瓶颈式大口径弹壳盒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BoxCasingsBottleneckM",
+    "original": "Box of 25 Casings Bottleneck M",
+    "translation": "瓶颈式中口径弹壳盒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BoxCasingsBottleneckMRim",
+    "original": "Box of 25 Casings Bottleneck M Rim",
+    "translation": "瓶颈式中口径底缘弹壳盒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BoxCasingsBottleneckS",
+    "original": "Box of 25 Casings Bottleneck S",
+    "translation": "瓶颈式小口径弹壳盒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BoxCasingsStraightL",
+    "original": "Box of 25 Casings Straight L",
+    "translation": "直筒式大口径弹壳盒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BoxCasingsStraightLRim",
+    "original": "Box of 25 Casings Straight L Rim",
+    "translation": "直筒式大口径底缘弹壳盒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BoxCasingsStraightM",
+    "original": "Box of 25 Casings Straight M",
+    "translation": "直筒式中口径弹壳盒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BoxCasingsStraightMRim",
+    "original": "Box of 25 Casings Straight M Rim",
+    "translation": "直筒式中口径底缘弹壳盒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BoxCasingsStraightS",
+    "original": "Box of 25 Casings Straight S",
+    "translation": "直筒式小口径弹壳盒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BoxCasingsStraightSRim",
+    "original": "Box of 25 Casings Straight S Rim",
+    "translation": "直筒式小口径底缘弹壳盒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BoxHullsShotgunL",
+    "original": "Box of 25 Hulls Shotgun L",
+    "translation": "大口径霰弹枪弹壳盒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BoxHullsShotgunS",
+    "original": "Box of 25 Hulls Shotgun S",
+    "translation": "小口径霰弹枪弹壳盒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BoxSlugs12",
+    "original": "Box of 25 Slugs 12",
+    "translation": "12号 霰弹枪独头子弹盒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BrassCatcherAdvanced",
+    "original": "Captures all casings if in player inventory when firing guns",
+    "translation": "当玩家持有此物品时，射击时可手机所有弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BrassCatcherImprovised",
+    "original": "Captures some casings if in player inventory when firing guns",
+    "translation": "当玩家持有此物品时，射击可收集部分弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BulletHandgunL",
+    "original": "Large size handgun bullet. Castable with any furnace",
+    "translation": "大口径子弹，可在任意熔炉中铸造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BulletHandgunM",
+    "original": "Medium size handgun bullet. Castable with any furnace",
+    "translation": "中口径子弹，可在任意熔炉中铸造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BulletHandgunS",
+    "original": "Small size handgun bullet. Castable with any furnace",
+    "translation": "小口径子弹，可在任意熔炉中铸造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BulletRifleL",
+    "original": "Large size rifle bullet. Castable with any furnace",
+    "translation": "大口径步枪子弹，可在任意熔炉中铸造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BulletRifleM",
+    "original": "Medium size rifle bullet. Castable with any furnace",
+    "translation": "中口径步枪子弹，可在任意熔炉中铸造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_BulletRifleS",
+    "original": "Small size rifle bullet. Castable with any furnace",
+    "translation": "小口径步枪子弹，可在任意熔炉中铸造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_CasingBottleneckL",
+    "original": "Large size bottleneck casing. Forgeable with advanced forge",
+    "translation": "瓶颈式大口径弹壳，可在高级锻造台锻造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_CasingBottleneckM",
+    "original": "Medium size bottleneck casing. Forgeable with advanced forge",
+    "translation": "瓶颈式中口径弹壳，可在高级锻造台锻造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_CasingBottleneckMRim",
+    "original": "Medium size rimmed bottleneck casing. Forgeable with advanced forge",
+    "translation": "瓶颈式中口径底缘弹壳，可在高级锻造台锻造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_CasingBottleneckS",
+    "original": "Small size bottleneck casing. Forgeable with advanced forge",
+    "translation": "瓶颈式小口径弹壳，可在高级锻造台锻造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_CasingGrenade",
+    "original": "Standard size grenade casing. Forgeable with advanced forge",
+    "translation": "标准尺寸榴弹弹壳，可在高级锻造台锻造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_CasingOld",
+    "original": "Old casing that can be reconditioned with polishing compound",
+    "translation": "旧弹壳，可使用抛光剂翻新",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_CasingStraightL",
+    "original": "Large size straight casing. Forgeable with simple forge",
+    "translation": "直筒式大口径弹壳，可在简易锻造台锻造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_CasingStraightLRim",
+    "original": "Large size rimmed straight casing. Forgeable with simple forge",
+    "translation": "直筒式大口径底缘弹壳，可在简易锻造台锻造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_CasingStraightM",
+    "original": "Medium size straight casing. Forgeable with simple forge",
+    "translation": "直筒式中口径弹壳，可在简易锻造台锻造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_CasingStraightMRim",
+    "original": "Medium size rimmed straight casing. Forgeable with simple forge",
+    "translation": "直筒式中口径底缘弹壳，可在简易锻造台锻造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_CasingStraightS",
+    "original": "Small size straight casing. Forgeable with simple forge",
+    "translation": "直筒式小口径弹壳，可在简易锻造台锻造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_CasingStraightSRim",
+    "original": "Small size rimmed straight casing. Forgeable with simple forge",
+    "translation": "直筒式小口径底缘弹壳，可在简易锻造台锻造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_CharcoalPowder",
+    "original": "Raw material for gunpowder production",
+    "translation": "生产火药的原材料",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_FilterPaper",
+    "original": "Filter paper for nitre extraction",
+    "translation": "用于提取硝石的滤纸",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_GunPowderGrains",
+    "original": "Small units of gunpowder for ammo production",
+    "translation": "用于弹药生产的小单位火药",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_GunPowderScale",
+    "original": "Placeable scale to weigh gunpowder grains and units",
+    "translation": "可放置的天平，用于称量火药颗粒和单位",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_HullFiredShotgunL",
+    "original": "Fired large size shotgun hull. Repairable with recycled plastic",
+    "translation": "已发射的大口径霰弹枪弹壳，可使用回收塑料修复",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_HullFiredShotgunS",
+    "original": "Fired small size shotgun hull. Repairable with recycled plastic",
+    "translation": "已发射的小口径霰弹枪弹壳，可使用回收塑料修复",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_HullShotgunL",
+    "original": "Large size shotgun hull. Forgeable with simple forge",
+    "translation": "大口径霰弹枪弹壳，可在简易锻造台锻造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_HullShotgunS",
+    "original": "Small size shotgun hull. Forgeable with simple forge",
+    "translation": "小口径霰弹枪弹壳，可在简易锻造台锻造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_JewelryChain",
+    "original": "Equal length jewelry chain pieces to build gunpowder scale",
+    "translation": "等长的珠宝链条，用于制作火药天平",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_Mold",
+    "original": "Reusable mold to cast all types of bullets after preparation",
+    "translation": "可重复使用的模具，准备后可锻造所有类型的子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_MoldBalls00",
+    "original": "Mold to cast 00 buckshot balls with any furnace",
+    "translation": "用于在任意熔炉中铸造 00号鹿弹 的模具",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_MoldBulletsHandgunL",
+    "original": "Mold to cast large handgun bullets with any furnace",
+    "translation": "用于在任意熔炉中铸造大口径手枪子弹的模具",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_MoldBulletsHandgunM",
+    "original": "Mold to cast medium handgun bullets with any furnace",
+    "translation": "用于在任意熔炉中铸造中口径手枪子弹的模具",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_MoldBulletsHandgunS",
+    "original": "Mold to cast small handgun bullets with any furnace",
+    "translation": "用于在任意熔炉中铸造小口径手枪子弹的模具",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_MoldBulletsRifleL",
+    "original": "Mold to cast large rifle bullets with any furnace",
+    "translation": "用于在任意熔炉中铸造大口径步枪子弹的模具",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_MoldBulletsRifleM",
+    "original": "Mold to cast medium rifle bullets with any furnace",
+    "translation": "用于在任意熔炉中铸造中口径步枪子弹的模具",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_MoldBulletsRifleS",
+    "original": "Mold to cast small rifle bullets with any furnace",
+    "translation": "用于在任意熔炉中铸造小口径步枪子弹的模具",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_MoldSlugs12",
+    "original": "Mold to cast 12 bore slugs with any furnace",
+    "translation": "用于在任意熔炉中铸造12号 霰弹枪独头子弹的模具",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_NA",
+    "original": "This recipe is not available",
+    "translation": "此配方不可用",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_Nitre",
+    "original": "Raw material for gunpowder production",
+    "translation": "生产火药的原材料",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_PolishingCompound",
+    "original": "Polishing compound to remove oxidation and dirt from metal objects",
+    "translation": "用于去除金属物体氧化层和污垢的抛光剂",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_PotOfBirdExcrement",
+    "original": "Dissolved bird excrement to extract nitre from",
+    "translation": "溶解的鸟粪，用于提取硝石",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_Projectile40HE",
+    "original": "40mm high explosive projectile for grenade launchers. Forgeable with advanced forge",
+    "translation": "用于榴弹发射器的40mm 高爆弹，可在高级锻造台锻造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_Projectile40INC",
+    "original": "40mm incendiary projectile for grenade launchers. Forgeable with advanced forge",
+    "translation": "用于榴弹发射器的40mm 燃烧弹，可在高级锻造台锻造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_RecPlastic",
+    "original": "Recycled plastic items for ammo production",
+    "translation": "用于弹药生产的回收塑料物品",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_ReloadingPress",
+    "original": "Placeable reloading press for bulk ammo production",
+    "translation": "可放置的重装台，用于批量生产弹药",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_ReloadingPressBase",
+    "original": "Reloading press base with ram and pivot. Forgeable with simple forge",
+    "translation": "带压杆和枢轴的重装模具底座，可在简易锻造台锻造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_ReloadingPressDiePlate",
+    "original": "Reloading press die plate. Forgeable with simple forge",
+    "translation": "重装模具板，可在简易锻造台锻造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_ReloadingPressDieSet",
+    "original": "Reloading press die set. Forgeable with simple forge",
+    "translation": "重装模具组，可在简易锻造台锻造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_ReloadingPressHandle",
+    "original": "Reloading press handle with toggle. Forgeable with simple forge",
+    "translation": "带切换开关的重装手柄，可在简易锻造台锻造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_ReloadingPressLinkage",
+    "original": "Reloading press linkage. Forgeable with simple forge",
+    "translation": "重装连杆，可在简易锻造台锻造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_Slug12",
+    "original": "12 bore slug for shotguns. Castable with any furnace",
+    "translation": "12号 霰弹枪独头子弹，可在任意熔炉中锻造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Item_Sulfur",
+    "original": "Raw material for gunpowder production",
+    "translation": "生产火药的原材料",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Convert100Ball00ToBalls00",
+    "original": "Temporary recipe to convert 100 obsolete 'Ball 00' to 'Balls 00'",
+    "translation": "临时配方，将100个过时的 00号鹿弹 转换为 00号鹿弹堆",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Convert1Ball00ToBalls00",
+    "original": "Temporary recipe to convert 1 obsolete 'Ball 00' to 'Balls 00'",
+    "translation": "临时配方，将1个过时的 00号鹿弹堆 转换为 00号鹿弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_DisassembleAmmo",
+    "original": "Get bullet, casing and gunpowder grains for given ammo type",
+    "translation": "从给定弹药类型中获取子弹、弹壳和火药颗粒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_DissolveBirdExcrement",
+    "original": "Dissolve bird excrement in water for nitre extraction",
+    "translation": "将鸟粪溶解在水中以提取硝石",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_ExtractNitre",
+    "original": "Extract nitre from dissolved bird excrement with filter paper and rags",
+    "translation": "用滤纸和破布从溶解的鸟粪中提取硝石",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_ExtractSulfurFromStones",
+    "original": "Extract sulfur from stones by crushing them with a hammer",
+    "translation": "用锤子粉碎石头以提取硫磺",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make10Buck00",
+    "original": "Assemble 10 bore 00 buckshot shell (aka. 10-gauge) - 19.7mm - 1830",
+    "translation": "组装 10号口径 00号鹿弹 (aka. 10 gauge)-19.7mm-1830",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make10x25Auto",
+    "original": "Assemble 10mm Auto round (aka. 10x25mm) - 1983",
+    "translation": "组装 10mm 自动手枪弹药 (aka. 10×25mm)-1983",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make12Buck00",
+    "original": "Assemble 12 bore 00 buckshot shell (aka. 12-gauge) - 18.5mm - 1860",
+    "translation": "组装 12号铅径 00号鹿弹 (aka. 12 gauge)-18.5mm-1860",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make12Slug",
+    "original": "Assemble 12 bore slug shell (aka. 12-gauge) - 18.5mm - 1860",
+    "translation": "组装 12 号口径 独头子弹壳 (aka. 12 gauge)-18.5mm-1860",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make20Buck00",
+    "original": "Assemble 20 bore 00 buckshot shell (aka. 20-gauge) - 15.6mm - 1870",
+    "translation": "组装 20 号口径 00号鹿弹 (aka. 20 gauge)-15.6mm-1870",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make223Rem",
+    "original": "Assemble .223 Remington round (aka. 5.7x45mm) - 1957",
+    "translation": "组装 .223 雷明顿子弹 (aka. 5.7×45mm)-1957",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make22LR",
+    "original": "Assemble .22 long rifle round (aka. 5.7x15mmR) - 1887",
+    "translation": "组装 .22 长步枪弹 (aka. 5.7×15mm R)-1887",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make25ACP",
+    "original": "Assemble .25 ACP round (aka. 6.35x16mmSR or .25 Auto) - 1905",
+    "translation": "组装 .25 自动手枪弹药 (aka. 6.35×16mm SR or.25 Auto)-1905",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make3006Spring",
+    "original": "Assemble .30-06 Springfield round (aka. 7.62x63mm) - 1906",
+    "translation": "组装 .30-06 斯普林菲尔德子弹 (aka. 7.62×63mm)-1906",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make3030Win",
+    "original": "Assemble .30-30 Winchester round (aka. 7.8x51mmR or .30 WCF) - 1895",
+    "translation": "组装 .30-30 温彻斯特子弹 (aka. 7.8×51mm R or.30 WCF)-1895",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make303British",
+    "original": "Assemble .303 British round (aka. 7.7x56mmR) - 1889",
+    "translation": "组装 .303 英国制式子弹 (aka. 7.7×56mm R)-1889",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make308Win",
+    "original": "Assemble .308 Winchester round (aka. 7.82x51mm) - 1952",
+    "translation": "组装 .308 温彻斯特子弹 (aka. 7.82×51mm)-1952",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make30Carbine",
+    "original": "Assemble .30 Carbine round (aka. 7.62x33mm) - 1942",
+    "translation": "组装 .30 卡宾枪弹 (aka. 7.62×33mm)-1942",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make32ACP",
+    "original": "Assemble .32 ACP round (aka. 7.65x17mmSR or .32 Auto) - 1899",
+    "translation": "组装 .32 自动手枪弹药 (aka. 7.65×17mm SR or.32 Auto)-1899",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make357Mag",
+    "original": "Assemble .357 Magnum round (aka. 9x33mmR) - 1934",
+    "translation": "组装 .357 马格南子弹 (aka. 9×33mm R)-1934",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make380ACP",
+    "original": "Assemble .380 ACP round (aka. 9x17mm or .380 Auto) - 1908",
+    "translation": "组装 .380 自动手枪弹药 (aka. 9×17mmor.380 Auto)-1908",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make38SP",
+    "original": "Assemble .38 Special round (aka. 9x29mmR or .38 Spl or .38 Spc) - 1898",
+    "translation": "组装 .38 特种弹 (aka. 9×29mm R or.38 Spl or.38 Spc)-1898",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make40SW",
+    "original": "Assemble .40 S&W round (aka. 10.2x22mm) - 1990",
+    "translation": "组装 .40 史密斯威森子弹 (aka. 10.2×22mm)-1990",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make40mmHE",
+    "original": "Assemble 40mm HE Grenade round - 1961",
+    "translation": "组装 40mm高爆榴弹-1961",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make40mmINC",
+    "original": "Assemble 40mm INC Grenade round - 1961",
+    "translation": "组装 40mm燃烧榴弹-1961",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make410Buck00",
+    "original": "Assemble .410 bore 00 buckshot shell - 10.4mm - 1874",
+    "translation": "组装 .410号口径 00号鹿弹-10.4mm-1874",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make4440WCF",
+    "original": "Assemble .44-40 Winchester round (aka. 10.8x33mmR or .44 WCF) - 1873",
+    "translation": "组装 .44-40 温彻斯特子弹 (aka. 10.8×33mm R or.44 WCF)-1873",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make44Mag",
+    "original": "Assemble .44 Magnum round (aka. 10.9x33mmR) - 1950",
+    "translation": "组装 .44 马格南子弹 (aka. 10.9×33mm R)-1950",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make4570Gov",
+    "original": "Assemble .45-70 Government round (aka. 11.6x53mmR) - 1872",
+    "translation": "组装 .45-70 政府弹 (aka. 11.6×53mm R)-1872",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make45ACP",
+    "original": "Assemble .45 ACP round (aka. 11.43x23mm or .45 Auto) - 1904",
+    "translation": "组装 .45 自动手枪弹药 (aka. 11.43×23mmor.45 Auto)-1904",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make45LC",
+    "original": "Assemble .45 Colt round (aka. 11.43x33mmR or .45 Long Colt) - 1872",
+    "translation": "组装 .45 柯尔特子弹 (aka. 11.43×33mm R or.45 Long Colt)-1872",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make4Buck00",
+    "original": "Assemble 4 bore 00 buckshot shell (aka. 4-gauge) - 26.7mm - 1780",
+    "translation": "组装 4号铅径 00号鹿弹 (aka. 4 gauge)-26.7mm-1780",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make50AE",
+    "original": "Assemble .50 Action Express round (aka. 12.7x33mmRB or .50 AE) - 1988",
+    "translation": "组装 .50 动作快枪弹 (aka. 12.7×33mm RB or.50 AE)-1988",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make50BMG",
+    "original": "Assemble .50 BMG round (aka. 12.7x99mm NATO or .50 Browning) - 1921",
+    "translation": "组装 .50 勃朗宁机枪弹 (aka. 12.7x99mm NATO or .50 Browning)-1921",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make545x39",
+    "original": "Assemble 5.45x39mm round - 1974",
+    "translation": "组装 5.45×39mm子弹-1974",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make556x45NATO",
+    "original": "Assemble 5.56x45mm NATO round (aka. 5.56 NATO) - 1980",
+    "translation": "组装 5.56×45mm北约弹 (aka. 5.56 NATO)-1980",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make57x28",
+    "original": "Assemble 5.7x28mm round (aka. FN 5.7x28mm NATO) - 1990",
+    "translation": "组装 5.7×28mm子弹 (aka. FN 5.7×28mm NATO)-1990",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make58x42",
+    "original": "Assemble 5.8x42mm round (aka. DBP87) - 1987",
+    "translation": "组装 5.8×42mm子弹 (aka. DBP87)-1987",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make65x50SRAris",
+    "original": "Assemble 6.5x50mmSR Arisaka round (aka. 6.5x51 R) - 1897",
+    "translation": "组装 6.5×50mm SR 有坂弹 (aka. 6.5×51 R)-1897",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make65x52Carc",
+    "original": "Assemble 6.5x52mm Carcano round - 1891",
+    "translation": "组装 6.5×52mm卡尔卡诺弹-1891",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make75x54",
+    "original": "Assemble 7.5x54mm round (aka. 7.5 French or 7.5 MAS) - 1924",
+    "translation": "组装 7.5×54mm子弹 (aka. 7.5 French or 7.5 MAS)-1924",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make762x25Tok",
+    "original": "Assemble 7.62x25mm Tokarev round - 1930",
+    "translation": "组装 7.62×25mm托卡列夫弹-1930",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make762x38RNag",
+    "original": "Assemble 7.62x38mmR round (aka. 7.62mm Nagant) - 1895",
+    "translation": "组装 7.62×38mm R 弹 (aka. 7.62mm Nagant)-1895",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make762x39",
+    "original": "Assemble 7.62x39mm round (aka. 7.62 Soviet or .30 Russian Short) - 1945",
+    "translation": "组装 7.62×39mm子弹 (aka. 7.62 Soviet or .30 Russian Short)-1945",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make762x51NATO",
+    "original": "Assemble 7.62x51mm NATO round (aka. 7.62 NATO) - 1954",
+    "translation": "组装 7.62×51mm北约弹 (aka. 7.62 NATO)-1954",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make762x54R",
+    "original": "Assemble 7.62x54mmR round - 1891",
+    "translation": "组装 7.62×54mm R 弹-1891",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make792x33Kurz",
+    "original": "Assemble 7.92x33mm Kurz round (aka. 7.9mm Kurz or 8x33 Polte) - 1942",
+    "translation": "组装 7.92×33mm短弹 (aka. 7.9mm Kurz or 8×33 Polte)-1942",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make792x57Maus",
+    "original": "Assemble 7.92x57mm Mauser round (aka. 8mm Mauser or 8x57mm) - 1905",
+    "translation": "组装 7.92×57mm毛瑟弹 (aka. 8mm Mauser or 8x57mm)-1905",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make86x43BLK",
+    "original": "Assemble 8.6mm Blackout round (aka. 8.6x43mm or 8.6 BLK) - 2022",
+    "translation": "组装 8.6mm消音弹 (aka. 8.6×43mmor 8.6 BLK)-2022",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make8x27RLeb",
+    "original": "Assemble 8x27mmR Lebel round (aka. 8mm French Ordnance) - 1892",
+    "translation": "组装 8×27mm R 勒贝尔弹 (aka. 8mm French Ordnance)-1892",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make8x50RLeb",
+    "original": "Assemble 8x50mmR Lebel round (aka. 8mm Lebel) - 1886",
+    "translation": "组装 8×50mm R 勒贝尔弹 (aka. 8mm Lebel)-1886",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make9x18Mak",
+    "original": "Assemble 9x18mm Makarov round (aka. 9x18mm PM) - 1946",
+    "translation": "组装 9×18mm马卡洛夫弹 (aka. 9×18mm PM)-1946",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make9x19Para",
+    "original": "Assemble 9mm Luger round (aka. 9x19mm Parabellum) - 1901",
+    "translation": "组装 9×19mm鲁格弹 (aka. 9x19mm Parabellum)-1901",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make9x25Maus",
+    "original": "Assemble 9x25mm Mauser round (aka. 9mm Mauser Export) - 1904",
+    "translation": "组装 9×25mm毛瑟弹 (aka. 9mm Mauser Export)-1904",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Make9x39",
+    "original": "Assemble 9x39mm round - 1980",
+    "translation": "组装 9×39mm子弹-1980",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeBalls00",
+    "original": "Cast 00 buckshot balls",
+    "translation": "铸造 00号鹿弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeBrassCatcherAdvanced",
+    "original": "Craft player inventory item to capture all casings when firing guns",
+    "translation": "制作玩家物品，持有后射击时可收集所有弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeBrassCatcherImprovised",
+    "original": "Craft player inventory item to capture some casings when firing guns",
+    "translation": "制作玩家物品，持有后射击时可收集部分弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeBulletsHandgunL",
+    "original": "Cast large size handgun bullets",
+    "translation": "铸造大口径手枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeBulletsHandgunM",
+    "original": "Cast medium size handgun bullets",
+    "translation": "铸造中口径手枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeBulletsHandgunS",
+    "original": "Cast small size handgun bullets",
+    "translation": "铸造小口径手枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeBulletsRifleL",
+    "original": "Cast large size rifle bullets",
+    "translation": "铸造大口径步枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeBulletsRifleM",
+    "original": "Cast medium size rifle bullets",
+    "translation": "铸造中口径步枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeBulletsRifleS",
+    "original": "Cast small size rifle bullets",
+    "translation": "铸造小口径步枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeCasingGrenade",
+    "original": "Forge standard size grenade casing",
+    "translation": "锻造标准尺寸榴弹弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeCasingsBottleneckL",
+    "original": "Forge large size bottleneck casings",
+    "translation": "锻造大口径瓶颈式弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeCasingsBottleneckM",
+    "original": "Forge medium size bottleneck casings",
+    "translation": "锻造中口径瓶颈式弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeCasingsBottleneckMRim",
+    "original": "Forge medium size rimmed bottleneck casings",
+    "translation": "锻造中口径瓶颈式底缘弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeCasingsBottleneckS",
+    "original": "Forge small size bottleneck casings",
+    "translation": "锻造小口径瓶颈式弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeCasingsStraightL",
+    "original": "Forge large size straight casings",
+    "translation": "锻造大口径直筒式弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeCasingsStraightLRim",
+    "original": "Forge large size rimmed straight casings",
+    "translation": "锻造大口径直筒式底缘弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeCasingsStraightM",
+    "original": "Forge medium size straight casings",
+    "translation": "锻造中口径直筒式弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeCasingsStraightMRim",
+    "original": "Forge medium size rimmed straight casings",
+    "translation": "锻造中口径直筒式底缘弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeCasingsStraightS",
+    "original": "Forge small size straight casings",
+    "translation": "锻造小口径直筒式弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeCasingsStraightSRim",
+    "original": "Forge small size rimmed straight casings",
+    "translation": "锻造小口径直筒式底缘弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeCharcoalPowder",
+    "original": "Grind any type of charcoal into powder",
+    "translation": "将任意类型的木炭研磨成粉末",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeFilterPaper",
+    "original": "Prepare filter paper for nitre extraction",
+    "translation": "准备用于提取硝石的滤纸",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeGunpowder",
+    "original": "Mix nitre, charcoal powder and sulfur to make gunpowder",
+    "translation": "混合硝石、木炭粉和硫磺以制作火药",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeGunpowderScale",
+    "original": "Build placeable scale to weigh gunpowder grains and units",
+    "translation": "建造可放置的天平，用于称量火药颗粒和单位",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeHullsShotgunL",
+    "original": "Forge large size shotgun hulls",
+    "translation": "锻造大口径霰弹枪弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeHullsShotgunS",
+    "original": "Forge small size shotgun hulls",
+    "translation": "锻造小口径霰弹枪弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeMold",
+    "original": "Build reusable mold to cast all types of bullets",
+    "translation": "建造可重复使用的模具，用于铸造所有类型的子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeMoldBullets",
+    "original": "Prepare mold to cast specific bullet types with any furnace",
+    "translation": "准备模具，以在任意熔炉中铸造特定类型的子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakePolishingCompound",
+    "original": "Mix abrasives into polishing compound",
+    "translation": "将研磨剂混入抛光剂中",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeProjectile40HE",
+    "original": "Forge 40mm high explosive projectile",
+    "translation": "锻造 40mm 高爆弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeProjectile40INC",
+    "original": "Forge 40mm incendiary projectile",
+    "translation": "锻造 40mm 燃烧弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeReloadingPress",
+    "original": "Assemble placeable reloading press for bulk ammo production",
+    "translation": "组装可放置的重装台，用于批量生产弹药",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeReloadingPressBase",
+    "original": "Forge reloading press base with ram and pivot",
+    "translation": "锻造带压杆和枢轴的重装底座",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeReloadingPressDiePlate",
+    "original": "Forge reloading press die plate",
+    "translation": "锻造重装模具板",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeReloadingPressDieSet",
+    "original": "Forge reloading press die set",
+    "translation": "锻造重装模具组",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeReloadingPressHandle",
+    "original": "Forge reloading press handle with toggle",
+    "translation": "锻造带切换开关的重装手柄",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeReloadingPressLinkage",
+    "original": "Forge reloading press linkage",
+    "translation": "锻造重装连杆",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_MakeSlugs12",
+    "original": "Cast 12 bore slugs",
+    "translation": "铸造 12号 霰弹枪独头子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_PackAmmoParts",
+    "original": "Pack up new ammo parts in boxes, or old and fired ammo parts in bags",
+    "translation": "将新弹药部件装盒，或将旧的和已发射的弹药部件装包",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_PolishCasing",
+    "original": "Recondition old casings for ammo production",
+    "translation": "翻新旧弹壳以用于弹药生产",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce10Buck00",
+    "original": "Assemble 10 bore 00 buckshot shells with reloading press",
+    "translation": "使用重装台组装 10号口径 00号鹿弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce10x25Auto",
+    "original": "Assemble 10mm Auto rounds with reloading press",
+    "translation": "使用重装台组装 10mm 自动手枪弹药",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce12Buck00",
+    "original": "Assemble 12 bore 00 buckshot shells with reloading press",
+    "translation": "使用重装台组装 12号铅径 00号鹿弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce12Slug",
+    "original": "Assemble 12 bore slug shells with reloading press",
+    "translation": "使用重装台组装 12号铅径 独头子弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce20Buck00",
+    "original": "Assemble 20 bore 00 buckshot shells with reloading press",
+    "translation": "使用重装台组装 20号口径 00号鹿弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce223Rem",
+    "original": "Assemble .223 Remington rounds with reloading press",
+    "translation": "使用重装台组装 .223 雷明顿子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce22LR",
+    "original": "Assemble .22 long rifle rounds with reloading press",
+    "translation": "使用重装台组装 .22 长步枪弹药",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce25ACP",
+    "original": "Assemble .25 ACP rounds with reloading press",
+    "translation": "使用重装台组装 .25 自动手枪弹药",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce3006Spring",
+    "original": "Assemble .30-06 Springfield rounds with reloading press",
+    "translation": "使用重装台组装 .30-06 斯普林菲尔德子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce3030Win",
+    "original": "Assemble .30-30 Winchester rounds with reloading press",
+    "translation": "使用重装台组装 .30-30 温彻斯特子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce303British",
+    "original": "Assemble .303 British rounds with reloading press",
+    "translation": "使用重装台组装 .303 英国制式子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce308Win",
+    "original": "Assemble .308 Winchester rounds with reloading press",
+    "translation": "使用重装台组装 .308 温彻斯特子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce30Carbine",
+    "original": "Assemble .30 Carbine rounds with reloading press",
+    "translation": "使用重装台组装 .30 卡宾枪弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce32ACP",
+    "original": "Assemble .32 ACP rounds with reloading press",
+    "translation": "使用重装台组装 .32 自动手枪弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce357Mag",
+    "original": "Assemble .357 Magnum rounds with reloading press",
+    "translation": "使用重装台组装 .357 马格南子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce380ACP",
+    "original": "Assemble .380 ACP rounds with reloading press",
+    "translation": "使用重装台组装 .380 自动手枪弹药",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce38SP",
+    "original": "Assemble .38 Special rounds with reloading press",
+    "translation": "使用重装台组装 .38 特种弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce40SW",
+    "original": "Assemble .40 S&W rounds with reloading press",
+    "translation": "使用重装台组装 .40 史密斯威森子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce410Buck00",
+    "original": "Assemble .410 bore 00 buckshot shells with reloading press",
+    "translation": "使用重装台组装 .410号口径 00号鹿弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce4440WCF",
+    "original": "Assemble .44-40 Winchester rounds with reloading press",
+    "translation": "使用重装台组装 .44-40 温彻斯特子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce44Mag",
+    "original": "Assemble .44 Magnum rounds with reloading press",
+    "translation": "使用重装台组装 .44 马格南子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce4570Gov",
+    "original": "Assemble .45-70 Government rounds with reloading press",
+    "translation": "使用重装台组装 .45-70 政府弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce45ACP",
+    "original": "Assemble .45 ACP rounds with reloading press",
+    "translation": "使用重装台组装 .45 自动手枪弹药",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce45LC",
+    "original": "Assemble .45 Colt rounds with reloading press",
+    "translation": "使用重装台组装 .45 柯尔特子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce4Buck00",
+    "original": "Assemble 4 bore 00 buckshot shells with reloading press",
+    "translation": "使用重装台组装 4号铅径 00号鹿弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce50AE",
+    "original": "Assemble .50 Action Express rounds with reloading press",
+    "translation": "使用重装台组装 .50 动作快枪弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce50BMG",
+    "original": "Assemble .50 BMG rounds with reloading press",
+    "translation": "使用重装台组装 .50 勃朗宁机枪弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce545x39",
+    "original": "Assemble 5.45x39mm rounds with reloading press",
+    "translation": "使用重装台组装 5.45x39mm 子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce556x45NATO",
+    "original": "Assemble 5.56x45mm NATO rounds with reloading press",
+    "translation": "使用重装台组装 5.56x45mm 北约弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce57x28",
+    "original": "Assemble 5.7x28mm rounds with reloading press",
+    "translation": "使用重装台组装 5.7x28mm 子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce58x42",
+    "original": "Assemble 5.8x42mm rounds with reloading press",
+    "translation": "使用重装台组装 5.8x42mm 子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce65x50SRAris",
+    "original": "Assemble 6.5x50mmSR Arisaka rounds with reloading press",
+    "translation": "使用重装台组装 6.5x50mmSR 有坂弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce65x52Carc",
+    "original": "Assemble 6.5x52mm Carcano rounds with reloading press",
+    "translation": "使用重装台组装 6.5x52mm 卡尔卡诺弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce75x54",
+    "original": "Assemble 7.5x54mm rounds with reloading press",
+    "translation": "使用重装台组装 7.5x54mm 子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce762x25Tok",
+    "original": "Assemble 7.62x25mm Tokarev rounds with reloading press",
+    "translation": "使用重装台组装 7.62x25mm 托卡列夫弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce762x38RNag",
+    "original": "Assemble 7.62x38mmR rounds with reloading press",
+    "translation": "使用重装台组装 7.62x38mm 凸缘弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce762x39",
+    "original": "Assemble 7.62x39mm rounds with reloading press",
+    "translation": "使用重装台组装 7.62x39mm 子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce762x51NATO",
+    "original": "Assemble 7.62x51mm NATO rounds with reloading press",
+    "translation": "使用重装台组装 7.62x51mm 北约弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce762x54R",
+    "original": "Assemble 7.62x54mmR rounds with reloading press",
+    "translation": "使用重装台组装 7.62x54mm 凸缘弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce792x33Kurz",
+    "original": "Assemble 7.92x33mm Kurz rounds with reloading press",
+    "translation": "使用重装台组装 7.92x33mm 短弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce792x57Maus",
+    "original": "Assemble 7.92x57mm Mauser rounds with reloading press",
+    "translation": "使用重装台组装 7.92x57mm 毛瑟弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce86x43BLK",
+    "original": "Assemble 8.6mm Blackout rounds with reloading press",
+    "translation": "使用重装台组装 8.6mm 消声弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce8x27RLeb",
+    "original": "Assemble 8x27mmR Lebel rounds with reloading press",
+    "translation": "使用重装台组装 8x27mmR 勒贝尔弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce8x50RLeb",
+    "original": "Assemble 8x50mmR Lebel rounds with reloading press",
+    "translation": "使用重装台组装 8x50mmR 勒贝尔弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce9x18Mak",
+    "original": "Assemble 9x18mm Makarov rounds with reloading press",
+    "translation": "使用重装台组装 9x18mm 马卡洛夫弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce9x19Para",
+    "original": "Assemble 9mm Luger rounds with reloading press",
+    "translation": "使用重装台组装 9mm 鲁格弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce9x25Maus",
+    "original": "Assemble 9x25mm Mauser rounds with reloading press",
+    "translation": "使用重装台组装 9x25mm 毛瑟弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_Produce9x39",
+    "original": "Assemble 9x39mm rounds with reloading press",
+    "translation": "使用重装台组装 9x39mm 子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RecycleBalls00",
+    "original": "Recycle 00 buckshot balls",
+    "translation": "回收 00号鹿弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RecycleBulletsHandgunL",
+    "original": "Recycle large size handgun bullets",
+    "translation": "回收 大口径手枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RecycleBulletsHandgunM",
+    "original": "Recycle medium size handgun bullets",
+    "translation": "回收 中口径手枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RecycleBulletsHandgunS",
+    "original": "Recycle small size handgun bullets",
+    "translation": "回收 小口径手枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RecycleBulletsRifleL",
+    "original": "Recycle large size rifle bullets",
+    "translation": "回收 大口径步枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RecycleBulletsRifleM",
+    "original": "Recycle medium size rifle bullets",
+    "translation": "回收 中口径步枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RecycleBulletsRifleS",
+    "original": "Recycle small size rifle bullets",
+    "translation": "回收 小口径步枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RecycleCasingGrenade",
+    "original": "Recycle standard size grenade casing",
+    "translation": "回收 标准尺寸榴弹弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RecycleCasingsBottleneckL",
+    "original": "Recycle large size bottleneck casings",
+    "translation": "回收 大口径瓶颈式弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RecycleCasingsBottleneckM",
+    "original": "Recycle medium size bottleneck casings",
+    "translation": "回收 中口径瓶颈式弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RecycleCasingsBottleneckMRim",
+    "original": "Recycle medium size rimmed bottleneck casings",
+    "translation": "回收 中口径瓶颈式底缘弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RecycleCasingsBottleneckS",
+    "original": "Recycle small size bottleneck casings",
+    "translation": "回收 小口径瓶颈式弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RecycleCasingsStraightL",
+    "original": "Recycle large size straight casings",
+    "translation": "回收 大口径直筒式弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RecycleCasingsStraightLRim",
+    "original": "Recycle large size rimmed straight casings",
+    "translation": "回收 大口径直筒式底缘弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RecycleCasingsStraightM",
+    "original": "Recycle medium size straight casings",
+    "translation": "回收 中口径直筒式弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RecycleCasingsStraightMRim",
+    "original": "Recycle medium size rimmed straight casings",
+    "translation": "回收 中口径直筒式底缘弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RecycleCasingsStraightS",
+    "original": "Recycle small size straight casings",
+    "translation": "回收 小口径直筒式弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RecycleCasingsStraightSRim",
+    "original": "Recycle small size rimmed straight casings",
+    "translation": "回收 小口径直筒式底缘弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RecycleHullsShotgunL",
+    "original": "Recycle large size shotgun hulls",
+    "translation": "回收 大口径霰弹枪弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RecycleHullsShotgunS",
+    "original": "Recycle small size shotgun hulls",
+    "translation": "回收 小口径霰弹枪弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RecycleJewelryChain",
+    "original": "Cut necklaces into equal length pieces to build gunpowder scale",
+    "translation": "将项链切割成等长片段，用于制作火药天平",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RecyclePlastic",
+    "original": "Recycle plastic items for ammo production",
+    "translation": "回收 塑料物品以用于弹药生产",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RecycleSlugs12",
+    "original": "Recycle 12 bore slugs",
+    "translation": "回收 12号 霰弹枪独头子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RepaintReloadingPress",
+    "original": "Repaint reloading press in a different color",
+    "translation": "重新喷涂重装台",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RepairHullsFiredShotgunL",
+    "original": "Repair fired large size shotgun hulls with recycled plastic",
+    "translation": "使用回收塑料修复已发射的大口径霰弹枪弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RepairHullsFiredShotgunS",
+    "original": "Repair fired small size shotgun hulls with recycled plastic",
+    "translation": "使用回收塑料修复已发射的大口径霰弹枪弹壳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_UnpackAmmoParts",
+    "original": "Unpack boxes of new ammo parts, or bags of old and fired ammo parts",
+    "translation": "拆开新弹药部件的盒子，或旧的和已发射弹药部件的包",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_WeighGunpowderGrains",
+    "original": "Weigh gunpowder grains required for ammo production",
+    "translation": "称量生产弹药所需的火药颗粒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_WeighGunpowderUnit",
+    "original": "Weigh gunpowder units from grains",
+    "translation": "称量火药颗粒",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_AmmoMaker",
+    "original": "AmmoMaker",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_CraftCat_AmmoMakerAmmo",
+    "original": "AmmoMakerAmmo",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_CraftCat_AmmoMakerParts",
+    "original": "AmmoMakerParts",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_CraftCat_AmmoMakerRecycle",
+    "original": "AmmoMakerRecycle",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_CraftCat_AmmoMakerTools",
+    "original": "AmmoMakerTools",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ContextMenu_Ammo_Maker",
+    "original": "======Original Text Missing====",
+    "translation": "弹药制作台",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_Bird_Feeder",
+    "original": "======Original Text Missing====",
+    "translation": "鸟食投放器",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_Description_0",
+    "original": "======Original Text Missing====",
+    "translation": "白天将种子转化为鸟类排泄物。这是静态版的觅食替代方案。",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_Description_1",
+    "original": "======Original Text Missing====",
+    "translation": "所需材料：",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_Description_10",
+    "original": "======Original Text Missing====",
+    "translation": "/4",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_Description_2",
+    "original": "======Original Text Missing====",
+    "translation": "木板",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_Description_3",
+    "original": "======Original Text Missing====",
+    "translation": "/2",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_Description_4",
+    "original": "======Original Text Missing====",
+    "translation": "钉子",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_Description_5",
+    "original": "======Original Text Missing====",
+    "translation": "所需工具：",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_Description_6",
+    "original": "======Original Text Missing====",
+    "translation": "锤子",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_Description_7",
+    "original": "======Original Text Missing====",
+    "translation": "锯子",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_Description_8",
+    "original": "======Original Text Missing====",
+    "translation": "所需技能：",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_Description_9",
+    "original": "======Original Text Missing====",
+    "translation": "木工",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_Tooltip_0",
+    "original": "======Original Text Missing====",
+    "translation": "按下",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_Tooltip_1",
+    "original": "======Original Text Missing====",
+    "translation": "键可在建造时旋转",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_ArrowFletching",
+    "original": "======Original Text Missing====",
+    "translation": "箭羽",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_ArrowHead",
+    "original": "======Original Text Missing====",
+    "translation": "箭头",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_ArrowWooden",
+    "original": "======Original Text Missing====",
+    "translation": "木箭",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_BoltWooden",
+    "original": "======Original Text Missing====",
+    "translation": "木弩箭",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_PartsBottleneckL",
+    "original": "======Original Text Missing====",
+    "translation": "瓶颈式弹壳零件 L型",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_PartsBottleneckM",
+    "original": "======Original Text Missing====",
+    "translation": "瓶颈式弹壳零件 M型",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_PartsBottleneckMRim",
+    "original": "======Original Text Missing====",
+    "translation": "瓶颈式弹壳零件 M型凸缘",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_PartsBottleneckS",
+    "original": "======Original Text Missing====",
+    "translation": "瓶颈式弹壳零件 S型",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_PartsGrenade",
+    "original": "======Original Text Missing====",
+    "translation": "手榴弹零件",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_PartsStraightL",
+    "original": "======Original Text Missing====",
+    "translation": "直筒式弹壳零件 L型",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_PartsStraightLRim",
+    "original": "======Original Text Missing====",
+    "translation": "直筒式弹壳零件 L型凸缘",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_PartsStraightM",
+    "original": "======Original Text Missing====",
+    "translation": "直筒式弹壳零件 M型",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_PartsStraightMRim",
+    "original": "======Original Text Missing====",
+    "translation": "直筒式弹壳零件 M型凸缘",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_PartsStraightS",
+    "original": "======Original Text Missing====",
+    "translation": "直筒式弹壳零件 S型",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_PartsStraightSRim",
+    "original": "======Original Text Missing====",
+    "translation": "直筒式弹壳零件 S型凸缘",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ammomaker.ammomaker_RecRubber",
+    "original": "======Original Text Missing====",
+    "translation": "再生橡胶",
+    "stage": 2
+  }
+]

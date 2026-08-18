@@ -1,0 +1,512 @@
+[
+  {
+    "key": "ItemName_PompsItems.PILukePlushie",
+    "original": "Luke Plushie",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_PompsItems.PIRambleyRaccoonPlushie",
+    "original": "Rambley Raccoon Plushie",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_PompsItems.PISanitaryPad",
+    "original": "Sanitary Pad",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_PompsItems.PISanitaryPadBox",
+    "original": "Pack of Sanitary Pads",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_PompsItems.PISanitaryPadPack",
+    "original": "Pack of Sanitary Pads",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIBalloonBoyPlush",
+    "original": "Balloon Boy Plushie",
+    "translation": "气球男孩玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIBalloraPlushie",
+    "original": "Ballora Plushie",
+    "translation": "芭蕾拉玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIBlakeBadgerPlushie",
+    "original": "Blake Badger Plushie",
+    "translation": "布莱克獾玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIBonniePlushie",
+    "original": "Bonnie Plushie",
+    "translation": "邦尼玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PICandyCatPlushie",
+    "original": "Candy Cat Plushie",
+    "translation": "糖果猫玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIChicaCupcakePlushie",
+    "original": "Chica's Cupcake",
+    "translation": "奇卡的纸杯蛋糕玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIChicaPlushie",
+    "original": "Chica Plushie",
+    "translation": "奇卡玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PICindyCatPlush",
+    "original": "Cindy Cat Plushie",
+    "translation": "辛迪猫玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PICircusBabyPlushie",
+    "original": "Circus Baby Plushie",
+    "translation": "马戏团宝宝玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIElChipPlush",
+    "original": "El Chip Plushie",
+    "translation": "埃尔奇普玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIFNAFMysteryBag",
+    "original": "Mystery Box",
+    "translation": "神秘盒子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIFanGlamBonniePlush",
+    "original": "Fannon Glamrock Bonnie Plushie",
+    "translation": "同人版华丽摇滚邦尼玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIFanGlamFoxyPlush",
+    "original": "Fannon Glamrock Foxy Plushie",
+    "translation": "同人版华丽摇滚霍斯玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIFanGlamManglePlush",
+    "original": "Fannon Glamrock Mangle Plushie",
+    "translation": "同人版华丽摇滚曼果玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIFoxyPlushie",
+    "original": "Foxy Plushie",
+    "translation": "霍斯玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIFredbearPlushie",
+    "original": "Fredbear Plushie",
+    "translation": "弗莱迪熊玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIFreddlePlush",
+    "original": "Freddle Plushie",
+    "translation": "小弗莱迪玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIFreddyPlushie",
+    "original": "Freddy Fazbear Plushie",
+    "translation": "弗雷迪费斯熊玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIFuntimeChicaPlush",
+    "original": "Funtime Chica Plushie",
+    "translation": "欢乐时光奇卡玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIFuntimeFoxyPlush",
+    "original": "Funtime Foxy Plushie",
+    "translation": "欢乐时光霍斯玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIGlamBonniePlush",
+    "original": "Glamrock Bonnie Plushie",
+    "translation": "华丽摇滚邦尼玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIGlamChicaPlushie",
+    "original": "Glamrock Chica Plushie",
+    "translation": "华丽摇滚奇卡玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIGlamFreddyPlushie",
+    "original": "Glamrock Freddy Plushie",
+    "translation": "华丽摇滚弗雷迪玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIGlamrockFoxyPlush",
+    "original": "Glamrock Foxy Plushie",
+    "translation": "华丽摇滚霍斯玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIGlitchtrapPlush",
+    "original": "Glitchtrap Plushie",
+    "translation": "故障陷阱玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIGoldenCupcakePlush",
+    "original": "Golden Mr. Cupcake",
+    "translation": "黄金纸杯蛋糕先生玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIGoldenFreddyPlushie",
+    "original": "Golden Freddy Plushie",
+    "translation": "黄金弗雷迪玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIHappyFrogPlush",
+    "original": "Happy Frog Plushie",
+    "translation": "快乐青蛙玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIHelpyPlushie",
+    "original": "Helpy Plushie",
+    "translation": "小帮手玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIIgnitedBonniePlushie",
+    "original": "Ignited Bonnie Plushie",
+    "translation": "燃焰邦尼玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIIgnitedChicaPlushie",
+    "original": "Ignited Chica Plushie",
+    "translation": "燃焰奇卡玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIIgnitedFoxyPlushie",
+    "original": "Ignited Foxy Plushie",
+    "translation": "燃焰霍斯玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIIgnitedFreddyPlushie",
+    "original": "Ignited Freddy Plushie",
+    "translation": "燃焰弗雷迪玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PILeftyPlushie",
+    "original": "Lefty Plushie",
+    "translation": "左撇子玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PILolbitPlushie",
+    "original": "Lolbit Plushie",
+    "translation": "洛尔比特玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIMXESModel",
+    "original": "M.X.E.S. Figurine",
+    "translation": "MXES手办",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIMangleFigure",
+    "original": "Mangle Figurine",
+    "translation": "曼果手办",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIMarionettePlushie",
+    "original": "Marionette Plushie",
+    "translation": "傀儡玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIMontyPlush",
+    "original": "Montgomery Gator Plushie",
+    "translation": "蒙哥马利鳄鱼玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIMoonPlushie",
+    "original": "Moon Plushie",
+    "translation": "月亮玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIMrHippoPlush",
+    "original": "Mr. Hippo Plushie",
+    "translation": "河马先生玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIMusicMan",
+    "original": "Music Man Figurine",
+    "translation": "音乐人手办",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PINeddBearPlush",
+    "original": "Nedd Bear Plushie",
+    "translation": "内德熊玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIOrvilleElephantPlush",
+    "original": "Orville Elephant Plushie",
+    "translation": "奥维尔大象玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIPigpatchPlush",
+    "original": "Pigpatch Plushie",
+    "translation": "小猪帕奇玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIPlushtrapPlush",
+    "original": "Plushtrap Plushie",
+    "translation": "附加陷阱玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIPopgoesPlushie",
+    "original": "Popgoes Weasel Plushie",
+    "translation": "波普戈斯鼬鼠玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIRockstarBonniePlush",
+    "original": "Rockstar Bonnie Plushie",
+    "translation": "摇滚明星邦尼玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIRockstarChicaPlush",
+    "original": "Rockstar Chica Plushie",
+    "translation": "摇滚明星奇卡玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIRockstarFoxyPlush",
+    "original": "Rockstar Foxy Plushie",
+    "translation": "摇滚明星霍斯玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIRockstarFreddyPlush",
+    "original": "Rockstar Freddy Plushie",
+    "translation": "摇滚明星弗雷迪玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIRoxyPlush",
+    "original": "Roxanne Wolf Plushie",
+    "translation": "罗克珊狼玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIRuinChicaPlush",
+    "original": "Ruined Chica Plushie",
+    "translation": "破损奇卡玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIRuinFreddyPlush",
+    "original": "Ruined Freddy Plushie",
+    "translation": "破损弗雷迪玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIRuinMontyPlush",
+    "original": "Ruined Monty Plushie",
+    "translation": "破损蒙蒂玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIRuinRoxyPlush",
+    "original": "Ruined Roxy Plushie",
+    "translation": "破损罗克西玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIShadowBonniePlush",
+    "original": "Shadow Bonnie Plushie",
+    "translation": "暗影邦尼玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIShadowFreddyPlush",
+    "original": "Shadow Freddy Plushie",
+    "translation": "暗影弗雷迪玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PISpringBonniePlushie",
+    "original": "Spring Bonnie Plushie",
+    "translation": "弹簧邦尼玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PISpringtrapPlushie",
+    "original": "Springtrap Plushie",
+    "translation": "弹簧陷阱玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PISunPlushie",
+    "original": "Sun Plushie",
+    "translation": "太阳玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIToyBonniePlush",
+    "original": "Toy Bonnie Plushie",
+    "translation": "玩具邦尼玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIToyChicaPlush",
+    "original": "Toy Chica Plushie",
+    "translation": "玩具奇卡玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIToyFreddyPlush",
+    "original": "Toy Freddy Plushie",
+    "translation": "玩具弗雷迪玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PITwistedWolf",
+    "original": "Twisted Wolf Plushie",
+    "translation": "扭曲之狼玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_FNAF.PIVannyPlush",
+    "original": "Vanny Plushie",
+    "translation": "瓦尼玩偶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBoopFreddy",
+    "original": "PI Boop Freddy",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_PIBoopMangle",
+    "original": "PI Boop Mangle",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_PIOpenMysteryBox",
+    "original": "PI Open Mystery Box",
+    "translation": "打开神秘盒子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenSanitaryPads",
+    "original": "PI Open Sanitary Pads",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_ItemCat_PIPlushieAccessory",
+    "original": "======Original Text Missing====",
+    "translation": "玩偶配件",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_RecipeCategory_Plushie",
+    "original": "======Original Text Missing====",
+    "translation": "Pomp 玩具",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_FNAFSpawnRate",
+    "original": "======Original Text Missing====",
+    "translation": "\"玩具熊的五夜后宫\" 生成倍率",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_FNAFSpawnRate_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "\"玩具熊的五夜后宫\" 神秘盒子生成几率的倍率. <br><br> 使用较高数值时请谨慎! <br>",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_FNAFZombieSpawnRate",
+    "original": "======Original Text Missing====",
+    "translation": "\"玩具熊的五夜后宫\" 僵尸生成倍率",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_FNAFZombieSpawnRate_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "在僵尸尸体上出现的 \"玩具熊的五夜后宫\" 神秘盒子生成几率的倍率. <br><br> 使用较高数值时请谨慎! <br>",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIFanBonnie",
+    "original": "======Original Text Missing====",
+    "translation": "灵感来自 kauamelo25 的设计",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIFanFoxy",
+    "original": "======Original Text Missing====",
+    "translation": "灵感来自 DAZassassin100 的设计",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIFanMangle",
+    "original": "======Original Text Missing====",
+    "translation": "灵感来自 SketchQuill 的设计",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIMangle",
+    "original": "======Original Text Missing====",
+    "translation": "孩子们有时很残忍",
+    "stage": 2
+  }
+]

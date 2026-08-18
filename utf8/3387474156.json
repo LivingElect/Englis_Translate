@@ -1,0 +1,5426 @@
+[
+  {
+    "key": "IGUI_perks_Husbandry",
+    "original": "Husbandry",
+    "translation": "畜牧",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Blanket",
+    "original": "Blanket",
+    "translation": "毯子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ChemistManual",
+    "original": "Chemist Manual",
+    "translation": "化学家手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.EngeeningManual",
+    "original": "Engeening Manual",
+    "translation": "工程手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GunsmithManual",
+    "original": "Gunsmith Manual",
+    "translation": "枪械匠手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HeavyBlanket",
+    "original": "Heavy Blanket",
+    "translation": "厚毯子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Fireman_Winter",
+    "original": "Giacca Invernale da Pompiere",
+    "translation": "消防员冬季夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Police_Winter",
+    "original": "Giacca Invernale da Poliziotto",
+    "translation": "警察冬季夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Ranger_Winter",
+    "original": "Giacca Invernale da Ranger",
+    "translation": "护林员冬季夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Light_Blanket",
+    "original": "Light Blanket",
+    "translation": "轻毯子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.LuthierManual",
+    "original": "Luthier Manual",
+    "translation": "乐器匠手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ShoemakerManual",
+    "original": "Shoemaker Manual",
+    "translation": "鞋匠手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_Fireman_Winter",
+    "original": "Pantaloni Invernali da Pompiere",
+    "translation": "长裤 (消防员-冬装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_Police_Winter",
+    "original": "Pantaloni Invernali da Poliziotto",
+    "translation": "长裤 (警察-冬装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_PrisonGuard_Winter",
+    "original": "Pantaloni Invernali da Secondino",
+    "translation": "长裤 (狱警 - 冬装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_Ranger_Winter",
+    "original": "Pantaloni Invernali da Ranger",
+    "translation": "长裤 (护林员 - 冬装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Uatto.GunsmithManual",
+    "original": "Gunsmith Manual",
+    "translation": "枪械匠手册",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_BrakeBranch",
+    "original": "Break Branch",
+    "translation": "折断树枝",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Brake_It",
+    "original": "Get twine",
+    "translation": "获取麻线",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CarveCuttingBoard",
+    "original": "Carve Cutting Board",
+    "translation": "雕刻切菜板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CarveRollinPin",
+    "original": "Carve rolling pin",
+    "translation": "雕刻擀面杖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CreateClay",
+    "original": "Make Clay",
+    "translation": "制作黏土",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DestroyLeatherItem",
+    "original": "Destroy Leather Item",
+    "translation": "摧毁皮革物品",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DismantleStapler",
+    "original": "Dismantle Stapler",
+    "translation": "拆解订书机",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DismantleToolBox",
+    "original": "Dismantle Toolbox",
+    "translation": "拆解工具箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_Shoes",
+    "original": "Get twine",
+    "translation": "获取麻线",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DrawComic",
+    "original": "Draw Comic",
+    "translation": "画漫画",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Forge_Gold_Bar",
+    "original": "Forge a Silver Bar",
+    "translation": "锻造金条",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Forge_Silver_Bar",
+    "original": "Forge a Silver Bar",
+    "translation": "锻造银条",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Forge_Small_Gold_Bar",
+    "original": "Forge a Small Silver Bar",
+    "translation": "锻造小金条",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Forge_Small_Silver_Bar",
+    "original": "Forge a Small Silver Bar",
+    "translation": "锻造小银条",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeAcousticGuitar",
+    "original": "Make Acoustic Guitar",
+    "translation": "制作原声吉他",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBanjo",
+    "original": "Make Banjo",
+    "translation": "制作班卓琴",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBirthdayCard",
+    "original": "Make Birthday Card",
+    "translation": "制作生日贺卡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBoiledEgg",
+    "original": "Make a hard-boiled egg",
+    "translation": "制作水煮蛋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBoundedMop",
+    "original": "Make Mop with Handle",
+    "translation": "制作带柄拖把",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCarBatteryCharger",
+    "original": "Build Car Battery Charger",
+    "translation": "制作汽车电池充电器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeChristmasCard",
+    "original": "Make Christmas Card",
+    "translation": "制作圣诞贺卡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCleaningLiquidFromPerfume",
+    "original": "Make Cleaner From Perfume",
+    "translation": "用香水制作清洁剂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeConcretePowder",
+    "original": "Make Concrete Powder",
+    "translation": "制作混凝土粉末",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCorkBoard",
+    "original": "Make Cork Board",
+    "translation": "制作软木板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeEngineParts",
+    "original": "Build Engine Parts",
+    "translation": "制作引擎零件",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeFlutefromBone",
+    "original": "Make Bone Flute",
+    "translation": "制作骨笛",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeFlutefromWood",
+    "original": "Make Wood Flute",
+    "translation": "制作木笛",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeGenerator",
+    "original": "Build Generator",
+    "translation": "制作发电机",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeGlue",
+    "original": "Make Glue",
+    "translation": "制作胶水",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeGunPowder",
+    "original": "Make Gunpowder",
+    "translation": "制作火药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeHarmonica",
+    "original": "Make Harmonica",
+    "translation": "制作口琴",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeHomemadeCleaningLiquid",
+    "original": "Make Homemade Cleaner",
+    "translation": "制作自制清洁剂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeItBurnable",
+    "original": "Make It Burnable",
+    "translation": "使其可燃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeMotionSensor",
+    "original": "Build Motion Sensor movement",
+    "translation": "制作移动运动传感器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeMouseTrap",
+    "original": "Make a mousetrap",
+    "translation": "制作捕鼠器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeNaturalCleaningLiquid",
+    "original": "Make Natural Cleaner",
+    "translation": "制作天然清洁剂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeOldCleaningLiquid",
+    "original": "Make Old-Fashioned Cleaner",
+    "translation": "制作老式清洁剂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePoachedEgg",
+    "original": "Make a poached egg",
+    "translation": "制作荷包蛋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSaxophone",
+    "original": "Make Saxophone",
+    "translation": "制作萨克斯风",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSoapFromFat",
+    "original": "Make Soap From Fat",
+    "translation": "用脂肪制作肥皂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSoapFromOil",
+    "original": "Make Soap From Oil",
+    "translation": "用油制作肥皂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeTrumpet",
+    "original": "Make Trumpet",
+    "translation": "制作小号",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeViolin",
+    "original": "Make Violin",
+    "translation": "制作小提琴",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeWaffles",
+    "original": "Make Waffles",
+    "translation": "制作华夫饼",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Bracelet",
+    "original": "Weave a bracelet",
+    "translation": "编织手链",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ObtainAluminum",
+    "original": "Obtain Aluminum",
+    "translation": "获取铝",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ObtainBricks",
+    "original": "Obtain Bricks",
+    "translation": "获取砖块",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ObtainHay",
+    "original": "Obtain Hay",
+    "translation": "获取干草",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ObtainPlanks",
+    "original": "Obtain Planks",
+    "translation": "获取木板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ObtainTissuesfromRag",
+    "original": "Obtain Tissues from Rag",
+    "translation": "从破布获取纸巾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ObtainUnusableMetal",
+    "original": "Obtain Unusable Metal",
+    "translation": "获取无用金属",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Reclaim_Burlap",
+    "original": "Get a piece of burlap",
+    "translation": "获取一块粗麻布",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Reclaim_Denim_Strips",
+    "original": "Get a piece of jeans",
+    "translation": "获取一块牛仔布",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Reclaim_Rags",
+    "original": "Get rag",
+    "translation": "获取破布",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Reclaim_Twine",
+    "original": "Get twine",
+    "translation": "获取麻线",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RipFlag",
+    "original": "Rip Flag",
+    "translation": "撕碎旗帜",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RipIt",
+    "original": "Rip",
+    "translation": "撕碎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RipLeatherItem",
+    "original": "Rip Leather Item",
+    "translation": "撕碎皮革物品",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_StackBricks",
+    "original": "Stack Bricks",
+    "translation": "堆叠砖块",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnstackHay",
+    "original": "Unstack hay",
+    "translation": "拆散干草堆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseAsRag",
+    "original": "Use as a rag",
+    "translation": "用作破布",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteBlacksmithManual1",
+    "original": "Write Manual",
+    "translation": "撰写铁匠手册1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteBlacksmithManual2",
+    "original": "Write Manual",
+    "translation": "撰写铁匠手册2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteBlacksmithManual3",
+    "original": "Write Manual",
+    "translation": "撰写铁匠手册3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteBlacksmithManual4",
+    "original": "Write Manual",
+    "translation": "撰写铁匠手册4",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteBlacksmithManual5",
+    "original": "Write Manual",
+    "translation": "撰写铁匠手册5",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteBook",
+    "original": "Write Book",
+    "translation": "撰写书籍",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteButcheringManual1",
+    "original": "Write Manual",
+    "translation": "撰写屠宰手册1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteButcheringManual2",
+    "original": "Write Manual",
+    "translation": "撰写屠宰手册2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteButcheringManual3",
+    "original": "Write Manual",
+    "translation": "撰写屠宰手册3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteButcheringManual4",
+    "original": "Write Manual",
+    "translation": "撰写屠宰手册4",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteButcheringManual5",
+    "original": "Write Manual",
+    "translation": "撰写屠宰手册5",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteCarpentryManual1",
+    "original": "Write Manual",
+    "translation": "撰写木工手册1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteCarpentryManual2",
+    "original": "Write Manual",
+    "translation": "撰写木工手册2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteCarpentryManual3",
+    "original": "Write Manual",
+    "translation": "撰写木工手册3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteCarpentryManual4",
+    "original": "Write Manual",
+    "translation": "撰写木工手册4",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteCarpentryManual5",
+    "original": "Write Manual",
+    "translation": "撰写木工手册5",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteCookingManual1",
+    "original": "Write Manual",
+    "translation": "撰写烹饪手册1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteCookingManual2",
+    "original": "Write Manual",
+    "translation": "撰写烹饪手册2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteCookingManual3",
+    "original": "Write Manual",
+    "translation": "撰写烹饪手册3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteCookingManual4",
+    "original": "Write Manual",
+    "translation": "撰写烹饪手册4",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteCookingManual5",
+    "original": "Write Manual",
+    "translation": "撰写烹饪手册5",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteDoctorManual1",
+    "original": "Write Manual",
+    "translation": "撰写医生手册1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteDoctorManual2",
+    "original": "Write Manual",
+    "translation": "撰写医生手册2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteDoctorManual3",
+    "original": "Write Manual",
+    "translation": "撰写医生手册3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteDoctorManual4",
+    "original": "Write Manual",
+    "translation": "撰写医生手册4",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteDoctorManual5",
+    "original": "Write Manual",
+    "translation": "撰写医生手册5",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteElectricityManual1",
+    "original": "Write Manual",
+    "translation": "撰写电力手册1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteElectricityManual2",
+    "original": "Write Manual",
+    "translation": "撰写电力手册2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteElectricityManual3",
+    "original": "Write Manual",
+    "translation": "撰写电力手册3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteElectricityManual4",
+    "original": "Write Manual",
+    "translation": "撰写电力手册4",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteElectricityManual5",
+    "original": "Write Manual",
+    "translation": "撰写电力手册5",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteFarmingManual1",
+    "original": "Write Manual",
+    "translation": "撰写农业手册1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteFarmingManual2",
+    "original": "Write Manual",
+    "translation": "撰写农业手册2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteFarmingManual3",
+    "original": "Write Manual",
+    "translation": "撰写农业手册3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteFarmingManual4",
+    "original": "Write Manual",
+    "translation": "撰写农业手册4",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteFarmingManual5",
+    "original": "Write Manual",
+    "translation": "撰写农业手册5",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteFishingManual1",
+    "original": "Write Manual",
+    "translation": "撰写钓鱼手册1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteFishingManual2",
+    "original": "Write Manual",
+    "translation": "撰写钓鱼手册2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteFishingManual3",
+    "original": "Write Manual",
+    "translation": "撰写钓鱼手册3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteFishingManual4",
+    "original": "Write Manual",
+    "translation": "撰写钓鱼手册4",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteFishingManual5",
+    "original": "Write Manual",
+    "translation": "撰写钓鱼手册5",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteGlassmakingManual1",
+    "original": "Write Manual",
+    "translation": "撰写玻璃制作手册1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteGlassmakingManual2",
+    "original": "Write Manual",
+    "translation": "撰写玻璃制作手册2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteGlassmakingManual3",
+    "original": "Write Manual",
+    "translation": "撰写玻璃制作手册3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteGlassmakingManual4",
+    "original": "Write Manual",
+    "translation": "撰写玻璃制作手册4",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteGlassmakingManual5",
+    "original": "Write Manual",
+    "translation": "撰写玻璃制作手册5",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteHusbandryManual1",
+    "original": "Write Manual",
+    "translation": "撰写畜牧手册1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteHusbandryManual2",
+    "original": "Write Manual",
+    "translation": "撰写畜牧手册2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteHusbandryManual3",
+    "original": "Write Manual",
+    "translation": "撰写畜牧手册3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteHusbandryManual4",
+    "original": "Write Manual",
+    "translation": "撰写畜牧手册4",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteHusbandryManual5",
+    "original": "Write Manual",
+    "translation": "撰写畜牧手册5",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteLetter",
+    "original": "Write Letter",
+    "translation": "写信",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteMaintenanceManual1",
+    "original": "Write Manual",
+    "translation": "撰写维护手册1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteMaintenanceManual2",
+    "original": "Write Manual",
+    "translation": "撰写维护手册2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteMaintenanceManual3",
+    "original": "Write Manual",
+    "translation": "撰写维护手册3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteMaintenanceManual4",
+    "original": "Write Manual",
+    "translation": "撰写维护手册4",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteMaintenanceManual5",
+    "original": "Write Manual",
+    "translation": "撰写维护手册5",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteMasonryManual1",
+    "original": "Write Manual",
+    "translation": "撰写泥瓦匠手册1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteMasonryManual2",
+    "original": "Write Manual",
+    "translation": "撰写泥瓦匠手册2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteMasonryManual3",
+    "original": "Write Manual",
+    "translation": "撰写泥瓦匠手册3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteMasonryManual4",
+    "original": "Write Manual",
+    "translation": "撰写泥瓦匠手册4",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteMasonryManual5",
+    "original": "Write Manual",
+    "translation": "撰写泥瓦匠手册5",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteMechanicManual1",
+    "original": "Write Manual",
+    "translation": "撰写技工手册1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteMechanicManual2",
+    "original": "Write Manual",
+    "translation": "撰写技工手册2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteMechanicManual3",
+    "original": "Write Manual",
+    "translation": "撰写技工手册3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteMechanicManual4",
+    "original": "Write Manual",
+    "translation": "撰写技工手册4",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteMechanicManual5",
+    "original": "Write Manual",
+    "translation": "撰写技工手册5",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteMetalWeldingManual1",
+    "original": "Write Manual",
+    "translation": "撰写金属焊接手册1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteMetalWeldingManual2",
+    "original": "Write Manual",
+    "translation": "撰写金属焊接手册2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteMetalWeldingManual3",
+    "original": "Write Manual",
+    "translation": "撰写金属焊接手册3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteMetalWeldingManual4",
+    "original": "Write Manual",
+    "translation": "撰写金属焊接手册4",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteMetalWeldingManual5",
+    "original": "Write Manual",
+    "translation": "撰写金属焊接手册5",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteMetalWorkingManual1",
+    "original": "Write Metal Working Manual1",
+    "translation": "撰写金属加工手册1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteNote",
+    "original": "Write Note",
+    "translation": "写笔记",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteNovel",
+    "original": "Write Novel",
+    "translation": "写小说",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WritePotteryManual1",
+    "original": "Write Manual",
+    "translation": "撰写陶艺手册1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WritePotteryManual2",
+    "original": "Write Manual",
+    "translation": "撰写陶艺手册2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WritePotteryManual3",
+    "original": "Write Manual",
+    "translation": "撰写陶艺手册3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WritePotteryManual4",
+    "original": "Write Manual",
+    "translation": "撰写陶艺手册4",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WritePotteryManual5",
+    "original": "Write Manual",
+    "translation": "撰写陶艺手册5",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteReloadingManual1",
+    "original": "Write Manual",
+    "translation": "撰写重装弹药手册1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteReloadingManual2",
+    "original": "Write Manual",
+    "translation": "撰写重装弹药手册2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteReloadingManual3",
+    "original": "Write Manual",
+    "translation": "撰写重装弹药手册3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteReloadingManual4",
+    "original": "Write Manual",
+    "translation": "撰写重装弹药手册4",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteReloadingManual5",
+    "original": "Write Manual",
+    "translation": "撰写重装弹药手册5",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteScavengingManual1",
+    "original": "Write Manual",
+    "translation": "撰写拾荒手册1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteScavengingManual2",
+    "original": "Write Manual",
+    "translation": "撰写拾荒手册2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteScavengingManual3",
+    "original": "Write Manual",
+    "translation": "撰写拾荒手册3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteScavengingManual4",
+    "original": "Write Manual",
+    "translation": "撰写拾荒手册4",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteScavengingManual5",
+    "original": "Write Manual",
+    "translation": "撰写拾荒手册5",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteTailoringManual1",
+    "original": "Write Manual",
+    "translation": "撰写裁缝手册1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteTailoringManual2",
+    "original": "Write Manual",
+    "translation": "撰写裁缝手册2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteTailoringManual3",
+    "original": "Write Manual",
+    "translation": "撰写裁缝手册3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteTailoringManual4",
+    "original": "Write Manual",
+    "translation": "撰写裁缝手册4",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteTailoringManual5",
+    "original": "Write Manual",
+    "translation": "撰写裁缝手册5",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteTrackingManual1",
+    "original": "Write Manual",
+    "translation": "撰写追踪手册1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteTrackingManual2",
+    "original": "Write Manual",
+    "translation": "撰写追踪手册2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteTrackingManual3",
+    "original": "Write Manual",
+    "translation": "撰写追踪手册3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteTrackingManual4",
+    "original": "Write Manual",
+    "translation": "撰写追踪手册4",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteTrackingManual5",
+    "original": "Write Manual",
+    "translation": "撰写追踪手册5",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteTrappingManual1",
+    "original": "Write Manual",
+    "translation": "撰写陷阱手册1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteTrappingManual2",
+    "original": "Write Manual",
+    "translation": "撰写陷阱手册2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteTrappingManual3",
+    "original": "Write Manual",
+    "translation": "撰写陷阱手册3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteTrappingManual4",
+    "original": "Write Manual",
+    "translation": "撰写陷阱手册4",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteTrappingManual5",
+    "original": "Write Manual",
+    "translation": "撰写陷阱手册5",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Blacksmithing",
+    "original": "Blacksmithing",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_CraftCat_Cleaning",
+    "original": "Cleaning",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_CraftCat_Engineer",
+    "original": "Engineer",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_CraftCat_Fishing",
+    "original": "Fishing",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_CraftCat_Instrument",
+    "original": "Instrument",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_CraftCat_Trapping",
+    "original": "Trapping",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_optionscreen_binding_Show Ping",
+    "original": " Show Ping",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_prof_Blacksmith",
+    "original": "Blacksmith",
+    "translation": "铁匠",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_BurgerFlipper",
+    "original": "Kitchen Worker",
+    "translation": "厨房工人",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_Carpenter",
+    "original": "Carpenter",
+    "translation": "木匠",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_Chef",
+    "original": "Culinary Professional",
+    "translation": "烹饪专家",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_Climber",
+    "original": "Climber",
+    "translation": "登山者",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_Doctor",
+    "original": "Doctor",
+    "translation": "医生",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_Electrician",
+    "original": "Electronics Expert",
+    "translation": "电子专家",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_Farmer",
+    "original": "Farmer",
+    "translation": "农民",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_Fisherman",
+    "original": "Fisherman",
+    "translation": "渔夫",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_FitnessInstructor",
+    "original": "Fitness Instructor",
+    "translation": "健身教练",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_Lumberjack",
+    "original": "Lumberjack",
+    "translation": "伐木工",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_Mechanics",
+    "original": "Mechanic",
+    "translation": "机械师",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_MetalWorker",
+    "original": "Metalworker",
+    "translation": "金属工人",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_MonkNun",
+    "original": "Clerical Assistant",
+    "translation": "宗教助理",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_Nurse",
+    "original": "Nurse",
+    "translation": "护士",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_Repairman",
+    "original": "Repairman",
+    "translation": "修理工",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_Sailor",
+    "original": "Sailor",
+    "translation": "水手",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_SecretAgent",
+    "original": "Secret Agent",
+    "translation": "秘密特工",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_Shoemaker",
+    "original": "Shoemaker",
+    "translation": "鞋匠",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_Smither",
+    "original": "Blacksmith",
+    "translation": "铁匠",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_Veteran",
+    "original": "Soldier",
+    "translation": "士兵",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_aerospatialengineer",
+    "original": "Aerospatial Engineer",
+    "translation": "航空航天工程师",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_apprentice",
+    "original": "Apprentice",
+    "translation": "学徒",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_archeologist",
+    "original": "Archaeologist",
+    "translation": "考古学家",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_architect",
+    "original": "Architect",
+    "translation": "建筑师",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_artist",
+    "original": "Professional Artist",
+    "translation": "职业艺术家",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_aviator",
+    "original": "Aviator",
+    "translation": "飞行员",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_bicyclemaker",
+    "original": "Bicycle Mechanic",
+    "translation": "自行车修理工",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_biologist",
+    "original": "Biologist",
+    "translation": "生物学家",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_biomedicalengineer",
+    "original": "Biomedical Engineer",
+    "translation": "生物医学工程师",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_botanist",
+    "original": "Botanist",
+    "translation": "植物学家",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_burglarprof",
+    "original": "Criminal",
+    "translation": "职业罪犯",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_butcher",
+    "original": "Butcher",
+    "translation": "屠夫",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_carer",
+    "original": "Caregiver",
+    "translation": "护理员",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_chemist",
+    "original": "Chemist",
+    "translation": "化学家",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_civilengineer",
+    "original": "Civil Engineer",
+    "translation": "土木工程师",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_cleaner",
+    "original": "Cleaner",
+    "translation": "清洁工",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_clerk",
+    "original": "Shop Clerk",
+    "translation": "商店店员",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_constructionworker",
+    "original": "Construction Worker",
+    "translation": "建筑工人",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_deliveryman",
+    "original": "Delivery Worker",
+    "translation": "送货员",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_detective",
+    "original": "Private Detective",
+    "translation": "私家侦探",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_dogcatcher",
+    "original": "Animal Control",
+    "translation": "动物管制员",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_driver",
+    "original": "Driver",
+    "translation": "司机",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_exterminator",
+    "original": "Exterminator",
+    "translation": "灭虫员",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_fatigueman",
+    "original": "Laborer",
+    "translation": "体力劳动者",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_federalagent",
+    "original": "Federal Agent",
+    "translation": "联邦特工",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_fireoff",
+    "original": "Firefighter",
+    "translation": "消防员",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_flightattendant",
+    "original": "Flight Attendant",
+    "translation": "空乘人员",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_gardnerprof",
+    "original": "Gardener",
+    "translation": "园丁",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_gasoholman",
+    "original": "Gas Station Attendant",
+    "translation": "加油站服务员",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_geologist",
+    "original": "Geologist",
+    "translation": "地质学家",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_glazier",
+    "original": "Glazier",
+    "translation": "玻璃匠",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_gunsmith",
+    "original": "Gunsmith",
+    "translation": "枪械匠",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_hairstylist",
+    "original": "Hair Stylist",
+    "translation": "发型师",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_homeless",
+    "original": "Homeless",
+    "translation": "流浪汉",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_humanist",
+    "original": "Humanist",
+    "translation": "人文学者",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_hunter",
+    "original": "Hunter",
+    "translation": "猎人",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_informaticengineer",
+    "original": "Informatic Engineer",
+    "translation": "信息工程师",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_luthier",
+    "original": "Luthier",
+    "translation": "乐器匠",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_mechanicalengineer",
+    "original": "Mechanical Engineer",
+    "translation": "机械工程师",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_musician",
+    "original": "Musician",
+    "translation": "音乐家",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_officeworker",
+    "original": "Office Worker",
+    "translation": "办公室职员",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_parkranger",
+    "original": "Park Ranger",
+    "translation": "护林员",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_pharmacist",
+    "original": "Pharmacist",
+    "translation": "药剂师",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_physicist",
+    "original": "Physicist",
+    "translation": "物理学家",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_plumber",
+    "original": "Plumber",
+    "translation": "水管工",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_policeoff",
+    "original": "Police Officer",
+    "translation": "警察",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_professionalathlete",
+    "original": "Professional Athlete",
+    "translation": "职业运动员",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_publiccontact",
+    "original": "Public-Facing Role",
+    "translation": "公众服务人员",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_railwayworker",
+    "original": "Railway Worker",
+    "translation": "铁路工人",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_reporter",
+    "original": "Reporter",
+    "translation": "记者",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_salesperson",
+    "original": "Salesperson",
+    "translation": "销售员",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_securityguard",
+    "original": "Security Guard",
+    "translation": "保安",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_sexworker",
+    "original": "Sex Worker",
+    "translation": "性工作者",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_specialforce",
+    "original": "Special Forces",
+    "translation": "特种部队",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_student",
+    "original": "Student",
+    "translation": "学生",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_stuntman",
+    "original": "Stuntman",
+    "translation": "特技演员",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_tailor",
+    "original": "Tailor",
+    "translation": "裁缝",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_taxidermist",
+    "original": "Taxidermist or Mortician",
+    "translation": "标本剥制师或殡葬师",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_teacher",
+    "original": "Teacher",
+    "translation": "教师",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_undertaker",
+    "original": "Undertaker",
+    "translation": "殡葬师",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_unemployed",
+    "original": "Unemployed",
+    "translation": "失业者",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_veterinarian",
+    "original": "Veterinarian",
+    "translation": "兽医",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_zoologist",
+    "original": "Zoologist",
+    "translation": "动物学家",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_Climber",
+    "original": "You are a professional climber ready to risk your life to conquer peaks.",
+    "translation": "你是专业登山者，准备好为征服高峰而冒险。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_Lumberjack",
+    "original": "A strong worker who cut trees to obtain logs.",
+    "translation": "砍伐树木获取原木的强壮工人。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_MonkNun",
+    "original": "He is not a priest but a religious professional figure, such as a nun, a catechist, a monk, a deacon or other similar roles.",
+    "translation": "非神父的宗教职业人员，如修女、传道员、僧侣、执事等类似角色。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_Sailor",
+    "original": "A vessel and navigation expert.<br>Can represent anything from a deckhand (with a trait like Strong) to a captain (with a trait like Organized).",
+    "translation": "船舶与航海专家。可代表从普通水手 (选择强壮等特质)到船长 (选择有条理等特质)的各种角色。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_SecretAgent",
+    "original": "A master of espionage, infiltration, and precision strikes, trained for high-risk intelligence gathering.",
+    "translation": "精通间谍活动、渗透和精准打击，接受过高风险情报收集训练。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_Shoemaker",
+    "original": "You make and repair shoes, boots, gloves and similar clothes.<br>Knows many tailoring recipes.",
+    "translation": "你制作和修理鞋子、靴子、手套和类似衣物。<br>知晓许多裁缝配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_aerospatialengineer",
+    "original": "You are not just a graduate in engineering but a genius who made up new technologies.<br>Knows a lot of recipes.",
+    "translation": "你不仅是工程学毕业生，更是发明新技术的天才。知晓大量配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_apprentice",
+    "original": "A young person learning a trade through an apprenticeship or internship.<br>Add at least one specialization trait, like Basic Electronics Skills to create an Electrician Apprentice.",
+    "translation": "通过学徒制或实习学习手艺的年轻人。<br>需添加至少一项专精特质，如基础电子技能可创建电工学徒。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_archeologist",
+    "original": "You have a degree in archaeology.",
+    "translation": "你拥有考古学学位。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_architect",
+    "original": "A professional expert in urban planning, architectural design, monument restoration, landscaping, staging, property evaluation, and drafting.",
+    "translation": "城市规划、建筑设计、古迹修复、景观设计、舞台布置、房产评估和制图等领域的专业专家。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_artist",
+    "original": "A professional artist is someone who makes a living from their artistic creations or performances.",
+    "translation": "以艺术创作或表演谋生的专业人士。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_aviator",
+    "original": "An aviator is a pilot of airplanes, helicopters, or other aircraft.",
+    "translation": "驾驶飞机、直升机或其他航空器的飞行员。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_bicyclemaker",
+    "original": "You are a mechanic specialized in bicycles.",
+    "translation": "你是专精自行车维修的机械师。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_biologist",
+    "original": "You have a degree in biology.",
+    "translation": "你拥有生物学学位。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_biomedicalengineer",
+    "original": "A graduate in biomedical engineering.<br>Knows a lot of recipes.",
+    "translation": "生物医学工程学毕业生。知晓大量配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_botanist",
+    "original": "You have a degree in botany.<br>Includes Herbalist recipes.",
+    "translation": "你拥有植物学学位。<br>包含草药师配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_burger",
+    "original": "This job covers all minor roles in food service—could be a fast-food worker, street food vendor, waiter, kitchen helper, or similar.",
+    "translation": "此职业涵盖食品服务的所有次要角色——可以是快餐工人、街头小贩、服务员、厨房帮手或类似。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_burglarprof",
+    "original": "Someone who commits crimes for a living.<br>Select a trait to specialize: Lockpicker for a thief, Sniper for a hitman.",
+    "translation": "以犯罪为生的人。<br>选择特质可专精：开锁专家成为窃贼，狙击手成为职业杀手。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_butcher",
+    "original": "Produces meat-based products.",
+    "translation": "生产肉制品。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_carer",
+    "original": "A person who works as an assistant for someone who can't take care of themselves.<br>Can be a babysitter, support teacher, social worker, full-time parent, or similar roles.",
+    "translation": "为生活不能自理者提供协助的工作者。<br>可以是保姆、辅助教师、社工、全职父母等角色。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_carpenter",
+    "original": "An expert woodworker—could be a cabinetmaker, antique restorer, carpenter, or other similar trade.",
+    "translation": "精通木工的专家——可以是细木工、古董修复师、普通木匠等类似职业。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_chef",
+    "original": "Someone who works in a professional kitchen, such as a Chef or Sous Chef.",
+    "translation": "在专业厨房工作的人，例如主厨或副主厨。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_chemistDesc",
+    "original": "You have a degree in chemistry.<br>Can craft bombs and explosives.<br>Includes Herbalist recipes.",
+    "translation": "你拥有化学学位。<br>可以制作炸弹和爆炸物。<br>包含草药师配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_civilengineer",
+    "original": "A graduate in civil engineering.<br>Knows a lot of recipes.",
+    "translation": "土木工程学毕业生。知晓大量配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_cleaner",
+    "original": "An experienced worker in cleaning and disinfection.<br>Select a trait to specialize this job, like Driving Enthusiast for a street sweeper, Tidy for a janitor, or Tidy and Organized along with Passionate Cook for a butler—or use this method to create more specializations.",
+    "translation": "擅长清洁消毒的熟练工。<br>选择特质可专精此职业，如驾驶爱好者成为街道清洁工，整洁成为看门人，或整洁+有条理+烹饪爱好者成为管家——或用此方法创建更多专精。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_clerk",
+    "original": "You are a store clerk who welcomes and assists customers.<br>You manage inventory, place orders, and clean the shop.",
+    "translation": "接待协助顾客的商店员工，负责管理库存、下订单和清洁店铺。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_constructionworker",
+    "original": "A sturdy worker specialized in construction and renovation.",
+    "translation": "专精建筑和翻新的强壮工人。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_deliveryman",
+    "original": "Someone who delivers goods or mail to homes.<br>This could represent a mail carrier, pizza delivery guy, newspaper boy, or similar professions.",
+    "translation": "向家庭递送货物或邮件的人。<br>可代表邮递员、披萨送货员、报童或类似职业。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_detective",
+    "original": "Someone who investigates mysteries and crimes professionally, often an ex-cop, working privately.",
+    "translation": "专业调查谜团和犯罪的人，通常是前警察，私下工作。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_doctor",
+    "original": "A medical graduate.<br>Can represent any type of doctor—add Tailor for a surgeon, Model Student for a researcher, or follow this method to create your role.",
+    "translation": "医学毕业生。<br>可代表任何类型的医生——添加裁缝特质成为外科医生，模范学生成为研究员，或用此方法创建你的角色。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_dogcatcher",
+    "original": "An animal control officer is someone who protects or handles domestic and stray animals in urban areas.<br>Select a trait to specialize this job, such as Desensitized for a carcass handler or Hunter for a dog catcher.",
+    "translation": "在城市地区保护或处理家养及流浪动物的官员。<br>选择特质可专精此职业，如选择麻木不仁成为尸体处理员，或选择猎人成为捕狗员。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_driver",
+    "original": "Someone who drives a vehicle for work.<br>They have basic mechanical skills and know how to start generators.<br>This could represent a taxi driver, trucker, private chauffeur, or similar jobs.",
+    "translation": "以驾驶车辆为工作的人。<br>他们具备基本机械技能，知道如何启动发电机。<br>可代表出租车司机、卡车司机、私人司机或类似工作。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_electrician",
+    "original": "An expert in electronics—could be a computer whiz, electrician, or any role dealing with electronics or electricity.",
+    "translation": "电子专家——可以是计算机高手、电工或任何处理电子或电力的角色。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_exterminator",
+    "original": "An exterminator is someone who deals with the elimination of pests and infestations, often using toxic substances.",
+    "translation": "使用有毒物质消除害虫和侵扰的专业人员。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_farmer",
+    "original": "A person who works with plants and vegetation to produce plant-based products.",
+    "translation": "与植物和植被打交道以生产植物产品的人。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_fatigueman",
+    "original": "A laborer is someone who works using sheer physical strength and tires easily.<br>Select a trait to specialize this job, for example Green Thumb for a farmhand or Handy for a mover.",
+    "translation": "依靠纯体力工作且易疲劳的劳动者。<br>选择特质可专精此职业，例如绿手指成为农场工人，或手巧成为搬运工。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_federalagent",
+    "original": "An agent of the FBI, DOP, CIA, DIA, or many other intelligence agencies.",
+    "translation": "FBI、DOP、CIA、DIA等众多情报机构的特工。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_fireofficer",
+    "original": "Firefighters are heroes who risk their lives to protect civilians, they are in great physical shape and have a daring personality.<br>Choose Driving Enthusiast for a firetruck driver or add other traits to specialize further.",
+    "translation": "消防员是冒着生命危险保护平民的英雄，他们体魄强健且性格勇敢。选择驾驶爱好者成为消防车司机，或添加其他特质进一步专精。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_fisherman",
+    "original": "A fisherman makes a living producing or catching fish-based food.",
+    "translation": "渔夫以生产或捕捞鱼类食物为生。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_fitnessInstructor",
+    "original": "A former athlete who now trains young people in a chosen sport or physical activity.<br>Ideal for: Sensei, Personal Trainer, Boxing Coach, Yoga Instructor, Dance Instructor, Team Coach, School Coach, and similar roles.<br>Use available traits to further specialize this profession.",
+    "translation": "前运动员，现从事某项运动或体能活动的青年培训。<br>适合：武术教练、私人教练、拳击教练、瑜伽导师、舞蹈教练、团队教练、学校教练等类似角色。<br>使用现有特质进一步专精此职业。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_flightattendant",
+    "original": "A flight attendant serves passengers and ensures they follow the pilot's instructions.",
+    "translation": "空乘人员为乘客服务并确保他们遵守飞行员指示。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_gardnerprof",
+    "original": "Someone who takes care of plants and gardens for a living—can be public or private work.",
+    "translation": "以照料植物和花园为生的人——可以是公共或私人工作。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_gasoholman",
+    "original": "Someone who assists customers at a service station by checking vehicles, refueling, inflating tires, or managing the store.",
+    "translation": "在服务站为客户提供车辆检查、加油、轮胎充气或商店管理的服务人员。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_geologist",
+    "original": "You have a degree in geology.",
+    "translation": "你拥有地质学学位。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_glazier",
+    "original": "A glass expert who can make anything out of it.",
+    "translation": "能用玻璃制作任何物品的专家。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_gunsmith",
+    "original": "The gunsmith is an expert in firearms and melee weapons—whether selling, repairing, or managing them.<br>Knows all recipes for crafting weapons and explosives.",
+    "translation": "精通枪械和近战武器的专家——无论是销售、修理还是管理。<br>知晓所有武器和爆炸物制作配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_hairstylist",
+    "original": "A professional in the beauty and fashion industry.<br>Ideal for:<br>Barber<br>Beautician<br>Makeup artist or similar.",
+    "translation": "美容时尚行业的专业人士。<br>适合：<br>理发师<br>美容师<br>化妆师等。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_homeless",
+    "original": "Someone who's been living on the street for a while.<br>Anyone can be homeless.",
+    "translation": "在街头生活了一段时间的人。<br>任何人都可能成为流浪汉。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_humanist",
+    "original": "You have a degree in a humanities subject like history or philosophy.",
+    "translation": "你拥有人文学科 (如历史或哲学)学位。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_hunter",
+    "original": "Someone who hunts animals for a living.<br>Knows all hunting recipes.<br>Start the game with a shotgun, a box of 308 ammo, a hunting knife, and a box trap.",
+    "translation": "以狩猎动物为生的人。<br>知晓所有狩猎配方。<br>初始携带霰弹枪、.308子弹盒、猎刀和箱式陷阱。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_informaticengineer",
+    "original": "A graduate in informatic engineering.",
+    "translation": "信息工程学毕业生。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_luthier",
+    "original": "You are repairer specialized in musical instruments.",
+    "translation": "专精乐器维修的工匠。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_mechanicalengineer",
+    "original": "A graduate in mechanical engineering.<br>Knows a lot of recipes.",
+    "translation": "机械工程学毕业生。<br>知晓大量配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_mechanics",
+    "original": "An expert in maintaining and repairing all types of vehicles found on Kentucky roads.<br>Can represent a marine, military, or aircraft mechanic, a bodyworker, an auto electrician, or similar professions.",
+    "translation": "精通肯塔基州道路上所有车辆维护修理的专家。可代表船舶、军用或航空机械师、车身修理师、汽车电工等职业。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_metalworker",
+    "original": "A metalworker who uses welding to create objects and metal barricades.",
+    "translation": "使用焊接技术制造物品和金属路障的金属工人。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_musician",
+    "original": "You compose music professionally.",
+    "translation": "你是靠作曲演奏或演唱谋生的音乐人。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_nurse",
+    "original": "Works closely with doctors by assisting in secondary tasks or performs a healthcare role that doesn't require a medical degree.<br>Select a trait to specialize, such as Nutritionist to become a dietitian, First Aider for a nurse, or something similar.",
+    "translation": "协助医生完成次要医疗工作或从事不需要医学学位的医护工作。<br>选择特质可专精，如营养师成为饮食专家，急救员成为护士等。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_officeworker",
+    "original": "Someone who mainly works in an office or studio, doing intellectual tasks, often seated at a desk.<br>This can represent a journalist, lawyer, judge, insurance agent, or many similar jobs.",
+    "translation": "主要在办公室或工作室从事脑力劳动的工作者，通常伏案办公。可代表文员、记者、律师、法官、保险代理等多种类似职业。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_parkranger",
+    "original": "Member of a paramilitary corps dedicated to protecting forests, wildlife, and public green areas.",
+    "translation": "致力于保护森林、野生动物和公共绿地的准军事部队成员。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_pharmacist",
+    "original": "You are a pharmaceutical expert; your knowledge of medicinal plants and medicines is excellent.",
+    "translation": "你是药学专家，对药用植物和药物有着出色的知识储备。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_physicist",
+    "original": "You have a degree in physics.",
+    "translation": "你拥有物理学学位。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_plumber",
+    "original": "You're an expert in pipes and plumbing systems.",
+    "translation": "你是管道和管道系统的专家。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_policeofficer",
+    "original": "The police officer is used to dealing with criminals and delinquents, trained in the use of firearms, and serves as the arm of the law.",
+    "translation": "警察惯于处理犯罪分子和违法行为，受过枪械使用训练，是法律的执行者。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_priest",
+    "original": "A priest of some religion or sect.",
+    "translation": "某宗教或教派的牧师。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_professionalathlete",
+    "original": "A fit and athletic person who plays a sport professionally.<br>Ideal for any type of athlete—use available traits to better specialize this profession.",
+    "translation": "体格健壮的专业运动员。<br>适合各类运动员——使用现有特质更好地专精此职业。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_publiccontact",
+    "original": "Someone who primarily works with the public, usually friendly and with broad artistic skills—like a showman or entertainer.<br>You can create a specialization by selecting traits.<br>For example, choose Fast Reader to be a journalist, Dancer to be an entertainer, or Alert to be a presenter.",
+    "translation": "主要与公众打交道的工作者，通常友善且具备广泛艺术技能——如演艺人员或主持人。<br>可通过选择特质创建专精，例如选择快速阅读成为记者，舞者成为演艺人员，或警觉成为主持人。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_railwayworker",
+    "original": "You work on trains or in stations, maintaining tracks and trains.",
+    "translation": "你在火车或车站工作，负责维护轨道和列车。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_rancher",
+    "original": "A livestock breeder who produces meat and animal products.",
+    "translation": "饲养牲畜以生产肉类和动物产品的牧场主。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_repairman",
+    "original": "A handyman skilled in repairing objects, furniture, appliances, machinery, and systems.<br>Could be a phone technician, watchmaker, machinist, or similar trade.",
+    "translation": "擅长修理物品、家具、电器、机械和系统的杂工。<br>可以是电话技术员、钟表匠、机械师或类似行业。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_reporter",
+    "original": "A journalist is someone who work by writing articles and find new scoops.<br>Every reportr is able to take some good pictures and write properly, he also has the ability to investigate on events.",
+    "translation": "记者通过撰写文章和寻找新消息谋生。<br>每个记者都能拍出好照片并正确写作，还具有调查事件的能力。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_salesperson",
+    "original": "You are a merchant with skills in persuasion and business, specialized in one or more key products.<br>You may work under someone or independently.",
+    "translation": "掌握销售技巧和商业能力的商人，专精一种或多种核心产品。可以是雇员或独立经营者。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_securityguard",
+    "original": "Private police responsible for the safety and surveillance of places, goods, or people.<br>Select a trait to specialize this profession, like Stout or Strong for a bodyguard, Night Owl for a night watchman, or Alert for a prison guard.",
+    "translation": "负责场所、物品或人员安全的私人警察。<br>选择特质可专精此职业，如健壮或强壮成为保镖，夜猫子成为守夜人，或警觉成为狱警。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_sexworker",
+    "original": "A sex worker is someone who earns a living by providing sexual services.<br>Select a trait to specialize them:<br>Graceful for Prostitute<br>Caring for Hotline Operator<br>Dancer for Stripper<br>Fit for Porn Actor<br>or use this method to create your own role.",
+    "translation": "通过提供性服务谋生的人。<br>选择特质可专精：<br>优雅对应妓女<br>关怀对应热线接线员<br>舞者对应脱衣舞娘<br>健壮对应色情演员<br>或用此方法创建自定义角色。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_smither",
+    "original": "A tough metalworker capable of forging anything out of metal.",
+    "translation": "能够用金属锻造任何东西的强壮金属工人。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_specialforce",
+    "original": "You're part of the military special forces, skilled in bomb-making and experienced in combat.",
+    "translation": "你是特种部队成员，精通炸弹制作且战斗经验丰富。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_student",
+    "original": "A young person who hasn’t completed their studies.<br>Select a positive trait to create a college student, for example 'First Aider' for a medical student.",
+    "translation": "尚未完成学业的年轻人。<br>选择正面特质可创建大学生，例如选择'急救员'成为医学生。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_stuntman",
+    "original": "The stuntman is a double for many action film actors or plays extras doing extreme stunts with physical strength or vehicles.<br>They must be able to play any action role in the most demanding scenes, so they need to know how to shoot, fall, use a sword, drive any vehicle, do stunts, and more.",
+    "translation": "特技演员是许多动作片演员的替身，或扮演进行极端特技的临时演员，涉及体力或车辆。<br>他们必须能够扮演任何动作角色，完成要求最高的场景，因此需要知道如何射击、摔倒、使用剑、驾驶任何车辆、做特技等等。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_tailor",
+    "original": "An expert in sewing.<br>Knows all tailoring and knitting recipes.<br>Ideal for:<br>Tailor<br>Cobbler<br>Fashion designer or similar.",
+    "translation": "缝纫专家。<br>知晓所有裁缝和编织配方。<br>适合：<br>裁缝<br>鞋匠<br>时装设计师或类似职业。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_taxidermist",
+    "original": "A macabre artist who turns corpses into works of art, giving them a new kind of life.<br>As a Mortician, they make human cadavers presentable for funerals.<br>As a Taxidermist, they stuff animals, make hunting trophies, or do similar tasks.",
+    "translation": "将尸体变成艺术品，赋予它们新生命的阴森艺术家。<br>作为殡葬师，他们使人类尸体在葬礼上显得体面。<br>作为标本剥制师，他们填充动物，制作狩猎战利品或类似任务。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_teacher",
+    "original": "You are a school or university teacher (choose Tutor for a preschool or support teacher, Fitness Coach for a PE teacher, or Scientist for a science teacher).",
+    "translation": "中小学或大学教师 (选择辅导老师成为学前/辅助教师，健身教练成为体育老师，或科学家成为理科老师)。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_undertaker",
+    "original": "The undertaker is used to facing death and can handle various tasks related to corpse treatment and burial.<br>All negative traits related to fear are prohibited.",
+    "translation": "殡葬师习惯面对死亡，能处理尸体处理和埋葬相关工作。<br>禁止选择所有与恐惧相关的负面特质。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_unemployed",
+    "original": "Depression? Laziness? Bad luck? Retired? For whatever reason, you've been unemployed for a while.<br>You can further specialize by choosing traits:<br>Pick Deaf or many physical nerfs for a disabled person<br>Pick Elderly for a retiree<br>Pick Disorganized for a jobless person<br>Pick Young for a 20-something not in school<br>Or use this method to create your own role.",
+    "translation": "抑郁？懒惰？运气不好？退休了？无论什么原因，你已经失业一段时间了。<br>你可以通过选择特质进一步专精：<br>选择耳聋或许多身体缺陷成为残疾人<br>选择年长成为退休人员<br>选择杂乱无章成为无业人员<br>选择年轻成为不在学校的20多岁年轻人<br>或使用此方法创建你自己的角色。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_veteran",
+    "original": "A member of the military forces.",
+    "translation": "军队成员。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_veterinarian",
+    "original": "A doctor specialized in animal care.",
+    "translation": "专攻动物护理的医生。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_xp1",
+    "original": "XP Bonus for %1",
+    "translation": "%1 经验值加成",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_xp2",
+    "original": "Great XP Bonus for %1",
+    "translation": "%1 大量经验值加成",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_xp3",
+    "original": "Huge XP Bonus for %1",
+    "translation": "%1 巨额经验值加成",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_zoologist",
+    "original": "You're an expert in animals with a degree in zoology.",
+    "translation": "你是拥有动物学学位的动物专家。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_AdrenalineJunkie",
+    "original": "Adrenaline Junkie",
+    "translation": "肾上腺素瘾君子",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_AdrenalineJunkieDesc",
+    "original": "Moves faster when highly panicked.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_AllThumbs",
+    "original": "All Thumbs (Dynamic)",
+    "translation": "笨手笨脚 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_AllThumbsDesc",
+    "original": "Transfers inventory items slowly.<br>Cannot build while walking.<br>Climbs ropes slower and with higher risk of falling.<br>Draws weapons more slowly.<br>This trait is removed when you improve your agility enough.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_AnimalLover",
+    "original": "Animal Lover",
+    "translation": "动物爱好者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_AnimalLover2",
+    "original": "Animal Lover",
+    "translation": "动物爱好者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_AnimalLoverDesc",
+    "original": "You love animals and you know how to take care of them.",
+    "translation": "你热爱动物并且知道如何照顾它们。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Artisan",
+    "original": "Artisan (Dynamic)",
+    "translation": "工匠 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ArtisanDesc",
+    "original": "You can work with glass and ceramics.<br>This trait is acquired after reaching sufficient levels of the relevant skill.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_Asthmatic",
+    "original": "Weakened",
+    "translation": "体弱",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_AsthmaticDesc",
+    "original": "Suffers from an illness, condition, or incurable syndrome.<br>Loses stamina faster.<br>You start the game with vitamine pills",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_BarFighter",
+    "original": "Bar Brawler (Dynamic)",
+    "translation": "酒吧斗殴者 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BarFighterDesc",
+    "original": "You're someone always ready for a fight.<br>You will gain this trait reaching 700 zombies kill and enough relevant skill levels.<br>You start the apocalypse with a spiked baseball bat.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_BasicElectronicsSkills",
+    "original": "Basic Electronics (Dynamic)",
+    "translation": "基础电子学",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BasicElectronicsSkills2",
+    "original": "Basic Electronics",
+    "translation": "基础电子学",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BasicElectronicsSkills2desc",
+    "original": "You understand basic electronics.",
+    "translation": "理解基础电子学。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BasicElectronicsSkillsdesc",
+    "original": "You understand basic electronics.<br>This trait is obtained if the character has reached enough relevant skills.<br>Start with a screwdriver.",
+    "translation": "理解基础电子学。<br>初始携带螺丝刀。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BenzoAddict",
+    "original": "Benzodiazepine Addict (Dynamic)",
+    "translation": "苯二氮卓成瘾者 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BenzoAddictdesc",
+    "original": "Addicted to benzos.<br>Increasingly severe withdrawal after 3, 10, and 15 days.<br>Loses the trait if Xanax isn't used for 25–30 days.",
+    "translation": "对苯二氮卓类药物上瘾。<br>在3天、10天和15天后出现日益严重的戒断症状。<br>如果25-30天内未使用Xanax，则失去该特质。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Blacksmith",
+    "original": "Metalworking Knowledge (Dynamic)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_Blacksmith2",
+    "original": "Metalworking Knowledge",
+    "translation": "金属加工知识",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Blacksmith2Desc",
+    "original": "Know how to use an anvil to create metal items.",
+    "translation": "知道如何使用铁砧制造金属物品。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BlacksmithDesc",
+    "original": "Know how to use an anvil to create metal items.<br>You will gain this trait upon reaching level 5 in Blacksmithing.<br>Starts with a Blacksmith's Hammer.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_BlindInOneEye",
+    "original": "Blind in One Eye (Dynamic)",
+    "translation": "单眼失明 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BlindInOneEye_desc",
+    "original": "You've lost an eye.<br>Reduced focus, halved aiming XP, less efficient foraging.<br>You could gain this trait if you accuse a big sight trauma like a bullet or a very near explosion.",
+    "translation": "你失去了一只眼睛。<br>专注力下降，瞄准经验值减半，搜索效率降低。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BurgerFlipperdesc",
+    "original": "This job covers all minor roles in food service—could be a fast-food worker, street food vendor, waiter, kitchen helper, or similar.",
+    "translation": "此职业涵盖食品服务的所有次要角色——可以是快餐工人、街头小贩、服务员、帮厨或类似。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Burglar",
+    "original": "Lockpicker",
+    "translation": "开锁专家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BurglarDesc",
+    "original": "Can hotwire vehicles.<br>Less likely to break window locks.",
+    "translation": "可以搭线启动车辆。<br>弄坏车窗锁的可能性更低。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Carpenterdesc",
+    "original": "An expert woodworker—could be a cabinetmaker, antique restorer, carpenter, or other similar trade.",
+    "translation": "精通木工的专家——可以是细木工、古董修复师、木匠或其他类似行业。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Chef2desc",
+    "original": "Someone who works in a professional kitchen, such as a Chef or Sous Chef.",
+    "translation": "在专业厨房工作的人，例如主厨或副主厨。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Climberdesc",
+    "original": "You are a professional climber ready to risk your life to conquer peaks.",
+    "translation": "你是专业登山者，准备好为征服高峰而冒险。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_CokeHead",
+    "original": "Cocaine Addict (Dynamic)",
+    "translation": "可卡因成瘾者 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_CokeHeaddesc",
+    "original": "Addicted to cocaine.<br>Increasingly severe withdrawal after 24 hours, 5 days, and 15 days.<br>Loses the trait if cocaine isn't used for 25–30 days.",
+    "translation": "对可卡因上瘾。<br>在24小时、5天和15天后出现日益严重的戒断症状。<br>如果25-30天内未使用可卡因，则失去该特质。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Conspicuous",
+    "original": "Conspicuous (Dynamic)",
+    "translation": "显眼 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ConspicuousDesc",
+    "original": "More easily spotted by zombies.<br>This trait is removed when you improve your stealth skills enough.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_ConstructionWorkerdesc",
+    "original": "A sturdy worker specialized in construction and renovation.",
+    "translation": "专精建筑和翻新的强壮工人。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Cook",
+    "original": "Passionate Cook (Dynamic)",
+    "translation": "烹饪爱好者 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Cook2",
+    "original": "Passionate Cook",
+    "translation": "烹饪爱好者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Cook2Desc",
+    "original": "Knows cooking recipes.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_CookDesc",
+    "original": "Knows cooking recipes.<br>You will gain this trait reaching cooking level 4.<br>Start the game with some canned food.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_Crafty",
+    "original": "Crafty (Dynamic)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_CraftyDesc",
+    "original": "You prefer practice to theory.<br>Increased XP gains for Crafting skills.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_Criminaldesc",
+    "original": "Someone who commits crimes for a living.<br>Select a trait to specialize: Lockpicker for a thief, Sniper for a hitman.",
+    "translation": "以犯罪为生的人。<br>选择一个特质来专精：开锁专家成为窃贼，狙击手成为职业杀手。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_CropFarmerdesc",
+    "original": "A person who works with plants and vegetation to produce plant-based products.",
+    "translation": "与植物和植被打交道以生产植物产品的人。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Desensitized",
+    "original": "Desensitized (Dynamic)",
+    "translation": "麻木不仁 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_DesensitizedDesc",
+    "original": "Much less prone to panic.<br>If the character kills 1,000 zombies, they become Desensitized, completely losing their fear of the undead",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_Dexterous",
+    "original": "Dexterous (Dynamic)",
+    "translation": "灵巧 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_DexterousDesc",
+    "original": "Transfers inventory items quickly.<br>Climbs ropes faster and with lower risk of falling.<br>Draws weapons faster.<br>This trait is gained after reaching level 7 of Nimble.<br>It is possible to lose this trait after severe physical trauma, but it is very rare.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_Dismantler",
+    "original": "Dismantler",
+    "translation": "拆卸者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_DismantlerDesc",
+    "original": "Disassembles things faster.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_Disorganized",
+    "original": "Disorganized (Dynamic)",
+    "translation": "杂乱无章 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_DisorganizedDesc",
+    "original": "Reduced inventory capacity.<br>This trait can be removed by transferring many objects.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_DoItYourself",
+    "original": "Do-It-Yourself (Dynamic)",
+    "translation": "自己动手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_DoItYourself2",
+    "original": "Do-It-Yourself",
+    "translation": "自己动手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_DoItYourself2Desc",
+    "original": "You prefer handling small house repairs yourself instead of calling someone more skilled.",
+    "translation": "你更喜欢自己处理小型房屋维修，而不是请更专业的人。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_DoItYourselfDesc",
+    "original": "You prefer handling small house repairs yourself instead of calling someone more skilled.<br>This trait is obtained if the character has reached enough relevant skills.<br>Start with a duct tape.",
+    "translation": "你更喜欢自己处理小型房屋维修，而不是请更专业的人。<br>初始携带胶带。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Doctortraitdesc",
+    "original": "A medical graduate.<br>Can represent any type of doctor—add Tailor for a surgeon, Model Student for a researcher, or follow this method to create your role.",
+    "translation": "医学毕业生。<br>可代表任何类型的医生——添加裁缝特质成为外科医生，模范学生成为研究员，或遵循此方法创建你的角色。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Electriciandesc",
+    "original": "An expert in electronics—could be a computer whiz, electrician, or any role dealing with electronics or electricity.",
+    "translation": "电子专家——可以是计算机高手、电工或任何处理电子或电力的角色。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_FastHealer",
+    "original": "Efficient Immune System",
+    "translation": "高效免疫系统",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_FastHealerDesc",
+    "original": "Heals quickly from wounds and illnesses.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_FastLearner",
+    "original": "Fast Learner (Dynamic)",
+    "translation": "快速学习者 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_FastLearnerDesc",
+    "original": "Gains more experience points.<br>This trait is gained after reading 10,000 pages and reach enough skill levels",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_FastReader",
+    "original": "Fast Reader (Dynamic)",
+    "translation": "快速阅读者 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_FastReader2",
+    "original": "Fast Reader",
+    "translation": "快速阅读者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_FastReaderDesc",
+    "original": "Spends less time reading books.<br>This trait is gained after reading 4000 pages, but only if you no longer have Slow Reader<br>You start the game with a book.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_FireOfficerdesc",
+    "original": "Firefighters are heroes who risk their lives to protect civilians, they are in great physical shape and have a daring personality.<br>Choose Driving Enthusiast for a firetruck driver or add other traits to specialize further.",
+    "translation": "消防员是冒着生命危险保护平民的英雄，他们体魄强健且性格勇敢。<br>选择驾驶爱好者成为消防车司机，或添加其他特质进一步专精。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_FirstAid",
+    "original": "First Aid (Dynamic)",
+    "translation": "急救 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_FirstAid2",
+    "original": "First Aid",
+    "translation": "急救",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_FirstAid2Desc",
+    "original": "You have basic knowledge of resuscitation and first aid.",
+    "translation": "你具备基本的复苏和急救知识。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_FirstAidDesc",
+    "original": "You have basic knowledge of resuscitation and first aid.<br>This trait is obtained if the character has reached enough relevant skills.<br>You start the game with a sterilized bendage.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_FisherProfdesc",
+    "original": "A fisherman makes a living producing or catching fish-based food.",
+    "translation": "渔夫以生产或捕捞鱼类食物为生。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Fishing",
+    "original": "Fisherman (Dynamic)",
+    "translation": "渔夫 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Fishing2",
+    "original": "Fisherman",
+    "translation": "渔夫",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Fishing2Desc",
+    "original": "You love fishing.",
+    "translation": "你喜欢钓鱼。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_FishingDesc",
+    "original": "You love fishing.<br>This trait is obtained if the character has reached enough relevant skills.<br>You start the game with a fishing rod.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_FitnessInstructordesc",
+    "original": "A former athlete who now trains young people in a chosen sport or physical activity.<br>Ideal for: Sensei, Personal Trainer, Boxing Coach, Yoga Instructor, Dance Instructor, Team Coach, School Coach, and similar roles.<br>Use available traits to further specialize this profession.",
+    "translation": "前运动员，现从事某项运动或体能活动的青年培训。<br>适合：武术教练、私人教练、拳击教练、瑜伽导师、舞蹈教练、团队教练、学校教练等类似角色。<br>使用现有特质进一步专精此职业。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Gardener",
+    "original": "Green Thumb (Dynamic)",
+    "translation": "园艺高手 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Gardener2",
+    "original": "Green Thumb",
+    "translation": "园艺高手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Gardener2Desc",
+    "original": "You love plants and trees and are good at taking care of them.",
+    "translation": "你热爱植物和树木，并且擅长照顾它们。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_GardenerDesc",
+    "original": "You love plants and trees and are good at taking care of them.<br>This trait is obtained if the character has reached enough relevant skills.<br>You start the game with a garden fork.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_Gymnast",
+    "original": "Gymnast",
+    "translation": "体操运动员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Handy3",
+    "original": "Handy",
+    "translation": "手巧",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Handy3Desc",
+    "original": "Faster and sturdier construction.",
+    "translation": "建造更快更坚固。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Hemophobic",
+    "original": "Hemophobic (Dynamic)",
+    "translation": "晕血症 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_HemophobicDesc",
+    "original": "Panics when performing first aid on self.<br>Cannot perform first aid on others.<br>Gets stressed when bloody.<br>Characters with Hemophobic can lose their fear of blood after killing 150 zombies.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_Herbalist",
+    "original": "Herbalist (Dynamic)",
+    "translation": "草药师 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Herbalist2",
+    "original": "Herbalist",
+    "translation": "草药师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Herbalist2Desc",
+    "original": "Can find medicinal herbs and craft medicines and poultices.",
+    "translation": "能寻找药用草药并制作药物和膏药。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_HerbalistDesc",
+    "original": "Can find medicinal herbs and craft medicines and poultices.<br>This trait is gained by reading the Herbalist magazine.<br>You start the game with a mortar and pestle.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_HighThirst",
+    "original": "High Thirst",
+    "translation": "高度口渴",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_HighThirstDesc",
+    "original": "Needs more water to survive.<br>Starts with a water bottle.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_Hiker",
+    "original": "Hiker (Dynamic)",
+    "translation": "徒步旅行者 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Hiker2",
+    "original": "Hiker",
+    "translation": "徒步旅行者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Hiker2Desc",
+    "original": "Used to taking long walks in nature.",
+    "translation": "习惯在自然中长途步行。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_HikerDesc",
+    "original": "Used to taking long walks in nature.<br>You will gain this trait by reaching sufficiently relevant skill levels.<br>Starts the game with a tent.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_Homelessdesc",
+    "original": "Someone who's been living on the streets for a while.",
+    "translation": "在街头生活了一段时间的人。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Hunter",
+    "original": "Hunter (Dynamic)",
+    "translation": "猎人 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Hunter2",
+    "original": "Hunter",
+    "translation": "猎人",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_HunterDesc",
+    "original": "This trait is obtained if the character has reached enough relevant skills",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_Husbander",
+    "original": "Caring (Dynamic)",
+    "translation": "关怀者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Husbander2",
+    "original": "Caring",
+    "translation": "关怀者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Husbander2Desc",
+    "original": "You know how to take care of another person.",
+    "translation": "你知道如何照顾他人。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_HusbanderDesc",
+    "original": "You know how to take care of another person.<br>This trait is gained if the character has achieved a sufficient number of relevant skills.",
+    "translation": "你知道如何照顾他人。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Illiterate",
+    "original": "Illiterate (Dynamic)",
+    "translation": "文盲 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_IlliterateDesc",
+    "original": "Cannot read books or written texts in the world.<br>Players with this trait can gradually overcome it by reading!<br>Just equip a book in your hand and let time pass.<br>A counter tracks the time spent reading, and after 1,000 in-game hours, the Illiterate trait is removed and replaced with Slow Reader.<br>It is difficult to learn to read by yourself so it takes so much time.<br>Only simple readings count, like narrative books or gossip magazines—skill books and recipe magazines do not count as they are too complex for an illiterate character.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_Immune",
+    "original": "Immune",
+    "translation": "免疫",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Inconspicuous",
+    "original": "Inconspicuous (Dynamic)",
+    "translation": "不显眼 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_InconspicuousDesc",
+    "original": "Less likely to be spotted by zombies.<br>You gain this trait after reaching level 5 of Sneak and Lightfooting.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_Injuried2",
+    "original": "Limping (Dynamic)",
+    "translation": "跛行 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Injuried2Desc",
+    "original": "You start the apocalypse with a broken leg.<br>You start the game with a splint, a bandage and some painkillers.<br>Disappears when the fracture is healed.<br>Will appear if you get a fracture in a leg.",
+    "translation": "你带着断腿开始末日生存。<br>初始携带夹板、绷带和止痛药。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Injuried3",
+    "original": "Badly Wounded (Dynamic)",
+    "translation": "重伤 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Injuried3Desc",
+    "original": "You start the apocalypse with a random broken bone in the upper body.<br>Start with a splint, a bandage and some painkillers.<br>Disappears when the fracture is healed.<br>Will appear if you get a fracture.",
+    "translation": "你带着上半身随机骨折开始末日生存。<br>初始携带夹板、绷带和止痛药。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Injuried4",
+    "original": "Severely Burned (Dynamic)",
+    "translation": "严重烧伤 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Injuried4Desc",
+    "original": "You start the apocalypse with severe burns on your body.<br>You start the match with 8 bandages, alcohol wipes and some painkillers.<br>Disappears when the burns is healed.<br>Will appear if you get many burns.",
+    "translation": "你带着全身严重烧伤开始末日生存。<br>初始携带8个绷带、酒精棉片和止痛药。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Injuried5",
+    "original": "Badly Injured (Dynamic)",
+    "translation": "重伤 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Injuried5Desc",
+    "original": "You start the apocalypse with random wounds and fractures.<br>You start the match with 8 bandages, alcohol wipes, 2 suture needles, 2 splints and some painkillers.<br>Disappears when the main injuries are healed.<br>Will appear if you get many injuries.",
+    "translation": "你带着随机伤口和骨折开始末日生存。<br>初始携带8个绷带、酒精棉片、2个缝合针、2个夹板和止痛药。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Insomniac",
+    "original": "Insomniac",
+    "translation": "失眠症",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_InsomniacDesc",
+    "original": "Reduces fatigue slowly while sleeping.<br>Tends to wake up often and have nightmares or restless sleep.<br>Starts the game with sleeping tabs pills.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_IronGut",
+    "original": "Iron Gut",
+    "translation": "铁胃",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_IronGutDesc",
+    "original": "Lower risk of food poisoning.",
+    "translation": "食物中毒风险更低。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Jogger",
+    "original": "Jogger (Dynamic)",
+    "translation": "慢跑者 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Jogger2",
+    "original": "Jogger",
+    "translation": "慢跑者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Jogger2Desc",
+    "original": "You love to run.",
+    "translation": "你喜欢跑步。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_JoggerDesc",
+    "original": "You love to run.<br>This trait is obtained if the character has reached enough relevant skills.<br>Starts the game with a water bottle.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_LessSleep",
+    "original": "Light Sleeper",
+    "translation": "浅眠者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_LessSleepDesc",
+    "original": "Needs less sleep.<br>You start the game with sleeping pills.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_LivestockFarmerdesc",
+    "original": "A livestock breeder who produces meat and animal products.",
+    "translation": "饲养牲畜以生产肉类和动物产品的牧场主。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_LowThirst",
+    "original": "Low Thirst",
+    "translation": "低度口渴",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_LowThirstDesc",
+    "original": "Needs less water to survive.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_Lumberjackdesc",
+    "original": "A strong worker who cut trees to obtain logs.",
+    "translation": "砍伐树木获取原木的强壮工人。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_MDMAAddict",
+    "original": "MDMA Lover (Dynamic)",
+    "translation": "MDMA成瘾 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_MDMAAddictdesc",
+    "original": "Loves MDMA.<br>Increasingly severe withdrawal after 3, 10, and 15 days.<br>Loses the trait if MDMA isn't used for 25–30 days.",
+    "translation": "MDMA成瘾。<br>在3天、10天和15天后出现日益严重的戒断症状。<br>如果25-30天内未使用MDMA，则失去该特质。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_MartialArtsPractitioner",
+    "original": "Martial Arts Expert",
+    "translation": "武术大师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_MartialArtsPractitioner2",
+    "original": "Martial Arts Expert",
+    "translation": "武术大师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_MartialArtsPractitioner2Desc",
+    "original": "You’ve been practicing martial arts for a long time.",
+    "translation": "你长期练习武术。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_MartialArtsPractitionerDesc",
+    "original": "You’ve been practicing martial arts for a long time.<br>Starts the game with a katana.",
+    "translation": "你长期练习武术。<br>初始携带武士刀。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_MechanicProfdesc",
+    "original": "An expert in maintaining and repairing all types of vehicles found on Kentucky roads.<br>Can represent a marine, military, or aircraft mechanic, a bodyworker, an auto electrician, or similar professions.",
+    "translation": "精通肯塔基州道路上所有车辆维护修理的专家。可代表船舶、军用或航空机械师、车身修理师、汽车电工等职业。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mechanics",
+    "original": "Vehicle Knowledge (Dynamic)",
+    "translation": "车辆知识 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mechanics2",
+    "original": "Vehicle Knowledge",
+    "translation": "车辆知识",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mechanics2Desc",
+    "original": "Has knowledge of common and commercial vehicle models and their repair.",
+    "translation": "具备常见和商用车辆型号及其维修的知识。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_MechanicsDesc",
+    "original": "Has knowledge of common and commercial vehicle models and their repair.<br>This trait is acquired after reaching level 3 in Mechanics.<br>You start the game with a wrench.",
+    "translation": "具备常见和商用车辆型号及其维修的知识。<br>在机械技能达到3级后获得此特质。<br>你开局带有一把扳手。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Metalworker",
+    "original": "Welder (Dynamic)",
+    "translation": "焊工 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Metalworker2Desc",
+    "original": "Skilled in welding.",
+    "translation": "精通焊接。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_MetalworkerDesc",
+    "original": "Skilled in welding.<br>You will gain this trait reaching metaworking level 4.<br>Starts with a welidng mask and a blow torch.",
+    "translation": "精通焊接。<br>在金属加工等级达到4级时获得此特质。<br>开局带有焊接面具和喷灯。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_MethHead",
+    "original": "Meth Addict (Dynamic)",
+    "translation": "冰毒成瘾者 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_MethHeaddesc",
+    "original": "Addicted to meth.<br>Increasingly severe withdrawal after 24 hours, 5 days, and 15 days.<br>Loses the trait if meth isn't used for 25–30 days.",
+    "translation": "冰毒成瘾。<br>在24小时、5天和15天后出现日益严重的戒断症状。<br>如果25-30天内未使用冰毒，则失去该特质。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_MonkNundesc",
+    "original": "He is not a priest but a religious professional figure, such as a nun, a catechist, a monk, a deacon or other similar roles.",
+    "translation": "他不是牧师，而是宗教职业人员，如修女、传道员、僧侣、执事或其他类似角色。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_MoreSleep",
+    "original": "Heavy Sleeper",
+    "translation": "沉睡者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_MoreSleepDesc",
+    "original": "Needs more sleep.<br>Starts the game with vitamine pills.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_Naked",
+    "original": "Naked (Dynamic)",
+    "translation": "赤身裸体 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_NakedDesc",
+    "original": "When the apocalypse broke out, you were naked and unprepared.<br>WARNING: this trait removes ALL items from your inventory.<br>Highly discouraged with traits like Badly Burned, as it removes bandages too.<br>This trait is added if you have exposed private parts (breasts do not count).<br>You will remove the trait once you have covered your private parts.",
+    "translation": "末日爆发时你赤身裸体毫无准备。<br>警告：此特质会清空背包所有物品。强烈不建议与严重烧伤等特质同时选择，因为会连绷带也移除。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_NightVision",
+    "original": "Cat Eyes",
+    "translation": "猫眼",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_NightVisionDesc",
+    "original": "Better vision at night.<br>You start the game with sunglasses.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_Nursedesc",
+    "original": "Works closely with doctors by assisting in secondary tasks or performs a healthcare role that doesn't require a medical degree.<br>Select a trait to specialize, such as Nutritionist to become a dietitian, First Aider for a nurse, or something similar.",
+    "translation": "协助医生完成次要医疗工作或从事不需要医学学位的医护工作。<br>选择特质可专精，如营养师成为饮食专家，急救员成为护士等。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_OpioidAddict",
+    "original": "Opioid Addict (Dynamic)",
+    "translation": "阿片类药物成瘾者 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_OpioidAddictdesc",
+    "original": "Addicted to opioids.<br>Increasingly severe withdrawal after 24 hours, 5 days, and 15 days.<br>Loses the trait if opioids aren't used for 25–30 days.",
+    "translation": "对阿片类药物上瘾。<br>在24小时、5天和15天后出现日益严重的戒断症状。<br>如果25-30天内未使用阿片类药物，则失去该特质。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Pacifist",
+    "original": "Pacifist (Dynamic)",
+    "translation": "和平主义者 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_PacifistDesc",
+    "original": "Earns less XP in combat.<br>This trait will be removed when you kill 150 zombies.<br>If you don't kill zombies for a long time you might acquire this trait.",
+    "translation": "战斗中获得更少经验值。<br>当你杀死150个僵尸后，此特质将被移除。<br>如果你长时间不杀僵尸，可能会获得此特质。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Packmule",
+    "original": "Organized (Dynamic)",
+    "translation": "有条理 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_PackmuleDesc",
+    "original": "Increased inventory capacity.<br>This trait can be gained by transfer many items<br>You start the game with a pen and a diary.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_ParanoidUser",
+    "original": "Panicked",
+    "translation": "恐慌症",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ParanoidUserdesc",
+    "original": "Drugs trigger panic attacks for the full duration of the effect.<br>Cannot removes the trait.",
+    "translation": "药物在效果持续期间会引发恐慌发作。<br>无法移除该特质。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ParkRangerdesc",
+    "original": "Member of a paramilitary corps dedicated to protecting forests, wildlife, and public green areas.",
+    "translation": "致力于保护森林、野生动物和公共绿地的准军事部队成员。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_PlaysBaseball",
+    "original": "Baseball Player",
+    "translation": "棒球运动员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_PlaysBaseballDesc",
+    "original": "You love to play baseball.<br>Starts with a baseball bat.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_PlaysFootball",
+    "original": "Football Player",
+    "translation": "足球运动员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_PlaysFootballdesc",
+    "original": "A fit and toned person.<br>Start with a sport water bottle.",
+    "translation": "体格健壮的人。<br>初始携带运动水壶。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_PoliceOfficerdesc",
+    "original": "The police officer is used to dealing with criminals and delinquents, trained in the use of firearms, and serves as the arm of the law.",
+    "translation": "警察惯于处理犯罪分子和违法行为，受过枪械使用训练，是法律的执行者。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_PoorPassenger",
+    "original": "Motion Sick",
+    "translation": "晕车",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_PoorPassengerDesc",
+    "original": "Gets motion sickness when the vehicle is moving.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_PotHead",
+    "original": "Weed Smoker (Dynamic)",
+    "translation": "大麻吸食者 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_PotHeaddesc",
+    "original": "Loves weed.<br>Loses the trait if not smoked for 25–30 days.",
+    "translation": "喜爱大麻。<br>如果25-30天内未吸食，则失去该特质。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Aerospatial_Engineer",
+    "original": ".Profession Aerospatial Engineer",
+    "translation": ".职业 航空航天工程师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Animal_Contorl",
+    "original": ".Profession Animal Contorl",
+    "translation": ".职业 动物管制员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Apprentice",
+    "original": ".Profession Apprentice",
+    "translation": ".职业 学徒",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Archeologist",
+    "original": ".Profession Archeologist",
+    "translation": ".职业 考古学家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Architect",
+    "original": ".Profession Architect",
+    "translation": ".职业 建筑师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Artist",
+    "original": ".Profession Artist",
+    "translation": ".职业 职业艺术家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Athlete",
+    "original": ".Profession Athlete",
+    "translation": ".职业 运动员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Aviator",
+    "original": ".Profession Aviator",
+    "translation": ".职业 飞行员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Bicyclemaker",
+    "original": ".Profession Bicyclemaker",
+    "translation": ".职业 自行车修理工",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Biologist",
+    "original": ".Profession Biologist",
+    "translation": ".职业 生物学家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Biomedical_Engineer",
+    "original": ".Profession Biomedical Engineer",
+    "translation": ".职业 生物医学工程师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Blacksmith",
+    "original": ".Profession Blacksmith",
+    "translation": ".职业 铁匠",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Botanist",
+    "original": ".Profession Botanist",
+    "translation": ".职业 植物学家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Breeder",
+    "original": ".Profession Breeder",
+    "translation": ".职业 饲养员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Butcher",
+    "original": ".Profession Butcher",
+    "translation": ".职业 屠夫",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Caregiver",
+    "original": ".Profession Caregiver",
+    "translation": ".职业 护理员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Carpenter",
+    "original": ".Profession Carpenter",
+    "translation": ".职业 木匠",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Chef",
+    "original": ".Profession Culinary Professional",
+    "translation": ".职业 烹饪专家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Chemist",
+    "original": ".Profession Chemist",
+    "translation": ".职业 化学家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Civil_Engineer",
+    "original": ".Profession Civil Engineer",
+    "translation": ".职业 土木工程师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Cleaner",
+    "original": ".Profession Cleaner",
+    "translation": ".职业 清洁工",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Clerk",
+    "original": ".Profession Clerk",
+    "translation": ".职业 商店店员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Climber",
+    "original": ".Profession Climber",
+    "translation": ".职业 登山者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Contruction_Worker",
+    "original": ".Profession Contruction Worker",
+    "translation": ".职业 建筑工人",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Criminal",
+    "original": ".Profession Criminal",
+    "translation": ".职业 职业罪犯",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Deliveryman",
+    "original": ".Profession Deliveryman",
+    "translation": ".职业 送货员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Detective",
+    "original": ".Profession Detective",
+    "translation": ".职业 私家侦探",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Doctor",
+    "original": ".Profession Doctor",
+    "translation": ".职业 医生",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Driver",
+    "original": ".Profession Driver",
+    "translation": ".职业 司机",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Electrician",
+    "original": ".Profession Electric Expert",
+    "translation": ".职业 电子专家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Exterminator",
+    "original": ".Profession Exterminator",
+    "translation": ".职业 灭虫员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Farmer",
+    "original": ".Profession Farmer",
+    "translation": ".职业 农民",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Federal_Agent",
+    "original": ".Profession Federal Agent",
+    "translation": ".职业 联邦特工",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Fire_Officer",
+    "original": ".Profession Fire Officer",
+    "translation": ".职业 消防员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Fisher",
+    "original": ".Profession Fisher",
+    "translation": ".职业 渔夫",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Fitness_Instructor",
+    "original": ".Profession Fitness Instructor",
+    "translation": ".职业 健身教练",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Flight_Attendant",
+    "original": ".Profession Flight Attendant",
+    "translation": ".职业 空乘人员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Garden",
+    "original": ".Profession Garden",
+    "translation": ".职业 园丁",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Gas_Station_Attendant",
+    "original": ".Profession Gas Station Attendant",
+    "translation": ".职业 加油站服务员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Geologist",
+    "original": ".Profession Geologist",
+    "translation": ".职业 地质学家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Glazier",
+    "original": ".Profession Glazier",
+    "translation": ".职业 玻璃匠",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Gunsmith",
+    "original": ".Profession Gunsmith",
+    "translation": ".职业 枪械匠",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Hair_Stylist",
+    "original": ".Profession Hair Stylist",
+    "translation": ".职业 发型师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Homeless",
+    "original": ".Profession Homeless",
+    "translation": ".职业 流浪汉",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Humanist",
+    "original": ".Profession Humanist",
+    "translation": ".职业 人文学者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Hunter",
+    "original": ".Profession Hunter",
+    "translation": ".职业 猎人",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Informatic_Engineer",
+    "original": ".Profession Informatic Engineer",
+    "translation": ".职业 信息工程师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Kitchen_Work",
+    "original": ".Profession Kitchen Work",
+    "translation": ".职业 厨房工作",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Laborer",
+    "original": ".Profession Laborer",
+    "translation": ".职业 体力劳动者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Lumberjack",
+    "original": ".Profession Lumberjack",
+    "translation": ".职业 伐木工",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Luthier",
+    "original": ".Profession Luthier",
+    "translation": ".职业 乐器匠",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_MEchanics",
+    "original": ".Profession MEchanics",
+    "translation": ".职业 机械师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Mechanical_Engineer",
+    "original": ".Profession Mechanical Engineer",
+    "translation": ".职业 机械工程师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Metalworker",
+    "original": ".Profession Metalworker",
+    "translation": ".职业 金属工人",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Monk_or_Nun",
+    "original": ".Profession Monk or Nun",
+    "translation": ".职业 僧侣或修女",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Musician",
+    "original": ".Profession Musician",
+    "translation": ".职业 音乐家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Nurse",
+    "original": ".Profession Nurse",
+    "translation": ".职业 护士",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Office_Worker",
+    "original": ".Profession Office Worker",
+    "translation": ".职业 办公室职员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Park_Ranger",
+    "original": ".Profession Park Ranger",
+    "translation": ".职业 护林员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Pharmacist",
+    "original": ".Profession Pharmacist",
+    "translation": ".职业 药剂师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Physicist",
+    "original": ".Profession Physicist",
+    "translation": ".职业 物理学家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Plumber",
+    "original": ".Profession Plumber",
+    "translation": ".职业 水管工",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Police_Officer",
+    "original": ".Profession Police Officer",
+    "translation": ".职业 警察",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Priest",
+    "original": ".Profession Priest",
+    "translation": ".职业 牧师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Public_Contact",
+    "original": ".Profession Public Contact",
+    "translation": ".职业 公众人物",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Railway_Worker",
+    "original": ".Profession Railway Worker",
+    "translation": ".职业 铁路工人",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Repairer",
+    "original": ".Profession Repairer",
+    "translation": ".职业 修理工",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Sailor",
+    "original": ".Profession Sailor",
+    "translation": ".职业 水手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Sales_Person",
+    "original": ".Profession Sales Person",
+    "translation": ".职业 销售员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Secret_Agent",
+    "original": ".Profession Secret Agent",
+    "translation": ".职业 秘密特工",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Security_Guard",
+    "original": ".Profession Security Guard",
+    "translation": ".职业 保安",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Sex_Worker",
+    "original": ".Profession Sex Worker",
+    "translation": ".职业 性工作者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Shoemaker",
+    "original": ".Profession Shoemaker",
+    "translation": ".职业 鞋匠",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Soldier",
+    "original": ".Profession Soldier",
+    "translation": ".职业 士兵",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Special_Force",
+    "original": ".Profession Special Force",
+    "translation": ".职业 特种部队",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Student",
+    "original": ".Profession Student",
+    "translation": ".职业 学生",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Stuntman",
+    "original": ".Profession Stuntman",
+    "translation": ".职业 特技演员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Tailor",
+    "original": ".Profession Tailor",
+    "translation": ".职业 裁缝",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Taxidermist",
+    "original": ".Profession Taxidermist",
+    "translation": ".职业 标本剥制师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Teacher",
+    "original": ".Profession Teacher",
+    "translation": ".职业 教师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Undertaker",
+    "original": ".Profession Undertaker",
+    "translation": ".职业 殡葬师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Veterinarian",
+    "original": ".Profession Veterinarian",
+    "translation": ".职业 兽医",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_Zoologist",
+    "original": ".Profession Zoologist",
+    "translation": ".职业 动物学家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Profession_reporter",
+    "original": ".Profession Reporter",
+    "translation": ".职业 记者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Repairerdesc",
+    "original": "A handyman skilled in repairing objects, furniture, appliances, machinery, and systems.<br>Could be a phone technician, watchmaker, machinist, or similar trade.",
+    "translation": "擅长修理物品、家具、电器、机械和系统的杂工。<br>可以是电话技术员、钟表匠、机械师或类似行业。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Sailordesc",
+    "original": "A vessel and navigation expert.<br>Can represent anything from a deckhand (with a trait like Strong) to a captain (with a trait like Organized).",
+    "translation": "船舶与航海专家。<br>可代表从普通水手 (选择强壮等特质)到船长 (选择有条理等特质)的各种角色。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Scavenger",
+    "original": "Scavenger",
+    "translation": "拾荒者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Scavenger2",
+    "original": "Scavenger (Dynamic)",
+    "translation": "拾荒者 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Scavenger2Desc",
+    "original": "Able to scrounge around and find something useful even where it seems like just junk.<br>This trait is obtained if the character has reached enough relevant skills.",
+    "translation": "即使在看似只有垃圾的地方也能翻找出有用的东西。<br>如果角色达到相关技能的足够等级，则获得此特质。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ScavengerDesc",
+    "original": "Able to scrounge around and find something useful even where it seems like just junk.",
+    "translation": "即使在看似只有垃圾的地方也能翻找出有用的东西。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Scout",
+    "original": "Boy Scout",
+    "translation": "童子军",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ScoutDesc",
+    "original": "You are or was a boy scout.<br>Starts with some matches.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_Sculptor",
+    "original": "Sculptor (Dynamic)",
+    "translation": "雕塑家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_SculptorDesc",
+    "original": "Whether it’s clay, wood, or stone, you have a talent for shaping them.<br>Knows chipping and carving recipes.<br>This trait is obtained if the character has achieved a sufficient number of related skills.",
+    "translation": "无论是黏土、木材还是石头，你都擅长塑造它们。知晓凿刻和雕刻配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_SecretAgentdesc",
+    "original": "A master of espionage, infiltration, and precision strikes, trained for high-risk intelligence gathering.",
+    "translation": "精通间谍活动、渗透和精准打击，接受过高风险情报收集训练。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_SecurityGuarddesc",
+    "original": "Private police responsible for the safety and surveillance of places, goods, or people.<br>Select a trait to specialize this profession, like Stout or Strong for a bodyguard, Night Owl for a night watchman, or Alert for a prison guard.",
+    "translation": "负责场所、物品或人员安全的私人警察。<br>选择特质可专精此职业，如健壮或强壮成为保镖，夜猫子成为守夜人，或警觉成为狱警。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_SelfDefenseClass",
+    "original": "Self-Defense",
+    "translation": "自卫术",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_SelfDefenseClass2Desc",
+    "original": "You've practiced a martial art or a combat sport focused on hand-to-hand fighting.",
+    "translation": "你练习过武术或专注于徒手格斗的格斗运动。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_SelfDefenseClassDesc",
+    "original": "You've practiced a martial art or a combat sport focused on hand-to-hand fighting.<br>You start the game with a reinforced stick.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_Shoemakerdesc",
+    "original": "You make and repair shoes, boots, gloves and similar clothes.<br>Knows many tailoring recipes.",
+    "translation": "你制作和修理鞋子、靴子、手套和类似衣物。<br>知晓许多裁缝配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ShootingLicence",
+    "original": "Shooting License",
+    "translation": "持枪执照",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ShootingLicence2",
+    "original": "Shooting License",
+    "translation": "持枪执照",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ShootingLicence2Desc",
+    "original": "You have a shooting license.<br>Starts the game with a 99mm gun and an ammo pack.",
+    "translation": "你拥有持枪执照。<br>初始携带99mm手枪和弹药包。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ShootingLicencedesc",
+    "original": "Obviously, you have a shooting license.",
+    "translation": "显然，你拥有持枪执照。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Silent",
+    "original": "Silent (Dynamic)",
+    "translation": "静默无声",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Silent2",
+    "original": "Silent",
+    "translation": "静默无声",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Silent2Desc",
+    "original": "Naturally quiet, good at hiding or staying unnoticed.",
+    "translation": "天生安静，擅长隐藏或不被注意。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_SilentDesc",
+    "original": "Naturally quiet, good at hiding or staying unnoticed.<br>This trait is obtained if the character has reached enough relevant skills.",
+    "translation": "天生安静，擅长隐藏或不被注意。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_SlowHealer",
+    "original": "Inefficient Immune System",
+    "translation": "低效免疫系统",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_SlowHealerDesc",
+    "original": "Heals slowly from wounds and illnesses.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_SlowLearner",
+    "original": "Slow Learner (Dynamic)",
+    "translation": "慢速学习者 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_SlowLearnerDesc",
+    "original": "Gains fewer experience points.<br>This trait is removed after extensive reading and sufficient skill levels.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_SlowReader",
+    "original": "Slow Reader (Dynamic)",
+    "translation": "慢速阅读者 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_SlowReaderDesc",
+    "original": "Takes longer to read books.<br>This trait is lost after reading 1,000 pages.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_Smoker",
+    "original": "Smoker (Dynamic)",
+    "translation": "吸烟者 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_SmokerDesc",
+    "original": "Stress and unhappiness decrease after smoking tobacco.<br>Unhappiness rises when tobacco is not smoked.<br>this trait can be lost if the character quits smoking for 20 in-game days without experiencing withdrawal. It can be gained by smoking.<br>Starts with cigarettes and lighter.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_SpeedDemon",
+    "original": "Speed Demon (Dynamic)",
+    "translation": "超速狂魔 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_SpeedDemon2",
+    "original": "Speed Demon",
+    "translation": "超速狂魔",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_SpeedDemonDesc",
+    "original": "Drives very fast.<br>This trait is gained upon reaching Level 7 in Driving.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_SundayDriver",
+    "original": "Sunday Driver (Dynamic)",
+    "translation": "周日司机 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_SundayDriverDesc",
+    "original": "Drives very slowly.<br>This trait is lost upon reaching Level 3 in Driving.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_Swimmer",
+    "original": "Swimmer",
+    "translation": "游泳健将",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_SwimmerDesc",
+    "original": "You're an excellent swimmer, almost more comfortable moving in water than on land.",
+    "translation": "你是游泳高手，在水中的移动几乎比陆地更自如。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Tailor",
+    "original": "Tailor (Dynamic)",
+    "translation": "裁缝 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Tailor2",
+    "original": "Tailor",
+    "translation": "裁缝",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Tailor2Desc",
+    "original": "Sewing skills.",
+    "translation": "缝纫技能。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_TailorDesc",
+    "original": "Sewing skills.<br>Start the game with needle and thread.<br>This trait is acquired after reaching level 4 in tailoring.",
+    "translation": "缝纫技能。<br>开局带有针和线。<br>在裁缝技能达到4级后获得此特质。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ThinSkinned",
+    "original": "Thin-Skinned (Dynamic)",
+    "translation": "皮薄 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ThinSkinnedDesc",
+    "original": "Higher chance of being scratched or bitten.<br>This trait is removed after taking many wounds.",
+    "translation": "被抓伤或咬伤的几率更高。<br>在遭受多次创伤后，此特质会被移除。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Veterandesc",
+    "original": "A member of the military forces.",
+    "translation": "老兵",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Virtuoso2",
+    "original": "Musician",
+    "translation": "音乐家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_WeakStomach",
+    "original": "Weak Stomach",
+    "translation": "弱胃",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_WeakStomachDesc",
+    "original": "Higher risk of food poisoning.",
+    "translation": "食物中毒风险更高。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_WelderProfdesc",
+    "original": "A metalworker who uses welding to create objects and metal barricades.",
+    "translation": "使用焊接技术制造物品和金属路障的金属工人。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Whittler",
+    "original": "Whittler (Dynamic)",
+    "translation": "削木工 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_WhittlerDesc",
+    "original": "Can carve items out of wood and bone.<br>Starts with a paring knife.<br>This trait will be added after a sufficient level of carving is achieved.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_WildernessKnowledge",
+    "original": "Survival Skills (Dynamic)",
+    "translation": "荒野求生技能 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_WildernessKnowledge2",
+    "original": "Survival Skills",
+    "translation": "荒野求生技能",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_WildernessKnowledge2Desc",
+    "original": "Can find medicinal herbs, craft medicines and poultices, and make simple tools from stone and bone.<br>INCLUDES HERBALIST RECIPES.",
+    "translation": "能寻找药用草药、制作药物和膏药，以及用石头和骨头制作简单工具。包含草药师配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_WildernessKnowledgeDesc",
+    "original": "Can find medicinal herbs, craft medicines and poultices, and make simple tools from stone and bone.<br>You will gain this trait if you have the Herbalist trait and obtain sufficient skill levels.<br>INCLUDES HERBALIST RECIPES.<br>Starts with matches, a tent and a hunting knife.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_aerospatialengineerdesc",
+    "original": "You are not just a graduate in engineering but a genius who made up new technologies.<br>Knows a lot of recipes.",
+    "translation": "你不仅是工程学毕业生，更是发明新技术的天才。<br>知晓大量配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_agoraphobic",
+    "original": "Agoraphobic (Dynamic)",
+    "translation": "广场恐惧症 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_agoraphobicdesc",
+    "original": "Panics when outdoors.<br>Starts the game with betablocker pills.<br>Agoraphobic characters lose their fear after 4,000 hours spent outdoors.<br>(Time is calculated based on the normal panic reduction mechanics in the game.)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_alcoholic",
+    "original": "Alcoholic (Dynamic)",
+    "translation": "酒鬼 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_alcoholicDesc",
+    "original": "Needs to drink alcohol regularly to avoid withdrawal symptoms.<br>You start the game with a random flask.<br>If the player regularly consumes alcohol, they can develop the Alcoholic trait and suffer withdrawal if they stop drinking.<br>However, if they avoid alcohol for 20 in-game days, they can lose the trait.<br>If you were Alcoholic, a single drink will cause a relapse!<br>If Alcoholic is removed, the character gains the \\\"Abstemious\\\" trait.<br>Players with Heavy Drinker will never develop Alcoholic.",
+    "translation": "需要定期饮酒以避免戒断症状。<br>你开局带有一个随机酒壶。<br>如果玩家经常饮酒，他们可能会发展出酒鬼特质，并在停止饮酒时遭受戒断症状。<br>然而，如果他们避免饮酒20个游戏日，他们可以失去该特质。<br>如果你曾是酒鬼，一杯酒就会导致复发！<br>如果酒鬼特质被移除，角色会获得\"节制\"特质。<br>拥有豪饮者特质的玩家永远不会发展出酒鬼特质。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_anorexic",
+    "original": "Anorexic (Dynamic)",
+    "translation": "厌食症 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_anorexicdesc",
+    "original": "You're obsessed with your weight.<br>Food can scare you when you're hungry, and eating can have negative effects.<br>This trait adds the Emaciated trait.<br>WARNING: this trait also adds Low Appetite and Reduced Thirst at spawn.<br>These traits will be removed if you lose the Very Underweight trait.",
+    "translation": "你过度关注体重。饥饿时食物会让你恐惧，进食可能产生负面效果。<br>此特质附加消瘦特质。<br>警告：生成时还会附加低食欲和低口渴。若失去严重体重不足特质，这些附加特质也会移除。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_apprenticedesc",
+    "original": "A young person learning a trade through an apprenticeship or internship.<br>Add at least one specialization trait, like Basic Electronics Skills to create an Electrician Apprentice.",
+    "translation": "通过学徒制或实习学习手艺的年轻人。<br>需添加至少一项专精特质，如基础电子技能可创建电工学徒。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_archeologistdesc",
+    "original": "You have a degree in archaeology.",
+    "translation": "你拥有考古学学位。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_architectdesc",
+    "original": "A professional expert in urban planning, architectural design, monument restoration, landscaping, staging, property evaluation, and drafting.",
+    "translation": "城市规划、建筑设计、古迹修复、景观设计、舞台布置、房产评估和制图等领域的专业专家。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_artistdesc",
+    "original": "A professional artist is someone who makes a living from their artistic creations or performances.",
+    "translation": "以艺术创作或表演谋生的专业人士。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_artistic",
+    "original": "Artistic Soul (Dynamic)",
+    "translation": "艺术之魂",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_artisticdesc",
+    "original": "Naturally talented artists, they gain strong benefits from <SPACE><RGB:1,0.8,0> Art <RGB:1,1,1><SPACE>-related hobbies and may also be excellent writers.",
+    "translation": "天生具有艺术才华，从<SPACE><RGB:1,0.8,0>艺术<RGB:1,1,1><SPACE>相关爱好中获得强大增益，也可能成为优秀作家。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_athletic",
+    "original": "Athletic (Dynamic)",
+    "translation": "运动健将 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_athleticdesc",
+    "original": "Runs faster.<br>Can run longer without getting tired.<br>The average human fitness level is represented by Fitness Level 5.<br>Getting the eighth Fitness level will give you this trait.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_aviatordesc",
+    "original": "An aviator is a pilot of airplanes, helicopters, or other aircraft.",
+    "translation": "驾驶飞机、直升机或其他航空器的飞行员。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_axeman",
+    "original": "Axe Master",
+    "translation": "斧术大师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_axemandesc",
+    "original": "More skilled at chopping down trees.<br>Faster axe swings.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_basketplayer",
+    "original": "Basketball Player",
+    "translation": "篮球运动员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_basketplayerDesc",
+    "original": "Plays basketball.<br>Start with a sport water bottle.",
+    "translation": "打篮球。<br>初始携带运动水壶。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_bicyclemakerdesc",
+    "original": "You are a mechanic specialized in bicycles.",
+    "translation": "你是专精自行车维修的机械师。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_biologistdesc",
+    "original": "You have a degree in biology.",
+    "translation": "你拥有生物学学位。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_biomedicalengineerdesc",
+    "original": "A graduate in biomedical engineering.<br>Knows a lot of recipes.",
+    "translation": "生物医学工程学毕业生。<br>知晓大量配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_blacksmithprofdesc",
+    "original": "A tough metalworker capable of forging anything out of metal.",
+    "translation": "能够用金属锻造任何东西的超顶铁匠。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_bladeknife",
+    "original": "Blade Enthusiast",
+    "translation": "刀具爱好者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_bladeknife2",
+    "original": "Blade Enthusiast (Dynamic)",
+    "translation": "刀具爱好者 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_bladeknife2Desc",
+    "original": "Skilled with blades.<br>You will gain this trait reaching enough levels in short and long blades<br>Starts with a knife.",
+    "translation": "精通刀具。<br>在短剑和长剑技能达到足够等级后获得此特质。<br>开局带有一把刀。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_bladeknifeDesc",
+    "original": "Skilled with blades.",
+    "translation": "精通刀具。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_bomber",
+    "original": "Bomb Maker (Dynamic)",
+    "translation": "爆破专家 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_bomber2",
+    "original": "Bomb Maker",
+    "translation": "爆破专家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_bomber2Desc",
+    "original": "You know how to craft bombs and explosives.",
+    "translation": "你知道如何制作炸弹和爆炸物。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_bomberDesc",
+    "original": "You know how to craft bombs and explosives.<br>Reading the Gunsmith Manual unlocks this trait, which improves the ability to craft explosives.<br>Starts the game with a molotov.",
+    "translation": "你知道如何制作炸弹和爆炸物。<br>初始携带燃烧瓶。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_botanistdesc",
+    "original": "You have a degree in botany.<br>Includes Herbalist recipes.",
+    "translation": "你拥有植物学学位。<br>包含草药师配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_brave",
+    "original": "Brave (Dynamic)",
+    "translation": "勇敢 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_bravedesc",
+    "original": "Less prone to panic.<br>Character gain the Brave trait if he kill 500 zombies.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_brooding",
+    "original": "Brooding",
+    "translation": "忧郁",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_broodingdesc",
+    "original": "Takes longer to recover from bad moods.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_bulimic",
+    "original": "Bulimic (Dynamic)",
+    "translation": "暴食症 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_bulimicdesc",
+    "original": "You have serious issues with weight.<br>Not eating can cause stress, stomach pain, and unhappiness.<br>This trait adds the Obese trait.<br>WARNING: this trait also adds Ravenous Hunger and High Thirst at spawn.<br>These traits will be removed if you lose the Obese trait.",
+    "translation": "你有严重的体重问题。不进食会导致压力、胃痛和不快乐。<br>此特质附加肥胖特质。<br>警告：生成时还会附加极度饥饿和高度口渴。若失去肥胖特质，这些附加特质也会移除。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_butcherdesc",
+    "original": "Produces meat-based products.",
+    "translation": "生产肉制品。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_carerdesc",
+    "original": "A person who works as an assistant for someone who can't take care of themselves.<br>Can be a babysitter, support teacher, social worker, full-time parent, or similar roles.",
+    "translation": "为生活不能自理者提供协助的工作者。<br>可以是保姆、辅助教师、社工、全职父母等角色。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ceramist",
+    "original": "Ceramist (Dynamic)",
+    "translation": "陶艺师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ceramistDesc",
+    "original": "Skilled in working with clay.<br>Starts the game with a clay tool.<br>You will gain this trait reaching pottery level 5",
+    "translation": "擅长黏土工艺。<br>初始携带黏土工具。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_chemistdesc",
+    "original": "You have a degree in chemistry.<br>Can craft bombs and explosives.<br>Includes Herbalist recipes.",
+    "translation": "你拥有化学学位。<br>可以制作炸弹和爆炸物。<br>包含草药师配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_civilengineerdesc",
+    "original": "A graduate in civil engineering.<br>Knows a lot of recipes.",
+    "translation": "土木工程学毕业生。<br>知晓大量配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_claustro",
+    "original": "Claustrophobic (Dynamic)",
+    "translation": "幽闭恐惧症 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_claustrodesc",
+    "original": "Panics when indoors.<br>Claustrophobic characters lose their fear after 4,000 hours spent inside buildings.<br>(Time is calculated based on the game's standard panic reduction mechanics.)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_cleanerdesc",
+    "original": "An experienced worker in cleaning and disinfection.<br>Select a trait to specialize this job, like Driving Enthusiast for a street sweeper, Tidy for a janitor, or Tidy and Organized along with Passionate Cook for a butler—or use this method to create more specializations.",
+    "translation": "擅长清洁消毒的熟练工。<br>选择特质可专精此职业，如驾驶爱好者成为街道清洁工，整洁成为看门人，或整洁+有条理+烹饪爱好者成为管家——或用此方法创建更多专精。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_cleanfreak",
+    "original": "Clean Freak",
+    "translation": "洁癖 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_cleanfreakdesc",
+    "original": "They find comfort in cleanliness and feel a compulsive need to live in a tidy, clean space.<br>No tolerance for dirty environments.<br><RGB:1,0.8,0> Cleaning <RGB:1,1,1><SPACE> takes more time.",
+    "translation": "在清洁中找到慰藉，强迫性地需要生活在整洁空间。<br><br>无法容忍肮脏环境。<br><RGB:1,0.8,0>清洁<RGB:1,1,1><SPACE>耗时更久。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_clerkdesc",
+    "original": "You are a store clerk who welcomes and assists customers.<br>You manage inventory, place orders, and clean the shop.",
+    "translation": "接待协助顾客的商店员工，负责管理库存、下订单和清洁店铺。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_clumsy",
+    "original": "Clumsy (Dynamic)",
+    "translation": "笨拙 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_clumsydesc",
+    "original": "Makes more noise when moving.<br>This trait is lost when reaching enough sneaking skills.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_couchpotato",
+    "original": "Couch Potato (Dynamic)",
+    "translation": "沙发土豆 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_couchpotatodesc",
+    "original": "Couch Potatoes aren't very active and prefer to relax and indulge in comfort.<br>They need encouragement to engage in physical activity.<br>Games, radio, and TV will reduce boredom more effectively, and skill shows will grant more XP.<br>They get better comfort bonuses, but those decay faster.<br>They can stay indoors much longer before getting bored, but being outside for too long stresses them.<br>They tire more quickly and tend to sleep more than most people.<br>They dislike most physical hobbies and quickly become unhappy or bored when forced into them.",
+    "translation": "沙发土豆不爱运动，更喜欢放松享受舒适。<br>需要鼓励才会进行体力活动。<br>游戏、收音机和电视能更有效减少无聊，技能节目提供更多经验值。<br>获得的舒适加成更高但衰减更快。<br>能在室内待更久才感到无聊，但户外活动太久会产生压力。<br>更容易疲劳且比常人睡得更多。<br>讨厌大多数体力爱好，被迫进行时会很快变得不快乐或无聊。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_cowardly",
+    "original": "Cowardly (Dynamic)",
+    "translation": "懦弱 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_cowardlydesc",
+    "original": "Highly prone to panic.<br>If a character kills 250 zombies, they will lose this trait.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_dancer",
+    "original": "Dancer (Dynamic)",
+    "translation": "舞者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_dancerDesc",
+    "original": "You are a good dancer.<br>This trait is obtained if the character has achieved a sufficient number of related skills.",
+    "translation": "你是技艺娴熟的舞者。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_deaf",
+    "original": "Deaf (Dynamic)",
+    "translation": "耳聋 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_deafdesc",
+    "original": "Cannot hear sounds.<br>You may acquire this trait after severe acoustic trauma.<br>If you gain this trait, you may automatically remove it when the trauma passes.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_deliverymandesc",
+    "original": "Someone who delivers goods or mail to homes.<br>This could represent a mail carrier, pizza delivery guy, newspaper boy, or similar professions.",
+    "translation": "向家庭递送货物或邮件的人。<br>可代表邮递员、披萨送货员、报童或类似职业。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_detectivedesc",
+    "original": "Someone who investigates mysteries and crimes professionally, often an ex-cop, working privately.",
+    "translation": "专业调查谜团和犯罪的人，通常是前警察，私下工作。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_digger",
+    "original": "Digger",
+    "translation": "挖掘者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_diggerDesc",
+    "original": "Often digs graves and holes.",
+    "translation": "经常挖掘坟墓和坑洞。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_disciplined",
+    "original": "Disciplined (Dynamic)",
+    "translation": "自律 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_disciplineddesc",
+    "original": "Disciplined individuals are diligent and focused, constantly working to improve themselves.<br>They possess strong willpower and determination, making them formidable in combat and difficult situations.<br>They're happiest when practicing Meditation and Martial Arts.<br>They don't care much for electronic entertainment and gain less XP from skill TV programs.<br>They tolerate discomfort better than others.",
+    "translation": "自律者勤奋专注，不断自我提升。<br>拥有强大意志力和决心，在战斗和困境中表现出色。<br>练习冥想和武术时最快乐。<br>不关心电子娱乐，从技能电视节目获得的经验值减少。<br>比常人更能忍受不适。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_dogcatcherdesc",
+    "original": "An animal control officer is someone who protects or handles domestic and stray animals in urban areas.<br>Select a trait to specialize this job, such as Desensitized for a carcass handler or Hunter for a dog catcher.",
+    "translation": "在城市地区保护或处理家养及流浪动物的官员。<br>选择特质可专精此职业，如选择麻木不仁成为尸体处理员，或选择猎人成为捕狗员。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_driver",
+    "original": "Driving Enthusiast",
+    "translation": "驾驶爱好者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_driverDesc",
+    "original": "You enjoy driving.",
+    "translation": "你喜欢驾驶。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_driverprofdesc",
+    "original": "Someone who drives a vehicle for work.<br>They have basic mechanical skills and know how to start generators.<br>This could represent a taxi driver, trucker, private chauffeur, or similar jobs.",
+    "translation": "以驾驶车辆为工作的人。<br>他们具备基本机械技能，知道如何启动发电机。<br>可代表出租车司机、卡车司机、私人司机或类似工作。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_eagleeyed",
+    "original": "Eagle-Eyed",
+    "translation": "鹰眼",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_eagleeyeddesc",
+    "original": "Faster visibility fade.<br>Wider vision cone.<br>Better long-range aiming.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_emaciated",
+    "original": "Emaciated (Dynamic)",
+    "translation": "消瘦 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_emaciateddesc",
+    "original": "Low strength, low endurance, and prone to injuries.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_exterminatordesc",
+    "original": "An exterminator is someone who deals with the elimination of pests and infestations, often using toxic substances.",
+    "translation": "使用有毒物质消除害虫和侵扰的专业人员。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_fatiguemandesc",
+    "original": "A laborer is someone who works using sheer physical strength and tires easily.<br>Select a trait to specialize this job, for example Green Thumb for a farmhand or Handy for a mover.",
+    "translation": "依靠纯体力工作且易疲劳的劳动者。<br>选择特质可专精此职业，例如绿手指成为农场工人，或手巧成为搬运工。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_federalagentdesc",
+    "original": "An agent of the FBI, DOP, CIA, DIA, or many other intelligence agencies.",
+    "translation": "FBI、DOP、CIA、DIA等众多情报机构的特工。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_feeble",
+    "original": "Feeble (Dynamic)",
+    "translation": "虚弱 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_feebledesc",
+    "original": "Lower knockback with melee weapons.<br>Reduced carrying capacity.<br>The average level is represented by Strength Level 5.<br>If your strength is slithly lower, you will gain this trait.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_fit",
+    "original": "Fit (Dynamic)",
+    "translation": "健壮 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_fitdesc",
+    "original": "The average human fitness level is represented by Fitness Level 5.<br>Getting the sixth Fitness level will give you this trait.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_flightattendantdesc",
+    "original": "A flight attendant serves passengers and ensures they follow the pilot's instructions.",
+    "translation": "空乘人员为乘客服务并确保他们遵守飞行员指示。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_gardnerprofdesc",
+    "original": "Someone who takes care of plants and gardens for a living—can be public or private work.",
+    "translation": "以照料植物和花园为生的人——可以是公共或私人工作。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_gasoholmandesc",
+    "original": "Someone who assists customers at a service station by checking vehicles, refueling, inflating tires, or managing the store.",
+    "translation": "在服务站为客户提供车辆检查、加油、轮胎充气或商店管理的服务人员。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_geologistdesc",
+    "original": "You have a degree in geology.",
+    "translation": "你拥有地质学学位。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_giftgab",
+    "original": "Gift of Gab",
+    "translation": "能言善道",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_giftgabdesc",
+    "original": "Very high charisma.<br>Greater chances of getting favors from NPCs.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_glazierdesc",
+    "original": "A glass expert who can make anything out of it.",
+    "translation": "能用玻璃制作任何物品的专家。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_golfplayer",
+    "original": "Golfer",
+    "translation": "高尔夫球手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_golfplayerdesc",
+    "original": "Plays golf.<br>Start with a golf club.",
+    "translation": "打高尔夫球。<br>初始携带高尔夫球杆。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_goodaim",
+    "original": "Good Aim (Dynamic)",
+    "translation": "精准射击",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_goodaimdesc",
+    "original": "Your aim is naturally accurate.<br>This trait is obtained if the character has reached enough relevant skills.",
+    "translation": "你天生枪法精准。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_gooddriver",
+    "original": "Good Driver (Dynamic)",
+    "translation": "优秀驾驶员 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_gooddriver2",
+    "original": "Good Driver",
+    "translation": "优秀驾驶员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_gooddriverDesc",
+    "original": "You are a very good driver.<br>Character gains this trait when he reach the 5 level of driving.",
+    "translation": "你是个驾驶技术娴熟的老司机。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_graceful",
+    "original": "Graceful (Dynamic)",
+    "translation": "优雅 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_gracefuldesc",
+    "original": "Makes less noise when moving.<br>This trait is gained upon reach level 3 in nimble, sneak and lightfooting.<br>This trait is removed if the character reaches Level 9 in Strength, as a very muscular body cannot moves so graceful.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_gunsmithdesc",
+    "original": "The gunsmith is an expert in firearms and melee weapons—whether selling, repairing, or managing them.<br>Knows all recipes for crafting weapons and explosives.",
+    "translation": "精通枪械和近战武器的专家——无论是销售、修理还是管理。<br>知晓所有武器和爆炸物制作配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_hairstylistdesc",
+    "original": "A professional in the beauty and fashion industry.<br>Ideal for:<br>Barber<br>Beautician<br>Makeup artist or similar.",
+    "translation": "美容时尚行业的专业人士。<br>适合：<br>理发师<br>美容师<br>化妆师等。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_handy",
+    "original": "Handy (Dynamic)",
+    "translation": "手巧 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_handydesc",
+    "original": "Faster and sturdier construction.<br>Start the game with a hammer and a box of nails.<br>This trait is automatically granted if the character reaches enough Maintenance, Blunt Weapons and Carpentry skills.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_harddrink",
+    "original": "Heavy Drinker (Dynamic)",
+    "translation": "豪饮者 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_harddrinkdesc",
+    "original": "Enjoys drinking alcohol.<br>Gets drunk with difficulty.<br>Cannot become an alcoholic and doesn’t get drunk easily.<br>You will gain this trait by becoming used to drink every day without gain Alcoholic trait.<br>You will lose this trait by stopping drink for a long time.<br>You start the game with a flask.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_hardhear",
+    "original": "Hard of Hearing (Dynamic)",
+    "translation": "听力障碍 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_hardheardesc",
+    "original": "Shorter range of perception.<br>Reduced hearing range.<br>If you choose this trait at creation, the only way to remove it is to become deaf.<br>You may gain this trait after severe trauma or after using firearms daily for a long time.<br>Use headphones to protect your hearing.<br>If you gain it through trauma, you may lose this trait when the trauma passes.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_heartyappetite",
+    "original": "Ravenous",
+    "translation": "大胃王",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_heartyappetitedesc",
+    "original": "Needs to eat more often.<br>You start the game with a snack.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_hockeyplayer",
+    "original": "Hockey Player",
+    "translation": "冰球运动员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_hockeyplayerDesc",
+    "original": "Plays hockey.<br>Start with a hockey stick.",
+    "translation": "打冰球。<br>初始携带冰球杆。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_humanistdesc",
+    "original": "You have a degree in a humanities subject like history or philosophy.",
+    "translation": "你拥有人文学科 (如历史或哲学)学位。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_hunterprofdesc",
+    "original": "Someone who hunts animals for a living.<br>Knows all hunting recipes.<br>Start the game with a shotgun, a box of 308 ammo, a hunting knife, and a box trap.",
+    "translation": "以狩猎动物为生的人。<br>知晓所有狩猎配方。<br>开局携带霰弹枪、.308子弹盒、猎刀和箱式陷阱。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_hypochon",
+    "original": "Hypochondriac",
+    "translation": "疑病症",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_hypochondesc",
+    "original": "Might develop infection symptoms without actually being infected.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_informaticengineerdesc",
+    "original": "A graduate in informatic engineering.",
+    "translation": "信息工程学毕业生。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_keenhearing",
+    "original": "Keen Hearing (Dynamic)",
+    "translation": "听觉敏锐 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_keenhearingdesc",
+    "original": "Increased Perception Range.<br>This trait cannot be obtained through gameplay.<br>You may lose this trait after severe trauma or after using firearms daily for a long time.<br>Use headphones to protect your hearing.<br>If you lose it through trauma, you may regain it after the trauma passes.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_killjoy",
+    "original": "Buzzkill (Dynamic)",
+    "translation": "扫兴鬼 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_killjoydesc",
+    "original": "Big crowds, loud music, and frenzied energy have never been your thing.",
+    "translation": "大群人、吵闹音乐和疯狂能量从来不是你的菜。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_lightdrink",
+    "original": "Light Drinker (Dynamic)",
+    "translation": "轻量饮酒者 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_lightdrinkdesc",
+    "original": "Not used to drinking alcohol.<br>Gets drunk easily.<br>You will gain this trait by stopping drink for a long time or loosing Alcoholic trait.<br>You will lose this trait by becoming used to drink.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_lighteater",
+    "original": "Light Eater",
+    "translation": "小胃口",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_lighteaterdesc",
+    "original": "Needs to eat less often.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_lucky",
+    "original": "Lucky",
+    "translation": "幸运",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_luckydesc",
+    "original": "Sometimes, things just go your way.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_luthierdesc",
+    "original": "You are repairer specialized in musical instruments.",
+    "translation": "你是专精乐器维修的工匠。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_marksman",
+    "original": "Shooting License",
+    "translation": "持枪执照",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_marksmandesc",
+    "original": "Obviously, you have a shooting license.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_mason",
+    "original": "Mason (Dynamic)",
+    "translation": "泥瓦匠",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_mason2",
+    "original": "Mason",
+    "translation": "泥瓦匠",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_mason2Desc",
+    "original": "You know the basics of masonry.",
+    "translation": "掌握泥瓦工艺基础。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_masondesc",
+    "original": "You know the basics of masonry.<br>This trait is gained if the character has achieved a sufficient number of relevant skills.<br>Start with a mason trowel.",
+    "translation": "掌握泥瓦工艺基础。<br>初始携带泥铲。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_mechanicalengineerdesc",
+    "original": "A graduate in mechanical engineering.<br>Knows a lot of recipes.",
+    "translation": "机械工程学毕业生。<br>知晓大量配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_musiciandesc",
+    "original": "You're a player or singer who composes music and performs for a living.",
+    "translation": "你是靠作曲演奏或演唱谋生的音乐人。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_nightowl",
+    "original": "Night Owl",
+    "translation": "夜猫子",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_nightowldesc",
+    "original": "Needs little sleep.<br>Stays alert even while resting.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_nutritionist",
+    "original": "Nutritionist (Dynamic)",
+    "translation": "营养师 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_nutritionist2",
+    "original": "Nutritionist",
+    "translation": "营养师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_nutritionist2desc",
+    "original": "Can see the nutritional values of all food.",
+    "translation": "能查看所有食物的营养价值。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_nutritionistdesc",
+    "original": "Can see the nutritional values of all food.<br>If the character reaches Level 7 in Cooking, he automatically gain the Nutritionist trait.<br>Starts the game with a granola bar.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_obese",
+    "original": "Obese (Dynamic)",
+    "translation": "肥胖 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_obesedesc",
+    "original": "Reduced running speed, very low endurance, and prone to injuries.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_officeworkerdesc",
+    "original": "Someone who mainly works in an office or studio, doing intellectual tasks, often seated at a desk.<br>This can represent a clerk, journalist, lawyer, judge, insurance agent, or many similar jobs.",
+    "translation": "主要在办公室或工作室从事脑力劳动的工作者，通常伏案办公。<br>可代表文员、记者、律师、法官、保险代理等多种类似职业。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_old",
+    "original": "Elderly",
+    "translation": "长者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_oldDesc",
+    "original": "A person aged at least 70.<br>Gains half XP in all physical skills.",
+    "translation": "年龄至少70岁。所有体能技能经验值获取减半。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_outdoorsman",
+    "original": "Outdoorsman (Dynamic)",
+    "translation": "户外达人 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_outdoorsman2",
+    "original": "Outdoorsman",
+    "translation": "户外达人",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_outdoorsmandesc",
+    "original": "Less affected by harsh weather conditions.<br>This trait is automatically granted if the player spends 10.000 hours outdoors, but only if he do not have Agoraphobic.<br>You start the game with a sleeping bag.",
+    "translation": "受恶劣天气条件影响较小。<br>如果玩家在户外度过10,000小时，且没有广场恐惧症，会自动获得此特质。<br>你开局带有一个睡袋。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_outofshape",
+    "original": "Out of Shape (Dynamic)",
+    "translation": "体型走样 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_outofshapedesc",
+    "original": "Low endurance, slower stamina regeneration.A person's average fitness is represented by level 5.<br>If your fitness is slightly lower, you will gain this trait.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_overweight",
+    "original": "Overweight (Dynamic)",
+    "translation": "超重 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_overweightdesc",
+    "original": "Reduced running speed, low endurance, and prone to injuries.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_partyanimal",
+    "original": "Party Animal (Dynamic)",
+    "translation": "派对狂人 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_partyanimaldesc",
+    "original": "The life of the party and a talented <SPACE><RGB:1,0.8,0> Dancer <RGB:1,1,1><SPACE>, always ready to hit the dance floor and keep the energy up.",
+    "translation": "派对灵魂人物和天才<SPACE><RGB:1,0.8,0>舞者<RGB:1,1,1><SPACE> 随时准备嗨翻舞池保持能量。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_patient",
+    "original": "Patient",
+    "translation": "耐心",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_patientdesc",
+    "original": "Less prone to anger.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_pharmacistdesc",
+    "original": "You are a pharmaceutical expert; your knowledge of medicinal plants and medicines is excellent.",
+    "translation": "你是药学专家；你对药用植物和药物的知识非常出色。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_physicistdesc",
+    "original": "You have a degree in physics.",
+    "translation": "你拥有物理学学位。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_plumberdesc",
+    "original": "You're an expert in pipes and plumbing systems.",
+    "translation": "你是管道和管道系统的专家。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_priestdesc",
+    "original": "A priest of some religion or sect.",
+    "translation": "某宗教或教派的牧师。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_professionalathletedesc",
+    "original": "A fit and athletic person who plays a sport professionally.<br>Ideal for any type of athlete—use available traits to better specialize this profession.",
+    "translation": "体格健壮的专业运动员。<br>适合各类运动员——使用现有特质更好地专精此职业。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_pronetoillness",
+    "original": "Sickly",
+    "translation": "多病体质",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_pronetoillnessdesc",
+    "original": "More prone to illness.<br>Faster zombification rate.<br>Starts with antibiotics.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_publiccontactdesc",
+    "original": "Someone who primarily works with the public, usually friendly and with broad artistic skills—like a showman or entertainer.<br>You can create a specialization by selecting traits.<br>For example choose Fast Reader to be a presenter, or Dancer to be an entertainer.",
+    "translation": "主要与公众打交道的工作者，通常友善且具备广泛艺术技能——如演艺人员或主持人。<br>你可以通过选择特质创建专精。<br>例如选择快速阅读成为主持人，或舞者成为演艺人员。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_railwayworkerdesc",
+    "original": "You work on trains or in stations, maintaining tracks and trains.",
+    "translation": "你在火车或车站工作，负责维护轨道和列车。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_reporterdesc",
+    "original": "A journalist is someone who work by writing articles and find new scoops.<br>Every reportr is able to take some good pictures and write properly, he also has the ability to investigate on events.",
+    "translation": "记者通过撰写文章和寻找新消息谋生。<br>每个记者都能拍出好照片并正确写作，还具有调查事件的能力。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_resilient",
+    "original": "Resilient",
+    "translation": "坚韧",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_resilientdesc",
+    "original": "Less prone to illness.<br>Slower zombification rate.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_rugbyplayer",
+    "original": "Rugby Player",
+    "translation": "橄榄球运动员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_rugbyplayerDesc",
+    "original": "Plays rugby or American football.",
+    "translation": "打橄榄球或美式足球。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_salespersondesc",
+    "original": "You are a merchant with skills in persuasion and business, specialized in one or more key products.<br>You may work under someone or independently.",
+    "translation": "你是掌握说服和商业技巧的商人，专精一种或多种核心产品。<br>可能是雇员或独立经营者。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_sexworkerdesc",
+    "original": "A sex worker is someone who earns a living by providing sexual services.<br>Select a trait to specialize them:<br>Graceful for Prostitute<br>Caring for Hotline Operator<br>Dancer for Stripper<br>Fit for Porn Actor<br>or use this method to create your own role.",
+    "translation": "通过提供性服务谋生的人。<br>选择特质可专精：<br>优雅 对应 妓女<br>关怀 对应 热线接线员<br>舞者 对应 脱衣舞娘<br>健壮 对应 色情片演员<br>或用此方法创建自定义角色。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_shortsigh",
+    "original": "Short-Sighted",
+    "translation": "近视",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_shortsighdesc",
+    "original": "Reduced vision distance.<br>Slower visibility fade.<br>Less effective aiming.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_shorttemper",
+    "original": "Short-Tempered",
+    "translation": "脾气暴躁",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_shorttemperdesc",
+    "original": "Gets angry easily.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_sloppy",
+    "original": "Slob (Dynamic)",
+    "translation": "邋遢鬼 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_sloppydesc",
+    "original": "Tidiness isn’t a priority.<br>High tolerance for dirty environments.<br>Hates <SPACE><RGB:1,0.8,0> Cleaning <RGB:1,1,1><SPACE> and takes more time doing it.<br>Almost never remembers to flush.<br>Higher chance of clogging the toilet.<br>Increased chance of generating trash while working and blood/dirt when unwashed.",
+    "translation": "整洁不是优先事项。<br><br>对肮脏环境容忍度高。<br>讨厌<SPACE><RGB:1,0.8,0>清洁<RGB:1,1,1><SPACE>且耗时更久。<br>几乎从不记得冲厕所。<br>更高概率堵塞马桶。<br>工作时更易产生垃圾，未清洗时更易产生血迹/污垢。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_sniper",
+    "original": "Sniper (Dynamic)",
+    "translation": "狙击手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_sniperDesc",
+    "original": "What vision! Whether you're military, law enforcement, or a shooting enthusiast, your aim is truly exceptional.<br>You will gain this trait reaching aiming level 7.<br>Start the game with a sniper rifle and a box of ammo.",
+    "translation": "何等精准的视力！无论你是军人、执法人员还是射击爱好者，你的瞄准能力确实非凡。<br>初始携带狙击步枪和弹药盒。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_specialforcedesc",
+    "original": "You're part of the military special forces, skilled in bomb-making and experienced in combat.",
+    "translation": "你是特种部队成员，精通炸弹制作且战斗经验丰富。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_spiritual",
+    "original": "Spiritual (Dynamic)",
+    "translation": "灵性",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_spiritual2",
+    "original": "Spiritual",
+    "translation": "灵性",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_spiritual2Desc",
+    "original": "You are a spiritual person who tends to believe in something beyond the material body and reflects on the transcendent.",
+    "translation": "你是注重灵性的人，倾向于相信物质身体之外的存在并思考超然事物。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_spiritualDesc",
+    "original": "You are a spiritual person who tends to believe in something beyond the material body and reflects on the transcendent.<br>This trait is also useful for a religious person.<br>You will gain this trait when you reach level 3 of meditation.",
+    "translation": "你是注重灵性的人，倾向于相信物质身体之外的存在并思考超然事物。该特质也适合宗教角色。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_stout",
+    "original": "Stout (Dynamic)",
+    "translation": "壮实 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_stoutdesc",
+    "original": "Increased knockback with melee weapons.<br>Higher carrying capacity.<br>The average human strength level is represented by Strength Level 5.<br>Getting the sixth strength level will give you this trait.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_strong",
+    "original": "Strong (Dynamic)",
+    "translation": "强壮 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_strongdesc",
+    "original": "Increased knockback with melee weapons.<br>Higher carrying capacity.<br>The average human strength level is represented by Strength Level 5.<br>Getting the eighth strength level will give you this trait.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_studentdesc",
+    "original": "A young person who hasn’t completed their studies.<br>Select a positive trait to create a college student, for example 'First Aider' for a medical student.",
+    "translation": "尚未完成学业的年轻人。<br>选择正面特质可创建大学生，例如'急救员'成为医学生。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_stuntmandesc",
+    "original": "The stuntman is a double for many action film actors or plays extras doing extreme stunts with physical strength or vehicles.<br>They must be able to play any action role in the most demanding scenes, so they need to know how to shoot, fall, use a sword, drive any vehicle, do stunts, and more.",
+    "translation": "特技演员是许多动作片演员的替身，或扮演进行极端特技的临时演员，涉及体力或车辆。<br>他们必须能够扮演任何动作角色，完成要求最高的场景，因此需要知道如何射击、摔倒、使用剑、驾驶任何车辆、做特技等等。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_swordsport",
+    "original": "Sword Fighter (Dynamic)",
+    "translation": "剑术家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_swordsportDesc",
+    "original": "Practices a sword sport such as fencing, kendo, or medieval combat.<br>This trait is gained if the character has reached Longblade level 5.",
+    "translation": "练习击剑、剑道或中世纪格斗等剑术运动。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_tailorprofdesc",
+    "original": "An expert in sewing.<br>Knows all tailoring and knitting recipes.<br>Ideal for:<br>Tailor<br>Cobbler<br>Fashion designer or similar.",
+    "translation": "缝纫专家。<br>知晓所有裁缝和编织配方。<br>适合：<br>裁缝<br>鞋匠<br>时装设计师或类似职业。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_taxidermistdesc",
+    "original": "A macabre artist who turns corpses into works of art, giving them a new kind of life.<br>As a Mortician, they make human cadavers presentable for funerals.<br>As a Taxidermist, they stuff animals, make hunting trophies, or do similar tasks.",
+    "translation": "将尸体变成艺术品，赋予它们新生命的阴森艺术家。<br>作为殡葬师，他们使人类尸体在葬礼上显得体面。<br>作为标本剥制师，他们填充动物，制作狩猎战利品或类似任务。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_teacherdesc",
+    "original": "You are a school or university teacher (choose Tutor for a preschool or support teacher, Fitness Coach for a PE teacher, or Scientist for a science teacher).",
+    "translation": "你是中小学或大学教师 (选择辅导老师成为学前/辅助教师，健身教练成为体育老师，或科学家成为理科老师)。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_tennis",
+    "original": "Tennis Player",
+    "translation": "网球运动员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_tennisDesc",
+    "original": "You're a tennis player.<br>You start with a tennis racket.",
+    "translation": "你是网球运动员。<br>初始携带网球拍。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_thickskinned",
+    "original": "Thick-Skinned (Dynamic)",
+    "translation": "皮糙肉厚 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_thickskinneddesc",
+    "original": "Less likely to be scratched or bitten.<br>This trait is gained after sustaining many injuries.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_tidy",
+    "original": "Tidy (Dynamic)",
+    "translation": "整洁 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_tidydesc",
+    "original": "Keeping your space clean comes naturally.<br>Lower chance of generating trash while working and blood/dirt when unwashed.<br>Loves <SPACE><RGB:1,0.8,0> Cleaning <RGB:1,1,1><SPACE> and does it faster.",
+    "translation": "保持空间整洁对你来说很自然。<br><br>工作时产生垃圾的概率更低，未清洗时产生血迹/污垢的概率更低。<br>热爱<SPACE><RGB:1,0.8,0>清洁<RGB:1,1,1><SPACE>且效率更高。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_tonedeaf",
+    "original": "Tone Deaf (Dynamic)",
+    "translation": "音痴 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_tonedeafdesc",
+    "original": "Tone-deaf people lack a good ear for music.<br>They struggle to distinguish notes and rhythms and may have trouble playing a melody.<br>It's safe to say it's not their first choice of entertainment.<br>They dislike playing instruments and will become unhappy if forced to do so.<br>They also learn more slowly and make mistakes far more often while playing.",
+    "translation": "音痴缺乏良好的音乐听觉。<br>难以分辨音符节奏，演奏旋律可能有困难。<br>可以说这不是他们首选的娱乐方式。<br><br>讨厌演奏乐器，被迫演奏会变得不快乐。<br>演奏时学习速度更慢且更容易出错。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_undertakerdesc",
+    "original": "The undertaker is used to facing death and can handle various tasks related to corpse treatment and burial.<br>All negative traits related to fear are prohibited.",
+    "translation": "殡葬师习惯面对死亡，能处理尸体处理和埋葬相关工作。<br>禁止选择所有与恐惧相关的负面特质。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_underweight",
+    "original": "Underweight (Dynamic)",
+    "translation": "体重不足 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_underweightdesc",
+    "original": "Low strength, low endurance, and prone to injuries.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_unfit",
+    "original": "Unfit (Dynamic)",
+    "translation": "体弱 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_unfitdesc",
+    "original": "Very low endurance and very slow stamina regeneration.A person's average fitness is represented by level 5.<br>If your fitness is very lower, you will gain this trait.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_unlucky",
+    "original": "Unlucky",
+    "translation": "不幸",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_unluckydesc",
+    "original": "What can go wrong, often does.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_veryunderweight",
+    "original": "Very Underweight (Dynamic)",
+    "translation": "严重体重不足 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_veryunderweightdesc",
+    "original": "Very low strength, very low endurance, and prone to injuries.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_veterinariandesc",
+    "original": "A doctor specialized in animal care.",
+    "translation": "专攻动物护理的医生。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_virtuoso",
+    "original": "Musician (Dynamic)",
+    "translation": "音乐家 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_virtuosodesc",
+    "original": "Musicians at heart, with a natural talent for playing and composing music.<br>They have an innate understanding of rhythm and melody and can easily improvise or adapt to different musical styles.<br>They’re also charismatic performers who captivate their audience with music and showmanship.<br>They learn music faster than anyone and are happiest when playing an instrument.",
+    "translation": "天生的音乐家，拥有演奏和作曲的天赋。<br>对节奏旋律有与生俱来的理解力，能轻松即兴创作或适应不同音乐风格。<br>同时也是富有魅力的表演者，能用音乐和台风征服观众。<br>学习音乐速度远超常人，演奏乐器时最快乐。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_volleyball",
+    "original": "Volleyball Player",
+    "translation": "排球运动员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_volleyballDesc",
+    "original": "Plays volleyball.<br>Start with a sport water bottle.",
+    "translation": "打排球。<br>初始携带运动水壶。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_weak",
+    "original": "Weak (Dynamic)",
+    "translation": "虚弱 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_weakdesc",
+    "original": "Very low knockback with melee weapons.<br>Extremely low carrying capacity.<br>If your strength is very lower, you will gain this trait.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_weightgain",
+    "original": "Slow Metabolism",
+    "translation": "慢速新陈代谢",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_weightgaindesc",
+    "original": "Permanently prone to gaining weight.<br>Starts with the Overweight trait.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_weightloss",
+    "original": "Fast Metabolism",
+    "translation": "快速新陈代谢",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_weightlossdesc",
+    "original": "Permanently prone to losing weight.<br>Starts with the Underweight trait.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_yogainstructor",
+    "original": "Yoga Practitioner (Dynamic)",
+    "translation": "瑜伽练习者 (动态)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_yogainstructorDesc",
+    "original": "You're used to practicing yoga.<br>You will gain this trait reaching enough levels in meditation and nimble.",
+    "translation": "你有练习瑜伽的习惯。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_young",
+    "original": "Young",
+    "translation": "年轻",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_youngDesc",
+    "original": "A person under 30.<br>Gains double XP in all physical skills.",
+    "translation": "年龄不足30岁。所有体能技能经验值获取翻倍。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_zoologistdesc",
+    "original": "You're an expert in animals with a degree in zoology.",
+    "translation": "你是拥有动物学学位的动物专家。",
+    "stage": 1
+  },
+  {
+    "key": "UI_traitdesc_Immune",
+    "original": "For some unknown reason, you are immune not only to airborne contact but also to blood and saliva.<br>This isn’t due to any physical condition—it’s probably a mysterious genetic trait.",
+    "translation": "出于未知原因，你不仅对空气传播免疫，对血液和唾液也免疫。<br>这不是因为任何身体状况——可能是某种神秘基因特性。",
+    "stage": 1
+  }
+]

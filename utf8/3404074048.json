@@ -1,0 +1,44 @@
+[
+  {
+    "key": "Sandbox_ExerciseWithCorpses",
+    "original": "Exercise With Corpses",
+    "translation": "拖尸健身",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ExerciseWithCorpses_exerciseFitXP",
+    "original": "Fitness XP gain from dragging corpses around",
+    "translation": "拖拽尸体获得体格经验值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ExerciseWithCorpses_exerciseFitXP_tooltip",
+    "original": "Integer Value Only",
+    "translation": "仅接受整数输入",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ExerciseWithCorpses_exerciseStrXP",
+    "original": "Strength XP gain from dragging corpses around",
+    "translation": "拖拽尸体获得力量经验值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ExerciseWithCorpses_exerciseStrXP_tooltip",
+    "original": "Integer Value Only",
+    "translation": "仅接受整数输入",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ExerciseWithCorpses_scaleBool",
+    "original": "Scale XP gain with user's current fit/str level",
+    "translation": "根据当前体能/力量等级调整经验值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ExerciseWithCorpses_scaleBool_tooltip",
+    "original": "Check to enable, uncheck to disable",
+    "translation": "勾选启用/取消禁用",
+    "stage": 1
+  }
+]

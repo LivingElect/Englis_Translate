@@ -1,0 +1,56 @@
+[
+  {
+    "key": "Sandbox_FireSledge_FireRate",
+    "original": "Fire Stations",
+    "translation": "消防局   ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FireSledge_FireRate_tooltip",
+    "original": "Sets the spawn rate of sledgehammers in fire stations.",
+    "translation": "设置消防局中大锤的刷新率.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PoliceSledge_PoliceRate",
+    "original": "Police Stations",
+    "translation": "警察局   ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PoliceSledge_PoliceRate_tooltip",
+    "original": "Sets the spawn rate of sledgehammers in police stations.",
+    "translation": "设置警察局中大锤的刷新率.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SledgehammersRate",
+    "original": "Sledgehammer Spawn Rates",
+    "translation": "大锤生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolstoreSledge_ToolRate",
+    "original": "Tool Stores",
+    "translation": "工具店   ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolstoreSledge_ToolRate_tooltip",
+    "original": "Sets the spawn rate of sledgehammers in tool stores.",
+    "translation": "设置工具店中大锤的刷新率.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WarehouseSledge_WareRate",
+    "original": "Warehouses",
+    "translation": "仓库   ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WarehouseSledge_WareRate_tooltip",
+    "original": "Sets the spawn rate of sledgehammers in warehouses.",
+    "translation": "设置仓库中大锤的刷新率.",
+    "stage": 1
+  }
+]

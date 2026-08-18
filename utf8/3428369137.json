@@ -1,0 +1,68 @@
+[
+  {
+    "key": "ContextMenu_NepRemoveIntactVehicle",
+    "original": "Dismantle Car",
+    "translation": "拆解车辆",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_NepSafetySquints",
+    "original": "Safety Squints",
+    "translation": "安全护目镜",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NepWRDebugMode",
+    "original": "Prints additional debugging data to console",
+    "translation": "在控制台中打印额外的调试信息",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NepWRFuelUsed",
+    "original": "Dismantle Vehicles: Fuel Used",
+    "translation": "拆解车辆：燃料消耗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NepWRFuelUsed_tooltip",
+    "original": "Vanilla default is 10, which is an entire welding torch.",
+    "translation": "默认值为 10,相当于使用一整支焊枪的燃料",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NepWRLootMult",
+    "original": "Mutliplies the amount of items created by salvaging",
+    "translation": "增加拆解车辆时获取的物品数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NepWRNeedMask",
+    "original": "Dismantle Vehicles: Mask Needed",
+    "translation": "拆解车辆：需要面罩",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NepWRNeedMask_tooltip",
+    "original": "If disabled you can use Safety Squints instead of a welding mask",
+    "translation": "如果禁用,可以使用安全护目镜代替焊接面罩",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NepWRSandbox",
+    "original": "Dismantle Any Car",
+    "translation": "拆解任何车辆",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_NepRemoveIntactVehicle",
+    "original": "Dismantling cars with a welding mask and propane torch will destroy them, and provide metalworking materials. <LINE> Higher Metalwork skills will retrieve more usable salvage.",
+    "translation": "使用焊工面罩和丙烷喷灯拆解车辆会将其销毁,并提供金工材料. <LINE> 更高的金工技能将回收更多可用材料.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_NepRemoveIntactVehicleSS",
+    "original": "Dismantling cars with a propane torch will destroy them, and provide metalworking materials. <LINE> If you squint you don't need a welding mask.",
+    "translation": "使用丙烷喷灯拆解车辆会将其销毁,并提供金工材料. <LINE> 如果你眯起眼睛,则不需要焊接面罩.",
+    "stage": 1
+  }
+]

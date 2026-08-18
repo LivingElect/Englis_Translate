@@ -1,0 +1,68 @@
+[
+  {
+    "key": "Sandbox_StoryItemSpawner",
+    "original": "Item Stories",
+    "translation": "物品故事",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StoryItemSpawnerChanceOnFloorMultiplier",
+    "original": "Chance on floor multiplier",
+    "translation": "地面上生成几率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StoryItemSpawnerChanceOnFloorMultiplierPeakDay",
+    "original": "Peak Chance Multiplier on Floor ",
+    "translation": "地面上峰值几率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StoryItemSpawnerChanceOnFloorMultiplierStartDay",
+    "original": "Starting Chance Multiplier on Floor ",
+    "translation": "地面上起始几率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StoryItemSpawnerChanceOnFurnitureMultiplier",
+    "original": "Chance on furniture multiplier",
+    "translation": "家具上生成几率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StoryItemSpawnerChanceOnFurnitureMultiplierPeakDay",
+    "original": "Peak Chance Multiplier on Furniture ",
+    "translation": "家具上峰值几率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StoryItemSpawnerChanceOnFurnitureMultiplierStartDay",
+    "original": "Starting Chance Multiplier on Furniture ",
+    "translation": "家具上起始几率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StoryItemSpawnerPeakDay",
+    "original": "Peak Day",
+    "translation": "峰值天数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StoryItemSpawnerRoomLootBaseChanceOnFloor",
+    "original": "Room loot : base chance on floor (%)",
+    "translation": "房间战利品: 地面上基础几率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StoryItemSpawnerRoomLootBaseChanceOnFurniture",
+    "original": "Room loot : base chance on furniture (%)",
+    "translation": "房间战利品: 家具上基础几率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StoryItemSpawnerStartDay",
+    "original": "Start Day",
+    "translation": "起始天数",
+    "stage": 1
+  }
+]

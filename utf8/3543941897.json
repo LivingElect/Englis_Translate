@@ -1,0 +1,260 @@
+[
+  {
+    "key": "Sandbox_VehicleHeaterSound",
+    "original": "Vehicle Heater Sound Settings",
+    "translation": "车辆暖风音效设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_BaseFadeDelay",
+    "original": "Fade Tick Delay",
+    "translation": "渐变tick间隔",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_BaseFadeDelay_tooltip",
+    "original": "Seconds between fade steps.",
+    "translation": "渐变步进间隔时间 (秒) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_BaseFadeStep",
+    "original": "Fade Step",
+    "translation": "渐变步进值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_BaseFadeStep_tooltip",
+    "original": "Per-tick interpolation strength for volume/pitch.",
+    "translation": "每tick音量/音调的插值强度。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_ColdPitchTarget",
+    "original": "Cold Pitch Target",
+    "translation": "低温音调目标值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_ColdPitchTarget_tooltip",
+    "original": "Target pitch when cooling (colder side).",
+    "translation": "制冷模式下的目标音调 (低温侧) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_CoolingVolumeMax",
+    "original": "Cooling Vol Max",
+    "translation": "制冷最大音量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_CoolingVolumeMax_tooltip",
+    "original": "Cooling mode volume factor near neutral.",
+    "translation": "接近常温时的制冷模式音量系数。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_CoolingVolumeMin",
+    "original": "Cooling Vol Min",
+    "translation": "制冷最小音量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_CoolingVolumeMin_tooltip",
+    "original": "Cooling mode volume factor at max cold.",
+    "translation": "最大低温时的制冷模式音量系数。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_EnableHeater",
+    "original": "Enable Heater Sound",
+    "translation": "启用暖风音效",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_EnableHeater_tooltip",
+    "original": "Play heater sound with inside/outside logic.",
+    "translation": "根据玩家内外位置播放暖风音效。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_EnableMuffling",
+    "original": "Enable Vehicle Interior Muffling",
+    "translation": "启用车内隔音效果",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_EnableMuffling_tooltip",
+    "original": "Muffles global volumes inside sealed vehicles based on sealing quality.",
+    "translation": "根据车辆密封质量，在密闭车厢内降低全局音量。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_EnablePitch",
+    "original": "Enable Pitching",
+    "translation": "启用音调变化",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_EnablePitch_tooltip",
+    "original": "Allow pitch changes (e.g. colder = slightly higher pitch).",
+    "translation": "允许音调动态变化 (例如温度越低音调越高) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_EngineMinPct",
+    "original": "Engine Volume Floor %",
+    "translation": "引擎音量下限%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_EngineMinPct_tooltip",
+    "original": "Minimum engine-channel volume multiplier to prevent loop dropouts when muffled.",
+    "translation": "引擎通道的最小音量乘数，防止隔音时音频循环中断。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_Gamma",
+    "original": "Seal Curve Gamma",
+    "translation": "密封曲线指数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_Gamma_tooltip",
+    "original": "Curve exponent: >1 penalizes small leaks more.",
+    "translation": "曲线指数：>1时对小缝隙的降噪效果更明显。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_HeaterDebug",
+    "original": "Heater Debug",
+    "translation": "暖风调试模式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_HeaterDebug_tooltip",
+    "original": "Print debug lines for heater.",
+    "translation": "打印暖风音效调试信息。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_HeaterWeight",
+    "original": "Heater Condition Weight",
+    "translation": "暖风状态权重",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_HeaterWeight_tooltip",
+    "original": "Weight of heater vs engine condition in combined effect (engine = 1−weight).",
+    "translation": "综合效果中暖风与引擎状态的权重比 (引擎权重=1−当前值) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_MinVolume",
+    "original": "Min Volume",
+    "translation": "最小音量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_MinVolume_tooltip",
+    "original": "Minimal audible volume.",
+    "translation": "可听见的最小音量阈值。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_MuffleDebug",
+    "original": "Muffle Debug",
+    "translation": "隔音调试模式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_MuffleDebug_tooltip",
+    "original": "Print debug lines for muffling.",
+    "translation": "打印隔音效果调试信息。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_NoMuffleEps",
+    "original": "No-Muffle Threshold",
+    "translation": "隔音失效阈值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_NoMuffleEps_tooltip",
+    "original": "Below this seal value, muffling is disabled and originals restored.",
+    "translation": "低于此密封值时，禁用隔音效果并恢复原始音量。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_OutsideWindowMuffleFactor",
+    "original": "Outside Window Muffle",
+    "translation": "车外车窗隔音",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_OutsideWindowMuffleFactor_tooltip",
+    "original": "Extra outside dampening when all windows closed.",
+    "translation": "车窗全关时额外的外部音量衰减系数。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_SealedAmbientPct",
+    "original": "Sealed Ambient %",
+    "translation": "密封环境音量%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_SealedAmbientPct_tooltip",
+    "original": "Ambient volume when cabin is perfectly sealed (0–1).",
+    "translation": "车厢完全密封时的环境音量比例 (0–1)。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_SealedEnginePct",
+    "original": "Sealed Engine %",
+    "translation": "密封引擎音量%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_SealedEnginePct_tooltip",
+    "original": "Engine volume when cabin is perfectly sealed (0–1).",
+    "translation": "车厢完全密封时的引擎音量比例 (0–1)。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_SealedMasterPct",
+    "original": "Sealed Master %",
+    "translation": "密封主音量%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_SealedMasterPct_tooltip",
+    "original": "Master volume when cabin is perfectly sealed (0–1).",
+    "translation": "车厢完全密封时的主音量比例 (0–1)。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_VolumeInside",
+    "original": "Inside Base Volume",
+    "translation": "车内基础音量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_VolumeInside_tooltip",
+    "original": "Base heater volume when player is inside (multiplier).",
+    "translation": "玩家在车内时的基准音量 (乘数系数) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_VolumeOutside",
+    "original": "Outside Base Volume",
+    "translation": "车外基础音量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleHeaterSound_VolumeOutside_tooltip",
+    "original": "Base heater volume when player is outside (multiplier).",
+    "translation": "玩家在车外时的基准音量 (乘数系数) 。",
+    "stage": 1
+  }
+]

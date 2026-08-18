@@ -1,0 +1,902 @@
+[
+  {
+    "key": "IGUI_VehicleName93chevySilveradoAirport",
+    "original": "'93 Chevrolet Silverado Airport Services",
+    "translation": "'93款雪佛兰索罗德 机场服务",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySilveradoCC",
+    "original": "'93 Chevrolet Silverado Crew Cab",
+    "translation": "'93款雪佛兰索罗德双排座",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySilveradoCCdually",
+    "original": "'93 Chevrolet Silverado Crew Cab Dually",
+    "translation": "'93款雪佛兰索罗德双排座双后轮",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySilveradoCClong",
+    "original": "'93 Chevrolet Silverado Crew Cab Long Bed",
+    "translation": "'93款雪佛兰索罗德双排长货箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySilveradoCClongfd",
+    "original": "'93 Chevrolet Silverado Fire Dept",
+    "translation": "'93款雪佛兰索罗德消防部门版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySilveradoK3500flatbed",
+    "original": "'93 Chevrolet K3500 Flatbed",
+    "translation": "'93款雪佛兰K3500平板车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySilveradoK3500lvLandscaping",
+    "original": "'93 Chevrolet Silverado Landscaping",
+    "translation": "'93款雪佛兰索罗德 景观绿化",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySilveradoK3500mechanic",
+    "original": "'93 Chevrolet Silverado Mechanic",
+    "translation": "'93款雪佛兰索罗德 机械维修",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySilveradoK3500wrecker",
+    "original": "'93 Chevrolet K3500 Wrecker",
+    "translation": "'93款雪佛兰K3500救援车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySilveradoMcCoyWoodworking",
+    "original": "'93 Chevrolet Silverado McCoy Woodworking",
+    "translation": "'93款雪佛兰索罗德 McCoy木工公司",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySilveradoPennSham",
+    "original": "'93 Chevrolet Silverado Penn S Ham",
+    "translation": "'93款雪佛兰索罗德 Penn S Ham公司",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySilveradoPoliceBCS",
+    "original": "'93 Chevrolet Silverado Bulletin County Sheriff",
+    "translation": "'93款雪佛兰索罗德 布告县警长办公室",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySilveradoPoliceMCS",
+    "original": "'93 Chevrolet Silverado Meade County Sheriff",
+    "translation": "'93款雪佛兰索罗德 米德县警长办公室",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySilveradoRiversideFab",
+    "original": "'93 Chevrolet Silverado Riverside Fab",
+    "translation": "'93款雪佛兰索罗德 罗斯伍德 Fab公司",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySilveradoSC",
+    "original": "'93 Chevrolet Silverado Single Cab",
+    "translation": "'93款雪佛兰索罗德单排座",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySilveradoSCdually",
+    "original": "'93 Chevrolet Silverado Single Cab Dually",
+    "translation": "'93款雪佛兰索罗德单排座双后轮",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySilveradoSClong",
+    "original": "'93 Chevrolet Silverado Single Cab Long Bed",
+    "translation": "'93款雪佛兰索罗德单排长货箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySilveradoSClongFossoil",
+    "original": "'93 Chevrolet Silverado Fossoil",
+    "translation": "'93款雪佛兰索罗德福索石油版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySilveradoStoneworksMasonry",
+    "original": "'93 Chevrolet Silverado Stoneworks Masonry",
+    "translation": "'93款雪佛兰索罗德 Stoneworks石艺公司",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySilveradoUncloggers",
+    "original": "'93 Chevrolet Silverado Uncloggers",
+    "translation": "'93款雪佛兰索罗德 管道疏通公司",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySilveradoVoltMojo",
+    "original": "'93 Chevrolet Silverado Volt Mojo",
+    "translation": "'93款雪佛兰索罗德 Volt Mojo公司",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySilveradoWpCarpentry",
+    "original": "'93 Chevrolet Silverado WP Carpentry",
+    "translation": "'93款雪佛兰索罗德 WP木工公司",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySilveradoXC",
+    "original": "'93 Chevrolet Silverado Extended Cab",
+    "translation": "'93款雪佛兰索罗德加长驾驶室",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySilveradoXCdually",
+    "original": "'93 Chevrolet Silverado Extended Cab Dually",
+    "translation": "'93款雪佛兰索罗德加长驾驶室双后轮",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySilveradoXClong",
+    "original": "'93 Chevrolet Silverado Extended Cab Long Bed",
+    "translation": "'93款雪佛兰索罗德加长驾驶室长货箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySilveradoXClongMcCoy",
+    "original": "'93 Chevrolet Silverado McCoy",
+    "translation": "'93款雪佛兰索罗德麦考伊版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySilveradoXClongRanger",
+    "original": "'93 Chevrolet Silverado Ranger",
+    "translation": "'93款雪佛兰索罗德护林员版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySuburban",
+    "original": "'93 Chevrolet Suburban",
+    "translation": "'93款雪佛兰萨博班",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySuburbanAirportSec",
+    "original": "'93 Chevrolet Suburban Airport Security",
+    "translation": "'93款雪佛兰萨博班 机场安保",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySuburbanDually",
+    "original": "'93 Chevrolet Suburban Dually",
+    "translation": "'93款雪佛兰萨博班双后轮版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySuburbanPoliceBCS",
+    "original": "'93 Chevrolet Suburban Bulletin County Sheriff",
+    "translation": "'93款雪佛兰萨博班 布告县警长办公室",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySuburbanPoliceCLPD",
+    "original": "'93 Chevrolet Suburban City of Louisville PD",
+    "translation": "'93款雪佛兰萨博班 路易斯维尔市警局",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySuburbanPoliceLCPD",
+    "original": "'93 Chevrolet Suburban Louisville County PD",
+    "translation": "'93款雪佛兰萨博班 路易斯维尔县警局",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySuburbanPoliceMCS",
+    "original": "'93 Chevrolet Suburban Meade County Sheriff",
+    "translation": "'93款雪佛兰萨博班 米德县警长办公室",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySuburbanPoliceMPD",
+    "original": "'93 Chevrolet Suburban Muldraugh PD",
+    "translation": "'93款雪佛兰萨博班 马尔德劳警局",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySuburbanPoliceWPPD",
+    "original": "'93 Chevrolet Suburban West Point PD",
+    "translation": "'93款雪佛兰萨博班 西点警局",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySuburbanPrison",
+    "original": "'93 Chevrolet Suburban Prison Security",
+    "translation": "'93款雪佛兰萨博班 监狱安保",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySuburbanfbi",
+    "original": "'93 Chevrolet Suburban FBI",
+    "translation": "'93款雪佛兰萨博班FBI版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySuburbanfd",
+    "original": "'93 Chevrolet Suburban Fire Chief",
+    "translation": "'93款雪佛兰萨博班消防指挥车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySuburbanksp",
+    "original": "'93 Chevrolet Suburban KSP",
+    "translation": "'93款雪佛兰萨博班KSP版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySuburbanpd",
+    "original": "'93 Chevrolet Suburban PD",
+    "translation": "'93款雪佛兰萨博班警用版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93chevySuburbanpdu",
+    "original": "'93 Chevrolet Suburban Undercover",
+    "translation": "'93款雪佛兰萨博班便衣警车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSIL93BedStakes",
+    "original": "Bed Stakes",
+    "translation": "货箱围栏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSIL93Tarp",
+    "original": "Bed Tarp",
+    "translation": "货箱防水布",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSIL93Toolbox",
+    "original": "Left Toolbox",
+    "translation": "左侧工具箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSIL93ToolboxFlat",
+    "original": "Right Toolbox",
+    "translation": "右侧工具箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSIL93ToolboxTwo",
+    "original": "Right Toolbox",
+    "translation": "右侧工具箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSIL93Trunk3",
+    "original": "Trunk Storage",
+    "translation": "货箱储物空间",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSIL93Trunk4",
+    "original": "Flatbed Storage",
+    "translation": "平板车储物空间",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSIL93Trunk5",
+    "original": "Tool Stash",
+    "translation": "工具存放处",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSUB93BugGuard",
+    "original": "Bug Guard",
+    "translation": "防虫网",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSUB93RollbarToolbox",
+    "original": "Rollbar/Toolbox",
+    "translation": "防滚架/工具箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSUB93Roofrack",
+    "original": "Roofrack Storage",
+    "translation": "车顶储物架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSUB93Tent",
+    "original": "Tent",
+    "translation": "车顶帐篷",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSUB93Trunk1",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSUB93Trunk2",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevyK3500DoubleTires2",
+    "original": "93 Chevrolet K3500 Double Tires",
+    "translation": "93款雪佛兰K3500双轮胎组",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevyK3500FlatbedLid2",
+    "original": "93 Chevrolet K3500 Flatbed Lid",
+    "translation": "93款雪佛兰K3500平板车盖板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevyK3500Tailgate2",
+    "original": "93 Chevrolet K3500 Tailgate",
+    "translation": "93款雪佛兰K3500尾门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevyK3500Tire2",
+    "original": "93 Chevrolet K3500 Tire",
+    "translation": "93款雪佛兰K3500轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevyK3500WreckerLid2",
+    "original": "93 Chevrolet K3500 Wrecker Lid",
+    "translation": "93款雪佛兰K3500救援车盖板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevyK3500mudflaps2",
+    "original": "93 Chevrolet K3500 Mudflaps",
+    "translation": "93款雪佛兰K3500挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevyK3500rooflights2",
+    "original": "93 Chevrolet K3500 Roof Lights",
+    "translation": "93款雪佛兰K3500车顶警示灯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevyK3500toolbox2",
+    "original": "93 Chevrolet K3500 Bed Toolbox",
+    "translation": "93款雪佛兰K3500货箱工具箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySilveradoBedTarp2",
+    "original": "93 Chevrolet Silverado Bed Tarp",
+    "translation": "93款雪佛兰索罗德货箱防水布",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySilveradoRearWindshield2",
+    "original": "93 Chevrolet Silverado Rear Windshield",
+    "translation": "93款雪佛兰索罗德后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySilveradoStakes2",
+    "original": "93 Chevrolet Silverado Bed Stakes",
+    "translation": "93款雪佛兰索罗德货箱围栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySilveradoTrunkDoor2",
+    "original": "93 Chevrolet Silverado Trunk Lid",
+    "translation": "93款雪佛兰索罗德货箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySilverdoRollbar2",
+    "original": "93 Chevrolet Silverado Rollbar",
+    "translation": "93款雪佛兰索罗德防滚架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanBackSideWindow2",
+    "original": "93 Chevrolet Suburban Back Side Window",
+    "translation": "93款雪佛兰萨博班尾侧窗玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanBackWindowArmor",
+    "original": "93 Chevrolet Suburban/Silverado Back Window Armor",
+    "translation": "93款雪佛兰萨博班/索罗德尾窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanBugGuards2",
+    "original": "93 Chevrolet Suburban/Silverado Bug Guards",
+    "translation": "93款雪佛兰萨博班/索罗德防虫网",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanBullbarFrontA",
+    "original": "93 Chevrolet Suburban/Silverado Push Bumper",
+    "translation": "93款雪佛兰萨博班/索罗德防撞杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanBullbarFrontB",
+    "original": "93 Chevrolet Suburban/Silverado Bullbar Mk2",
+    "translation": "93款雪佛兰萨博班/索罗德2型防撞杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanBullbarFrontB2",
+    "original": "93 Chevrolet Suburban/Silverado Bullbar Mk1",
+    "translation": "93款雪佛兰萨博班/索罗德1型防撞杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanBullbarFrontC",
+    "original": "93 Chevrolet Suburban/Silverado Fire Chief Bullbar",
+    "translation": "93款雪佛兰萨博班/索罗德消防指挥车防撞杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanBullbarFrontD",
+    "original": "93 Chevrolet K3500 Wrecker Bullbar",
+    "translation": "93款雪佛兰K3500救援车防撞杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanBumperFront0",
+    "original": "93 Chevrolet Suburban/Silverado Front Bumper Mk1",
+    "translation": "93款雪佛兰萨博班/索罗德1型前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanBumperFront1",
+    "original": "93 Chevrolet Suburban/Silverado Front Bumper Mk2",
+    "translation": "93款雪佛兰萨博班/索罗德2型前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanBumperRear0",
+    "original": "93 Chevrolet Suburban/Silverado Rear Bumper",
+    "translation": "93款雪佛兰萨博班/索罗德后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanEngineDoor2",
+    "original": "93 Chevrolet Suburban/Silverado Hood",
+    "translation": "93款雪佛兰萨博班/索罗德引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanFrontDoor2",
+    "original": "93 Chevrolet Suburban/Silverado Front Door",
+    "translation": "93款雪佛兰萨博班/索罗德前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanFrontSideWindow2",
+    "original": "93 Chevrolet Suburban/Silverado Front Side Window",
+    "translation": "93款雪佛兰萨博班/索罗德前侧窗玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanFrontWindowArmor",
+    "original": "93 Chevrolet Suburban/Silverado Front Window Armor",
+    "translation": "93款雪佛兰萨博班/索罗德前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanMagazine",
+    "original": "93 Chevrolet Suburban/Silverado Auto Manual",
+    "translation": "93款雪佛兰萨博班/索罗德汽车维修手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanRearDoor2",
+    "original": "93 Chevrolet Suburban/Silverado Rear Door",
+    "translation": "93款雪佛兰萨博班/索罗德后车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanRearSideWindow2",
+    "original": "93 Chevrolet Suburban/Silverado Rear Side Window",
+    "translation": "93款雪佛兰萨博班/索罗德后侧窗玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanRearWindowArmor",
+    "original": "93 Chevrolet Suburban/Silverado Rear Window Armor",
+    "translation": "93款雪佛兰萨博班/索罗德后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanRearWindshield2",
+    "original": "93 Chevrolet Suburban Rear Windshield",
+    "translation": "93款雪佛兰萨博班后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanRoofrack2",
+    "original": "93 Chevrolet Suburban Roofrack",
+    "translation": "93款雪佛兰萨博班车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanSeatFront2",
+    "original": "93 Chevrolet Suburban/Silverado Front Seat",
+    "translation": "93款雪佛兰萨博班/索罗德前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanSeatRear2",
+    "original": "93 Chevrolet Suburban/Silverado Rear Seat",
+    "translation": "93款雪佛兰萨博班/索罗德后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanSideSteps2",
+    "original": "93 Chevrolet Suburban Side Steps",
+    "translation": "93款雪佛兰萨博班侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanSideStepsMetal2",
+    "original": "93 Chevrolet Suburban/Silverado Metal Side Steps",
+    "translation": "93款雪佛兰萨博班/索罗德金属侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanSideStepsPipes2",
+    "original": "93 Chevrolet Suburban/Silverado Pipe Side Steps",
+    "translation": "93款雪佛兰萨博班/索罗德管式侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanSplitRearWindshield2",
+    "original": "93 Chevrolet Suburban Split Rear Windshield",
+    "translation": "93款雪佛兰萨博班分体式后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanSplitTrunkDoor2",
+    "original": "93 Chevrolet Suburban Split Trunk Lid",
+    "translation": "93款雪佛兰萨博班分体式后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanTire1",
+    "original": "93 Chevrolet Suburban/Silverado Tire",
+    "translation": "93款雪佛兰萨博班/索罗德轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanTire2",
+    "original": "93 Chevrolet Suburban/Silverado Tire",
+    "translation": "93款雪佛兰萨博班/索罗德重载轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanTrunkDoor2",
+    "original": "93 Chevrolet Suburban Trunk Lid",
+    "translation": "93款雪佛兰萨博班后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanWindshield2",
+    "original": "93 Chevrolet Suburban/Silverado Windshield",
+    "translation": "93款雪佛兰萨博班/索罗德前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanWindshieldArmor",
+    "original": "93 Chevrolet Suburban/Silverado Windshield Armor",
+    "translation": "93款雪佛兰萨博班/索罗德前挡风装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93chevySuburbanWindshieldRearArmor",
+    "original": "93 Chevrolet Suburban/Silverado Windshield Rear Armor",
+    "translation": "93款雪佛兰萨博班/索罗德后挡风装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80chevyCK.MakeTire1",
+    "original": "Make 80s Chevrolet C/K Standard Tire",
+    "translation": "制作80年代雪佛兰C/K标准轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80chevyCK.MakeTire2",
+    "original": "Make 80s Chevrolet C/K Heavy Duty Tire",
+    "translation": "制作80年代雪佛兰C/K重载轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90chevyCK.MakeTire1",
+    "original": "Make 90s Chevrolet C/K Standard Tire",
+    "translation": "制作90年代雪佛兰C/K标准轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90chevyCK.MakeTire2",
+    "original": "Make 90s Chevrolet C/K Heavy Duty Tire",
+    "translation": "制作90年代雪佛兰C/K重载轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevyK3500.DismantleDoubleTires",
+    "original": "Dismantle Chevrolet K3500 Double Tires",
+    "translation": "拆卸雪佛兰K3500双轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevyK3500.MakeDoubleTires",
+    "original": "Make Chevrolet K3500 Double Tires",
+    "translation": "制作雪佛兰K3500双轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevyK3500.MakeMudflaps",
+    "original": "Make 93 Chevrolet K3500 Mudflaps",
+    "translation": "制作93款雪佛兰K3500挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevyK3500.MakeTire",
+    "original": "Make Chevrolet K3500 Tire",
+    "translation": "制作雪佛兰K3500轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevyK3500.MakeToolbox",
+    "original": "Make 93 Chevrolet K3500 Bed Toolbox",
+    "translation": "制作93款雪佛兰K3500货箱工具箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevyK3500f.MakeTailgate",
+    "original": "Make 93 Chevrolet K3500 Flatbed Tailgate",
+    "translation": "制作93款雪佛兰K3500平板车尾门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevyK3500f.MakeToolboxLid",
+    "original": "Make 93 Chevrolet K3500 Flatbed Toolbox Lid",
+    "translation": "制作93款雪佛兰K3500平板车工具箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevyK3500w.MakeFrontBullbarD",
+    "original": "Make 93 Chevrolet K3500 Wrecker Front Bullbar",
+    "translation": "制作93款雪佛兰K3500救援车前防撞杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevyK3500w.MakeToolboxLid",
+    "original": "Make 93 Chevrolet K3500 Wrecker Toolbox Lid",
+    "translation": "制作93款雪佛兰K3500救援车工具箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySilverado.MakeBedStakes",
+    "original": "Make 93 Chevrolet Silverado Bed Stakes",
+    "translation": "制作93款雪佛兰索罗德货箱围栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySilverado.MakeBedTarp",
+    "original": "Make 93 Chevrolet Silverado Bed Tarp",
+    "translation": "制作93款雪佛兰索罗德货箱防水布",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySilverado.MakeRearWindshield",
+    "original": "Make 93 Chevrolet Silverado Rear Windshield",
+    "translation": "制作93款雪佛兰索罗德后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySilverado.MakeTrunkLid",
+    "original": "Make 93 Chevrolet Silverado Trunk Lid",
+    "translation": "制作93款雪佛兰索罗德货箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySilverdo.MakeRollbar",
+    "original": "Make 93 Chevrolet Silverado Rollbar",
+    "translation": "制作93款雪佛兰索罗德防滚架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeBackSideWindow",
+    "original": "Make 93 Chevrolet Suburban Back Side Window",
+    "translation": "制作93款雪佛兰萨博班后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeBackWindowArmor",
+    "original": "Make 93 Chevrolet Suburban Back Window Armor",
+    "translation": "制作93款雪佛兰萨博班后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeFrontBullbarA",
+    "original": "Make 93 Chevrolet Suburban/Silverado Push Bumper",
+    "translation": "制作93款雪佛兰萨博班/西尔维拉多防撞杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeFrontBullbarB",
+    "original": "Make 93 Chevrolet Suburban/Silverado Bullbar Mk2",
+    "translation": "制作93款雪佛兰萨博班/西尔维拉多2型防撞杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeFrontBullbarB2",
+    "original": "Make 93 Chevrolet Suburban/Silverado Bullbar Mk1",
+    "translation": "制作93款雪佛兰萨博班/西尔维拉多1型防撞杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeFrontBullbarC",
+    "original": "Make 93 Chevrolet Suburban/Silverado Fire Chief Bullbar",
+    "translation": "制作93款雪佛兰萨博班/西尔维拉多消防指挥车防撞杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeFrontDoor",
+    "original": "Make 93 Chevrolet Suburban/Silverado Front Door",
+    "translation": "制作93款雪佛兰萨博班/西尔维拉多前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeFrontSeat",
+    "original": "Make 93 Chevrolet Suburban/Silverado Front Seat",
+    "translation": "制作93款雪佛兰萨博班/西尔维拉多前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeFrontSideWindow",
+    "original": "Make 93 Chevrolet Suburban/Silverado Front Side Window",
+    "translation": "制作93款雪佛兰萨博班/西尔维拉多前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeFrontWindowArmor",
+    "original": "Make 93 Chevrolet Suburban/Silverado Front Window Armor",
+    "translation": "制作93款雪佛兰萨博班/西尔维拉多前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeFrontWindshield",
+    "original": "Make 93 Chevrolet Suburban/Silverado Front Windshield",
+    "translation": "制作93款雪佛兰萨博班/西尔维拉多前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeFrontWindshieldArmor",
+    "original": "Make 93 Chevrolet Suburban/Silverado Front Windshield Armor",
+    "translation": "制作93款雪佛兰萨博班/西尔维拉多前挡风装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeHood",
+    "original": "Make 93 Chevrolet Suburban/Silverado Hood",
+    "translation": "制作93款雪佛兰萨博班/西尔维拉多引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeMetalSidesteps",
+    "original": "Make 93 Chevrolet Suburban/Silverado Metal Sidesteps",
+    "translation": "制作93款雪佛兰萨博班/西尔维拉多金属侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakePipeSidesteps",
+    "original": "Make 93 Chevrolet Suburban/Silverado Pipe Sidesteps",
+    "translation": "制作93款雪佛兰萨博班/西尔维拉多管式侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeRearBumper",
+    "original": "Make 93 Chevrolet Suburban/Silverado Rear Bumper",
+    "translation": "制作93款雪佛兰萨博班/西尔维拉多后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeRearDoor",
+    "original": "Make 93 Chevrolet Suburban/Silverado Rear Door",
+    "translation": "制作93款雪佛兰萨博班/西尔维拉多后车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeRearSeat",
+    "original": "Make 93 Chevrolet Suburban/Silverado Rear Seat",
+    "translation": "制作93款雪佛兰萨博班/西尔维拉多后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeRearSideWindow",
+    "original": "Make 93 Chevrolet Suburban/Silverado Rear Side Window",
+    "translation": "制作93款雪佛兰萨博班/西尔维拉多后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeRearWindowArmor",
+    "original": "Make 93 Chevrolet Suburban/Silverado Rear Window Armor",
+    "translation": "制作93款雪佛兰萨博班/西尔维拉多后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeRearWindshield",
+    "original": "Make 93 Chevrolet Suburban Rear Windshield",
+    "translation": "制作93款雪佛兰萨博班后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeRearWindshieldArmor",
+    "original": "Make 93 Chevrolet Suburban/Silverado Rear Windshield Armor",
+    "translation": "制作93款雪佛兰萨博班/西尔维拉多后挡风装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeRoofrack",
+    "original": "Make 93 Chevrolet Suburban Roofrack",
+    "translation": "制作93款雪佛兰萨博班车顶架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeSplitRearWindshield",
+    "original": "Make 93 Chevrolet Suburban Split Rear Windshield",
+    "translation": "制作93款雪佛兰萨博班分体式后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeSplitTrunkLid",
+    "original": "Make 93 Chevrolet Suburban Split Trunk Lid",
+    "translation": "制作93款雪佛兰萨博班分体式后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeTire1",
+    "original": "Make 93 Chevrolet Suburban/Silverado Standard Tire",
+    "translation": "制作93款雪佛兰萨博班/西尔维拉多标准轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeTire2",
+    "original": "Make 93 Chevrolet Suburban/Silverado Heavy Duty Tire",
+    "translation": "制作93款雪佛兰萨博班/西尔维拉多重载轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93chevySuburban.MakeTrunkLid",
+    "original": "Make 93 Chevrolet Suburban Trunk Lid",
+    "translation": "制作93款雪佛兰萨博班后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_LargePickup.MakeRoofrack",
+    "original": "Make Large Pickup Roofrack",
+    "translation": "制作大型皮卡车顶架",
+    "stage": 1
+  }
+]

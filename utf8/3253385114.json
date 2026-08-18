@@ -1,0 +1,278 @@
+[
+  {
+    "key": "IGUI_VehicleName81deloreanDMC12",
+    "original": "'81 DeLorean DMC-12",
+    "translation": "'81款德罗宁DMC-12",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName81deloreanDMC12BTTF",
+    "original": "Time Machine",
+    "translation": "时光机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDMC12BumperFront",
+    "original": "Front Bumper",
+    "translation": "前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDMC12BumperRear",
+    "original": "Rear Bumper",
+    "translation": "后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDMC12FrontLeftArmor",
+    "original": "Front Left Window Armor",
+    "translation": "左前车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDMC12FrontRightArmor",
+    "original": "Front Right Window Armor",
+    "translation": "右前车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDMC12RearLeftArmor",
+    "original": "Rear Left Window Armor",
+    "translation": "左后车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDMC12RearRightArmor",
+    "original": "Rear Right Window Armor",
+    "translation": "右后车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDMC12RearStorage",
+    "original": "Rear Netting",
+    "translation": "后置储物网兜",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDMC12SpareTire",
+    "original": "Spare Tire",
+    "translation": "备胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDMC12Trunk",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDMC12WindshieldArmor",
+    "original": "Windshield Armor",
+    "translation": "挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDMC12WindshieldRearArmor",
+    "original": "Rear Windshield Cover",
+    "translation": "后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.81deloreanDMC12Bullbar",
+    "original": "81 DeLorean DMC-12 Bullbar",
+    "translation": "81款德罗宁DMC-12防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.81deloreanDMC12BumperFront",
+    "original": "81 DeLorean DMC-12 Front Bumper",
+    "translation": "81款德罗宁DMC-12前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.81deloreanDMC12BumperFrontA",
+    "original": "81 DeLorean DMC-12 Reinforced Front Bumper",
+    "translation": "81款德罗宁DMC-12加强型前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.81deloreanDMC12BumperRear",
+    "original": "81 DeLorean DMC-12 Rear Bumper",
+    "translation": "81款德罗宁DMC-12后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.81deloreanDMC12EngineDoor3",
+    "original": "81 DeLorean DMC-12 Hood",
+    "translation": "81款德罗宁DMC-12引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.81deloreanDMC12FrontDoor3",
+    "original": "81 DeLorean DMC-12 Front Door",
+    "translation": "81款德罗宁DMC-12前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.81deloreanDMC12FrontSideWindow3",
+    "original": "81 DeLorean DMC-12 Front Side Window",
+    "translation": "81款德罗宁DMC-12前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.81deloreanDMC12FrontWindowArmor",
+    "original": "81 DeLorean DMC-12 Front Window Armor",
+    "translation": "81款德罗宁DMC-12前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.81deloreanDMC12Magazine",
+    "original": "81 DeLorean DMC-12 Auto Manual",
+    "translation": "81款德罗宁DMC-12汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.81deloreanDMC12RearCover",
+    "original": "81 DeLorean DMC-12 Rear Cover",
+    "translation": "81款德罗宁DMC-12后盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.81deloreanDMC12RearSideWindow3",
+    "original": "81 DeLorean DMC-12 Rear Side Window",
+    "translation": "81款德罗宁DMC-12后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.81deloreanDMC12RearWindowArmor",
+    "original": "81 DeLorean DMC-12 Rear Window Armor",
+    "translation": "81款德罗宁DMC-12后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.81deloreanDMC12RearWindshield3",
+    "original": "81 DeLorean DMC-12 Rear Windshield",
+    "translation": "81款德罗宁DMC-12后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.81deloreanDMC12SeatFront3",
+    "original": "81 DeLorean DMC-12 Front Seat",
+    "translation": "81款德罗宁DMC-12前座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.81deloreanDMC12Tire3",
+    "original": "81 DeLorean DMC-12 Tire",
+    "translation": "81款德罗宁DMC-12轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.81deloreanDMC12TrunkDoor3",
+    "original": "81 DeLorean DMC-12 Trunk Lid",
+    "translation": "81款德罗宁DMC-12后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.81deloreanDMC12Windshield3",
+    "original": "81 DeLorean DMC-12 Windshield",
+    "translation": "81款德罗宁DMC-12挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.81deloreanDMC12WindshieldArmor",
+    "original": "81 DeLorean DMC-12 Windshield Armor",
+    "translation": "81款德罗宁DMC-12挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_81deloreanDMC12.MakeFrontBullbar",
+    "original": "Make 81 DeLorean DMC-12 Front Bullbar",
+    "translation": "制造81款德罗宁DMC-12前防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_81deloreanDMC12.MakeFrontDoor",
+    "original": "Make 81 DeLorean DMC-12 Front Door",
+    "translation": "制造81款德罗宁DMC-12前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_81deloreanDMC12.MakeFrontSeat",
+    "original": "Make 81 DeLorean DMC-12 Front Seat",
+    "translation": "制造81款德罗宁DMC-12前座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_81deloreanDMC12.MakeFrontSideWindow",
+    "original": "Make 81 DeLorean DMC-12 Front Side Window",
+    "translation": "制造81款德罗宁DMC-12前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_81deloreanDMC12.MakeFrontWindowArmor",
+    "original": "Make 81 DeLorean DMC-12 Front Window Armor",
+    "translation": "制造81款德罗宁DMC-12前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_81deloreanDMC12.MakeFrontWindshield",
+    "original": "Make 81 DeLorean DMC-12 Front Windshield",
+    "translation": "制造81款德罗宁DMC-12前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_81deloreanDMC12.MakeFrontWindshieldArmor",
+    "original": "Make 81 DeLorean DMC-12 Front Windshield Armor",
+    "translation": "制造81款德罗宁DMC-12前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_81deloreanDMC12.MakeHood",
+    "original": "Make 81 DeLorean DMC-12 Hood",
+    "translation": "制造81款德罗宁DMC-12引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_81deloreanDMC12.MakeRearSideWindow",
+    "original": "Make 81 DeLorean DMC-12 Rear Side Window",
+    "translation": "制造81款德罗宁DMC-12后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_81deloreanDMC12.MakeRearWindowArmor",
+    "original": "Make 81 DeLorean DMC-12 Rear Window Armor",
+    "translation": "制造81款德罗宁DMC-12后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_81deloreanDMC12.MakeRearWindshield",
+    "original": "Make 81 DeLorean DMC-12 Rear Windshield",
+    "translation": "制造81款德罗宁DMC-12后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_81deloreanDMC12.MakeReinforcedBumper",
+    "original": "Make 81 DeLorean DMC-12 Reinforced Bumper",
+    "translation": "制造81款德罗宁DMC-12加强型保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_81deloreanDMC12.MakeTire",
+    "original": "Make 81 DeLorean DMC-12 Tire",
+    "translation": "制造81款德罗宁DMC-12轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_81deloreanDMC12.MakeTrunkLid",
+    "original": "Make 81 DeLorean DMC-12 Trunk Lid",
+    "translation": "制造81款德罗宁DMC-12后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DAMN_AllowGreatScottSpawns",
+    "original": "Enable preset '81 DeLorean DMC-12 spawns",
+    "translation": "启用预设的81款德罗宁DMC-12生成",
+    "stage": 1
+  }
+]

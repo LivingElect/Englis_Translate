@@ -1,0 +1,1232 @@
+[
+  {
+    "key": "IGUI_Direction_Down",
+    "original": "Down",
+    "translation": "下",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Direction_East",
+    "original": "East",
+    "translation": "东",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Direction_North",
+    "original": "North",
+    "translation": "北",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Direction_Northeast",
+    "original": "Northeast",
+    "translation": "东北",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Direction_Northwest",
+    "original": "Northwest",
+    "translation": "西北",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Direction_Off",
+    "original": "Off",
+    "translation": "关闭",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Direction_South",
+    "original": "South",
+    "translation": "南",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Direction_Southeast",
+    "original": "Southeast",
+    "translation": "东南",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Direction_Southwest",
+    "original": "Southwest",
+    "translation": "西南",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Direction_Up",
+    "original": "Up",
+    "translation": "上",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Direction_West",
+    "original": "West",
+    "translation": "西",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Gift",
+    "original": "Gift",
+    "translation": "礼物",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_None",
+    "original": "None",
+    "translation": "无",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCondition_Bloody",
+    "original": "Bloody",
+    "translation": "带血",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCondition_Broken",
+    "original": "Broken",
+    "translation": "损坏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCondition_Cookable",
+    "original": "Cookable",
+    "translation": "可烹饪",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCondition_Dirty",
+    "original": "Dirty",
+    "translation": "脏污",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCondition_Drainable",
+    "original": "Drainable",
+    "translation": "可排空",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCondition_Freezable",
+    "original": "Freezable",
+    "translation": "可冷冻",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCondition_Wet",
+    "original": "Wet",
+    "translation": "潮湿",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.BlueWrappingPaper",
+    "original": "Blue Wrapping Paper",
+    "translation": "包装纸 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidAcid",
+    "original": "Acid (Fluid)",
+    "translation": "酸液 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidAlcohol",
+    "original": "Alcohol (Fluid)",
+    "translation": "酒精 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidAnimalBlood",
+    "original": "Animal Blood (Fluid)",
+    "translation": "动物血液 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidAnimalGrease",
+    "original": "Animal Grease (Fluid)",
+    "translation": "动物油脂 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidBeer",
+    "original": "Beer (Fluid)",
+    "translation": "啤酒 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidBleach",
+    "original": "Bleach (Fluid)",
+    "translation": "漂白剂 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidBlood",
+    "original": "Blood (Fluid)",
+    "translation": "血液 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidBrandy",
+    "original": "Brandy (Fluid)",
+    "translation": "白兰地 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidCarbonatedWater",
+    "original": "Carbonated Water (Fluid)",
+    "translation": "碳酸水 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidChampagne",
+    "original": "Champagne (Fluid)",
+    "translation": "香槟 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidCider",
+    "original": "Cider (Fluid)",
+    "translation": "苹果酒 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidCleaningLiquid",
+    "original": "Cleaning Liquid (Fluid)",
+    "translation": "清洁液 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidCoffee",
+    "original": "Coffee (Fluid)",
+    "translation": "咖啡 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidCoffeeLiqueur",
+    "original": "Coffee Liqueur (Fluid)",
+    "translation": "咖啡利口酒 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidCola",
+    "original": "Cola (Fluid)",
+    "translation": "可乐 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidColaDiet",
+    "original": "Diet Cola (Fluid)",
+    "translation": "健怡可乐 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidCologne",
+    "original": "Cologne (Fluid)",
+    "translation": "古龙水 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidCowMilk",
+    "original": "Cow Milk (Fluid)",
+    "translation": "牛奶 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidCuracao",
+    "original": "Curacao (Fluid)",
+    "translation": "库拉索酒 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidDye",
+    "original": "Dye (Fluid)",
+    "translation": "染料 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidGin",
+    "original": "Gin (Fluid)",
+    "translation": "金酒 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidGingerAle",
+    "original": "Ginger Ale (Fluid)",
+    "translation": "姜汁汽水 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidGrenadine",
+    "original": "Grenadine (Fluid)",
+    "translation": "石榴糖浆 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidHairDye",
+    "original": "HairDye (Fluid)",
+    "translation": "染发剂 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidHoney",
+    "original": "Honey (Fluid)",
+    "translation": "蜂蜜 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidJuiceApple",
+    "original": "Apple Juice (Fluid)",
+    "translation": "苹果汁 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidJuiceCranberry",
+    "original": "Cranberry Juice (Fluid)",
+    "translation": "蔓越莓汁 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidJuiceFruitpunch",
+    "original": "Fruitpunch (Fluid)",
+    "translation": "水果潘趣 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidJuiceGrape",
+    "original": "Grape Juice (Fluid)",
+    "translation": "葡萄汁 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidJuiceLemon",
+    "original": "Lemon Juice (Fluid)",
+    "translation": "柠檬汁 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidJuiceOrange",
+    "original": "Orange Juice (Fluid)",
+    "translation": "橙汁 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidJuiceTomato",
+    "original": "Tomato Juice (Fluid)",
+    "translation": "番茄汁 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidMead",
+    "original": "Mead (Fluid)",
+    "translation": "蜂蜜酒 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidMilkChocolate",
+    "original": "Chocolate Milk (Fluid)",
+    "translation": "巧克力牛奶 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidPerfume",
+    "original": "Perfume (Fluid)",
+    "translation": "香水 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidPetrol",
+    "original": "Petrol (Fluid)",
+    "translation": "汽油 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidPort",
+    "original": "Port (Fluid)",
+    "translation": "波特酒 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidRum",
+    "original": "Rum (Fluid)",
+    "translation": "朗姆酒 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidScotch",
+    "original": "Scotch (Fluid)",
+    "translation": "苏格兰威士忌 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidSecretFlavoring",
+    "original": "Secret Flavoring (Fluid)",
+    "translation": "秘密调味剂 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidSheepMilk",
+    "original": "Sheep Milk (Fluid)",
+    "translation": "羊奶 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidSherry",
+    "original": "Sherry (Fluid)",
+    "translation": "雪利酒 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidSimpleSyrup",
+    "original": "Simple Syrup (Fluid)",
+    "translation": "简易糖浆 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidSodaBlueberry",
+    "original": "Blueberry Soda (Fluid)",
+    "translation": "蓝莓汽水 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidSodaBubblegum",
+    "original": "Bubblegum Soda (Fluid)",
+    "translation": "泡泡糖汽水 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidSodaGrape",
+    "original": "Grape Soda (Fluid)",
+    "translation": "葡萄汽水 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidSodaLime",
+    "original": "Lime Soda (Fluid)",
+    "translation": "青柠汽水 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidSodaPineapple",
+    "original": "Pineapple Soda (Fluid)",
+    "translation": "菠萝汽水 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidSodaPop",
+    "original": "Orange Soda (Fluid)",
+    "translation": "橙子汽水 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidSodaStrewberry",
+    "original": "Strawberry Soda (Fluid)",
+    "translation": "草莓汽水 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidSpiffoJuice",
+    "original": "Spiffo Juice (Fluid)",
+    "translation": "Spiffo果汁 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidTaintedWater",
+    "original": "Tainted Water (Fluid)",
+    "translation": "污染水 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidTea",
+    "original": "Tea (Fluid)",
+    "translation": "茶 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidTequila",
+    "original": "Tequila (Fluid)",
+    "translation": "龙舌兰酒 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidVermouth",
+    "original": "Vermouth (Fluid)",
+    "translation": "苦艾酒 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidVodka",
+    "original": "Vodka (Fluid)",
+    "translation": "伏特加 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidWater",
+    "original": "Water (Fluid)",
+    "translation": "水 (流体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidWhiskey",
+    "original": "Whiskey (Fluid)",
+    "translation": "威士忌 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.FluidWine",
+    "original": "Wine (Fluid)",
+    "translation": "葡萄酒 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.GiftA",
+    "original": "Gift",
+    "translation": "礼物",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.GiftB",
+    "original": "Gift",
+    "translation": "礼物",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.GiftC",
+    "original": "Gift",
+    "translation": "礼物",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.GreenWrappingPaper",
+    "original": "Green Wrapping Paper",
+    "translation": "包装纸 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.IRSulfuricAcid",
+    "original": "Bottle of Sulfuric Acid",
+    "translation": "硫酸瓶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.LeadBits",
+    "original": "Small Bits of Lead",
+    "translation": "小铅块",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.OrangeWrappingPaper",
+    "original": "Orange Wrapping Paper",
+    "translation": "包装纸 (橙)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.PinkWrappingPaper",
+    "original": "Pink Wrapping Paper",
+    "translation": "包装纸 (粉)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.PlasticBits",
+    "original": "Small Bits of Plastic",
+    "translation": "塑料碎屑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.PoisonPotent",
+    "original": "Potent Poison (Fluid)",
+    "translation": "强效毒药 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.Present1",
+    "original": "Present",
+    "translation": "礼物",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.Present2",
+    "original": "Present",
+    "translation": "礼物",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.Present3",
+    "original": "Present",
+    "translation": "礼物",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.Present4",
+    "original": "Present",
+    "translation": "礼物",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.Present5",
+    "original": "Present",
+    "translation": "礼物",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.PurpleWrappingPaper",
+    "original": "Purple Wrapping Paper",
+    "translation": "包装纸 (紫)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.RedWrappingPaper",
+    "original": "Red Wrapping Paper",
+    "translation": "包装纸 (红)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.RubberBits",
+    "original": "Small Bits of Rubber",
+    "translation": "橡胶碎屑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.SushiZombie",
+    "original": "Zombified Sushi",
+    "translation": "僵尸寿司",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.Water",
+    "original": "Water (Fluid)",
+    "translation": "水 (液体)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.WhiteWrappingPaper",
+    "original": "White Wrapping Paper",
+    "translation": "包装纸 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.ZombieDogfood",
+    "original": "Zombified Dog Food",
+    "translation": "僵尸狗粮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.ZombieDogfoodOpen",
+    "original": "Opened Zombified Dog Food",
+    "translation": "已打开的僵尸狗粮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.ZombieMeat",
+    "original": "Zombie Meat",
+    "translation": "僵尸肉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.ZombieTaco",
+    "original": "Zombified Taco",
+    "translation": "僵尸塔可",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenGift",
+    "original": "Open Gift",
+    "translation": "打开礼物",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPresent",
+    "original": "Open Present",
+    "translation": "打开礼物",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenZombifiedDogFood",
+    "original": "Open Zombified Dog Food",
+    "translation": "打开僵尸狗粮",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution",
+    "original": "Industrial Revolution",
+    "translation": "工业革命",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_AddOnCategoryPriority",
+    "original": "Prioritize Add-On Categories In Lists",
+    "translation": "在列表中优先显示附加组件的类别",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_AddOnCategoryPriority_tooltip",
+    "original": "Enabling this will prioritize the categories from add-ons at the top of filter lists.",
+    "translation": "启用此选项将使附加组件的类别在过滤列表中优先显示。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_AmmocraftAuthorization",
+    "original": "Authorize Ammocraft Recipes",
+    "translation": "授权Ammocraft配方",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_AmmocraftAuthorization_tooltip",
+    "original": "Enabling this will allow Ammocraft recipes to be added from this mod.",
+    "translation": "启用此选项将允许从此模组中添加Ammocraft配方。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_AuthenticZAuthorization",
+    "original": "Authorize Authentic Z Recipes",
+    "translation": "授权Authentic Z配方",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_AuthenticZAuthorization_tooltip",
+    "original": "Enabling this will allow Authentic Z recipes to be added from this mod.",
+    "translation": "启用此选项将允许从此模组中添加Authentic Z配方。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_AutoPowerOnChance",
+    "original": "Silo Generator auto power on setting by default",
+    "translation": "筒仓发电机默认自动开启设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_AutoPowerOnChance_option1",
+    "original": "Extremely Rare",
+    "translation": "极其稀有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_AutoPowerOnChance_option2",
+    "original": "Rare",
+    "translation": "稀有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_AutoPowerOnChance_option3",
+    "original": "Normal",
+    "translation": "正常",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_AutoPowerOnChance_option4",
+    "original": "Common",
+    "translation": "常见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_AutoPowerOnChance_option5",
+    "original": "Always",
+    "translation": "总是",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_AutoPowerOnChance_option6",
+    "original": "Never",
+    "translation": "从不",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_AutoPowerOnChance_tooltip",
+    "original": "The chances that a silo generator will be set to auto power on by default.",
+    "translation": "筒仓发电机默认设置为自动开启的几率。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_BetterSortingAuthorization",
+    "original": "Authorize Better Sorting Categories",
+    "translation": "授权更好的分类类别",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_BetterSortingAuthorization_tooltip",
+    "original": "Enabling this will allow Better Sorting categories to be added from this mod.",
+    "translation": "启用此选项将允许从此模组中添加更好的分类类别。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_ConditionAmount",
+    "original": "Silo Generators spawn with condition",
+    "translation": "筒仓发电机生成时的状态",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_ConditionAmount_option1",
+    "original": "Low",
+    "translation": "低",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_ConditionAmount_option2",
+    "original": "Medium",
+    "translation": "中",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_ConditionAmount_option3",
+    "original": "High",
+    "translation": "高",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_ConditionAmount_option4",
+    "original": "Full",
+    "translation": "满",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_ConditionAmount_option5",
+    "original": "Completely Random",
+    "translation": "完全随机",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_ConditionAmount_option6",
+    "original": "At Zero",
+    "translation": "零",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_ConditionAmount_tooltip",
+    "original": "How much condition the silo generators start with when they spawn.",
+    "translation": "筒仓发电机生成时的初始状态。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_EnableSiloGenerators",
+    "original": "Enable Silo Generator Spawns",
+    "translation": "启用筒仓发电机生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_EnableSiloGenerators_tooltip",
+    "original": "Disabling this will remove the possibility for silos to be converted into generators.",
+    "translation": "禁用此选项将移除筒仓被转换为发电机的可能性。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_FactoryCycleTiming",
+    "original": "Ticks Between Factory Cycles",
+    "translation": "工厂周期之间的滴答数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_FactoryCycleTiming_tooltip",
+    "original": "The number of ticks between the factory timing cycles. Lower numbers reduce timing between cycles. (default: 150 ticks)",
+    "translation": "工厂周期之间的滴答数。较低的值会减少周期之间的时间间隔。 (默认：150滴答)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_FuelTankFilledAmount",
+    "original": "Silo Generator fuel tanks spawn",
+    "translation": "筒仓发电机燃料箱生成时的填充量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_FuelTankFilledAmount_option1",
+    "original": "Low",
+    "translation": "低",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_FuelTankFilledAmount_option2",
+    "original": "Medium",
+    "translation": "中",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_FuelTankFilledAmount_option3",
+    "original": "High",
+    "translation": "高",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_FuelTankFilledAmount_option4",
+    "original": "Full",
+    "translation": "满",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_FuelTankFilledAmount_option5",
+    "original": "Completely Random",
+    "translation": "完全随机",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_FuelTankFilledAmount_option6",
+    "original": "Empty",
+    "translation": "空",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_FuelTankFilledAmount_tooltip",
+    "original": "How full are the silo generator fuel tanks when they spawn.",
+    "translation": "筒仓发电机燃料箱生成时的填充量。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_GeneratorMagazineSpawnChance",
+    "original": "Generator magazine spawn chance in Silo Generators",
+    "translation": "筒仓发电机中发电机杂志的生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_GeneratorMagazineSpawnChance_option1",
+    "original": "Extremely Rare",
+    "translation": "极其稀有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_GeneratorMagazineSpawnChance_option2",
+    "original": "Rare",
+    "translation": "稀有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_GeneratorMagazineSpawnChance_option3",
+    "original": "Normal",
+    "translation": "正常",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_GeneratorMagazineSpawnChance_option4",
+    "original": "Common",
+    "translation": "常见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_GeneratorMagazineSpawnChance_option5",
+    "original": "Abundant",
+    "translation": "丰富",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_GeneratorMagazineSpawnChance_option6",
+    "original": "None",
+    "translation": "无",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_GeneratorMagazineSpawnChance_tooltip",
+    "original": "How often generator magazines spawn in silo generators.",
+    "translation": "筒仓发电机中发电机杂志的生成频率。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_GiftProductionAuthorization",
+    "original": "Authorize Gift Production Recipes",
+    "translation": "授权礼物生产配方",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_GiftProductionAuthorization_tooltip",
+    "original": "Enabling this will allow the recipes to make gifts to be added to the milling machines.",
+    "translation": "启用此选项将允许将制作礼物的配方添加到铣床中。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_OrganizedCategoriesCoreAuthorization",
+    "original": "Authorize Organized Categories Core Sorting Categories",
+    "translation": "授权组织分类核心类别",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_OrganizedCategoriesCoreAuthorization_tooltip",
+    "original": "Enabling this will allow Organized Categories Core categories to be added from this mod.",
+    "translation": "启用此选项将允许从此模组中添加组织分类核心类别。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_TheWorkshopAuthorization",
+    "original": "Authorize The Workshop Recipes",
+    "translation": "授权The Workshop配方",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialRevolution_TheWorkshopAuthorization_tooltip",
+    "original": "Enabling this will allow The Workshop recipes to be added from this mod.",
+    "translation": "启用此选项将允许从此模组中添加The Workshop配方。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_IRLeadBits",
+    "original": "Material used in building items in Industrial Revolution machines, particularly ammo.",
+    "translation": "用于在工业革命机器中制造物品的材料，特别是弹药。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_IRPlasticBits",
+    "original": "Material used in building items in Industrial Revolution machines, like car parts.",
+    "translation": "用于在工业革命机器中制造物品的材料，例如汽车零件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_IRRubberBits",
+    "original": "Material used in building items in Industrial Revolution machines, like tires.",
+    "translation": "用于在工业革命机器中制造物品的材料，例如轮胎。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_IRSulfuricAcid",
+    "original": "Material used in building items in Industrial Revolution machines, like batteries.",
+    "translation": "用于在工业革命机器中制造物品的材料，例如电池。",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_activateautostart",
+    "original": "Activate Auto Start",
+    "translation": "激活自动启动",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_activatemarker",
+    "original": "Activate Range Marker",
+    "translation": "激活范围标记",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_addallfuel",
+    "original": "Add All",
+    "translation": "添加全部",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_addfuel",
+    "original": "Add Fuel",
+    "translation": "添加燃料",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_autobutcher",
+    "original": "Auto Butcher",
+    "translation": "自动处理",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_autostartactivated",
+    "original": "Auto Start: Activated",
+    "translation": "自动启动：已激活",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_autostartdeactivated",
+    "original": "Auto Start: Deactivated",
+    "translation": "自动启动：已停用",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_changedirection",
+    "original": "Change Direction",
+    "translation": "改变方向",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_condition",
+    "original": "Condition",
+    "translation": "状况",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_conveyorbelt",
+    "original": "Conveyor Belt",
+    "translation": "传送带",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_conveyorlifter",
+    "original": "Conveyor Lifter",
+    "translation": "传送带升降机",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_currentdirection",
+    "original": "Current Direction",
+    "translation": "当前方向",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_deactivateautostart",
+    "original": "Deactivate Auto Start",
+    "translation": "停用自动启动",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_deactivatemarker",
+    "original": "Deactivate Range Marker",
+    "translation": "停用范围标记",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_fixgenerator",
+    "original": "Repair Generator",
+    "translation": "修理发电机",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_fuelamount",
+    "original": "Fuel Amount",
+    "translation": "燃料量",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_industrialconveyoroven",
+    "original": "Industrial Conveyor Oven",
+    "translation": "工业传送带烤箱",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_markeractivated",
+    "original": "Range Marker: Activated",
+    "translation": "范围标记：已激活",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_markerdeactivated",
+    "original": "Range Marker: Deactivated",
+    "translation": "范围标记：已停用",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_millingmachine",
+    "original": "Milling Machine",
+    "translation": "铣床",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_powerconsumption",
+    "original": "Power Consumption",
+    "translation": "功耗",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_powerswitchoff",
+    "original": "Power Switch Off",
+    "translation": "电源开关关闭",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_powerswitchon",
+    "original": "Power Switch On",
+    "translation": "电源开关打开",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_roboticclaw",
+    "original": "Robotic Claw",
+    "translation": "机械爪",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_sawblade",
+    "original": "Saw Blade",
+    "translation": "锯片",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_sayneedcanoffuel",
+    "original": "I will need a can of fuel.",
+    "translation": "我需要一罐燃料。",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_sayneedemptyfuelcan",
+    "original": "I will need an empty fuel can.",
+    "translation": "我需要一个空燃料罐。",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_sayneedscrap",
+    "original": "I will need electronics scrap or scrap metal to repair this generator.",
+    "translation": "我需要电子废料或废金属来修理这个发电机。",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_sayneedsgenerator",
+    "original": "I will need a generator nearby to power it.",
+    "translation": "我需要附近有一个发电机来供电。",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_sayneedturngeneratoroff",
+    "original": "I will need to turn the generator off first.",
+    "translation": "我需要先关闭发电机。",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_sayneedturnmachineoff",
+    "original": "I will need to turn the machine off first.",
+    "translation": "我需要先把机器关掉",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_status",
+    "original": "Status",
+    "translation": "状态",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_takefuel",
+    "original": "Take Fuel",
+    "translation": "取燃料",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_takegeneratormagazine",
+    "original": "Take Generator Magazine",
+    "translation": "取发电机杂志",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_tracklifter",
+    "original": "Track Lifter",
+    "translation": "轨道升降机",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_turngeneratoroff",
+    "original": "Turn Generator Off",
+    "translation": "关闭发电机",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_turngeneratoron",
+    "original": "Turn Generator On",
+    "translation": "打开发电机",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_turnoff",
+    "original": "Turn Off",
+    "translation": "关闭",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_turnon",
+    "original": "Turn On",
+    "translation": "打开",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_upm",
+    "original": "Universal Production Machine",
+    "translation": "通用生产机器",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_IndustrialRevolution_IRvolumeSlider",
+    "original": "Adjust Industrial Revolution Machine Volume",
+    "translation": "调整工业革命机器音量",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_IndustrialRevolution_IRvolumeSlider_tooltip",
+    "original": "This will adjust the volume of the machines from the Industrial Revolution mod.",
+    "translation": "这将调整工业革命模组中机器的音量。",
+    "stage": 1
+  }
+]

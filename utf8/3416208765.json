@@ -1,0 +1,518 @@
+[
+  {
+    "key": "IGUI_BathTowelsOverhaul_Absorbency",
+    "original": "Water Absorbency",
+    "translation": "吸水率",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BathTowelsOverhaul_BodyWetness",
+    "original": "Body Wetness",
+    "translation": "身体湿润度",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BathTowelsOverhaul_Clean",
+    "original": "Clean",
+    "translation": "干净",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BathTowelsOverhaul_Dirty",
+    "original": "Dirty",
+    "translation": "脏的",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BathTowelsOverhaul_Dry",
+    "original": "Dry",
+    "translation": "干燥",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BathTowelsOverhaul_Filthy",
+    "original": "Filthy",
+    "translation": "污秽的",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BathTowelsOverhaul_Good",
+    "original": "Good",
+    "translation": "好",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BathTowelsOverhaul_Great",
+    "original": "Great",
+    "translation": "很好",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BathTowelsOverhaul_Grubby",
+    "original": "Grubby",
+    "translation": "油腻的",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BathTowelsOverhaul_Moist",
+    "original": "Moist",
+    "translation": "湿润",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BathTowelsOverhaul_Normal",
+    "original": "Normal",
+    "translation": "正常",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BathTowelsOverhaul_NotGood",
+    "original": "Not Good",
+    "translation": "不好",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BathTowelsOverhaul_NotWetness",
+    "original": "Not wet enough to dry yourself!",
+    "translation": "不够湿来擦干自己！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BathTowelsOverhaul_Slightly",
+    "original": "Slightly Dirt",
+    "translation": "轻微脏污",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BathTowelsOverhaul_Soaked",
+    "original": "Soaked",
+    "translation": "湿透",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BathTowelsOverhaul_TowelBroken",
+    "original": "This towel is in tatters!",
+    "translation": "这条毛巾破破烂烂了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BathTowelsOverhaul_TowelTooBlood",
+    "original": "Too bloody to use!",
+    "translation": "太血腥了无法使用！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BathTowelsOverhaul_TowelTooDirty",
+    "original": "Too dirty to use!",
+    "translation": "太脏了无法使用！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BathTowelsOverhaul_TowelTooWet",
+    "original": "Too wet to use!",
+    "translation": "太湿了无法使用！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BathTowelsOverhaul_TowelWetness",
+    "original": "Towel Wetness",
+    "translation": "毛巾湿润度",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BathTowelsOverhaul_Wet",
+    "original": "Wet",
+    "translation": "潮湿",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TowelQuality_Luxury",
+    "original": "Luxury ",
+    "translation": "豪华的 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TowelQuality_Poor",
+    "original": "Rough ",
+    "translation": "粗糙的 ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BathTowel",
+    "original": "Bath Towel",
+    "translation": "毛巾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BathTowel_Crafted",
+    "original": "Handmade Bath Towel",
+    "translation": "手工浴巾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DishCloth",
+    "original": "Dish Towel",
+    "translation": "抹布",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DustCloth",
+    "original": "Dust Cloth",
+    "translation": "抹布",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HandTowel",
+    "original": "Hand Towel",
+    "translation": "手巾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Knit_Bath_Towel",
+    "original": "Knit Bath Towel",
+    "translation": "编织浴巾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Rip_Dust_Cloth",
+    "original": "Rip Dust Cloth",
+    "translation": "撕裂抹布",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Rip_Towel",
+    "original": "Rip Towel",
+    "translation": "撕裂毛巾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Sew_Dust_Cloth",
+    "original": "Sew Dust Cloth",
+    "translation": "缝制 抹布",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Sew_Dust_Cloth_Form_Hand_Towel",
+    "original": "Sew Dust Cloth Form Hand Towel",
+    "translation": "从手巾缝制抹布",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Sew_Dust_Cloth_From_Hand_Towel",
+    "original": "Sew dust cloth form hand towel",
+    "translation": "用手巾缝制抹布",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathTowelsOverhaul",
+    "original": "Bath Towels Overhaul",
+    "translation": "浴室毛巾大修",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathTowelsOverhaul_AvailableEvenIfTooDirt",
+    "original": "Available Even If Too Dirt",
+    "translation": "脏污时仍可使用",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathTowelsOverhaul_AvailableEvenIfTooDirt_tooltip",
+    "original": "If True, the towel can be used with DrySelf even if it grimed. If False, it will become unusable if it is too dirty. <LINE> <RED> Note: Using a grimes towel will make it even grimer and increase your unhappiness.",
+    "translation": "开启后，即使毛巾脏污仍可执行擦干动作。关闭后，毛巾过脏时将无法使用。警告：使用脏毛巾会加剧污损程度并增加角色不悦值。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathTowelsOverhaul_DustClothSpawn",
+    "original": "Spawn Dust Cloth",
+    "translation": "生成抹布",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathTowelsOverhaul_DustClothSpawnProbabilty",
+    "original": "Dust Cloth Spawn Probabilty",
+    "translation": "抹布生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathTowelsOverhaul_DustClothSpawnProbabilty_tooltip",
+    "original": "This value is a divisor for the Sponge value. 1 is the same probability as a bath towel. 2 is half the probability.",
+    "translation": "此值为海绵生成概率的除数：1表示与海绵同概率，2表示概率减半。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathTowelsOverhaul_DustClothSpawn_tooltip",
+    "original": "Whether dust cloth spawn in the world. It spawns in the same place as Sponge.",
+    "translation": "是否在世界中生成抹布。其生成位置与海绵相同。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathTowelsOverhaul_HandTowelsSpawn",
+    "original": "Spawn Hand Towel",
+    "translation": "生成手巾",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathTowelsOverhaul_HandTowelsSpawnProbabilty",
+    "original": "Hand Towel Spawn Probabilty",
+    "translation": "手巾生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathTowelsOverhaul_HandTowelsSpawnProbabilty_tooltip",
+    "original": "This value is a divisor for the Bathtowel value. 1 is the same probability as a bath towel. 2 is half the probability.",
+    "translation": "此值为浴巾生成概率的除数：1表示与浴巾同概率，2表示概率减半。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathTowelsOverhaul_HandTowelsSpawn_tooltip",
+    "original": "Whether hand towel spawn in the world. It spawns in the same place as Bath Towel.",
+    "translation": "是否在世界中生成手巾。其生成位置与浴巾相同。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathTowelsOverhaul_MoreRandomAbsorbency",
+    "original": "More Random Absorbency",
+    "translation": "强化吸水性随机",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathTowelsOverhaul_MoreRandomAbsorbency_tooltip",
+    "original": "The absorbency of bath towels is further randomized. <LINE> (Only work if Bath Towel Quality is True)",
+    "translation": "浴巾吸水性将进一步随机化。 (仅当开启随机毛巾品质时生效)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathTowelsOverhaul_RandomBathTowelQuality",
+    "original": "Bath Towel Quality",
+    "translation": "随机毛巾品质",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathTowelsOverhaul_RandomBathTowelQualityName",
+    "original": "Bath Towel Quality Name",
+    "translation": "显示品质名称",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathTowelsOverhaul_RandomBathTowelQualityName_tooltip",
+    "original": "Whether to overwrite the display name according to the bath towel's absorbency. <LINE> (Only work if Bath Towel Quality is True)",
+    "translation": "是否根据浴巾吸水性覆盖其显示名称。 (仅当开启随机毛巾品质时生效)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathTowelsOverhaul_RandomBathTowelQuality_tooltip",
+    "original": "Whether to give a random wet absorption when generating bath towels. If False, all bath towels will have a absobency of 30.",
+    "translation": "是否在生成浴巾时随机赋予吸水值。若关闭，所有浴巾吸水性固定为30。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathTowelsOverhaul_TowelConditionMayDeteriorate",
+    "original": "Towel May Deteriorate",
+    "translation": "启用毛巾损耗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathTowelsOverhaul_TowelConditionMayDeteriorate_tooltip",
+    "original": "Whether the towels likely to deteriorate with use. <LINE> (The rate and chance of deterioration is very low.)",
+    "translation": "毛巾使用后是否可能出现损耗。 (损耗概率与速率极低)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathTowelsOverhaul_WetnessDecrease",
+    "original": "Decreased Wetness Decrease",
+    "translation": "自然干燥减弱",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathTowelsOverhaul_WetnessDecrease_tooltip",
+    "original": "Decreases the multiplier for how quickly the player's wetness dries naturally. <LINE> True = 0.005, False = 0.01 (vanilla)",
+    "translation": "降低角色自然干燥的速度倍率。开启=0.005，关闭=0.01 (原版)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathTowelsOverhaul_WetnessIncrease",
+    "original": "Increaseed Wetness Increase",
+    "translation": "潮湿增幅提升",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathTowelsOverhaul_WetnessIncrease_tooltip",
+    "original": "Increases the multiplier of how quickly the player gets wet from rain or sweat. <LINE> True = 0.025, False = 0.015 (vanilla)",
+    "translation": "增加角色因雨水或汗水而潮湿的速度倍率。开启=0.025，关闭=0.015 (原版)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathTowelsOverhaul_WipesBloodAndDirt",
+    "original": "Wipes Blood And Dirt",
+    "translation": "清除血迹污垢",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathTowelsOverhaul_WipesBloodAndDirt_tooltip",
+    "original": "Whether the towel absorbs blood and dirt on the body during Dry Self.",
+    "translation": "执行擦干动作时，毛巾是否吸收身上的血迹和污垢。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BathTowelsOverhaulTowel",
+    "original": "Use to dry self when wet.",
+    "translation": "用于在潮湿时擦干自己。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BathTowelsOverhaulTowelWearable",
+    "original": "A bath towel to wrap around your body.",
+    "translation": "一条浴巾，可包裹身体。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BathTowelsOverhaulTowel_DustCloth",
+    "original": "Use it to clean dirt, with cleaning liquid.",
+    "translation": "用它来清洁污垢，需配合清洁液。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RipDustCloth",
+    "original": "Rip the dust cloth to a ripped sheet.",
+    "translation": "将抹布撕裂成碎布片。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RipTowel",
+    "original": "Rip the towel into a ripped sheet.",
+    "translation": "将毛巾撕裂成碎布片。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_SewDustCloth",
+    "original": "Sew dust cloth for cleaning.",
+    "translation": "缝制 抹布用于清洁。",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathTowelsOverhaul_DrySelfContextIcon",
+    "original": "DrySelf Context Menu Icon",
+    "translation": "擦干自己上下文菜单图标",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathTowelsOverhaul_DrySelfContextTooltip",
+    "original": "DrySelf Context Menu Tooltips",
+    "translation": "擦干自己上下文菜单提示",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathTowelsOverhaul_DrySelfNotAfterSay",
+    "original": "Not Say After Dry Self",
+    "translation": "擦干自己后不说话",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathTowelsOverhaul_DrySelfNotAfterSay_tooltip",
+    "original": "If False, after \\\"Dry Self\\\", character will say if the towel is too wet or too dirty.",
+    "translation": "如果为False，使用\\\"擦干自己\\\"后，角色会说出毛巾是否太湿或太脏。",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathTowelsOverhaul_IconTexture",
+    "original": "Icon Texture",
+    "translation": "图标纹理",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathTowelsOverhaul_TowelAbsorbencyOnTooltip",
+    "original": "Towel Absorbency on Tooltip",
+    "translation": "毛巾吸水性在提示上",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathTowelsOverhaul_TowelAbsorbencyOnTooltip_tooltip",
+    "original": "Afficher la valeur d'absorption d'eau dans l'infobulle de l'article d'inventaire de la serviette si possible. \\n(Cette fonctionnalité nécessite Starlit Lib Mod.)",
+    "translation": "如果可能，在毛巾物品的提示框中显示吸水值。\\n (此功能需要Starlit Lib模组。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathTowelsOverhaul_WipeMySelfMode",
+    "original": "WipeMySelf Mode",
+    "translation": "擦身模式",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathTowelsOverhaul_WipeMySelfMode_tooltip",
+    "original": "In this mode, even if the body is not wet, if there is dirt or blood on it, \\\"Dry Self\\\" will be available. <LINE> *When \\\"Dry Self\\\", wetness, dirt, and bloodstains will be wiped off as much as possible from the body. <LINE> (Normally, only up to 20% of the dirt on the body can be wiped off at once.) <LINE> *If the \\\"Dry Self Context Tooltip\\\"  is displayed, the player's dirt and blood status will also be displayed. <BR> *In vanilla, dirt and bloodstains on the body do not have much of a negative effect, but other mods may cause dirt and blood to cause health problems or attract zombies, so this is useful in such cases. <LINE> However, you will need to wash your towel more frequently.",
+    "translation": "在此模式下，即使身体不湿，如果有污垢或血迹，\\\"擦干自己\\\" 将可用。<LINE> *当使用\\\"擦干自己\\\"时，会尽可能多地擦除身体的潮湿度、污垢和血迹。<LINE> (通常，一次只能擦除身体上最多20%的污垢。)<LINE> *如果显示\\\"擦干自己上下文提示\\\"，玩家的污垢和血迹状态也会显示。<BR> *在原版游戏中，身体污垢和血迹没有太多负面影响，但其他模组可能导致它们引起健康问题或吸引僵尸，因此在此类情况下很有用。<LINE> 然而，你需要更频繁地清洗毛巾。",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathTowelsOverhaul_option_AllowableOnly",
+    "original": "Allowable Only",
+    "translation": "仅在允许时",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathTowelsOverhaul_option_Always",
+    "original": "Always",
+    "translation": "总是",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathTowelsOverhaul_option_DisplayBar",
+    "original": "Display (value is bar)",
+    "translation": "显示 (值为条状)",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathTowelsOverhaul_option_DisplayNumber",
+    "original": "Display (value is number)",
+    "translation": "显示 (值为数字)",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathTowelsOverhaul_option_DisplayText",
+    "original": "Display (value is text)",
+    "translation": "显示 (值为文本)",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathTowelsOverhaul_option_ItemIcon",
+    "original": "Item Icon",
+    "translation": "物品图标",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathTowelsOverhaul_option_Never",
+    "original": "Never",
+    "translation": "从不",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathTowelsOverhaul_option_UIIcon",
+    "original": "UI Icon",
+    "translation": "UI图标",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathTowelsOverhaul_option_Undisplay",
+    "original": "Undisplay",
+    "translation": "不显示",
+    "stage": 1
+  },
+  {
+    "key": "UI_WipeMyself_DirtyTowel",
+    "original": "Ugh... the towels stink.",
+    "translation": "呃... 毛巾发臭了。",
+    "stage": 1
+  },
+  {
+    "key": "UI_WipeMyself_TooWetTowel",
+    "original": "Ahh... the towel is soaked!",
+    "translation": "啊... 毛巾湿透了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TowelQuality_Fine",
+    "original": "======Original Text Missing====",
+    "translation": "精细的 ",
+    "stage": 2
+  }
+]

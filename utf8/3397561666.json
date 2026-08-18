@@ -1,0 +1,254 @@
+[
+  {
+    "key": "Sandbox_InventoryTetris",
+    "original": "Inventory Tetris",
+    "translation": "几何物品栏",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_InventoryTetrisSearch",
+    "original": "Inventory Tetris: Search",
+    "translation": "网格物品栏: 搜索",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_InventoryTetris_BonusGridSize",
+    "original": "Bonus Grid Size",
+    "translation": "额外网格容量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_InventoryTetris_DevMode",
+    "original": "Enable Developer Tools",
+    "translation": "启用开发者工具",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_InventoryTetris_EnableGravity",
+    "original": "Gravity Mode",
+    "translation": "重力模式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_InventoryTetris_EnableSearch",
+    "original": "Enable Search Mode",
+    "translation": "开启容器内搜索",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_InventoryTetris_EnforceCarryWeight",
+    "original": "Enforce Vanilla Container Capacity",
+    "translation": "强制执行原版容器容量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_InventoryTetris_ItemTransferSpeedMultiplier",
+    "original": "Transfer Speed Multiplier",
+    "translation": "物品转移速度倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_InventoryTetris_PreventTardisStacking",
+    "original": "Prevent Infinite Container Stacking",
+    "translation": "禁止无限容器堆叠",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_InventoryTetris_SearchBodies",
+    "original": "Corpse Search",
+    "translation": "尸体搜索",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_InventoryTetris_SearchBodies_option1",
+    "original": "Disabled",
+    "translation": "禁用",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_InventoryTetris_SearchBodies_option2",
+    "original": "Some Items",
+    "translation": "部分物品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_InventoryTetris_SearchBodies_option3",
+    "original": "Enabled",
+    "translation": "启用",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_InventoryTetris_SearchTime",
+    "original": "Search Time",
+    "translation": "搜刮时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_InventoryTetris_UseItemTransferTime",
+    "original": "Item Transfer Time",
+    "translation": "物品转移时间",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_InventoryTetris",
+    "original": "Inventory Tetris",
+    "translation": "几何物品栏",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_tetris_alt_button",
+    "original": "Alt Key",
+    "translation": "Alt 键",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_tetris_close_window",
+    "original": "Close Popup Window",
+    "translation": "关闭弹出视窗",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_tetris_ctrl_button",
+    "original": "CTRL Key",
+    "translation": "Ctrl 键",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_tetris_quick_equip",
+    "original": "Quick Equip Key",
+    "translation": "装备热键",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_tetris_quick_move",
+    "original": "Quick Move Key",
+    "translation": "移动物品热键",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_tetris_rotate_item",
+    "original": "Rotate Item",
+    "translation": "旋转物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_tetris_shift_button",
+    "original": "Shift Key",
+    "translation": "Shift 键",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_tetris_stack_split",
+    "original": "Split Stacks Key",
+    "translation": "分割热键",
+    "stage": 1
+  },
+  {
+    "key": "UI_tetris_buttons_search",
+    "original": "Search",
+    "translation": "搜索",
+    "stage": 1
+  },
+  {
+    "key": "UI_tetris_control_options",
+    "original": "Controls",
+    "translation": "控制设置",
+    "stage": 1
+  },
+  {
+    "key": "UI_tetris_options_alt_click_action",
+    "original": "Alt Click Action",
+    "translation": "Alt + 点击操作",
+    "stage": 1
+  },
+  {
+    "key": "UI_tetris_options_container_info_scale",
+    "original": "Container Info Scale",
+    "translation": "容器讯息比例",
+    "stage": 1
+  },
+  {
+    "key": "UI_tetris_options_ctrl_click_action",
+    "original": "Ctrl Click Action",
+    "translation": "Ctrl + 点击操作",
+    "stage": 1
+  },
+  {
+    "key": "UI_tetris_options_do_drop",
+    "original": "Drop",
+    "translation": "丢弃",
+    "stage": 1
+  },
+  {
+    "key": "UI_tetris_options_do_equip",
+    "original": "Equip",
+    "translation": "装备",
+    "stage": 1
+  },
+  {
+    "key": "UI_tetris_options_do_interact",
+    "original": "Interact",
+    "translation": "交互",
+    "stage": 1
+  },
+  {
+    "key": "UI_tetris_options_do_move",
+    "original": "Move",
+    "translation": "移动",
+    "stage": 1
+  },
+  {
+    "key": "UI_tetris_options_do_multi",
+    "original": "Multiselect",
+    "translation": "多选",
+    "stage": 1
+  },
+  {
+    "key": "UI_tetris_options_do_nothing",
+    "original": "Do Nothing",
+    "translation": "无操作",
+    "stage": 1
+  },
+  {
+    "key": "UI_tetris_options_do_stack_shadows",
+    "original": "Enable Text Shadowing",
+    "translation": "启用文字阴影",
+    "stage": 1
+  },
+  {
+    "key": "UI_tetris_options_do_stack_shadows_desc",
+    "original": "Add a drop shadow to text displayed on items?",
+    "translation": "为物品上显示的文字添加阴影效果?",
+    "stage": 1
+  },
+  {
+    "key": "UI_tetris_options_double_click_action",
+    "original": "Double Click Action",
+    "translation": "双击操作",
+    "stage": 1
+  },
+  {
+    "key": "UI_tetris_options_grid_scale",
+    "original": "Grid Scale",
+    "translation": "网格比例",
+    "stage": 1
+  },
+  {
+    "key": "UI_tetris_options_shift_click_action",
+    "original": "Shift Click Action",
+    "translation": "Shift + 点击操作",
+    "stage": 1
+  },
+  {
+    "key": "UI_tetris_performance_options",
+    "original": "Performance",
+    "translation": "性能设置",
+    "stage": 1
+  },
+  {
+    "key": "UI_tetris_scale_options",
+    "original": "Scaling",
+    "translation": "界面缩放",
+    "stage": 1
+  }
+]

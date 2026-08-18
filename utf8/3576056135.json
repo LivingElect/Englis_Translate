@@ -1,0 +1,134 @@
+[
+  {
+    "key": "Tooltip_BGI_Day",
+    "original": "day",
+    "translation": "天",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BGI_Days",
+    "original": "days",
+    "translation": "天",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BGI_Hour",
+    "original": "hour",
+    "translation": "小时",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BGI_Hours",
+    "original": "hours",
+    "translation": "小时",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BGI_Minutes",
+    "original": "minutes",
+    "translation": "分钟",
+    "stage": 1
+  },
+  {
+    "key": "UI_BGI_Fuel_Hover",
+    "original": "Fuel %1% • %2L • ~%3h remaining",
+    "translation": "燃料 %1% • %2L • 约~%3小时剩余",
+    "stage": 1
+  },
+  {
+    "key": "UI_BGI_Fuel_HoverHours",
+    "original": "Fuel %1% • ~%2h remaining",
+    "translation": "燃料 %1% • 约~%2小时剩余",
+    "stage": 1
+  },
+  {
+    "key": "UI_BGI_Fuel_HoverLiters",
+    "original": "Fuel %1% • %2L",
+    "translation": "燃料 %1% • %2L",
+    "stage": 1
+  },
+  {
+    "key": "UI_BGI_Fuel_HoverSimple",
+    "original": "Fuel %1%",
+    "translation": "燃料 %1%",
+    "stage": 1
+  },
+  {
+    "key": "UI_BGI_Options_Convert",
+    "original": "Convert to Real Time",
+    "translation": "实时转换为实时",
+    "stage": 1
+  },
+  {
+    "key": "UI_BGI_Options_Convert_Tooltip",
+    "original": "Show the estimated run time in real-time hours and minutes, adjusted for the day length.",
+    "translation": "在实时时间和分钟内显示估计的运行时间，并根据日期进行调整。",
+    "stage": 1
+  },
+  {
+    "key": "UI_BGI_Options_EnableOverlay",
+    "original": "Enable Power Range Overlay",
+    "translation": "启用供电范围叠加",
+    "stage": 1
+  },
+  {
+    "key": "UI_BGI_Options_EnableOverlay_Tooltip",
+    "original": "Show generator range rings and the power union outline.",
+    "translation": "显示发电机的覆盖环和供电区域轮廓。",
+    "stage": 1
+  },
+  {
+    "key": "UI_BGI_Options_ReqLevel",
+    "original": "Required Electricity Level",
+    "translation": "所需的电力水平",
+    "stage": 1
+  },
+  {
+    "key": "UI_BGI_Options_ReqLevel_Tooltip",
+    "original": "The minimum Electricity skill level required to see generator run time.",
+    "translation": "查看发电机运行时间所需的最低电力技能水平。",
+    "stage": 1
+  },
+  {
+    "key": "UI_BGI_Options_ShowGauge",
+    "original": "Show Fuel Gauge",
+    "translation": "显示燃料表",
+    "stage": 1
+  },
+  {
+    "key": "UI_BGI_Options_ShowGauge_Tooltip",
+    "original": "Draw a compact fuel bar in the Generator Info window.",
+    "translation": "在发电机信息窗口中绘制紧凑的燃料条。",
+    "stage": 1
+  },
+  {
+    "key": "UI_BGI_Options_Title",
+    "original": "Better Generator Info",
+    "translation": "更好的发电机信息",
+    "stage": 1
+  },
+  {
+    "key": "UI_BGI_ShowAllPowered_Short",
+    "original": "All",
+    "translation": "全部",
+    "stage": 1
+  },
+  {
+    "key": "UI_BGI_ShowAllPowered_Tooltip",
+    "original": "Outline tiles powered by all nearby active generators.",
+    "translation": "描边所有由附近正在运行的发电机供电的方块。",
+    "stage": 1
+  },
+  {
+    "key": "UI_BGI_ShowThis_Short",
+    "original": "This",
+    "translation": "此",
+    "stage": 1
+  },
+  {
+    "key": "UI_BGI_ShowThis_Tooltip",
+    "original": "Outline tiles powered by this generator",
+    "translation": "勾勒由此发电机供电的方格。",
+    "stage": 1
+  }
+]

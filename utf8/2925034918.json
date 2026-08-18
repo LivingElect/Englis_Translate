@@ -1,0 +1,38 @@
+[
+  {
+    "key": "ContextMenu_ELLaundry",
+    "original": "Laundry",
+    "translation": "洗衣服务",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ELLoadAll",
+    "original": "Load All",
+    "translation": "都放进去",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ELLoadCarried",
+    "original": "Load Carried Clothes",
+    "translation": "放入携带的衣物",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ELLoadWorn",
+    "original": "Load Worn Clothes",
+    "translation": "放入穿着的衣物",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ELUnload",
+    "original": "Unload",
+    "translation": "拿回衣物",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ELUnloadWear",
+    "original": "Unload and Wear",
+    "translation": "拿回并穿上",
+    "stage": 1
+  }
+]

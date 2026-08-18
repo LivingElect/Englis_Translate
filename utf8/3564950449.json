@@ -1,0 +1,980 @@
+[
+  {
+    "key": "ItemName_Base.AirConditioner1_1",
+    "original": "Air Conditioner",
+    "translation": "空调",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AirConditioner1_2",
+    "original": "Air Conditioner",
+    "translation": "空调",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AirConditioner1_3",
+    "original": "Air Conditioner",
+    "translation": "空调",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AirConditioner1_4",
+    "original": "Air Conditioner",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Alternator1_1",
+    "original": "Alternator",
+    "translation": "发电机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Alternator1_2",
+    "original": "Alternator",
+    "translation": "发电机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Alternator1_3",
+    "original": "Alternator",
+    "translation": "发电机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Alternator1_4",
+    "original": "Alternator",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.BottleATF",
+    "original": "ATF",
+    "translation": "ATF油",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BottleAntifreeze1",
+    "original": "Antifreeze",
+    "translation": "防冻剂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BottleAntifreeze2",
+    "original": "Antifreeze",
+    "translation": "防冻剂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BottleMotorOil",
+    "original": "Motor Oil",
+    "translation": "机油",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BottleMotorOilCan",
+    "original": "Motor Oil Can",
+    "translation": "机油罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BrakeBooster1_1",
+    "original": "Brake Booster",
+    "translation": "刹车助力器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BrakeBooster1_2",
+    "original": "Brake Booster",
+    "translation": "刹车助力器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BrakeBooster1_3",
+    "original": "Brake Booster",
+    "translation": "刹车助力器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BrakeBooster1_4",
+    "original": "Brake Booster",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Crankshaft1_1",
+    "original": "Crankshaft",
+    "translation": "发动机曲轴",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Crankshaft1_2",
+    "original": "Crankshaft",
+    "translation": "发动机曲轴",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Crankshaft1_3",
+    "original": "Crankshaft",
+    "translation": "发动机曲轴",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Crankshaft1_4",
+    "original": "Crankshaft",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Crankshaft2_1",
+    "original": "Crankshaft (Sport)",
+    "translation": "发动机曲轴 (运动级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Crankshaft2_2",
+    "original": "Crankshaft (Sport)",
+    "translation": "发动机曲轴 (运动级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Crankshaft2_3",
+    "original": "Crankshaft (Sport)",
+    "translation": "发动机曲轴 (运动级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Crankshaft2_4",
+    "original": "Crankshaft (Sport)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Crankshaft3_1",
+    "original": "Crankshaft (Race)",
+    "translation": "发动机曲轴 (赛级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Crankshaft3_2",
+    "original": "Crankshaft (Race)",
+    "translation": "发动机曲轴 (赛级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Crankshaft3_3",
+    "original": "Crankshaft (Race)",
+    "translation": "发动机曲轴 (赛级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Crankshaft3_4",
+    "original": "Crankshaft (Race)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.CylinderHead1_1",
+    "original": "Cylinder Head",
+    "translation": "气缸盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CylinderHead1_2",
+    "original": "Cylinder Head",
+    "translation": "气缸盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CylinderHead1_3",
+    "original": "Cylinder Head",
+    "translation": "气缸盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CylinderHead1_4",
+    "original": "Cylinder Head",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.CylinderHead2_1",
+    "original": "Cylinder Head (Sport)",
+    "translation": "气缸盖 (运动级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CylinderHead2_2",
+    "original": "Cylinder Head (Sport)",
+    "translation": "气缸盖 (运动级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CylinderHead2_3",
+    "original": "Cylinder Head (Sport)",
+    "translation": "气缸盖 (运动级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CylinderHead2_4",
+    "original": "Cylinder Head (Sport)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.CylinderHead3_1",
+    "original": "Cylinder Head (Race)",
+    "translation": "气缸盖 (赛级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CylinderHead3_2",
+    "original": "Cylinder Head (Race)",
+    "translation": "气缸盖 (赛级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CylinderHead3_3",
+    "original": "Cylinder Head (Race)",
+    "translation": "气缸盖 (赛级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CylinderHead3_4",
+    "original": "Cylinder Head (Race)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.EnginePartInitMarker",
+    "original": "EnginePartInitMarker",
+    "translation": "引擎部件初始标记",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FanBelt1_1",
+    "original": "Fan Belt",
+    "translation": "风扇带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FanBelt1_2",
+    "original": "Fan Belt",
+    "translation": "风扇带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FanBelt1_3",
+    "original": "Fan Belt",
+    "translation": "风扇带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FanBelt1_4",
+    "original": "Fan Belt",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Flywheel1_1",
+    "original": "Flywheel",
+    "translation": "飞轮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Flywheel1_2",
+    "original": "Flywheel",
+    "translation": "飞轮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Flywheel1_3",
+    "original": "Flywheel",
+    "translation": "飞轮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Flywheel1_4",
+    "original": "Flywheel",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Flywheel2_1",
+    "original": "Flywheel (Sport)",
+    "translation": "飞轮 (运动级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Flywheel2_2",
+    "original": "Flywheel (Sport)",
+    "translation": "飞轮 (运动级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Flywheel2_3",
+    "original": "Flywheel (Sport)",
+    "translation": "飞轮 (运动级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Flywheel2_4",
+    "original": "Flywheel (Sport)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Flywheel3_1",
+    "original": "Flywheel (Race)",
+    "translation": "飞轮 (赛级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Flywheel3_2",
+    "original": "Flywheel (Race)",
+    "translation": "飞轮 (赛级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Flywheel3_3",
+    "original": "Flywheel (Race)",
+    "translation": "飞轮 (赛级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Flywheel3_4",
+    "original": "Flywheel (Race)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.HeadGasket1_1",
+    "original": "Head Gasket",
+    "translation": "气缸垫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HeadGasket1_2",
+    "original": "Head Gasket",
+    "translation": "气缸垫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HeadGasket1_3",
+    "original": "Head Gasket",
+    "translation": "气缸垫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HeadGasket1_4",
+    "original": "Head Gasket",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.HeaterCore1_1",
+    "original": "Heater Core",
+    "translation": "加热核心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HeaterCore1_2",
+    "original": "Heater Core",
+    "translation": "加热核心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HeaterCore1_3",
+    "original": "Heater Core",
+    "translation": "加热核心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HeaterCore1_4",
+    "original": "Heater Core",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.OilFilter1_1",
+    "original": "Oil Filter",
+    "translation": "机油过滤器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.OilFilter1_2",
+    "original": "Oil Filter",
+    "translation": "机油过滤器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.OilFilter1_3",
+    "original": "Oil Filter",
+    "translation": "机油过滤器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.OilFilter1_4",
+    "original": "Oil Filter",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.OilPan1_1",
+    "original": "Oil Pan",
+    "translation": "油底壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.OilPan1_2",
+    "original": "Oil Pan",
+    "translation": "油底壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.OilPan1_3",
+    "original": "Oil Pan",
+    "translation": "油底壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.OilPan1_4",
+    "original": "Oil Pan",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Pistons1_1",
+    "original": "Pistons",
+    "translation": "活塞",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pistons1_2",
+    "original": "Pistons",
+    "translation": "活塞",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pistons1_3",
+    "original": "Pistons",
+    "translation": "活塞",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pistons1_4",
+    "original": "Pistons",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Pistons2_1",
+    "original": "Pistons (Sport)",
+    "translation": "活塞 (运动级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pistons2_2",
+    "original": "Pistons (Sport)",
+    "translation": "活塞 (运动级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pistons2_3",
+    "original": "Pistons (Sport)",
+    "translation": "活塞 (运动级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pistons2_4",
+    "original": "Pistons (Sport)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Pistons3_1",
+    "original": "Pistons (Race)",
+    "translation": "活塞 (赛级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pistons3_2",
+    "original": "Pistons (Race)",
+    "translation": "活塞 (赛级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pistons3_3",
+    "original": "Pistons (Race)",
+    "translation": "活塞 (赛级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pistons3_4",
+    "original": "Pistons (Race)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.PowerSteeringPump1_1",
+    "original": "Power Steering Pump",
+    "translation": "转向泵",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PowerSteeringPump1_2",
+    "original": "Power Steering Pump",
+    "translation": "转向泵",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PowerSteeringPump1_3",
+    "original": "Power Steering Pump",
+    "translation": "转向泵",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PowerSteeringPump1_4",
+    "original": "Power Steering Pump",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Radiator1_1",
+    "original": "Radiator",
+    "translation": "散热器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Radiator1_2",
+    "original": "Radiator",
+    "translation": "散热器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Radiator1_3",
+    "original": "Radiator",
+    "translation": "散热器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Radiator1_4",
+    "original": "Radiator",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Radiator2_1",
+    "original": "Radiator (Sport)",
+    "translation": "散热器 (运动级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Radiator2_2",
+    "original": "Radiator (Sport)",
+    "translation": "散热器 (运动级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Radiator2_3",
+    "original": "Radiator (Sport)",
+    "translation": "散热器 (运动级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Radiator2_4",
+    "original": "Radiator (Sport)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Radiator3_1",
+    "original": "Radiator (Race)",
+    "translation": "散热器 (赛级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Radiator3_2",
+    "original": "Radiator (Race)",
+    "translation": "散热器 (赛级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Radiator3_3",
+    "original": "Radiator (Race)",
+    "translation": "散热器 (赛级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Radiator3_4",
+    "original": "Radiator (Race)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Sparkplug1_1",
+    "original": "Sparkplugs",
+    "translation": "火花塞",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Sparkplug1_2",
+    "original": "Sparkplugs",
+    "translation": "火花塞",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Sparkplug1_3",
+    "original": "Sparkplugs",
+    "translation": "火花塞",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Sparkplug1_4",
+    "original": "Sparkplugs",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Sparkplug2_1",
+    "original": "Sparkplugs (Sport)",
+    "translation": "火花塞 (运动级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Sparkplug2_2",
+    "original": "Sparkplugs (Sport)",
+    "translation": "火花塞 (运动级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Sparkplug2_3",
+    "original": "Sparkplugs (Sport)",
+    "translation": "火花塞 (运动级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Sparkplug2_4",
+    "original": "Sparkplugs (Sport)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Sparkplug3_1",
+    "original": "Sparkplugs (Race)",
+    "translation": "火花塞 (赛级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Sparkplug3_2",
+    "original": "Sparkplugs (Race)",
+    "translation": "火花塞 (赛级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Sparkplug3_3",
+    "original": "Sparkplugs (Race)",
+    "translation": "火花塞 (赛级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Sparkplug3_4",
+    "original": "Sparkplugs (Race)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Starter1_1",
+    "original": "Starter",
+    "translation": "起动机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Starter1_2",
+    "original": "Starter",
+    "translation": "起动机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Starter1_3",
+    "original": "Starter",
+    "translation": "起动机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Starter1_4",
+    "original": "Starter",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.ToolKit",
+    "original": "Tool Kit",
+    "translation": "工具套件",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TorqueConverter1_1",
+    "original": "Torque Converter (Low Stall)",
+    "translation": "变矩器 (低档位)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TorqueConverter1_2",
+    "original": "Torque Converter (Low Stall)",
+    "translation": "变矩器 (低档位)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TorqueConverter1_3",
+    "original": "Torque Converter (Low Stall)",
+    "translation": "变矩器 (低档位)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TorqueConverter1_4",
+    "original": "Torque Converter (Low Stall)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.TorqueConverter2_1",
+    "original": "Torque Converter (Medium Stall)",
+    "translation": "变矩器 (中挡位)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TorqueConverter2_2",
+    "original": "Torque Converter (Medium Stall)",
+    "translation": "变矩器 (中挡位)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TorqueConverter2_3",
+    "original": "Torque Converter (Medium Stall)",
+    "translation": "变矩器 (中挡位)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TorqueConverter2_4",
+    "original": "Torque Converter (Medium Stall)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.TorqueConverter3_1",
+    "original": "Torque Converter (High Stall)",
+    "translation": "变矩器 (高挡位)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TorqueConverter3_2",
+    "original": "Torque Converter (High Stall)",
+    "translation": "变矩器 (高挡位)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TorqueConverter3_3",
+    "original": "Torque Converter (High Stall)",
+    "translation": "变矩器 (高挡位)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TorqueConverter3_4",
+    "original": "Torque Converter (High Stall)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Transmission1_1",
+    "original": "Transmission (3S)",
+    "translation": "变速箱 (三档)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Transmission1_2",
+    "original": "Transmission (3S)",
+    "translation": "变速箱 (三档)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Transmission1_3",
+    "original": "Transmission (3S)",
+    "translation": "变速箱 (三档)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Transmission1_4",
+    "original": "Transmission (3S)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Transmission2_1",
+    "original": "Transmission (4S)",
+    "translation": "变速箱 (四档)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Transmission2_2",
+    "original": "Transmission (4S)",
+    "translation": "变速箱 (四档)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Transmission2_3",
+    "original": "Transmission (4S)",
+    "translation": "变速箱 (四档)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Transmission2_4",
+    "original": "Transmission (4S)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Transmission3_1",
+    "original": "Transmission (HT-4S)",
+    "translation": "变速箱 (混动四档)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Transmission3_2",
+    "original": "Transmission (HT-4S)",
+    "translation": "变速箱 (混动四档)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Transmission3_3",
+    "original": "Transmission (HT-4S)",
+    "translation": "变速箱 (混动四档)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Transmission3_4",
+    "original": "Transmission (HT-4S)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Transmission4_1",
+    "original": "Transmission (5S)",
+    "translation": "变速箱 (五档)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Transmission4_2",
+    "original": "Transmission (5S)",
+    "translation": "变速箱 (五档)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Transmission4_3",
+    "original": "Transmission (5S)",
+    "translation": "变速箱 (五档)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Transmission4_4",
+    "original": "Transmission (5S)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Transmission5_1",
+    "original": "Transmission (8S)",
+    "translation": "变速箱 (八挡)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Transmission5_2",
+    "original": "Transmission (8S)",
+    "translation": "变速箱 (八挡)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Transmission5_3",
+    "original": "Transmission (8S)",
+    "translation": "变速箱 (八挡)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Transmission5_4",
+    "original": "Transmission (8S)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.WaterPump1_1",
+    "original": "Water Pump",
+    "translation": "水泵",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WaterPump1_2",
+    "original": "Water Pump",
+    "translation": "水泵",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WaterPump1_3",
+    "original": "Water Pump",
+    "translation": "水泵",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WaterPump1_4",
+    "original": "Water Pump",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_FanBelt1",
+    "original": "Fan Belt1",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_FanBelt2",
+    "original": "Fan Belt2",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_FanBelt3",
+    "original": "Fan Belt3",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_FanBelt4",
+    "original": "Fan Belt4",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_HeadGasket1",
+    "original": "Head Gasket1",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_HeadGasket2",
+    "original": "Head Gasket2",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_HeadGasket3",
+    "original": "Head Gasket3",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_HeadGasket4",
+    "original": "Head Gasket4",
+    "translation": "",
+    "stage": 0
+  }
+]

@@ -1,0 +1,116 @@
+[
+  {
+    "key": "IGUI_VehicleName67commando",
+    "original": "'67 M706 Cadillac Gage Commando",
+    "translation": "'67款M706凯迪拉克·盖奇突击队员",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName67commandoBurnt",
+    "original": "'67 M706 Cadillac Gage Commando Burnt",
+    "translation": "'67款M706凯迪拉克·盖奇突击队员 (烧毁)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName67commandoPolice",
+    "original": "'67 M706 Cadillac Gage Police",
+    "translation": "'67款M706凯迪拉克·盖奇警用突击队员",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName67commandoT50",
+    "original": "'67 M706 Cadillac Gage Commando T50",
+    "translation": "'67款M706凯迪拉克·盖奇突击队员T50型",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartV100LightGuards",
+    "original": "Light Guards",
+    "translation": "灯光防护架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartV100Toolbox",
+    "original": "Toolbox",
+    "translation": "工具箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartV100ToolboxLid",
+    "original": "Toolbox Lid",
+    "translation": "工具箱盖板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartV100Trunk",
+    "original": "Floor Storage",
+    "translation": "地板储物舱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.67commandoEngineDoor2",
+    "original": "67 M706 Commando Hood",
+    "translation": "67款M706突击队员引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.67commandoFrontDoor2",
+    "original": "67 M706 Commando Front Door",
+    "translation": "67款M706突击队员前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.67commandoLightGuards2",
+    "original": "67 M706 Commando Light Guards",
+    "translation": "67款M706突击队员灯光防护架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.67commandoMagazine",
+    "original": "67 M706 Commando Auto Manual",
+    "translation": "67款M706突击队员汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.67commandoRearDoor2",
+    "original": "67 M706 Commando Rear Door",
+    "translation": "67款M706突击队员后车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.67commandoToolboxLid2",
+    "original": "67 M706 Commando Toolbox Lid",
+    "translation": "67款M706突击队员工具箱盖板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_67commando.MakeFrontDoor",
+    "original": "Make 67 M706 Commando Front Door",
+    "translation": "制造67款M706突击队员前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_67commando.MakeHood",
+    "original": "Make 67 M706 Commando Hood",
+    "translation": "制造67款M706突击队员引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_67commando.MakeLightGuards",
+    "original": "Make 67 M706 Commando Light Guards",
+    "translation": "制造67款M706突击队员灯光防护架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_67commando.MakeRearDoor",
+    "original": "Make 67 M706 Commando Rear Door",
+    "translation": "制造67款M706突击队员后车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_67commando.MakeToolboxLid",
+    "original": "Make 67 M706 Commando Toolbox Lid",
+    "translation": "制造67款M706突击队员工具箱盖板",
+    "stage": 1
+  }
+]

@@ -1,0 +1,794 @@
+[
+  {
+    "key": "ContextMenu_BothArms",
+    "original": "Wear on Both Arms",
+    "translation": "穿在双臂上",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_BothLegs",
+    "original": "Wear on Both Legs",
+    "translation": "穿在双腿上",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Close",
+    "original": "Close Jacket",
+    "translation": "扣上夹克",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Higher",
+    "original": "Wear Higher",
+    "translation": "穿高一些",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Longer",
+    "original": "Wear Longer",
+    "translation": "穿长一些",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Lower",
+    "original": "Wear Lower",
+    "translation": "穿低一些",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_NoBelt",
+    "original": "Take off Belt",
+    "translation": "解开腰带",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_NoSuspender",
+    "original": "Take off Suspender",
+    "translation": "解开吊带",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_OneArm",
+    "original": "Wear on One Arm",
+    "translation": "只穿一条手臂",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_OneLeg",
+    "original": "Wear on One Leg",
+    "translation": "只穿一条腿",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Open",
+    "original": "Open Jacket",
+    "translation": "拉开夹克",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Shorter",
+    "original": "Wear Shorter",
+    "translation": "穿短一些",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_WearInside",
+    "original": "Wear Inside",
+    "translation": "穿在里面",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_WearOutside",
+    "original": "Wear Outside",
+    "translation": "穿在外面",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_YesBelt",
+    "original": "Put on Belt",
+    "translation": "系上腰带",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_YesSuspender",
+    "original": "Put on Suspender",
+    "translation": "系上吊带",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_FrockinCottons",
+    "original": "Frockin Cottons",
+    "translation": "Frockin棉质服饰",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_FrockinDenim",
+    "original": "Frockin Denim",
+    "translation": "Frockin牛仔装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_FrockinFishnets",
+    "original": "Frockin Fishnets",
+    "translation": "Frockin渔网袜",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_FrockinNylon",
+    "original": "Frockin Nylon",
+    "translation": "Frockin尼龙装",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClothingType_KIU0",
+    "original": "Underwear - Body Harness*",
+    "translation": "KinkItUp! 槽位0",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClothingType_KIU1",
+    "original": "Underwear - Arm Straps*",
+    "translation": "KinkItUp! 槽位1",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClothingType_KIU2",
+    "original": "Underwear - Bodysuit (Sheer)*",
+    "translation": "KinkItUp! 槽位2",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClothingType_KIU3",
+    "original": "Underwear - Full Bodysuit*",
+    "translation": "KinkItUp! 槽位3",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClothingType_KIUA",
+    "original": "Underwear - Bodysuit*",
+    "translation": "KinkItUp! 槽位A",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClothingType_KIUB",
+    "original": "Underwear - Top (Sheer)*",
+    "translation": "KinkItUp! 槽位B",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClothingType_KIUC",
+    "original": "Underwear - Arms*",
+    "translation": "KinkItUp! 槽位C",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClothingType_KIUX",
+    "original": "Corset*",
+    "translation": "KinkItUp! 槽位X",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Knitted_Cotton_Tights_1",
+    "original": "======Original Text Missing====",
+    "translation": "针织棉质紧身裤 踩脚款",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Knitted_Cotton_Tights_1_HW",
+    "original": "======Original Text Missing====",
+    "translation": "针织棉质紧身裤 踩脚款 (高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Knitted_Cotton_Tights_2",
+    "original": "======Original Text Missing====",
+    "translation": "针织棉质紧身裤",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Knitted_Cotton_Tights_2_HW",
+    "original": "======Original Text Missing====",
+    "translation": "针织棉质紧身裤 (高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shorts",
+    "original": "======Original Text Missing====",
+    "translation": "棉质热裤",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Pants_Higher",
+    "original": "======Original Text Missing====",
+    "translation": "棉质紧身裤 (较高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Pants_High",
+    "original": "======Original Text Missing====",
+    "translation": "棉质紧身裤 (高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Pants",
+    "original": "======Original Text Missing====",
+    "translation": "棉质紧身裤",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Pants_Low",
+    "original": "======Original Text Missing====",
+    "translation": "棉质紧身裤 (低腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Pants_Lower",
+    "original": "======Original Text Missing====",
+    "translation": "棉质紧身裤 (较低腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_WaistCoat",
+    "original": "======Original Text Missing====",
+    "translation": "棉质马甲",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_WaistCoat_T",
+    "original": "======Original Text Missing====",
+    "translation": "棉质马甲",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_WaistCoat_DoubleBreasted",
+    "original": "======Original Text Missing====",
+    "translation": "棉质马甲 (双排扣)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_WaistCoat_T_DoubleBreasted",
+    "original": "======Original Text Missing====",
+    "translation": "棉质马甲 (双排扣)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_PleatedSkirt",
+    "original": "======Original Text Missing====",
+    "translation": "棉质百褶裙",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_miniSkirt_HW",
+    "original": "======Original Text Missing====",
+    "translation": "棉质百褶裙 (较高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_miniSkirt_HW_1",
+    "original": "======Original Text Missing====",
+    "translation": "棉质百褶裙 (高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_MicroSkirt",
+    "original": "======Original Text Missing====",
+    "translation": "超短裙",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Skirt_Beach",
+    "original": "======Original Text Missing====",
+    "translation": "棉质沙滩裙",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Skirt_Beach_1",
+    "original": "======Original Text Missing====",
+    "translation": "棉质沙滩裙 (大胆款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Skirt1",
+    "original": "======Original Text Missing====",
+    "translation": "棉质裙子 (较高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Skirt2",
+    "original": "======Original Text Missing====",
+    "translation": "棉质裙子 (高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Skirt3",
+    "original": "======Original Text Missing====",
+    "translation": "棉质裙子 (低腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Skirt4",
+    "original": "======Original Text Missing====",
+    "translation": "棉质裙子 (较低腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_SkirtMini1",
+    "original": "======Original Text Missing====",
+    "translation": "棉质迷你裙 (较高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_SkirtMini2",
+    "original": "======Original Text Missing====",
+    "translation": "棉质迷你裙 (高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_SkirtMini3",
+    "original": "======Original Text Missing====",
+    "translation": "棉质迷你裙 (低腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_SkirtMini4",
+    "original": "======Original Text Missing====",
+    "translation": "棉质迷你裙 (较低腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_SkirtPleated1",
+    "original": "======Original Text Missing====",
+    "translation": "棉质百褶裙 (较高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_SkirtPleated2",
+    "original": "======Original Text Missing====",
+    "translation": "棉质百褶裙 (高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_SkirtPleated3",
+    "original": "======Original Text Missing====",
+    "translation": "棉质百褶裙 (低腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_SkirtPleatedMini1",
+    "original": "======Original Text Missing====",
+    "translation": "棉质百褶迷你裙 (较高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_SkirtPleatedMini2",
+    "original": "======Original Text Missing====",
+    "translation": "棉质百褶迷你裙 (高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_SkirtPleatedMini3",
+    "original": "======Original Text Missing====",
+    "translation": "棉质百褶迷你裙 (低腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Boleros",
+    "original": "======Original Text Missing====",
+    "translation": "棉质波列罗上衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Boleros_Short",
+    "original": "======Original Text Missing====",
+    "translation": "棉质波列罗上衣 (短袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Boleros_Shorter",
+    "original": "======Original Text Missing====",
+    "translation": "棉质波列罗上衣 (较短袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Top",
+    "original": "======Original Text Missing====",
+    "translation": "棉质上衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_CropTop",
+    "original": "======Original Text Missing====",
+    "translation": "棉质露脐上衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_CropTop_TINY",
+    "original": "======Original Text Missing====",
+    "translation": "棉质露脐上衣 (超短款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Top_Sleeves",
+    "original": "======Original Text Missing====",
+    "translation": "棉质上衣 (长袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_CropTop_Sleeves",
+    "original": "======Original Text Missing====",
+    "translation": "棉质露脐上衣 (长袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_CropTop_Sleeves_TINY",
+    "original": "======Original Text Missing====",
+    "translation": "棉质露脐上衣 (长袖超短款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Top_SleevesSrt",
+    "original": "======Original Text Missing====",
+    "translation": "棉质上衣 (短袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_CropTop_SleevesSrt",
+    "original": "======Original Text Missing====",
+    "translation": "棉质露脐上衣 (短袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_CropTop_SleevesSrt_TINY",
+    "original": "======Original Text Missing====",
+    "translation": "棉质露脐上衣 (短袖超短款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Top_SleevesSrter",
+    "original": "======Original Text Missing====",
+    "translation": "棉质上衣 (较短袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_CropTop_SleevesSrter",
+    "original": "======Original Text Missing====",
+    "translation": "棉质露脐上衣 (较短袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_CropTop_SleevesSrter_TINY",
+    "original": "======Original Text Missing====",
+    "translation": "棉质露脐上衣 (较短袖超短款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Leotard",
+    "original": "======Original Text Missing====",
+    "translation": "棉质连体紧身衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Leotard_MC",
+    "original": "======Original Text Missing====",
+    "translation": "棉质连体紧身衣 (中腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Leotard_HC",
+    "original": "======Original Text Missing====",
+    "translation": "棉质连体紧身衣 (高腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Leotard_Sleeves",
+    "original": "======Original Text Missing====",
+    "translation": "棉质连体紧身衣 (长袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Leotard_Sleeves_MC",
+    "original": "======Original Text Missing====",
+    "translation": "棉质连体紧身衣 (长袖中腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Leotard_Sleeves_HC",
+    "original": "======Original Text Missing====",
+    "translation": "棉质连体紧身衣 (长袖高腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Leotard_SleevesSrt",
+    "original": "======Original Text Missing====",
+    "translation": "棉质连体紧身衣 (短袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Leotard_SleevesSrt_MC",
+    "original": "======Original Text Missing====",
+    "translation": "棉质连体紧身衣 (短袖中腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Leotard_SleevesSrt_HC",
+    "original": "======Original Text Missing====",
+    "translation": "棉质连体紧身衣 (短袖高腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Leotard_SleevesSrter",
+    "original": "======Original Text Missing====",
+    "translation": "棉质连体紧身衣 (较短袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Leotard_SleevesSrter_MC",
+    "original": "======Original Text Missing====",
+    "translation": "棉质连体紧身衣 (较短袖中腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Leotard_SleevesSrter_HC",
+    "original": "======Original Text Missing====",
+    "translation": "棉质连体紧身衣 (较短袖高腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Gloves_Long",
+    "original": "======Original Text Missing====",
+    "translation": "棉质长手套",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Gloves_Long_2",
+    "original": "======Original Text Missing====",
+    "translation": "棉质手套 (长款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Gloves_Short",
+    "original": "======Original Text Missing====",
+    "translation": "棉质短手套",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Socks_ThighHigh1",
+    "original": "======Original Text Missing====",
+    "translation": "大腿袜1号",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Socks_ThighHigh2",
+    "original": "======Original Text Missing====",
+    "translation": "大腿袜2号",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Socks_ThighHigh3",
+    "original": "======Original Text Missing====",
+    "translation": "大腿袜3号",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Socks_ThighHigh4",
+    "original": "======Original Text Missing====",
+    "translation": "大腿袜4号",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Socks_KneeHigh",
+    "original": "======Original Text Missing====",
+    "translation": "过膝袜",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Socks_Longer",
+    "original": "======Original Text Missing====",
+    "translation": "加长袜",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Socks_Crew",
+    "original": "======Original Text Missing====",
+    "translation": "船袜",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Tights_1",
+    "original": "======Original Text Missing====",
+    "translation": "棉质紧身裤 踩脚款",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Tights_1_HW",
+    "original": "======Original Text Missing====",
+    "translation": "棉质紧身裤 踩脚款 (高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Tights_2",
+    "original": "======Original Text Missing====",
+    "translation": "棉质紧身裤",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Tights_2_HW",
+    "original": "======Original Text Missing====",
+    "translation": "棉质紧身裤 (高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Sheer_Shirt",
+    "original": "======Original Text Missing====",
+    "translation": "薄纱衬衫",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Sheer_Shirt_Button",
+    "original": "======Original Text Missing====",
+    "translation": "薄纱衬衫 (纽扣款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Sheer_Shirt_Belly",
+    "original": "======Original Text Missing====",
+    "translation": "薄纱衬衫 (露腹款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Denim_PleatedSkirt",
+    "original": "======Original Text Missing====",
+    "translation": "牛仔百褶迷你裙",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fitness_Leggings_Fish",
+    "original": "======Original Text Missing====",
+    "translation": "健身紧身裤 (渔网款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fitness_Leggings_Fish_HW",
+    "original": "======Original Text Missing====",
+    "translation": "健身紧身裤 (渔网款高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_FrockinSplendor2_ToyBox",
+    "original": "======Original Text Missing====",
+    "translation": "华丽玩具盒",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_FrockinSplendor2_GiftBag",
+    "original": "======Original Text Missing====",
+    "translation": "华丽礼品袋",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_FrockinSplendor2_TasterBag",
+    "original": "======Original Text Missing====",
+    "translation": "华丽长袜与短袜盒",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fitness_Leggings_Black",
+    "original": "======Original Text Missing====",
+    "translation": "健身紧身裤 (黑)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fitness_Leggings_Black_HW",
+    "original": "======Original Text Missing====",
+    "translation": "健身紧身裤 (黑色高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fitness_Leggings_Alt",
+    "original": "======Original Text Missing====",
+    "translation": "健身紧身裤 (灰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fitness_Leggings_Alt_HW",
+    "original": "======Original Text Missing====",
+    "translation": "健身紧身裤 (灰色高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fitness_Leggings_Blue",
+    "original": "======Original Text Missing====",
+    "translation": "健身紧身裤 (蓝)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fitness_Leggings_Blue_HW",
+    "original": "======Original Text Missing====",
+    "translation": "健身紧身裤 (蓝色高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fitness_Leggings_Cyan",
+    "original": "======Original Text Missing====",
+    "translation": "健身紧身裤 (青)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fitness_Leggings_Cyan_HW",
+    "original": "======Original Text Missing====",
+    "translation": "健身紧身裤 (青色高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fitness_Leggings_Nude",
+    "original": "======Original Text Missing====",
+    "translation": "健身紧身裤 (裸)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fitness_Leggings_Nude_HW",
+    "original": "======Original Text Missing====",
+    "translation": "健身紧身裤 (裸色高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fitness_Leggings_Org",
+    "original": "======Original Text Missing====",
+    "translation": "健身紧身裤 (橙)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fitness_Leggings_Org_HW",
+    "original": "======Original Text Missing====",
+    "translation": "健身紧身裤 (橙色高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fitness_Leggings_Purp",
+    "original": "======Original Text Missing====",
+    "translation": "健身紧身裤 (紫)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fitness_Leggings_Purp_HW",
+    "original": "======Original Text Missing====",
+    "translation": "健身紧身裤 (紫色高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fitness_Leggings_Red",
+    "original": "======Original Text Missing====",
+    "translation": "健身紧身裤 (红)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fitness_Leggings_Red_HW",
+    "original": "======Original Text Missing====",
+    "translation": "健身紧身裤 (红色高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fitness_Leggings_Whit",
+    "original": "======Original Text Missing====",
+    "translation": "健身紧身裤 (白)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fitness_Leggings_Whit_HW",
+    "original": "======Original Text Missing====",
+    "translation": "健身紧身裤 (白色高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fitness_Leggings_Yel",
+    "original": "======Original Text Missing====",
+    "translation": "健身紧身裤 (黄)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fitness_Leggings_Yel_HW",
+    "original": "======Original Text Missing====",
+    "translation": "健身紧身裤 (黄色高腰)",
+    "stage": 2
+  }
+]

@@ -1,0 +1,422 @@
+[
+  {
+    "key": "ContextMenu_P4ThiefExpansion_Hide",
+    "original": "Hide",
+    "translation": "隐藏",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4ThiefExpansion_Steal",
+    "original": "Steal",
+    "translation": "偷窃",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4ThiefExpansion_StopHide",
+    "original": "Stop Hide",
+    "translation": "取消隐藏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_perks_Stealing",
+    "original": "Stealing",
+    "translation": "偷窃",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_perks_Stealth",
+    "original": "Stealth",
+    "translation": "潜行",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_perks_Thief",
+    "original": "Thief",
+    "translation": "盗贼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4ThiefExpansion.P4StealingBook1",
+    "original": "Queen of Thieves - Stealing Vol. 1",
+    "translation": "窃贼女王 (偷窃篇) Vol.1",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4ThiefExpansion.P4StealingBook2",
+    "original": "Queen of Thieves - Stealing Vol. 2",
+    "translation": "窃贼女王 (偷窃篇) Vol.2",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4ThiefExpansion.P4StealingBook3",
+    "original": "Queen of Thieves - Stealing Vol. 3",
+    "translation": "窃贼女王 (偷窃篇) Vol.3",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4ThiefExpansion.P4StealingBook4",
+    "original": "Queen of Thieves - Stealing Vol. 4",
+    "translation": "窃贼女王 (偷窃篇) Vol.4",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4ThiefExpansion.P4StealingBook5",
+    "original": "Queen of Thieves - Stealing Vol. 5",
+    "translation": "窃贼女王 (偷窃篇) Vol.5",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4ThiefExpansion.P4StealthBook1",
+    "original": "Queen of Thieves - Stealth Vol. 1",
+    "translation": "窃贼女王 (隐身篇) Vol.1",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4ThiefExpansion.P4StealthBook2",
+    "original": "Queen of Thieves - Stealth Vol. 2",
+    "translation": "窃贼女王 (隐身篇) Vol.2",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4ThiefExpansion.P4StealthBook3",
+    "original": "Queen of Thieves - Stealth Vol. 3",
+    "translation": "窃贼女王 (隐身篇) Vol.3",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4ThiefExpansion.P4StealthBook4",
+    "original": "Queen of Thieves - Stealth Vol. 4",
+    "translation": "窃贼女王 (隐身篇) Vol.4",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4ThiefExpansion.P4StealthBook5",
+    "original": "Queen of Thieves - Stealth Vol. 5",
+    "translation": "窃贼女王 (隐身篇) Vol.5",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4ThiefExpansion.P4ThiefBook1",
+    "original": "Queen of Thieves - Stealth Arc",
+    "translation": "窃贼女王 (隐身篇)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4ThiefExpansion.P4ThiefBook2",
+    "original": "Queen of Thieves - Stealing Arc",
+    "translation": "窃贼女王 (偷窃篇)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4CopyContentStealing1",
+    "original": "Copy The Content - Vol.1",
+    "translation": "抄录内容 (Vol.1)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4CopyContentStealing2",
+    "original": "Copy The Content - Vol.2",
+    "translation": "抄录内容 (Vol.2)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4CopyContentStealing3",
+    "original": "Copy The Content - Vol.3",
+    "translation": "抄录内容 (Vol.3)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4CopyContentStealing4",
+    "original": "Copy The Content - Vol.4",
+    "translation": "抄录内容 (Vol.4)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4CopyContentStealing5",
+    "original": "Copy The Content - Vol.5",
+    "translation": "抄录内容 (Vol.5)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4CopyContentStealth1",
+    "original": "Copy The Content - Vol.1",
+    "translation": "抄录内容 (Vol.1)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4CopyContentStealth2",
+    "original": "Copy The Content - Vol.2",
+    "translation": "抄录内容 (Vol.2)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4CopyContentStealth3",
+    "original": "Copy The Content - Vol.3",
+    "translation": "抄录内容 (Vol.3)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4CopyContentStealth4",
+    "original": "Copy The Content - Vol.4",
+    "translation": "抄录内容 (Vol.4)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4CopyContentStealth5",
+    "original": "Copy The Content - Vol.5",
+    "translation": "抄录内容 (Vol.5)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_P4ThiefExpansion_MultiplierConfigStealing",
+    "original": "Stealing XP Multiplier",
+    "translation": "偷窃技能经验倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_P4ThiefExpansion_MultiplierConfigStealing_tooltip",
+    "original": "Rate at which Stealing skill levels up. (Global Multiplier must be unchecked)",
+    "translation": "设置偷窃技能的升级速度 (需禁用全局经验倍率才能生效)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_P4ThiefExpansion_MultiplierConfigStealth",
+    "original": "Stealth XP Multiplier",
+    "translation": "潜行技能经验倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_P4ThiefExpansion_MultiplierConfigStealth_tooltip",
+    "original": "Rate at which Stealth skill levels up. (Global Multiplier must be unchecked)",
+    "translation": "设置隐身技能的升级速度 (需禁用全局经验倍率才能生效)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_P4ThiefExpansion_WorldSpawn",
+    "original": "Thief Books World Spawn",
+    "translation": "窃贼技能书世界生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_P4ThiefExpansion_WorldSpawn_tooltip",
+    "original": "Enables world spawn for Thief Books.",
+    "translation": "启用窃贼技能书的世界生成功能。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BookTitle_Stealing",
+    "original": "Stealing",
+    "translation": "偷窃",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BookTitle_Stealth",
+    "original": "Stealth",
+    "translation": "隐身",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_P4ThiefBook1",
+    "original": "The Legend of Wiv, the Thief Who Lived in Britannia.<br>It is said that everything about her mastery of stealth is recorded here...",
+    "translation": "记载了在不列颠尼亚生活的盗贼少女薇芙的传说。<br>据说这里记录了她关于「隐身」的全部技巧...",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_P4ThiefBook2",
+    "original": "The Legend of Wiv, the Thief Who Lived in Britannia.<br>It is said that everything about her mastery of stealing is recorded here...",
+    "translation": "记载了在不列颠尼亚生活的盗贼少女薇芙的传说。<br>据说这里记录了她关于「偷窃」的全部技巧...",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Common_MustWait",
+    "original": "You must wait to perform another action.",
+    "translation": "请稍等片刻再使用该能力。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Options_ShowStealingLancher_Name",
+    "original": "Show Stealing Button",
+    "translation": "显示偷窃按钮",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Options_ShowStealingLancher_Tooltip",
+    "original": "A button to attempt stealing will be shown on the screen. Requires restart after changing.",
+    "translation": "在屏幕上显示尝试偷窃的按钮。更改后需要重启游戏。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Options_ShowStealingMenu_Name",
+    "original": "Show Stealing Menu",
+    "translation": "显示偷窃菜单",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Options_ShowStealingMenu_Tooltip",
+    "original": "A \\\"Steal\\\" command will be shown in the context menu.",
+    "translation": "在右键菜单中显示「偷窃」命令。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Options_ShowStealthLancher_Name",
+    "original": "Show Stealth Button",
+    "translation": "显示隐身按钮",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Options_ShowStealthLancher_Tooltip",
+    "original": "A button to toggle stealth mode will be shown on the screen. Requires restart after changing.",
+    "translation": "在屏幕上显示切换隐身状态的按钮。更改后需要重启游戏。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Options_ShowStealthMenu_Name",
+    "original": "Show Stealth Menu",
+    "translation": "显示隐身菜单",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Options_ShowStealthMenu_Tooltip",
+    "original": "A \\\"Hide\\\" command will be shown in the context menu.",
+    "translation": "在右键菜单中显示「隐藏」命令。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Options_SoundVolumeStealingFumble_Name",
+    "original": "Sound Volume (Stealing Fumble)",
+    "translation": "音效音量 (偷窃失误时)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Options_SoundVolumeStealingFumble_Tooltip",
+    "original": "You can adjust the sound volume when stealing is fumbled.",
+    "translation": "可调整偷窃发出声响时的音效音量。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Options_SoundVolumeStealingSuccess_Name",
+    "original": "Sound Volume (Stealing Success)",
+    "translation": "音效音量 (偷窃成功时)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Options_SoundVolumeStealingSuccess_Tooltip",
+    "original": "You can adjust the sound volume when stealing succeeds.",
+    "translation": "可调整偷窃成功时的音效音量。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Options_SoundVolumeStealthOff_Name",
+    "original": "Sound Volume (Stealth Off)",
+    "translation": "音效音量 (隐身关闭时)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Options_SoundVolumeStealthOff_Tooltip",
+    "original": "You can adjust the sound volume when stealth is off.",
+    "translation": "可调整关闭隐身时的音效音量。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Options_SoundVolumeStealthOn_Name",
+    "original": "Sound Volume (Stealth On)",
+    "translation": "音效音量 (隐身开启时)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Options_SoundVolumeStealthOn_Tooltip",
+    "original": "You can adjust the sound volume when stealth is on.",
+    "translation": "可调整开启隐身时的音效音量。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Options_StealthAlpha_Name",
+    "original": "Transparency During Stealth",
+    "translation": "隐身时透明度",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Options_StealthAlpha_Tooltip",
+    "original": "You can change the character's transparency when stealth is active.<br>0=Fully transparent 10=No transparency",
+    "translation": "可调整隐身时角色的透明度。<br>0=完全透明 10=不透明",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Stealing_AlreadyStolen",
+    "original": "Maybe the target have no item to steal...",
+    "translation": "目标身上空无一物...",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Stealing_Failed",
+    "original": "You fail to steal the item.",
+    "translation": "偷窃失败。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Stealing_Fumbled",
+    "original": "I made a loud noise !",
+    "translation": "发出了巨大声响！",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Stealing_MustNeared",
+    "original": "You must be standing next to the target to steal it.",
+    "translation": "必须紧贴目标才能偷窃。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Stealing_NoTarget",
+    "original": "No target found.",
+    "translation": "没有可偷窃目标。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Stealing_OnVehicle",
+    "original": "Trying to steal while still in the car, are you?",
+    "translation": "难道你想在车上行窃？",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Stealing_Succeeded",
+    "original": "You succesfully steal the item.",
+    "translation": "偷窃成功。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Stealth_Failed",
+    "original": "You can't seem to hide right now.",
+    "translation": "隐藏身形失败。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Stealth_Revealed",
+    "original": "You have been revealed !",
+    "translation": "身形暴露了！",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4ThiefExpansion_Stealth_Succeeded",
+    "original": "You have hidden yourself well.",
+    "translation": "已隐藏身形。",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_Burglar",
+    "original": "Thief",
+    "translation": "窃贼",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_burglar",
+    "original": "Can steal, stealth move, and hotwire vehicles, less chance of breaking the lock of a window.",
+    "translation": "可以偷窃物品、隐藏身形移动。<br>能够直接启动车辆引擎。<br>破坏窗户时降低发出声响的概率。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BurglarDesc",
+    "original": "Can steal, stealth move, and hotwire vehicles, less chance of breaking the lock of a window.",
+    "translation": "可以偷窃物品、隐藏身形移动。<br>能够直接启动车辆引擎。<br>破坏窗户时降低发出声响的概率。",
+    "stage": 1
+  }
+]

@@ -1,0 +1,710 @@
+[
+  {
+    "key": "ContextMenu_ChangeRemoteID",
+    "original": "Change Remote ID",
+    "translation": "修改遥控器ID",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Close_Door_with_Remote",
+    "original": "Close door with remote",
+    "translation": "用遥控器关门",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Connect_device_to_the_power_grid",
+    "original": "Connect device to the power grid",
+    "translation": "将设备接入电网",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Disconnect_device_from_the_power_grid",
+    "original": "Disonnect device to the power grid",
+    "translation": "断开设备与电网的连接",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_I_need_to_be_closer_to_the_door_to_install_this",
+    "original": "I need to be closer to install this",
+    "translation": "我得靠近些来安装这个",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Install_Remote_Door_Motor",
+    "original": "Install remote door motor",
+    "translation": "安装遥控式门电机",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Linked_door_to_Remote",
+    "original": "Linked door to remote",
+    "translation": "已将门绑定到遥控",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Open_Door_with_Remote",
+    "original": "Open door with Remote",
+    "translation": "用遥控器开门",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Remove_Doormotor",
+    "original": "Remove Doormotor",
+    "translation": "拆除门电机",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_newIDRemote",
+    "original": "New ID for Remote",
+    "translation": "遥控器的新ID",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_newNameRemote",
+    "original": "New Name for Remote",
+    "translation": "遥控器的新名称",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_renameRemote",
+    "original": "Rename Remote",
+    "translation": "重命名遥控器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.AdvancedNoiseMakerRemoteV1",
+    "original": "Med. Range Noisemaker w. Remote Receiver",
+    "translation": "中距离噪音发生器+遥控接收器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.AdvancedNoiseMakerRemoteV2",
+    "original": "Far Range Noisemaker w. Remote Receiver",
+    "translation": "远距离噪音发生器+遥控接收器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.AdvancedNoiseMakerRemoteV3",
+    "original": "Portable House Alarm w. Remote Receiver",
+    "translation": "便携式房屋报警器+遥控接收器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.AdvancedNoiseMakerSensorV1",
+    "original": "Medium Range Noisemaker with Sensor",
+    "translation": "中距离噪音发生器+传感器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.AdvancedNoiseMakerSensorV2",
+    "original": "Far Range Noisemaker with Sensor",
+    "translation": "远距离噪音发生器+传感器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.AdvancedNoiseMakerSensorV3",
+    "original": "Portable House Alarm with Sensor",
+    "translation": "便携式房屋报警器+传感器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.AdvancedNoiseMakerV1",
+    "original": "Medium Range Noisemaker",
+    "translation": "中距离噪音发生器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.AdvancedNoiseMakerV2",
+    "original": "Far Range Noise Maker",
+    "translation": "远距离噪音发生器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.AdvancedNoiseMakerV3",
+    "original": "Portable House Alarm",
+    "translation": "便携式房屋报警器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.AdvancedRemoteCraftedV1",
+    "original": "Low Range Remote Control",
+    "translation": "近距离遥控",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.AdvancedRemoteCraftedV2",
+    "original": "Medium Range Remote Control",
+    "translation": "中距离遥控",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.AdvancedRemoteCraftedV3",
+    "original": "Far Range Remote Control",
+    "translation": "远距离遥控",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.BeginnerElectronicsKit",
+    "original": "Beginner Electronics Kit",
+    "translation": "入门电子零件套装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.CircuitDiagramAmplifier",
+    "original": "Amplifier Circuit Diagram",
+    "translation": "放大器电路图",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.CircuitDiagramHamRadio",
+    "original": "Ham Radio Circuit Diagram",
+    "translation": "业余无线电电路图",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.CircuitDiagramRadio",
+    "original": "Radio Circuit Diagram",
+    "translation": "无线电电路图",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.CircuitDiagramWalkieTalkie",
+    "original": "Walkie Talkie Circuit Diagram",
+    "translation": "对讲机电路图",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.ElectronicsDismantleMagazine",
+    "original": "How to Reverse Engineer Electrical Devices",
+    "translation": "如何对电气设备进行逆向工程",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.Happymix",
+    "original": "Yeen Beans and Oternoses",
+    "translation": "糖豆与脆片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.ManualANoisemakerV1",
+    "original": "Amplifiers and their use in Circuits",
+    "translation": "放大器与其在电路中的应用",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.ManualANoisemakerV2",
+    "original": "Burgelar Alarm Setup and Wiring Diagram",
+    "translation": "防盗铃的安装及电路图",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.ManualMotionSensor",
+    "original": "Motion Sensor - Manual with Wiring Diagram",
+    "translation": "运动传感器-带电路图的说明书",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.ManualRemote",
+    "original": "Remotes - Manual with Wiring Diagram",
+    "translation": "遥控器-带电路图的说明书",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.ManualTV",
+    "original": "TV's- Manuals andh Wiring Diagrams",
+    "translation": "电视机机-带电路图的说明书",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.Otternoses",
+    "original": "Otternoses",
+    "translation": "脆片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.RadioUpgradeMag1",
+    "original": "Radios - Instruction Manuals and Circuits",
+    "translation": "无线电-使用手册及电路图",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.RadioUpgradeMag2",
+    "original": "Walkie Talkies - Instruction Manuals and Circuits",
+    "translation": "对讲机-使用手册及电路图",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.RadioUpgradeMag3",
+    "original": "Ham Radios - Instruction Manuals and Circuits",
+    "translation": "业余无线电-使用手册及电路图",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.RemoteDoormotor",
+    "original": "Remote Door-Motor",
+    "translation": "遥控式门电机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.YeenBeans",
+    "original": "Yeen Beans",
+    "translation": "糖豆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Assemble_an_old_Television",
+    "original": "Assemble an old Television",
+    "translation": "组装老电视机",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Build_Air_Conditioning",
+    "original": "Build Air Conditioning",
+    "translation": "组装空调",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Build_Headphones",
+    "original": "Build Headphones",
+    "translation": "组装耳机",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Far_Range_Remote_Control",
+    "original": "Craft Far Range Remote Control",
+    "translation": "合成远距离遥控器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Home_Alarm",
+    "original": "Craft Home Alarm",
+    "translation": "合成房屋报警器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Low_Range_Remote_Control",
+    "original": "Craft Low Range Remote Control",
+    "translation": "合成近距离遥控器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Medium_Range_Remote_Control",
+    "original": "Craft Medium Range Remote Control",
+    "translation": "合成中距离遥控器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Motion_Sensor",
+    "original": "Craft Motion Sensor",
+    "translation": "合成运动传感器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Remote_Door-_Motor",
+    "original": "Craft Remote Door- Motor",
+    "translation": "合成遥控式门电机",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Speaker",
+    "original": "Craft Speaker",
+    "translation": "合成扬声器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Disassamble_Motion_Sensor",
+    "original": "Disassamble Motion Sensor",
+    "translation": "拆解运动传感器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Disassamble_Motion_Sensor_2",
+    "original": "Disassamble Motion Sensor 2",
+    "translation": "拆解运动传感器2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Disassamble_Motion_Sensor_3",
+    "original": "Disassamble Motion Sensor 3",
+    "translation": "拆解运动传感器3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Disassamble_Motion_Sensor_4",
+    "original": "Disassamble Motion Sensor 4",
+    "translation": "拆解运动传感器4",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Disassamble_Motion_Sensor_5",
+    "original": "Disassamble Motion Sensor 5",
+    "translation": "拆解运动传感器5",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Disassamble_Motion_Sensor_6",
+    "original": "Disassamble Motion Sensor 6",
+    "translation": "拆解运动传感器6",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Disassamble_Motion_Sensor_7",
+    "original": "Disassamble Motion Sensor 7",
+    "translation": "拆解运动传感器7",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Disassamble_Remote_Receiver",
+    "original": "Disassamble Remote Receiver",
+    "translation": "拆解遥控接收器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Disassamble_Remote_Receiver_2",
+    "original": "Disassamble Remote Receiver 2",
+    "translation": "拆解遥控接收器2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Disassamble_Remote_Receiver_3",
+    "original": "Disassamble Remote Receiver 3",
+    "translation": "拆解遥控接收器3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Disassamble_Timer",
+    "original": "Disassamble Timer",
+    "translation": "拆解计时器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_Improvised_Ham_Radio",
+    "original": "Dismantle Improvised Ham Radio",
+    "translation": "拆解临时业余无线电",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_Improvised_Radio",
+    "original": "Dismantle Improvised Radio",
+    "translation": "拆解临时无线电",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_Makeshift_Walkie-Talkie",
+    "original": "Dismantle Makeshift Walkie-Talkie",
+    "translation": "拆解临时对讲机",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_Noise_Maker",
+    "original": "Dismantle Noise Maker",
+    "translation": "拆解噪音发生器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_Noise_Maker_2",
+    "original": "Dismantle Noise Maker 2",
+    "translation": "拆解噪音发生器2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_Noise_Maker_3",
+    "original": "Dismantle Noise Maker 3",
+    "translation": "拆解噪音发生器3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_Noise_Maker_4",
+    "original": "Dismantle Noise Maker 4",
+    "translation": "拆解噪音发生器4",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_Remote",
+    "original": "Dismantle Remote",
+    "translation": "拆解遥控器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_Remote\t2",
+    "original": "Dismantle Remote\t2",
+    "translation": "拆解遥控器2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_Remote\t3",
+    "original": "Dismantle Remote\t3",
+    "translation": "拆解遥控器3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_Remote\t4",
+    "original": "Dismantle Remote\t4",
+    "translation": "拆解遥控器4",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_and_Study_Ham_Radio",
+    "original": "Dismantle and Study Ham Radio",
+    "translation": "拆解并学习业余无线电",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_and_Study_MotionSensor",
+    "original": "Dismantle and Study Motion Sensor",
+    "translation": "拆解并学习运动传感器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_and_Study_Radio",
+    "original": "Dismantle and Study Radio",
+    "translation": "拆解并学习无线电",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_and_Study_Remote",
+    "original": "Dismantle and Study Remote",
+    "translation": "拆解并学习遥控器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_and_Study_Speaker",
+    "original": "Dismantle and Study Speaker",
+    "translation": "拆解并学习扬声器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_and_Study_Walkie_Talkie",
+    "original": "Dismantle and Study Walkie Talkie",
+    "translation": "拆解并学习对讲机",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Far-R_Noisemaker_w._Remote_Receiver",
+    "original": "Far-R Noisemaker w.  Remote Receiver",
+    "translation": "远距离噪音发生器+遥控接收器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Far-R_Noisemaker_with_Motion_Sensor",
+    "original": "Far-R Noisemaker with Motion Sensor",
+    "translation": "远距离噪音发生器+运动传感器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Improvise_Remote",
+    "original": "Improvise Remote",
+    "translation": "临时遥控器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Far_Range_Noisemaker",
+    "original": "Make Far Range Noisemaker",
+    "translation": "合成远距离噪音发生器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Medium_Range_Noisemaker",
+    "original": "Make Medium Range Noisemaker",
+    "translation": "合成中距离噪音发生器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Portable_House_Alarm",
+    "original": "Make Portable House Alarm",
+    "translation": "合成便携式房屋报警器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Med-R_Noisemaker_w._Remote_Receiver",
+    "original": "Med-R Noisemaker w.  Remote Receiver",
+    "translation": "中距离噪音发生器+遥控接收器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Med-R_Noisemaker_with_Motion_Sensor",
+    "original": "Med-R Noisemaker with Motion Sensor",
+    "translation": "中距离噪音发生器+运动传感器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Mix_Otternoses_with_Yeenbeans",
+    "original": "Mix Otternoses with Yeenbeans",
+    "translation": "混合糖豆与脆片",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Portable_Housealarm_w._Remote_Receiver",
+    "original": "Portable Housealarm w.  Remote Receiver",
+    "translation": "便携式房屋报警器+遥控接收器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Portable_Housealarm_with_Motion_Sensor",
+    "original": "Portable Housealarm with Motion Sensor",
+    "translation": "便携式房屋报警器+运动传感器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Practice_with_Electronics_Kit",
+    "original": "Practice with Electronics Kit",
+    "translation": "用电子零件套装进行练习",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Rebuild_Car_Battery_Heavy-Duty",
+    "original": "Rebuild Car Battery Heavy-Duty",
+    "translation": "组装重型汽车电池",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Rebuild_Car_Battery_Sport",
+    "original": "Rebuild Car Battery Sport",
+    "translation": "组装运动型汽车电池",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Rebuild_Car_Battery_Standard",
+    "original": "Rebuild Car Battery Standard",
+    "translation": "组装标准型汽车电池",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Regenerate_Car_Battery_Heavy-Duty",
+    "original": "Regenerate Car Battery Heavy-Duty",
+    "translation": "回收重型汽车电池",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Regenerate_Car_Battery_Sport",
+    "original": "Regenerate Car Battery Sport",
+    "translation": "回收运动型汽车电池",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Regenerate_Car_Battery_Standard",
+    "original": "Regenerate Car Battery Standard",
+    "translation": "回收标准型汽车电池",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Sort_Electrical_Scraps",
+    "original": "Sort Electrical Scraps",
+    "translation": "整理电子废料",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Upgrade_Ham_Radio",
+    "original": "Upgrade Ham Radio",
+    "translation": "升级业余无线电",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Upgrade_Ham_Radio_2",
+    "original": "Upgrade Ham Radio 2",
+    "translation": "升级业余无线电2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Upgrade_Ham_Radio_3",
+    "original": "Upgrade Ham Radio 3",
+    "translation": "升级业余无线电3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Upgrade_Radio",
+    "original": "Upgrade Radio",
+    "translation": "升级无线电",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Upgrade_Radio_2",
+    "original": "Upgrade Radio 2",
+    "translation": "升级无线电2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Upgrade_Walkie_Talkie",
+    "original": "Upgrade Walkie Talkie",
+    "translation": "升级对讲机",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Upgrade_Walkie_Talkie_2",
+    "original": "Upgrade Walkie Talkie 2",
+    "translation": "升级对讲机2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Upgrade_Walkie_Talkie_3",
+    "original": "Upgrade Walkie Talkie 3",
+    "translation": "升级对讲机3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Upgrade_Walkie_Talkie_4",
+    "original": "Upgrade Walkie Talkie 4",
+    "translation": "升级对讲机4",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Upgrade_to_Premium_Television",
+    "original": "Upgrade to Premium Television",
+    "translation": "升级至高级电视机",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Upgrade_to_Standard_Television",
+    "original": "Upgrade to Standard Television",
+    "translation": "升级至标准电视机",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Write_documentation_about_Amplifiers",
+    "original": "Write documentation about Amplifiers",
+    "translation": "放大器接线指南",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Write_documentation_about_Ham_Radios",
+    "original": "Write documentation about Ham Radios",
+    "translation": "业余无线电接线指南",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Write_documentation_about_Radios",
+    "original": "Write documentation about Radios",
+    "translation": "无线电接线指南",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Write_documentation_about_Walkie_Talkies",
+    "original": "Write documentation about Walkie Talkies",
+    "translation": "对讲机接线指南",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_BetterElectronics",
+    "original": "Better Electronics",
+    "translation": "更好的电器",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_Toggle_Remote",
+    "original": "Toggle First Remote",
+    "translation": "启用第一个遥控器",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_Toggle_Remote1",
+    "original": "Toggle Second Remote",
+    "translation": "启用第二个遥控器",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_Toggle_Remote2",
+    "original": "Toggle Third Remote",
+    "translation": "启用第三个遥控器",
+    "stage": 1
+  }
+]

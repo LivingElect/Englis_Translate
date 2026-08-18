@@ -1,0 +1,38 @@
+[
+  {
+    "key": "Sandbox_NepNSC",
+    "original": "No Stress From Tree Chopping",
+    "translation": "砍树无压力",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NepNSCDamageMult",
+    "original": "Damage multiplier",
+    "translation": "伤害倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NepNSCDamageMult_tooltip",
+    "original": "Multiply the damge done per-hit",
+    "translation": "每次砍伐的伤害倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NepNSCDebugMode",
+    "original": "Enable debug mode",
+    "translation": "调试模式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NepNSCDebugMode_tooltip",
+    "original": "Prints additional debug information to console",
+    "translation": "在控制台打印额外调试信息",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NepNSCInstakill",
+    "original": "Fell the mightiest of trees with a single blow!",
+    "translation": "秒杀",
+    "stage": 1
+  }
+]

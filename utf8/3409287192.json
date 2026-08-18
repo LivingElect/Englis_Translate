@@ -1,0 +1,308 @@
+[
+  {
+    "key": "IGUI_VehicleName84jeepXJ2",
+    "original": "'84 Jeep Cherokee XJ 2-door",
+    "translation": "'84款吉普切诺基XJ双门版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName84jeepXJ4",
+    "original": "'84 Jeep Cherokee XJ 4-door",
+    "translation": "'84款吉普切诺基XJ四门版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName84jeepXJksp",
+    "original": "'84 Jeep Cherokee XJ KSP",
+    "translation": "'84款吉普切诺基XJ州警版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName84jeepXJpd",
+    "original": "'84 Jeep Cherokee XJ Police",
+    "translation": "'84款吉普切诺基XJ警用版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName84jeepXJranger",
+    "original": "'84 Jeep Cherokee XJ Ranger",
+    "translation": "'84款吉普切诺基XJ护林员版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartJP84Roofrack",
+    "original": "Roofrack Storage",
+    "translation": "车顶储物架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartJP84Trunk",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.84jeepXJBackSideWindow2",
+    "original": "84 Jeep Cherokee XJ Back Side Window",
+    "translation": "84款吉普切诺基XJ尾部侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.84jeepXJBackWindowArmor",
+    "original": "84 Jeep Cherokee XJ Back Window Armor",
+    "translation": "84款吉普切诺基XJ尾部车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.84jeepXJBullbarFrontA",
+    "original": "84 Jeep Cherokee XJ Front Bullbar",
+    "translation": "84款吉普切诺基XJ前防撞杆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.84jeepXJBumperFront0",
+    "original": "84 Jeep Cherokee XJ Front Bumper",
+    "translation": "84款吉普切诺基XJ前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.84jeepXJBumperFrontA",
+    "original": "84 Jeep Cherokee XJ Front Push Bumper",
+    "translation": "84款吉普切诺基XJ前推撞保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.84jeepXJBumperRear0",
+    "original": "84 Jeep Cherokee XJ Rear Bumper",
+    "translation": "84款吉普切诺基XJ后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.84jeepXJEngineDoor2",
+    "original": "84 Jeep Cherokee XJ Hood",
+    "translation": "84款吉普切诺基XJ引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.84jeepXJFrontDoor2",
+    "original": "84 Jeep Cherokee XJ Front Door",
+    "translation": "84款吉普切诺基XJ前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.84jeepXJFrontSideWindow2",
+    "original": "84 Jeep Cherokee XJ Front Side Window",
+    "translation": "84款吉普切诺基XJ前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.84jeepXJFrontWindowArmor",
+    "original": "84 Jeep Cherokee XJ Front Window Armor",
+    "translation": "84款吉普切诺基XJ前车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.84jeepXJMagazine",
+    "original": "84 Jeep Cherokee XJ Auto Manual",
+    "translation": "84款吉普切诺基XJ汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.84jeepXJRearDoor2",
+    "original": "84 Jeep Cherokee XJ Rear Door",
+    "translation": "84款吉普切诺基XJ后车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.84jeepXJRearSideWindow2",
+    "original": "84 Jeep Cherokee XJ Rear Side Window",
+    "translation": "84款吉普切诺基XJ后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.84jeepXJRearWindowArmor",
+    "original": "84 Jeep Cherokee XJ Rear Window Armor",
+    "translation": "84款吉普切诺基XJ后车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.84jeepXJRearWindshield2",
+    "original": "84 Jeep Cherokee XJ Rear Windshield",
+    "translation": "84款吉普切诺基XJ后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.84jeepXJRoofrack2",
+    "original": "84 Jeep Cherokee XJ Roofrack",
+    "translation": "84款吉普切诺基XJ车顶架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.84jeepXJSeatFront2",
+    "original": "84 Jeep Cherokee XJ Front Seat",
+    "translation": "84款吉普切诺基XJ前座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.84jeepXJSeatRear2",
+    "original": "84 Jeep Cherokee XJ Rear Seat",
+    "translation": "84款吉普切诺基XJ后座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.84jeepXJTrunkDoor2",
+    "original": "84 Jeep Cherokee XJ Trunk Lid",
+    "translation": "84款吉普切诺基XJ后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.84jeepXJWindshield2",
+    "original": "84 Jeep Cherokee XJ Windshield",
+    "translation": "84款吉普切诺基XJ挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.84jeepXJWindshieldArmor",
+    "original": "84 Jeep Cherokee XJ Windshield Armor",
+    "translation": "84款吉普切诺基XJ挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.84jeepXJWindshieldRearArmor",
+    "original": "84 Jeep Cherokee XJ Rear Windshield Armor",
+    "translation": "84款吉普切诺基XJ后挡风装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84jeepXJ.MakeBackSideWindow",
+    "original": "Make 84 Jeep Cherokee XJ Back Side Window",
+    "translation": "制造84款吉普切诺基XJ后角窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84jeepXJ.MakeBackWindowArmor",
+    "original": "Make 84 Jeep Cherokee XJ Back Window Armor",
+    "translation": "制造84款吉普切诺基XJ后角窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84jeepXJ.MakeFrontBullbar",
+    "original": "Make 84 Jeep Cherokee XJ Front Bullbar",
+    "translation": "制造84款吉普切诺基XJ前牛栏杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84jeepXJ.MakeFrontBumper",
+    "original": "Make 84 Jeep Cherokee XJ Front Bumper",
+    "translation": "制造84款吉普切诺基XJ前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84jeepXJ.MakeFrontDoor",
+    "original": "Make 84 Jeep Cherokee XJ Front Door",
+    "translation": "制造84款吉普切诺基XJ前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84jeepXJ.MakeFrontPushBumper",
+    "original": "Make 84 Jeep Cherokee XJ Front Push Bumper",
+    "translation": "制造84款吉普切诺基XJ前推撞杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84jeepXJ.MakeFrontSeat",
+    "original": "Make 84 Jeep Cherokee XJ Front Seat",
+    "translation": "制造84款吉普切诺基XJ前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84jeepXJ.MakeFrontSideWindow",
+    "original": "Make 84 Jeep Cherokee XJ Front Side Window",
+    "translation": "制造84款吉普切诺基XJ前侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84jeepXJ.MakeFrontWindowArmor",
+    "original": "Make 84 Jeep Cherokee XJ Front Window Armor",
+    "translation": "制造84款吉普切诺基XJ前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84jeepXJ.MakeFrontWindshield",
+    "original": "Make 84 Jeep Cherokee XJ Front Windshield",
+    "translation": "制造84款吉普切诺基XJ前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84jeepXJ.MakeFrontWindshieldArmor",
+    "original": "Make 84 Jeep Cherokee XJ Front Windshield Armor",
+    "translation": "制造84款吉普切诺基XJ前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84jeepXJ.MakeHood",
+    "original": "Make 84 Jeep Cherokee XJ Hood",
+    "translation": "制造84款吉普切诺基XJ发动机盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84jeepXJ.MakeRearBumper",
+    "original": "Make 84 Jeep Cherokee XJ Rear Bumper",
+    "translation": "制造84款吉普切诺基XJ后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84jeepXJ.MakeRearDoor",
+    "original": "Make 84 Jeep Cherokee XJ Rear Door",
+    "translation": "制造84款吉普切诺基XJ后车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84jeepXJ.MakeRearSeat",
+    "original": "Make 84 Jeep Cherokee XJ Rear Seat",
+    "translation": "制造84款吉普切诺基XJ后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84jeepXJ.MakeRearSideWindow",
+    "original": "Make 84 Jeep Cherokee XJ Rear Side Window",
+    "translation": "制造84款吉普切诺基XJ后侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84jeepXJ.MakeRearWindowArmor",
+    "original": "Make 84 Jeep Cherokee XJ Rear Window Armor",
+    "translation": "制造84款吉普切诺基XJ后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84jeepXJ.MakeRearWindshield",
+    "original": "Make 84 Jeep Cherokee XJ Rear Windshield",
+    "translation": "制造84款吉普切诺基XJ后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84jeepXJ.MakeRearWindshieldArmor",
+    "original": "Make 84 Jeep Cherokee XJ Rear Windshield Armor",
+    "translation": "制造84款吉普切诺基XJ后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84jeepXJ.MakeRoofrack",
+    "original": "Make 84 Jeep Cherokee XJ Roofrack",
+    "translation": "制造84款吉普切诺基XJ车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84jeepXJ.MakeTire",
+    "original": "Make 84 Jeep Cherokee XJ Tire",
+    "translation": "制造84款吉普切诺基XJ轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84jeepXJ.MakeTrunkLid",
+    "original": "Make 84 Jeep Cherokee XJ Trunk Lid",
+    "translation": "制造84款吉普切诺基XJ后备箱盖",
+    "stage": 1
+  }
+]

@@ -1,0 +1,206 @@
+[
+  {
+    "key": "ItemName_Base.AppledriedTrex",
+    "original": "Apple (Dried)",
+    "translation": "脱水苹果",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BananadriedTrex",
+    "original": "Banana (Dried)",
+    "translation": "脱水香蕉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BerrydriedTrex",
+    "original": "Berry (Dried)",
+    "translation": "脱水浆果",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CherrydriedTrex",
+    "original": "Cherry (Dried)",
+    "translation": "脱水樱桃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CookAppledriedTrex",
+    "original": "Baking Tray with Apple",
+    "translation": "脱水苹果片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CookBananadriedTrex",
+    "original": "Baking Tray with Banana",
+    "translation": "脱水香蕉片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CookBerrydriedTrex",
+    "original": "Baking Tray with Berry",
+    "translation": "脱水浆果片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CookCherrydriedTrex",
+    "original": "Baking Tray with Cherry",
+    "translation": "脱水樱桃片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CookGrapefruitdriedTrex",
+    "original": "Baking Tray with Grapefruit",
+    "translation": "脱水葡萄柚片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CookGrapesdriedTrex",
+    "original": "Baking Tray with Grapes",
+    "translation": "脱水葡萄片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CookLemondriedTrex",
+    "original": "Baking Tray with Lemon",
+    "translation": "脱水柠檬片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CookLimedriedTrex",
+    "original": "Baking Tray with Lime",
+    "translation": "脱水青柠片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CookMangodriedTrex",
+    "original": "Baking Tray with Mango",
+    "translation": "脱水芒果片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CookOrangedriedTrex",
+    "original": "Baking Tray with Orange",
+    "translation": "脱水橙子片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CookPeachdriedTrex",
+    "original": "Baking Tray with Peach",
+    "translation": "脱水桃子片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CookPeardriedTrex",
+    "original": "Baking Tray with Pear",
+    "translation": "脱水梨片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CookPineappledriedTrex",
+    "original": "Baking Tray with Pineapple",
+    "translation": "脱水菠萝片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CookStrewberriedriedTrex",
+    "original": "Baking Tray with Strawberries",
+    "translation": "脱水草莓片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GrapefruitdriedTrex",
+    "original": "Grapefruit (Dried)",
+    "translation": "脱水葡萄柚",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GrapesdriedTrex",
+    "original": "Grapes (Dried)",
+    "translation": "脱水葡萄",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.LemondriedTrex",
+    "original": "Lemon (Dried)",
+    "translation": "脱水柠檬",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.LimedriedTrex",
+    "original": "Lime (Dried)",
+    "translation": "脱水青柠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MangodriedTrex",
+    "original": "Mango (Dried)",
+    "translation": "脱水芒果",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.OrangedriedTrex",
+    "original": "Orange (Dried)",
+    "translation": "脱水橙子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PeachdriedTrex",
+    "original": "Peach (Dried)",
+    "translation": "脱水桃子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PeardriedTrex",
+    "original": "Pear (Dried)",
+    "translation": "脱水梨",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PineappledriedTrex",
+    "original": "Pineapple (Dried)",
+    "translation": "脱水菠萝",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.StrewberriedriedTrex",
+    "original": "Strawberries (Dried)",
+    "translation": "脱水草莓",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_FruitDriedTrex",
+    "original": "Fruit Dried Trex",
+    "translation": "制作脱水水果",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Get4driedfruittrex",
+    "original": "Get4driedfruittrex",
+    "translation": "制作4个脱水水果",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Makebakingtraydriedfruittrex",
+    "original": "Makebakingtraydriedfruittrex",
+    "translation": "制作脱水水果盘",
+    "stage": 1
+  },
+  {
+    "key": "FruitDriedTrex",
+    "original": "======Original Text Missing====",
+    "translation": "制作脱水水果",
+    "stage": 2
+  },
+  {
+    "key": "Get4driedfruittrex",
+    "original": "======Original Text Missing====",
+    "translation": "制作4个脱水水果",
+    "stage": 2
+  },
+  {
+    "key": "Makebakingtraydriedfruittrex",
+    "original": "======Original Text Missing====",
+    "translation": "制作脱水水果盘",
+    "stage": 2
+  }
+]

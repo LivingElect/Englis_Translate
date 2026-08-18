@@ -1,0 +1,248 @@
+[
+  {
+    "key": "ItemName_BagUpgradeUltra.ALICEpackUltra",
+    "original": "Military Backpack Ultra",
+    "translation": "军用背包 超级",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BagUpgradeUltra.ALICEpack_CamoUltra",
+    "original": "Military Backpack Camo Ultra",
+    "translation": "军用背包 迷彩 超级",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BagUpgradeUltra.ALICEpack_DesertCamoUltra",
+    "original": "Military Backpack Desert Camo Ultra",
+    "translation": "军用背包 沙漠迷彩 超级",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BagUpgradeUltra.BigHikingBagUltra",
+    "original": "Hiking Backpack - Large Ultra",
+    "translation": "大型徒步背包 超级",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BagUpgradeUltra.BigHikingBagUltra_Travel",
+    "original": "Large Hiking Backpack with Travel Patches Ultra",
+    "translation": "带旅行贴的徒步背包 超级",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BagUpgradeUltra.DuffelUltra",
+    "original": "Duffel Bag Ultra",
+    "translation": "旅行袋 超级",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BagUpgradeUltra.FannyPackBackUltra",
+    "original": "Fanny Pack - Back Ultra",
+    "translation": "腰包 - 后置 超级",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BagUpgradeUltra.FannyPackFrontUltra",
+    "original": "Fanny Pack - Front Ultra",
+    "translation": "腰包 - 前置 超级",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BagUpgradeUltra.FirstAidKitUltra",
+    "original": "First Aid Kit Ultra",
+    "translation": "急救包 超级",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BagUpgradeUltra.HikingBagUltra",
+    "original": "Hiking Backpack Ultra",
+    "translation": "徒步背包 超级",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BagUpgradeUltra.HydrationBackpackUltra",
+    "original": "Hydration Backpack Ultra",
+    "translation": "水袋背包 超级",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BagUpgradeUltra.HydrationBackpackUltra_Camo",
+    "original": "Hydration Backpack Camo Ultra",
+    "translation": "水袋背包 迷彩 超级",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BagUpgradeUltra.MedicalUltra",
+    "original": "Duffel Bag Medical Ultra",
+    "translation": "医疗旅行袋 超级",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BagUpgradeUltra.MilitaryUltra",
+    "original": "Duffel Bag Military Ultra",
+    "translation": "军用旅行袋 超级",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BagUpgradeUltra.PoliceUltra",
+    "original": "Duffel Bag Police Ultra",
+    "translation": "警用旅行袋 超级",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BagUpgradeUltra.SWATUltra",
+    "original": "Duffel Bag SWAT Ultra",
+    "translation": "特警旅行袋 超级",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BagUpgradeUltra.SatchelUltra",
+    "original": "Satchel Ultra",
+    "translation": "单肩包 超级",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BagUpgradeUltra.Satchel_FishingUltra",
+    "original": "Satchel Ultra Fishing",
+    "translation": "钓鱼单肩包 超级",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BagUpgradeUltra.Satchel_MedicalUltra",
+    "original": "Satchel Ultra Medical",
+    "translation": "医疗单肩包 超级",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BagUpgradeUltra.Satchel_MilitaryUltra",
+    "original": "Satchel Ultra Military",
+    "translation": "军用单肩包 超级",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BagUpgradeUltra.SchoolbagUltra",
+    "original": "School Bag",
+    "translation": "小背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BagUpgradeUltra.SheriffUltra",
+    "original": "Duffel Bag Sheriff Ultra",
+    "translation": "警长旅行袋 超级",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.SheetSlingBagUltra",
+    "original": "Fabric Sling Bag Ultra",
+    "translation": "布质斜挎包 超级",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ALICEpackDowngradeUltra",
+    "original": "Military Backpack Downgrade Ultra",
+    "translation": "降级军用背包超级",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ALICEpackUpgradeUltra",
+    "original": "Military Backpack Upgrade Ultra",
+    "translation": "升级军用背包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DuffelDowngradeUltra",
+    "original": "Duffel Bag Downgrade Ultra",
+    "translation": "降级旅行袋超级",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DuffelUpgradeUltra",
+    "original": "Duffel Bag Upgrade Ultra",
+    "translation": "升级旅行包加强版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_FannyPackDowngradeUltra",
+    "original": "Fanny Pack Downgrade Ultra",
+    "translation": "降级腰包超级",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_FannyPackUpgradeUltra",
+    "original": "Fanny Pack Upgrade Ultra",
+    "translation": "升级腰包加强版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_HikingBagDowngradeUltra",
+    "original": "Hiking Backpack Downgrade Ultra",
+    "translation": "降级登山背包超级",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_HikingBagUpgradeUltra",
+    "original": "Hiking Backpack Upgrade Ultra",
+    "translation": "升级登山背包加强版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_HydrationBackpackDowngradeUltra",
+    "original": "Hydration Backpack Downgrade Ultra",
+    "translation": "降级水袋背包超级",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_HydrationBackpackUpgradeUltra",
+    "original": "Hydration Backpack Upgrade Ultra",
+    "translation": "升级水袋背包加强版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSheetSlingBagUltra",
+    "original": "Craft Sheet Sling Bag Ultra",
+    "translation": "制作单肩包终极版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SatchelDowngradeUltra",
+    "original": "Satchel Downgrade Ultra",
+    "translation": "降级单肩包超级",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SatchelUpgradeUltra",
+    "original": "Satchel Upgrade Ultra",
+    "translation": "升级肩包加强版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SchoolbagDowngradeUltra",
+    "original": "Schoolbag Downgrade Ultra",
+    "translation": "降级小背包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SchoolbagUpgradeUltra",
+    "original": "Schoolbag Upgrade Ultra",
+    "translation": "升级书包",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_BagUpgrades Ultra",
+    "original": "BagUpgrades Ultra",
+    "translation": "背包升级极致",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BagUpgradeUltra.BagUpgradeUltra.SchoolbagUltra",
+    "original": "======Original Text Missing====",
+    "translation": "小型背包[超级]",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_BagUpgradeUltra.GolfBag_MeleeUltra",
+    "original": "======Original Text Missing====",
+    "translation": "高尔夫包 超级",
+    "stage": 2
+  }
+]

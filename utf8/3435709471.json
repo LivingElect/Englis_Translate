@@ -1,0 +1,20 @@
+[
+  {
+    "key": "ContextMenu_LockWindow",
+    "original": "Lock Window",
+    "translation": "锁定窗口",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_PermaLockWindow",
+    "original": "Lock Window with Padlock",
+    "translation": "用挂锁锁定窗口",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UnlockWindow",
+    "original": "Unlock Window",
+    "translation": "解锁窗口",
+    "stage": 1
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "key": "Sandbox_FireResistence",
+    "original": "Fire Resistence",
+    "translation": "火焰抗性",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FireResistence.FireDamageReduction",
+    "original": "Fire Damage Percentage over Players",
+    "translation": "对玩家的火焰伤害百分比",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FireResistence.FireDamageReductionZombie",
+    "original": "Fire Damage Percentage over Zombie",
+    "translation": "对僵尸的火焰伤害百分比",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FireResistence.FireDamageReductionZombie_tooltip",
+    "original": "How much damage, in percentage, should the fire deal compared to Vanilla? Setting it to 50 will reduce the damage to 50% of the Vanilla damage, instead, setting it to 150 will increase the damage to 150% of the Vanilla damage.",
+    "translation": "火焰造成的伤害相对于原版的百分比. 设置为 50 将使伤害降低至原版伤害的 50%, 设置为 150 则会使伤害增加至原版伤害的 150%.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FireResistence.FireDamageReduction_tooltip",
+    "original": "How much damage, in percentage, should the fire deal compared to Vanilla? Setting it to 50 will reduce the damage to 50% of the Vanilla damage, instead, setting it to 150 will increase the damage to 150% of the Vanilla damage.",
+    "translation": "火焰造成的伤害相对于原版的百分比. 设置为 50 将使伤害降低至原版伤害的 50%, 设置为 150 则会使伤害增加至原版伤害的 150%.",
+    "stage": 1
+  }
+]

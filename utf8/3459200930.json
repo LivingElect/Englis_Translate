@@ -1,0 +1,80 @@
+[
+  {
+    "key": "IGUI_VehicleNameBasicVan",
+    "original": "'77 Hayosiko Pace",
+    "translation": "'77 速行海奥斯柯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatFrontMiddle",
+    "original": "Middle Seat",
+    "translation": "中间座椅",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartTrunkDoorLeft",
+    "original": "Sliding Door",
+    "translation": "推拉门",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartVanTallStorage",
+    "original": "Side Storage",
+    "translation": "侧边储物柜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.VanLeftDoor2",
+    "original": "Hayosiko Door",
+    "translation": "77 速行海奥斯柯海奥斯柯 (车门)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.VanSeatLeft2",
+    "original": "Hayosiko Seat",
+    "translation": "77 速行海奥斯柯海奥斯柯 (座椅)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.VanSideDoor2",
+    "original": "Hayosiko Side Door",
+    "translation": "77 速行海奥斯柯海奥斯柯 (侧门)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.VanTire2",
+    "original": "Hayosiko Wheel",
+    "translation": "77 速行海奥斯柯海奥斯柯 (轮胎)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.VanTrunkDoor2",
+    "original": "Hayosiko Trunk Door",
+    "translation": "77 速行海奥斯柯海奥斯柯 (后备箱门)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.VanWindow2",
+    "original": "Hayosiko Window",
+    "translation": "77 速行海奥斯柯海奥斯柯 (车窗)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.VanWindowRear2",
+    "original": "Hayosiko Rear Window",
+    "translation": "77 速行海奥斯柯海奥斯柯 (后车窗)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.VanWindshield2",
+    "original": "Hayosiko Windshield",
+    "translation": "77 速行海奥斯柯海奥斯柯 (前挡风玻璃)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.VanWindshieldRear2",
+    "original": "Hayosiko Rear Windshield",
+    "translation": "77 速行海奥斯柯海奥斯柯 (后挡风玻璃)",
+    "stage": 1
+  }
+]

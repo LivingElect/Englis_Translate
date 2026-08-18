@@ -1,0 +1,560 @@
+[
+  {
+    "key": "ItemName_Base.Backpack_Lynx",
+    "original": "Backpack Lynx",
+    "translation": "山猫背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Backpack_Lynx_Tight",
+    "original": "Backpack Lynx",
+    "translation": "山猫紧身背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BulletproofVest_Lynx-Black",
+    "original": "BulletproofVest Lynx",
+    "translation": "山猫防弹背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BulletproofVest_Lynx-Green",
+    "original": "BulletproofVest Lynx",
+    "translation": "山猫防弹背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BulletproofVest_Lynx_AssaultKit-Black",
+    "original": "BulletproofVest Lynx (Assault Kit)",
+    "translation": "山猫防弹背心 (突击工具包)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BulletproofVest_Lynx_AssaultKit-Green",
+    "original": "BulletproofVest Lynx (Assault Kit)",
+    "translation": "山猫防弹背心 (突击工具包)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BulletproofVest_Lynx_AssaultLightKit-Black",
+    "original": "BulletproofVest Lynx (Assault Light Kit)",
+    "translation": "山猫防弹背心 (轻量化突击工具包)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BulletproofVest_Lynx_AssaultLightKit-Green",
+    "original": "BulletproofVest Lynx (Assault Light Kit)",
+    "translation": "山猫防弹背心 (轻量化突击工具包)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BulletproofVest_Lynx_FullProtectionKit-Black",
+    "original": "BulletproofVest Lynx (Full Protection Kit)",
+    "translation": "山猫防弹背心 (全家工具包)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BulletproofVest_Lynx_FullProtectionKit-Green",
+    "original": "BulletproofVest Lynx (Full Protection Kit)",
+    "translation": "山猫防弹背心 (全家工具包)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BulletproofVest_Lynx_HighMobilityKit-Black",
+    "original": "BulletproofVest Lynx (High Mobility Kit)",
+    "translation": "山猫防弹背心 (机动工具包)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BulletproofVest_Lynx_HighMobilityKit-Green",
+    "original": "BulletproofVest Lynx (High Mobility Kit)",
+    "translation": "山猫防弹背心 (机动工具包)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BulletproofVest_Lynx_Neck-Black",
+    "original": "BulletproofVest Lynx (Neck)",
+    "translation": "山猫防弹背心 (颈部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BulletproofVest_Lynx_Neck-Green",
+    "original": "BulletproofVest Lynx (Neck)",
+    "translation": "山猫防弹背心 (颈部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ChestRigs_Lynx",
+    "original": "Chest Rigs Lynx",
+    "translation": "山猫胸挂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ChestRigs_Lynx_NoBelts",
+    "original": "Chest Rigs Lynx",
+    "translation": "山猫胸挂 (无绑带)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ChestRigs_Lynx_Tight",
+    "original": "Chest Rigs Lynx",
+    "translation": "山猫紧身胸挂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ElbowPads_Lynx-Black",
+    "original": "ElbowPads Lynx",
+    "translation": "山猫护肘",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ElbowPads_Lynx-Green",
+    "original": "ElbowPads Lynx",
+    "translation": "山猫护肘",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ElbowPads_Lynx_Armored-Black",
+    "original": "ElbowPads Lynx (Armored)",
+    "translation": "山猫护肘 (护甲)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ElbowPads_Lynx_Armored-Green",
+    "original": "ElbowPads Lynx (Armored)",
+    "translation": "山猫护肘 (护甲)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ElbowPads_Lynx_Tight-Black",
+    "original": "ElbowPads Lynx",
+    "translation": "山猫护肘",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ElbowPads_Lynx_Tight-Green",
+    "original": "ElbowPads Lynx",
+    "translation": "山猫护肘",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FannyPack_Lynx",
+    "original": "Tactical Fanny Pack Lynx  (Back)",
+    "translation": "山猫腰包 (后)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FannyPack_Lynx_Front",
+    "original": "Tactical Fanny Pack Lynx (Front)",
+    "translation": "山猫腰包 (前)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Glasses_Goggles_Lynx",
+    "original": "Goggles Lynx",
+    "translation": "山猫护目镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GlovesFingerless_Lynx",
+    "original": "Fingerless Gloves Lynx",
+    "translation": "山猫露指手套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Gloves_Lynx",
+    "original": "Gloves Lynx",
+    "translation": "山猫手套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_BaseballCap_Lynx",
+    "original": "Baseball Cap Lynx",
+    "translation": "山猫棒球帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_BaseballCap_Lynx_Reverse",
+    "original": "Baseball Cap Lynx",
+    "translation": "山猫反戴棒球帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Headsets_Lynx",
+    "original": "Headsets Lynx",
+    "translation": "山猫耳机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Headsets_Lynx_Helmet",
+    "original": "Headsets Lynx",
+    "translation": "山猫头盔耳机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Helmet_BallisticFaceShield_Lynx_DOWN",
+    "original": "Ballistic Face Shield Lynx",
+    "translation": "山猫弹道面罩 (放下)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Helmet_BallisticFaceShield_Lynx_UP",
+    "original": "Ballistic Face Shield Lynx",
+    "translation": "山猫弹道面罩 (收起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Helmet_Lynx-Black",
+    "original": "Helmet Lynx",
+    "translation": "山猫头盔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Helmet_Lynx-Green",
+    "original": "Helmet Lynx",
+    "translation": "山猫头盔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Helmet_Lynx_NoBelts-Black",
+    "original": "Helmet Lynx",
+    "translation": "山猫头盔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Helmet_Lynx_NoBelts-Green",
+    "original": "Helmet Lynx",
+    "translation": "山猫头盔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Helmet_RysT_Lynx_DOWN-Black",
+    "original": "Rys-T (Lynx)",
+    "translation": "Rys-T 头盔 (山猫)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Helmet_RysT_Lynx_DOWN-Green",
+    "original": "Rys-T (Lynx)",
+    "translation": "Rys-T 头盔 (山猫)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Helmet_RysT_Lynx_UP-Black",
+    "original": "Rys-T (Lynx)",
+    "translation": "Rys-T 头盔 (山猫)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Helmet_RysT_Lynx_UP-Green",
+    "original": "Rys-T (Lynx)",
+    "translation": "Rys-T 头盔 (山猫)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HipBag_Lynx_ArmorLeft",
+    "original": "Hip Bag Lynx (Left)",
+    "translation": "山猫臀包 (左/装甲)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HipBag_Lynx_ArmorRight",
+    "original": "Hip Bag Lynx (Right)",
+    "translation": "山猫臀包 (右/装甲)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HipBag_Lynx_Left",
+    "original": "Hip Bag Lynx (Left)",
+    "translation": "山猫臀包 (左)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HipBag_Lynx_Right",
+    "original": "Hip Bag Lynx (Right)",
+    "translation": "山猫臀包 (右)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Hood_DOWN_Lynx",
+    "original": "Hooded Jacket Lynx",
+    "translation": "山猫连帽夹克 (放下)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Hood_DOWN_Lynx_Open",
+    "original": "Hooded Jacket Lynx",
+    "translation": "山猫连帽夹克 (放下/敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Hood_DOWN_Lynx_OpenRolledUpSleeves",
+    "original": "Hooded Jacket Lynx",
+    "translation": "山猫连帽夹克 (放下/敞开/卷袖)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Hood_DOWN_Lynx_RolledUpSleeves",
+    "original": "Hooded Jacket Lynx",
+    "translation": "山猫连帽夹克 (放下/卷袖)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Hood_UP_Lynx",
+    "original": "Hooded Jacket Lynx",
+    "translation": "山猫连帽夹克 (竖起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Hood_UP_Lynx_Open",
+    "original": "Hooded Jacket Lynx",
+    "translation": "山猫连帽夹克 (竖起/敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Hood_UP_Lynx_OpenRolledUpSleeves",
+    "original": "Hooded Jacket Lynx",
+    "translation": "山猫连帽夹克 (竖起/敞开/卷袖)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Hood_UP_Lynx_RolledUpSleeves",
+    "original": "Hooded Jacket Lynx",
+    "translation": "山猫连帽夹克 (竖起/卷袖)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Lightweight_Lynx",
+    "original": "Lightweight Jacket Lynx",
+    "translation": "山猫轻量夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Lightweight_Lynx_Open",
+    "original": "Lightweight Jacket Lynx",
+    "translation": "山猫轻量夹克 (敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Lightweight_Lynx_OpenRolledUpSleeves",
+    "original": "Lightweight Jacket Lynx",
+    "translation": "山猫轻量夹克 (敞开/卷袖)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Lightweight_Lynx_RolledUpSleeves",
+    "original": "Lightweight Jacket Lynx",
+    "translation": "山猫轻量夹克 (卷袖)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KneePads_Lynx-Black",
+    "original": "KneePads Lynx",
+    "translation": "山猫护膝",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KneePads_Lynx-Green",
+    "original": "KneePads Lynx",
+    "translation": "山猫护膝",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KneePads_Lynx_Armored-Black",
+    "original": "KneePads Lynx (Armored)",
+    "translation": "山猫护膝 (护甲)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KneePads_Lynx_Armored-Green",
+    "original": "KneePads Lynx (Armored)",
+    "translation": "山猫护膝 (护甲)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KneePads_Lynx_Tight-Black",
+    "original": "KneePads Lynx",
+    "translation": "山猫护膝",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KneePads_Lynx_Tight-Green",
+    "original": "KneePads Lynx",
+    "translation": "山猫护膝",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mask_Balaclava_Lynx",
+    "original": "Balaclava Lynx",
+    "translation": "山猫巴拉克拉瓦头套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mask_BandanaMask_Lynx",
+    "original": "Bandana Mask Lynx",
+    "translation": "山猫头巾面罩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pants_Classic_Lynx",
+    "original": "Cargo Pants Lynx",
+    "translation": "山猫经典长裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pants_Classic_Lynx_RollUp",
+    "original": "Cargo Pants Lynx",
+    "translation": "山猫经典长裤 (卷边)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pants_Classic_Lynx_Tuck",
+    "original": "Cargo Pants Lynx",
+    "translation": "山猫经典长裤 (扎入)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pants_Shorts_Lynx",
+    "original": "Shorts Lynx",
+    "translation": "山猫短裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pants_Skinny_Lynx",
+    "original": "Pants Lynx",
+    "translation": "山猫紧身裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pants_Skinny_Lynx_RollUp",
+    "original": "Pants Lynx",
+    "translation": "山猫紧身裤 (卷边)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Lynx",
+    "original": "Shirt Lynx",
+    "translation": "山猫衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Lynx_Open",
+    "original": "Shirt Lynx",
+    "translation": "山猫衬衫 (敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Lynx_OpenRolledUpSleeves",
+    "original": "Shirt Lynx",
+    "translation": "山猫衬衫 (敞开/卷袖)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Lynx_RolledUpSleeves",
+    "original": "Shirt Lynx",
+    "translation": "山猫衬衫 (卷袖)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_NeckholderShort_Lynx",
+    "original": "Short Neckholder Shirt Lynx",
+    "translation": "山猫短款颈托衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Neckholder_Lynx",
+    "original": "Neckholder Shirt Lynx",
+    "translation": "山猫颈托衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_ShortSleeve_Lynx",
+    "original": "Short Sleeve Shirt Lynx",
+    "translation": "山猫短袖衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_ShortSleeve_Lynx_Open",
+    "original": "Short Sleeve Shirt Lynx",
+    "translation": "山猫短袖衬衫 (敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_SleevelessShort_Lynx",
+    "original": "Short Sleeveless Shirt Lynx",
+    "translation": "山猫短款无袖衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Sleeveless_Lynx",
+    "original": "Sleeveless Shirt Lynx",
+    "translation": "山猫无袖衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_TankTopShort_Lynx",
+    "original": "Short Tank Top Lynx",
+    "translation": "山猫短款背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_TankTop_Lynx",
+    "original": "Tank Top Lynx",
+    "translation": "山猫背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_TshirtShort_Lynx",
+    "original": "Short Tshirt Lynx",
+    "translation": "山猫短款T恤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Tshirt_Lynx",
+    "original": "Tshirt Lynx",
+    "translation": "山猫 T恤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shoes_Boots_Lynx",
+    "original": "Boots Lynx",
+    "translation": "山猫靴子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shoes_TacticalBoots_Lynx",
+    "original": "Tactical Boots Lynx",
+    "translation": "山猫战术靴",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Stockings_Lynx",
+    "original": "Stockings Lynx",
+    "translation": "山猫长筒袜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Sweater_Tactical_Lynx",
+    "original": "Tactical Sweater Lynx",
+    "translation": "山猫战术毛衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Sweater_Tactical_Lynx_RolledUpSleeves",
+    "original": "Tactical Sweater Lynx",
+    "translation": "山猫战术毛衣 (卷袖)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Tights_Lynx",
+    "original": "Tights Lynx",
+    "translation": "山猫紧身袜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Medias_Lynx",
+    "original": "======Original Text Missing====",
+    "translation": "山猫袜子",
+    "stage": 2
+  }
+]

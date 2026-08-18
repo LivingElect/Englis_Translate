@@ -1,0 +1,44 @@
+[
+  {
+    "key": "UI_options_SwapIt_DirectAddDesc",
+    "original": "======Original Text Missing====",
+    "translation": "启用直接向空插槽添加物品的功能.",
+    "stage": 2
+  },
+  {
+    "key": "UI_options_SwapIt_DirectAddTitle",
+    "original": "======Original Text Missing====",
+    "translation": "直接添加",
+    "stage": 2
+  },
+  {
+    "key": "UI_options_SwapIt_Slot",
+    "original": "======Original Text Missing====",
+    "translation": "插槽 %1",
+    "stage": 2
+  },
+  {
+    "key": "UI_options_SwapIt_SlotMAX",
+    "original": "======Original Text Missing====",
+    "translation": "最大插槽数量",
+    "stage": 2
+  },
+  {
+    "key": "UI_options_SwapIt_SlotMAXDesc",
+    "original": "======Original Text Missing====",
+    "translation": "需要重启游戏才能生效.",
+    "stage": 2
+  },
+  {
+    "key": "UI_options_SwapIt_WithHeldDesc",
+    "original": "======Original Text Missing====",
+    "translation": "启用与手持物品交换功能 (如果插槽支持这两者).",
+    "stage": 2
+  },
+  {
+    "key": "UI_options_SwapIt_WithHeldTitle",
+    "original": "======Original Text Missing====",
+    "translation": "与手持物品交换",
+    "stage": 2
+  }
+]

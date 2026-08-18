@@ -1,0 +1,806 @@
+[
+  {
+    "key": "ContextMenu_PocketKitten_Adopt",
+    "original": "Adopt",
+    "translation": "领养",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_PocketKitten_CreatePocket",
+    "original": "Place kitten in pocket",
+    "translation": "把小猫放进口袋",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_PocketKitten_Feed",
+    "original": "Feed",
+    "translation": "喂食",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_PocketKitten_Pet",
+    "original": "Pet",
+    "translation": "抚摸",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_PocketKitten_Release",
+    "original": "Release",
+    "translation": "放生",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_PocketKitten_RemovePocket",
+    "original": "Take kitten out of pocket",
+    "translation": "从口袋里拿出小猫",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Kittens",
+    "original": "Kitten",
+    "translation": "小猫",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PocketKittenBitten",
+    "original": "Oh no, it bit me...",
+    "translation": "哦不，它咬了我……",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PocketKittenLacerate",
+    "original": "Oh that's a deep one",
+    "translation": "噢，这伤口可真深",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PocketKittenScratch",
+    "original": "Ouch! It scratched me",
+    "translation": "哎哟！它抓伤我了",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PocketKitten_Adopt",
+    "original": "Adopt",
+    "translation": "领养",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PocketKitten_CreatePocket",
+    "original": "Place kitten in pocket",
+    "translation": "把小猫放进口袋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PocketKitten_Feed",
+    "original": "Feed",
+    "translation": "喂食",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PocketKitten_Pet",
+    "original": "Pet",
+    "translation": "抚摸",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PocketKitten_Release",
+    "original": "Release",
+    "translation": "放生",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PocketKitten_RemovePocket",
+    "original": "Take kitten out of pocket",
+    "translation": "从口袋里拿出小猫",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PocketKitten_Rename",
+    "original": "Rename kitten",
+    "translation": "给小猫改名",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PocketKitten_RenamePrompt",
+    "original": "Enter a new name:",
+    "translation": "输入新名字:",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.KittenBlack",
+    "original": "Stray Black Kitten",
+    "translation": "流浪黑猫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.KittenCalico",
+    "original": "Stray Calico Kitten",
+    "translation": "流浪印花布小猫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.KittenGray",
+    "original": "Stray Gray Kitten",
+    "translation": "流浪灰小猫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.KittenGrayStriped",
+    "original": "Stray Striped Gray Kitten",
+    "translation": "流浪条纹灰色小猫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.KittenLove",
+    "original": "KittenLove",
+    "translation": "小猫的爱意",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.KittenOrange",
+    "original": "Stray Orange Kitten",
+    "translation": "流浪橙色小猫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.KittenTuxedo",
+    "original": "Stray Tuxedo Kitten",
+    "translation": "流浪燕尾服小猫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.KittenWhite",
+    "original": "Stray White Kitten",
+    "translation": "流浪的白色小猫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.KittenZombie",
+    "original": "Undead Kitten",
+    "translation": "不死小猫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.PetKittenBlack",
+    "original": "Black Kitten",
+    "translation": "黑色小猫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.PetKittenCalico",
+    "original": "Calico Kitten",
+    "translation": "三色小猫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.PetKittenGray",
+    "original": "Gray Kitten",
+    "translation": "灰色小猫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.PetKittenGrayStriped",
+    "original": "Striped Gray Kitten",
+    "translation": "灰色条纹小猫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.PetKittenOrange",
+    "original": "Orange Kitten",
+    "translation": "橙色小猫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.PetKittenTuxedo",
+    "original": "Tuxedo Kitten",
+    "translation": "燕尾服小猫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.PetKittenWhite",
+    "original": "White Kitten",
+    "translation": "白色小猫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.PocketKittenBlack",
+    "original": "Black Pocket Kitten",
+    "translation": "黑色口袋小猫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.PocketKittenCalico",
+    "original": "Calico Pocket Kitten",
+    "translation": "三色口袋小猫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.PocketKittenGray",
+    "original": "Gray Pocket Kitten",
+    "translation": "灰色口袋小猫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.PocketKittenGrayStriped",
+    "original": "Striped Gray Pocket Kitten",
+    "translation": "灰色条纹口袋小猫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.PocketKittenOrange",
+    "original": "Orange Pocket Kitten",
+    "translation": "橙色口袋小猫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.PocketKittenTuxedo",
+    "original": "Tuxedo Pocket Kitten",
+    "translation": "燕尾服口袋小猫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.PocketKittenWhite",
+    "original": "White Pocket Kitten",
+    "translation": "白色口袋小猫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.StrayCatMeat",
+    "original": "Cat Meat",
+    "translation": "猫肉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.TShirtCatFace",
+    "original": "Cat Face T-Shirt",
+    "translation": "喵脸T恤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.TShirtILoveKitties",
+    "original": "I Love Kitties T-Shirt",
+    "translation": "我爱猫咪T恤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PocketKitten.ZombieCatMeat",
+    "original": "Zombified Cat Meat",
+    "translation": "丧尸猫肉",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AdoptPocketKitten",
+    "original": "Adopt",
+    "translation": "领养",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AdoptPocketKittenBlack",
+    "original": "Adopt",
+    "translation": "领养",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AdoptPocketKittenCalico",
+    "original": "Adopt",
+    "translation": "领养",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AdoptPocketKittenGray",
+    "original": "Adopt",
+    "translation": "领养",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AdoptPocketKittenGrayStriped",
+    "original": "Adopt",
+    "translation": "领养",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AdoptPocketKittenGrey",
+    "original": "Adopt",
+    "translation": "领养",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AdoptPocketKittenGreyStriped",
+    "original": "Adopt",
+    "translation": "领养",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AdoptPocketKittenOrange",
+    "original": "Adopt",
+    "translation": "领养",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AdoptPocketKittenTuxedo",
+    "original": "Adopt",
+    "translation": "领养",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AdoptPocketKittenWhite",
+    "original": "Adopt",
+    "translation": "领养",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Adopt_Pocket_Kitten_Black",
+    "original": "Adopt",
+    "translation": "领养",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Adopt_Pocket_Kitten_Calico",
+    "original": "Adopt",
+    "translation": "领养",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Adopt_Pocket_Kitten_Gray",
+    "original": "Adopt",
+    "translation": "领养",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Adopt_Pocket_Kitten_GrayStriped",
+    "original": "Adopt",
+    "translation": "领养",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Adopt_Pocket_Kitten_Grey",
+    "original": "Adopt",
+    "translation": "领养",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Adopt_Pocket_Kitten_GreyStriped",
+    "original": "Adopt",
+    "translation": "领养",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Adopt_Pocket_Kitten_Orange",
+    "original": "Adopt",
+    "translation": "领养",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Adopt_Pocket_Kitten_Tuxedo",
+    "original": "Adopt",
+    "translation": "领养",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Adopt_Pocket_Kitten_White",
+    "original": "Adopt",
+    "translation": "领养",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ButcherStrayKitten",
+    "original": "Butcher Stray Kitten",
+    "translation": "屠宰",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ButcherZombieKitten",
+    "original": "Butcher Zombie Kitten",
+    "translation": "屠宰",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CreatePocketKitten",
+    "original": "Place kitten in pocket",
+    "translation": "把小猫放进口袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CreatePocketKittenBlack",
+    "original": "Place kitten in pocket",
+    "translation": "把小猫放进口袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CreatePocketKittenCalico",
+    "original": "Place kitten in pocket",
+    "translation": "把小猫放进口袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CreatePocketKittenGray",
+    "original": "Place kitten in pocket",
+    "translation": "把小猫放进口袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CreatePocketKittenGrayStriped",
+    "original": "Place kitten in pocket",
+    "translation": "把小猫放进口袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CreatePocketKittenGrey",
+    "original": "Place kitten in pocket",
+    "translation": "把小猫放进口袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CreatePocketKittenGreyStriped",
+    "original": "Place kitten in pocket",
+    "translation": "把小猫放进口袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CreatePocketKittenOrange",
+    "original": "Place kitten in pocket",
+    "translation": "把小猫放进口袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CreatePocketKittenTuxedo",
+    "original": "Place kitten in pocket",
+    "translation": "把小猫放进口袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CreatePocketKittenWhite",
+    "original": "Place kitten in pocket",
+    "translation": "把小猫放进口袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Create_Pocket_Kitten_Black",
+    "original": "Place kitten in pocket",
+    "translation": "把小猫放进口袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Create_Pocket_Kitten_Calico",
+    "original": "Place kitten in pocket",
+    "translation": "把小猫放进口袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Create_Pocket_Kitten_Gray",
+    "original": "Place kitten in pocket",
+    "translation": "把小猫放进口袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Create_Pocket_Kitten_GrayStriped",
+    "original": "Place kitten in pocket",
+    "translation": "把小猫放进口袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Create_Pocket_Kitten_Grey",
+    "original": "Place kitten in pocket",
+    "translation": "把小猫放进口袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Create_Pocket_Kitten_GreyStriped",
+    "original": "Place kitten in pocket",
+    "translation": "把小猫放进口袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Create_Pocket_Kitten_Orange",
+    "original": "Place kitten in pocket",
+    "translation": "把小猫放进口袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Create_Pocket_Kitten_Tuxedo",
+    "original": "Place kitten in pocket",
+    "translation": "把小猫放进口袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Create_Pocket_Kitten_White",
+    "original": "Place kitten in pocket",
+    "translation": "把小猫放进口袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ProclaimYourLoveForKitties",
+    "original": "Proclaim your love for kitties",
+    "translation": "宣告你对小猫的热爱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Proclaim_Your_Love_For_Kitties",
+    "original": "Proclaim your love for kitties",
+    "translation": "宣告你对小猫的热爱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ReleaseStrayKitten",
+    "original": "Release",
+    "translation": "放生",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Release_Stray_Kitten",
+    "original": "Release",
+    "translation": "放生",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RemovePocketKitten",
+    "original": "Take kitten out of pocket",
+    "translation": "从口袋里拿出小猫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RemovePocketKittenBlack",
+    "original": "Take kitten out of pocket",
+    "translation": "从口袋里拿出小猫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RemovePocketKittenCalico",
+    "original": "Take kitten out of pocket",
+    "translation": "从口袋里拿出小猫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RemovePocketKittenGray",
+    "original": "Take kitten out of pocket",
+    "translation": "从口袋里拿出小猫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RemovePocketKittenGrayStriped",
+    "original": "Take kitten out of pocket",
+    "translation": "从口袋里拿出小猫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RemovePocketKittenGrey",
+    "original": "Take kitten out of pocket",
+    "translation": "从口袋里拿出小猫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RemovePocketKittenGreyStriped",
+    "original": "Take kitten out of pocket",
+    "translation": "从口袋里拿出小猫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RemovePocketKittenOrange",
+    "original": "Take kitten out of pocket",
+    "translation": "从口袋里拿出小猫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RemovePocketKittenTuxedo",
+    "original": "Take kitten out of pocket",
+    "translation": "从口袋里拿出小猫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RemovePocketKittenWhite",
+    "original": "Take kitten out of pocket",
+    "translation": "从口袋里拿出小猫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Remove_Pocket_Kitten_Black",
+    "original": "Take kitten out of pocket",
+    "translation": "从口袋里拿出小猫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Remove_Pocket_Kitten_Calico",
+    "original": "Take kitten out of pocket",
+    "translation": "从口袋里拿出小猫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Remove_Pocket_Kitten_Gray",
+    "original": "Take kitten out of pocket",
+    "translation": "从口袋里拿出小猫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Remove_Pocket_Kitten_GrayStriped",
+    "original": "Take kitten out of pocket",
+    "translation": "从口袋里拿出小猫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Remove_Pocket_Kitten_Grey",
+    "original": "Take kitten out of pocket",
+    "translation": "从口袋里拿出小猫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Remove_Pocket_Kitten_GreyStriped",
+    "original": "Take kitten out of pocket",
+    "translation": "从口袋里拿出小猫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Remove_Pocket_Kitten_Orange",
+    "original": "Take kitten out of pocket",
+    "translation": "从口袋里拿出小猫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Remove_Pocket_Kitten_Tuxedo",
+    "original": "Take kitten out of pocket",
+    "translation": "从口袋里拿出小猫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Remove_Pocket_Kitten_White",
+    "original": "Take kitten out of pocket",
+    "translation": "从口袋里拿出小猫",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PocketKitten",
+    "original": "Pocket Kittens",
+    "translation": "口袋猫咪",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PocketKitten_ReduceBoredom",
+    "original": "Reduce Boredom",
+    "translation": "减少无聊值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PocketKitten_ReduceBoredom_tooltip",
+    "original": "The amount of boredom reduced every hour when kittens are equipped. Set to 0 to disable.",
+    "translation": "当装备猫咪后每小时减少的无聊值。设置为0则为取消。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PocketKitten_ReduceStress",
+    "original": "Reduce Stress",
+    "translation": "减轻压力",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PocketKitten_ReduceStress_tooltip",
+    "original": "The amount of stress reduced every hour when kittens are equipped. Set to 0 to disable.",
+    "translation": "装备小猫时每小时的压力都会减少。设置为 0 表示禁用。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PocketKitten_ReduceUnhappyness",
+    "original": "Reduce Unhappyness",
+    "translation": "减少不开心值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PocketKitten_ReduceUnhappyness_tooltip",
+    "original": "The amount of unhappyness reduced every hour when kittens are equipped. Set to 0 to disable.",
+    "translation": "当装备猫咪后每小时减少的不开心值。设置为0则为取消。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ILoveKitties",
+    "original": "I caught all the kitties and all I got was this lousy shirt",
+    "translation": "我抓到了所有猫咪，就只赢得了这件破T恤。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_KittenFriend",
+    "original": "Friends, not food",
+    "translation": "小家伙，我也没吃的了。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_PocketKitten",
+    "original": "A pocket-sized companion<br>Reduces boredom over time",
+    "translation": "一只口袋大小的同伴<br>会随时间减少无聊值",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_PocketKittenMonster",
+    "original": "You're a monster...",
+    "translation": "你真是个怪物……",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_PocketKitten_FeedCooldown",
+    "original": "Feed again in ",
+    "translation": "再次喂食需要等待 ",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_PocketKitten_NeedDenim",
+    "original": "Need 3 Denim Strips.",
+    "translation": "需要 3 个牛仔布条。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_PocketKitten_NeedFood",
+    "original": "Need milk, canned fish, fish fillet, mouse, rat, bird, or meat.",
+    "translation": "需要牛奶、鱼罐头、鱼片、老鼠、大鼠、鸟或肉。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_PocketKitten_NeedNeedle",
+    "original": "Need a Needle or Suture Needle.",
+    "translation": "需要针或缝合针。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_PocketKitten_NeedTailoring",
+    "original": "Tailoring 1 required.",
+    "translation": "需要裁缝 1 级。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_PocketKitten_NeedThread",
+    "original": "Need Thread.",
+    "translation": "需要线。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_PocketKitten_NotAPet",
+    "original": "Not a pet.",
+    "translation": "不是宠物。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_PocketKitten_PetCooldown",
+    "original": "Can pet again in ",
+    "translation": "再次抚摸需要等待 ",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_FeedKittens",
+    "original": "======Original Text Missing====",
+    "translation": "喂食",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_FeedPocketKittens",
+    "original": "======Original Text Missing====",
+    "translation": "喂食",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_FeedStrays",
+    "original": "======Original Text Missing====",
+    "translation": "喂食",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_PetKittens",
+    "original": "======Original Text Missing====",
+    "translation": "抚摸",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_PetPocketKittens",
+    "original": "======Original Text Missing====",
+    "translation": "抚摸",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_PetStrays",
+    "original": "======Original Text Missing====",
+    "translation": "抚摸",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_PetZombie",
+    "original": "======Original Text Missing====",
+    "translation": "抚摸",
+    "stage": 2
+  }
+]

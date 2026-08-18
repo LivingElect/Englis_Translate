@@ -1,0 +1,110 @@
+[
+  {
+    "key": "UI_XP_NB_xpFormat",
+    "original": "XP Display Format",
+    "translation": "XP显示格式",
+    "stage": 1
+  },
+  {
+    "key": "UI_XP_NB_xpFormat_BasicXP",
+    "original": "Basic XP",
+    "translation": "基础XP",
+    "stage": 1
+  },
+  {
+    "key": "UI_XP_NB_xpFormat_Breakdown",
+    "original": "Breakdown",
+    "translation": "明细",
+    "stage": 1
+  },
+  {
+    "key": "UI_XP_NB_xpFormat_FinalXP",
+    "original": "Final XP",
+    "translation": "最终XP",
+    "stage": 1
+  },
+  {
+    "key": "UI_XP_NB_xpFormat_Multiplier",
+    "original": "Multiplier",
+    "translation": "乘数",
+    "stage": 1
+  },
+  {
+    "key": "UI_XP_NB_xpFormat_None",
+    "original": "Not shown",
+    "translation": "不显示",
+    "stage": 1
+  },
+  {
+    "key": "UI_XP_NB_xpFormat_tooltip",
+    "original": "XP Display Format\\\", -- not shown",
+    "translation": "XP显示格式\\\", -- not shown",
+    "stage": 1
+  },
+  {
+    "key": "UI_XP_NB_xpShow",
+    "original": "XP Display",
+    "translation": "显示XP",
+    "stage": 1
+  },
+  {
+    "key": "UI_XP_NB_xpShow_tooltip",
+    "original": "Enables the display of experience points (XP) for crafting recipes. <LINE> 'XP Display Format' defines how this information is shown. <LINE> <LINE> Available formats: <LINE> - Basic XP: Shows the base XP. <LINE> - Final XP: Shows the total XP after all multipliers are applied. <LINE> - Multiplier: Shows the base XP, the total multiplier, and the final XP (e.g., +5 * 3.5 = 17.5). <LINE> - Breakdown: Shows the base XP, a detailed breakdown of all multipliers, and the final XP. <LINE> The factors are: <LINE> - Initial Level Multiplier: Level 0 (x0.25), Level 1 (x1.00), Level 2 (x1.33), Level 3+ (x1.66) <LINE> - Skill Book Multiplier: Books 1-5 (x3, x5, x8, x12, x16). Half of that for Aiming, Reloading and Long Blade. <LINE> - Trait Multiplier: Fast Learner (x1.33), Slow Learner (x0.7) <LINE> - Sandbox Options Multiplier: A global value, or a specific value per skill type.",
+    "translation": "启用制作配方的经验值 (XP) 显示。 <LINE> “XP显示格式”定义了信息的显示方式。 <LINE> <LINE> 可用格式： <LINE> - 基础XP: 显示配方授予的基础XP。 <LINE> - 最终XP: 显示应用所有乘数后的总XP。 <LINE> - 乘数: 显示基础XP、总乘数和最终XP (例如：+5 * 3.5 = 17.5)。 <LINE> - 明细: 显示基础XP、所有乘数的详细明细和最终XP。 <LINE> 因素包括： <LINE> - 初始等级乘数：等级0 (x0.25)，等级1 (x1.00)，等级2 (x1.33)，等级3+ (x1.66) <LINE> - 技能书乘数：书1-5 (x3, x5, x8, x12, x16)。 瞄准、装填和长刃为一半。 <LINE> - 特性乘数：学习神速 (x1.33)，学习缓慢 (x0.7) <LINE> - 沙盒选项乘数：全局值或每种技能类型的特定值。",
+    "stage": 1
+  },
+  {
+    "key": "UI_XP_NC_xpFormat",
+    "original": "XP Display Format",
+    "translation": "XP显示格式",
+    "stage": 1
+  },
+  {
+    "key": "UI_XP_NC_xpFormat_BasicXP",
+    "original": "Basic XP",
+    "translation": "基础XP",
+    "stage": 1
+  },
+  {
+    "key": "UI_XP_NC_xpFormat_Breakdown",
+    "original": "Breakdown",
+    "translation": "明细",
+    "stage": 1
+  },
+  {
+    "key": "UI_XP_NC_xpFormat_FinalXP",
+    "original": "Final XP",
+    "translation": "最终XP",
+    "stage": 1
+  },
+  {
+    "key": "UI_XP_NC_xpFormat_Multiplier",
+    "original": "Multiplier",
+    "translation": "乘数",
+    "stage": 1
+  },
+  {
+    "key": "UI_XP_NC_xpFormat_None",
+    "original": "Not shown",
+    "translation": "不显示",
+    "stage": 1
+  },
+  {
+    "key": "UI_XP_NC_xpFormat_tooltip",
+    "original": "XP Display Format\\\", -- not shown",
+    "translation": "XP显示格式\\\", -- not shown",
+    "stage": 1
+  },
+  {
+    "key": "UI_XP_NC_xpShow",
+    "original": "XP Display",
+    "translation": "显示XP",
+    "stage": 1
+  },
+  {
+    "key": "UI_XP_NC_xpShow_tooltip",
+    "original": "Enables the display of experience points (XP) for crafting recipes. <LINE> 'XP Display Format' defines how this information is shown. <LINE> <LINE> Available formats: <LINE> - Basic XP: Shows the base XP. <LINE> - Final XP: Shows the total XP after all multipliers are applied. <LINE> - Multiplier: Shows the base XP, the total multiplier, and the final XP (e.g., +5 * 3.5 = 17.5). <LINE> - Breakdown: Shows the base XP, a detailed breakdown of all multipliers, and the final XP. <LINE> The factors are: <LINE> - Initial Level Multiplier: Level 0 (x0.25), Level 1 (x1.00), Level 2 (x1.33), Level 3+ (x1.66) <LINE> - Skill Book Multiplier: Books 1-5 (x3, x5, x8, x12, x16). Half of that for Aiming, Reloading and Long Blade. <LINE> - Trait Multiplier: Fast Learner (x1.33), Slow Learner (x0.7) <LINE> - Sandbox Options Multiplier: A global value, or a specific value per skill type.",
+    "translation": "启用制作配方的经验值 (XP) 显示。 <LINE> “XP显示格式”定义了信息的显示方式。 <LINE> <LINE> 可用格式： <LINE> - 基础XP: 显示配方授予的基础XP。 <LINE> - 最终XP: 显示应用所有乘数后的总XP。 <LINE> - 乘数: 显示基础XP、总乘数和最终XP (例如：+5 * 3.5 = 17.5)。 <LINE> - 明细: 显示基础XP、所有乘数的详细明细和最终XP。 <LINE> 因素包括： <LINE> - 初始等级乘数：等级0 (x0.25)，等级1 (x1.00)，等级2 (x1.33)，等级3+ (x1.66) <LINE> - 技能书乘数：书1-5 (x3, x5, x8, x12, x16)。 瞄准、装填和长刃为一半。 <LINE> - 特性乘数：学习神速 (x1.33)，学习缓慢 (x0.7) <LINE> - 沙盒选项乘数：全局值或每种技能类型的特定值。",
+    "stage": 1
+  }
+]

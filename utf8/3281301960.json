@@ -1,0 +1,104 @@
+[
+  {
+    "key": "IGUI_CPR_PartCondition",
+    "original": "Part Condition: ",
+    "translation": "零件状态: ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CPR_RepairPart",
+    "original": "Repair Part",
+    "translation": "维修零件",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CarPartsRepair",
+    "original": "Car Parts Repair Mod",
+    "translation": "汽车零件维修模组",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CarPartsRepair_CyclicRepair",
+    "original": "Cyclic repair",
+    "translation": "循环修理",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CarPartsRepair_CyclicRepair_tooltip",
+    "original": "Repairs will be performed until the condition of the part reaches the limit",
+    "translation": "将持续修理该部件，直到其状况达到上限",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CarPartsRepair_ExperienceForRepair",
+    "original": "Experience for repair",
+    "translation": "维修经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CarPartsRepair_ExperienceForRepair_tooltip",
+    "original": "Amount of experience for repair",
+    "translation": "每次维修获得的经验值。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CarPartsRepair_LevelForRepair",
+    "original": "Level for repair",
+    "translation": "维修所需等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CarPartsRepair_LevelForRepair_tooltip",
+    "original": "Changes the repair level of a vehicle part (Standard vehicles - level 4, heavy vehicles - 5, sports vehicles - 6)",
+    "translation": "调整车辆零件的维修等级 (标准车辆 - 等级4，重型车辆 - 等级5，运动车辆 - 等级6) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CarPartsRepair_RandomRepair",
+    "original": "Random repairs",
+    "translation": "随机维修",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CarPartsRepair_RandomRepair_tooltip",
+    "original": "Repair efficiency can be worse by 1 or better",
+    "translation": "维修效率可能比预期差1级或更好。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CarPartsRepair_RepairLimit",
+    "original": "Limitation on repairs",
+    "translation": "维修限制",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CarPartsRepair_RepairLimit_tooltip",
+    "original": "Set limits on what quality you can repair a part",
+    "translation": "设置可以维修的零件质量上限。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CarPartsRepair_RepairMultiplier",
+    "original": "Repair multiplier",
+    "translation": "维修效率倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CarPartsRepair_RepairMultiplier_tooltip",
+    "original": "Multiplies the repair efficiency depending on the level of auto mechanics multiplied by 0.5",
+    "translation": "根据汽车维修技能等级乘以0.5来调整维修效率。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CarPartsRepair_RepairSpeedMultiplier",
+    "original": "Repair speed multiplier",
+    "translation": "维修速度倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CarPartsRepair_RepairSpeedMultiplier_tooltip",
+    "original": "Reduces repair time",
+    "translation": "减少维修所需时间。",
+    "stage": 1
+  }
+]

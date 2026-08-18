@@ -1,0 +1,374 @@
+[
+  {
+    "key": "IGUI_RCP_AnalogThrottle",
+    "original": "Analog Throttle",
+    "translation": "模拟油门",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RCP_AnalogThrottle_Tooltip",
+    "original": "Analog throttle support for gamepads",
+    "translation": "为游戏手柄提供模拟油门支持",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RCP_AutomaticReverse",
+    "original": "Automatic Reverse",
+    "translation": "自动倒车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RCP_AutomaticReverse_Tooltip",
+    "original": "Enable to automatically reverse when you have stopped and hold brake. Otherwise you have to shift into reverse. Only matters when manual shift is enabled. ",
+    "translation": "启用后, 当车辆停止并保持刹车时会自动倒车. 否则需要手动挂入倒挡. 仅在手动换挡启用时有效. ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RCP_CustomizableSteering",
+    "original": "Customizable Steering",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_RCP_CustomizableSteering_Tooltip",
+    "original": "Use customizable steering settings below. If turned off will act like vanilla steering and below settings do nothing.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_RCP_JoystickThrottle",
+    "original": "Joystick analog throttle",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_RCP_JoystickThrottle_Tooltip",
+    "original": "Use joystick for analog throttle (if enabled) instead of triggers",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_RCP_ManualShift",
+    "original": "Manual Shift",
+    "translation": "手动换挡",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RCP_ManualShift_Tooltip",
+    "original": "Enable for manual shifting of the transmission!",
+    "translation": "启用后可使用手动变速箱换挡!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RCP_ModOptionHeaderKeybinds",
+    "original": "Keybinds",
+    "translation": "按键绑定",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RCP_ModOptionHeaderTransmission",
+    "original": "Transmission",
+    "translation": "变速箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RCP_ModOptionsName",
+    "original": "Realistic Car Physics Settings",
+    "translation": "现实汽车物理设置",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RCP_NotProperlyInstalled",
+    "original": "Realistic Car Physics is not properly installed. See workshop page for details",
+    "translation": "现实汽车物理模组未正确安装. 详情请参阅创意工坊页面",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RCP_Outdated",
+    "original": "Realistic Car Physics install is outdated. Reinstall Zombie Folder. See workshop page for details",
+    "translation": "现实汽车物理模组安装已过时. 请重新安装 Zombie 文件夹. 详情请参阅创意工坊页面",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RCP_ShiftDown",
+    "original": "Shift Down",
+    "translation": "降挡",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RCP_ShiftDown_Tooltip",
+    "original": "Shift down one gear in manual transmission mode",
+    "translation": "在手动变速箱模式下降一挡",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RCP_ShiftUp",
+    "original": "Shift Up",
+    "translation": "升挡",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RCP_ShiftUp_Tooltip",
+    "original": "Shift up one gear in manual transmission mode",
+    "translation": "在手动变速箱模式下升一挡",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RCP_SkidVolume",
+    "original": "Skid Volume",
+    "translation": "打滑音量",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RCP_SkidVolume_Tooltip",
+    "original": "Volume for skidding noises",
+    "translation": "车辆打滑噪音的音量",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RCP_TowedSkidding",
+    "original": "Towed Skidding",
+    "translation": "拖车打滑",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RCP_TowedSkidding_Tooltip",
+    "original": "Check if you want your towed vehicle to make skidding noises when it whips around",
+    "translation": "勾选后, 被拖曳的车辆在甩动时也会发出打滑声",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_AccelerationTraction",
+    "original": "Overall Acceleration traction multiplier",
+    "translation": "整体加速牵引力倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_AccelerationTractionOffroad",
+    "original": "Acceleration traction offroad multiplier",
+    "translation": "越野加速牵引力倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_AccelerationTractionOffroad_tooltip",
+    "original": "Multiplies vehicle traction by this amount when offroad",
+    "translation": "越野时车辆牵引力乘以此值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_AccelerationTractionRaining",
+    "original": "Acceleration traction in rain multiplier",
+    "translation": "雨天加速牵引力倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_AccelerationTractionRaining_tooltip",
+    "original": "Multiplies vehicle traction by this amount when its raining",
+    "translation": "下雨时车辆牵引力乘以此值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_AccelerationTractionSnow",
+    "original": "Acceleration traction on snow multiplier",
+    "translation": "雪地加速牵引力倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_AccelerationTractionSnow_tooltip",
+    "original": "Multiplies vehicle traction by this amount when ground is covered in snow",
+    "translation": "地面有积雪时车辆牵引力乘以此值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_AccelerationTraction_tooltip",
+    "original": "Multiplier for tire traction when accelerating. Lower for more burnouts, increase for more traction",
+    "translation": "加速时轮胎牵引力的倍率. 降低可增加烧胎效果, 提高可增加牵引力",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_AutoStart",
+    "original": "Autostart vehicle with gas pedal",
+    "translation": "使用油门自动启动车辆",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_AutoStart_tooltip",
+    "original": "Recommend trying with this turned off for more realism! You can start the car with the start engine key (N by default) or click on the engine icon",
+    "translation": "建议关闭此选项以获得更真实的体验! 您可以使用启动发动机键 (默认为 N) 或点击发动机图标来启动汽车",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_EasyTow",
+    "original": "Easy towing without key",
+    "translation": "无需钥匙轻松拖车",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_EasyTow_tooltip",
+    "original": "If unchecked you need the key in the ignition or to hotwire a car to make it easy to tow (disengages parking brake). If checked its always easy to tow!",
+    "translation": "如果取消勾选, 您需要点火钥匙或搭线启动汽车才能轻松拖车 (解除驻车制动). 如果勾选, 则始终可以轻松拖车!",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_ReverseSpeedMax",
+    "original": "Max reverse speed",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_RCP_ReverseSpeedMax_tooltip",
+    "original": "Prevents cars from going faster than this in reverse. Cars will not reach this speed in reverse if they hit max rpm first.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_RCP_SpeedOverride",
+    "original": "Indivual Car Max Speed Override",
+    "translation": "单个车辆最高速度覆盖",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_SpeedOverride_tooltip",
+    "original": "Adjust the top speed of any vehicle! Include part of its name and then what the new top speed should be! Example: Step Van:80/Valuline:70",
+    "translation": "调整任何车辆的最高速度! 包含车辆名称的一部分和新的最高速度值! 示例: Step Van:80/Valuline:70",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_SteeringCenteringHighSpeed",
+    "original": "Steering Centering at high speed",
+    "translation": "高速转向回正",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_SteeringCenteringHighSpeed_tooltip",
+    "original": "Steering Centering speed (Ie how fast the steering wheel returns to center) at high speed",
+    "translation": "高速时的转向回正速度 (即方向盘回中的速度)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_SteeringCenteringLowSpeed",
+    "original": "Steering Centering at low speed",
+    "translation": "低速转向回正",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_SteeringCenteringLowSpeed_tooltip",
+    "original": "Steering Centering speed (Ie how fast the steering wheel returns to center) at low speed",
+    "translation": "低速时的转向回正速度 (即方向盘回中的速度)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_SteeringFactorHighSpeed",
+    "original": "Steering Sensitivity at high speed",
+    "translation": "高速转向灵敏度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_SteeringFactorHighSpeed_tooltip",
+    "original": "Steering Sensitivity while at high speed",
+    "translation": "高速时的转向灵敏度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_SteeringFactorLowSpeed",
+    "original": "Steering Sensitivity at low speed",
+    "translation": "低速转向灵敏度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_SteeringFactorLowSpeed_tooltip",
+    "original": "Steering Sensitivity while at low speed",
+    "translation": "低速时的转向灵敏度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_SteeringHighSpeed",
+    "original": "Steering High speed",
+    "translation": "转向高速阈值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_SteeringHighSpeed_tooltip",
+    "original": "What speed is considered high speed for purposes of steering. Going higher then this speed will not alter steering responce further.",
+    "translation": "用于转向目的的高速阈值. 超过此速度不会进一步改变转向响应.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_SteeringSnapback",
+    "original": "Steering Snapback multiplier",
+    "translation": "转向回弹倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_SteeringSnapback_tooltip",
+    "original": "Steering Speed multiplier when you are steering back towards center",
+    "translation": "当您向中心回正方向盘时的转向速度倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_TorqueModifierHeavyDuty",
+    "original": "Torque Multiplier Heavy Duty",
+    "translation": "重型车辆扭矩倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_TorqueModifierHeavyDuty_tooltip",
+    "original": "Base torque multiplier for all Heavy Duty cars",
+    "translation": "所有重型车辆的基础扭矩倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_TorqueModifierIndivual",
+    "original": "Indivual Car Torque Adjustment",
+    "translation": "单个车辆扭矩调整",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_TorqueModifierIndivual_tooltip",
+    "original": "Adjust the torque of any vehicle! Include part of its name and then how much torque you wish to adjust by! Example: Step Van:0.95/Valuline:0.95",
+    "translation": "调整任何车辆的扭矩! 包含车辆名称的一部分和您希望调整的扭矩量! 示例: Step Van:0.95/Valuline:0.95",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_TorqueModifierSport",
+    "original": "Torque Multiplier Sport",
+    "translation": "运动车辆扭矩倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_TorqueModifierSport_tooltip",
+    "original": "Base torque multiplier for all Sport cars",
+    "translation": "所有运动车辆的基础扭矩倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_TorqueModifierStandard",
+    "original": "Torque Multiplier Standard",
+    "translation": "标准车辆扭矩倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_TorqueModifierStandard_tooltip",
+    "original": "Base torque multiplier for all Standard cars",
+    "translation": "所有标准车辆的基础扭矩倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_TorqueMultiplierLimit",
+    "original": "Torque Multiplier at low RPM",
+    "translation": "低转速扭矩倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RCP_TorqueMultiplierLimit_tooltip",
+    "original": "How much the torque converter can increase torque at very low wheel speed. 2.5 is realistic limit for 1990's torque converters. Less will reduce ability to push zombies and other cars around at low speed.",
+    "translation": "变矩器在极低车轮转速下可增加的扭矩量. 2.5 是 1990 年代变矩器的现实限制. 降低会减少低速推动僵尸和其他车辆的能力.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RealisticCarPhysics",
+    "original": "Realistic Car Physics",
+    "translation": "现实汽车物理",
+    "stage": 1
+  }
+]

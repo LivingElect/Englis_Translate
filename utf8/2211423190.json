@@ -1,0 +1,98 @@
+[
+  {
+    "key": "ItemName_Base.AxeHandle",
+    "original": "Axe Handle",
+    "translation": "斧柄",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FireAxeHead",
+    "original": "Fire Axe Head",
+    "translation": "消防斧头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HandAxeHead",
+    "original": "Hand Axe Head",
+    "translation": "短柄斧头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MetalAxeHandle",
+    "original": "Metal Axe Handle",
+    "translation": "金属斧柄",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WoodAxeHead",
+    "original": "Wood Axe Head",
+    "translation": "伐木斧头",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Axe_Handle",
+    "original": "Create an axe handle",
+    "translation": "制作斧柄",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Axe_Handle2",
+    "original": "Create an axe handle",
+    "translation": "制作斧柄",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Fire_Axe",
+    "original": "Create fire axe",
+    "translation": "制作消防斧",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Hand_Axe",
+    "original": "Craft a hand axe",
+    "translation": "制作单手斧",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Metal_Axe_Handle",
+    "original": "Craft a metal axe handle",
+    "translation": "制作金属斧柄",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Wood_Axe",
+    "original": "Create axe",
+    "translation": "制作伐木头",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Destroy_Stone_Axe",
+    "original": "Destroy stone axe",
+    "translation": "销毁石斧",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Remove_Axe_Head",
+    "original": "Saw off the axe blade",
+    "translation": "锯掉斧刃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Remove_Axe_Head2",
+    "original": "Saw off the axe blade",
+    "translation": "锯掉斧刃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Remove_Axe_Head3",
+    "original": "Saw off the axe blade",
+    "translation": "锯掉斧刃",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Survivalist",
+    "original": "Survivalist",
+    "translation": "",
+    "stage": 0
+  }
+]

@@ -1,0 +1,416 @@
+[
+  {
+    "key": "Fluid_Desc_GrogSlurry",
+    "original": "A watery mixture of ground ceramic (grog) used to temper clay.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Fluid_Desc_GroggedSlip",
+    "original": "Clay slip reinforced with grog for casting and modeling.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Fluid_Desc_Slip",
+    "original": "A liquid mixture of clay and water used in pottery.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Fluid_Name_GrogSlurry",
+    "original": "Grog Slurry",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Fluid_Name_GroggedSlip",
+    "original": "Grogged Slip",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Fluid_Name_Slip",
+    "original": "Clay Slip",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_HydeCoClay.BucketGrogSlurry",
+    "original": "Bucket of Grog Slurry",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_HydeCoClay.BucketGroggedSlip",
+    "original": "Bucket of Grogged Slip",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_HydeCoClay.BucketSlip",
+    "original": "Bucket of Slip",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_HydeCoClay.CastFrame",
+    "original": "Casting Frame",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_HydeCoClay.CeramicGnome",
+    "original": "Ceramic Gnome",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_HydeCoClay.CeramicGnomePainted",
+    "original": "Painted Ceramic Gnome",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_HydeCoClay.CeramicGnomeUnfired",
+    "original": "Unfired Ceramic Gnome",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_HydeCoClay.CeramicPowder",
+    "original": "Ceramic Powder",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_HydeCoClay.CeramicShards",
+    "original": "Ceramic Shards",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_HydeCoClay.CeramicShiv",
+    "original": "Ceramic Shiv",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_HydeCoClay.CeramicSpearHead",
+    "original": "Ceramic Spear Head",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_HydeCoClay.GnomePlasterMold",
+    "original": "Gnome Plaster Mold",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_HydeCoClay.GnomePlasterMold_InCastingFrame",
+    "original": "Gnome Plaster Mold (In Casting Frame)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_HydeCoClay.ModelingClay",
+    "original": "Modeling Clay",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_HydeCoClay.SpearCeramic",
+    "original": "Ceramic Spear",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_BindSpear_Ceramic",
+    "original": "Bind Ceramic Spear",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_CastGnome",
+    "original": "Cast Gnome (Grogged Slip)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_CreateGrogSlurry",
+    "original": "Create Grog Slurry",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_CreateGroggedSlip",
+    "original": "Create Grogged Slip",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_CreateSlip",
+    "original": "Create Slip",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_FireModelingClayGnome",
+    "original": "Fire Modeling Clay Gnome",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_GrindCeramicPowder",
+    "original": "Grind Ceramic Powder",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_KnappCeramicShiv",
+    "original": "Knapp Ceramic Shiv",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_KnappCeramicSpearHead",
+    "original": "Knapp Ceramic Spear Head",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_KneadModelingClayToClay",
+    "original": "Knead Modeling Clay to Clay",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_MakeBucketOfGrogSlurry",
+    "original": "Make Bucket of Grog Slurry",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_MakeBucketOfGroggedSlip",
+    "original": "Make Bucket of Grogged Slip",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_MakeBucketOfSlip",
+    "original": "Make Bucket of Slip",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_MakeCastFrame",
+    "original": "Make Casting Frame",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_MakeGnomePlasterMold",
+    "original": "Make Gnome Plaster Mold",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_MakeModelingClay",
+    "original": "Make Modeling Clay",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_PaintCeramicGnome",
+    "original": "Paint Ceramic Gnome",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_ReclaimClayFromPowder",
+    "original": "Reclaim Clay from Powder",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_RemoveMoldFromFrame",
+    "original": "Remove Mold From Casting Frame",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_ShapeClayGnome",
+    "original": "Shape Clay Gnome",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_SmashCeramicCrucible",
+    "original": "Smash Ceramic Crucible",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_SmashCeramicCrucibleSmall",
+    "original": "Smash Ceramic Crucible (Small)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_SmashCeramicIngotCast",
+    "original": "Smash Ceramic Ingot Cast",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_SmashCeramicMortarAndPestle",
+    "original": "Smash Ceramic Mortar and Pestle",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_SmashCeramicTeacup",
+    "original": "Smash Ceramic Teacup",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_SmashClayBarMold",
+    "original": "Smash Clay Bar Mold",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_SmashClayBlacksmithAnvilMold",
+    "original": "Smash Clay Blacksmith Anvil Mold",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_SmashClayBowl",
+    "original": "Smash Clay Bowl",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_SmashClayBrick",
+    "original": "Smash Clay Brick",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_SmashClayIngotMold",
+    "original": "Smash Clay Ingot Mold",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_SmashClayJar",
+    "original": "Smash Clay Jar",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_SmashClayMug",
+    "original": "Smash Clay Mug",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_SmashClayPipeSegment",
+    "original": "Smash Clay Pipe Segment",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_SmashClayPlate",
+    "original": "Smash Clay Plate",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_SmashClayPot",
+    "original": "Smash Clay Pot",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_SmashClaySheetMold",
+    "original": "Smash Clay Sheet Mold",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_SmashClayShingle",
+    "original": "Smash Clay Shingle",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_SmashClayTile",
+    "original": "Smash Clay Tile",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_SmashGlassBlowingPipe",
+    "original": "Smash Glass Blowing Pipe",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_SmashGlazedClayJar",
+    "original": "Smash Glazed Clay Jar",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_SmashSmokingPipe",
+    "original": "Smash Smoking Pipe",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Tooltip_HydeCoClay_BucketGrogSlurry",
+    "original": "A bucket of grog slurry (powder + water).",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Tooltip_HydeCoClay_BucketGroggedSlip",
+    "original": "Grogged slip ready for casting or modeling.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Tooltip_HydeCoClay_BucketSlip",
+    "original": "A bucket of clay slip mixture.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Tooltip_HydeCoClay_CeramicPowder",
+    "original": "Finely ground ceramic powder. Can be reclaimed into clay with water.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Tooltip_HydeCoClay_CeramicShards",
+    "original": "Fragments of ceramic. Useful for crafting or grinding into powder.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Tooltip_HydeCoClay_ModelingClay",
+    "original": "Fine modeling clay improved with grog for shaping details.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Tooltip_HydeCoClay_SmashCeramics",
+    "original": "Smash a ceramic item into shards.",
+    "translation": "",
+    "stage": 0
+  }
+]

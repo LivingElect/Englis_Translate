@@ -1,0 +1,32 @@
+[
+  {
+    "key": "ContextMenu_SandboxOptions",
+    "original": "Sandbox Options",
+    "translation": "沙盒选项",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SandboxOptions",
+    "original": "Sandbox Options",
+    "translation": "沙盒设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SandboxOptions_EnableRightClick",
+    "original": "Enable Right Click Option",
+    "translation": "启用右键选项",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SandboxOptions_SandboxKeybind",
+    "original": "Sandbox Keybind",
+    "translation": "沙盒快捷键",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SandboxOptions_ShowAdvanced",
+    "original": "Show Advanced Options",
+    "translation": "显示高级选项",
+    "stage": 1
+  }
+]

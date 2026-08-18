@@ -1,0 +1,608 @@
+[
+  {
+    "key": "CloseSHDLaptop",
+    "original": "Close SHD Laptop",
+    "translation": "关闭国土战略局笔记本电脑",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_BackpackStrapOff",
+    "original": "Backpack Strap(OFF)",
+    "translation": "背包带 (关闭)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_BackpackStrapOn",
+    "original": "Backpack Strap(ON)",
+    "translation": "背包带 (开启)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_BackpackStrapRogue",
+    "original": "Backpack Strap(Rogue)",
+    "translation": "背包带 (叛变)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_BeltOff",
+    "original": "Belt (OFF)",
+    "translation": "腰带 (关闭)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_BeltOn",
+    "original": "Belt (ON)",
+    "translation": "腰带 (开启)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_BeltRogue",
+    "original": "Belt (Rogue)",
+    "translation": "腰带 (异常)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ChestOff",
+    "original": "Chest (OFF)",
+    "translation": "胸部 (关闭)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ChestOn",
+    "original": "Chest (ON)",
+    "translation": "胸部 (开启)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ChestRogue",
+    "original": "Chest (Rogue)",
+    "translation": "胸部 (叛变)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LeftArm",
+    "original": "Left Arm",
+    "translation": "左臂",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LeftBeltOff",
+    "original": "Left Side Belt (OFF)",
+    "translation": "左侧腰带 (关闭)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LeftBeltOn",
+    "original": "Left Side Belt (ON)",
+    "translation": "左侧腰带 (开启)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LeftBeltRogue",
+    "original": "Left Side Belt (Rogue)",
+    "translation": "左侧腰带 (叛变)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LeftStrapOff",
+    "original": "Left Strap (OFF)",
+    "translation": "左侧带 (关闭)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LeftStrapOn",
+    "original": "Left Strap (ON)",
+    "translation": "左侧带 (开启)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LeftStrapRogue",
+    "original": "Left Strap (Rogue)",
+    "translation": "左侧带 (叛变)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LeftWristOff",
+    "original": "Left Wrist (OFF)",
+    "translation": "左手腕 (关闭)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LeftWristOn",
+    "original": "Left Wrist (ON)",
+    "translation": "左手腕 (开启)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LeftWristRogue",
+    "original": "Left Wrist (Rogue)",
+    "translation": "左手腕 (异常)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_NoVisualAid",
+    "original": "Turn Off Visual Aid",
+    "translation": "关闭视觉辅助工具",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RightArm",
+    "original": "Right Arm",
+    "translation": "右臂",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RightBeltOff",
+    "original": "Right Side Belt (OFF)",
+    "translation": "右侧腰带 (关闭)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RightBeltOn",
+    "original": "Right Side Belt (ON)",
+    "translation": "右侧腰带 (开启)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RightBeltRogue",
+    "original": "Right Side Belt (Rogue)",
+    "translation": "右侧腰带 (叛变)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RightStrapOff",
+    "original": "Right Strap (OFF)",
+    "translation": "右侧带 (关闭)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RightStrapOn",
+    "original": "Right Strap (ON)",
+    "translation": "右侧带 (开启)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RightStrapRogue",
+    "original": "Right Strap (Rogue)",
+    "translation": "右侧带 (叛变)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RightWristOff",
+    "original": "Right Wrist (OFF)",
+    "translation": "右手腕 (关闭)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RightWristOn",
+    "original": "Right Wrist (ON)",
+    "translation": "右手腕 (开启)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RightWristRogue",
+    "original": "Right Wrist (Rogue)",
+    "translation": "右手腕 (叛变)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_VisualAid",
+    "original": "Turn On Visual Aid",
+    "translation": "开启视觉辅助工具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.Bag_TheDivision1",
+    "original": "Covert Backpack",
+    "translation": "隐蔽背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.Bag_TheDivision2",
+    "original": "Duty Backpack",
+    "translation": "执勤背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.Bag_TheDivision3",
+    "original": "Alpha Bridge Backpack",
+    "translation": "阿尔法桥背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.Bag_TheDivision4",
+    "original": "Adjustable Backpack",
+    "translation": "可调节背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.Bag_TheDivision5",
+    "original": "Reclaimer Support Pack",
+    "translation": "再生者支援背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.DivisionArmbandLeft",
+    "original": "The Division Armband",
+    "translation": "全境封锁臂章",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.DivisionArmbandRight",
+    "original": "The Division Armband",
+    "translation": "全境封锁臂章",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.Hat_SHDGasMask1",
+    "original": "5.11 Tactical Mask",
+    "translation": "国土战略局 防毒面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.Hat_SHDGasMask1_nofilter",
+    "original": "5.11 Tactical Mask (No Filter)",
+    "translation": "国土战略局 防毒面具 (无过滤器)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.Hat_SHDGasMask2",
+    "original": "Airaldi Holdings Mask",
+    "translation": "国土战略局 防毒面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.Hat_SHDGasMask2_nofilter",
+    "original": "Airaldi Holdings (No Filter)",
+    "translation": "国土战略局 防毒面具 (无过滤器)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.Hat_SHDGasMask3",
+    "original": "Alps Summit Armament",
+    "translation": "阿尔卑斯山峰军事 防毒面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.Hat_SHDGasMask3_nofilter",
+    "original": "Alps Summit Armament (No Filter)",
+    "translation": "阿尔卑斯山峰军事 防毒面具 (无过滤器)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.Hat_SHDGasMask4",
+    "original": "Badger Tuff",
+    "translation": "贝哲陶夫 防毒面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.Hat_SHDGasMask4_nofilter",
+    "original": "Badger Tuff (No Filter)",
+    "translation": "贝哲陶夫 防毒面具 (无过滤器)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDAntenaOffBackpackStrapLeft",
+    "original": "SHD Antena (OFF)",
+    "translation": "国土战略局 接收器 (关闭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDAntenaOffBackpackStrapRight",
+    "original": "SHD Antena (OFF)",
+    "translation": "国土战略局 接收器 (关闭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDAntenaOffBeltLeft",
+    "original": "SHD Antena (OFF)",
+    "translation": "国土战略局 接收器 (关闭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDAntenaOffBeltRight",
+    "original": "SHD Antena (OFF)",
+    "translation": "国土战略局 接收器 (关闭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDAntenaOffChestStrap",
+    "original": "SHD Antena (Off)",
+    "translation": "国土战略局 接收器 (关闭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDAntenaOnBackpackStrapLeft",
+    "original": "SHD Antena (ON)",
+    "translation": "国土战略局 接收器 (开启)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDAntenaOnBackpackStrapRight",
+    "original": "SHD Antena (ON)",
+    "translation": "国土战略局 接收器 (开启)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDAntenaOnBeltLeft",
+    "original": "SHD Antena (ON)",
+    "translation": "国土战略局 接收器 (开启)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDAntenaOnBeltRight",
+    "original": "SHD Antena (ON)",
+    "translation": "国土战略局 接收器 (开启)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDAntenaOnChestStrap",
+    "original": "SHD Antena (ON)",
+    "translation": "国土战略局 接收器 (开启)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDAntenaRogueBackpackStrapLeft",
+    "original": "SHD Antena (Rogue)",
+    "translation": "国土战略局 接收器 (叛变)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDAntenaRogueBackpackStrapRight",
+    "original": "SHD Antena (Rogue)",
+    "translation": "国土战略局 接收器 (叛变)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDAntenaRogueBeltLeft",
+    "original": "SHD Antena (Rogue)",
+    "translation": "国土战略局 接收器 (叛变)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDAntenaRogueBeltRight",
+    "original": "SHD Antena (Rogue)",
+    "translation": "国土战略局 接收器 (叛变)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDAntenaRogueChestStrap",
+    "original": "SHD Antena (Rogue)",
+    "translation": "国土战略局 接收器 (叛变)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDBigCrate",
+    "original": "SHD Crate",
+    "translation": "国土战略局 装备箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDEarpiece",
+    "original": "SHD Audiometric Earpiece",
+    "translation": "国土战略局 侦测耳机 ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDLaptopClosed",
+    "original": "SHD Laptop (Closed)",
+    "translation": "国土战略局 笔记本 (关闭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDLaptopOpen",
+    "original": "SHD Laptop (Open)",
+    "translation": "国土战略局 笔记本 (打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDLenses",
+    "original": "SHD Scantech Lenses",
+    "translation": "国土战略局 智能隐形眼镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDLensesVisualAid",
+    "original": "SHD Scantech Lenses (Visual Aid)",
+    "translation": "国土战略局 智能隐形眼镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDReconDrone",
+    "original": "SHD Recon Drone",
+    "translation": "国土战略局 侦查无人机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDSeekerMine",
+    "original": "Seeker Mine",
+    "translation": "追踪地雷",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDSmallCrate",
+    "original": "SHD Briefcase",
+    "translation": "国土战略局 公文手提箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDTurret",
+    "original": "Deployabe Turret",
+    "translation": "可部署炮台",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDWatchOffBackpackStrap",
+    "original": "SHD Watch(OFF)",
+    "translation": "国土战略局 智能手表 (关闭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDWatchOffBelt",
+    "original": "SHD Watch(OFF)",
+    "translation": "国土战略局 智能手表 (关闭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDWatchOffLeftArm",
+    "original": "SHD Watch(OFF)",
+    "translation": "国土战略局 智能手表 (关闭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDWatchOffRightArm",
+    "original": "SHD Watch(OFF)",
+    "translation": "国土战略局 智能手表 (关闭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDWatchOnBackpackStrap",
+    "original": "SHD Watch(ON)",
+    "translation": "国土战略局 智能手表 (开启)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDWatchOnBelt",
+    "original": "SHD Watch(ON)",
+    "translation": "国土战略局 智能手表 (开启)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDWatchOnLeftArm",
+    "original": "SHD Watch(ON)",
+    "translation": "国土战略局 智能手表 (开启)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDWatchOnRightArm",
+    "original": "SHD Watch(ON)",
+    "translation": "国土战略局 智能手表 (开启)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDWatchRogueBackpackStrap",
+    "original": "SHD Watch(Rogue)",
+    "translation": "国土战略局 智能手表 (叛变)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDWatchRogueBelt",
+    "original": "SHD Watch(Rogue)",
+    "translation": "国土战略局 智能手表 (叛变)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDWatchRogueLeftArm",
+    "original": "SHD Watch(Rogue)",
+    "translation": "国土战略局 智能手表 (叛变)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SHD.SHDWatchRogueRightArm",
+    "original": "SHD Watch(Rogue)",
+    "translation": "国土战略局 智能手表 (叛变)",
+    "stage": 1
+  },
+  {
+    "key": "OpenSHDLaptop",
+    "original": "Open SHD Laptop",
+    "translation": "打开国土战略局笔记本电脑",
+    "stage": 1
+  },
+  {
+    "key": "PutFilterOnSHDGasMask",
+    "original": "Put Filter on SHD Mask",
+    "translation": "为国土战略局 防毒面具安装滤罐",
+    "stage": 1
+  },
+  {
+    "key": "PutFilterOnSHDGasMask2",
+    "original": "Put Filter on SHD Mask",
+    "translation": "为国土战略局 防毒面具安装滤罐",
+    "stage": 1
+  },
+  {
+    "key": "PutFilterOnWornSHDGasMask",
+    "original": "Put Filter on Worn SHD Mask",
+    "translation": "为已佩戴国土战略局 防毒面具安装滤罐",
+    "stage": 1
+  },
+  {
+    "key": "PutFilterOnWornSHDGasMask2",
+    "original": "Put Filter on Worn SHD Mask",
+    "translation": "为已佩戴国土战略局 防毒面具安装滤罐",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CloseSHDLaptop",
+    "original": "Close SHD Laptop",
+    "translation": "关闭国土战略局笔记本电脑",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenSHDLaptop",
+    "original": "Open SHD Laptop",
+    "translation": "打开国土战略局笔记本电脑",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PutFilterOnSHDGasMask",
+    "original": "Put Filter On SHD Gas Mask",
+    "translation": "为国土战略局防毒面具安装滤嘴",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PutFilterOnWornSHDGasMask",
+    "original": "Put Filter On Worn SHD Gas Mask",
+    "translation": "为佩戴中的国土战略局防毒面具安装滤嘴",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SHDAntenaOffChest",
+    "original": "======Original Text Missing====",
+    "translation": "胸部 (关闭)",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_SHDAntenaRogueChest",
+    "original": "======Original Text Missing====",
+    "translation": "胸部 (叛变)",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_RightBeltOFF",
+    "original": "======Original Text Missing====",
+    "translation": "右侧腰带 (关闭)",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_RightBackpackStrap",
+    "original": "======Original Text Missing====",
+    "translation": "右侧背包带",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_LeftBackpackStrap",
+    "original": "======Original Text Missing====",
+    "translation": "左侧背包带",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_ChestOffF",
+    "original": "======Original Text Missing====",
+    "translation": "胸部 (关闭)",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_ChestON",
+    "original": "======Original Text Missing====",
+    "translation": "胸部 (开启)",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_HotbarAttachment_BackpackSHDslot1",
+    "original": "======Original Text Missing====",
+    "translation": "国土战略局背包插槽",
+    "stage": 2
+  }
+]

@@ -1,0 +1,662 @@
+[
+  {
+    "key": "ContextMenu_IVP_ImmersiveVehiclePaint.AmethystAutomotiveSprayPaint",
+    "original": "Amethyst",
+    "translation": "紫水晶色",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_IVP_ImmersiveVehiclePaint.BlackAutomotiveSprayPaint",
+    "original": "Black",
+    "translation": "黑色",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_IVP_ImmersiveVehiclePaint.BurgundyAutomotiveSprayPaint",
+    "original": "Burgundy",
+    "translation": "酒红色",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_IVP_ImmersiveVehiclePaint.CherryAutomotiveSprayPaint",
+    "original": "Cherry",
+    "translation": "樱桃红",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_IVP_ImmersiveVehiclePaint.CoffeeAutomotiveSprayPaint",
+    "original": "Coffee",
+    "translation": "咖啡色",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_IVP_ImmersiveVehiclePaint.GraphiteAutomotiveSprayPaint",
+    "original": "Graphite",
+    "translation": "石墨灰",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_IVP_ImmersiveVehiclePaint.HazelAutomotiveSprayPaint",
+    "original": "Hazel",
+    "translation": "榛子色",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_IVP_ImmersiveVehiclePaint.HotPinkAutomotiveSprayPaint",
+    "original": "Hot Pink",
+    "translation": "艳粉色",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_IVP_ImmersiveVehiclePaint.HunterGreenAutomotiveSprayPaint",
+    "original": "Hunter Green",
+    "translation": "猎户绿",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_IVP_ImmersiveVehiclePaint.LimeGreenAutomotiveSprayPaint",
+    "original": "Lime Green",
+    "translation": "酸橙色",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_IVP_ImmersiveVehiclePaint.MustardAutomotiveSprayPaint",
+    "original": "Mustard",
+    "translation": "芥末黄",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_IVP_ImmersiveVehiclePaint.PearlWhiteAutomotiveSprayPaint",
+    "original": "Pearl White",
+    "translation": "珍珠白",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_IVP_ImmersiveVehiclePaint.SapphireAutomotiveSprayPaint",
+    "original": "Sapphire",
+    "translation": "蓝宝石色",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_IVP_ImmersiveVehiclePaint.SilverAutomotiveSprayPaint",
+    "original": "Silver",
+    "translation": "银色",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_IVP_ImmersiveVehiclePaint.SkyBlueAutomotiveSprayPaint",
+    "original": "Sky Blue",
+    "translation": "天蓝色",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_IVP_ImmersiveVehiclePaint.TangerineAutomotiveSprayPaint",
+    "original": "Tangerine",
+    "translation": "橘红色",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_IVP_ImmersiveVehiclePaint.VioletAutomotiveSprayPaint",
+    "original": "Violet",
+    "translation": "紫罗兰色",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_IVP_ImmersiveVehiclePaint.WhiteAutomotiveSprayPaint",
+    "original": "White",
+    "translation": "白色",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_IVP_Paint",
+    "original": "Paint Vehicle",
+    "translation": "喷涂车辆",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_IVP_Prime",
+    "original": "Prime Vehicle",
+    "translation": "底漆处理",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_IVP_Sand",
+    "original": "Sand Vehicle",
+    "translation": "打磨车辆",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_AutomotivePaint",
+    "original": "Automotive Paint",
+    "translation": "汽车喷漆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.AmethystAutomotiveSprayPaint",
+    "original": "Amethyst Automotive Spray Paint",
+    "translation": "紫晶汽车喷漆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.AutomotivePaintingMag",
+    "original": "Magazine: Automotive Painting",
+    "translation": "杂志：汽车喷漆指南",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.AutomotivePrimerSpray",
+    "original": "Automotive Primer Spray",
+    "translation": "汽车底漆喷雾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.BlackAutomotiveSprayPaint",
+    "original": "Black Automotive Spray Paint",
+    "translation": "黑色汽车喷漆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.BoxOfAutomotiveSprayPaint",
+    "original": "Box of Automotive Spray Paint",
+    "translation": "汽车喷漆套装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.BurgundyAutomotiveSprayPaint",
+    "original": "Burgundy Automotive Spray Paint",
+    "translation": "酒红汽车喷漆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.CherryAutomotiveSprayPaint",
+    "original": "Cherry Automotive Spray Paint",
+    "translation": "樱桃红汽车喷漆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.CoffeeAutomotiveSprayPaint",
+    "original": "Coffee Automotive Spray Paint",
+    "translation": "咖啡色汽车喷漆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.EmptyAutomotiveSprayCan",
+    "original": "Empty Automotive Spray Can",
+    "translation": "空汽车喷漆罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.GraphiteAutomotiveSprayPaint",
+    "original": "Graphite Automotive Spray Paint",
+    "translation": "石墨灰汽车喷漆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.HazelAutomotiveSprayPaint",
+    "original": "Hazel Automotive Spray Paint",
+    "translation": "榛子色汽车喷漆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.HotPinkAutomotiveSprayPaint",
+    "original": "Hot Pink Automotive Spray Paint",
+    "translation": "艳粉汽车喷漆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.HunterGreenAutomotiveSprayPaint",
+    "original": "Hunter Green Automotive Spray Paint",
+    "translation": "猎户绿汽车喷漆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.LimeGreenAutomotiveSprayPaint",
+    "original": "Lime Green Automotive Spray Paint",
+    "translation": "酸橙绿汽车喷漆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.MustardAutomotiveSprayPaint",
+    "original": "Mustard Automotive Spray Paint",
+    "translation": "芥末黄汽车喷漆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.NewAutomotivePrimerSprayDummy",
+    "original": "New Automotive Primer Spray Dummy",
+    "translation": "汽车底漆喷罐模型 (新的)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.NewAutomotiveSprayPaintDummy",
+    "original": "New Automotive Spray Paint Dummy",
+    "translation": "汽车喷漆喷罐模型 (新的)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.PearlWhiteAutomotiveSprayPaint",
+    "original": "Pearl White Automotive Spray Paint",
+    "translation": "珍珠白汽车喷漆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.SandingBlock",
+    "original": "Sanding Block",
+    "translation": "打磨块",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.SapphireAutomotiveSprayPaint",
+    "original": "Sapphire Automotive Spray Paint",
+    "translation": "蓝宝石汽车喷漆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.SilverAutomotiveSprayPaint",
+    "original": "Silver Automotive Spray Paint",
+    "translation": "银色汽车喷漆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.SkyBlueAutomotiveSprayPaint",
+    "original": "Sky Blue Automotive Spray Paint",
+    "translation": "天蓝汽车喷漆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.TangerineAutomotiveSprayPaint",
+    "original": "Tangerine Automotive Spray Paint",
+    "translation": "橘红汽车喷漆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.UsedAutomotivePrimerSprayDummy",
+    "original": "Used Automotive Primer Spray Dummy",
+    "translation": "汽车底漆喷罐模型 (用过的)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.UsedAutomotiveSprayPaintDummy",
+    "original": "Used Automotive Spray Paint Dummy",
+    "translation": "汽车喷漆喷罐模型 (用过的)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.VioletAutomotiveSprayPaint",
+    "original": "Violet Automotive Spray Paint",
+    "translation": "紫罗兰汽车喷漆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ImmersiveVehiclePaint.WhiteAutomotiveSprayPaint",
+    "original": "White Automotive Spray Paint",
+    "translation": "白色汽车喷漆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Automotive_Painting",
+    "original": "Automotive Painting",
+    "translation": "汽车喷漆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CutEmptyAutomotiveSprayCan",
+    "original": "Cut Empty Automotive Spray Can",
+    "translation": "切割空汽车喷漆罐",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenBoxOfAutomotiveSprayPaint",
+    "original": "Open Box of Automotive Paint Spray",
+    "translation": "打开汽车喷漆盒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveVehiclePaint",
+    "original": "Immersive Vehicle Paint",
+    "translation": "沉浸式车辆喷漆",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveVehiclePaint_MagazineSpawnRate",
+    "original": "Magazine Spawn Rate",
+    "translation": "杂志生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveVehiclePaint_MagazineSpawnRate_option1",
+    "original": "-75%",
+    "translation": "-75%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveVehiclePaint_MagazineSpawnRate_option2",
+    "original": "-50%",
+    "translation": "-50%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveVehiclePaint_MagazineSpawnRate_option3",
+    "original": "Default",
+    "translation": "默认",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveVehiclePaint_MagazineSpawnRate_option4",
+    "original": "+50%",
+    "translation": "+50%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveVehiclePaint_MagazineSpawnRate_option5",
+    "original": "+100%",
+    "translation": "+100%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveVehiclePaint_MagazineSpawnRate_tooltip",
+    "original": "Spawn rate for automotive painting magazine",
+    "translation": "汽车喷漆杂志的生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveVehiclePaint_SpraySpawnRate",
+    "original": "Spray Spawn Rate",
+    "translation": "喷罐生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveVehiclePaint_SpraySpawnRate_option1",
+    "original": "-75%",
+    "translation": "-75%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveVehiclePaint_SpraySpawnRate_option2",
+    "original": "-50%",
+    "translation": "-50%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveVehiclePaint_SpraySpawnRate_option3",
+    "original": "Default",
+    "translation": "默认",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveVehiclePaint_SpraySpawnRate_option4",
+    "original": "+50%",
+    "translation": "+50%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveVehiclePaint_SpraySpawnRate_option5",
+    "original": "+100%",
+    "translation": "+100%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveVehiclePaint_SpraySpawnRate_tooltip",
+    "original": "Spawn rate for automotive spray cans",
+    "translation": "汽车喷漆罐的生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveVehiclePaint_ToolSpawnRate",
+    "original": "Tool Spawn Rate",
+    "translation": "工具生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveVehiclePaint_ToolSpawnRate_option1",
+    "original": "-75%",
+    "translation": "-75%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveVehiclePaint_ToolSpawnRate_option2",
+    "original": "-50%",
+    "translation": "-50%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveVehiclePaint_ToolSpawnRate_option3",
+    "original": "Default",
+    "translation": "D生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveVehiclePaint_ToolSpawnRate_option4",
+    "original": "+50%",
+    "translation": "+50%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveVehiclePaint_ToolSpawnRate_option5",
+    "original": "+100%",
+    "translation": "+100%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveVehiclePaint_ToolSpawnRate_tooltip",
+    "original": "Spawn rate for sanding blocks",
+    "translation": "打磨块的生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_IVP_AdditionalRequirements",
+    "original": "Additional Requirements:",
+    "translation": "附加要求：",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_IVP_AnyAutomotiveSprayPaint",
+    "original": "Any automotive spray paint",
+    "translation": "任意汽车喷漆",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_IVP_AvailableMaterial",
+    "original": "Available:",
+    "translation": "现有数量：",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_IVP_BodyworkInformation",
+    "original": "These parts must be %1% or higher.",
+    "translation": "这些部位必须达到%1%或更高等级。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_IVP_GoToGarage",
+    "original": "Go to Garage",
+    "translation": "前往车库",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_IVP_Item_AutomotivePaintingMag",
+    "original": "DIY Car Painting: Step-by-Step from Bodywork to Final Coat!",
+    "translation": "DIY汽车喷漆指南：从车身修复到最终涂装全步骤！",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_IVP_Item_SandingBlock",
+    "original": "Used for removing paint and cleaning rust.",
+    "translation": "用于去除油漆和清理锈迹。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_IVP_NecessaryMaterials",
+    "original": "Materials:",
+    "translation": "所需材料：",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_IVP_NecessaryTools",
+    "original": "Tools:",
+    "translation": "所需工具：",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_IVP_NeededMaterial",
+    "original": "Needed:",
+    "translation": "需要数量：",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_IVP_NeedsBodywork",
+    "original": "Bodywork Requirements:",
+    "translation": "车身修复要求：",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_IVP_NeedsPPE",
+    "original": "Personal Protective Equipment:",
+    "translation": "个人防护装备：",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_IVP_Requirements",
+    "original": "Requirements:",
+    "translation": "需求条件：",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_IVP_WashVehicle",
+    "original": "Wash Vehicle",
+    "translation": "清洗车辆",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_IVP_and",
+    "original": "and",
+    "translation": "和",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_IVP_or",
+    "original": "or",
+    "translation": "或",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FriOSBlue",
+    "original": "======Original Text Missing====",
+    "translation": "FriOS蓝色冷藏箱 (旧版但可用)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.FriOSC",
+    "original": "======Original Text Missing====",
+    "translation": "FriOS冷藏箱",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.FriOSCharger",
+    "original": "======Original Text Missing====",
+    "translation": "FriOS核心充电器",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.FriOSCore",
+    "original": "======Original Text Missing====",
+    "translation": "FriOS核心电池",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.FriOSF",
+    "original": "======Original Text Missing====",
+    "translation": "FriOS冰箱",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.FriOSFBlue",
+    "original": "======Original Text Missing====",
+    "translation": "FriOS冰箱 (蓝) (旧版但可用)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.FriOSFGreen",
+    "original": "======Original Text Missing====",
+    "translation": "FriOS冰箱 (绿) (旧版但可用)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.FriOSFGrey",
+    "original": "======Original Text Missing====",
+    "translation": "FriOS冰箱 (灰) (旧版但可用)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.FriOSFOrange",
+    "original": "======Original Text Missing====",
+    "translation": "FriOS冰箱 (橙) (旧版但可用)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.FriOSFRed",
+    "original": "======Original Text Missing====",
+    "translation": "FriOS冰箱 (红) (旧版但可用)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.FriOSFWhite",
+    "original": "======Original Text Missing====",
+    "translation": "FriOS冰箱 (白) (旧版但可用)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.FriOSFZ",
+    "original": "======Original Text Missing====",
+    "translation": "FriOS冷冻箱",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.FriOSFreezer",
+    "original": "======Original Text Missing====",
+    "translation": "FriOS冷冻箱 (旧版但可用)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.FriOSGreen",
+    "original": "======Original Text Missing====",
+    "translation": "FriOS绿色冷藏箱 (旧版但可用)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.FriOSGrey",
+    "original": "======Original Text Missing====",
+    "translation": "FriOS灰色冷藏箱 (旧版但可用)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.FriOSOrange",
+    "original": "======Original Text Missing====",
+    "translation": "FriOS橙色冷藏箱 (旧版但可用)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.FriOSRed",
+    "original": "======Original Text Missing====",
+    "translation": "FriOS红色冷藏箱 (旧版但可用)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.FriOSSL",
+    "original": "======Original Text Missing====",
+    "translation": "FriOS大型电炉",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.FriOSSS",
+    "original": "======Original Text Missing====",
+    "translation": "FriOS小型电炉",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.FriOSWhite",
+    "original": "======Original Text Missing====",
+    "translation": "FriOS白色冷藏箱 (旧版但可用)",
+    "stage": 2
+  }
+]

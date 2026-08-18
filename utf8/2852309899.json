@@ -1,0 +1,386 @@
+[
+  {
+    "key": "UI_qdx_item_condition_mod_name",
+    "original": "Item Condition",
+    "translation": "物品状态",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_mod_name_uppercase",
+    "original": "ITEM CONDITION",
+    "translation": "物品状态",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_equippeditem_progressbar_mode_hover",
+    "original": "A variety of modes for the progress bar.",
+    "translation": "进度条的多种样式.",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_equippeditem_progressbar_mode_name",
+    "original": "Progress Bar Mode (Equipped)",
+    "translation": "进度条样式 (已装备)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_equippeditem_progressbar_mode_option_1",
+    "original": "None",
+    "translation": "无",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_equippeditem_progressbar_mode_option_2",
+    "original": "Vertical",
+    "translation": "垂直",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_equippeditem_progressbar_mode_option_3",
+    "original": "Vertical (Multicolor)",
+    "translation": "垂直 (多色))",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_equippeditem_progressbar_mode_option_4",
+    "original": "Horizontal",
+    "translation": "水平",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_equippeditem_progressbar_mode_option_5",
+    "original": "Horizontal (Multicolor)",
+    "translation": "水平 (多色)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_equippeditem_progressbar_opacity_hover",
+    "original": "Opacity (transparency) of the progress bar.",
+    "translation": "进度条的不透明度 (透明度).",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_equippeditem_progressbar_opacity_name",
+    "original": "Progress Bar Opacity (Equipped)",
+    "translation": "进度条不透明度 (已装备)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_hotbar_progressbar_mode_hover",
+    "original": "A variety of modes for the progress bar.",
+    "translation": "进度条的多种样式.",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_hotbar_progressbar_mode_name",
+    "original": "Progress Bar Mode (Hotbar)",
+    "translation": "进度条样式 (快捷栏)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_hotbar_progressbar_mode_option_1",
+    "original": "None",
+    "translation": "无",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_hotbar_progressbar_mode_option_2",
+    "original": "Vertical",
+    "translation": "垂直",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_hotbar_progressbar_mode_option_3",
+    "original": "Vertical (Multicolor)",
+    "translation": "垂直 (多色)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_hotbar_progressbar_mode_option_4",
+    "original": "Horizontal",
+    "translation": "水平",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_hotbar_progressbar_mode_option_5",
+    "original": "Horizontal (Multicolor)",
+    "translation": "水平 (多色)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_hotbar_progressbar_opacity_hover",
+    "original": "Opacity (transparency) of the progress bar.",
+    "translation": "进度条的不透明度 (透明度).",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_hotbar_progressbar_opacity_name",
+    "original": "Progress Bar Opacity (Hotbar)",
+    "translation": "进度条不透明度 (快捷栏)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_default_color_p000_hover",
+    "original": "Color to use when at 0%.",
+    "translation": "0% 时使用的颜色.",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_default_color_p000_name",
+    "original": "Color [0%] (Default)",
+    "translation": "[0%] 颜色 (默认耐久)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_default_color_p010_hover",
+    "original": "Color to use when at 10%.",
+    "translation": "10% 时使用的颜色.",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_default_color_p010_name",
+    "original": "Color [10%] (Default)",
+    "translation": "[10%] 颜色 (默认耐久)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_default_color_p020_hover",
+    "original": "Color to use when at 20%.",
+    "translation": "20% 时使用的颜色.",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_default_color_p020_name",
+    "original": "Color [20%] (Default)",
+    "translation": "[20%] 颜色 (默认耐久)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_default_color_p030_hover",
+    "original": "Color to use when at 30%.",
+    "translation": "30% 时使用的颜色.",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_default_color_p030_name",
+    "original": "Color [30%] (Default)",
+    "translation": "[30%] 颜色 (默认耐久)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_default_color_p040_hover",
+    "original": "Color to use when at 40%.",
+    "translation": "40% 时使用的颜色.",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_default_color_p040_name",
+    "original": "Color [40%] (Default)",
+    "translation": "[40%] 颜色 (默认耐久)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_default_color_p050_hover",
+    "original": "Color to use when at 50%.",
+    "translation": "50% 时使用的颜色.",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_default_color_p050_name",
+    "original": "Color [50%] (Default)",
+    "translation": "[50%] 颜色 (默认耐久)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_default_color_p060_hover",
+    "original": "Color to use when at 60%.",
+    "translation": "60% 时使用的颜色.",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_default_color_p060_name",
+    "original": "Color [60%] (Default)",
+    "translation": "[60%] 颜色 (默认耐久)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_default_color_p070_hover",
+    "original": "Color to use when at 70%.",
+    "translation": "70% 时使用的颜色.",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_default_color_p070_name",
+    "original": "Color [70%] (Default)",
+    "translation": "[70%] 颜色 (默认耐久)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_default_color_p080_hover",
+    "original": "Color to use when at 80%.",
+    "translation": "80% 时使用的颜色.",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_default_color_p080_name",
+    "original": "Color [80%] (Default)",
+    "translation": "[80%] 颜色 (默认耐久)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_default_color_p090_hover",
+    "original": "Color to use when at 90%.",
+    "translation": "90% 时使用的颜色.",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_default_color_p090_name",
+    "original": "Color [90%] (Default)",
+    "translation": "[90%] 颜色 (默认耐久)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_default_color_p100_hover",
+    "original": "Color to use when at 100%. Also used when multicolor is turned off.",
+    "translation": "100% 时使用的颜色. 也可在关闭多色时使用.",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_default_color_p100_name",
+    "original": "Color [100%] (Default)",
+    "translation": "[100%] 颜色 (默认耐久)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_water_color_p000_hover",
+    "original": "Color to use when at 0%.",
+    "translation": "0% 时使用的颜色.",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_water_color_p000_name",
+    "original": "Color [0%] (Water)",
+    "translation": "[0%] 颜色 (水量)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_water_color_p010_hover",
+    "original": "Color to use when at 10%.",
+    "translation": "10% 时使用的颜色.",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_water_color_p010_name",
+    "original": "Color [10%] (Water)",
+    "translation": "[10%] 颜色 (水量)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_water_color_p020_hover",
+    "original": "Color to use when at 20%.",
+    "translation": "20% 时使用的颜色.",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_water_color_p020_name",
+    "original": "Color [20%] (Water)",
+    "translation": "[20%] 颜色 (水量)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_water_color_p030_hover",
+    "original": "Color to use when at 30%.",
+    "translation": "30% 时使用的颜色.",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_water_color_p030_name",
+    "original": "Color [30%] (Water)",
+    "translation": "[30%] 颜色 (水量)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_water_color_p040_hover",
+    "original": "Color to use when at 40%.",
+    "translation": "40% 时使用的颜色.",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_water_color_p040_name",
+    "original": "Color [40%] (Water)",
+    "translation": "[40%] 颜色 (水量)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_water_color_p050_hover",
+    "original": "Color to use when at 50%.",
+    "translation": "50% 时使用的颜色.",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_water_color_p050_name",
+    "original": "Color [50%] (Water)",
+    "translation": "[50%] 颜色 (水量)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_water_color_p060_hover",
+    "original": "Color to use when at 60%.",
+    "translation": "60% 时使用的颜色.",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_water_color_p060_name",
+    "original": "Color [60%] (Water)",
+    "translation": "[60%] 颜色 (水量)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_water_color_p070_hover",
+    "original": "Color to use when at 70%.",
+    "translation": "70% 时使用的颜色.",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_water_color_p070_name",
+    "original": "Color [70%] (Water)",
+    "translation": "[70%] 颜色 (水量)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_water_color_p080_hover",
+    "original": "Color to use when at 80%.",
+    "translation": "80% 时使用的颜色.",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_water_color_p080_name",
+    "original": "Color [80%] (Water)",
+    "translation": "[80%] 颜色 (水量)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_water_color_p090_hover",
+    "original": "Color to use when at 90%.",
+    "translation": "90% 时使用的颜色.",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_water_color_p090_name",
+    "original": "Color [90%] (Water)",
+    "translation": "[90%] 颜色 (水量)",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_water_color_p100_hover",
+    "original": "Color to use when at 100%. Also used when multicolor is turned off.",
+    "translation": "100% 时使用的颜色. 也可在关闭多色时使用.",
+    "stage": 1
+  },
+  {
+    "key": "UI_qdx_item_condition_option_type_water_color_p100_name",
+    "original": "Color [100%] (Water)",
+    "translation": "[100%] 颜色 (水量)",
+    "stage": 1
+  }
+]

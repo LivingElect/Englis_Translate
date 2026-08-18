@@ -1,0 +1,398 @@
+[
+  {
+    "key": "IGUI_ItemCat_FeminineHygiene",
+    "original": "Feminine Hygiene",
+    "translation": "女性卫生用品",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RedDays.PantyLinerBox",
+    "original": "Box of Panty Liners",
+    "translation": "卫生护垫盒装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RedDays.Panty_Liner",
+    "original": "Panty Liner",
+    "translation": "卫生护垫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RedDays.Period_Tracker",
+    "original": "Period Tracker",
+    "translation": "书籍-认识女性经期",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RedDays.SanitaryPadBox",
+    "original": "Box of Sanitary Pads",
+    "translation": "卫生巾盒装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RedDays.Sanitary_Pad",
+    "original": "Sanitary Pad",
+    "translation": "卫生巾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RedDays.Tampon",
+    "original": "Tampon",
+    "translation": "卫生棉条",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RedDays.TamponBox",
+    "original": "Box of Tampons",
+    "translation": "卫生棉条盒装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Period_Tracker",
+    "original": "Craft Period Tracker",
+    "translation": "制作 书籍-认识女性经期",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnpackBoxOSantiaryPads",
+    "original": "Unpack Box O Santiary Pads",
+    "translation": "打开卫生巾盒装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnpackBoxOfPantyLiners",
+    "original": "Unpack Box Of Panty Liners",
+    "translation": "打开卫生护垫盒装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnpackBoxOfTampons",
+    "original": "Unpack Box Of Tampons",
+    "translation": "打开卫生棉条盒装",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays",
+    "original": "Red Days",
+    "translation": "大姨妈",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_affectsAllGenders",
+    "original": "Affect All Genders",
+    "translation": "影响所有性别",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_affectsAllGenders_tooltip",
+    "original": "Enable to apply menstrual cycle to all characters regardless of gender",
+    "translation": "启用将月经周期应用于所有角色，无论性别如何",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_follicular_phase_duration_lowerBound",
+    "original": "Minimum Follicular Phase Length",
+    "translation": "最小卵泡期时间长度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_follicular_phase_duration_lowerBound_tooltip",
+    "original": "The shortest possible duration (in days) for the follicular phase.",
+    "translation": "卵泡期的最短持续时间 (以天为单位) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_follicular_phase_duration_upperBound",
+    "original": "Maximum Follicular Phase Length",
+    "translation": "最大卵泡期时间长度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_follicular_phase_duration_upperBound_tooltip",
+    "original": "The longest possible duration (in days) for the follicular phase.",
+    "translation": "卵泡期可能持续的最长时间 (以天为单位) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_healthEffectLowerBound",
+    "original": "Minimum Health Impact",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_RedDays_healthEffectLowerBound_tooltip",
+    "original": "Scales the pain, discomfort, fatigue and endurance effects during your period.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_RedDays_healthEffectUpperBound",
+    "original": "Maximum Health Impact",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_RedDays_healthEffectUpperBound_tooltip",
+    "original": "Scales the pain, discomfort, fatigue and endurance effects during your period.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_RedDays_hygiene_item_packages_spawn_on_corpses",
+    "original": "Packages spawn on corpses",
+    "translation": "包裹在尸体上刷新",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_hygiene_item_packages_spawn_on_corpses_tooltip",
+    "original": "Disable to only spawn spares and no packages. Needs item spawn on corpses enabled.",
+    "translation": "禁用此选项仅生成备用卫生物品，不生成未拆封的盒装。需要启用尸体上的物品刷新.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_hygiene_items_spawn_on_corpses",
+    "original": "Items spawn on corpses",
+    "translation": "物品在尸体上刷新",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_hygiene_items_spawn_on_corpses_tooltip",
+    "original": "The idea is that female corpses would often carry 1 or 2 spares and rarely a full package",
+    "translation": "女性尸体通常会携带1到2个备用卫生物品，很少是一个未拆封的盒装",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_luteal_phase_duration_lowerBound",
+    "original": "Minimum Luteal Phase Length",
+    "translation": "最小黄体时间长度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_luteal_phase_duration_lowerBound_tooltip",
+    "original": "The shortest possible duration (in days) for the luteal phase.",
+    "translation": "黄体期的最短持续时间 (以天为单位) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_luteal_phase_duration_upperBound",
+    "original": "Maximum Luteal Phase Length",
+    "translation": "最大黄体时间长度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_luteal_phase_duration_upperBound_tooltip",
+    "original": "The longest possible duration (in days) for the luteal phase.",
+    "translation": "黄体期可能持续的最长时间 (以天为单位) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_menstrual_cycle_duration_lowerBound",
+    "original": "Minimum Cycle Length",
+    "translation": "最小循环时间长度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_menstrual_cycle_duration_lowerBound_tooltip",
+    "original": "The shortest possible length (in days) for a menstrual cycle.",
+    "translation": "整个月经周期 (共4个阶段) 的最短可能长度 (以天为单位) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_menstrual_cycle_duration_upperBound",
+    "original": "Maximum Cycle Length",
+    "translation": "最大循环时间长度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_menstrual_cycle_duration_upperBound_tooltip",
+    "original": "The longest possible length (in days) for a menstrual cycle.",
+    "translation": "整个月经周期 (共4个阶段) 的最长可能长度 (以天为单位) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_ovulation_phase_duration_lowerBound",
+    "original": "Minimum Ovulation Phase Length",
+    "translation": "最小排卵期时间长度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_ovulation_phase_duration_lowerBound_tooltip",
+    "original": "The shortest possible duration (in days) for the ovulation phase.",
+    "translation": "排卵期的最短持续时间 (以天为单位) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_ovulation_phase_duration_upperBound",
+    "original": "Maximum Ovulation Phase Length",
+    "translation": "最大排卵期时间长度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_ovulation_phase_duration_upperBound_tooltip",
+    "original": "The longest possible duration (in days) for the ovulation phase.",
+    "translation": "排卵期可能持续的最长时间 (以天为单位) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_painkillerEffectDuration",
+    "original": "Painkiller Effect Duration",
+    "translation": "止痛效果持续时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_painkillerEffectDuration_tooltip",
+    "original": "Each point is 10 mins. Default is 36x10=360 mins or 6 hours",
+    "translation": "每分为10分钟。默认值为36x10=360分钟或6小时",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_phase_start_delay_enabled",
+    "original": "Randomize menstrual start date",
+    "translation": "随机化月经开始日期",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_phase_start_delay_enabled_tooltip",
+    "original": "This is mainly for newly spawned players so players don't always start on the menstrual phase.",
+    "translation": "这主要是为新出生的玩家准备的，所以玩家并不总是从月经期开始。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_phase_start_delay_lowerBound",
+    "original": "Minimum First Period Delay Time",
+    "translation": "最小第一周期延迟时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_phase_start_delay_lowerBound_tooltip",
+    "original": "The shortest amount of days before your first period occurs.",
+    "translation": "第一次月经前的最短天数。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_phase_start_delay_upperBound",
+    "original": "Maximum First Period Delay Time",
+    "translation": "最大第一周期延迟时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_phase_start_delay_upperBound_tooltip",
+    "original": "The maximum amount of days before your first period occurs.",
+    "translation": "第一次月经前的最长天数。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_red_phase_duration_lowerBound",
+    "original": "Minimum Red Phase Length",
+    "translation": "最小姨妈时间长度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_red_phase_duration_lowerBound_tooltip",
+    "original": "The shortest possible duration (in days) for the red (menstruation) phase.",
+    "translation": "姨妈 (月经) 阶段的最短持续时间 (以天为单位) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_red_phase_duration_upperBound",
+    "original": "Maximum Red Phase Length",
+    "translation": "最大姨妈时间长度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RedDays_red_phase_duration_upperBound_tooltip",
+    "original": "The longest possible duration (in days) for the red (menstruation) phase.",
+    "translation": "姨妈 (月经) 阶段可能持续的最长时间 (以天为单位) 。",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Feminine Hygiene",
+    "original": "Feminine Hygiene",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_RedDays_hygiene_item_spawn_rate_multiplier",
+    "original": "======Original Text Missing====",
+    "translation": "卫生用品生成倍数",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_RedDays_hygiene_item_spawn_rate_multiplier_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "在默认情况下，超市、药店以及大约每5-10间带存储区的浴室都应该有现成的物品。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_RedDays_Panty_Liner",
+    "original": "======Original Text Missing====",
+    "translation": "主要用于非经期分泌物吸收 (如排卵期白带增多) 、月经前后微量出血或尿失禁防护，吸收量通常<5毫升。‌‌<br>‌‌吸收日常分泌物，防止弄脏内裤，适合非经期使用。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_RedDays_Sanitary_Pad",
+    "original": "======Original Text Missing====",
+    "translation": "主要用于月经期，非经期也亦可使用，吸收量通常>25毫升。<br>方便操作，无异物感，适用于吸收经血，防止侧漏，是经期的必备神器。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_RedDays_Tampon",
+    "original": "======Original Text Missing====",
+    "translation": "主要用于月经期，非经期也亦可使用，吸收量通常>25毫升。<br>‌‌不会侧漏，透气性好，适用于吸收经血，防止侧漏，是经期的必备神器。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_RedDays_PantyLinerBox",
+    "original": "======Original Text Missing====",
+    "translation": "适用于非经期分泌物吸收 (如排卵期白带增多) 、月经前后微量出血或尿失禁防护，吸收量通常<5毫升。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_RedDays_SanitaryPadBox",
+    "original": "======Original Text Missing====",
+    "translation": "适主要用于月经期，非经期也亦可使用，吸收量通常>25毫升",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_RedDays_TamponBox",
+    "original": "======Original Text Missing====",
+    "translation": "主要用于月经期，非经期也亦可使用，吸收量通常>25毫升",
+    "stage": 2
+  },
+  {
+    "key": "UI_RedDays_Spotty",
+    "original": "======Original Text Missing====",
+    "translation": " (污迹)",
+    "stage": 2
+  },
+  {
+    "key": "UI_RedDays_Bloody",
+    "original": "======Original Text Missing====",
+    "translation": " (轻微血迹)",
+    "stage": 2
+  },
+  {
+    "key": "UI_RedDays_VeryBloody",
+    "original": "======Original Text Missing====",
+    "translation": " (明显血迹)",
+    "stage": 2
+  },
+  {
+    "key": "UI_RedDays_Nearly Saturated",
+    "original": "======Original Text Missing====",
+    "translation": " (几乎浸湿)",
+    "stage": 2
+  },
+  {
+    "key": "UI_RedDays_Saturated",
+    "original": "======Original Text Missing====",
+    "translation": " (完全浸湿)",
+    "stage": 2
+  },
+  {
+    "key": "UI_RedDays_Dirty",
+    "original": "======Original Text Missing====",
+    "translation": " (玷污)",
+    "stage": 2
+  }
+]

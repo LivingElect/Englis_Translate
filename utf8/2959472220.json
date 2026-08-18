@@ -1,0 +1,2432 @@
+[
+  {
+    "key": "ContextMenu_FR_AddGasFromFuelStorage",
+    "original": "Refuel from Fuel Tank",
+    "translation": "从油箱加油",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_AddGasToFuelStorage",
+    "original": "Add Gas to Fuel Tank",
+    "translation": "添加汽油到油箱",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_AwningClose",
+    "original": "Retract Awning",
+    "translation": "收起遮阳篷",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_AwningOpen",
+    "original": "Extend Awning",
+    "translation": "展开遮阳篷",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_AxeMountAddAxe",
+    "original": "Attach axe.",
+    "translation": "安装斧头.",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_AxeMountEquipItem",
+    "original": "Equip axe to attach.",
+    "translation": "装备斧头以安装.",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_AxeMountRemoveAxe",
+    "original": "Grab axe.",
+    "translation": "拿起斧头.",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_ConvertClose",
+    "original": "Close Convertible Top",
+    "translation": "关闭敞篷车顶",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_ConvertOpen",
+    "original": "Open Convertible Top",
+    "translation": "打开敞篷车顶",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_FillFuelTankFromFuelTank",
+    "original": "Fill Fuel Tank from Fuel Tank",
+    "translation": "从油箱加满油箱",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_FillFuelTankFromPump",
+    "original": "Fill Fuel Tank from Pump",
+    "translation": "从油泵加满油箱",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_GasMountAddGas",
+    "original": "Attach gas can.",
+    "translation": "安装汽油罐.",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_GasMountEquipItem",
+    "original": "Equip gas can to attach.",
+    "translation": "装备汽油罐以安装.",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_GasMountRemoveGas",
+    "original": "Grab gas can.",
+    "translation": "拿起汽油罐.",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_LightbarIsUninstalled",
+    "original": "It won't do anything! Install the lightbar.",
+    "translation": "没反应！请安装灯条.",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_RemoveExtraPart",
+    "original": "Hey dude, you need to remove the ",
+    "translation": "嘿,老兄,你需要拆下",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_ShovelMountAddShovel",
+    "original": "Attach shovel.",
+    "translation": "安装铲子.",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_ShovelMountEquipItem",
+    "original": "Equip shovel to attach.",
+    "translation": "装备铲子以安装.",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_ShovelMountRemoveShovel",
+    "original": "Grab shovel.",
+    "translation": "拿起铲子.",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_SpareTireMountAddSpareTire",
+    "original": "Attach spare tire.",
+    "translation": "安装备用轮胎.",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_SpareTireMountEquipItem",
+    "original": "Equip tire to attach.",
+    "translation": "装备轮胎以安装.",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_SpareTireMountRemoveSpareTire",
+    "original": "Grab spare tire.",
+    "translation": "拿起备用轮胎.",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_StopSignClose",
+    "original": "Go!",
+    "translation": "出发！",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_StopSignOpen",
+    "original": "Stop!",
+    "translation": "停止！",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_TakeGasFromFuelStorage",
+    "original": "Remove Gas from Fuel Tank",
+    "translation": "从油箱中取出汽油",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_TakePropaneFromPropaneStorage",
+    "original": "Fill Propane Tank",
+    "translation": "加满丙烷罐",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_VehicleFridgeNoPower",
+    "original": "There's no power!",
+    "translation": "没有电源！",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_VehicleFridgeOff",
+    "original": "Turn Fridge Off",
+    "translation": "关闭冰箱",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_VehicleFridgeOn",
+    "original": "Turn Fridge On",
+    "translation": "打开冰箱",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_VehicleOvenNoPower",
+    "original": "There's no power!",
+    "translation": "没有电源！",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_VehicleOvenOff",
+    "original": "Turn Oven Off",
+    "translation": "关闭烤箱",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FR_VehicleOvenOn",
+    "original": "Turn Oven On",
+    "translation": "打开烤箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailer_fr_camper_scamp",
+    "original": "Scamp",
+    "translation": "哥布林",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailer_fr_ch_3100_51",
+    "original": "Chopped truck bed",
+    "translation": "切割卡车车厢",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailer_fr_fuel_medium",
+    "original": "Fuel Trailer",
+    "translation": "燃料拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailer_fr_fuel_small",
+    "original": "Fuel Trailer",
+    "translation": "燃料拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailer_fr_moving_large",
+    "original": "Moving Trailer",
+    "translation": "搬家拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailer_fr_moving_medium",
+    "original": "Moving Trailer",
+    "translation": "搬家拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailer_fr_open_bed_big",
+    "original": "Open Bed Trailer",
+    "translation": "开放式拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailer_fr_open_bed_large",
+    "original": "Open Bed Trailer",
+    "translation": "开放式拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailer_fr_open_bed_medium",
+    "original": "Open Bed Trailer",
+    "translation": "开放式拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailer_fr_open_bed_small",
+    "original": "Open Bed Trailer",
+    "translation": "开放式拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ag_hmmwv_92_2d_mil",
+    "original": "M998A1",
+    "translation": "M998A1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ag_hmmwv_92_4d_mil",
+    "original": "M1097",
+    "translation": "M1097",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ag_m151_85_mil",
+    "original": "M151A2",
+    "translation": "M151A2",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ag_m35_88_mil",
+    "original": "M35A2",
+    "translation": "M35A2",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ag_m49_88_mil",
+    "original": "M49",
+    "translation": "M49",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_am_gremlin_73",
+    "original": "AMC Gremlin",
+    "translation": "UAC 小精灵",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_bu_wildcat_68",
+    "original": "Buick Wildcat",
+    "translation": "乌塔娜山猫",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_bu_wildcat_68_convert",
+    "original": "Buick Wildcat",
+    "translation": "乌塔娜山猫",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ca_deville_79",
+    "original": "Cadillac Deville",
+    "translation": "劳梅特·霍格",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ca_deville_79_coupe",
+    "original": "Cadillac Coupe Deville",
+    "translation": "劳梅特·霍格 JD",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_3100_51",
+    "original": "Chevrolet 3100",
+    "translation": "骑士 拉格诺拉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_3100_51_offroad",
+    "original": "Chevrolet 3100",
+    "translation": "骑士 拉格诺拉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_3100_51_old",
+    "original": "Chevrolet 3100",
+    "translation": "骑士 拉格诺拉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_astro_92",
+    "original": "Chevrolet Astro",
+    "translation": "骑士 宇宙",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_belair_55",
+    "original": "Chevrolet Bel Air",
+    "translation": "骑士 贝霍尔德",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_belair_55_taxi",
+    "original": "Chevrolet Bel Air",
+    "translation": "骑士 贝霍尔德",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_blazer_87",
+    "original": "Chevrolet Blazer",
+    "translation": "骑士 科博德",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_blazer_87_mil",
+    "original": "Chevrolet Blazer",
+    "translation": "骑士 科博德",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_blazer_87_offroad",
+    "original": "Chevrolet Blazer",
+    "translation": "骑士 科博德",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_blazer_87_police",
+    "original": "Chevrolet Blazer",
+    "translation": "骑士 科博德",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_c10_71_lb",
+    "original": "Chevrolet C10",
+    "translation": "骑士 D20",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_c10_71_lb_ranger",
+    "original": "Chevrolet C10",
+    "translation": "骑士 D20",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_c10_71_offroadlb",
+    "original": "Chevrolet C10",
+    "translation": "骑士 D20",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_c10_71_offroadsb",
+    "original": "Chevrolet C10",
+    "translation": "骑士 D20",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_c10_71_sb",
+    "original": "Chevrolet C10",
+    "translation": "骑士 D20",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_c10_87_lb",
+    "original": "Chevrolet C10",
+    "translation": "骑士 D20",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_c10_87_lb_mil",
+    "original": "Chevrolet C10",
+    "translation": "骑士 D20",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_c10_87_offroadlb",
+    "original": "Chevrolet C10",
+    "translation": "骑士 D20",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_c10_87_offroadsb",
+    "original": "Chevrolet C10",
+    "translation": "骑士 D20",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_c10_87_sb",
+    "original": "Chevrolet C10",
+    "translation": "骑士 D20",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_c10_87_utility",
+    "original": "Chevrolet C10",
+    "translation": "骑士 D20",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_c10_87_utility_fire",
+    "original": "Chevrolet C10",
+    "translation": "骑士 D20",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_c10_87_utility_mccoy",
+    "original": "Chevrolet C10",
+    "translation": "骑士 D20",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_caprice_87",
+    "original": "Chevrolet Caprice",
+    "translation": "骑士 泰坦",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_caprice_87_police",
+    "original": "Chevrolet Caprice",
+    "translation": "骑士 泰坦",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_caprice_87_taxi",
+    "original": "Chevrolet Caprice",
+    "translation": "骑士 泰坦",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_caprice_87_wag",
+    "original": "Chevrolet Caprice",
+    "translation": "骑士 泰坦",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_chevelle_70",
+    "original": "Chevrolet Chevelle",
+    "translation": "骑士 布列特",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_chevelle_70_convert",
+    "original": "Chevrolet Chevelle",
+    "translation": "骑士 布列特",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_corvette_79",
+    "original": "Slaymate D6",
+    "translation": "杀戮者 D6",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_elcamino_70",
+    "original": "Chevrolet El Camino",
+    "translation": "骑士 埃尔奇美拉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_impala_71",
+    "original": "Chevrolet Impala",
+    "translation": "骑士 温迪戈",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_montecarlo_83",
+    "original": "Chevrolet Monte Carlo",
+    "translation": "骑士 圣奥班",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_montecarlo_83_ttop",
+    "original": "Chevrolet Monte Carlo",
+    "translation": "骑士 圣奥班",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_s10_91_ext_lb",
+    "original": "Chevrolet S10",
+    "translation": "骑士 D6",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_s10_91_ext_lb_ranger",
+    "original": "Chevrolet S10",
+    "translation": "骑士 D6",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_s10_91_ext_offroadlb",
+    "original": "Chevrolet S10",
+    "translation": "骑士 D6",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_s10_91_ext_offroadsb",
+    "original": "Chevrolet S10",
+    "translation": "骑士 D6",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_s10_91_ext_sb",
+    "original": "Chevrolet S10",
+    "translation": "骑士 D6",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_s10_91_lb",
+    "original": "Chevrolet S10",
+    "translation": "骑士 D6",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_s10_91_lb_ranger",
+    "original": "Chevrolet S10",
+    "translation": "骑士 D6",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_s10_91_offroadlb",
+    "original": "Chevrolet S10",
+    "translation": "骑士 D6",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_s10_91_offroadsb",
+    "original": "Chevrolet S10",
+    "translation": "骑士 D6",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_s10_91_sb",
+    "original": "Chevrolet S10",
+    "translation": "骑士 D6",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_stepvan_80",
+    "original": "Chevrolet Stepvan",
+    "translation": "骑士 运输者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_stepvan_80_police",
+    "original": "Chevrolet Stepvan",
+    "translation": "骑士 运输者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_suburban_87",
+    "original": "Chevrolet Suburban",
+    "translation": "骑士 卡尼弗克斯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_ch_suburban_87_offroad",
+    "original": "Chevrolet Suburban",
+    "translation": "骑士 卡尼弗克斯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_da_240z_73",
+    "original": "Datsun 240z",
+    "translation": "洛桑 140x",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_do_charger_69",
+    "original": "Dodge Charger",
+    "translation": "冲刺 闪电",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_do_charger_69_daytona",
+    "original": "Dodge Charger",
+    "translation": "冲刺 闪电",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_do_charger_69_general",
+    "original": "The General",
+    "translation": "将军",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_do_ram_90_lb",
+    "original": "Dodge Ram",
+    "translation": "冲刺 巴克",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_do_ram_90_moving",
+    "original": "Dodge Ram",
+    "translation": "冲刺 巴克",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_do_ram_90_offroadlb",
+    "original": "Dodge Ram",
+    "translation": "冲刺 巴克",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_do_ram_90_offroadsb",
+    "original": "Dodge Ram",
+    "translation": "冲刺 巴克",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_do_ram_90_sb",
+    "original": "Dodge Ram",
+    "translation": "冲刺 巴克",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_do_viper_92",
+    "original": "Dash Mortem",
+    "translation": "飞驰 死亡",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fl_bounder_86",
+    "original": "Fleetwood Bounder",
+    "translation": "查德威克 麦克",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_7810_89",
+    "original": "Ford 7810",
+    "translation": "富兰克林 穆尔",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_b700_prisonlong",
+    "original": "Ford B700",
+    "translation": "富兰克林 BE70",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_b700_schoollong",
+    "original": "Ford B700",
+    "translation": "富兰克林 BE70",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_b700_schoolshort",
+    "original": "Ford B700",
+    "translation": "富兰克林 BE70",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_bronco_80",
+    "original": "Ford Bronco",
+    "translation": "富兰克林 公牛",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_bronco_80_offroad",
+    "original": "Ford Bronco",
+    "translation": "富兰克林 公牛",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_crownvic_85",
+    "original": "Ford Crown Victoria LTD",
+    "translation": "富兰克林 克雷斯特 安达尔塔 FTP",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_crownvic_85_coupe",
+    "original": "Ford Crown Victoria LTD",
+    "translation": "富兰克林 克雷斯特 安达尔塔 FTP",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_crownvic_85_police",
+    "original": "Ford Crown Victoria LTD",
+    "translation": "富兰克林 克雷斯特 安达尔塔 FTP",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_crownvic_85_taxi",
+    "original": "Ford Crown Victoria LTD",
+    "translation": "富兰克林 克雷斯特 安达尔塔 FTP",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_crownvic_85_wag",
+    "original": "Ford Crown Victoria LTD",
+    "translation": "富兰克林 克雷斯特 安达尔塔 FTP",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_crownvic_85_wagtaxi",
+    "original": "Ford Crown Victoria LTD",
+    "translation": "富兰克林 克雷斯特 安达尔塔 FTP",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_crownvic_92",
+    "original": "Ford Crown Victoria",
+    "translation": "富兰克林 克雷斯特 安达尔塔",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_crownvic_92_police",
+    "original": "Ford Crown Victoria",
+    "translation": "富兰克林 克雷斯特 安达尔塔",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_econoline_86",
+    "original": "Ford Econoline",
+    "translation": "富兰克林 负担者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_econoline_86_ambulance",
+    "original": "Ford E350 Ambulance",
+    "translation": "富兰克林 负担者 救护车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_econoline_86_florist",
+    "original": "Ford Econoline",
+    "translation": "富兰克林 负担者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_econoline_rv_86",
+    "original": "Ford E350 Coachman",
+    "translation": "富兰克林 旅行者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_explorer_93",
+    "original": "Ford Explorer",
+    "translation": "富兰克林 克拉克",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_explorer_93_jurassic",
+    "original": "Ford Explorer",
+    "translation": "富兰克林 克拉克",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_f350_80",
+    "original": "Ford F250",
+    "translation": "富兰克林 EF25",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_f350_80_offroad",
+    "original": "Ford F250",
+    "translation": "富兰克林 EF25",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_f350_80_offroadquad",
+    "original": "Ford F250",
+    "translation": "富兰克林 EF25",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_f350_80_quad",
+    "original": "Ford F250",
+    "translation": "富兰克林 EF25",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_f350_ambulance_80",
+    "original": "Ford F350 Ambulance",
+    "translation": "富兰克林 EF35",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_f700_90_boxlarge",
+    "original": "Ford F700",
+    "translation": "富兰克林 EF70",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_f700_90_boxmed",
+    "original": "Ford F700",
+    "translation": "富兰克林 EF70",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_f700_90_dump",
+    "original": "Ford F700",
+    "translation": "富兰克林 EF70",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_f700_90_flatmed",
+    "original": "Ford F700",
+    "translation": "富兰克林 EF70",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_f700_90_flatsmall",
+    "original": "Ford F700",
+    "translation": "富兰克林 EF70",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_f700_90_fuel",
+    "original": "Ford F700",
+    "translation": "富兰克林 EF70",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_f700_90_pickup",
+    "original": "Ford F700",
+    "translation": "富兰克林 EF70",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_f700_90_propane",
+    "original": "Ford F700",
+    "translation": "富兰克林 EF70",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_falcon_73",
+    "original": "Ford Falcon",
+    "translation": "富兰克林 雷鸟豹",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_falcon_73_pursuit",
+    "original": "Pursuit Special",
+    "translation": "追逐特别版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_mustang_64",
+    "original": "Ford Mustang",
+    "translation": "富兰克林 纯种马",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_mustang_64_convert",
+    "original": "Ford Mustang",
+    "translation": "富兰克林 纯种马",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_fo_pinto_73",
+    "original": "Ford Pinto",
+    "translation": "富兰克林 辣椒",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_gm_newlook_70_35foot",
+    "original": "GMC New Look",
+    "translation": "TSR 凯纽 50",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_is_nrr_93_boxmed",
+    "original": "Isuzu NRR",
+    "translation": "帕祖祖 N5",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_is_nrr_93_dump",
+    "original": "Isuzu NRR",
+    "translation": "帕祖祖 N5",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_is_nrr_93_flatmed",
+    "original": "Isuzu NRR",
+    "translation": "帕祖祖 N5",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_is_nrr_93_flatsmall",
+    "original": "Isuzu NRR",
+    "translation": "帕祖祖 N5",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_je_cherokee_93",
+    "original": "Jeep Cherokee",
+    "translation": "拉尔克 杀手之路",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_je_cherokee_93_offroad",
+    "original": "Jeep Cherokee",
+    "translation": "拉尔克 杀手之路",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_je_cherokee_93_police",
+    "original": "Lark Pathkiller",
+    "translation": "拉尔克 杀手之路",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_je_wagoneer_91",
+    "original": "Jeep Wagoneer",
+    "translation": "拉尔克 峡谷巨兽",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_je_wrangler_92",
+    "original": "Jeep Wrangler",
+    "translation": "拉尔克 牧场主",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_je_wrangler_92_jurassic",
+    "original": "Jeep Wrangler",
+    "translation": "拉尔克 牧场主",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_je_wrangler_92_offroad",
+    "original": "Jeep Wrangler",
+    "translation": "拉尔克 牧场主",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_pi_engine_90_fire",
+    "original": "Pierce Engine",
+    "translation": "箭头 灭火者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_po_gto_65",
+    "original": "Pontiac GTO",
+    "translation": "罗阿诺克 山羊",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_po_transam_77",
+    "original": "Pontiac Trans Am",
+    "translation": "罗阿诺克 大满贯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_po_transam_77_bandit",
+    "original": "Pontiac Trans Am",
+    "translation": "罗阿诺克 大满贯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_po_transam_77_ttop",
+    "original": "Pontiac Trans Am",
+    "translation": "罗阿诺克 大满贯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_to_celica_91",
+    "original": "Toyota Celica",
+    "translation": "尤塔尼 帕拉伊萨",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_to_corolla_90",
+    "original": "Toyota Corolla",
+    "translation": "尤塔尼 埃斯特雷拉斯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_to_corolla_90_coupe",
+    "original": "Toyota Corolla",
+    "translation": "尤塔尼 埃斯特雷拉斯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_to_corolla_90_hatch",
+    "original": "Toyota Corolla",
+    "translation": "尤塔尼 埃斯特雷拉斯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_to_hilux_83_lb",
+    "original": "Toyota Pickup",
+    "translation": "尤塔尼 苏康",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_to_hilux_83_offroadlb",
+    "original": "Toyota Pickup",
+    "translation": "尤塔尼 苏康",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_to_hilux_83_offroadsb",
+    "original": "Toyota Pickup",
+    "translation": "尤塔尼 苏康",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_to_hilux_83_sb",
+    "original": "Toyota Pickup",
+    "translation": "尤塔尼 苏康",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_vo_240_93",
+    "original": "Volvo 240",
+    "translation": "博哈格 244",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_vo_240_93_wagon",
+    "original": "Volvo 240",
+    "translation": "博哈格 244",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamefr_vw_beetle_72",
+    "original": "Volkswagon Beetle",
+    "translation": "克里希滕 甲虫",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePart1000FuelTruckTank",
+    "original": "Fuel Storage Tank",
+    "translation": "燃料储罐",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePart1000PropaneTruckTank",
+    "original": "Propane Storage Tank",
+    "translation": "丙烷储罐",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePart250FuelTruckTank",
+    "original": "Fuel Storage Tank",
+    "translation": "燃料储罐",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePart250PropaneTruckTank",
+    "original": "Propane Storage Tank",
+    "translation": "丙烷储罐",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCatfr_attachments",
+    "original": "Attachments",
+    "translation": "附件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCatfr_mounts",
+    "original": "Mounts",
+    "translation": "支架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRAttachmentBed",
+    "original": "Bed Attachment",
+    "translation": "车厢附件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRAttachmentRoof",
+    "original": "Roof Attachment",
+    "translation": "车顶附件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRAwning",
+    "original": "Awning",
+    "translation": "遮阳篷",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRAxeMount",
+    "original": "Axe",
+    "translation": "斧头架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRBumperBar",
+    "original": "Bumper Bar",
+    "translation": "保险杠横梁",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRBumperFront",
+    "original": "Front Bumper",
+    "translation": "前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRBumperRear",
+    "original": "Rear Bumper",
+    "translation": "后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRBusStopSign",
+    "original": "Stop Sign",
+    "translation": "停车标志",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRCarburetor",
+    "original": "Carburetor",
+    "translation": "化油器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRConRoof",
+    "original": "Roof",
+    "translation": "车顶",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRFenderSkirtRearLeft",
+    "original": "Rear Left Fender Skirt",
+    "translation": "后左挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRFenderSkirtRearRight",
+    "original": "Rear Right Fender Skirt",
+    "translation": "后右挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRFuelInjection",
+    "original": "Fuel Injection",
+    "translation": "燃油喷射",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRFuelTank",
+    "original": "Fuel Storage Tank",
+    "translation": "燃油储存箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRGasCanMount",
+    "original": "Gas Can",
+    "translation": "汽油罐架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRHubcapFrontLeft",
+    "original": "Front Left Hubcap",
+    "translation": "前左轮毂盖",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRHubcapFrontRight",
+    "original": "Front Right Hubcap",
+    "translation": "前右轮毂盖",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRHubcapRearLeft",
+    "original": "Rear Left Hubcap",
+    "translation": "后左轮毂盖",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRHubcapRearRight",
+    "original": "Rear Right Hubcap",
+    "translation": "后右轮毂盖",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRPopUpLightsDoor",
+    "original": "Popup Lights",
+    "translation": "弹出式灯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRPropaneTank",
+    "original": "Propane Storage Tank",
+    "translation": "丙烷储罐",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRRoof",
+    "original": "Roof",
+    "translation": "车顶",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRShovelMount",
+    "original": "Shovel",
+    "translation": "铲子架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRSideContainer",
+    "original": "Side Container",
+    "translation": "侧边容器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRSideContainerDoor",
+    "original": "Side Container Lid",
+    "translation": "侧边容器盖",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRSideStepLeft",
+    "original": "Left Sidestep",
+    "translation": "左侧脚踏板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRSideStepRight",
+    "original": "Right Sidestep",
+    "translation": "右侧脚踏板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRSpareTire",
+    "original": "Spare Tire",
+    "translation": "备用轮胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRTrailerHitch",
+    "original": "Trailer Hitch",
+    "translation": "拖车挂钩",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRTrailerJack",
+    "original": "Trailer Jack",
+    "translation": "拖车千斤顶",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFR_Fridge",
+    "original": "Refrigerator",
+    "translation": "冰箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFR_KitchenCabinet",
+    "original": "Counter",
+    "translation": "橱柜",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFR_Oven",
+    "original": "Oven",
+    "translation": "烤箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFR_VehicleArmoryMil1",
+    "original": "Armory",
+    "translation": "武器库",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFR_VehicleArmoryMil2",
+    "original": "Armory",
+    "translation": "武器库",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFR_Wardrobe",
+    "original": "Wardrobe",
+    "translation": "衣柜",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFR_keyless",
+    "original": "Keyless Ignition",
+    "translation": "无钥匙启动",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartOuterTireRearLeft",
+    "original": "Outter Rear Left Tire",
+    "translation": "后左外轮胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartOuterTireRearRight",
+    "original": "Outter Rear Right Tire",
+    "translation": "后右外轮胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatBack1Left",
+    "original": "Back Left Seat",
+    "translation": "后左座椅",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatBack1Right",
+    "original": "Back Right Seat",
+    "translation": "后右座椅",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatBack2Left",
+    "original": "Back Left Seat",
+    "translation": "后左座椅",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatBack2Right",
+    "original": "Back Right Seat",
+    "translation": "后右座椅",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartTrunkSideDoor",
+    "original": "Trunk Lid",
+    "translation": "行李箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ClassicTire1",
+    "original": "Classy Tire",
+    "translation": "轮胎 (经典)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ClassicTire2",
+    "original": "Classy Tire",
+    "translation": "轮胎 (经典)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ClassicTire3",
+    "original": "Classy Tire",
+    "translation": "轮胎 (经典)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CustomTrunkDoor1",
+    "original": "Custom Trunk Lid",
+    "translation": "定制后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CustomTrunkDoor2",
+    "original": "Custom Trunk Lid",
+    "translation": "定制后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CustomTrunkDoor3",
+    "original": "Custom Trunk Lid",
+    "translation": "定制后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRBedCapHard",
+    "original": "Hard Bed Cap",
+    "translation": "车厢盖 (硬质)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRBedCapSoft",
+    "original": "Soft Bed Cap",
+    "translation": "车厢盖 (软质)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRBedSideBoards",
+    "original": "Side Boards",
+    "translation": "侧边板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRBedStep",
+    "original": "Stepside Bed",
+    "translation": "台阶式车厢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRBigBed",
+    "original": "Short Bed",
+    "translation": "短车厢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRBigTrunk",
+    "original": "Big Trunk",
+    "translation": "后备箱 (大型)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRCustomFenderSkirt1",
+    "original": "Custom Fender Skirt",
+    "translation": "定制挡泥板裙边",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRCustomFenderSkirt2",
+    "original": "Custom Fender Skirt",
+    "translation": "定制挡泥板裙边",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRCustomFenderSkirt3",
+    "original": "Custom Fender Skirt",
+    "translation": "定制挡泥板裙边",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRCustomFrontBumper1",
+    "original": "Custom Front Bumper",
+    "translation": "前保险杠 (定制)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRCustomFrontBumper2",
+    "original": "Custom Front Bumper",
+    "translation": "前保险杠 (定制)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRCustomFrontBumper3",
+    "original": "Custom Front Bumper",
+    "translation": "前保险杠 (定制)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRCustomRearBumper1",
+    "original": "Custom Rear Bumper",
+    "translation": "后保险杠 (定制)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRCustomRearBumper2",
+    "original": "Custom Rear Bumper",
+    "translation": "后保险杠 (定制)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRCustomRearBumper3",
+    "original": "Custom Rear Bumper",
+    "translation": "后保险杠 (定制)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRFenderSkirt1",
+    "original": "Fender Skirt",
+    "translation": "挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRFenderSkirt2",
+    "original": "Fender Skirt",
+    "translation": "挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRFenderSkirt3",
+    "original": "Fender Skirt",
+    "translation": "挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRFifthWheelHitch",
+    "original": "Fifth Wheel Hitch",
+    "translation": "Fifth Wheel Hitch",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRFrontConHardDoor1",
+    "original": "Front Half Door",
+    "translation": "车前门 (一半)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRFrontConHardDoor2",
+    "original": "Front Half Door",
+    "translation": "车前门 (一半)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRFrontConHardDoor3",
+    "original": "Front Half Door",
+    "translation": "车前门 (一半)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRFrontConSoftDoor1",
+    "original": "Front Soft Door",
+    "translation": "车前门 (软质)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRFrontConSoftDoor2",
+    "original": "Front Soft Door",
+    "translation": "车前门 (软质)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRFrontConSoftDoor3",
+    "original": "Front Soft Door",
+    "translation": "车前门 (软质)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRLargeBed",
+    "original": "Long Bed",
+    "translation": "长车厢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRLargeCargoTrunk",
+    "original": "Large Cargo Trunk",
+    "translation": "货箱 (大型)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRLargeFuelStorageTank",
+    "original": "Fuel Storage Tank",
+    "translation": "燃油储存箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRLargePropaneStorageTank",
+    "original": "Propane Storage Tank",
+    "translation": "丙烷储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRLargeTrunk",
+    "original": "Large Trunk",
+    "translation": "后备箱 (超大型)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRModernCarb1",
+    "original": "Performance Carburetor",
+    "translation": "化油器 (性能)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRModernCarb2",
+    "original": "Performance Carburetor",
+    "translation": "化油器 (性能)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRModernCarb3",
+    "original": "Performance Carburetor",
+    "translation": "化油器 (性能)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRModernFuelInj1",
+    "original": "Performance Fuel Injector",
+    "translation": "燃油喷射器 (性能)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRModernFuelInj2",
+    "original": "Performance Fuel Injector",
+    "translation": "燃油喷射器 (性能)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRModernFuelInj3",
+    "original": "Performance Fuel Injector",
+    "translation": "燃油喷射器 (性能)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRNormalCarb1",
+    "original": "Standard Carburetor",
+    "translation": "化油器 (标准)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRNormalCarb2",
+    "original": "Standard Carburetor",
+    "translation": "化油器 (标准)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRNormalCarb3",
+    "original": "Standard Carburetor",
+    "translation": "化油器 (标准)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRNormalCargoTrunk",
+    "original": "Normal Cargo Trunk",
+    "translation": "货箱 (标准)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRNormalFuelInj1",
+    "original": "Standard Fuel Injector",
+    "translation": "燃油喷射器 (标准)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRNormalFuelInj2",
+    "original": "Standard Fuel Injector",
+    "translation": "燃油喷射器 (标准)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRNormalFuelInj3",
+    "original": "Standard Fuel Injector",
+    "translation": "燃油喷射器 (标准)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRNormalFuelStorageTank",
+    "original": "Fuel Storage Tank",
+    "translation": "燃油储存箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRNormalPropaneStorageTank",
+    "original": "Propane Storage Tank",
+    "translation": "丙烷储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRNormalSideStep",
+    "original": "Standard Side Step",
+    "translation": "侧踏板 (标准)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRNormalTrunk",
+    "original": "Normal Trunk",
+    "translation": "后备箱 (标准)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FROffroadBumperBar",
+    "original": "Offroad Bumper Bar",
+    "translation": "越野保险杠横梁",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FROldCarb1",
+    "original": "Old Carburetor",
+    "translation": "化油器 (老式)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FROldCarb2",
+    "original": "Old Carburetor",
+    "translation": "化油器 (老式)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FROldCarb3",
+    "original": "Old Carburetor",
+    "translation": "化油器 (老式)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FROldFuelInj1",
+    "original": "Old Fuel Injector",
+    "translation": "燃油喷射器 (老式)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FROldFuelInj2",
+    "original": "Old Fuel Injector",
+    "translation": "燃油喷射器 (老式)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FROldFuelInj3",
+    "original": "Old Fuel Injector",
+    "translation": "燃油喷射器 (老式)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FROldSideStep",
+    "original": "Old Side Step",
+    "translation": "侧踏板 (老式)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRPerformanceFenderSkirt1",
+    "original": "Performance Fender Skirt",
+    "translation": "备胎挂钩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRPerformanceFenderSkirt2",
+    "original": "Performance Fender Skirt",
+    "translation": "备胎挂钩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRPerformanceFenderSkirt3",
+    "original": "Performance Fender Skirt",
+    "translation": "备胎挂钩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRPerformanceFrontBumper1",
+    "original": "Performance Front Bumper",
+    "translation": "前保险杠 (性能)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRPerformanceFrontBumper2",
+    "original": "Performance Front Bumper",
+    "translation": "前保险杠 (性能)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRPerformanceFrontBumper3",
+    "original": "Performance Front Bumper",
+    "translation": "前保险杠 (性能)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRPerformanceRearBumper1",
+    "original": "Performance Rear Bumper",
+    "translation": "后保险杠 (性能)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRPerformanceRearBumper2",
+    "original": "Performance Rear Bumper",
+    "translation": "后保险杠 (性能)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRPerformanceRearBumper3",
+    "original": "Performance Rear Bumper",
+    "translation": "后保险杠 (性能)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRPerformanceSideStep",
+    "original": "Performance Side Step",
+    "translation": "侧踏板 (性能)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRPoliceBumperBar",
+    "original": "Police Push Bar",
+    "translation": "警用推杆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRRearConHardDoor1",
+    "original": "Rear Half Door",
+    "translation": "车后门 (一半)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRRearConHardDoor2",
+    "original": "Rear Half Door",
+    "translation": "车后门 (一半)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRRearConHardDoor3",
+    "original": "Rear Half Door",
+    "translation": "车后门 (一半)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRRearConSoftDoor1",
+    "original": "Rear Soft Door",
+    "translation": "车后门 (软质)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRRearConSoftDoor2",
+    "original": "Rear Soft Door",
+    "translation": "车后门 (软质)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRRearConSoftDoor3",
+    "original": "Rear Soft Door",
+    "translation": "车后门 (软质)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRRollcage",
+    "original": "Roll Cage",
+    "translation": "防滚架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRRoofConHard1",
+    "original": "Hard Roof",
+    "translation": "车顶 (硬质)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRRoofConHard2",
+    "original": "Hard Roof",
+    "translation": "车顶 (硬质)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRRoofConHard3",
+    "original": "Hard Roof",
+    "translation": "车顶 (硬质)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRRoofConSoft1",
+    "original": "Soft Roof",
+    "translation": "车顶 (软质)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRRoofConSoft2",
+    "original": "Soft Roof",
+    "translation": "车顶 (软质)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRRoofConSoft3",
+    "original": "Soft Roof",
+    "translation": "车顶 (软质)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRRoofHard1",
+    "original": "Roof",
+    "translation": "车顶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRRoofHard2",
+    "original": "Roof",
+    "translation": "车顶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRRoofHard3",
+    "original": "Roof",
+    "translation": "车顶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRRoofTTop1",
+    "original": "T-Top",
+    "translation": "车顶 (T型)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRRoofTTop2",
+    "original": "T-Top",
+    "translation": "车顶 (T型)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRRoofTTop3",
+    "original": "T-Top",
+    "translation": "车顶 (T型)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRSideContainer",
+    "original": "Side Container",
+    "translation": "侧边容器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRSmallCargoTrunk",
+    "original": "Small Cargo Trunk",
+    "translation": "货箱 (小型)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRSmallFuelStorageTank",
+    "original": "Fuel Storage Tank",
+    "translation": "燃油储存箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRSmallPropaneStorageTank",
+    "original": "Propane Storage Tank",
+    "translation": "丙烷储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRSmallTrunk",
+    "original": "Small Trunk",
+    "translation": "后备箱 (小型)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRStockFrontBumper1",
+    "original": "Standard Front Bumper",
+    "translation": "前保险杠 (标准)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRStockFrontBumper2",
+    "original": "Standard Front Bumper",
+    "translation": "前保险杠 (标准)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRStockFrontBumper3",
+    "original": "Standard Front Bumper",
+    "translation": "前保险杠 (标准)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRStockRearBumper1",
+    "original": "Standard Rear Bumper",
+    "translation": "后保险杠 (标准)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRStockRearBumper2",
+    "original": "Standard Rear Bumper",
+    "translation": "后保险杠 (标准)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRStockRearBumper3",
+    "original": "Standard Rear Bumper",
+    "translation": "后保险杠 (标准)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRTaxiTopper",
+    "original": "Taxi Topper",
+    "translation": "出租车顶灯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRTinyTrunk",
+    "original": "Tiny Trunk",
+    "translation": "后备箱 (小型)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRTopLightBar",
+    "original": "Light Bar",
+    "translation": "灯条",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRTopLightBarModern",
+    "original": "Light Bar Modern",
+    "translation": "灯条 (现代)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRTopLightsFog",
+    "original": "Top Fog Lights",
+    "translation": "车顶雾灯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRTrailerHitch1",
+    "original": "Trailer Hitch",
+    "translation": "拖车挂钩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRTrailerHitch2",
+    "original": "Trailer Hitch",
+    "translation": "拖车挂钩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FRTrailerHitch3",
+    "original": "Trailer Hitch",
+    "translation": "拖车挂钩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FR_CA_Hubcap_A",
+    "original": "Hubcap - Laumet",
+    "translation": "轮毂盖 - 劳梅特",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FR_CH_Hubcap_A",
+    "original": "Hubcap - Chevalier",
+    "translation": "轮毂盖 - 骑士款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FR_Cap_A",
+    "original": "Centercap - Workman",
+    "translation": "轮毂盖 - 工匠款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FR_Cap_B",
+    "original": "Centercap - Pers 40",
+    "translation": "轮毂盖 - 40式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FR_Cap_C",
+    "original": "Centercap - X-Treme",
+    "translation": "轮毂盖 - 极限款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FR_DA_Hubcap_A",
+    "original": "Hubcap - Losan",
+    "translation": "轮毂盖 - 洛桑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FR_FO_Hubcap_A",
+    "original": "Hubcap - Franklin",
+    "translation": "轮毂盖 - 富兰克林",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FR_Fridge",
+    "original": "Fridge",
+    "translation": "车载冰箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FR_Hubcap_A",
+    "original": "Hubcap - Classic",
+    "translation": "轮毂盖 - 经典款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FR_Hubcap_B",
+    "original": "Hubcap - Vented",
+    "translation": "轮毂盖 - 通风款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FR_Hubcap_Bandit_Special",
+    "original": "Hubcap - Smokey",
+    "translation": "轮毂盖 - 烟鬼款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FR_Hubcap_C",
+    "original": "Hubcap - BeSpoke",
+    "translation": "轮毂盖 - 定制款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FR_Hubcap_D",
+    "original": "Hubcap - Bullseye",
+    "translation": "轮毂盖 - 靶心款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FR_Hubcap_Modern_A",
+    "original": "Hubcap - Pie",
+    "translation": "轮毂盖 - 派",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FR_Hubcap_Modern_B",
+    "original": "Hubcap - Future",
+    "translation": "轮毂盖 - 未来款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FR_Hubcap_Modern_B_Special",
+    "original": "Hubcap - Raptor",
+    "translation": "轮毂盖 - 猛禽款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FR_Hubcap_Modern_C",
+    "original": "Hubcap - Workman",
+    "translation": "轮毂盖 - 工匠款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FR_Hubcap_Modern_C_Special",
+    "original": "Hubcap - Compy",
+    "translation": "轮毂盖 - 小霸王款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FR_Hubcap_Modern_D",
+    "original": "Hubcap - Slow Sunday",
+    "translation": "轮毂盖 - 悠闲周日款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FR_Hubcap_Mustang_Special",
+    "original": "Hubcap - Thoroughbred",
+    "translation": "轮毂盖 - 纯种马款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FR_Hubcap_Police_A",
+    "original": "Hubcap - Pers 40",
+    "translation": "轮毂盖 - 40式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FR_Hubcap_Trans_Special",
+    "original": "Hubcap - Doll",
+    "translation": "轮毂盖 - 娃娃款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FR_KitchenCabinet",
+    "original": "Kitchen Cabinet",
+    "translation": "车载橱柜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FR_Oven",
+    "original": "Oven",
+    "translation": "车载烤箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FR_VehicleArmory",
+    "original": "Armory",
+    "translation": "车载武器柜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FR_Wardrobe",
+    "original": "Wardrobe",
+    "translation": "车载衣柜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MakeshiftHmmwv_mil",
+    "original": "HMMWV Makeshift Tire",
+    "translation": "HMMWV 轮胎 (临时)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MakeshiftTireDeuce_mil",
+    "original": "Heavy Military Makeshift Tire",
+    "translation": "重型军用轮胎 (临时)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MakeshiftTireMutt_mil",
+    "original": "Light Military Makeshift Tire",
+    "translation": "轻型军用轮胎 (临时)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ModernHeavyDutyTire",
+    "original": "Performance Commercial Tire",
+    "translation": "商用轮胎 (性能)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ModernTire1",
+    "original": "Performance Tire",
+    "translation": "性能轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ModernTire2",
+    "original": "Performance Tire",
+    "translation": "性能轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ModernTire3",
+    "original": "Performance Tire",
+    "translation": "性能轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.NormalEquipmentTireHuge",
+    "original": "Large Equipment Tire",
+    "translation": "设备轮胎 (大型)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.NormalEquipmentTireSmall",
+    "original": "Small Equipment Tire",
+    "translation": "设备轮胎 (小型)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.NormalHeavyDutyTire",
+    "original": "Standard Commercial Tire",
+    "translation": "商用轮胎 (标准)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.NormalOffroadTire",
+    "original": "Regular Offroad Tire",
+    "translation": "越野轮胎 (标准)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.NormalTire1",
+    "original": "Regular Tire",
+    "translation": "普通轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.NormalTire2",
+    "original": "Regular Tire",
+    "translation": "普通轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.NormalTire3",
+    "original": "Regular Tire",
+    "translation": "轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.OffroadTireDeuce_mil",
+    "original": "Heavy Military Offroad Tire",
+    "translation": "重型军用轮胎 (越野)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.OffroadTireHmmwv_mil",
+    "original": "HMMWV Offroad Tire",
+    "translation": "HMMWV 轮胎 (越野)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.OffroadTireMutt_mil",
+    "original": "Light Military Offroad Tire",
+    "translation": "轻型军用轮胎 (越野)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.OldHeavyDutyTire",
+    "original": "Save-Sum Commercial Tire",
+    "translation": "Save-Sum 轮胎 (商用)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.OldOffroadTire",
+    "original": "Cheap Offroad Tire",
+    "translation": "越野轮胎 (廉价)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.OldTire1",
+    "original": "Valu-Tire",
+    "translation": "经济轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.OldTire2",
+    "original": "Valu-Tire",
+    "translation": "经济轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.OldTire3",
+    "original": "Valu-Tire",
+    "translation": "经济轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PerformanceEngineDoor1",
+    "original": "Performance Hood",
+    "translation": "引擎盖 (性能型)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PerformanceEngineDoor2",
+    "original": "Performance Hood",
+    "translation": "引擎盖 (性能型)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PerformanceEngineDoor3",
+    "original": "Performance Hood",
+    "translation": "引擎盖 (性能型)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PerformanceOffroadTire",
+    "original": "Performance Offroad Tire",
+    "translation": "越野轮胎 (性能)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PerformanceTrunkDoor1",
+    "original": "Performance Trunk Lid",
+    "translation": "后备箱盖 (性能型)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PerformanceTrunkDoor2",
+    "original": "Performance Trunk Lid",
+    "translation": "后备箱盖 (性能型)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PerformanceTrunkDoor3",
+    "original": "Performance Trunk Lid",
+    "translation": "后备箱盖 (性能型)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RoadTireDeuce_mil",
+    "original": "Heavy Military Road Tire",
+    "translation": "重型军用轮胎 (公路)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RoadTireHmmwv_mil",
+    "original": "HMMWV Road Tire",
+    "translation": "HMMWV 轮胎 (公路)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RoadTireMutt_mil",
+    "original": "Light Military Road Tire",
+    "translation": "轻型军用轮胎 (公路)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_FRBuildSideBoard",
+    "original": "Build Side Boards",
+    "translation": "制作侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_FRConvertHMMWVTires",
+    "original": "Convert to Heavy Duty Military Tires",
+    "translation": "更换为重型军用轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_FRConvertM151Tires",
+    "original": "Convert to M151 Military Tires",
+    "translation": "更换为轻型军用轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_FRConvertM35Tires",
+    "original": "Convert to HMMWV Military Tires",
+    "translation": "更换为HMMWV轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FRUsedCars",
+    "original": "Filibuster Rhymes' Used Cars",
+    "translation": "菲力巴斯·莱姆斯二手车",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LowConPartsFall",
+    "original": "Low durability parts have the chance to drop off cars",
+    "translation": "低耐久度零件有可能从车上脱落",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PartFallsWithParent",
+    "original": "If the parent falls, so does the child. (If the tire pops off the hubcap will too)",
+    "translation": "若父级脱落,子级也会脱落 (例如轮胎脱落,轮毂盖也会脱落)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Intro1",
+    "original": "THESE ARE THE ALPHA-TIMES",
+    "translation": "THESE ARE THE ALPHA-TIMES",
+    "stage": 1
+  },
+  {
+    "key": "UI_Intro2",
+    "original": "THERE WAS HOPE OF A RELEASE",
+    "translation": "THERE WAS HOPE OF A RELEASE",
+    "stage": 1
+  },
+  {
+    "key": "UI_Intro3",
+    "original": "THIS IS HOW YOU TESTED THE FILIBUSTER RHYMES USED CARS ANIMATION ALPHA.",
+    "translation": "THIS IS HOW YOU TESTED THE FILIBUSTER RHYMES USED CARS ANIMATION ALPHA.",
+    "stage": 1
+  }
+]

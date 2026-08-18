@@ -1,0 +1,98 @@
+[
+  {
+    "key": "ItemName_Base.Badge",
+    "original": "Badge",
+    "translation": "徽章",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CreditCard",
+    "original": "Credit Card",
+    "translation": "信用卡",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MilitaryMedal",
+    "original": "Military Medal",
+    "translation": "军功章",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Money",
+    "original": "Money",
+    "translation": "钞票",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MoneyBundle",
+    "original": "Money Bundle",
+    "translation": "捆装钞票",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pocketwatch",
+    "original": "Pocketwatch",
+    "translation": "怀表",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ToyBadge",
+    "original": "Toy Badge",
+    "translation": "玩具徽章",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Wallet",
+    "original": "Wallet",
+    "translation": "钱包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Wallet2",
+    "original": "Wallet",
+    "translation": "钱包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Wallet3",
+    "original": "Wallet",
+    "translation": "钱包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Wallet4",
+    "original": "Wallet",
+    "translation": "钱包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Wallet_Female",
+    "original": "Wallet",
+    "translation": "钱包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Wallet_Male",
+    "original": "Wallet",
+    "translation": "钱包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CutWallet",
+    "original": "Cut Wallet",
+    "translation": "切钱包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WalletUpgradePlus",
+    "original": "Wallet Upgrade Plus",
+    "translation": "升级版钱包",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_ClothingNotWorn",
+    "original": "The wallet must not be worn while cutting.",
+    "translation": "切割钱包时不得穿戴。",
+    "stage": 1
+  }
+]

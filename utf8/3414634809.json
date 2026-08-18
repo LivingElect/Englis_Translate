@@ -1,0 +1,266 @@
+[
+  {
+    "key": "ItemName_Spongie.AppearanceChanger",
+    "original": "Appearance Changer",
+    "translation": "外貌修改器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.AppearanceUnlocker",
+    "original": "Appearance Unlocker",
+    "translation": "外貌解锁器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Detail_BurnBody",
+    "original": "======Original Text Missing====",
+    "translation": "身体烧伤",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_Detail_BurnFace",
+    "original": "======Original Text Missing====",
+    "translation": "面部烧伤",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_Detail_FrecklesBody",
+    "original": "======Original Text Missing====",
+    "translation": "身体雀斑",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_Detail_FrecklesFace",
+    "original": "======Original Text Missing====",
+    "translation": "面部雀斑",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_Detail_MissingEye",
+    "original": "======Original Text Missing====",
+    "translation": "缺失的眼睛",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_Detail_MolesFace",
+    "original": "======Original Text Missing====",
+    "translation": "面部痣",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_Detail_ScarBody",
+    "original": "======Original Text Missing====",
+    "translation": "身体疤痕",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_Detail_ScarFace",
+    "original": "======Original Text Missing====",
+    "translation": "面部疤痕",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_Face_Bob",
+    "original": "======Original Text Missing====",
+    "translation": "鲍勃",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_Face_Kate",
+    "original": "======Original Text Missing====",
+    "translation": "凯特",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SPNCharCustom_AdminLockedCustomisation",
+    "original": "======Original Text Missing====",
+    "translation": "管理员锁定自定义",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SPNCharCustom_AdminLockedCustomisation_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "对普通玩家隐藏的自定义类别。用逗号分隔，例如：joke,halloween,special",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SPNCharCustom_AllowCustomisationChange",
+    "original": "======Original Text Missing====",
+    "translation": "游戏中更改自定义",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SPNCharCustom_AllowCustomisationChange_Options_option1",
+    "original": "======Original Text Missing====",
+    "translation": "面部和细节",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SPNCharCustom_AllowCustomisationChange_Options_option2",
+    "original": "======Original Text Missing====",
+    "translation": "仅面部",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SPNCharCustom_AllowCustomisationChange_Options_option3",
+    "original": "======Original Text Missing====",
+    "translation": "仅细节",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SPNCharCustom_AllowCustomisationChange_Options_option4",
+    "original": "======Original Text Missing====",
+    "translation": "禁用",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SPNCharCustom_AllowCustomisationChange_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "管理员或持有外貌改造器的玩家不受此限制",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SPNCharCustom_BodyHairGrowth",
+    "original": "======Original Text Missing====",
+    "translation": "体毛生长天数",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SPNCharCustom_BodyHairGrowthEnabled",
+    "original": "======Original Text Missing====",
+    "translation": "体毛/胡茬生长",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SPNCharCustom_BodyHairGrowthEnabled_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "游戏内体毛和胡茬会生长",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SPNCharCustom_BodyHairGrowth_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "设为0则禁用生长",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SPNCharCustom_MissingEyeVisionModifier",
+    "original": "======Original Text Missing====",
+    "translation": "缺失眼睛的视野修正",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SPNCharCustom_MissingEyeVisionModifier_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "自定义缺失眼睛的玩家会有视野惩罚 - 设为1.0则禁用",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SPNCharCustom_MuscleVisuals",
+    "original": "======Original Text Missing====",
+    "translation": "肌肉可见度",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SPNCharCustom_MuscleVisuals_Options_option1",
+    "original": "======Original Text Missing====",
+    "translation": "所有人启用",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SPNCharCustom_MuscleVisuals_Options_option2",
+    "original": "======Original Text Missing====",
+    "translation": "所有人禁用",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SPNCharCustom_MuscleVisuals_Options_option3",
+    "original": "======Original Text Missing====",
+    "translation": "玩家选择",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SPNCharCustom_MuscleVisuals_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "根据力量等级显示角色肌肉",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SPNCharCustom_StubbleBeardGrowth_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "设为0则禁用生长",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SPNCharCustom_StubbleHeadGrowth",
+    "original": "======Original Text Missing====",
+    "translation": "头发生长天数",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SPNCharCustom_StubbleHeadGrowth_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "设为0则禁用生长",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SPNCharCustom_WashMakeup",
+    "original": "======Original Text Missing====",
+    "translation": "妆容会被洗掉",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SPNCharCustom_WashMakeup_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "原版游戏中洗澡会洗掉妆容",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SPNCharacterCustomisation",
+    "original": "======Original Text Missing====",
+    "translation": "Spongie的角色自定义",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_BodyHairGrowth",
+    "original": "======Original Text Missing====",
+    "translation": "切换 - 该角色的体毛和胡茬会生长",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_Isometric",
+    "original": "======Original Text Missing====",
+    "translation": "等轴视角",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_Muscle",
+    "original": "======Original Text Missing====",
+    "translation": "切换 - 显示该角色的肌肉",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_NoBodyHair",
+    "original": "======Original Text Missing====",
+    "translation": "没有可剃的体毛",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_RequireRazor",
+    "original": "======Original Text Missing====",
+    "translation": "需要剃刀",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_item_AppearanceChanger",
+    "original": "======Original Text Missing====",
+    "translation": "持有此斯皮福可改变外观。请查看信息面板",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_item_AppearanceUnlocker",
+    "original": "======Original Text Missing====",
+    "translation": "持有此熊可解锁管理员限定的自定义选项",
+    "stage": 2
+  }
+]

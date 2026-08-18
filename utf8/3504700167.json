@@ -1,0 +1,32 @@
+[
+  {
+    "key": "ContextMenu_Attach_Both",
+    "original": "Attach both bags to sheet rope",
+    "translation": "将双手包挂到绳索上",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Attach_Primary",
+    "original": "Attach right hand bag to sheet rope",
+    "translation": "将右手包挂到绳索上",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Attach_Secondary",
+    "original": "Attach left hand bag to sheet rope",
+    "translation": "将左手包挂到绳索上",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Detach_Bags",
+    "original": "Dettach bags from sheet rope",
+    "translation": "从绳索解下背包",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Lift_Bags",
+    "original": "Lift bags here",
+    "translation": "在此处提升背包",
+    "stage": 1
+  }
+]

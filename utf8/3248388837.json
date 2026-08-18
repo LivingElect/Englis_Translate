@@ -1,0 +1,272 @@
+[
+  {
+    "key": "IGUI_VehicleName80manKat1",
+    "original": "'80 MAN KAT1",
+    "translation": "80款MAN KAT1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMAN80GasCan0",
+    "original": "Gas Can",
+    "translation": "油桶",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMAN80LeftStorage",
+    "original": "Left Side Storage",
+    "translation": "左侧储物箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMAN80LightGuards",
+    "original": "Headlight Guards",
+    "translation": "大灯护罩",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMAN80RightStorage",
+    "original": "Right Side Storage",
+    "translation": "右侧储物箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMAN80Roofrack",
+    "original": "Roofrack Storage",
+    "translation": "车顶储物架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMAN80Tarp",
+    "original": "Flatbed Tarp",
+    "translation": "平板防雨布",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMAN80Trunk",
+    "original": "Trunk Storage",
+    "translation": "车载储物箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartTrunkLeftStorageDoor",
+    "original": "Left Side Storage Lid",
+    "translation": "左侧储物箱盖",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartTrunkRightStorageDoor",
+    "original": "Right Side Storage Lid",
+    "translation": "右侧储物箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80manKat1BullbarFrontA",
+    "original": "80 MAN KAT1 Bullbar",
+    "translation": "80款MAN KAT1前防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80manKat1BumperFront0",
+    "original": "80 MAN KAT1 Front Bumper",
+    "translation": "80款MAN KAT1前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80manKat1BumperFrontA",
+    "original": "80 MAN KAT1 Reinforced Bumper",
+    "translation": "80款MAN KAT1加固保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80manKat1EngineDoor2",
+    "original": "80 MAN KAT1 Hood",
+    "translation": "80款MAN KAT1引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80manKat1FrontDoor2",
+    "original": "80 MAN KAT1 Front Door",
+    "translation": "80款MAN KAT1前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80manKat1FrontSideWindow2",
+    "original": "80 MAN KAT1 Front Side Window",
+    "translation": "80款MAN KAT1前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80manKat1FrontWindowArmor",
+    "original": "80 MAN KAT1 Front Window Armor",
+    "translation": "80款MAN KAT1前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80manKat1LightGuards2",
+    "original": "80 MAN KAT1 Light Guards",
+    "translation": "80款MAN KAT1大灯护罩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80manKat1Magazine",
+    "original": "80 MAN KAT1 Auto Manual",
+    "translation": "80款MAN KAT1汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80manKat1Mudflaps2",
+    "original": "80 MAN KAT1 Mudflaps",
+    "translation": "80款MAN KAT1挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80manKat1Muffler2",
+    "original": "80 MAN KAT1 Muffler",
+    "translation": "80款MAN KAT1消音器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80manKat1Roofrack2",
+    "original": "80 MAN KAT1 Roofrack",
+    "translation": "80款MAN KAT1车顶架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80manKat1StorageDoor2",
+    "original": "80 MAN KAT1 Storage Lid",
+    "translation": "80款MAN KAT1储物箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80manKat1Tarp2",
+    "original": "80 MAN KAT1 Tarp",
+    "translation": "80款MAN KAT1防雨布",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80manKat1TrunkDoor2",
+    "original": "80 MAN KAT1 Trunk Lid",
+    "translation": "80款MAN KAT1储物箱门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80manKat1Windshield2",
+    "original": "80 MAN KAT1 Windshield",
+    "translation": "80款MAN KAT1挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80manKat1WindshieldArmor",
+    "original": "80 MAN KAT1 Windshield Armor",
+    "translation": "80款MAN KAT1挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TShirt_bknht",
+    "original": "bknht T-Shirt",
+    "translation": "bknht T恤",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80manKat1.MakeBedTarp",
+    "original": "Make 80 MAN KAT1 Bed Tarp",
+    "translation": "制作80款MAN KAT1货斗防雨布",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80manKat1.MakeFrontBullbar",
+    "original": "Make 80 MAN KAT1 Front Bullbar",
+    "translation": "制作80款MAN KAT1前防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80manKat1.MakeFrontBumper",
+    "original": "Make 80 MAN KAT1 Front Bumper",
+    "translation": "制作80款MAN KAT1前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80manKat1.MakeFrontDoor",
+    "original": "Make 80 MAN KAT1 Front Door",
+    "translation": "制作80款MAN KAT1前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80manKat1.MakeFrontSideWindow",
+    "original": "Make 80 MAN KAT1 Front Side Window",
+    "translation": "制作80款MAN KAT1前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80manKat1.MakeFrontWindowArmor",
+    "original": "Make 80 MAN KAT1 Front Window Armor",
+    "translation": "制作80款MAN KAT1前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80manKat1.MakeFrontWindshield",
+    "original": "Make 80 MAN KAT1 Front Windshield",
+    "translation": "制作80款MAN KAT1前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80manKat1.MakeFrontWindshieldArmor",
+    "original": "Make 80 MAN KAT1 Front Windshield Armor",
+    "translation": "制作80款MAN KAT1前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80manKat1.MakeHood",
+    "original": "Make 80 MAN KAT1 Hood",
+    "translation": "制作80款MAN KAT1引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80manKat1.MakeLightGuards",
+    "original": "Make 80 MAN KAT1 Light Guards",
+    "translation": "制作80款MAN KAT1大灯护罩",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80manKat1.MakeMudflaps",
+    "original": "Make 80 MAN KAT1 Mudflaps",
+    "translation": "制作80款MAN KAT1挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80manKat1.MakeMuffler",
+    "original": "Make 80 MAN KAT1 Muffler",
+    "translation": "制作80款MAN KAT1消音器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80manKat1.MakeReinforcedFrontBumper",
+    "original": "Make 80 MAN KAT1 Reinforced Front Bumper",
+    "translation": "制作80款MAN KAT1加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80manKat1.MakeRoofrack",
+    "original": "Make 80 MAN KAT1 Roofrack",
+    "translation": "制作80款MAN KAT1车顶架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80manKat1.MakeStorageLid",
+    "original": "Make 80 MAN KAT1 Storage Lid",
+    "translation": "制作80款MAN KAT1储物箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80manKat1.MakeTailgate",
+    "original": "Make 80 MAN KAT1 Tailgate",
+    "translation": "制作80款MAN KAT1尾门",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DAMN_AllowManlyMANSpawns",
+    "original": "Enable preset '80 MAN KAT1 spawns",
+    "translation": "启用预设的80款MAN KAT1刷新点",
+    "stage": 1
+  }
+]

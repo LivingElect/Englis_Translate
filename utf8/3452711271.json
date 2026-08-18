@@ -1,0 +1,650 @@
+[
+  {
+    "key": "ContextMenu_Wear Folded",
+    "original": "Folded",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ContextMenu_Wear Full",
+    "original": "Full",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ContextMenu_Wear Left Filter",
+    "original": "Left Filter",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ContextMenu_Wear Long Sleeves",
+    "original": "Long Sleeves",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ContextMenu_Wear Right Filter",
+    "original": "Right Filter",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ContextMenu_Wear Short Sleeves",
+    "original": "Short Sleeves",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_HotbarAttachment_HECUAttachmentZed",
+    "original": "Attached to zeds",
+    "translation": "附着于丧尸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_D_HECU.HECU_Backpack",
+    "original": "H.E.C.U. Backpack",
+    "translation": "H.E.C.U. 战术背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_D_HECU.HECU_Balaclava",
+    "original": "H.E.C.U. Balaclava",
+    "translation": "H.E.C.U. 战术头套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_D_HECU.HECU_Balaclava_Folded",
+    "original": "H.E.C.U. Balaclava",
+    "translation": "H.E.C.U. 战术头套 (折叠)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_D_HECU.HECU_Belt",
+    "original": "H.E.C.U. Belt",
+    "translation": "H.E.C.U. 战术腰带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_D_HECU.HECU_Beret",
+    "original": "H.E.C.U. Beret",
+    "translation": "H.E.C.U. 贝雷帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_D_HECU.HECU_Boots",
+    "original": "H.E.C.U. Boots",
+    "translation": "H.E.C.U. 战术军靴",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_D_HECU.HECU_Bulletproof_Vest",
+    "original": "H.E.C.U. Bulletproof Vest",
+    "translation": "H.E.C.U. 防弹背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_D_HECU.HECU_GasMask",
+    "original": "H.E.C.U. Gas Mask",
+    "translation": "H.E.C.U. 防毒面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_D_HECU.HECU_GasMask_Flip",
+    "original": "H.E.C.U. Gas Mask",
+    "translation": "H.E.C.U. 防毒面具 (掀起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_D_HECU.HECU_GasMask_Nofilter",
+    "original": "H.E.C.U. Gas Mask (No Filter)",
+    "translation": "H.E.C.U. 防毒面具 (无滤罐)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_D_HECU.HECU_Gloves",
+    "original": "H.E.C.U. Gloves",
+    "translation": "H.E.C.U. 战术手套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_D_HECU.HECU_Goggles",
+    "original": "H.E.C.U. Goggles",
+    "translation": "H.E.C.U. 护目镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_D_HECU.HECU_Helmet",
+    "original": "H.E.C.U. Helmet (Green)",
+    "translation": "H.E.C.U. 战术头盔 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_D_HECU.HECU_Helmet_Medic",
+    "original": "H.E.C.U. Helmet (Medic)",
+    "translation": "H.E.C.U. 战术头盔 (医疗兵)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_D_HECU.HECU_Helmet_Urban",
+    "original": "H.E.C.U. Helmet (Urban)",
+    "translation": "H.E.C.U. 战术头盔 (城市迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_D_HECU.HECU_Holster",
+    "original": "H.E.C.U. Holster - Thigh",
+    "translation": "H.E.C.U. 大腿枪套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_D_HECU.HECU_Pants",
+    "original": "H.E.C.U. Pants",
+    "translation": "H.E.C.U. 作战长裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_D_HECU.HECU_Shirt",
+    "original": "H.E.C.U. Shirt",
+    "translation": "H.E.C.U. 作战衬衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_D_HECU.HECU_Shirt_Long",
+    "original": "H.E.C.U. Shirt",
+    "translation": "H.E.C.U. 作战衬衣 (长袖)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_D_HECU.HECU_Tactical_Backpack",
+    "original": "H.E.C.U. Tactical Backpack",
+    "translation": "H.E.C.U. 大型战术背包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PutFilterOnHECUGasMask",
+    "original": "Put Filter On HECU Gas Mask",
+    "translation": "为H.E.C.U.防毒面具安装滤罐",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PutFilterOnWornHECUGasMask",
+    "original": "Put Filter On Worn HECU Gas Mask",
+    "translation": "为已佩戴的H.E.C.U.防毒面具安装滤罐",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U",
+    "original": "H.E.C.U.",
+    "translation": "H.E.C.U.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_AttachmentsCategoryDivider",
+    "original": "############## Attachments ###############",
+    "translation": "############## 配件 ###############",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_AttachmentsCategoryDivider_tooltip",
+    "original": "Box used only as a section category separator. <LINE><LINE>(Marker without function).",
+    "translation": "此项仅作为章节分类分隔符。<br><br> (无实际功能)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_BackpackBackSlot",
+    "original": "Attachment Backpack H.E.C.U. Left",
+    "translation": "H.E.C.U.背包“背部左侧”配件",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_BackpackBackSlot_tooltip",
+    "original": "Unchecking this box will remove the back attachment \\\"Backpack H.E.C.U. Left\\\" from the H.E.C.U. backpack, but the webbing will remain.",
+    "translation": "取消勾选此项将从 H.E.C.U. 背包上移除背部附件“H.E.C.U. 左侧背包”，但织带将保留。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_BeltSlots",
+    "original": "Attachment Small Belt Right - Left",
+    "translation": "腰带“左右两侧”小型配件",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_BeltSlots_tooltip",
+    "original": "Unchecking this box will remove the attachments \\\"SmallBeltRight\\\" and \\\"SmallBeltLeft\\\" from the H.E.C.U. Belt.",
+    "translation": "取消勾选此项将从 H.E.C.U. 腰带上移除附件“右侧小腰包”和“左侧小腰包”。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingCategoryDivider",
+    "original": "################ Clothing ################",
+    "translation": "################ 服装 ################",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingCategoryDivider_tooltip",
+    "original": "Box used only as a section category separator. <LINE><LINE>(Marker without function).",
+    "translation": "此项仅作为章节分类分隔符。<br><br> (无实际功能)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingMoreSpawns",
+    "original": "Clothes Spawns Zones",
+    "translation": "服装生成区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingMoreSpawnsCustom",
+    "original": "Clothes Spawns Custom Zones",
+    "translation": "自定义服装生成区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingMoreSpawnsCustom_tooltip",
+    "original": "Manually define Distribution lists. Separate names with \\\";\\\" or \\\",\\\". <LINE> <RGB:1,0.8,0.8> It is important to respect capital letters! <LINE> <RGB:1,1,1> You can stack locations if you want them to be more frequent in one location. <LINE><LINE>(-Example-: AmbulanceDriverOutfit <RGB:1,0.8,0> ; <RGB:1,1,1> AmbulanceDriverTools <RGB:1,0.8,0> ; <RGB:1,1,1> Antiques)",
+    "translation": "手动定义生成列表。请使用“;”或“,”分隔名称。<br><RGB:1,0.8,0.8>注意：必须区分大小写！<br><RGB:1,1,1>如果想让物品在某个区域更频繁地出现，可以重复添加该区域名称。<br><br> (示例：AmbulanceDriverOutfit<RGB:1,0.8,0>;<RGB:1,1,1> AmbulanceDriverTools<RGB:1,0.8,0>;<RGB:1,1,1>Antiques)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingMoreSpawns_option1",
+    "original": "none",
+    "translation": "无",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingMoreSpawns_option10",
+    "original": "Police, Wardrobes",
+    "translation": "警察局、衣柜",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingMoreSpawns_option11",
+    "original": "Truck Beds, Wardrobes",
+    "translation": "卡车车斗、衣柜",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingMoreSpawns_option12",
+    "original": "Gun Stores, Police, Truck Beds",
+    "translation": "枪店、警察局、卡车车斗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingMoreSpawns_option13",
+    "original": "Gun Stores, Police, Wardrobes",
+    "translation": "枪店、警察局、衣柜",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingMoreSpawns_option14",
+    "original": "Gun Stores, Truck Beds, Wardrobes",
+    "translation": "枪店、卡车车斗、衣柜",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingMoreSpawns_option15",
+    "original": "Police, Truck Beds, Wardrobes",
+    "translation": "警察局、卡车车斗、衣柜",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingMoreSpawns_option16",
+    "original": "Gun Stores, Police, Truck Beds, Wardrobes",
+    "translation": "枪店、警察局、卡车车斗、衣柜",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingMoreSpawns_option2",
+    "original": "Gun Stores",
+    "translation": "枪店",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingMoreSpawns_option3",
+    "original": "Police",
+    "translation": "警察局",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingMoreSpawns_option4",
+    "original": "Truck Beds",
+    "translation": "卡车车斗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingMoreSpawns_option5",
+    "original": "Wardrobes",
+    "translation": "衣柜",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingMoreSpawns_option6",
+    "original": "Gun Stores, Police",
+    "translation": "枪店、警察局",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingMoreSpawns_option7",
+    "original": "Gun Stores, Truck Beds",
+    "translation": "枪店、卡车车斗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingMoreSpawns_option8",
+    "original": "Gun Stores, Wardrobes",
+    "translation": "枪店、衣柜",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingMoreSpawns_option9",
+    "original": "Police, Truck Beds",
+    "translation": "警察局、卡车车斗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingMoreSpawns_tooltip",
+    "original": "A list of predefined zones that will spawn in the world. <LINE><LINE> <RGB:0.8,1,0.8> -Wardrobes-:  <RGB:1,1,1> WardrobeGeneric;WardrobeRedneck;ClosetShelfGeneric <LINE> <RGB:0.8,1,0.8> -Gun Store-:  <RGB:1,1,1> GunStoreShelf;CampingStoreClothes <LINE> <RGB:0.8,1,0.8> -Police-:  <RGB:1,1,1> PoliceOutfit;PoliceLockers;PoliceStorageOutfit;PoliceTruckBed <LINE> <RGB:0.8,1,0.8> -Truck Beds-:  <RGB:1,1,1> ArmyLightTruckBed;ArmyHeavyTruckBed;AdventurerTruckBed <LINE>",
+    "translation": "预设的装备生成区域列表。<br><br><RGB:0.8,1,0.8>-衣柜-: <RGB:1,1,1>WardrobeGeneric;WardrobeRedneck;ClosetShelfGeneric<br><RGB:0.8,1,0.8>-枪店-: <RGB:1,1,1>GunStoreShelf;CampingStoreClothes<br><RGB:0.8,1,0.8>-警察局-: <RGB:1,1,1>PoliceOutfit;PoliceLockers;PoliceStorageOutfit;PoliceTruckBed<br><RGB:0.8,1,0.8>-卡车车斗-: <RGB:1,1,1>ArmyLightTruckBed;ArmyHeavyTruckBed;AdventurerTruckBed<br>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingSelection",
+    "original": "Clothes World Spawn",
+    "translation": "服装全局生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingSelection_tooltip",
+    "original": "The option to allow H.E.C.U. items to spawn in the world. <LINE><LINE>(will disable the other options in this category.)",
+    "translation": "允许H.E.C.U.装备在游戏世界中生成。<br><br> (禁用此项将同时禁用本分类下的其他选项)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingSpawnMult",
+    "original": "Clothes Spawn Multiplier",
+    "translation": "服装生成倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingSpawnMult_tooltip",
+    "original": "Multiplier to increase or decrease the spawn of the clothing. <LINE><LINE>(The value will define the weight that will appear compared to other items.)",
+    "translation": "增加或减少服装的生成率。<br><br> (此数值将决定该物品相对于其他物品的生成权重)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_SeparatorBox",
+    "original": "__________________________________________________________",
+    "translation": "__________________________________________________________",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_SeparatorBox_tooltip",
+    "original": "Box used only as a section separator. <LINE><LINE>(Marker without function).",
+    "translation": "此项仅作为章节分隔符。<br><br> (无实际功能)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedAddedItems",
+    "original": "Zeds Add Items",
+    "translation": "丧尸携带额外物品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedAddedItems_tooltip",
+    "original": "The option for H.E.C.U. Zeds to add items to their inventory and bags as extras.",
+    "translation": "允许H.E.C.U.丧尸在物品栏和背包中携带额外的物品。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedAddedSounds",
+    "original": "Zeds Add Sounds",
+    "translation": "丧尸自定义音效",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedAddedSounds_tooltip",
+    "original": "The option for H.E.C.U. Zeds to have custom sounds applied to the Zeds themselves.",
+    "translation": "允许H.E.C.U.丧尸播放自定义音效。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedAttachedItems",
+    "original": "Zeds Attached Items",
+    "translation": "丧尸附着物品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedAttachedItems_tooltip",
+    "original": "The option for H.E.C.U. Zeds to spawn with items attached to their models, such as radios or knives. <LINE><LINE> Disabling this option will remove radio sound effects from zeds.",
+    "translation": "允许H.E.C.U.丧尸在模型上附着额外物品，如无线电或刀具。<br><br>禁用此项将导致丧尸不会发出无线电音效。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedSpawnMult",
+    "original": "Zeds Spawn Multiplier",
+    "translation": "丧尸生成倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedSpawnMult_tooltip",
+    "original": "Multiplier to increase or decrease the spawn of the Zeds. <LINE><LINE>(The value will define the weight that will appear compared to other Zeds spawn.)",
+    "translation": "增加或减少H.E.C.U.丧尸的生成率。<br><br> (此数值将决定该丧尸相对于其他丧尸的生成权重)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedsCategoryDivider",
+    "original": "############## H.E.C.U. Zeds ###############",
+    "translation": "############## H.E.C.U. 丧尸 ###############",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedsCategoryDivider_tooltip",
+    "original": "Box used only as a section category separator. <LINE><LINE>(Marker without function).",
+    "translation": "此项仅作为章节分类分隔符。<br><br> (无实际功能)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedsCustomSpawn",
+    "original": "Zeds World Spawn",
+    "translation": "丧尸全局生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedsCustomSpawn_tooltip",
+    "original": "The option to allow all H.E.C.U. Zeds to spawn in the world. <LINE><LINE>(will disable the other options in this category.)",
+    "translation": "允许所有H.E.C.U.丧尸在游戏世界中生成。<br><br> (禁用此项将同时禁用本分类下的其他选项)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedsMoreSpawns",
+    "original": "Zeds Spawns Zones",
+    "translation": "丧尸生成区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedsMoreSpawnsCustom",
+    "original": "Zeds Spawns Custom Zones",
+    "translation": "自定义丧尸生成区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedsMoreSpawnsCustom_tooltip",
+    "original": "Manually define \\\"Zombies Zone\\\". Separate names with \\\";\\\" or \\\",\\\".<LINE> <RGB:1,0.8,0.8> It is important to respect capital letters! <LINE> <RGB:1,1,1> You can stack zones if you want them to be more frequent in one zone. <LINE><LINE>(-Example-: Default <RGB:1,0.8,0> ; <RGB:1,1,1> Forest <RGB:1,0.8,0> ; <RGB:1,1,1> GunStore)",
+    "translation": "手动定义丧尸生成区域。请使用“;”或“,”分隔名称。<br><RGB:1,0.8,0.8>注意：必须区分大小写！<br><RGB:1,1,1>如果想让丧尸在某个区域更频繁地出现，可以重复添加该区域名称。<br><br> (示例：Default<RGB:1,0.8,0>;<RGB:1,1,1> Forest<RGB:1,0.8,0>;<RGB:1,1,1> GunStore)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedsMoreSpawns_option1",
+    "original": "none",
+    "translation": "无",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedsMoreSpawns_option10",
+    "original": "Police, Hospital",
+    "translation": "警察局、医院",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedsMoreSpawns_option11",
+    "original": "Gas Station, Hospital",
+    "translation": "加油站、医院",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedsMoreSpawns_option12",
+    "original": "Default, Police, Gas Station",
+    "translation": "默认、警察局、加油站",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedsMoreSpawns_option13",
+    "original": "Default, Police, Hospital",
+    "translation": "默认、警察局、医院",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedsMoreSpawns_option14",
+    "original": "Default, Gas Station, Hospital",
+    "translation": "默认、加油站、医院",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedsMoreSpawns_option15",
+    "original": "Police, Gas Station, Hospital",
+    "translation": "警察局、加油站、医院",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedsMoreSpawns_option16",
+    "original": "Default, Police, Gas Station, Hospital",
+    "translation": "默认、警察局、加油站、医院",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedsMoreSpawns_option2",
+    "original": "Default",
+    "translation": "默认",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedsMoreSpawns_option3",
+    "original": "Police",
+    "translation": "警察局",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedsMoreSpawns_option4",
+    "original": "Gas Station",
+    "translation": "加油站",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedsMoreSpawns_option5",
+    "original": "Hospital",
+    "translation": "医院",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedsMoreSpawns_option6",
+    "original": "Default, Police",
+    "translation": "默认、警察局",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedsMoreSpawns_option7",
+    "original": "Default, Gas Station",
+    "translation": "默认、加油站",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedsMoreSpawns_option8",
+    "original": "Default, Hospital",
+    "translation": "默认、医院",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedsMoreSpawns_option9",
+    "original": "Police, Gas Station",
+    "translation": "警察局、加油站",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ZedsMoreSpawns_tooltip",
+    "original": "A list of predefined zones that will spawn in the world. <LINE><LINE> <RGB:0.8,1,0.8> -Default-:  <RGB:1,1,1> Default;Survivalist <LINE> <RGB:0.8,1,0.8> -Police-:  <RGB:1,1,1> Prison;Police;PoliceState <LINE> <RGB:0.8,1,0.8> -Gas Station-:  <RGB:1,1,1> Fossoil;Gas2Go;ThunderGas <LINE> <RGB:0.8,1,0.8> -Hospital-:  <RGB:1,1,1> NursingHome;Doctor;Pharmacist <LINE>",
+    "translation": "预设的丧尸生成区域列表。<br><br><RGB:0.8,1,0.8>-默认-: <RGB:1,1,1>Default;Survivalist<br><RGB:0.8,1,0.8>-警察局-: <RGB:1,1,1>Prison;Police;PoliceState<br><RGB:0.8,1,0.8>-加油站-: <RGB:1,1,1>Fossoil;Gas2Go;ThunderGas<br><RGB:0.8,1,0.8>-医院-: <RGB:1,1,1>NursingHome;Doctor;Pharmacist<br>",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_darlak_HECU.HECU_Backpack",
+    "original": "======Original Text Missing====",
+    "translation": "H.E.C.U.战术背包",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_darlak_HECU.HECU_Belt",
+    "original": "======Original Text Missing====",
+    "translation": "H.E.C.U.战术腰带",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_darlak_HECU.HECU_Boots",
+    "original": "======Original Text Missing====",
+    "translation": "H.E.C.U.战术军靴",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_darlak_HECU.HECU_GasMask_Nofilter",
+    "original": "======Original Text Missing====",
+    "translation": "H.E.C.U.防毒面具 (无滤罐)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_darlak_HECU.HECU_Helmet",
+    "original": "======Original Text Missing====",
+    "translation": "H.E.C.U.战术头盔",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_darlak_HECU.HECU_Holster",
+    "original": "======Original Text Missing====",
+    "translation": "H.E.C.U.大腿枪套",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_darlak_HECU.HECU_Pants",
+    "original": "======Original Text Missing====",
+    "translation": "H.E.C.U.作战长裤",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_darlak_HECU.HECU_Shirt",
+    "original": "======Original Text Missing====",
+    "translation": "H.E.C.U.作战衬衣",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingSpawn",
+    "original": "======Original Text Missing====",
+    "translation": "装备全局生成",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_H_E_C_U_ClothingSpawn_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "是否允许H.E.C.U.装备在游戏世界中自然生成。",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_H_E_C.U._BackpackBackSlot_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "取消勾选此项将移除H.E.C.U.背包上的“背部左侧”配件，但挂载织带仍会保留。",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_H_E_C.U._BeltSlots_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "取消勾选此项将移除H.E.C.U.战术腰带上的左右两侧小型配件。",
+    "stage": 2
+  }
+]

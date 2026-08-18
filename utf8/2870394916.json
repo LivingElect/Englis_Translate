@@ -1,0 +1,932 @@
+[
+  {
+    "key": "IGUI_VehicleName86fordE150",
+    "original": "'86 Ford Econoline E-150",
+    "translation": "'86款福特Econoline E-150",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150LBMWradio",
+    "original": "'86 Ford Econoline E-150 LBMW Radio",
+    "translation": "'86款福特Econoline E-150路易斯维尔广播车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150LVairportShuttle",
+    "original": "'86 Ford Econoline E-150 LV Airport Shuttle",
+    "translation": "'86款福特Econoline E-150路易斯维尔机场接驳车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150McCoyWoodworking",
+    "original": "'86 Ford Econoline E-150 McCoy Woodworking",
+    "translation": "'86款福特Econoline E-150麦考伊木工",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150beckmansBuilding",
+    "original": "'86 Ford Econoline E-150 Beckmans Building",
+    "translation": "'86款福特Econoline E-150贝克曼建筑",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150blacksmith",
+    "original": "'86 Ford Econoline E-150 Blacksmith",
+    "translation": "'86款福特Econoline E-150铁匠铺",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150brewster",
+    "original": "'86 Ford Econoline E-150 Brewster",
+    "translation": "'86款福特Econoline E-150布鲁斯特版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150brushAndClay",
+    "original": "'86 Ford Econoline E-150 Brush And Clay",
+    "translation": "'86款福特Econoline E-150画笔与黏土",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150bugWipers",
+    "original": "'86 Ford Econoline E-150 Bug Wipers",
+    "translation": "'86款福特Econoline E-150除虫专家",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150ccconstruction",
+    "original": "'86 Ford Econoline E-150 ",
+    "translation": "'86款福特Econoline E-150CC建筑公司",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150creatureCruiser",
+    "original": "'86 Ford Econoline E-150 Creature Cruiser",
+    "translation": "'86款福特Econoline E-150生物巡航者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150deerValley",
+    "original": "'86 Ford Econoline E-150 Deer Valley",
+    "translation": "'86款福特Econoline E-150鹿谷版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150dnd",
+    "original": "'86 Ford Econoline E-150",
+    "translation": "'86款福特Econoline E-150",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150fossoil",
+    "original": "'86 Ford Econoline E-150 Fossoil",
+    "translation": "'86款福特Econoline E-150福索石油",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150greenes",
+    "original": "'86 Ford Econoline E-150 CCConstruction",
+    "translation": "'86款福特Econoline E-150格林斯版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150heritageTailors",
+    "original": "'86 Ford Econoline E-150 Heritage Tailors",
+    "translation": "'86款福特Econoline E-150传统裁缝",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150jones",
+    "original": "'86 Ford Econoline E-150 Jones",
+    "translation": "'86款福特Econoline E-150琼斯版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150kerrHomes",
+    "original": "'86 Ford Econoline E-150 Kerr Homes",
+    "translation": "'86款福特Econoline E-150科尔住宅",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150knobCreek",
+    "original": "'86 Ford Econoline E-150 Knob Creek",
+    "translation": "'86款福特Econoline E-150诺布溪版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150knoxDistilery",
+    "original": "'86 Ford Econoline E-150 Knox Distilery",
+    "translation": "'86款福特Econoline E-150诺克斯蒸馏厂",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150knoxTelecom",
+    "original": "'86 Ford Econoline E-150 Knox Telecom",
+    "translation": "'86款福特Econoline E-150诺克斯电信",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150korshunovs",
+    "original": "'86 Ford Econoline E-150 Korshunovs",
+    "translation": "'86款福特Econoline E-150科尔舒诺夫版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150ksp",
+    "original": "'86 Ford E-150 KY State Police",
+    "translation": "'86款福特E-150肯塔基州警车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150kyTransit",
+    "original": "'86 Ford Econoline E-150 KY Transit",
+    "translation": "'86款福特Econoline E-150肯塔基运输",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150leatherwork",
+    "original": "'86 Ford Econoline E-150 Leatherwork",
+    "translation": "'86款福特Econoline E-150皮具坊",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150lectromax",
+    "original": "'86 Ford Econoline E-150 Lectromax",
+    "translation": "'86款福特Econoline E-150莱克创能",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150locksmith",
+    "original": "'86 Ford Econoline E-150 Locksmith",
+    "translation": "'86款福特Econoline E-150锁匠服务",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150long",
+    "original": "'86 Ford Econoline E-150 long variant",
+    "translation": "'86款福特Econoline E-150加长版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150longW",
+    "original": "'86 Ford Econoline E-150 with windows",
+    "translation": "'86款福特Econoline E-150带车窗版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150lvLandscaping",
+    "original": "'86 Ford Econoline E-150 Landscaping",
+    "translation": "'86款福特Econoline E-150路易斯维尔园艺",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150massGenfac",
+    "original": "'86 Ford Econoline E-150 Mass-Genfac Co",
+    "translation": "'86款福特Econoline E-150马萨通用设备",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150mccoy",
+    "original": "'86 Ford Econoline E-150 McCoy",
+    "translation": "'86款福特Econoline E-150麦考伊版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150med",
+    "original": "'86 Ford E-150 Knox County Medical Examiner",
+    "translation": "'86款福特E-150诺克斯郡法医车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150meltingPointMetal",
+    "original": "'86 Ford Econoline E-150 Melting Point Metal",
+    "translation": "'86款福特Econoline E-150熔点金属",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150mesmerWagon",
+    "original": "'86 Ford Econoline E-150 Mesmer Wagon",
+    "translation": "'86款福特Econoline E-150催眠篷车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150metalheads",
+    "original": "'86 Ford Econoline E-150 Metalheads",
+    "translation": "'86款福特Econoline E-150金属狂徒",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150michelesWoodshop",
+    "original": "'86 Ford Econoline E-150 Micheles Woodshop",
+    "translation": "'86款福特Econoline E-150米歇尔木工坊",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150mm",
+    "original": "The Mystery Machine",
+    "translation": "神秘机器厢型车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150mobileMechanics",
+    "original": "'86 Ford Econoline E-150 Mobile Mechanics",
+    "translation": "'86款福特Econoline E-150移动机修",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150mooresMechanics",
+    "original": "'86 Ford Econoline E-150 Moores Mechanics",
+    "translation": "'86款福特Econoline E-150穆尔机修",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150oVoFarms",
+    "original": "'86 Ford Econoline E-150 oVo Farms",
+    "translation": "'86款福特Econoline E-150奥沃农场",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150oldMillWaterCompany",
+    "original": "'86 Ford Econoline E-150 Old Mill Water Company",
+    "translation": "'86款福特Econoline E-150老磨坊水务",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150pd",
+    "original": "'86 Ford Econoline E-150 Escape Van",
+    "translation": "'86款福特Econoline E-150逃生厢型车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150pennSham",
+    "original": "'86 Ford Econoline E-150 Penn S Ham",
+    "translation": "'86款福特Econoline E-150宾恩火腿",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150perfick",
+    "original": "'86 Ford Econoline E-150 Perfick",
+    "translation": "'86款福特Econoline E-150完美版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150plattAutoRepair",
+    "original": "'86 Ford Econoline E-150 Platt Auto Repair",
+    "translation": "'86款福特Econoline E-150普拉特汽修",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150pluggedInElectrics",
+    "original": "'86 Ford Econoline E-150 Plugged In Electrics",
+    "translation": "'86款福特Econoline E-150通电电气",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150postal",
+    "original": "'86 Ford Econoline E-150 Postal Van",
+    "translation": "'86款福特Econoline E-150邮政车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150quantumVessel",
+    "original": "'86 Ford Econoline E-150 Quantum Vessel",
+    "translation": "'86款福特Econoline E-150量子容器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150riversideFab",
+    "original": "'86 Ford Econoline E-150 Riverside Fab",
+    "translation": "'86款福特Econoline E-150河畔制造",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150rosewoodWorking",
+    "original": "'86 Ford Econoline E-150 Rosewood Working",
+    "translation": "'86款福特Econoline E-150玫瑰木工坊",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150schwab",
+    "original": "'86 Ford Econoline E-150 Schwab",
+    "translation": "'86款福特Econoline E-150施瓦布版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150slide",
+    "original": "'86 Ford Econoline E-150 with sliding door",
+    "translation": "'86款福特Econoline E-150滑门版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150slideSpiffo",
+    "original": "'86 Ford Econoline E-150 Spiffo",
+    "translation": "'86款福特Econoline E-150斯皮福版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150so",
+    "original": "'86 Ford E-150 Knox County Sheriff",
+    "translation": "'86款福特E-150诺克斯郡警车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150stoneworksMasonry",
+    "original": "'86 Ford Econoline E-150 Stoneworks Masonry",
+    "translation": "'86款福特Econoline E-150石匠工艺",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150tasteTheBrew",
+    "original": "'86 Ford Econoline E-150 Taste The Brew",
+    "translation": "'86款福特Econoline E-150品味佳酿",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150theGardenGods",
+    "original": "'86 Ford Econoline E-150 The Garden Gods",
+    "translation": "'86款福特Econoline E-150花园之神",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150theLadyDelighter",
+    "original": "'86 Ford Econoline E-150 The Lady Delighter",
+    "translation": "'86款福特Econoline E-150淑女欢愉号",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150treyBaines",
+    "original": "'86 Ford Econoline E-150 Trey Baines",
+    "translation": "'86款福特Econoline E-150特雷·贝恩斯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150uncloggers",
+    "original": "'86 Ford Econoline E-150 Uncloggers",
+    "translation": "'86款福特Econoline E-150管道疏通",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150valkyriesSpear",
+    "original": "'86 Ford Econoline E-150 Valkyries Spear",
+    "translation": "'86款福特Econoline E-150女武神之矛",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150voltMojo",
+    "original": "'86 Ford Econoline E-150 Volt Mojo",
+    "translation": "'86款福特Econoline E-150伏特魔力",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150wpCarpentry",
+    "original": "'86 Ford Econoline E-150 WP Carpentry",
+    "translation": "'86款福特Econoline E-150WP木工",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86fordE150zenith",
+    "original": "'86 Ford Econoline E-150 Zenith",
+    "translation": "'86款福特Econoline E-150顶点版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCatfurvan",
+    "original": "Mutt Cutts Fur",
+    "translation": "狗狗剪毛车毛皮",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCatmysterymachine",
+    "original": "Mystery Machine",
+    "translation": "神秘机器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartE150Divider",
+    "original": "Cabin Divider",
+    "translation": "驾驶舱隔板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartE150FurBody",
+    "original": "Chassis Fur",
+    "translation": "底盘毛皮",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartE150FurHood",
+    "original": "Hood Fur",
+    "translation": "引擎盖毛皮",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartE150FurLeftDoor",
+    "original": "Left Door Fur",
+    "translation": "左车门毛皮",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartE150FurRearLeg",
+    "original": "Rear Leg",
+    "translation": "后腿毛皮",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartE150FurRightDoor",
+    "original": "Right Door Fur",
+    "translation": "右车门毛皮",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartE150FurTrunkDoor",
+    "original": "Trunk Doors Fur",
+    "translation": "尾门毛皮",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartE150MMRoofrack",
+    "original": "Surfboard Roofrack",
+    "translation": "冲浪板车顶架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartE150MMSpareTire",
+    "original": "Front Spare Tire",
+    "translation": "前置备胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartE150MMSurfboards",
+    "original": "Surfboards",
+    "translation": "冲浪板组",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartE150RearCabinet",
+    "original": "Rear Cabinet Storage",
+    "translation": "后舱储物柜",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartE150RearSeatOne",
+    "original": "1st Rear Seat",
+    "translation": "第一排后座椅",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartE150RearSeatThree",
+    "original": "3rd Rear Seat",
+    "translation": "第三排后座椅",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartE150RearSeatTwo",
+    "original": "2nd Rear Seat",
+    "translation": "第二排后座椅",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartE150Trunk",
+    "original": "Trunk Storage",
+    "translation": "储物空间",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatBackLeft",
+    "original": "Back Left Seat",
+    "translation": "后排左座椅",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatBackMiddle",
+    "original": "Back Middle Seat",
+    "translation": "后排中座椅",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatBackRight",
+    "original": "Back Right Seat",
+    "translation": "后排右座椅",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatMiddleMiddle",
+    "original": "Middle Middle Seat",
+    "translation": "中排中座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150CarFrontDoor2",
+    "original": "86 Ford E150 Door",
+    "translation": "86款福特E-150车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150CarSeat2",
+    "original": "86 Ford E150 Seat",
+    "translation": "86款福特E-150座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150CarSlideDoor2",
+    "original": "86 Ford E150 Slide Door",
+    "translation": "86款福特E-150滑门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150CarSlideDoorWin2",
+    "original": "86 Ford E150 Slide Door with Window",
+    "translation": "86款福特E-150带窗滑门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150ChassisFur",
+    "original": "Mutt Cutts Chassis Fur",
+    "translation": "狗狗剪毛车底盘毛皮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150Divider",
+    "original": "86 Ford E150 Cabin Divider",
+    "translation": "86款福特E-150驾驶舱隔板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150DoorArmor",
+    "original": "86 Ford E150 Door Armor",
+    "translation": "86款福特E-150车门装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150DoorFur",
+    "original": "Mutt Cutts Door Fur",
+    "translation": "狗狗剪毛车车门毛皮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150EngineDoor2",
+    "original": "86 Ford E150 Hood",
+    "translation": "86款福特E-150引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150FrontBullbar2",
+    "original": "86 Ford E150 Front Bullbar",
+    "translation": "86款福特E-150前防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150FrontBumper2",
+    "original": "86 Ford E150 Front Bumper",
+    "translation": "86款福特E-150前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150FrontBumperWithBullbar2",
+    "original": "86 Ford E150 Front Bumper with Bullbar",
+    "translation": "86款福特E-150防撞栏前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150HoodFur",
+    "original": "Mutt Cutts Hood Fur",
+    "translation": "狗狗剪毛车引擎盖毛皮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150LegFur",
+    "original": "Mutt Cutts Rear Leg",
+    "translation": "狗狗剪毛车后腿毛皮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150Magazine",
+    "original": "86 Ford E150 Auto Manual",
+    "translation": "86款福特E-150汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150MysteryMachineRoofrack2",
+    "original": "Mystery Machine Roofrack",
+    "translation": "神秘机器车顶架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150MysteryMachineSurfboards2",
+    "original": "Mystery Machine Surfboards",
+    "translation": "神秘机器冲浪板组",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150RearBumper2",
+    "original": "86 Ford E150 Rear Bumper",
+    "translation": "86款福特E-150后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150RearSideWindow2",
+    "original": "86 Ford E150 Rear Side Window",
+    "translation": "86款福特E-150后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150RearWindshield2",
+    "original": "86 Ford E150 Rear Windshield",
+    "translation": "86款福特E-150后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150SideWindow2",
+    "original": "86 Ford E150 Front Side Window",
+    "translation": "86款福特E-150前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150Tire2",
+    "original": "86 Ford E150 Tire",
+    "translation": "86款福特E-150轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150TrunkDoor2",
+    "original": "86 Ford E150 Trunk Doors",
+    "translation": "86款福特E-150货厢门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150TrunkDoorFur",
+    "original": "Mutt Cutts Trunk Doors Fur",
+    "translation": "狗狗剪毛车货厢门毛皮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150WindowRearArmor",
+    "original": "86 Ford E150 Rear Window Armor",
+    "translation": "86款福特E-150后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150Windshield2",
+    "original": "86 Ford E150 Windshield",
+    "translation": "86款福特E-150挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150WindshieldArmor",
+    "original": "86 Ford E150 Windshield Armor",
+    "translation": "86款福特E-150挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.E150WindshieldRearArmor",
+    "original": "86 Ford E150 Rear Windshield Armor",
+    "translation": "86款福特E-150后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_chains_mask",
+    "original": "Chains Mask",
+    "translation": "钱恩斯面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_chains_mask_blank",
+    "original": "Chains Begins Mask",
+    "translation": "钱恩斯初始面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_dallas_mask",
+    "original": "Dallas Mask",
+    "translation": "达拉斯面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_dallas_mask_blank",
+    "original": "Dallas Begins Mask",
+    "translation": "达拉斯初始面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_hoxton_mask",
+    "original": "Hoxton Mask",
+    "translation": "霍斯顿面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_hoxton_mask_blank",
+    "original": "Hoxton Begins Mask",
+    "translation": "霍斯顿初始面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_wolf_mask",
+    "original": "Wolf Mask",
+    "translation": "沃夫面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_wolf_mask_blank",
+    "original": "Wolf Begins Mask",
+    "translation": "沃夫初始面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaydayAmmoBag",
+    "original": "Ammo Bag",
+    "translation": "弹药包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaydayBodyBagCase",
+    "original": "Bodybag Case",
+    "translation": "裹尸袋箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaydayCoke",
+    "original": "Cocaine Packages",
+    "translation": "可卡因 (袋装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaydayFirstAidKit",
+    "original": "First Aid Kit",
+    "translation": "急救包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaydayGoldBars",
+    "original": "Gold bars",
+    "translation": "金条",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaydayLootBag",
+    "original": "Loot Bag",
+    "translation": "战利品袋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaydayLootBagGreen",
+    "original": "Loot Bag",
+    "translation": "战利品袋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaydayLootBagOrange",
+    "original": "Loot Bag",
+    "translation": "战利品袋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaydayLootBagYellow",
+    "original": "Loot Bag",
+    "translation": "战利品袋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaydayMedicBag",
+    "original": "Medic Bag",
+    "translation": "医疗包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaydayMerchBag",
+    "original": "Merch Bag",
+    "translation": "商品袋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaydayMeth",
+    "original": "Meth",
+    "translation": "冰毒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaydayMoneyPile",
+    "original": "Money Pile",
+    "translation": "钱堆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaydayToothbrush",
+    "original": "Giant Tootbrush",
+    "translation": "巨型牙刷",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86fordE150.MakeFrontBullbar",
+    "original": "Make 86 Ford E150 Front Bullbar",
+    "translation": "制造86款福特E-150前防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86fordE150.MakeFrontBumper",
+    "original": "Make 86 Ford E150 Front Bumper",
+    "translation": "制造86款福特E-150前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86fordE150.MakeFrontDoor",
+    "original": "Make 86 Ford E150 Front Door",
+    "translation": "制造86款福特E-150前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86fordE150.MakeFrontSeat",
+    "original": "Make 86 Ford E150 Front Seat",
+    "translation": "制造86款福特E-150前座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86fordE150.MakeFrontSideWindow",
+    "original": "Make 86 Ford E150 Front Side Window",
+    "translation": "制造86款福特E-150前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86fordE150.MakeFrontWindowArmor",
+    "original": "Make 86 Ford E150 Front Window Armor",
+    "translation": "制造86款福特E-150前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86fordE150.MakeFrontWindshield",
+    "original": "Make 86 Ford E150 Front Windshield",
+    "translation": "制造86款福特E-150前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86fordE150.MakeFrontWindshieldArmor",
+    "original": "Make 86 Ford E150 Front Windshield Armor",
+    "translation": "制造86款福特E-150前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86fordE150.MakeHood",
+    "original": "Make 86 Ford E150 Hood",
+    "translation": "制造86款福特E-150引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86fordE150.MakeRearBumper",
+    "original": "Make 86 Ford E150 Rear Bumper",
+    "translation": "制造86款福特E-150后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86fordE150.MakeRearDoor",
+    "original": "Make 86 Ford E150 Rear Door",
+    "translation": "制造86款福特E-150后车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86fordE150.MakeRearDoorWin",
+    "original": "Make 86 Ford E150 Rear Door with Window",
+    "translation": "制造86款福特E-150带窗后车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86fordE150.MakeRearSideWindow",
+    "original": "Make 86 Ford E150 Rear Side Window",
+    "translation": "制造86款福特E-150后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86fordE150.MakeRearWindowArmor",
+    "original": "Make 86 Ford E150 Rear Window Armor",
+    "translation": "制造86款福特E-150后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86fordE150.MakeRearWindshield",
+    "original": "Make 86 Ford E150 Rear Windshield",
+    "translation": "制造86款福特E-150后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86fordE150.MakeRearWindshieldArmor",
+    "original": "Make 86 Ford E150 Rear Windshield Armor",
+    "translation": "制造86款福特E-150后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86fordE150.MakeReinforcedFrontBumper",
+    "original": "Make 86 Ford E150 Reinforced Front Bumper",
+    "translation": "制造86款福特E-150强化前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86fordE150.MakeTire",
+    "original": "Make 86 Ford E150 Tire",
+    "translation": "制造86款福特E-150轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86fordE150.MakeTrunkLid",
+    "original": "Make 86 Ford E150 Trunk Lid",
+    "translation": "制造86款福特E-150货厢盖",
+    "stage": 1
+  }
+]

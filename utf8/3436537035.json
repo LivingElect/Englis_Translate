@@ -1,0 +1,470 @@
+[
+  {
+    "key": "ContextMenu_UB_AddFluid",
+    "original": "Add",
+    "translation": "灌入液体",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UB_AddFluid_FromGround",
+    "original": "Add Fluid from Floor",
+    "translation": "从地面灌入液体",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UB_AddFluid_OnGround",
+    "original": "Fill on Floor",
+    "translation": "将液体倒在地上",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UB_AddFromFixture",
+    "original": "Add from Object",
+    "translation": "从固定装置中添加一个",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UB_BarrelIsObstructed",
+    "original": "Barrel is unreachable",
+    "translation": "区域内没有汽油桶",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UB_BarrelLidCut",
+    "original": "Cut %1 lid",
+    "translation": "切割 %1 盖子",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UB_BarrelTooFar",
+    "original": "Barrel too far",
+    "translation": "汽油桶距离太远了",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UB_BuildingMismatch",
+    "original": "Buildings are not equal",
+    "translation": "不是同一个建筑",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UB_DebugOption",
+    "original": "UB Debug Info",
+    "translation": "UB调试信息",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UB_NoFixturesAvailable",
+    "original": "No Objects to add from",
+    "translation": "没有可以添加的固定装置",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UB_PumpFuel",
+    "original": "Fuel Pump",
+    "translation": "燃油泵",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UB_RefuelFromBarrel",
+    "original": "Refuel from Barrel",
+    "translation": "抽出液体",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UB_RefuelFromVehicle",
+    "original": "Add from Gas Tank",
+    "translation": "从汽油箱中添加",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UB_TransferFluid",
+    "original": "Transfer fluid",
+    "translation": "转移液体",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UB_UncapBarrel",
+    "original": "Uncap %1",
+    "translation": "打开盖子 %1",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_UB_Barrel",
+    "original": "Barrel",
+    "translation": "汽油桶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_UB_MetalDrum",
+    "original": "Metal Drum",
+    "translation": "金属桶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_UB_Show_Info",
+    "original": "Fluid: %1",
+    "translation": "剩余液体",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrels",
+    "original": "Useful Barrels",
+    "translation": "有用的汽油桶",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsAllowAlcoholic",
+    "original": "Allow Alcoholic",
+    "translation": "是否能够存入酒类",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsAllowAlcoholic_tooltip",
+    "original": "Alcohol, Beer, Wine...",
+    "translation": "酒精,啤酒,葡萄酒...",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsAllowBeverage",
+    "original": "Allow Beverage",
+    "translation": "是否能够存入饮料",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsAllowBeverage_tooltip",
+    "original": "Blood, Beer, Coffee, Milk, Honey, Soda...",
+    "translation": "血液, 啤酒, 咖啡, 牛奶, 蜂蜜, 苏打水...",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsAllowColors",
+    "original": "Allow Colors",
+    "translation": "是否能够存入颜料",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsAllowColors_tooltip",
+    "original": "Dye, Hair Dye, Wine",
+    "translation": "染料, 染发剂, ？葡萄酒？",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsAllowDyes",
+    "original": "Allow Dyes",
+    "translation": "是否能够存入染料",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsAllowDyes_tooltip",
+    "original": "Dye",
+    "translation": "染料",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsAllowFuel",
+    "original": "Allow Fuel",
+    "translation": "是否能够存入燃料",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsAllowFuel_tooltip",
+    "original": "Gasoline",
+    "translation": "汽油",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsAllowHairDyes",
+    "original": "Allow Hair Dyes",
+    "translation": "是否能够存入染发剂",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsAllowHairDyes_tooltip",
+    "original": "Hair Dye",
+    "translation": "染发剂",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsAllowHazardous",
+    "original": "Allow Hazardous",
+    "translation": "是否能够存入酸碱",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsAllowHazardous_tooltip",
+    "original": "Acid, Bleach, Cleaning Liquid...",
+    "translation": "强酸, 漂白剂, 清洁液...",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsAllowIndustrial",
+    "original": "Allow Industrial",
+    "translation": "是否能够存入工业品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsAllowIndustrial_tooltip",
+    "original": "Acid, Alcohol, Blood, Gasoline, Dye...",
+    "translation": "强酸, 酒精, 血液, 汽油, 染料...",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsAllowMedical",
+    "original": "Allow Medical",
+    "translation": "是否能够存入药物",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsAllowMedical_tooltip",
+    "original": "Alcohol",
+    "translation": "酒精",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsAllowPaint",
+    "original": "Allow Paint",
+    "translation": "是否能够存入 Paint",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsAllowPaint_tooltip",
+    "original": "No any fluids as for B42.4",
+    "translation": "与 B42.4 一样，无任何液体",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsAllowPoisons",
+    "original": "Allow Poisons",
+    "translation": "是否能够存入毒药",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsAllowPoisons_tooltip",
+    "original": "Potent Poison",
+    "translation": "毒药",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsAllowWater",
+    "original": "Allow Water",
+    "translation": "是否能够存入水",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsAllowWater_tooltip",
+    "original": "Seltzer Water, Water, Tainted Water",
+    "translation": "雨水, 洁净水, 污水",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsBarrelCapacity",
+    "original": "Barrel Capacity",
+    "translation": "汽油桶容量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsBarrelCapacity_tooltip",
+    "original": "Maximum barrel capacity.<br>Applied only for new barrels, previously used is unaffected.",
+    "translation": "汽油桶的最大容量<br>仅作用于新生成的桶，已使用的桶不受影响。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsDebugMode",
+    "original": "Enable Debug",
+    "translation": "启用 Debug模式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsDebugMode_tooltip",
+    "original": "Enables additional information for debugging purposes.",
+    "translation": "启用用于调试目的的更多信息。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsEnableFillBarrelFromVehicles",
+    "original": "Enable barrel filling from vehicles",
+    "translation": "启用从车辆灌注汽油桶",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsEnableGeneratorRefuel",
+    "original": "Enable Generator refuel",
+    "translation": "允许为发电机加油",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsEnableVehicleRefuel",
+    "original": "Enable Vehicle refuel",
+    "translation": "允许给车辆加油",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsFillBarrelFromVehiclesRequiresHose",
+    "original": "Filling barrel from vehicles requires a rubber hose",
+    "translation": "从车辆给汽油桶加油时需要一根橡胶软管。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsFunnelSpeedUpFillModifier",
+    "original": "Speed up modifier by a Funnel",
+    "translation": "使用漏斗来加速",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsFunnelSpeedUpFillModifier_tooltip",
+    "original": "Speed up canisters filling by modifier if there is a Funnel nearby.<br>Example: value 1.25 means 25% bonus or 1.25 times faster operation.<br>Set to 1 to disable speed bonus. <br> Works regardless of 'Require Funnel' option.",
+    "translation": "如果你的身边或者身上有漏斗，将加速抽取汽油的过程<br>例如: 1.25 意味着速度将提升为原先的1.25倍<br>设置为 1 则取消加速 <br> 无论是否启用了'是否需要漏斗' 这一选项",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsGeneratorRefuelRequiresHose",
+    "original": "Generator refuel requires Rubber Hose",
+    "translation": "需要使用橡胶软管连接发电机",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsInitialFluid",
+    "original": "Initial fluid",
+    "translation": "初始液体",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsInitialFluidMaxAmount",
+    "original": "Max amount",
+    "translation": "最大容量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsInitialFluidMaxAmount_tooltip",
+    "original": "Max amount of initial fluid.<br>Won't be greater than the barrel capacity.",
+    "translation": "初始液体的最大值.<br>不能大于桶的最大容量.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsInitialFluidPool",
+    "original": "Fluid pool",
+    "translation": "初始液体列表",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsInitialFluidPool_tooltip",
+    "original": "Whitespace separated list of fluids that can spawn in barrels.",
+    "translation": "桶内一开始就存有的液体种类列表，<br>可以在这里输入你想要一开始就出现在汽油桶中的液体的名字<br>必须是游戏中Base.后边的那个，每个名字用空格分开.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsInitialFluidSpawnChance",
+    "original": "Spawn chance",
+    "translation": "生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsInitialFluidSpawnChance_tooltip",
+    "original": "Spawn chance of initial fluid.",
+    "translation": "桶在一开始就存储液体的概率.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsRequireBlowTorch",
+    "original": "Require Blow Torch for cut lid",
+    "translation": "切割盖子需要喷灯",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsRequireFunnelForFill",
+    "original": "Require Funnel",
+    "translation": "是否需要漏斗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsRequireFunnelForFill_tooltip",
+    "original": "A Funnel is required to add Gas to barrel.",
+    "translation": "若勾选，则需要一个漏斗将汽油灌入汽油桶。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsRequireHose",
+    "original": "Require Rubber Hose",
+    "translation": "是否需要橡胶软管",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsRequireHose_tooltip",
+    "original": "A Rubber Hose is required to take Gas from barrel.",
+    "translation": "若勾选，则需要需要一根橡胶软管从汽油桶中取出汽油。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsRequirePipeWrench",
+    "original": "Require Pipe Wrench",
+    "translation": "是否使用管钳",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsRequirePipeWrench_tooltip",
+    "original": "A Pipe Wrench is required for barrel uncapping.",
+    "translation": "若勾选，则需要使用一个管钳来打开桶盖。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsRequireWeldingMask",
+    "original": "Require Welding Mask for cut lid",
+    "translation": "切割盖子需要焊工面罩",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UsefulBarrelsVehicleRefuelRequiresHose",
+    "original": "Vehicle refuel requires Rubber Hose",
+    "translation": "需要使用橡胶软管连接车辆",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_UB_CantAddFluid",
+    "original": "Can't add fluid from this object",
+    "translation": "无法从此物体中倒出液体.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_UB_FunnelMissing",
+    "original": "%1 is required to add fluid.<br>Place it nearby or put it in your inventory",
+    "translation": "需要 %1 。<br>需要把漏斗放在身边，或者身上。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_UB_HoseMissing",
+    "original": "%1 is required to take fluid.<br>Place it nearby or put it in your inventory",
+    "translation": "需要 %1 。<br>需要把橡胶软管放在身边，或者身上。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_UB_NoProperContainerInInventory",
+    "original": "Nothing to fill in inventory",
+    "translation": "桶内没有液体，或者你的空间满了。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_UB_NoProperContainerOnGround",
+    "original": "Nothing to fill on ground",
+    "translation": "没有能倒在地上的液体",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_UB_NoProperFluidInInventory",
+    "original": "Nothing to add from inventory",
+    "translation": "库存中没有液体。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_UB_NoProperFluidOnGround",
+    "original": "Nothing to add from ground",
+    "translation": "地面没有可以灌入汽油桶的液体",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_UB_WrenchMissing",
+    "original": "%1 is required to uncap",
+    "translation": "缺少 %1 无法打开桶盖。",
+    "stage": 1
+  }
+]

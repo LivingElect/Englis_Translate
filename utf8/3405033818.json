@@ -1,0 +1,56 @@
+[
+  {
+    "key": "Sandbox_NoMoreSicknessInsideVehicle",
+    "original": "Reduced Sickness Inside The Vehicle",
+    "translation": "减少车内疾病",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NoMoreSicknessInsideVehicle_Beta",
+    "original": "Easy Use",
+    "translation": "简易使用",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NoMoreSicknessInsideVehicle_Beta_tooltip",
+    "original": "If you checked this option, mod will only detect if you are in vehicle or not. any other option will be ignored like low condition parts, etc.",
+    "translation": "如果勾选此选项,模组将仅检测您是否在车内.其他选项 (如低条件零件等) 将被忽略.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NoMoreSicknessInsideVehicle_BrokenParts",
+    "original": "Effect of Low-Condition Parts",
+    "translation": "低条件零件的影响",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NoMoreSicknessInsideVehicle_BrokenParts_tooltip",
+    "original": "Determines how much virus passes through worn parts. Worn doors may not be critical, but worn windows can be.",
+    "translation": "决定有多少病毒通过磨损零件传播.磨损的车门可能不关键,但磨损的车窗可能会.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NoMoreSicknessInsideVehicle_FilterPower",
+    "original": "Filter Power",
+    "translation": "过滤能力",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NoMoreSicknessInsideVehicle_FilterPower_tooltip",
+    "original": "Determines how much the filter can block the virus overall. Currently, the filter is not implemented, so this will decide the overall sickness reduction.\\\"",
+    "translation": "决定过滤器能整体阻挡多少病毒.目前过滤器未实现,因此这将决定整体的疾病减少量.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NoMoreSicknessInsideVehicle_Heater",
+    "original": "Heater Bypass Multiplier",
+    "translation": "加热器旁路乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NoMoreSicknessInsideVehicle_Heater_tooltip",
+    "original": "Determines how much virus passes through when the heater is turned on.",
+    "translation": "决定加热器开启时有多少病毒通过.",
+    "stage": 1
+  }
+]

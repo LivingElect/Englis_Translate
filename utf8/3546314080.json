@@ -1,0 +1,326 @@
+[
+  {
+    "key": "ContextMenu_WP_AddCharcoal",
+    "original": "Add Charcoal Filter",
+    "translation": "添加木炭过滤器",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_WP_FixPump",
+    "original": "Repair Pump",
+    "translation": "修理水泵",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_WP_FixPumpNoMaterial",
+    "original": "You need metal scrap.",
+    "translation": "需要金属废料",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_WP_FixPumpPerfect",
+    "original": "Pump does not require repairs.",
+    "translation": "水泵无需修理",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_WP_FixPumpTurnOn",
+    "original": "Pump must be turned off.",
+    "translation": "水泵必须处于关闭状态",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_WP_Flow",
+    "original": "Flow",
+    "translation": "流量",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_WP_FlowmeterInfo",
+    "original": "Flowmeter Info",
+    "translation": "流量计信息",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_WP_PumpInfo",
+    "original": "Pump Info",
+    "translation": "水泵信息",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_WP_Type",
+    "original": "Type",
+    "translation": "类型",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_WP_ValveClose",
+    "original": "Close Valve",
+    "translation": "关闭阀门",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_WP_ValveOpen",
+    "original": "Open Valve",
+    "translation": "打开阀门",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CraftCategory_Plumbing",
+    "original": "Plumbing",
+    "translation": "管道",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WP_Active",
+    "original": "Active",
+    "translation": "运行中",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WP_Available",
+    "original": "Available",
+    "translation": "可用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WP_ConnectedSource",
+    "original": "Connected Source",
+    "translation": "连接源",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WP_Efficiency",
+    "original": "Efficiency",
+    "translation": "效率",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WP_Electricity",
+    "original": "Power",
+    "translation": "电力",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WP_Filter",
+    "original": "Filter",
+    "translation": "滤芯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WP_Gas",
+    "original": "Gas",
+    "translation": "汽油",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WP_Inactive",
+    "original": "Inactive",
+    "translation": "已停用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WP_NA",
+    "original": "N/A",
+    "translation": "不适用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WP_None",
+    "original": "None",
+    "translation": "无",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WP_PumpInfoText",
+    "original": "Pump efficiency will decrease over time. <LINE> Worn out pumps will stop working or catch fire! <LINE> Add charcoal to filter tainted water. <LINE>",
+    "translation": "水泵效率将随时间下降。老化水泵会停止工作或引发火灾！添加木炭可过滤污染水源。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WP_Status",
+    "original": "Status",
+    "translation": "状态",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WP_Unavailable",
+    "original": "Unavailable",
+    "translation": "不可用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WP_Water",
+    "original": "Water",
+    "translation": "水",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Plumbing",
+    "original": "Plumbing",
+    "translation": "管道系统",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Plumbing.PumpEfficiencyLoss",
+    "original": "Pump efficiency loss %",
+    "translation": "水泵效率损失 %",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Plumbing.PumpEfficiencyLoss_tooltip",
+    "original": "The percentage of the efficiency that a water pump loses every 1 game minute.",
+    "translation": "水泵每游戏分钟损失的效率百分比。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Plumbing.PumpFilterUsage",
+    "original": "Pump filter consumption %",
+    "translation": "水泵过滤器消耗 %",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Plumbing.PumpFilterUsage_tooltip",
+    "original": "The percentage of the water pump filter that is consumed every 1 game minute.",
+    "translation": "水泵过滤器每游戏分钟消耗的百分比。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Plumbing.PumpMaxWater",
+    "original": "Pump water dose",
+    "translation": "水泵供水量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Plumbing.PumpMaxWater_tooltip",
+    "original": "The amount of units of water that a 100% efficient pump delivers every 1 game minute.",
+    "translation": "一个效率为100%的水泵每游戏分钟输送的水量单位。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_WP_NeedsCharcoal",
+    "original": "Needs charcoal.",
+    "translation": "需要木炭",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_WP_NeedsPowerToOperate",
+    "original": "Needs power to operate.",
+    "translation": "需要电力以运行",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_WP_NeedsScrapMetal",
+    "original": "Need scrap metal",
+    "translation": "需要金属废料",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_WP_ThePumpIsWornOut",
+    "original": "The pump is worn out.",
+    "translation": "水泵已完全磨损",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_WP_ThePumpWornHazard",
+    "original": "The pump is bad condition and may lead to fire hazard!",
+    "translation": "水泵状况不佳，可能导致火灾！",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_WP_craft_flowmeterDesc",
+    "original": "Measures water flow in a pipeline. ",
+    "translation": "测量管道中的水流量",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_WP_craft_pipeDesc",
+    "original": "Used to build piplines. ",
+    "translation": "用于建造管道",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_WP_craft_pumpDesc",
+    "original": "Pumps water into a pipeline. ",
+    "translation": "将水泵入管道",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_WP_craft_sprinklerDesc",
+    "original": "Sprinkles water over crops. ",
+    "translation": "为农作物提供喷洒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_WP_craft_valveDesc",
+    "original": "Allows to open or close water flow in a pipeline. ",
+    "translation": "允许开关管道中的水流 ",
+    "stage": 1
+  },
+  {
+    "key": "Water_Flowmeter",
+    "original": "Water Flowmeter",
+    "translation": "水流量计",
+    "stage": 1
+  },
+  {
+    "key": "Water_Pipe",
+    "original": "Water Pipe",
+    "translation": "水管",
+    "stage": 1
+  },
+  {
+    "key": "Water_Pump",
+    "original": "Water Pump",
+    "translation": "水泵",
+    "stage": 1
+  },
+  {
+    "key": "Water_Sprinkler",
+    "original": "Water Sprinkler",
+    "translation": "喷洒器",
+    "stage": 1
+  },
+  {
+    "key": "Water_Valve",
+    "original": "Water Valve",
+    "translation": "水阀",
+    "stage": 1
+  },
+  {
+    "key": "WaterPump",
+    "original": "======Original Text Missing====",
+    "translation": "水泵",
+    "stage": 2
+  },
+  {
+    "key": "WaterPipe",
+    "original": "======Original Text Missing====",
+    "translation": "水管",
+    "stage": 2
+  },
+  {
+    "key": "WaterValve",
+    "original": "======Original Text Missing====",
+    "translation": "水阀",
+    "stage": 2
+  },
+  {
+    "key": "WaterFlowmeter",
+    "original": "======Original Text Missing====",
+    "translation": "水流量计",
+    "stage": 2
+  },
+  {
+    "key": "WaterSprinkler",
+    "original": "======Original Text Missing====",
+    "translation": "喷灌器",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat__Plumbing",
+    "original": "======Original Text Missing====",
+    "translation": "管道",
+    "stage": 2
+  }
+]

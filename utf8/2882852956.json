@@ -1,0 +1,422 @@
+[
+  {
+    "key": "ItemName_mexioxfirearms.Caja22Grande",
+    "original": "Caja de Municion Militar Cal .22",
+    "translation": "军用.22 CAL弹药箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.Caja757Grande",
+    "original": "Caja de Municion Militar Cal 7.57",
+    "translation": "军用7.57弹药箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.Cal22Box",
+    "original": "Cal .22 Bullets Box",
+    "translation": "CAL .22弹药 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.Cal22Bullet",
+    "original": "Cal .22 Bullet",
+    "translation": "CAL .22弹药",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.Cal757Box",
+    "original": "Cal 7.57 Bullets Box",
+    "translation": "CAL 7.57弹药 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.Cal757Bullet",
+    "original": "Cal 7.57 Bullet",
+    "translation": "CAL 7.57弹药",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.HM3Clip",
+    "original": "Mendoza HM3 9mm Clip",
+    "translation": "HM3 9MM弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.MondragonClip",
+    "original": "Mondragon Rifle Cal 7.57 Magazine",
+    "translation": "蒙德拉贡CAL 7.57弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.PistolaTrejoClip",
+    "original": "Pistola Trejo Cal .22 Magazine",
+    "translation": "2GT特雷CAL .22弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.RifleMorelosClip",
+    "original": "Morelos Sniper Cal 7.57 Magazine",
+    "translation": "莫雷洛斯狙击弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.SAX200",
+    "original": "SAX-200 Xiuhcoatl",
+    "translation": "SAX-200 修科特尔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.SAX200melee",
+    "original": "SAX-200 Xiuhcoatl",
+    "translation": "SAX-200 修科特尔 (近战)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.hm3",
+    "original": "Mendoza HM3",
+    "translation": "门多萨HM3",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.hm3melee",
+    "original": "Mendoza HM3",
+    "translation": "门多萨HM3 (近战)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.mondragon",
+    "original": "Mondragon Rifle",
+    "translation": "蒙德拉贡步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.mondragonbayoneta",
+    "original": "Mondragon Rifle",
+    "translation": "蒙德拉贡步枪 (近战)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.pistolatrejo",
+    "original": "Pistola Trejo 2GT",
+    "translation": "2GT特雷手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.pistolatrejomelee",
+    "original": "Pistola Trejo 2GT",
+    "translation": "2GT特雷手枪 (近战)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.pk62",
+    "original": "Mendoza PK-62",
+    "translation": "门多萨PK-62",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.pk62C",
+    "original": "Mendoza PK-62-C",
+    "translation": "门多萨PK-62-C",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.pk62C_Narco",
+    "original": "Mendoza PK-62-C Narco Edition",
+    "translation": "门多萨PK-62-C 毒枭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.pk62C_Narcomelee",
+    "original": "Mendoza PK-62-C Narco Edition",
+    "translation": "门多萨PK-62-C 毒枭 (近战)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.pk62Cmelee",
+    "original": "Mendoza PK-62-C",
+    "translation": "门多萨PK-62-C (近战)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.pk62melee",
+    "original": "Mendoza PK-62",
+    "translation": "门多萨PK-62 (近战)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.pumarifle",
+    "original": "Mendoza Puma Rifle",
+    "translation": "门多萨彪马步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.pumariflemelee",
+    "original": "Mendoza Puma Rifle",
+    "translation": "门多萨彪马步枪 (近战)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.riflemorelos",
+    "original": "Sniper DGIM Morelos",
+    "translation": "狙击手DGIM莫雷洛斯 200周年纪念",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.riflemorelosmelee",
+    "original": "Sniper DGIM Morelos",
+    "translation": "狙击手DGIM莫雷洛斯 200周年纪念 (近战)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.rm2",
+    "original": "Mendoza RM2",
+    "translation": "门多萨RM2",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.rm2Clip",
+    "original": "Mendoza RM2 Cal 7.57 Magazine",
+    "translation": "RM2弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.rm2melee",
+    "original": "Mendoza RM2",
+    "translation": "门多萨RM2 (近战)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.xiuhcoatl",
+    "original": "FX-05 Xiuhcoatl",
+    "translation": "修科特尔步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_mexioxfirearms.xiuhcoatlbayoneta",
+    "original": "FX-05 Xiuhcoatl",
+    "translation": "修科特尔步枪 (近战)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenBoxOf15AmmoBoxes",
+    "original": "Open Box Of15 Ammo Boxes",
+    "translation": "打开",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenBoxOf25Bullets",
+    "original": "Open Box Of25 Bullets",
+    "translation": "打开",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RebundleBigBoxesOfAmmo",
+    "original": "Rebundle Big Boxes Of Ammo",
+    "translation": "装箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RebundleBoxesOfAmmo",
+    "original": "Rebundle Boxes Of Ammo",
+    "translation": "装箱",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_mexioxfirearms",
+    "original": "Mexiox's - Mexican Firearm Weapons",
+    "translation": "墨西哥枪械武器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_mexioxfirearms.MilitarConTenisF_Chance",
+    "original": "Female Army Zombie with Sneakers Spawnrate",
+    "translation": "潜行者女性军队丧尸生成率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_mexioxfirearms.MilitarConTenisF_Chance_tooltip",
+    "original": "Remember, this only adds up to the posibility of them spawning, but putting 100 does not mean it will only spawn this type of zombie, it will share the world with the rest",
+    "translation": "记住,这只会增加它们生成的可能性,但 100 并不意味着它只会生成这种类型的丧尸,它会与其他丧尸共享",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_mexioxfirearms.MilitarConTenisM_Chance",
+    "original": "Male Army Zombie with Sneakers Spawnrate",
+    "translation": "潜行者男性陆军丧尸生成率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_mexioxfirearms.MilitarConTenisM_Chance_tooltip",
+    "original": "Remember, this only adds up to the posibility of them spawning, but putting 100 does not mean it will only spawn this type of zombie, it will share the world with the rest",
+    "translation": "记住,这只会增加它们生成的可能性,但 100 并不意味着它只会生成这种类型的丧尸,它会与其他丧尸共享",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_mexioxfirearms.NarcoF_Chance",
+    "original": "Female Narco Zombie Spawnrate",
+    "translation": "女性毒枭丧尸生成率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_mexioxfirearms.NarcoF_Chance_tooltip",
+    "original": "Remember, this only adds up to the posibility of them spawning, but putting 100 does not mean it will only spawn this type of zombie, it will share the world with the rest",
+    "translation": "记住,这只会增加它们生成的可能性,但 100 并不意味着它只会生成这种类型的丧尸,它会与其他丧尸共享",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_mexioxfirearms.NarcoM_Chance",
+    "original": "Male Narco Zombie Spawnrate",
+    "translation": "雄性毒枭丧尸生成率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_mexioxfirearms.NarcoM_Chance_tooltip",
+    "original": "Remember, this only adds up to the posibility of them spawning, but putting 100 does not mean it will only spawn this type of zombie, it will share the world with the rest",
+    "translation": "记住,这只会增加它们生成的可能性,但 100 并不意味着它只会生成这种类型的丧尸,它会与其他丧尸共享",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_Switch_Weapon_State",
+    "original": "Switch weapon usage key",
+    "translation": "切换武器使用键",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_mexioxfirearms",
+    "original": "Mexiox Fire Arms",
+    "translation": "墨西哥枪支",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Bundle_up_Cal_.22_Bullets_Box",
+    "original": "======Original Text Missing====",
+    "translation": "装盒",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Bundle_up_Cal_.22_Bullets_Box_Container",
+    "original": "======Original Text Missing====",
+    "translation": "打开",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Bundle_up_Cal_7.57_Bullets_Box",
+    "original": "======Original Text Missing====",
+    "translation": "装盒",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Bundle_up_Cal_7.57_Bullets_Box_Container",
+    "original": "======Original Text Missing====",
+    "translation": "打开",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_DGIM_Morelos_Bicentenario_Melee_Mode",
+    "original": "======Original Text Missing====",
+    "translation": "近战模式",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Mendoza_HM3_Firearm_Mode",
+    "original": "======Original Text Missing====",
+    "translation": "射击模式",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Mendoza_HM3_Melee_Mode",
+    "original": "======Original Text Missing====",
+    "translation": "近战模式",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Mendoza_Puma_Melee_Mode",
+    "original": "======Original Text Missing====",
+    "translation": "近战模式",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Mendoza_Puma_Rifle_Mode",
+    "original": "======Original Text Missing====",
+    "translation": "射击模式",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Mendoza_RM2_Melee_Mode",
+    "original": "======Original Text Missing====",
+    "translation": "近战模式",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Mendoza_RM2_Rifle_Mode",
+    "original": "======Original Text Missing====",
+    "translation": "射击模式",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Mondragon_Bayonnet_Mode",
+    "original": "======Original Text Missing====",
+    "translation": "近战模式",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Mondragon_Rifle_Mode",
+    "original": "======Original Text Missing====",
+    "translation": "射击模式",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Pistola_Trejo_Firearm_Mode",
+    "original": "======Original Text Missing====",
+    "translation": "射击模式",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Pistola_Trejo_Melee_Mode",
+    "original": "======Original Text Missing====",
+    "translation": "近战模式",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Sniper_DGIM_Morelos_Bicentenario_Mode",
+    "original": "======Original Text Missing====",
+    "translation": "射击模式",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Unbundle_Cal_.22_Bullets_Box",
+    "original": "======Original Text Missing====",
+    "translation": "打开",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Unbundle_Cal_.22_Bullets_Box_Container",
+    "original": "======Original Text Missing====",
+    "translation": "装箱",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Unbundle_Cal_7.57_Bullets_Box",
+    "original": "======Original Text Missing====",
+    "translation": "打开",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Unbundle_Cal_7.57_Bullets_Box_Container",
+    "original": "======Original Text Missing====",
+    "translation": "装箱",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Xiuhcoatl_Bayonnet_Mode",
+    "original": "======Original Text Missing====",
+    "translation": "近战模式",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Xiuhcoatl_Rifle_Mode",
+    "original": "======Original Text Missing====",
+    "translation": "射击模式",
+    "stage": 2
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "key": "ContextMenu_On Bottom",
+    "original": "Tie around waist",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ContextMenu_On Head",
+    "original": "Tie around head",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ContextMenu_On Top",
+    "original": "Tie around chest",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.TowelBottom",
+    "original": "Bath Towel",
+    "translation": "毛巾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TowelHat",
+    "original": "Bath Towel",
+    "translation": "毛巾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TowelTop",
+    "original": "Bath Towel",
+    "translation": "毛巾",
+    "stage": 1
+  },
+  {
+    "key": "MakeWearable",
+    "original": "Make Towel Wearable",
+    "translation": "将毛巾绑在身上",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeWearable",
+    "original": "Make Wearable",
+    "translation": "将毛巾绑在身上",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RevertToDrainable",
+    "original": "Revert To Drainable",
+    "translation": "恢复为普通毛巾",
+    "stage": 1
+  },
+  {
+    "key": "RevertToDrainable",
+    "original": "Revert to Drainable",
+    "translation": "恢复为普通毛巾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Acorn_Coffee",
+    "original": "======Original Text Missing====",
+    "translation": "制作橡子咖啡",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Antibiotics_Compress",
+    "original": "======Original Text Missing====",
+    "translation": "制作抗生素敷料",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Antidepressants_Compress",
+    "original": "======Original Text Missing====",
+    "translation": "制作抗抑郁敷料",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Biofuel",
+    "original": "======Original Text Missing====",
+    "translation": "制作生物燃料",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Black_Sage_Poultice",
+    "original": "======Original Text Missing====",
+    "translation": "制作黑鼠尾草药膏",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Bottle_of_Disinfectant",
+    "original": "======Original Text Missing====",
+    "translation": "制作瓶装消毒剂",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Bowl_of_Chips",
+    "original": "======Original Text Missing====",
+    "translation": "制作一碗薯片",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Butter",
+    "original": "======Original Text Missing====",
+    "translation": "制作黄油",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Common_Mallow_Poultice",
+    "original": "======Original Text Missing====",
+    "translation": "制作普通锦葵药膏",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Corn_Flour",
+    "original": "======Original Text Missing====",
+    "translation": "制作玉米粉",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Dried_Mushrooms",
+    "original": "======Original Text Missing====",
+    "translation": "制作干蘑菇",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Ginseng_Infusion",
+    "original": "======Original Text Missing====",
+    "translation": "制作人参浸剂",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Ginseng_Poultice",
+    "original": "======Original Text Missing====",
+    "translation": "制作人参药膏",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Granola_Bars",
+    "original": "======Original Text Missing====",
+    "translation": "制作燕麦棒",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Honey",
+    "original": "======Original Text Missing====",
+    "translation": "制作蜂蜜",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Lemongrass_Remedy_Bottled",
+    "original": "======Original Text Missing====",
+    "translation": "制作瓶装柠檬草药剂",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Lemongrass_Remedy_Uncooked",
+    "original": "======Original Text Missing====",
+    "translation": "制作未煮的柠檬草药剂",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Maple_Syrup_Bottled",
+    "original": "======Original Text Missing====",
+    "translation": "制作瓶装枫糖浆",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Painkiller_Compress",
+    "original": "======Original Text Missing====",
+    "translation": "制作止痛敷料",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Pot_of_Sap",
+    "original": "======Original Text Missing====",
+    "translation": "制作树液锅",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Rice_Milk",
+    "original": "======Original Text Missing====",
+    "translation": "制作米浆",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Saucepan_of_Disinfectant",
+    "original": "======Original Text Missing====",
+    "translation": "制作消毒剂锅",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Soap",
+    "original": "======Original Text Missing====",
+    "translation": "制作肥皂",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Toasted_Acorn",
+    "original": "======Original Text Missing====",
+    "translation": "制作烤橡子",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tortilla",
+    "original": "======Original Text Missing====",
+    "translation": "制作玉米饼",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tortilla_Chips",
+    "original": "======Original Text Missing====",
+    "translation": "制作玉米片",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Vegetable_Oil",
+    "original": "======Original Text Missing====",
+    "translation": "制作植物油",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Write_Herbalist_for_Dummies",
+    "original": "======Original Text Missing====",
+    "translation": "撰写《草药医生入门》",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Wearable",
+    "original": "======Original Text Missing====",
+    "translation": "使其可以穿在身上",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Reverse",
+    "original": "======Original Text Missing====",
+    "translation": "使其变回原样",
+    "stage": 2
+  }
+]

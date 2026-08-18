@@ -1,0 +1,152 @@
+[
+  {
+    "key": "Recipe_ChargeCreditCard",
+    "original": "Deposit Money",
+    "translation": "刷卡取钱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_GetMoneyFromCard",
+    "original": "Get Money",
+    "translation": "从卡中取钱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_GetMoneyFromPaper",
+    "original": "Get Money",
+    "translation": "获取现金",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MoneyFromCreditCard",
+    "original": "Money from Credit Card",
+    "translation": "信用卡取钱",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MoneyFromCreditCard_Bank",
+    "original": "Require Bank",
+    "translation": "需要银行",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MoneyFromCreditCard_Bank_tooltip",
+    "original": "Require the player to be near a place where you can withdraw money.",
+    "translation": "要求玩家在可以取钱的地点附近",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MoneyFromCreditCard_DestroyCC",
+    "original": "Destroy Credit Card on withdrawal",
+    "translation": "取钱后销毁信用卡",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MoneyFromCreditCard_DestroyCC_option1",
+    "original": "Always",
+    "translation": "总是",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MoneyFromCreditCard_DestroyCC_option2",
+    "original": "Percentage",
+    "translation": "按概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MoneyFromCreditCard_DestroyCC_option3",
+    "original": "Never",
+    "translation": "从不",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MoneyFromCreditCard_DestroyCC_tooltip",
+    "original": "Choose wheter to destroy the CC on use or keep it for multiple withdraws. If 'percentage' is choosen, set a value in 'Destroy Chances' field.",
+    "translation": "选择使用后是销毁信用卡还是保留它以多次取款。如果选择“按概率”请在“销毁几率”中设置数值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MoneyFromCreditCard_DestroyChances",
+    "original": "Destroy Chances",
+    "translation": "销毁几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MoneyFromCreditCard_DestroyChances_tooltip",
+    "original": "If percentage is choosen in the Destroy CC option, this value will be taken into account to calculate if the CC will be destroyed or not.",
+    "translation": "如果在“销毁信用卡”选项中选择了“按概率”则将根据此数值计算信用卡是否会被销毁",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MoneyFromCreditCard_Max",
+    "original": "Max Amount",
+    "translation": "最大金额",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MoneyFromCreditCard_Max_tooltip",
+    "original": "The maximum amount you can get from a credit card.",
+    "translation": "可以从一张信用卡中获得的最大金额",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MoneyFromCreditCard_Min",
+    "original": "Min Amount",
+    "translation": "最小金额",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MoneyFromCreditCard_Min_tooltip",
+    "original": "The minimum amount you will get from a credit card.",
+    "translation": "可以从一张信用卡中获得的最小金额",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MoneyFromCreditCard_Mode",
+    "original": "Amount Mode",
+    "translation": "金额模式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MoneyFromCreditCard_Mode_option1",
+    "original": "Random",
+    "translation": "随机",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MoneyFromCreditCard_Mode_option2",
+    "original": "Fixed",
+    "translation": "固定",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MoneyFromCreditCard_Mode_tooltip",
+    "original": "Random: you will get a random amount based on MIN and MAX values; Fixed: you will always get the value set in MIN.",
+    "translation": "随机：你将获得基于最小值和最大值的随机金额; 固定：您将始终获得最小值中设置的金额",
+    "stage": 1
+  },
+  {
+    "key": "UI_MFCC_CreditCard_Player",
+    "original": "Personal Credit Card",
+    "translation": "个人信用卡",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MoneyFromCreditCard.MoneyBundle",
+    "original": "======Original Text Missing====",
+    "translation": "一捆现金",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_BundleMoney",
+    "original": "======Original Text Missing====",
+    "translation": "捆扎现金",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_UnbundleMoney",
+    "original": "======Original Text Missing====",
+    "translation": "拆开现金捆",
+    "stage": 2
+  }
+]

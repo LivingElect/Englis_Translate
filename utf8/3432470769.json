@@ -1,0 +1,1826 @@
+[
+  {
+    "key": "ContextMenu_And",
+    "original": " and",
+    "translation": " 和",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Awl",
+    "original": " an awl or ice pick",
+    "translation": " 一把锥子或冰镐",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_BoltCutters",
+    "original": " some bolt cutters",
+    "translation": " 一些断线钳",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Calculator",
+    "original": " a calculator",
+    "translation": " 一个计算器",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Carpentry",
+    "original": "carpentry.",
+    "translation": "木工活。",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Chisel",
+    "original": " a chisel",
+    "translation": " 一把凿子",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Cleaner",
+    "original": "Run LC Cleaner",
+    "translation": "运行传奇工艺清洁器",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Combat",
+    "original": "combat.",
+    "translation": "战斗。",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Crowbar",
+    "original": " a crowbar",
+    "translation": " 一根撬棍",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Drill",
+    "original": " a drill",
+    "translation": " 一把电钻",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Duplicate",
+    "original": "I need another ",
+    "translation": "我需要另一个",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Electrical",
+    "original": "electrical work.",
+    "translation": "电工。",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Epoxy",
+    "original": " some epoxy",
+    "translation": " 一些环氧树脂",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FiberglassTape",
+    "original": " some fiberglass tape",
+    "translation": " 一些玻璃纤维胶带",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_File",
+    "original": " a file",
+    "translation": " 一把锉刀",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Glue",
+    "original": " some glue",
+    "translation": " 一些胶水",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Hammer",
+    "original": " a hammer",
+    "translation": " 一把锤子",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Magnifier",
+    "original": " a magnifier",
+    "translation": " 一个放大镜",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Maintenance",
+    "original": "maintenance.",
+    "translation": "维护。",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Mallet",
+    "original": " a wooden mallet",
+    "translation": " 一把木锤",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MeasureTape",
+    "original": " a measuring tape",
+    "translation": " 一把卷尺",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Metalworking",
+    "original": "metalworking.",
+    "translation": "金工。",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ModeSelect",
+    "original": "LC Evolved Mode",
+    "translation": "传奇工艺模式",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Nails",
+    "original": " some nails",
+    "translation": " 一些钉子",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_NeedTool",
+    "original": "I need",
+    "translation": "我需要",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_NotEnough",
+    "original": "I need to be better at ",
+    "translation": "我需要更擅长 ",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Paperclips",
+    "original": " some paperclips",
+    "translation": " 一些回形针",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Pliers",
+    "original": " some pliers",
+    "translation": " 一些钳子",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Punch",
+    "original": " a metalworking punch",
+    "translation": " 一个金属加工冲头",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ReclaimMode",
+    "original": "Reclaim Mode",
+    "translation": "回收模式",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Refund",
+    "original": "s refunded",
+    "translation": "已返还",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Requirement",
+    "original": "LC Requirements",
+    "translation": "传奇工艺需求",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Restore",
+    "original": "Restore ",
+    "translation": "恢复 ",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SaveUpgrade",
+    "original": "I don't want to lose my upgrade!",
+    "translation": "我不想失去我的等级！",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Saw",
+    "original": " a saw",
+    "translation": " 一把锯子",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Scissors",
+    "original": " some scissors",
+    "translation": " 一些剪刀",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ScrapMetal",
+    "original": " some scrap metal",
+    "translation": " 一些废金属",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Screwdriver",
+    "original": " a screwdriver",
+    "translation": " 一把螺丝刀",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Screws",
+    "original": " some screws",
+    "translation": " 一些螺丝",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SharpKnife",
+    "original": " a sharp knife",
+    "translation": " 一把锋利的刀",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SheetMetalSnips",
+    "original": " sheet metal snips",
+    "translation": " 铁皮剪",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Sledgehammer",
+    "original": " a sledgehammer",
+    "translation": " 一把大锤",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SpikePuller",
+    "original": " a railroad spike puller",
+    "translation": " 一个铁路道钉拉拔器",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Stapler",
+    "original": " a stapler",
+    "translation": " 一个订书机",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SteelWool",
+    "original": " steel wool",
+    "translation": " 钢绒",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_TSquare",
+    "original": " a t-square",
+    "translation": " 一把丁字尺",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_TireIron",
+    "original": " a tire iron",
+    "translation": " 一个轮胎扳手",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Tongs",
+    "original": " some tongs",
+    "translation": " 一些夹子",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Upgrade",
+    "original": "Upgrade ",
+    "translation": "升级 ",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UpgradeMode",
+    "original": "Upgrade Mode",
+    "translation": "升级模式",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ViceGrips",
+    "original": " some vice grips",
+    "translation": " 一些老虎钳",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_WelderMask",
+    "original": " a welder mask",
+    "translation": " 一个焊工面罩",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_WeldingTorch",
+    "original": " a propane torch",
+    "translation": " 一个丙烷喷枪",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Whetstone",
+    "original": " a whetstone",
+    "translation": " 一块磨刀石",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_WithToken",
+    "original": " with Token",
+    "translation": " 使用代币",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Wrench",
+    "original": " a wrench",
+    "translation": " 一把扳手",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_LC",
+    "original": "Legend Craft",
+    "translation": "传奇工艺",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_UpgradeSuccess",
+    "original": "Upgrade successful!",
+    "translation": "升级成功！",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LCEvo.LCToken",
+    "original": "Token",
+    "translation": "代币",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AllowAdvancedWeapons",
+    "original": "Allow Advanced Crafted Weapons for Upgrade",
+    "translation": "允许升级高级手工武器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AllowAdvancedWeapons_tooltip",
+    "original": "Allow crafted weapons with a greater than level 5 skill req to be upgraded",
+    "translation": "允许升级技能需求大于5级的手工武器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AllowFirearms",
+    "original": "Allow Firearms for Upgrade",
+    "translation": "允许升级枪械",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AllowFirearms_tooltip",
+    "original": "Allow guns and ranged weapons to be upgraded",
+    "translation": "允许升级枪支和远程武器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AllowForgedVariants",
+    "original": "Handling of Forged Versions of Weapons",
+    "translation": "处理锻造武器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AllowForgedVariants_option1",
+    "original": "Do not allow forged for upgrades",
+    "translation": "不允许升级锻造武器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AllowForgedVariants_option2",
+    "original": "Regular weapons can be upgraded by forged",
+    "translation": "普通武器可以通过锻造升级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AllowForgedVariants_option3",
+    "original": "Forged can only upgrade forged",
+    "translation": "锻造只能升级锻造武器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AllowForgedVariants_tooltip",
+    "original": "How should forged varieties of standard weapons be used?",
+    "translation": "如何使用各种锻造的标准武器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AllowMidWeapons",
+    "original": "Allow Mid-grade Crafted Weapons for Upgrade",
+    "translation": "允许升级中级手工武器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AllowMidWeapons_tooltip",
+    "original": "Allow crafted weapons between a level 3 and level 5 skill req to be upgraded - not recommended",
+    "translation": "允许升级技能需求在3级到5级之间的手工武器 (不推荐)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AllowShovelAndSpade",
+    "original": "Shovels and Spades Compatible",
+    "translation": "铲子和铁锹兼容",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AllowShovelAndSpade_tooltip",
+    "original": "Can shovels and spades be allowed to upgrade each other?",
+    "translation": "铲子和铁锹是否可以相互升级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AllowSimpleWeapons",
+    "original": "Allow Simple Crafted Weapons for Upgrade",
+    "translation": "允许升级简单手工武器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AllowSimpleWeapons_tooltip",
+    "original": "Allow crafted weapons below a level 3 skill req to be upgraded - strongly not recommended",
+    "translation": "允许升级技能需求低于3级的手工武器 (强烈不推荐)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AllowWeakWeapons",
+    "original": "Allow Weak Weapons for Upgrade",
+    "translation": "允许升级弱小武器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AllowWeakWeapons_tooltip",
+    "original": "Allow weapons like forks, spoons, scissors, etc. to be upgraded",
+    "translation": "允许升级叉子、勺子、剪刀等武器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AxeUpgradeCap",
+    "original": "Max Upgrade for Axes",
+    "translation": "斧头的最大升级次数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AxeUpgradeCap_tooltip",
+    "original": "For option 2 of Max Upgrade Handling - applies to Axe category weapons",
+    "translation": "对于“最大升级”选项2，使用于斧头类武器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DoorTreeDamageAmt",
+    "original": "Amount of Extra Damage to Doors/Trees",
+    "translation": "对于门/树的额外伤害",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DoorTreeDamageAmt_tooltip",
+    "original": "If selected, increase points of damage done to doors and trees by melee",
+    "translation": "若选中，提升近战对门和树的伤害",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FirearmCritChanceAmt",
+    "original": "Firearm Critical Chance Increase",
+    "translation": "枪械暴击率提升",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FirearmCritChanceAmt_tooltip",
+    "original": "If selected, increase in % points to firearm critical chance",
+    "translation": "若选中，枪械暴击率提升的百分比",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FirearmCritDmgMultLvls",
+    "original": "Levels per 1 Point Increase to Firearm Crit Damage Multiplier",
+    "translation": "枪械暴击伤害倍率每提升一点需要的等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FirearmCritDmgMultLvls_tooltip",
+    "original": "If selected, increase firearm crit damage multiplier by one every x levels",
+    "translation": "若选中，枪械暴击伤害倍率每x级提升1",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FirearmDamMult",
+    "original": "Firearm Damage Multiplier",
+    "translation": "枪械伤害倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FirearmDamMult_tooltip",
+    "original": "The % increase to firearm damage for each upgrade",
+    "translation": "每次升级枪械伤害提升的百分比",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FirearmDurabilityMult",
+    "original": "Firearm Durability Multiplier",
+    "translation": "枪械耐久倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FirearmDurabilityMult_tooltip",
+    "original": "If selected, the % improvement to firearm durability for each upgrade",
+    "translation": "若选中，每次升级枪械耐久提升的百分比",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FirearmRangeMult",
+    "original": "Firearm Range Multiplier",
+    "translation": "枪械射程倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FirearmRangeMult_tooltip",
+    "original": "If selected, the % increase to firearm max range for each upgrade",
+    "translation": "若选中，每次升级枪械最大射程提升的百分比",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FirearmUpgradeCap",
+    "original": "Max Upgrade for Firearms/Ranged",
+    "translation": "枪械/远程武器的最大升级次数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FirearmUpgradeCap_tooltip",
+    "original": "For option 2 of Max Upgrade Handling - applies to firearms/ranged weapons",
+    "translation": "对于“最大升级”选项2，适用于枪械/远程武器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GeneralUpgradeCap",
+    "original": "Max Upgrade for All Items",
+    "translation": "所有物品的最大升级次数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GeneralUpgradeCap_tooltip",
+    "original": "For option 1 of Max Upgrade Handling - applies to all items",
+    "translation": "对于“最大升级”选项1，适用于所有物品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GunsNeverJam",
+    "original": "Prevent Upgraded Firearms from Jamming",
+    "translation": "防止升级后的枪械卡壳",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GunsNeverJam_tooltip",
+    "original": "Firearms will no longer jam if upgraded at least once",
+    "translation": "至少升级一次后，枪械将不再卡壳",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HitCountLvls",
+    "original": "Levels per 1 Point Increase to Max Hit Count",
+    "translation": "最大命中目标数每提升一点所需的等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HitCountLvls_tooltip",
+    "original": "If selected, increase max # of firearm hit targets by one every x levels",
+    "translation": "若选中，枪械最大命中目标数每x级提升1",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HowRepair",
+    "original": "How to Repair Upgrades",
+    "translation": "如何修复升级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HowRepair_option1",
+    "original": "Get token on break, apply to duplicate",
+    "translation": "破损时获得代币，可应用于复制品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HowRepair_option2",
+    "original": "Upgrade can become dull/worn, but will never break",
+    "translation": "升级可能变钝/磨损，但永不破损",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HowRepair_option3",
+    "original": "Upgrades never take condition loss",
+    "translation": "升级状态永不损耗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HowRepair_option4",
+    "original": "No special system - vanilla repairs only - upgrade lost on break",
+    "translation": "无特殊系统，仅使用原版修复方式 (升级在破损时丢失)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HowRepair_tooltip",
+    "original": "How the mod manages upgrade repairs and condition loss",
+    "translation": "该模组如何管理升级修复和状态损失",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IconLocation",
+    "original": "Inventory Item Icon Location",
+    "translation": "物品栏图标位置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IconLocation_option1",
+    "original": "Top Left",
+    "translation": "左上角",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IconLocation_option2",
+    "original": "Top Right",
+    "translation": "右上角",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IconLocation_option3",
+    "original": "Bottom Left",
+    "translation": "左下角",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IconLocation_option4",
+    "original": "Bottom Right",
+    "translation": "右下角",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IconLocation_option5",
+    "original": "None",
+    "translation": "无",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IconLocation_tooltip",
+    "original": "Which corner to display LC indicator for upgrades - for Inventory ReImagined, set to 'None'",
+    "translation": "为升级显示传奇工艺指示器的角落 (对于“物品栏重构”模组，设为‘无’)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IncludeDoorTreeDamage",
+    "original": "Allow Improvements to Melee Door/Tree Damage",
+    "translation": "允许提升近战对门/树的伤害",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IncludeDoorTreeDamage_tooltip",
+    "original": "Increase that melee weapons do to doors and trees in HP points",
+    "translation": "提升近战武器对门/树的HP伤害",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IncludeDurability",
+    "original": "Allow Improvements to Durability",
+    "translation": "允许提升耐久",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IncludeDurability_tooltip",
+    "original": "Increase durability (condition lower chance) with each upgrade",
+    "translation": "每次升级提升耐久 (降低状态损耗概率)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IncludeFirearmCritChance",
+    "original": "Allow Improvements to Firearm Critical Chance",
+    "translation": "允许提升枪械暴击率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IncludeFirearmCritChance_tooltip",
+    "original": "Increase firearm critical hit possibility with each upgrade",
+    "translation": "每次升级提升枪械暴击率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IncludeFirearmCritDmgMult",
+    "original": "Allow Improvements to Firearm Crit Damage Multiplier",
+    "translation": "允许提升枪械暴击伤害倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IncludeFirearmCritDmgMult_tooltip",
+    "original": "Increase damage multiplier on critical hit for firearms",
+    "translation": "提升枪械暴击倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IncludeFirearmRange",
+    "original": "Allow Improvements to Firearm Range",
+    "translation": "允许提升枪械射程",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IncludeFirearmRange_tooltip",
+    "original": "Increase firearm range with each upgrade",
+    "translation": "每次升级提升枪械射程",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IncludeHitCount",
+    "original": "Allow Improvements to Firearm Max Hit Count",
+    "translation": "允许提升枪械最大命中数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IncludeHitCount_tooltip",
+    "original": "Increase max number of targets that can be hit by a firearm",
+    "translation": "提升火器最大可命中目标数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IncludeMaxCondition",
+    "original": "Allow Improvements to Max Condition",
+    "translation": "允许提升最大状态",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IncludeMaxCondition_tooltip",
+    "original": "Increase max condition by 1 with each upgrade",
+    "translation": "每次升级提升1点最大状态",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IncludeMeleeCritChance",
+    "original": "Allow Improvements to Melee Critical Chance",
+    "translation": "允许提升近战暴击率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IncludeMeleeCritChance_tooltip",
+    "original": "Increase melee weapon critical hit possibility with each upgrade",
+    "translation": "每次升级提升近战暴击率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IncludeMeleeCritDmgMult",
+    "original": "Allow Improvements to Melee Crit Damage Multiplier",
+    "translation": "允许提升近战暴击伤害倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IncludeMeleeCritDmgMult_tooltip",
+    "original": "Increase damage multiplier on critical hit for melee weapons",
+    "translation": "提升近战武器的暴击伤害倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IncludeMeleeRange",
+    "original": "Allow Improvements to Melee Weapon Range",
+    "translation": "允许提升近战武器攻击距离",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IncludeMeleeRange_tooltip",
+    "original": "Increase melee weapon range with each upgrade",
+    "translation": "每次升级提升近战武器攻击距离",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IncludePushBack",
+    "original": "Allow Improvements to Weapon Push Back",
+    "translation": "允许提升武器击退效果",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IncludePushBack_tooltip",
+    "original": "Increase the weapon's ability to stun with each upgrade",
+    "translation": "每次升级提升武器击晕能力",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IncludeSoundRadius",
+    "original": "Allow Improvements to Firearm Sound Radius",
+    "translation": "允许提升枪械噪音半径",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IncludeSoundRadius_tooltip",
+    "original": "Reduce range of noise generated by firearms",
+    "translation": "减少枪械噪音半径",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IncludeSoundVolume",
+    "original": "Allow Improvements to Firearm Sound Volume",
+    "translation": "允许提升枪械噪音音量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IncludeSoundVolume_tooltip",
+    "original": "Reduce intensity of noise generated by firearms",
+    "translation": "减少枪械噪音音量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LCEvoUpgrades",
+    "original": "LC Evolved - Values",
+    "translation": "传奇工艺进化 (数值)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LegendCraftEvolved",
+    "original": "LC Evolved - Options",
+    "translation": "传奇工艺进化 (选项)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LongBluntUpgradeCap",
+    "original": "Max Upgrade for Long Blunt",
+    "translation": "长棍的最大升级次数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LongBluntUpgradeCap_tooltip",
+    "original": "For option 2 of Max Upgrade Handling - applies to Long Blunt category weapons",
+    "translation": "对于“最大升级”选项2，适用于长棍",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LongSharpUpgradeCap",
+    "original": "Max Upgrade for Long Sharp",
+    "translation": "长刀的最大升级次数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LongSharpUpgradeCap_tooltip",
+    "original": "For option 2 of Max Upgrade Handling - applies to Long Sharp category weapons",
+    "translation": "对于“最大升级”选项2，适用于长刀",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MatChoice1",
+    "original": "Select a material for upgrades",
+    "translation": "选择升级材料",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MatChoice1_option1",
+    "original": "Nails x 5",
+    "translation": "钉子 x 5",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MatChoice1_option2",
+    "original": "Screws x 5",
+    "translation": "螺丝 x 5",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MatChoice1_option3",
+    "original": "Paperclips x 5",
+    "translation": "回形针 x 5",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MatChoice1_option4",
+    "original": "Scrap Metal x 3",
+    "translation": "废金属 x 3",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MatChoice1_option5",
+    "original": "Epoxy - one use",
+    "translation": "环氧树脂 (一次用量)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MatChoice1_option6",
+    "original": "Fiberglass Tape - one use",
+    "translation": "玻璃纤维胶带 (一次用量)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MatChoice1_option7",
+    "original": "Glue - one use",
+    "translation": "胶水 (一次用量)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MatChoice1_tooltip",
+    "original": "If required, what type and quantity of material do you want to use?",
+    "translation": "如果需要，你想使用哪种类型和数量的材料？",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MeleeCritChanceAmt",
+    "original": "Melee Critical Chance Increase",
+    "translation": "近战暴击率提升",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MeleeCritChanceAmt_tooltip",
+    "original": "If selected, increase in % points to melee critical chance",
+    "translation": "若选中，近战暴击率提升的百分比",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MeleeCritDmgMultLvls",
+    "original": "Levels per 1 Point Increase to Melee Crit Damage Multiplier",
+    "translation": "近战暴击伤害倍率每提升 1 点所需的等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MeleeCritDmgMultLvls_tooltip",
+    "original": "If selected, increase melee crit damage multiplier by one every x levels",
+    "translation": "若选中，每x级使近战暴击伤害倍率加1",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MeleeDamMult",
+    "original": "Melee Damage Multiplier",
+    "translation": "近战伤害倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MeleeDamMult_tooltip",
+    "original": "The % increase to melee weapon damage for each upgrade",
+    "translation": "每次升级近战武器伤害提升的百分比",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MeleeDurabilityMult",
+    "original": "Melee Durability Multiplier",
+    "translation": "近战耐久倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MeleeDurabilityMult_tooltip",
+    "original": "If selected, the % improvement to melee weapon durability for each upgrade",
+    "translation": "若选中，每次升级近战武器耐久提升的百分比",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MeleeRangeMult",
+    "original": "Melee Range Multiplier",
+    "translation": "近战攻击距离倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MeleeRangeMult_tooltip",
+    "original": "If selected the % increase to melee weapon max range for each upgrade",
+    "translation": "若选中，每次升级近战武器最大攻击距离提升的百分比",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MinimumSkillLevel",
+    "original": "Minimum level to allow upgrades",
+    "translation": "允许进行升级的最低技能等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MinimumSkillLevel_tooltip",
+    "original": "Lowest level of skill check type to allow upgrades to be performed",
+    "translation": "允许进行升级时检查的最低技能等级类型",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PerLevelCapType",
+    "original": "Level Cap Type",
+    "translation": "等级上限类型",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PerLevelCapType_option1",
+    "original": "Levels per upgrade",
+    "translation": "每次升级所需等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PerLevelCapType_option2",
+    "original": "Upgrades per level",
+    "translation": "每个等级允许的升级次数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PerLevelCapType_option3",
+    "original": "All upgrades allowed at minimum level",
+    "translation": "允许所有升级的最小等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PerLevelCapType_tooltip",
+    "original": "How to restrict upgrades on a per level basis - all upgrades allowed up to max upgrade amount can be performed at level 10",
+    "translation": "如何按等级限制升级 (所有升级次数上限在10级被允许完成)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PlayJingle",
+    "original": "Play Banjo Riff on Upgrade",
+    "translation": "升级时播放班卓琴旋律",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PlayJingle_tooltip",
+    "original": "Whether to play a short jingle on upgrade",
+    "translation": "是否在升级时播放短旋律",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PushBackInc",
+    "original": "Push Back % Increase",
+    "translation": "击退效果提升百分比",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PushBackInc_tooltip",
+    "original": "If selected, the % increase to melee and firearm stun ability",
+    "translation": "若选中，近战和枪械的击晕能力提升的百分比",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RequireMat",
+    "original": "Consume a material for upgrades?",
+    "translation": "升级时消耗材料吗？",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RequireMat_tooltip",
+    "original": "Whether you need a material to consume to upgrade",
+    "translation": "升级是否需要消耗材料",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RequireTool",
+    "original": "Require a tool for upgrades?",
+    "translation": "升级需要工具吗？",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RequireTool2",
+    "original": "Require a 2nd tool for upgrades?",
+    "translation": "升级需要第二个工具吗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RequireTool2_tooltip",
+    "original": "Whether you need a 2nd specific tool in your inventory to upgrade",
+    "translation": "升级时是否需要在物品栏中携带第二个特定工具",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RequireTool3",
+    "original": "Require a 3rd tool for upgrades?",
+    "translation": "升级需要第三个工具吗？",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RequireTool3_tooltip",
+    "original": "Whether you need a 3rd specific tool in your inventory to upgrade",
+    "translation": "升级时是否需要在物品栏中携带第三个特定工具",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RequireTool_tooltip",
+    "original": "Whether you need a specific tool in inventory to upgrade",
+    "translation": "升级时是否需要在物品栏中携带特定工具",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ShortBluntUpgradeCap",
+    "original": "Max Upgrade for Short Blunt",
+    "translation": "短棍的最大升级次数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ShortBluntUpgradeCap_tooltip",
+    "original": "For option 2 of Max Upgrade Handling - applies to Short Blunt category weapons",
+    "translation": "对于“最大升级”选项2，适用于短棍",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ShortSharpUpgradeCap",
+    "original": "Max Upgrade for Short Sharp",
+    "translation": "短刀",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ShortSharpUpgradeCap_tooltip",
+    "original": "For option 2 of Max Upgrade Handling - applies to Short Sharp category weapons",
+    "translation": "对于“最大升级”选项2，适用于短刀",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SkillCheckType",
+    "original": "Select a type of skill check for upgrades",
+    "translation": "选择升级时检查的技能类型",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SkillCheckType_option1",
+    "original": "Use weapon's own Combat skill",
+    "translation": "使用武器自身的战斗技能",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SkillCheckType_option2",
+    "original": "Use Maintenance skill for all",
+    "translation": "全部使用维护技能",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SkillCheckType_option3",
+    "original": "Use Carpentry skill for all",
+    "translation": "全部使用木工技能",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SkillCheckType_option4",
+    "original": "Use Electrical skill for all",
+    "translation": "全部使用电工技能",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SkillCheckType_option5",
+    "original": "Use Metalworking skill for all",
+    "translation": "全部使用金工技能",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SkillCheckType_option6",
+    "original": "No skill check necessary",
+    "translation": "无需技能检查",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SkillCheckType_tooltip",
+    "original": "How should skill levels be applied to upgrades?",
+    "translation": "技能等级应如何应用于升级？",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SoundRadiusReduce",
+    "original": "% Reduction in Firearm Radius",
+    "translation": "枪械噪音半径减少百分比",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SoundRadiusReduce_tooltip",
+    "original": "If selected, % reduction in firearm noise range with each upgrade",
+    "translation": "若选中，每次升级枪械噪音范围减少的百分比",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SoundVolumeReduce",
+    "original": "% Reduction in Firearm Volume",
+    "translation": "枪械噪音音量减少百分比",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SoundVolumeReduce_tooltip",
+    "original": "If selected, % reduction in firearm noise intensity with each upgrade",
+    "translation": "若选中，每次升级枪械噪音音量减少的百分比",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearUpgradeCap",
+    "original": "Max Upgrade for Spears",
+    "translation": "长矛的最大升级次数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearUpgradeCap_tooltip",
+    "original": "For option 2 of Max Upgrade Handling - applies to Spear category weapons",
+    "translation": "对于“最大升级”选项2，适用于长矛",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1",
+    "original": "Select a tool for upgrades",
+    "translation": "选择升级工具",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option1",
+    "original": "Hammers",
+    "translation": "锤子",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option10",
+    "original": "Files",
+    "translation": "锉刀",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option11",
+    "original": "Magnifying Glass/Loupe",
+    "translation": "放大镜",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option12",
+    "original": "Saws",
+    "translation": "锯子",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option13",
+    "original": "Scissors",
+    "translation": "剪刀",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option14",
+    "original": "Calculator",
+    "translation": "计算器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option15",
+    "original": "Measuring Tape",
+    "translation": "卷尺",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option16",
+    "original": "Steel Wool",
+    "translation": "钢绒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option17",
+    "original": "Stapler",
+    "translation": "订书机",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option18",
+    "original": "T-Square",
+    "translation": "丁字尺",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option19",
+    "original": "Tire Iron",
+    "translation": "轮胎扳手",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option2",
+    "original": "Screwdriver",
+    "translation": "螺丝刀",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option20",
+    "original": "Vise Grips",
+    "translation": "老虎钳",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option21",
+    "original": "Whetstone",
+    "translation": "磨刀石",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option22",
+    "original": "Tongs",
+    "translation": "夹子",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option23",
+    "original": "Sheet Metal Snips",
+    "translation": "铁皮剪",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option24",
+    "original": "Sledgehammer",
+    "translation": "大锤",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option25",
+    "original": "Bolt Cutters",
+    "translation": "断线钳",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option26",
+    "original": "Crowbar",
+    "translation": "撬棍",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option27",
+    "original": "Metalworking Punch",
+    "translation": "金属加工冲头",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option28",
+    "original": "Railroad Spike Puller",
+    "translation": "铁路道钉拉拔器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option29",
+    "original": "Wooden Mallet",
+    "translation": "木锤",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option3",
+    "original": "Pliers",
+    "translation": "钳子",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option4",
+    "original": "Sharp Knives",
+    "translation": "锋利的钳子",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option5",
+    "original": "Welding Torch/Mask",
+    "translation": "焊工面罩",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option6",
+    "original": "Wrenches",
+    "translation": "扳手",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option7",
+    "original": "Awls/Ice Pick",
+    "translation": "锥子/冰锥",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option8",
+    "original": "Chisels",
+    "translation": "凿子",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_option9",
+    "original": "Drills",
+    "translation": "电钻",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice1_tooltip",
+    "original": "If required, what tool or type of tool do you want to use?",
+    "translation": "若需要，你希望使用哪种工具？",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2",
+    "original": "Select a 2nd tool for upgrades",
+    "translation": "选择升级用的第二种工具",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option1",
+    "original": "Hammers",
+    "translation": "锤子",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option10",
+    "original": "Files",
+    "translation": "锉刀",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option11",
+    "original": "Magnifying Glass/Loupe",
+    "translation": "放大镜",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option12",
+    "original": "Saws",
+    "translation": "锯子",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option13",
+    "original": "Scissors",
+    "translation": "剪刀",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option14",
+    "original": "Calculator",
+    "translation": "计算器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option15",
+    "original": "Measuring Tape",
+    "translation": "卷尺",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option16",
+    "original": "Steel Wool",
+    "translation": "钢绒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option17",
+    "original": "Stapler",
+    "translation": "订书机",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option18",
+    "original": "T-Square",
+    "translation": "丁字尺",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option19",
+    "original": "Tire Iron",
+    "translation": "轮胎扳手",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option2",
+    "original": "Screwdriver",
+    "translation": "螺丝刀",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option20",
+    "original": "Vise Grips",
+    "translation": "老虎钳",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option21",
+    "original": "Whetstone",
+    "translation": "磨刀石",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option22",
+    "original": "Tongs",
+    "translation": "夹子",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option23",
+    "original": "Sheet Metal Snips",
+    "translation": "铁皮剪",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option24",
+    "original": "Sledgehammer",
+    "translation": "大锤",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option25",
+    "original": "Bolt Cutters",
+    "translation": "断线钳",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option26",
+    "original": "Crowbar",
+    "translation": "撬棍",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option27",
+    "original": "Metalworking Punch",
+    "translation": "金属加工冲头",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option28",
+    "original": "Railroad Spike Puller",
+    "translation": "铁路道钉拔出器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option29",
+    "original": "Wooden Mallet",
+    "translation": "木锤",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option3",
+    "original": "Pliers",
+    "translation": "钳子",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option30",
+    "original": "None",
+    "translation": "无",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option4",
+    "original": "Sharp Knives",
+    "translation": "锋利的刀",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option5",
+    "original": "Welding Torch/Mask",
+    "translation": "焊工面罩",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option6",
+    "original": "Wrenches",
+    "translation": "扳手",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option7",
+    "original": "Awls/Ice Pick",
+    "translation": "锥子/冰锥",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option8",
+    "original": "Chisels",
+    "translation": "凿子",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_option9",
+    "original": "Drills",
+    "translation": "电钻",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice2_tooltip",
+    "original": "If required, what tool or type of tool do you want to use?",
+    "translation": "若需要，你希望使用哪种工具？",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3",
+    "original": "Select a 3rd tool for upgrades",
+    "translation": "选择升级用的第三种工具",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option1",
+    "original": "Hammers",
+    "translation": "锤子",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option10",
+    "original": "Files",
+    "translation": "锉刀",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option11",
+    "original": "Magnifying Glass/Loupe",
+    "translation": "放大镜",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option12",
+    "original": "Saws",
+    "translation": "锯子",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option13",
+    "original": "Scissors",
+    "translation": "剪刀",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option14",
+    "original": "Calculator",
+    "translation": "计算器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option15",
+    "original": "Measuring Tape",
+    "translation": "卷尺",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option16",
+    "original": "Steel Wool",
+    "translation": "钢绒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option17",
+    "original": "Stapler",
+    "translation": "订书机",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option18",
+    "original": "T-Square",
+    "translation": "丁字尺",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option19",
+    "original": "Tire Iron",
+    "translation": "轮胎扳手",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option2",
+    "original": "Screwdriver",
+    "translation": "螺丝刀",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option20",
+    "original": "Vise Grips",
+    "translation": "老虎钳",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option21",
+    "original": "Whetstone",
+    "translation": "磨刀石",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option22",
+    "original": "Tongs",
+    "translation": "夹子",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option23",
+    "original": "Sheet Metal Snips",
+    "translation": "铁皮剪",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option24",
+    "original": "Sledgehammer",
+    "translation": "大锤",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option25",
+    "original": "Bolt Cutters",
+    "translation": "断线钳",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option26",
+    "original": "Crowbar",
+    "translation": "撬棍",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option27",
+    "original": "Metalworking Punch",
+    "translation": "金属加工冲头",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option28",
+    "original": "Railroad Spike Puller",
+    "translation": "铁路道钉拔出器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option29",
+    "original": "Wooden Mallet",
+    "translation": "木锤",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option3",
+    "original": "Pliers",
+    "translation": "钳子",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option30",
+    "original": "None",
+    "translation": "无",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option4",
+    "original": "Sharp Knives",
+    "translation": "锋利的刀",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option5",
+    "original": "Welding Torch/Mask",
+    "translation": "焊工面罩",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option6",
+    "original": "Wrenches",
+    "translation": "扳手",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option7",
+    "original": "Awls/Ice Pick",
+    "translation": "锥子/冰锥",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option8",
+    "original": "Chisels",
+    "translation": "凿子",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_option9",
+    "original": "Drills",
+    "translation": "电钻",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolChoice3_tooltip",
+    "original": "If required, what tool or type of tool do you want to use?",
+    "translation": "若需要，你希望使用哪种工具？",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UpgradesPerLevel",
+    "original": "Levels/upgrade or upgrades/level",
+    "translation": "等级/升级次数 或 升级次数/等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UpgradesPerLevel_tooltip",
+    "original": "Depending on level cap type, number of levels needed per upgrade or number of upgrades allowed per level of skill check type",
+    "translation": "根据等级上限类型，每次升级所需的等级数或被检查的技能类型每级允许的升级次数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UseLegendTagForMaxUpgrade",
+    "original": "Use Legend Name for Max Upgraded Items",
+    "translation": "为满级升级物品使用“传奇”名称",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UseLegendTagForMaxUpgrade_tooltip",
+    "original": "Whether to replace upgrade level with 'Legend' in name for a max upgraded item",
+    "translation": "是否在满级升级物品的名称中用“传奇”代替升级等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UseUpgradeCap",
+    "original": "Max Upgrade Handling",
+    "translation": "最大升级次数处理方法",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UseUpgradeCap_option1",
+    "original": "The same limit applied to all skill categories",
+    "translation": "所有技能适用相同限制",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UseUpgradeCap_option2",
+    "original": "A different limit applied to each skill cattegory",
+    "translation": "每个技能适用不同限制",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UseUpgradeCap_option3",
+    "original": "No upgrade limit (not recommended)",
+    "translation": "无升级次数限制 (不推荐)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UseUpgradeCap_tooltip",
+    "original": "How to handle maximum number of upgrades on an item. IMPORTANT: No upgrade limit is not recommended due to likelihood of game crashing from extreme item attribute numbers, possibly resulting in save file corruption!",
+    "translation": "如何处理物品的最大升级次数。重要提示：不推荐设置无升级次数限制，物品属性数值过高可能导致游戏崩溃，并可能造成存档损坏！",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_LCToken",
+    "original": "Use on specified weapon to restore a lost upgrade.",
+    "translation": "用于指定武器以恢复丢失的升级",
+    "stage": 1
+  }
+]

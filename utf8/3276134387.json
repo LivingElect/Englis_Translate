@@ -1,0 +1,188 @@
+[
+  {
+    "key": "ItemName_Base.XKU_Camo_Boots",
+    "original": "XKU Camo Boots",
+    "translation": "XKU 迷彩靴子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.XKU_Camo_Elbow_Pads",
+    "original": "XKU Camo Elbow Pads",
+    "translation": "XKU 迷彩护肘",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.XKU_Camo_Gloves",
+    "original": "XKU Camo Gloves",
+    "translation": "XKU 迷彩手套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.XKU_Camo_Hat",
+    "original": "XKU Camo Cap",
+    "translation": "XKU 迷彩帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.XKU_Camo_Helmet",
+    "original": "XKU Camo Helmet",
+    "translation": "XKU 迷彩头盔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.XKU_Camo_Helmet_NoBelts",
+    "original": "XKU Camo Helmet",
+    "translation": "XKU 迷彩头盔 (无绑带)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.XKU_Camo_Jacket",
+    "original": "XKU Camo Jacket",
+    "translation": "XKU 迷彩夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.XKU_Camo_Jacket_Closed_SleevesUp",
+    "original": "XKU Camo Jacket",
+    "translation": "XKU 迷彩夹克 (闭合+卷袖)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.XKU_Camo_Jacket_Open",
+    "original": "XKU Camo Jacket",
+    "translation": "XKU 迷彩夹克 (打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.XKU_Camo_Jacket_Open_SleevesUp",
+    "original": "XKU Camo Jacket",
+    "translation": "XKU 迷彩夹克 (打开+卷袖)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.XKU_Camo_Knee_Pads",
+    "original": "XKU Camo Knee Pads",
+    "translation": "XKU 迷彩护膝",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.XKU_Camo_LightVest",
+    "original": "XKU Camo Plate Carrier (Light)",
+    "translation": "XKU 迷彩轻型防弹背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.XKU_Camo_Pants",
+    "original": "XKU Camo Pants",
+    "translation": "XKU 迷彩裤子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.XKU_Camo_Pants_Tuck",
+    "original": "XKU Camo Pants",
+    "translation": "XKU 迷彩裤子 (塞入靴子)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.XKU_Camo_TacBoots",
+    "original": "XKU Camo Tactical Shoes",
+    "translation": "XKU 迷彩战术靴",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.XKU_Camo_Vest",
+    "original": "XKU Camo Plate Carrier",
+    "translation": "XKU 迷彩防弹背心",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_XKU_Camo_Boots",
+    "original": "XKU Camo Boots",
+    "translation": "制作XKU 迷彩靴子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_XKU_Camo_Cap",
+    "original": "XKU Camo Cap",
+    "translation": "制作XKU 迷彩帽",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_XKU_Camo_Elbow_Pads",
+    "original": "XKU Camo Elbow Pads",
+    "translation": "制作XKU 迷彩护肘",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_XKU_Camo_Gloves",
+    "original": "XKU Camo Gloves",
+    "translation": "制作XKU 迷彩手套",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_XKU_Camo_Jacket",
+    "original": "XKU Camo Jacket",
+    "translation": "制作XKU 迷彩夹克",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_XKU_Camo_Knee_Pads",
+    "original": "XKU Camo Knee Pads",
+    "translation": "制作XKU 迷彩护膝",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_XKU_Camo_Pants",
+    "original": "XKU Camo Pants",
+    "translation": "制作XKU 迷彩裤子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_XKU_Camo_TacBoots",
+    "original": "XKU Camo Tac Boots",
+    "translation": "制作XKU 迷彩战术靴",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_XKU_Camo_Vest",
+    "original": "XKU Camo Vest",
+    "translation": "制作XKU 迷彩防弹背心",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_JordanalSpawns.XKU_Camo_UnitChance",
+    "original": "======Original Text Missing====",
+    "translation": "XKU部队生成几率 (军事区域)",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_JordanalSpawns.XKU_Camo_UnitChance_General",
+    "original": "======Original Text Missing====",
+    "translation": "XKU部队生成几率 (常规区域)",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_JordanalSpawns.XKU_Camo_UnitChance_General_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "采用百分比计算，此几率会与其他服装共享，设为100%时不会出现全XKU部队丧尸",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_JordanalSpawns.XKU_Camo_UnitChance_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "采用百分比计算，此几率会与其他服装共享，设为100%时不会出现全XKU部队丧尸",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_XKU_Camo_Helmet_[Defender]",
+    "original": "======Original Text Missing====",
+    "translation": "制作XKU 迷彩头盔 [防御型]",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_XKU_Camo_Vest_[Heavy]",
+    "original": "======Original Text Missing====",
+    "translation": "制作XKU 迷彩重型防弹背心",
+    "stage": 2
+  }
+]

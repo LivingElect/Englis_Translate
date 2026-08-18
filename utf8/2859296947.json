@@ -1,0 +1,104 @@
+[
+  {
+    "key": "UI_options_MFColor_BGColor",
+    "original": "Compute Colors",
+    "translation": "启用颜色计算",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_MFColor_BGColor_tooltip",
+    "original": "Required for Vanilla color override. <LINE> Deactivate for some mods compatibility. <LINE> Default = True.",
+    "translation": "覆盖原版颜色时必须开启<LINE>部分模组兼容性可能需要关闭<LINE>默认 = 开启",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_MFColor_Title",
+    "original": "Mod Moodle Framework",
+    "translation": "模组 Moodle 框架设置",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_MFColor_background",
+    "original": "Draw Background",
+    "translation": "绘制背景",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_MFColor_background_tooltip",
+    "original": "Applies only to modded moodles. <LINE> Default = True.",
+    "translation": "仅影响模组添加的 Moodle<LINE>默认 = 开启",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_MFColor_border",
+    "original": "Draw Borders",
+    "translation": "绘制边框",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_MFColor_border_tooltip",
+    "original": "Applies only to modded moodles. <LINE> Default = True.",
+    "translation": "仅影响模组添加的 Moodle<LINE>默认 = 开启",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_MFColor_grayPicker",
+    "original": "Reference Color for Backgrounds",
+    "translation": "背景参考色",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_MFColor_grayPicker_tooltip",
+    "original": "Applies to both vanilla and modded moddles. <LINE> Set to white to facilitate color distinction. <LINE> Default = White. <LINE> Vanilla = Gray.",
+    "translation": "同时影响原版和模组 Moodle 背景。<LINE>设为白色可增强颜色区分度。<LINE>默认值 = 白色<LINE>原版默认 = 灰色",
+    "stage": 1
+  },
+  {
+    "key": "Dismantleable",
+    "original": "======Original Text Missing====",
+    "translation": "可拆解",
+    "stage": 2
+  },
+  {
+    "key": "Packable",
+    "original": "======Original Text Missing====",
+    "translation": "可打包",
+    "stage": 2
+  },
+  {
+    "key": "Preservable",
+    "original": "======Original Text Missing====",
+    "translation": "可保存",
+    "stage": 2
+  },
+  {
+    "key": "Smeltable",
+    "original": "======Original Text Missing====",
+    "translation": "可熔炼",
+    "stage": 2
+  },
+  {
+    "key": "UI_Trait_RobcoCertified",
+    "original": "======Original Text Missing====",
+    "translation": "立即获得罗伯科 (Rob-Co™) 认证！",
+    "stage": 2
+  },
+  {
+    "key": "UI_Trait_RobcoCertified_Desc",
+    "original": "======Original Text Missing====",
+    "translation": "该生存者懂得如何使用哔哔小子 (Pip-Boy) ！",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_PowerArmorTraining",
+    "original": "======Original Text Missing====",
+    "translation": "动力装甲训练",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_PowerArmorTraining_Description",
+    "original": "======Original Text Missing====",
+    "translation": "你已学会如何在动力装甲中自由行动",
+    "stage": 2
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "key": "ItemName_SWB.LogDoorFrameKit",
+    "original": "Log Door Frame Kit",
+    "translation": "原木门框套件",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWB.LogFenceKit",
+    "original": "Log Fence Kit",
+    "translation": "原木围栏套件",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWB.LogWallKit",
+    "original": "Log Wall Kit",
+    "translation": "原木墙套件",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWB.PlankKit1x",
+    "original": "Plank Kit x1",
+    "translation": "木板套件 x1",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWB.PlankKit2x",
+    "original": "Plank Kit x2",
+    "translation": "木板套件 x2",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWB.PlankKit4x",
+    "original": "Plank Kit x4",
+    "translation": "木板套件 x4",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_Log_Door_Frame_Kit",
+    "original": "Dismantle Log Door Frame Kit",
+    "translation": "拆解原木门框套件",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_Log_Fence_Kit",
+    "original": "Dismantle Log Fence Kit",
+    "translation": "拆解原木围栏套件",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_Log_Wall_Kit",
+    "original": "Dismantle Log Wall Kit",
+    "translation": "拆解原木墙套件",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_Plank_Kit_x1",
+    "original": "Dismantle Plank Kit x1",
+    "translation": "拆解木板套件 x1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_Plank_Kit_x2",
+    "original": "Dismantle Plank Kit x2",
+    "translation": "拆解木板套件 x2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_Plank_Kit_x4",
+    "original": "Dismantle Plank Kit x4",
+    "translation": "拆解木板套件 x4",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Log_Door_Frame_Kit",
+    "original": "Make Log Door Frame Kit",
+    "translation": "制作原木门框套件",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Log_Fence_Kit",
+    "original": "Make Log Fence Kit",
+    "translation": "制作原木围栏套件",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Log_Wall_Kit",
+    "original": "Make Log Wall Kit",
+    "translation": "制作原木墙套件",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Plank_Kit_x1",
+    "original": "Make Plank Kit x1",
+    "translation": "制作木板套件 x1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Plank_Kit_x2",
+    "original": "Make Plank Kit x2",
+    "translation": "制作木板套件 x2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Plank_Kit_x4",
+    "original": "Make Plank Kit x4",
+    "translation": "制作木板套件 x4",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Building Kits",
+    "original": "Building Kits",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Forge_Rescue_Axe",
+    "original": "======Original Text Missing====",
+    "translation": "锻造救援斧",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Create_RescueAxe",
+    "original": "======Original Text Missing====",
+    "translation": "制作救援斧",
+    "stage": 2
+  }
+]

@@ -1,0 +1,290 @@
+[
+  {
+    "key": "Sandbox_KeepPerkLevel",
+    "original": "Keep Perk Level",
+    "translation": "保留技能等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Aiming",
+    "original": "Keep weapon aiming xp",
+    "translation": "保留武器瞄准经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Axe",
+    "original": "Keep axes xp",
+    "translation": "保留斧头的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Blacksmith",
+    "original": "Keep metalworking xp",
+    "translation": "保留锻造的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Blunt",
+    "original": "Keep long weapons xp",
+    "translation": "保留长棍的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Book_Boost",
+    "original": "Retain Book Pages and XP Boosts",
+    "translation": "保留书籍的阅读情况和经验加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Butchering",
+    "original": "Keep butchering xp",
+    "translation": "保留屠宰的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Carpentry",
+    "original": "Keep carpentry xp",
+    "translation": "保留木工的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Carving",
+    "original": "Keep carving xp",
+    "translation": "保留雕刻的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Cooking",
+    "original": "Keep cooking xp",
+    "translation": "保留烹饪的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Doctor",
+    "original": "Keep healing xp",
+    "translation": "保留治疗的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Electricity",
+    "original": "Keep electrical xp",
+    "translation": "保留电工的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Farming",
+    "original": "Keep farming xp",
+    "translation": "保留农业的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Fishing",
+    "original": "Keep fishing xp",
+    "translation": "保留钓鱼的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Fitness",
+    "original": "Keep stamina xp",
+    "translation": "保留体格的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_FlintKnapping",
+    "original": "Keep knapping xp",
+    "translation": "保留碎石加工经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Foraging",
+    "original": "Keep collection xp",
+    "translation": "保留搜寻的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Glassmaking",
+    "original": "Keep glassmaking xp",
+    "translation": "保留玻璃制作经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Husbandry",
+    "original": "Keep animal care xp",
+    "translation": "保留养殖的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Keep_CDVHS",
+    "original": "CD/VHS Viewing History Retention",
+    "translation": "保留 CD/VHS 观看历史",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_KillCount",
+    "original": "Save Kill Count",
+    "translation": "保留击杀计数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_LifeStyle_LearnedTracks",
+    "original": "Save Learned Lifestyle Tracks",
+    "translation": "保存学习的生活方式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Lightfooted",
+    "original": "Keep discreet xp",
+    "translation": "保留轻巧的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_LongBlade",
+    "original": "Keep long blade xp",
+    "translation": "保留长刀的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Maintenance",
+    "original": "Keep maintenance xp",
+    "translation": "保留维护的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Masonry",
+    "original": "Keep masonry xp",
+    "translation": "保留石工的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Mechanics",
+    "original": "Keep mechanic xp",
+    "translation": "保留技工的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_MetalWelding",
+    "original": "Keel metal working xp",
+    "translation": "保留金工的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Nimble",
+    "original": "Keep agility xp",
+    "translation": "保留灵活的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_NonVanillaPerk",
+    "original": "Save Non-Vanilla Skill Levels",
+    "translation": "保留非原版技能的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Pottery",
+    "original": "Keep pottery xp",
+    "translation": "保留陶艺的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Recipes",
+    "original": "Retain Learned Recipes",
+    "translation": "保留已学习的制作配方",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Reloading",
+    "original": "Keep weapon reloading xp",
+    "translation": "保留武器装填经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_SmallBlade",
+    "original": "Keep small blade",
+    "translation": "保留短刀的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_SmallBlunt",
+    "original": "Keep small weapons xp",
+    "translation": "保留短棍的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Sneaking",
+    "original": "Keep stealth xp",
+    "translation": "保留潜行的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Spear",
+    "original": "Keep spears xp",
+    "translation": "保留长矛的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Sprinting",
+    "original": "Keep sprinting xp",
+    "translation": "保留冲刺的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Strength",
+    "original": "Keep strength xp",
+    "translation": "保留力量的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Tailoring",
+    "original": "Keep tailoring xp",
+    "translation": "保留缝纫的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Tracking",
+    "original": "Keep tracking xp",
+    "translation": "保留追踪的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Traits",
+    "original": "Retain Traits",
+    "translation": "保留特质",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Keep_Trapping",
+    "original": "Keep trap xp",
+    "translation": "保留诱捕的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Level_Penalty",
+    "original": "Level Penalty",
+    "translation": "经验等级惩罚",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Level_Penalty_tooltip",
+    "original": "Reduces and restores levels by the specified number.",
+    "translation": "在恢复技能等级时减去这部分惩罚等级.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Randomly_Initialize",
+    "original": "Random Skill Reset",
+    "translation": "恢复随机技能",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Randomly_Initialize_tooltip",
+    "original": "Randomly resets a specified number of skills.",
+    "translation": "在恢复技能等级时, 一部分技能等级将被重置.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KeepPerkLevel_Use_Keep_Perk",
+    "original": "Enable Skill Level Retention",
+    "translation": "启用技能水平保留",
+    "stage": 1
+  }
+]

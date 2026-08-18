@@ -1,0 +1,26 @@
+[
+  {
+    "key": "IGUI_VehicleNameUH1BHuey",
+    "original": "UH-1B Huey",
+    "translation": "UH-1B 休伊直升机",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UH1BHuey",
+    "original": "UH-1B Huey",
+    "translation": "UH-1B 休伊直升机",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UH1BHueyEngineLoudness",
+    "original": "Loudness of heli",
+    "translation": "直升机引擎音量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UH1BHueySpawnCount",
+    "original": "Minimum amount of UH-1B Helicopters that will spawn in world",
+    "translation": "世界中生成的UH-1B直升机最小数量",
+    "stage": 1
+  }
+]

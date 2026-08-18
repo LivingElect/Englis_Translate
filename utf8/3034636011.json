@@ -1,0 +1,314 @@
+[
+  {
+    "key": "IGUI_VehicleName89dodgeCaravan",
+    "original": "'89 Dodge Caravan",
+    "translation": "'89款道奇Caravan",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89dodgeCaravanLE",
+    "original": "'89 Dodge Caravan LE",
+    "translation": "'89款道奇Caravan LE版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89dodgeCaravanNomad",
+    "original": "'89 Dodge Caravan Nomad",
+    "translation": "'89款道奇Caravan游牧者版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDGC89Roofrack",
+    "original": "Roofrack",
+    "translation": "车顶架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDGC89Trunk",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89dodgeCaravanBackWindowArmor",
+    "original": "89 Dodge Caravan Back Window Armor",
+    "translation": "89款道奇Caravan后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89dodgeCaravanBullbarFrontA",
+    "original": "89 Dodge Caravan Front Bullbar",
+    "translation": "89款道奇Caravan前牛栏杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89dodgeCaravanBumperFront0",
+    "original": "89 Dodge Caravan Front Bumper",
+    "translation": "89款道奇Caravan前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89dodgeCaravanBumperFrontA",
+    "original": "89 Dodge Caravan Reinforced Front Bumper",
+    "translation": "89款道奇Caravan加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89dodgeCaravanBumperRear0",
+    "original": "89 Dodge Caravan Rear Bumper",
+    "translation": "89款道奇Caravan后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89dodgeCaravanEngineDoor1",
+    "original": "89 Dodge Caravan Hood",
+    "translation": "89款道奇Caravan发动机盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89dodgeCaravanFrontDoor1",
+    "original": "89 Dodge Caravan Front Door",
+    "translation": "89款道奇Caravan前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89dodgeCaravanFrontSideWindow1",
+    "original": "89 Dodge Caravan Front Side Window",
+    "translation": "89款道奇Caravan前侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89dodgeCaravanFrontWindowArmor",
+    "original": "89 Dodge Caravan Front Window Armor",
+    "translation": "89款道奇Caravan前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89dodgeCaravanMagazine",
+    "original": "89 Dodge Caravan Auto Manual",
+    "translation": "89款道奇Caravan汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89dodgeCaravanMudflaps0",
+    "original": "89 Dodge Caravan Mudflaps",
+    "translation": "89款道奇Caravan挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89dodgeCaravanRearSideWindow1",
+    "original": "89 Dodge Caravan Rear Side Window",
+    "translation": "89款道奇Caravan后侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89dodgeCaravanRearWindowArmor",
+    "original": "89 Dodge Caravan Rear Window Armor",
+    "translation": "89款道奇Caravan后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89dodgeCaravanRoofrack0",
+    "original": "89 Dodge Caravan Roofrack",
+    "translation": "89款道奇Caravan车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89dodgeCaravanSeat1",
+    "original": "89 Dodge Caravan Seat",
+    "translation": "89款道奇Caravan座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89dodgeCaravanSidesteps0",
+    "original": "89 Dodge Caravan Sidesteps",
+    "translation": "89款道奇Caravan侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89dodgeCaravanSlideDoor1",
+    "original": "89 Dodge Caravan Slide Door",
+    "translation": "89款道奇Caravan滑动门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89dodgeCaravanTire1",
+    "original": "89 Dodge Caravan Tire",
+    "translation": "89款道奇Caravan轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89dodgeCaravanTireOffroad2",
+    "original": "89 Dodge Caravan Offroad Tire",
+    "translation": "89款道奇Caravan越野轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89dodgeCaravanTrunkDoor1",
+    "original": "89 Dodge Caravan Trunk Lid",
+    "translation": "89款道奇Caravan后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89dodgeCaravanWindshield1",
+    "original": "89 Dodge Caravan Windshield",
+    "translation": "89款道奇Caravan挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89dodgeCaravanWindshieldArmor",
+    "original": "89 Dodge Caravan Windshield Armor",
+    "translation": "89款道奇Caravan挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89dodgeCaravanWindshieldRear1",
+    "original": "89 Dodge Caravan Rear Windshield",
+    "translation": "89款道奇Caravan后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89dodgeCaravanWindshieldRearArmor",
+    "original": "89 Dodge Caravan Rear Windshield Armor",
+    "translation": "89款道奇Caravan后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89dodgeCaravan.MakeBackWindowArmor",
+    "original": "Make 89 Dodge Caravan Back Window Armor",
+    "translation": "制造89款道奇Caravan后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89dodgeCaravan.MakeFrontBullbar",
+    "original": "Make 89 Dodge Caravan Front Bullbar",
+    "translation": "制造89款道奇Caravan前牛栏杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89dodgeCaravan.MakeFrontBumper",
+    "original": "Make 89 Dodge Caravan Front Bumper",
+    "translation": "制造89款道奇Caravan前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89dodgeCaravan.MakeFrontDoor",
+    "original": "Make 89 Dodge Caravan Front Door",
+    "translation": "制造89款道奇Caravan前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89dodgeCaravan.MakeFrontSeat",
+    "original": "Make 89 Dodge Caravan Front Seat",
+    "translation": "制造89款道奇Caravan前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89dodgeCaravan.MakeFrontSideWindow",
+    "original": "Make 89 Dodge Caravan Front Side Window",
+    "translation": "制造89款道奇Caravan前侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89dodgeCaravan.MakeFrontWindowArmor",
+    "original": "Make 89 Dodge Caravan Front Window Armor",
+    "translation": "制造89款道奇Caravan前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89dodgeCaravan.MakeFrontWindshield",
+    "original": "Make 89 Dodge Caravan Front Windshield",
+    "translation": "制造89款道奇Caravan前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89dodgeCaravan.MakeFrontWindshieldArmor",
+    "original": "Make 89 Dodge Caravan Front Windshield Armor",
+    "translation": "制造89款道奇Caravan前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89dodgeCaravan.MakeHood",
+    "original": "Make 89 Dodge Caravan Hood",
+    "translation": "制造89款道奇Caravan发动机盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89dodgeCaravan.MakeMudflaps",
+    "original": "Make 89 Dodge Caravan Mudflaps",
+    "translation": "制造89款道奇Caravan挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89dodgeCaravan.MakeOffroadTire",
+    "original": "Make 89 Dodge Caravan Offroad Tire",
+    "translation": "制造89款道奇Caravan越野轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89dodgeCaravan.MakeRearBumper",
+    "original": "Make 89 Dodge Caravan Rear Bumper",
+    "translation": "制造89款道奇Caravan后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89dodgeCaravan.MakeRearDoor",
+    "original": "Make 89 Dodge Caravan Rear Door",
+    "translation": "制造89款道奇Caravan后车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89dodgeCaravan.MakeRearSideWindow",
+    "original": "Make 89 Dodge Caravan Rear Side Window",
+    "translation": "制造89款道奇Caravan后侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89dodgeCaravan.MakeRearWindowArmor",
+    "original": "Make 89 Dodge Caravan Rear Window Armor",
+    "translation": "制造89款道奇Caravan后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89dodgeCaravan.MakeRearWindshield",
+    "original": "Make 89 Dodge Caravan Rear Windshield",
+    "translation": "制造89款道奇Caravan后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89dodgeCaravan.MakeRearWindshieldArmor",
+    "original": "Make 89 Dodge Caravan Rear Windshield Armor",
+    "translation": "制造89款道奇Caravan后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89dodgeCaravan.MakeReinforcedFrontBumper",
+    "original": "Make 89 Dodge Caravan Reinforced Front Bumper",
+    "translation": "制造89款道奇Caravan加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89dodgeCaravan.MakeRoofrack",
+    "original": "Make 89 Dodge Caravan Roofrack",
+    "translation": "制造89款道奇Caravan车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89dodgeCaravan.MakeSidesteps",
+    "original": "Make 89 Dodge Caravan Sidesteps",
+    "translation": "制造89款道奇Caravan侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89dodgeCaravan.MakeTire",
+    "original": "Make 89 Dodge Caravan Tire",
+    "translation": "制造89款道奇Caravan轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89dodgeCaravan.MakeTrunkLid",
+    "original": "Make 89 Dodge Caravan Trunk Lid",
+    "translation": "制造89款道奇Caravan后备箱盖",
+    "stage": 1
+  }
+]

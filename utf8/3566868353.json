@@ -1,0 +1,332 @@
+[
+  {
+    "key": "IGUI_VehicleName65banshee400",
+    "original": "'65 Pontiac Banshee 400",
+    "translation": "65款庞蒂亚克Banshee 400",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName65bansheeSprint",
+    "original": "'65 Pontiac Banshee Sprint",
+    "translation": "65款庞蒂亚克Banshee Sprint版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName65bansheeXP",
+    "original": "'65 Pontiac Banshee Experimental",
+    "translation": "65款庞蒂亚克Banshee实验版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBAN65CenterConsole",
+    "original": "Center Console",
+    "translation": "中控台",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBAN65PopupLights",
+    "original": "Popup Lights",
+    "translation": "弹出式车灯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBAN65RearStorage",
+    "original": "Rear Storage",
+    "translation": "后部储物区",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBAN65Rollbar",
+    "original": "Rollbar",
+    "translation": "防滚架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBAN65Roof",
+    "original": "Removable Roof",
+    "translation": "可拆卸车顶",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBAN65Roofrack",
+    "original": "Roofrack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBAN65RoofrackRollbar",
+    "original": "Roofrack on Rollbar",
+    "translation": "防滚架行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBAN65Trunk",
+    "original": "Trunk Storage",
+    "translation": "后备箱储物区",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.65bansheeBumperFront0",
+    "original": "65 Pontiac Banshee Front Bumper",
+    "translation": "65款庞蒂亚克Banshee前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.65bansheeBumperFrontA",
+    "original": "65 Pontiac Banshee Reinforced Front Bumper",
+    "translation": "65款庞蒂亚克Banshee加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.65bansheeBumperRear0",
+    "original": "65 Pontiac Banshee Rear Bumperettes",
+    "translation": "65款庞蒂亚克Banshee后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.65bansheeBumperRearA",
+    "original": "65 Pontiac Banshee Reinforced Rear Bumperettes",
+    "translation": "65款庞蒂亚克Banshee加固后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.65bansheeCowlEngineDoor3",
+    "original": "65 Pontiac Banshee Cowl Hood",
+    "translation": "65款庞蒂亚克Banshee带通风罩引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.65bansheeFinEngineDoor3",
+    "original": "65 Pontiac Banshee Hood",
+    "translation": "65款庞蒂亚克Banshee引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.65bansheeFrontDoor3",
+    "original": "65 Pontiac Banshee Door",
+    "translation": "65款庞蒂亚克Banshee车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.65bansheeFrontSideWindow3",
+    "original": "65 Pontiac Banshee Side Window",
+    "translation": "65款庞蒂亚克Banshee侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.65bansheeFrontWindowArmor",
+    "original": "65 Pontiac Banshee Window Armor",
+    "translation": "65款庞蒂亚克Banshee车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.65bansheeMagazine",
+    "original": "65 Pontiac Banshee Auto Manual",
+    "translation": "65款庞蒂亚克Banshee汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.65bansheeMetalRoof3",
+    "original": "65 Pontiac Banshee Removable Metal Roof",
+    "translation": "65款庞蒂亚克Banshee可拆卸金属车顶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.65bansheePopupLights3",
+    "original": "65 Pontiac Banshee Popup Lights",
+    "translation": "65款庞蒂亚克Banshee弹出式车灯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.65bansheeRearWindshield3",
+    "original": "65 Pontiac Banshee Rear Windshield",
+    "translation": "65款庞蒂亚克Banshee后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.65bansheeRollbar3",
+    "original": "65 Pontiac Banshee Rollbar",
+    "translation": "65款庞蒂亚克Banshee防滚架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.65bansheeSeat3",
+    "original": "65 Pontiac Banshee Seat",
+    "translation": "65款庞蒂亚克Banshee座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.65bansheeTrunkDoor3",
+    "original": "65 Pontiac Banshee Trunk Lid",
+    "translation": "65款庞蒂亚克Banshee后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.65bansheeVinylRoof3",
+    "original": "65 Pontiac Banshee Removable Vinyl Roof",
+    "translation": "65款庞蒂亚克Banshee可拆卸乙烯车顶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.65bansheeWindshield3",
+    "original": "65 Pontiac Banshee Windshield",
+    "translation": "65款庞蒂亚克Banshee挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.65bansheeWindshieldArmor",
+    "original": "65 Pontiac Banshee Windshield Armor",
+    "translation": "65款庞蒂亚克Banshee挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.65bansheeWindshieldRearArmor",
+    "original": "65 Pontiac Banshee Rear Windshield Armor",
+    "translation": "65款庞蒂亚克Banshee后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_65banshee.MakeFrontBumper",
+    "original": "Make 65 Pontiac Banshee Front Bumper",
+    "translation": "制造65款庞蒂亚克Banshee前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_65banshee.MakeFrontDoor",
+    "original": "Make 65 Pontiac Banshee Front Door",
+    "translation": "制造65款庞蒂亚克Banshee车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_65banshee.MakeFrontSeat",
+    "original": "Make 65 Pontiac Banshee Front Seat",
+    "translation": "制造65款庞蒂亚克Banshee座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_65banshee.MakeFrontSideWindow",
+    "original": "Make 65 Pontiac Banshee Front Side Window",
+    "translation": "制造65款庞蒂亚克Banshee侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_65banshee.MakeFrontWindowArmor",
+    "original": "Make 65 Pontiac Banshee Front Window Armor",
+    "translation": "制造65款庞蒂亚克Banshee车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_65banshee.MakeFrontWindshield",
+    "original": "Make 65 Pontiac Banshee Front Windshield",
+    "translation": "制造65款庞蒂亚克Banshee挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_65banshee.MakeFrontWindshieldArmor",
+    "original": "Make 65 Pontiac Banshee Front Windshield Armor",
+    "translation": "制造65款庞蒂亚克Banshee挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_65banshee.MakeHood1",
+    "original": "Make 65 Pontiac Banshee Hood",
+    "translation": "制造65款庞蒂亚克Banshee引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_65banshee.MakeHood2",
+    "original": "Make 65 Pontiac Banshee Cowl Hood",
+    "translation": "制造65款庞蒂亚克Banshee带罩引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_65banshee.MakeMetalRoof",
+    "original": "Make 65 Pontiac Banshee Metal Roof",
+    "translation": "制造65款庞蒂亚克Banshee金属车顶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_65banshee.MakeRearBumper",
+    "original": "Make 65 Pontiac Banshee Rear Bumper",
+    "translation": "制造65款庞蒂亚克Banshee后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_65banshee.MakeRearWindshield",
+    "original": "Make 65 Pontiac Banshee Rear Windshield",
+    "translation": "制造65款庞蒂亚克Banshee后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_65banshee.MakeRearWindshieldArmor",
+    "original": "Make 65 Pontiac Banshee Rear Windshield Armor",
+    "translation": "制造65款庞蒂亚克Banshee后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_65banshee.MakeReinforcedFrontBumper",
+    "original": "Make 65 Pontiac Banshee Reinforced Front Bumper",
+    "translation": "制造65款庞蒂亚克Banshee加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_65banshee.MakeReinforcedRearBumper",
+    "original": "Make 65 Pontiac Banshee Reinforced Rear Bumper",
+    "translation": "制造65款庞蒂亚克Banshee加固后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_65banshee.MakeRollbar",
+    "original": "Make 65 Pontiac Banshee Rollbar",
+    "translation": "制造65款庞蒂亚克Banshee防滚架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_65banshee.MakeSmallVintageRoofrack",
+    "original": "Make Small Vintage Roofrack",
+    "translation": "制造65款庞蒂亚克Banshee小型复古车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_65banshee.MakeTrunkLid",
+    "original": "Make 65 Pontiac Banshee Trunk Lid",
+    "translation": "制造65款庞蒂亚克Banshee后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_commonPontiac.MakeTire1",
+    "original": "Make Pontiac Rally II R15 Tire1",
+    "translation": "制造庞蒂亚克Rally II型 R15轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_commonPontiac.MakeTire2",
+    "original": "Make Pontiac Rally II R17 Tire2",
+    "translation": "制造庞蒂亚克Rally II型 R17轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_commonPontiac.MakeTire3",
+    "original": "Make Pontiac Rally I R15 Tire1",
+    "translation": "制造庞蒂亚克Rally I型 R15轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_commonPontiac.MakeTire4",
+    "original": "Make Pontiac Rally I R17 Tire2",
+    "translation": "制造庞蒂亚克Rally I型 R17轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_commonPontiac.MakeTire5",
+    "original": "Make Pontiac 8 Lug R15 Tire",
+    "translation": "制造庞蒂亚克 8孔 R15轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_commonPontiac.MakeTire6",
+    "original": "Make Pontiac 8 Lug R17 Tire",
+    "translation": "制造庞蒂亚克 8孔 R17轮胎",
+    "stage": 1
+  }
+]

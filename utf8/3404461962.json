@@ -1,0 +1,242 @@
+[
+  {
+    "key": "Farming_Min_Water_SSS",
+    "original": "Minimum Water Level: ",
+    "translation": "最低水位: ",
+    "stage": 1
+  },
+  {
+    "key": "Farming_Month_Fix_1",
+    "original": "January",
+    "translation": "1月",
+    "stage": 1
+  },
+  {
+    "key": "Farming_Month_Fix_10",
+    "original": "October",
+    "translation": "10月",
+    "stage": 1
+  },
+  {
+    "key": "Farming_Month_Fix_11",
+    "original": "November",
+    "translation": "11月",
+    "stage": 1
+  },
+  {
+    "key": "Farming_Month_Fix_12",
+    "original": "December",
+    "translation": "12月",
+    "stage": 1
+  },
+  {
+    "key": "Farming_Month_Fix_2",
+    "original": "February",
+    "translation": "2月",
+    "stage": 1
+  },
+  {
+    "key": "Farming_Month_Fix_3",
+    "original": "March",
+    "translation": "3月",
+    "stage": 1
+  },
+  {
+    "key": "Farming_Month_Fix_4",
+    "original": "April",
+    "translation": "4月",
+    "stage": 1
+  },
+  {
+    "key": "Farming_Month_Fix_5",
+    "original": "May",
+    "translation": "5月",
+    "stage": 1
+  },
+  {
+    "key": "Farming_Month_Fix_6",
+    "original": "June",
+    "translation": "6月",
+    "stage": 1
+  },
+  {
+    "key": "Farming_Month_Fix_7",
+    "original": "July",
+    "translation": "7月",
+    "stage": 1
+  },
+  {
+    "key": "Farming_Month_Fix_8",
+    "original": "August",
+    "translation": "8月",
+    "stage": 1
+  },
+  {
+    "key": "Farming_Month_Fix_9",
+    "original": "September",
+    "translation": "9月",
+    "stage": 1
+  },
+  {
+    "key": "Farming_Month_Fix_Short_1",
+    "original": "Jan",
+    "translation": "1月",
+    "stage": 1
+  },
+  {
+    "key": "Farming_Month_Fix_Short_10",
+    "original": "Oct",
+    "translation": "10月",
+    "stage": 1
+  },
+  {
+    "key": "Farming_Month_Fix_Short_11",
+    "original": "Nov",
+    "translation": "11月",
+    "stage": 1
+  },
+  {
+    "key": "Farming_Month_Fix_Short_12",
+    "original": "Dec",
+    "translation": "12月",
+    "stage": 1
+  },
+  {
+    "key": "Farming_Month_Fix_Short_2",
+    "original": "Feb",
+    "translation": "2月",
+    "stage": 1
+  },
+  {
+    "key": "Farming_Month_Fix_Short_3",
+    "original": "Mar",
+    "translation": "3月",
+    "stage": 1
+  },
+  {
+    "key": "Farming_Month_Fix_Short_4",
+    "original": "Apr",
+    "translation": "4月",
+    "stage": 1
+  },
+  {
+    "key": "Farming_Month_Fix_Short_5",
+    "original": "May",
+    "translation": "5月",
+    "stage": 1
+  },
+  {
+    "key": "Farming_Month_Fix_Short_6",
+    "original": "Jun",
+    "translation": "6月",
+    "stage": 1
+  },
+  {
+    "key": "Farming_Month_Fix_Short_7",
+    "original": "Jul",
+    "translation": "7月",
+    "stage": 1
+  },
+  {
+    "key": "Farming_Month_Fix_Short_8",
+    "original": "Aug",
+    "translation": "8月",
+    "stage": 1
+  },
+  {
+    "key": "Farming_Month_Fix_Short_9",
+    "original": "Sep",
+    "translation": "9月",
+    "stage": 1
+  },
+  {
+    "key": "Farming_Tooltip_InSeason_Fix",
+    "original": "Sowing Season",
+    "translation": "播种季节",
+    "stage": 1
+  },
+  {
+    "key": "Farming_Tooltip_TimeOfGrow_Fix",
+    "original": "Average time to grow: ",
+    "translation": "平均生长时间：",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SSS_Avg_Time_To_Grow",
+    "original": "Average Time to Grow: ",
+    "translation": "平均生长时间: ",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SSS_Bad_Month_Hardy",
+    "original": "Bad Month Hardy: ",
+    "translation": "逆月份耐性: ",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SSS_Bad_Month_Hardy_Growth_Stage",
+    "original": "Bad Month Hardy Growth Stage: ",
+    "translation": "逆月份耐性生长阶段: ",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SSS_Bad_Months",
+    "original": "Bad Months: ",
+    "translation": "逆月份: ",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SSS_Cold_Hardy",
+    "original": "Cold Hardy: ",
+    "translation": "耐寒性: ",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SSS_Min_Water_Level",
+    "original": "Minimum Water Level: ",
+    "translation": "最低水位: ",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SSS_No",
+    "original": "no",
+    "translation": "否",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SSS_None",
+    "original": "none",
+    "translation": "无",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SSS_Optimal_Sowing_Months",
+    "original": "Optimal Sowing Months: ",
+    "translation": "最佳播种月份: ",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SSS_Risky_Sowing_Months",
+    "original": "Risky Sowing Months: ",
+    "translation": "风险播种月份: ",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SSS_Sowing_Season",
+    "original": "Sowing Season: ",
+    "translation": "播种季节: ",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SSS_Unknown",
+    "original": "unknown",
+    "translation": "未知",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SSS_Yes",
+    "original": "yes",
+    "translation": "是",
+    "stage": 1
+  }
+]

@@ -1,0 +1,1040 @@
+[
+  {
+    "key": "Fluid_Container_BeerMug",
+    "original": "Beer Mug",
+    "translation": "啤酒杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_FABubBeer",
+    "original": "Bub Beer",
+    "translation": "巴布啤酒",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_FABubLiteBeer",
+    "original": "Bub Lite Beer",
+    "translation": "巴布轻啤",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_FADrPeppa",
+    "original": "Dr Peppa",
+    "translation": "胡椒博士",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_FAHomeBrewBeer",
+    "original": "Home Brew Beer",
+    "translation": "家酿啤酒",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_FAKYCola",
+    "original": "KY Cola",
+    "translation": "肯塔基可乐",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_FALemonLime",
+    "original": "Lemon Lime Soda",
+    "translation": "柠檬青柠苏打",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_FAMixedBerries",
+    "original": "Mixed Berries Soda",
+    "translation": "混合莓果苏打",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_FARootBeer",
+    "original": "Root Beer",
+    "translation": "根汁啤酒",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_FASwillerBeer",
+    "original": "Swiller Beer",
+    "translation": "斯威勒啤酒",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_FASwillerLiteBeer",
+    "original": "Swiller Lite Beer",
+    "translation": "斯威勒轻啤",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_bulletinBoard",
+    "original": "Bulletin Board",
+    "translation": "公告板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_hotdogMachine",
+    "original": "Hotdog Machine",
+    "translation": "热狗机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_largeBulletinBoard",
+    "original": "Bulletin Board",
+    "translation": "大型公告板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_napkinDispenser",
+    "original": "Napkin Dispenser",
+    "translation": "餐巾纸分配器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_papertowelDispenser",
+    "original": "Paper Towel Dispenser",
+    "translation": "纸巾分配器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_pegBoard",
+    "original": "Peg Board",
+    "translation": "钉板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_poolCueStand",
+    "original": "Pool Cue Stand",
+    "translation": "台球杆架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_popcornMachine",
+    "original": "Popcorn Machine",
+    "translation": "爆米花机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_slurpNBurp",
+    "original": "Slurp N Burp",
+    "translation": "咕噜咕噜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.EmptyFACO2Tank",
+    "original": "Empty CO2 Tank",
+    "translation": "二氧化碳罐 (空)  ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FABeerMug",
+    "original": "Empty Beer Mug",
+    "translation": "啤酒杯 (空)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FABlueberrySodaSyrupBox",
+    "original": "Box of Blueberry Soda Syrup",
+    "translation": "苏打糖浆盒 (蓝莓)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FABubKeg",
+    "original": "Keg of Bub Beer",
+    "translation": "酒桶 (巴布啤酒)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FABubLiteKeg",
+    "original": "Keg of Bub Lite Beer",
+    "translation": "酒桶 (巴布轻啤)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FABubblegumSodaSyrupBox",
+    "original": "Box of Bubblegum Soda Syrup",
+    "translation": "苏打糖浆盒 (泡泡糖)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FABucketofButteredPopcorn",
+    "original": "Bucket of Buttered Theater Popcorn",
+    "translation": "桶装黄油剧院爆米花",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FABucketofPopcorn",
+    "original": "Bucket of Theater Popcorn",
+    "translation": "桶装剧院爆米花",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FAButteredPopcorn",
+    "original": "Buttered Theater Popcorn",
+    "translation": "黄油剧院爆米花",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FACO2Tank",
+    "original": "CO2 Tank",
+    "translation": "二氧化碳罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FAColaSodaSyrupBox",
+    "original": "Box of Cola Soda Syrup",
+    "translation": "苏打糖浆盒 (可乐)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FADietColaSodaSyrupBox",
+    "original": "Box of Diet Cola Soda Syrup",
+    "translation": "苏打糖浆盒 (无糖可乐)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FADrPeppaSodaSyrupBox",
+    "original": "Box of Dr Peppa Soda Syrup",
+    "translation": "苏打糖浆盒 (胡椒博士)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FAEmptyBucketPopcorn",
+    "original": "Empty Popcorn Bucket",
+    "translation": "空爆米花桶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FAEmptyKeg",
+    "original": "Empty Keg",
+    "translation": "酒桶 (空)  ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FAEmptySodaSyrupBox",
+    "original": "Empty Box of Soda Syrup",
+    "translation": "苏打糖浆盒 (空)  ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FAGingerAleSodaSyrupBox",
+    "original": "Box of Ginger Ale Soda Syrup",
+    "translation": "苏打糖浆盒 (姜汁汽水)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FAGrapeSodaSyrupBox",
+    "original": "Box of Grape Soda Syrup",
+    "translation": "苏打糖浆盒 (葡萄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FAHomeBrewKeg",
+    "original": "Keg of Home Brew Beer",
+    "translation": "酒桶 (家酿啤酒)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FAKYColaSodaSyrupBox",
+    "original": "Box of KY Cola Soda Syrup",
+    "translation": "苏打糖浆盒 (肯塔基可乐)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FALemonLimeSodaSyrupBox",
+    "original": "Box of Lemon Lime Soda Syrup",
+    "translation": "苏打糖浆盒 (柠檬青柠味)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FALimeSodaSyrupBox",
+    "original": "Box of Lime Soda Syrup",
+    "translation": "苏打糖浆盒 (青柠)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FAMixedBerriesSodaSyrupBox",
+    "original": "Box of Mixed Berry Flavored Soda Syrup",
+    "translation": "苏打糖浆盒 (混合莓果味)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FAOrangeSodaSyrupBox",
+    "original": "Box of Orange Soda Syrup",
+    "translation": "苏打糖浆盒 (橙味)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FAPaperNapkins",
+    "original": "Paper Napkins",
+    "translation": "纸巾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FAPaperNapkinsWet",
+    "original": "Paper Napkins (Wet)",
+    "translation": "湿纸巾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FAPineappleSodaSyrupBox",
+    "original": "Box of Pineapple Soda Syrup",
+    "translation": "苏打糖浆盒 (菠萝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FARootBeerSodaSyrupBox",
+    "original": "Box of Root Beer Soda Syrup",
+    "translation": "苏打糖浆盒 (根汁啤酒)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FASodaJerkMagazine",
+    "original": "Soda Jerk Magazine",
+    "translation": "苏调配方杂志",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FAStrawberrySodaSyrupBox",
+    "original": "Box of Strawberry Soda Syrup",
+    "translation": "苏打糖浆盒 (草莓)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FASwillerKeg",
+    "original": "Keg of Swiller Beer",
+    "translation": "酒桶 (斯威勒啤酒)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FASwillerLiteKeg",
+    "original": "Keg of Swiller Lite Beer",
+    "translation": "酒桶 (斯威勒轻啤)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.FATheaterPopcorn",
+    "original": "Theater Popcorn",
+    "translation": "剧院爆米花",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.PopBottleFA",
+    "original": "Bottle",
+    "translation": "瓶子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FunctionalAppliances.SodaCanFA",
+    "original": "Can of Soda",
+    "translation": "苏打水罐",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ButterPopcorn",
+    "original": "Butter Popcorn",
+    "translation": "给爆米花加黄油",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ConvertPaperNapkinsToFunctionalAppliancesPaperNapkins",
+    "original": "Convert Paper Napkins To Functional Appliances Paper Napkins",
+    "translation": "将纸巾转换为功能性纸巾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CraftBlueberrySodaSyrup",
+    "original": "Craft Blueberry Soda Syrup",
+    "translation": "制作蓝莓苏打糖浆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CraftBubblegumSodaSyrup",
+    "original": "Craft Bubblegum Soda Syrup",
+    "translation": "制作泡泡糖苏打糖浆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CraftColaSodaSyrup",
+    "original": "Craft Cola Soda Syrup",
+    "translation": "制作可乐苏打糖浆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CraftDietColaSodaSyrup",
+    "original": "Craft Diet Cola Soda Syrup",
+    "translation": "制作无糖可乐苏打糖浆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CraftDrPeppaSodaSyrup",
+    "original": "Craft Strawberry Soda Syrup",
+    "translation": "制作胡椒博士苏打糖浆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CraftEmptySodaSyrupBox",
+    "original": "Craft Empty Soda Syrup Box",
+    "translation": "制作空苏打糖浆盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CraftGingerAleSodaSyrup",
+    "original": "Craft Ginger Ale Soda Syrup",
+    "translation": "制作姜汁汽水苏打糖浆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CraftGrapeSodaSyrup",
+    "original": "Craft Grape Soda Syrup",
+    "translation": "制作葡萄苏打糖浆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CraftHomeBrewKeg",
+    "original": "Craft Home Brew Keg",
+    "translation": "制作家酿酒桶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CraftKYColaSodaSyrup",
+    "original": "Craft KY Cola Soda Syrup",
+    "translation": "制作肯塔基可乐苏打糖浆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CraftLemonLimeSodaSyrup",
+    "original": "Craft Lemon Lime Soda Syrup",
+    "translation": "制作柠檬青柠苏打糖浆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CraftLimeSodaSyrup",
+    "original": "Craft Lime Soda Syrup",
+    "translation": "制作青柠苏打糖浆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CraftMixedBerriesSodaSyrup",
+    "original": "Craft Mixed Berries Soda Syrup",
+    "translation": "制作混合莓果苏打糖浆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CraftOrangeSodaSyrup",
+    "original": "Craft Orange Soda Syrup",
+    "translation": "制作橙味苏打糖浆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CraftPineappleSodaSyrup",
+    "original": "Craft Pineapple Soda Syrup",
+    "translation": "制作菠萝苏打糖浆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CraftRootBeerSodaSyrup",
+    "original": "Craft Root Beer Soda Syrup",
+    "translation": "制作根汁啤酒苏打糖浆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CraftStrawberrySodaSyrup",
+    "original": "Craft Strawberry Soda Syrup",
+    "translation": "制作草莓苏打糖浆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBucketOfButteredPopcorn",
+    "original": "Make Bucket of Buttered Popcorn",
+    "translation": "制作一桶黄油爆米花",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBucketOfPopcorn",
+    "original": "Make Bucket of Popcorn",
+    "translation": "制作一桶爆米花",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeEmptyCO2Tank",
+    "original": "Make Empty CO2 Tank",
+    "translation": "制作空二氧化碳罐",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeEmptyKeg",
+    "original": "Make Empty Keg",
+    "translation": "制作空酒桶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RefillCO2Tank",
+    "original": "Refill CO2 Tank",
+    "translation": "填充二氧化碳罐",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_TakeButteredPopcornFromBucket",
+    "original": "Take Buttered Popcorn from Bucket",
+    "translation": "从桶中取出黄油爆米花",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_TakePopcornFromBucket",
+    "original": "Take Popcorn from Bucket",
+    "translation": "从桶中取出爆米花",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WetPaperNapkins",
+    "original": "Wet Paper Napkins",
+    "translation": "打湿纸巾",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances",
+    "original": "Functional Appliances 2",
+    "translation": "功能性电器 2",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_BeerKegsChance",
+    "original": "Beer Keg Spawn Chance",
+    "translation": "啤酒桶生成率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_BeerKegsChance_option1",
+    "original": "Extremely Rare",
+    "translation": "极度罕见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_BeerKegsChance_option2",
+    "original": "Rare",
+    "translation": "罕见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_BeerKegsChance_option3",
+    "original": "Normal",
+    "translation": "普通",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_BeerKegsChance_option4",
+    "original": "Common",
+    "translation": "常见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_BeerKegsChance_option5",
+    "original": "Abundant",
+    "translation": "丰富",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_BeerKegsChance_option6",
+    "original": "None",
+    "translation": "无",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_BeerKegsChance_tooltip",
+    "original": "How often filled beer kegs spawn in bars.",
+    "translation": "酒吧中已装满啤酒桶的生成频率.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_BeerKegsFilledAmount",
+    "original": "How Full Beer Kegs Spawn",
+    "translation": "啤酒桶生成时的填充量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_BeerKegsFilledAmount_option1",
+    "original": "Very Low",
+    "translation": "非常低",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_BeerKegsFilledAmount_option2",
+    "original": "Low",
+    "translation": "低",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_BeerKegsFilledAmount_option3",
+    "original": "Medium",
+    "translation": "中等",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_BeerKegsFilledAmount_option4",
+    "original": "Nearly Full",
+    "translation": "接近满",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_BeerKegsFilledAmount_option5",
+    "original": "Always Full",
+    "translation": "总是满",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_BeerKegsFilledAmount_option6",
+    "original": "Random",
+    "translation": "随机",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_BeerKegsFilledAmount_tooltip",
+    "original": "How full are the beer kegs that are spawned.",
+    "translation": "生成的啤酒桶的填充量.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_FA24HRWallClocks",
+    "original": "Switch Wall Clocks to 24HR Format",
+    "translation": "将挂钟切换为24小时制",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_FA24HRWallClocks_tooltip",
+    "original": "Enabling this will make wall clocks read 0-24 Hours instead of 0-12 Hours.",
+    "translation": "启用此选项将使挂钟显示0-24小时,而不是0-12小时.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_FAFreshTheatreChance",
+    "original": "Functional Appliances Fresh Food Theatre Spawn Chance",
+    "translation": "功能性电器新鲜食品剧院生成率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_FAFreshTheatreChance_option1",
+    "original": "Extremely Rare",
+    "translation": "极度罕见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_FAFreshTheatreChance_option2",
+    "original": "Rare",
+    "translation": "罕见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_FAFreshTheatreChance_option3",
+    "original": "Normal",
+    "translation": "普通",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_FAFreshTheatreChance_option4",
+    "original": "Common",
+    "translation": "常见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_FAFreshTheatreChance_option5",
+    "original": "Abundant",
+    "translation": "丰富",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_FAFreshTheatreChance_option6",
+    "original": "None",
+    "translation": "无",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_FAFreshTheatreChance_tooltip",
+    "original": "How often Functional Appliances fresh food items spawn in the theatre counters.",
+    "translation": "影院柜台中功能性电器新鲜食品的生成频率.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_FATheatreChance",
+    "original": "Functional Appliances Theatre Spawn Chance",
+    "translation": "功能性电器剧院物品生成率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_FATheatreChance_option1",
+    "original": "Extremely Rare",
+    "translation": "极度罕见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_FATheatreChance_option2",
+    "original": "Rare",
+    "translation": "罕见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_FATheatreChance_option3",
+    "original": "Normal",
+    "translation": "普通",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_FATheatreChance_option4",
+    "original": "Common",
+    "translation": "常见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_FATheatreChance_option5",
+    "original": "Abundant",
+    "translation": "丰富",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_FATheatreChance_option6",
+    "original": "None",
+    "translation": "无",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_FATheatreChance_tooltip",
+    "original": "How often popcorn and other Functional Appliances items spawn in the theatre counters.",
+    "translation": "影院柜台中爆米花和其他功能性电器物品的生成频率.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_FAZombieItemsSpawn",
+    "original": "Enable Functional Appliances Items Spawning On Zombies",
+    "translation": "启用功能性电器物品在僵尸身上生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_FAZombieItemsSpawn_tooltip",
+    "original": "Disabling this will remove the possibility of Functional Appliances items spawning on zombies.",
+    "translation": "禁用此选项将移除功能性电器物品在僵尸身上生成的可能性.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_SyrupsChance",
+    "original": "Soda Fountain Syrups and CO2 Tanks Spawn Chance",
+    "translation": "苏打糖浆和二氧化碳罐生成率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_SyrupsChance_option1",
+    "original": "Extremely Rare",
+    "translation": "极度罕见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_SyrupsChance_option2",
+    "original": "Rare",
+    "translation": "罕见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_SyrupsChance_option3",
+    "original": "Normal",
+    "translation": "普通",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_SyrupsChance_option4",
+    "original": "Common",
+    "translation": "常见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_SyrupsChance_option5",
+    "original": "Abundant",
+    "translation": "丰富",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_SyrupsChance_option6",
+    "original": "None",
+    "translation": "无",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_SyrupsChance_tooltip",
+    "original": "How often filled syrups and CO2 tanks spawn in fountain locations.",
+    "translation": "苏打机位置中已装满糖浆和二氧化碳罐的生成频率.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_SyrupsFilledAmount",
+    "original": "How Full Soda Syrups and CO2 Tanks Spawn",
+    "translation": "苏打糖浆和二氧化碳罐生成时的填充量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_SyrupsFilledAmount_option1",
+    "original": "Very Low",
+    "translation": "非常低",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_SyrupsFilledAmount_option2",
+    "original": "Low",
+    "translation": "低",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_SyrupsFilledAmount_option3",
+    "original": "Medium",
+    "translation": "中等",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_SyrupsFilledAmount_option4",
+    "original": "Nearly Full",
+    "translation": "接近满",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_SyrupsFilledAmount_option5",
+    "original": "Always Full",
+    "translation": "总是满",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_SyrupsFilledAmount_option6",
+    "original": "Random",
+    "translation": "随机",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FunctionalAppliances_SyrupsFilledAmount_tooltip",
+    "original": "How full are the soda syrups and CO2 tanks that are spawned.",
+    "translation": "生成的苏打糖浆和二氧化碳罐的填充量.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FASodaJerkMagazine",
+    "original": "A magazine full of carbonated drink recipes, including soda syrups.",
+    "translation": "一本包含碳酸饮料配方的杂志,包括苏打糖浆.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_cook",
+    "original": "Cook",
+    "translation": "烹饪",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_currentlycoldsettohot",
+    "original": "[Currently Cold] Set To Hot",
+    "translation": "[当前冷] 设置为热",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_currentlycoldsettooff",
+    "original": "[Currently Cold] Set To Off",
+    "translation": "[当前冷] 设置为关闭",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_currentlycoldsettowarm",
+    "original": "[Currently Cold] Set To Warm",
+    "translation": "[当前冷] 设置为温暖",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_currentlyhotsettocold",
+    "original": "[Currently Hot] Set To Cold",
+    "translation": "[当前热] 设置为冷",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_currentlyhotsettooff",
+    "original": "[Currently Hot] Set To Off",
+    "translation": "[当前热] 设置为关闭",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_currentlyhotsettowarm",
+    "original": "[Currently Hot] Set To Warm",
+    "translation": "[当前热] 设置为温暖",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_currentlyoffsettocold",
+    "original": "[Currently Off] Set To Cold",
+    "translation": "[当前关闭] 设置为冷",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_currentlyoffsettohot",
+    "original": "[Currently Off] Set To Hot",
+    "translation": "[当前关闭] 设置为热",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_currentlyoffsettowarm",
+    "original": "[Currently Off] Set To Warm",
+    "translation": "[当前关闭] 设置为温暖",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_currentlywarmsettocold",
+    "original": "[Currently Warm] Set To Cold",
+    "translation": "[当前温暖] 设置为冷",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_currentlywarmsettohot",
+    "original": "[Currently Warm] Set To Hot",
+    "translation": "[当前温暖] 设置为热",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_currentlywarmsettooff",
+    "original": "[Currently Warm] Set To Off",
+    "translation": "[当前温暖] 设置为关闭",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_dispensefrom",
+    "original": "Dispense from",
+    "translation": "从以下设备中取出",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_dryself",
+    "original": "Dry Self",
+    "translation": "擦干身体",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_hotdogbun",
+    "original": "Hotdog bun",
+    "translation": "热狗面包",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_hotdogwiener",
+    "original": "Hotdog Wiener",
+    "translation": "热狗香肠",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_makehotdog",
+    "original": "Make A Hotdog",
+    "translation": "制作热狗",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_noco2tankconnected",
+    "original": "No CO2 Tank Connected",
+    "translation": "未连接二氧化碳罐",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_nosyrupboxesconnected",
+    "original": "No Syrup Boxes Connected",
+    "translation": "未连接糖浆盒",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_nowaterconnected",
+    "original": "No Water Source Connected",
+    "translation": "未连接水源",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_replacedeadbattery",
+    "original": "Replace dead battery",
+    "translation": "更换耗尽电池",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_sausage",
+    "original": "Sausage",
+    "translation": "香肠",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_saybartapconnectedtoemptykeg",
+    "original": "This bar tap is connected to an empty keg.",
+    "translation": "这个酒龙头连接到一个空的啤酒桶.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_saybartapnotconnected",
+    "original": "This bar tap is not connected to a keg.",
+    "translation": "这个酒龙头未连接到啤酒桶.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_sayneedabattery",
+    "original": "I'll need a battery first.",
+    "translation": "我需要一个电池.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_sayneedagenerator",
+    "original": "I will need a generator nearby to power it.",
+    "translation": "我需要一个附近的发电机来供电.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_sayneedcanopener",
+    "original": "I'll need a can opener.",
+    "translation": "我需要一个开罐器.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_sayneedmissingingredients",
+    "original": "Need missing ingredients:",
+    "translation": "缺少所需材料：",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_sayneedpopcornkernels",
+    "original": "I'll need popcorn kernels to make popcorn.",
+    "translation": "我需要爆米花玉米粒来制作爆米花.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_sayneedstobeturnedon",
+    "original": "This needs to be turned on first.",
+    "translation": "需要先将其打开.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_sayoptionunavailable",
+    "original": "This option is currently unavailable, mod under construction.",
+    "translation": "此选项当前不可用,模组正在建设中.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_saysodafountainmustbeinside",
+    "original": "This soda fountain must be inside.",
+    "translation": "这台苏打机必须放在室内.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_slicedbread",
+    "original": "Sliced bread",
+    "translation": "切片面包",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_thecurrenttimeis",
+    "original": "The current time is",
+    "translation": "当前时间是",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_usepopcornmachine",
+    "original": "Use Popcorn Machine",
+    "translation": "使用爆米花机",
+    "stage": 1
+  },
+  {
+    "key": "UI_FunctionalAppliances_washself",
+    "original": "Wash Self",
+    "translation": "清洗身体",
+    "stage": 1
+  }
+]

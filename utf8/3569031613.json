@@ -1,0 +1,194 @@
+[
+  {
+    "key": "IGUI_HMR_BladeExcellent",
+    "original": "Blade in excellent condition",
+    "translation": "刀刃状况极佳",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_CleanPart",
+    "original": "Clean",
+    "translation": "清洁",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_DrainUnavailable",
+    "original": "Liquid could not be used",
+    "translation": "液体无法使用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_FluidRequireTooltip",
+    "original": "Requires: rag + water/disinfectant/bleach",
+    "translation": "需要：破布+水/消毒液/漂白剂",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_HandleExcellent",
+    "original": "Handle in excellent condition",
+    "translation": "手柄状况极佳",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_Label_Bit",
+    "original": "Axe Head",
+    "translation": "斧头头部",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_Label_Blade",
+    "original": "Blade",
+    "translation": "刀刃",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_Label_Handle",
+    "original": "Handle",
+    "translation": "手柄",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_Label_WeaponCondition",
+    "original": "Weapon Condition: %d%%",
+    "translation": "武器状况：%d%%",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_NeedScrapCount",
+    "original": "Needs at least %d Scrap",
+    "translation": "至少需要 %d 个废料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_NeedsRag",
+    "original": "I Need some sort of Rags to clean this",
+    "translation": "我需要一些破布来清洁",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_NoPlanksAvailable",
+    "original": "You need planks for repairs",
+    "translation": "修理需要木板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_NoScrap",
+    "original": "No scrap available",
+    "translation": "没有可用废料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_NoUsefulLiquids",
+    "original": "No useful liquids",
+    "translation": "没有可用液体",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_NoWorkNeeded",
+    "original": "No work needed for this part",
+    "translation": "该部件无需修理",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_NotAvailable",
+    "original": "Not Available",
+    "translation": "不可用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_NotEnoughLiquid",
+    "original": "No container with enough liquid",
+    "translation": "没有足够液体的容器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_NotEnoughLiquidSelected",
+    "original": "This container don't have enough liquid",
+    "translation": "该容器液体不足",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_Planks",
+    "original": "Plank",
+    "translation": "木板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_PlanksNeeded",
+    "original": "You need: \\n x1 Plank for this repair",
+    "translation": "你需要：\\n x1 木板用于修理",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_Repair",
+    "original": "Repair",
+    "translation": "修理",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_RepairBladeScrap",
+    "original": "Repair blade using %dx Scrap Metal",
+    "translation": "用 %dx 废金属修理刀刃",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_RepairBladeScrapTool",
+    "original": "Repair blade using %dx Scrap + %s",
+    "translation": "用 %dx 废料和 %s 修理刀刃",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_RepairHandlePlank",
+    "original": "Repair handle using 1x Plank",
+    "translation": "用 1x 木板修理手柄",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_RepairPart",
+    "original": "Repair",
+    "translation": "修理",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_ReplacePart",
+    "original": "Replace",
+    "translation": "替换",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_ReplacedPart",
+    "original": "Replaced: ",
+    "translation": "已替换",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_Req_Plank",
+    "original": "Requires:\\n- 1x Plank",
+    "translation": "需要：\\n- 1x 木板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_Req_ScrapMetal",
+    "original": "Requires:\\\\n- %dx Scrap Metal",
+    "translation": "需要：\\n- %dx 废金属",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_Req_ScrapTool",
+    "original": "Requires:\\\\n- %s\\\\n- %dx Scrap Metal",
+    "translation": "需要：\\n- %s\\n- %dx 废金属",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_RequiredScraps",
+    "original": "Requires:\\n- %s\\n- %dx Scrap Metal",
+    "translation": "需要：\\n- %s\\n- %dx 废金属",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HMR_TotalCondFmt",
+    "original": "Condición general: %d%%",
+    "translation": "总体状况：%d%%",
+    "stage": 1
+  }
+]

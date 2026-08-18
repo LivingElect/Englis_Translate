@@ -1,0 +1,92 @@
+[
+  {
+    "key": "All_PackAIOBShelter",
+    "original": "Insert All into AIO Backpacking Shelter",
+    "translation": "将所有物品插入 AIO 背包庇护所",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hx.AIOBShelter",
+    "original": "AIO Backpacking Shelter",
+    "translation": "AIO 背包庇护所",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hx.AIOBShelterAll",
+    "original": "AIO Backpacking Shelter (Pillow & Mattress)",
+    "translation": "AIO 背包庇护所 (带枕头和床垫)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hx.AIOBShelterMattress",
+    "original": "AIO Backpacking Shelter (Mattress)",
+    "translation": "AIO 背包庇护所 (带床垫)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hx.AIOBShelterPillow",
+    "original": "AIO Backpacking Shelter (Pillow)",
+    "translation": "AIO 背包庇护所 (带枕头)",
+    "stage": 1
+  },
+  {
+    "key": "MattressPack_AIOBShelter",
+    "original": "Insert Mattress into AIO Backpacking Shelter",
+    "translation": "将床垫插入 AIO 背包庇护所",
+    "stage": 1
+  },
+  {
+    "key": "Pack_AIOBShelter",
+    "original": "Pack AIO Backpacking Shelter",
+    "translation": "打包 AIO 背包庇护所",
+    "stage": 1
+  },
+  {
+    "key": "PillowPack_AIOBShelter",
+    "original": "Insert Pillow into AIO Backpacking Shelter",
+    "translation": "将枕头插入 AIO 背包庇护所",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_All_PackAIOBShelter",
+    "original": "All_Pack AIOB Shelter",
+    "translation": "打包所有AIOB庇护所组件",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MattressPack_AIOBShelter",
+    "original": "Mattress Pack_AIOB Shelter",
+    "translation": "打包床垫 (AIOB庇护所)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Pack_AIOBShelter",
+    "original": "Pack_AIOB Shelter",
+    "translation": "打包AIOB庇护所",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PillowPack_AIOBShelter",
+    "original": "Pillow Pack_AIOB Shelter",
+    "translation": "打包枕头 (AIOB庇护所)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnpackAIOBShelter",
+    "original": "Unpack AIOB Shelter",
+    "translation": "打开AIOB庇护所",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Survival",
+    "original": "Survival",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UnpackAIOBShelter",
+    "original": "Unpack AIO Backpacking Shelter",
+    "translation": "拆包 AIO 背包庇护所",
+    "stage": 1
+  }
+]

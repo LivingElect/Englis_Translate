@@ -1,0 +1,494 @@
+[
+  {
+    "key": "Sandbox_RasProfessions",
+    "original": "ra's Professions",
+    "translation": "ra's 职业",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RasProfessions_ModdedSpawnPoints",
+    "original": "Use modded spawn points",
+    "translation": "使用模组生成点",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RasProfessions_ModdedSpawnPoints_tooltip",
+    "original": "When enabled, all professions will spawn at locations defined by the mod. Disable to use the vanilla spawn points. This option should be disabled when playing multiplayer!",
+    "translation": "启用时, 所有职业将在模组定义的位置生成. 禁用则使用原版生成点. 在多人游戏时应禁用此选项!",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RasProfessions_OverhaulVanillaProfs",
+    "original": "Overhaul vanilla professions",
+    "translation": "大修原版职业",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RasProfessions_OverhaulVanillaProfs_tooltip",
+    "original": "When disabled, the mod won't change any stats for the vanilla professions and it won't give them any starting equipment. Starting locations or clothing are not affected by the setting. Recommended to disable when playing with other mods changing vanilla professions.",
+    "translation": "禁用时, 模组不会更改任何原版职业的属性, 也不会给予它们任何初始装备. 初始位置或服装不受此设置影响. 建议在使用其他修改原版职业的模组时禁用此选项.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RasProfessions_RemoveVanillaGun",
+    "original": "Remove vanilla starting gun",
+    "translation": "移除原版初始枪支",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RasProfessions_RemoveVanillaGun_tooltip",
+    "original": "When enabled, characters won't start with gun and ammunition as introduced in B42. The setting does not affect the starting equipment coming from the mod.",
+    "translation": "启用时, 角色不会携带 B42 版本引入的初始枪支和弹药. 此设置不影响模组自带的初始装备.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClothingType_Back",
+    "original": "Back",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ClothingType_BeltExtra",
+    "original": "Belt Extra",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ClothingType_JacketSuit",
+    "original": "Long Jacket",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ClothingType_LeftWrist",
+    "original": "Left Wrist",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ClothingType_Neck",
+    "original": "Neck",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ClothingType_Necklace",
+    "original": "Necklace",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ClothingType_Torso1Legs1",
+    "original": "Long Johns",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ClothingType_UnderwearExtra1",
+    "original": "Tights",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_rasProfessions_Bag_Schoolbag_Patches",
+    "original": "Small Backpack - Patches",
+    "translation": "小背包 - 补丁",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_Reading_Glasses",
+    "original": "Reading Glasses",
+    "translation": "老花镜",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_Shirt_FormalWhite",
+    "original": "Shirt - Formal, White",
+    "translation": "衬衫 - 正装, 白色",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_Shirt_FormalWhite_ShortSleeve",
+    "original": "Short Sleeve Shirt - White",
+    "translation": "短袖衬衫 - 白色",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_ShortSleeve_Police_Blue",
+    "original": "Short Sleeve Shirt - Police Deputy",
+    "translation": "短袖衬衫 - 警察警官",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_ShortSleeve_Police_Grey",
+    "original": "Short Sleeve Shirt - Police Trooper",
+    "translation": "短袖衬衫 - 警察警员",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_Trousers_SuitTEXTURE",
+    "original": "Pants - Suit, Skinny",
+    "translation": "裤子 - 西装, 修身",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_Tshirt_BluesCountry",
+    "original": "T-Shirt - Music",
+    "translation": "T 恤 - 音乐",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_Tshirt_DefaultDECAL",
+    "original": "T-Shirt - Graphic",
+    "translation": "T 恤 - 图案",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_Tshirt_HipHop",
+    "original": "T-Shirt - Hip Hop",
+    "translation": "T 恤 - 嘻哈",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_Tshirt_Indie",
+    "original": "T-Shirt - Indie Rock",
+    "translation": "T 恤 - 独立摇滚",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_Tshirt_Metal",
+    "original": "T-Shirt - Metal",
+    "translation": "T 恤 - 金属",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_Tshirt_Police_Blue",
+    "original": "T-Shirt - Police, Blue",
+    "translation": "T 恤 - 警察, 蓝色",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_Tshirt_Punk",
+    "original": "T-Shirt - Punk",
+    "translation": "T 恤 - 朋克",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_Tshirt_Rock2",
+    "original": "T-Shirt - Rock",
+    "translation": "T 恤 - 摇滚",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_burglar_descr",
+    "original": "Can hotwire vehicles.",
+    "translation": "可以搭线启动车辆.",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_carpenter_descr",
+    "original": "Equipment: Hammer, Nails",
+    "translation": "装备: 锤子、钉子",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_chef_descr",
+    "original": "Knows cooking recipes. <LINE> Equipment: Kitchen Knife",
+    "translation": "掌握烹饪食谱.<LINE>装备: 厨刀",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_constructionworker_descr",
+    "original": "Equipment: Hard Hat",
+    "translation": "装备: 安全帽",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_decal",
+    "original": "Decal",
+    "translation": "贴花",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_doctor_descr",
+    "original": "Equipment: Painkillers, Pager",
+    "translation": "装备: 止痛药、寻呼机",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_engineer_descr",
+    "original": "Can operate generators.",
+    "translation": "可以操作发电机.",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_farmer_descr",
+    "original": "Has a detailed knowledge of farming.",
+    "translation": "拥有详细的农业知识.",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_firefighter",
+    "original": "Firefighter",
+    "translation": "消防员",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_fisherman_descr",
+    "original": "Knows how to construct fishing rods and and fishing nets. <LINE> Equipment: Fishing Rod",
+    "translation": "懂得如何制作钓竿和渔网.<LINE>装备: 钓竿",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_janitor",
+    "original": "Janitor",
+    "translation": "清洁工",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_mechanics_descr",
+    "original": "Has a detailed knowledge of common and commercial vehicles models, and repairs. <LINE> Equipment: Wrench",
+    "translation": "拥有关于普通和商用车辆型号及维修的详细知识.<LINE>装备: 扳手",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_metalworker_descr",
+    "original": "Equipment: Welder Mask",
+    "translation": "装备: 焊工面罩",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_policeofficer_descr",
+    "original": "Equipment: M625 Revolver, Ammunition",
+    "translation": "装备: M625 左轮手枪、弹药",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rancher_descr",
+    "original": "Has a detailed knowledge of animal husbandry.",
+    "translation": "拥有详细的畜牧知识.",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasArchitect",
+    "original": "Architect",
+    "translation": "建筑师",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasArchitect_descr",
+    "original": "Walls constructed of wood, metal or stone have +20% durability. <LINE> Doors constructed of wood or metal have +20% durability.",
+    "translation": "木制、金属或石制墙壁耐久度 +20%.<LINE>木制或金属门耐久度 +20%.",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasArtist",
+    "original": "Artist",
+    "translation": "艺术家",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasArtist_descr",
+    "original": "Has a detailed knowledge of artisan crafts.",
+    "translation": "拥有关于手工艺的详细知识.",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasBotanist",
+    "original": "Botanist",
+    "translation": "植物学家",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasBotanist_descr",
+    "original": "Has a detailed knowledge of medicinal herbs and other plants.",
+    "translation": "拥有关于药用草药和其他植物的详细知识.",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasDeliveryDriver",
+    "original": "Delivery Driver",
+    "translation": "送货司机",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasGangMember",
+    "original": "Gang Member",
+    "translation": "帮派成员",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasGangMember_descr",
+    "original": "Equipment: Butterfly Knife",
+    "translation": "装备: 蝴蝶刀",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasHerbalist_descr",
+    "original": "Can find medicinal herbs and craft medicines and poultices from them.",
+    "translation": "能够寻找药用草药并制作药物和膏药.",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasHomeless",
+    "original": "Homeless",
+    "translation": "无家可归者",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasHomeless_descr",
+    "original": "Starts in public or abandoned buildings. <LINE> Equipment: Garbage Bag, Empty Bottle",
+    "translation": "在公共建筑或废弃建筑中开始.<LINE>装备: 垃圾袋、空瓶子",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasITProf",
+    "original": "Computer Professional",
+    "translation": "计算机专家",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasITProf_descr",
+    "original": "Equipment: Digital Wrist Watch",
+    "translation": "装备: 电子表",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasLibrarian",
+    "original": "Librarian",
+    "translation": "图书管理员",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasMailCarrier",
+    "original": "Mail Carrier",
+    "translation": "邮递员",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasMailCarrier_descr",
+    "original": "Equipment: Satchel",
+    "translation": "装备: 邮差包",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasOfficeEmployee",
+    "original": "Office Worker",
+    "translation": "办公室职员",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasOfficeEmployee_descr",
+    "original": "Equipment: Wrist Watch, Briefcase",
+    "translation": "装备: 腕表、公文包",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasOutOfShapeProf_descr",
+    "original": "Low endurance, low endurance regeneration.",
+    "translation": "耐力低, 耐力恢复慢.",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasPharmacist",
+    "original": "Pharmacist",
+    "translation": "药剂师",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasPharmacist_descr",
+    "original": "Has a detailed knowledge of medicinal herbs. <LINE> Equipment: Antibiotics",
+    "translation": "拥有关于药用草药的详细知识.<LINE>装备: 抗生素",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasPriest",
+    "original": "Priest",
+    "translation": "神父",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasPriest_descr",
+    "original": "Equipment: Bible",
+    "translation": "装备: 圣经",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasRetired",
+    "original": "Retired",
+    "translation": "退休人员",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasRetired_descr",
+    "original": "-2 Fitness",
+    "translation": "-2 体质",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasStudent",
+    "original": "College Student",
+    "translation": "大学生",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasStudent_descr",
+    "original": "Equipment: Small Backpack or Satchel",
+    "translation": "装备: 小背包或挎包",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasTailor",
+    "original": "Tailor",
+    "translation": "裁缝",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasTailor_descr",
+    "original": "Equipment: Needle, Thread, Scissors",
+    "translation": "装备: 针、线、剪刀",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasTeacher",
+    "original": "Teacher",
+    "translation": "教师",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasVeterinarian",
+    "original": "Veterinarian",
+    "translation": "兽医",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasWasteCollector",
+    "original": "Waste Collector",
+    "translation": "垃圾收集工",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_rasWasteCollector_descr",
+    "original": "Equipment: Garbage Bag",
+    "translation": "装备: 垃圾袋",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_repairman_descr",
+    "original": "Equipment: Screwdriver",
+    "translation": "装备: 螺丝刀",
+    "stage": 1
+  },
+  {
+    "key": "UI_rasProfessions_securityguard_descr",
+    "original": "Equipment: Nightstick",
+    "translation": "装备: 警棍",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Pacifist",
+    "original": "Pacifist",
+    "translation": "",
+    "stage": 0
+  }
+]

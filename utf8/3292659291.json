@@ -1,0 +1,560 @@
+[
+  {
+    "key": "IGUI_VehicleName89volvo242turbo",
+    "original": "'89 Volvo 242 Turbo ",
+    "translation": "'89款沃尔沃242涡轮增压版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89volvo244sedan",
+    "original": "'89 Volvo 244 Sedan ",
+    "translation": "'89款沃尔沃244轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89volvo245wagon",
+    "original": "'89 Volvo 245 Wagon ",
+    "translation": "'89款沃尔沃245旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartVL200LipFront",
+    "original": "Front Lip",
+    "translation": "前唇扰流板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartVL200Roofrack",
+    "original": "Roofrack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartVL200TrunkS",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartVL200TrunkW",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo200Magazine",
+    "original": "89 Volvo 200 Series Auto Manual",
+    "translation": "89款沃尔沃200系列汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo200Tire0",
+    "original": "89 Volvo 200 Series Stock Tire",
+    "translation": "89款沃尔沃200系列原厂轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo200Tire1",
+    "original": "89 Volvo 200 Series Sport Tire",
+    "translation": "89款沃尔沃200系列运动轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo200Tire2",
+    "original": "89 Volvo 200 GT Turbo Tire",
+    "translation": "89款沃尔沃200系列GT涡轮轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240BullbarFrontA",
+    "original": "89 Volvo 200 Series Bullbar",
+    "translation": "89款沃尔沃200系列前防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240BumperFront0",
+    "original": "89 Volvo 200 Series Front Bumper",
+    "translation": "89款沃尔沃200系列前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240BumperFront0A",
+    "original": "89 Volvo 200 Series Reinforced Front Bumper",
+    "translation": "89款沃尔沃200系列强化前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240BumperFrontB",
+    "original": "89 Volvo 200 Reinforced Bumper",
+    "translation": "89款沃尔沃200系列强化保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240BumperFrontL",
+    "original": "89 Volvo 200 Series Front Bumper with Lights",
+    "translation": "89款沃尔沃200系列带车灯前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240BumperFrontLA",
+    "original": "89 Volvo 200 Series Reinforced Front Bumper with Lights",
+    "translation": "89款沃尔沃200系列带车灯强化前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240BumperRear0",
+    "original": "89 Volvo 200 Series Rear Bumper",
+    "translation": "89款沃尔沃200系列后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240EngineDoor1",
+    "original": "89 Volvo 240 Series Hood",
+    "translation": "89款沃尔沃240系列引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240FrontDoor1",
+    "original": "89 Volvo 200 Series Front Door",
+    "translation": "89款沃尔沃200系列前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240FrontSideWindow1",
+    "original": "89 Volvo 200 Series Front Side Window",
+    "translation": "89款沃尔沃200系列前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240FrontWindowArmorM",
+    "original": "89 Volvo 200 Series Front Window Metal Armor",
+    "translation": "89款沃尔沃200系列前窗金属装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240FrontWindowArmorW",
+    "original": "89 Volvo 200 Series Front Window Wooden Armor",
+    "translation": "89款沃尔沃200系列前窗木质装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240LipFrontA1",
+    "original": "89 Volvo 200 Series Front Black Lip",
+    "translation": "89款沃尔沃200系列黑色前唇",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240LipFrontB1",
+    "original": "89 Volvo 200 Series Front Lip",
+    "translation": "89款沃尔沃200系列前唇扰流板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240Louver1",
+    "original": "89 Volvo 240 Series Sedan Louver",
+    "translation": "89款沃尔沃240系列后窗百叶板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240Mudflaps1",
+    "original": "89 Volvo 200 Series Mudflaps",
+    "translation": "89款沃尔沃200系列挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240RearDoor1",
+    "original": "89 Volvo 200 Series Rear Door",
+    "translation": "89款沃尔沃200系列后车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240RearSideWindow1",
+    "original": "89 Volvo 240 Series Rear Side Window",
+    "translation": "89款沃尔沃240系列后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240RearWindowArmorM",
+    "original": "89 Volvo 200 Series Rear Window Metal Armor",
+    "translation": "89款沃尔沃200系列后窗金属装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240RearWindowArmorW",
+    "original": "89 Volvo 200 Series Rear Window Wooden Armor",
+    "translation": "89款沃尔沃200系列后窗木质装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240Roofrack1",
+    "original": "89 Volvo 200 Series Roofrack",
+    "translation": "89款沃尔沃200系列车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240SeatFront1",
+    "original": "89 Volvo 200 Series Front Seat",
+    "translation": "89款沃尔沃200系列前座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240SeatRear1",
+    "original": "89 Volvo 200 Series Rear Seat",
+    "translation": "89款沃尔沃200系列后座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240SedanRearWindshield1",
+    "original": "89 Volvo 240 Series Sedan Rear Windshield",
+    "translation": "89款沃尔沃240系列轿车后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240SedanTrunkDoor1",
+    "original": "89 Volvo 240 Series Sedan Trunk Lid",
+    "translation": "89款沃尔沃240系列轿车后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240SpoilerA1",
+    "original": "89 Volvo 200 Series Spoiler Type A",
+    "translation": "89款沃尔沃200系列A型尾翼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240SpoilerB1",
+    "original": "89 Volvo 200 Series Spoiler Type B",
+    "translation": "89款沃尔沃200系列B型尾翼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240Windshield1",
+    "original": "89 Volvo 200 Series Windshield",
+    "translation": "89款沃尔沃200系列挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240WindshieldArmorM",
+    "original": "89 Volvo 200 Series Windshield Metal Armor",
+    "translation": "89款沃尔沃200系列挡风玻璃金属装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240WindshieldArmorW",
+    "original": "89 Volvo 200 Series Windshield Wooden Armor",
+    "translation": "89款沃尔沃200系列挡风玻璃木质装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240WindshieldRearArmorM",
+    "original": "89 Volvo 200 Series Rear Windshield Metal Armor",
+    "translation": "89款沃尔沃200系列后挡风玻璃金属装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo240WindshieldRearArmorW",
+    "original": "89 Volvo 200 Series Rear Windshield Wooden Armor",
+    "translation": "89款沃尔沃200系列后挡风玻璃木质装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo242EngineDoor1",
+    "original": "89 Volvo 242 Turbo Hood",
+    "translation": "89款沃尔沃242涡轮增压引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo242RearSideWindow1",
+    "original": "89 Volvo 242 Turbo Rear Side Window",
+    "translation": "89款沃尔沃242涡轮增压后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo244SedanBackSideWindow1",
+    "original": "89 Volvo 244 Sedan Back Side Window",
+    "translation": "89款沃尔沃244轿车后部侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo244SedanBackWindowArmorM",
+    "original": "89 Volvo 244 Sedan Back Window Metal Armor",
+    "translation": "89款沃尔沃244轿车后部车窗金属装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo244SedanBackWindowArmorW",
+    "original": "89 Volvo 244 Sedan Back Window Wooden Armor",
+    "translation": "89款沃尔沃244轿车后部车窗木质装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo245WagonBackSideWindow1",
+    "original": "89 Volvo 245 Wagon Back Side Window",
+    "translation": "89款沃尔沃245旅行车后部侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo245WagonBackWindowArmorM",
+    "original": "89 Volvo 245 Wagon Back Window Metal Armor",
+    "translation": "89款沃尔沃245旅行车后部车窗金属装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo245WagonBackWindowArmorW",
+    "original": "89 Volvo 245 Wagon Back Window Wooden Armor",
+    "translation": "89款沃尔沃245旅行车后部车窗木质装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo245WagonRearWindshield1",
+    "original": "89 Volvo 245 Wagon Rear Windshield",
+    "translation": "89款沃尔沃245旅行车后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo245WagonRoofRails1",
+    "original": "89 Volvo 245 Wagon Roof Rails",
+    "translation": "89款沃尔沃245旅行车车顶导轨",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo245WagonRoofrack1",
+    "original": "89 Volvo 245 Wagon Roofrack",
+    "translation": "89款沃尔沃245旅行车车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89volvo245WagonTrunkDoor1",
+    "original": "89 Volvo 245 Wagon Trunk Lid",
+    "translation": "89款沃尔沃245旅行车尾门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo200.MakeFrontBullbar",
+    "original": "Make 89 Volvo 200 Series Bullbar",
+    "translation": "制造89款沃尔沃200系列前防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo200.MakeFrontDoor",
+    "original": "Make 89 Volvo 200 Series Front Door",
+    "translation": "制造89款沃尔沃200系列前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo200.MakeFrontSeat",
+    "original": "Make 89 Volvo 200 Series Front Seat",
+    "translation": "制造89款沃尔沃200系列前座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo200.MakeFrontSideWindow",
+    "original": "Make 89 Volvo 200 Series Front Side Window",
+    "translation": "制造89款沃尔沃200系列前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo200.MakeFrontWindowArmor",
+    "original": "Make 89 Volvo 200 Series Front Window Metal Armor",
+    "translation": "制造89款沃尔沃200系列前窗金属装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo200.MakeFrontWindowWoodenArmor",
+    "original": "Make 89 Volvo 200 Series Front Window Wooden Armor",
+    "translation": "制造89款沃尔沃200系列前窗木质装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo200.MakeFrontWindshield",
+    "original": "Make 89 Volvo 200 Series Windshield",
+    "translation": "制造89款沃尔沃200系列挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo200.MakeFrontWindshieldArmor",
+    "original": "Make 89 Volvo 200 Series Windshield Metal Armor",
+    "translation": "制造89款沃尔沃200系列挡风玻璃金属装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo200.MakeFrontWindshieldWoodenArmor",
+    "original": "Make 89 Volvo 200 Series Windshield Wooden Armor",
+    "translation": "制造89款沃尔沃200系列挡风玻璃木质装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo200.MakeMudflaps",
+    "original": "Make 89 Volvo 200 Series Mudflaps",
+    "translation": "制造89款沃尔沃200系列挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo200.MakeRearDoor",
+    "original": "Make 89 Volvo 200 Series Rear Door",
+    "translation": "制造89款沃尔沃200系列后车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo200.MakeRearSeat",
+    "original": "Make 89 Volvo 200 Series Rear Seat",
+    "translation": "制造89款沃尔沃200系列后座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo200.MakeRearWindowArmor",
+    "original": "Make 89 Volvo 200 Series Rear Window Metal Armor",
+    "translation": "制造89款沃尔沃200系列后窗金属装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo200.MakeRearWindowWoodenArmor",
+    "original": "Make 89 Volvo 200 Series Rear Window Wooden Armor",
+    "translation": "制造89款沃尔沃200系列后窗木质装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo200.MakeRearWindshieldArmor",
+    "original": "Make 89 Volvo 200 Series Rear Windshield Wooden Armor",
+    "translation": "制造89款沃尔沃200系列后挡风玻璃木质装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo200.MakeRearWindshieldWoodenArmor",
+    "original": "Make 89 Volvo 200 Series Rear Windshield Wooden Armor",
+    "translation": "制造89款沃尔沃200系列后挡风玻璃木质装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo200.MakeReinforcedFrontBumper",
+    "original": "Make 89 Volvo 200 Series Reinforced Front Bumper",
+    "translation": "制造89款沃尔沃200系列强化前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo200.MakeTire0",
+    "original": "Make 89 Volvo 200 Series Stock Tire",
+    "translation": "制造89款沃尔沃200系列原厂轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo200.MakeTire1",
+    "original": "Make 89 Volvo 200 Series Sport Tire",
+    "translation": "制造89款沃尔沃200系列运动轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo200.MakeTire2",
+    "original": "Make 89 Volvo 200 GT Turbo Tire",
+    "translation": "制造89款沃尔沃200系列GT涡轮轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo200.MakeWoodReinforcedFrontBumper",
+    "original": "Make Wood Reinforced Front Bumper",
+    "translation": "制造89款沃尔沃200系列木质强化前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo200.MakeWoodReinforcedFrontBumperWlights",
+    "original": "Make 89 Volvo 200 Series Reinforced Front Bumper with Lights",
+    "translation": "制造89款沃尔沃200系列带车灯强化前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo240.MakeHood",
+    "original": "Make 89 Volvo 240 Series Hood",
+    "translation": "制造89款沃尔沃240系列引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo240.MakeRearSideWindow",
+    "original": "Make 89 Volvo 240 Series Rear Side Window",
+    "translation": "制造89款沃尔沃240系列后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo240.MakeRearWindshield",
+    "original": "Make 89 Volvo 240 Series Sedan Rear Windshield",
+    "translation": "制造89款沃尔沃240系列轿车后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo240.MakeRoofrack",
+    "original": "Make 89 Volvo 245 Wagon Roofrack",
+    "translation": "制造89款沃尔沃245旅行车车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo240.MakeTrunkLid",
+    "original": "Make 89 Volvo 240 Series Sedan Trunk Lid",
+    "translation": "制造89款沃尔沃240系列轿车后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo242.MakeHood",
+    "original": "Make 89 Volvo 242 Turbo Hood",
+    "translation": "制造89款沃尔沃242涡轮增压引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo242.MakeRearSideWindow",
+    "original": "Make 89 Volvo 242 Turbo Rear Side Window",
+    "translation": "制造89款沃尔沃242涡轮增压后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo244.MakeBackSideWindow",
+    "original": "Make 89 Volvo 244 Sedan Back Side Window",
+    "translation": "制造89款沃尔沃244轿车后部侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo244.MakeBackWindowArmor",
+    "original": "Make 89 Volvo 244 Sedan Back Window Metal Armor",
+    "translation": "制造89款沃尔沃244轿车后部车窗金属装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo244.MakeBackWindowWoodenArmor",
+    "original": "Make 89 Volvo 244 Sedan Back Window Wooden Armor",
+    "translation": "制造89款沃尔沃244轿车后部车窗木质装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo245.MakeBackSideWindow",
+    "original": "Make 89 Volvo 245 Wagon Back Side Window",
+    "translation": "制造89款沃尔沃245旅行车后部侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo245.MakeBackWindowArmor",
+    "original": "Make 89 Volvo 245 Wagon Back Window Metal Armor",
+    "translation": "制造89款沃尔沃245旅行车后部车窗金属装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo245.MakeBackWindowWoodenArmor",
+    "original": "Make 89 Volvo 245 Wagon Back Window Wooden Armor",
+    "translation": "制造89款沃尔沃245旅行车后部车窗木质装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo245.MakeRearWindshield",
+    "original": "Make 89 Volvo 245 Wagon Rear Windshield",
+    "translation": "制造89款沃尔沃245旅行车后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo245.MakeRoofrack",
+    "original": "Make 89 Volvo 200 Series Roofrack",
+    "translation": "制造89款沃尔沃200系列车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89volvo245.MakeTrunkLid",
+    "original": "Make 89 Volvo 245 Wagon Trunk Lid",
+    "translation": "制造89款沃尔沃245旅行车尾门",
+    "stage": 1
+  }
+]

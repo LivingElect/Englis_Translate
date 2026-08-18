@@ -1,0 +1,140 @@
+[
+  {
+    "key": "IGUI_VehicleName85buickLeSabreCoupe",
+    "original": "'85 Buick LeSabre Coupe",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehicleName85buickLeSabreSedan",
+    "original": "'85 Buick LeSabre Sedan",
+    "translation": "'85款别克LeSabre轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName85buickLeSabreWagon",
+    "original": "'85 Buick LeSabre Wagon",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehicleName85buickLeSabreWagon2",
+    "original": "'85 Buick LeSabre Wagon",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartGM85Roofrack",
+    "original": "Roofrack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartGM85VinylRoof",
+    "original": "Vinyl Roof Cover",
+    "translation": "乙烯基车顶罩",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartLES85Trunk",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartLES85TrunkWagon",
+    "original": "Trunk Storage",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.85buickLeSabreBumperFront0",
+    "original": "85 Buick LeSabre Front Bumper",
+    "translation": "85款别克LeSabre前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85buickLeSabreBumperFrontA",
+    "original": "85 Buick LeSabre Reinforced Bumper",
+    "translation": "85款别克LeSabre加强型前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85buickLeSabreBumperRear0",
+    "original": "85 Buick LeSabre Rear Bumper",
+    "translation": "85款别克LeSabre后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85buickLeSabreEngineDoor1",
+    "original": "85 Buick LeSabre Hood",
+    "translation": "85款别克LeSabre引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85buickLeSabreMagazine",
+    "original": "85 Buick LeSabre Auto Manual",
+    "translation": "85款别克LeSabre汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85buickLeSabreSeatFront1",
+    "original": "85 Buick LeSabre Front Seat",
+    "translation": "85款别克LeSabre前座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85buickLeSabreSeatRear1",
+    "original": "85 Buick LeSabre Rear Seat",
+    "translation": "85款别克LeSabre后座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.85buickLeSabreTrunkDoor1",
+    "original": "85 Buick LeSabre Trunk Lid",
+    "translation": "85款别克LeSabre后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85buickLeSabre.MakeFrontBumper",
+    "original": "Make 85 Buick LeSabre Front Bumper",
+    "translation": "制造85款别克LeSabre前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85buickLeSabre.MakeFrontSeat",
+    "original": "Make 85 Buick LeSabre Front Seat",
+    "translation": "制造85款别克LeSabre前座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85buickLeSabre.MakeHood",
+    "original": "Make 85 Buick LeSabre Hood",
+    "translation": "制造85款别克LeSabre引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85buickLeSabre.MakeRearBumper",
+    "original": "Make 85 Buick LeSabre Rear Bumper",
+    "translation": "制造85款别克LeSabre后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85buickLeSabre.MakeRearSeat",
+    "original": "Make 85 Buick LeSabre Rear Seat",
+    "translation": "制造85款别克LeSabre后座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85buickLeSabre.MakeReinforcedFrontBumper",
+    "original": "Make 85 Buick LeSabre Reinforced Front Bumper",
+    "translation": "制造85款别克LeSabre加强型前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_85buickLeSabre.MakeTrunkLid",
+    "original": "Make 85 Buick LeSabre Trunk Lid",
+    "translation": "制造85款别克LeSabre后备箱盖",
+    "stage": 1
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "key": "Sandbox_AWCWFAmmoSystem",
+    "original": "AWCWF: Ammo Box System",
+    "translation": "先进武器定制框架：弹药箱系统",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AWCWFAmmoSystemCartridge",
+    "original": "AWCWF: Cartridge Ammo System",
+    "translation": "先进武器定制框架：传统弹壳弹药系统",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AWCWFAmmoSystemCartridge_tooltip",
+    "original": "Cartridge Drop Rate Multiplier  (Default is Uncommon) ",
+    "translation": "传统弹壳弹药的掉落概率倍率 (默认不常见等级)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AWCWFAmmoSystem_tooltip",
+    "original": " Boxed Drop Rate Multiplier  (Default is Rare) ",
+    "translation": "弹药的掉落概率倍率 (默认稀有等级) (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EWFAmmoSystemMFC",
+    "original": "EWF: MicroFusion Ammo Spawns",
+    "translation": "能量武器框架：微型核融合电池弹药",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EWFAmmoSystemMFC_tooltip",
+    "original": "EWF: Feature Enable & Multiplier Settings for Drop Rate <LINE> (Default is Zero.) <LINE> EWF features are considered Experimental By Nature. And Require You to Enable them. ",
+    "translation": "微型核融合电池弹药的生成概率倍率<LINE> (默认完全禁用) <LINE>此为实验性功能，需手动启用",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EWFSettingsEnableExplosiveFirearms",
+    "original": "PFO: Enable Global Explosive Weapon Spawns?",
+    "translation": "辐射计划：启用爆炸类武器生成？",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EWFSettingsFirearms",
+    "original": "EWF: Firearm Enable Table System",
+    "translation": "能量武器框架：武器启用列表系统",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EWFSettingsFirearms_tooltip",
+    "original": "Feature Enable setting For Each EWF Firearm.  (Refer to Spawn Setting Below Each. 0 Is Disabled.) ",
+    "translation": "每把能量武器的独立启用设置 (参见下方生成设置，0为禁用)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EWFSettingsLAER",
+    "original": "EWF: Enable Firearm: LAER ? ",
+    "translation": "能量武器框架：启用武器：激光电弧发射器？",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EWFSettingsLAER_tooltip",
+    "original": "Feature Enable setting For LAER EWF Firearm.  (Default is Off) ",
+    "translation": "激光电弧发射器的启用设置 (默认关闭)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EWFSettingsMusket",
+    "original": "EWF: Enable Firearm: Laser Musket ? ",
+    "translation": "能量武器框架：启用武器：激光毛瑟枪？",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EWFSettingsMusket_tooltip",
+    "original": "Feature Enable setting For Laser Musket EWF Firearm.  (Default is Off) ",
+    "translation": "激光毛瑟枪的启用设置 (默认关闭)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EWFSettingsOptionExplosiveFirearms",
+    "original": "PFO: Explosive Weapons Control Panel",
+    "translation": "能量武器框架：爆炸性武器控制面板",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EWFSettingsOptionExplosiveFirearms_tooltip",
+    "original": "PFO: Feature Enable & Multiplier Settings for Explosive Gear & Rates <LINE> (Default is Zero.) <LINE> Explosive features are considered Experimental By Nature. And Require You to Enable them. ",
+    "translation": "爆炸类武器及其掉落率的全局开关与倍率设置<LINE> (默认完全禁用) <LINE>警告：此为实验性功能，需手动启用",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EWFSettingsRCW",
+    "original": "EWF: Enable Firearm: RCW ? ",
+    "translation": "能量武器框架：启用电磁线圈武器？",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EWFSettingsRCW_tooltip",
+    "original": "Feature Enable setting For LAER EWF Firearm.  (Default is Off) ",
+    "translation": "旋转激光枪的启用设置 (默认关闭)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EWFSpawnSettingsLAER",
+    "original": "EWF: LAER Spawn % Modifier",
+    "translation": "能量武器框架：激光电弧发射器生成概率修正",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EWFSpawnSettingsLAER_tooltip",
+    "original": " Default Is 0. <LINE> (When Enabled Set to 0.0003 or Rarer. For Best Effect ) ",
+    "translation": "默认值为0<LINE> (启用时建议设为0.0003或更低)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EWFSpawnSettingsMusket",
+    "original": "EWF: Laser Musket Spawn % Modifier",
+    "translation": "能量武器框架：激光毛瑟枪生成概率修正",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EWFSpawnSettingsMusket_tooltip",
+    "original": " Default Is 0. <LINE> (When Enabled Set to 0.0003 or Rarer. For Best Effect ) ",
+    "translation": "默认值为0<LINE> (启用时建议设为0.0003或更低)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EWFSpawnSettingsRCW",
+    "original": "EWF: RCW Spawn % Modifier",
+    "translation": "能量武器框架：旋转激光枪生成概率修正",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EWFSpawnSettingsRCW_tooltip",
+    "original": " Default Is 0. <LINE> (When Enabled Set to 0.0003 or Rarer. For Best Effect ) ",
+    "translation": "默认值为0<LINE> (启用时建议设为0.0003或更低)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PFOAWCWFPartsDropRate",
+    "original": "PFO AWCWF Parts Drop Rate",
+    "translation": "辐射计划：先进武器定制框架零件掉落率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PFOAWCWFPartsDropRate_tooltip",
+    "original": " AWCWF Parts Replacements Drop Rate Multiplier (Default is Rare) ",
+    "translation": "先进武器定制框架替换零件的掉落概率倍率 (默认稀有等级)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PFOCommonDropRate",
+    "original": "PFO Common Drop Rate",
+    "translation": "辐射计划：普通物品掉落率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PFOCommonDropRate_tooltip",
+    "original": "Drop Rate Multiplier For ALL Basic items at once.",
+    "translation": "所有基础物品的全局掉落概率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PFOMegaRareDropRate",
+    "original": "PFO Mega Rare Drop Rate",
+    "translation": "辐射计划：极度稀有物品掉落率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PFOMegaRareDropRate_tooltip",
+    "original": "Mega Rare Drop Rate Multiplier (Default is Very Rare) ",
+    "translation": "极度稀有物品的掉落概率倍率 (默认非常稀有等级)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PFORareDropRate",
+    "original": "PFO Rare Drop Rate",
+    "translation": "辐射计划：稀有物品掉落率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PFORareDropRate_tooltip",
+    "original": "Drop Rate Multiplier  (Default is Rare) ",
+    "translation": "稀有物品的掉落概率倍率 (默认稀有等级)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PFOWildWasteland",
+    "original": "PFO: A Wild Wasteland",
+    "translation": "辐射计划：狂野废土模式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PFOWildWastelandAlt",
+    "original": "PFO: Settings Coming Soon.",
+    "translation": "辐射计划：功能即将开放",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PFOWildWastelandAlt_tooltip",
+    "original": "PFO: Settings Coming Soon. Check back Later",
+    "translation": "该功能正在开发中，请等待后续更新",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PFOWildWasteland_tooltip",
+    "original": "Drop Rate Multiplier For Unique & Odd Weaponry (Default is 0.0003) Modify At Your Own Risk. ",
+    "translation": "独特/奇异武器的掉落概率倍率 (默认0.0003) <LINE>警告：调整此数值可能影响游戏平衡",
+    "stage": 1
+  }
+]

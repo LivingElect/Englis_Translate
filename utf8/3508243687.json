@@ -1,0 +1,278 @@
+[
+  {
+    "key": "ItemName_Base.NCR_Wasteland",
+    "original": "Wasteland Gear Digest",
+    "translation": "废土装备手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_NCRTrooperPack.Shoes_ArmyBootsDesert",
+    "original": "NCR Trooper Boots",
+    "translation": "NCR 士兵靴",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_NCRTrooperPack.bandolier_ncrtrooper",
+    "original": "NCR Trooper Bandolier",
+    "translation": "NCR 士兵弹药带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_NCRTrooperPack.belt_ncrtrooper",
+    "original": "NCR Trooper Belt",
+    "translation": "NCR 士兵腰带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_NCRTrooperPack.beret_firstrecon",
+    "original": "NCR First Recon Beret",
+    "translation": "NCR 贝雷帽[第一侦察兵]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_NCRTrooperPack.beret_ncrarmy",
+    "original": "NCR Beret",
+    "translation": "NCR 贝雷帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_NCRTrooperPack.gloves_ncrtrooper",
+    "original": "NCR Trooper Gloves",
+    "translation": "NCR 士兵手套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_NCRTrooperPack.goggles_ncrtrooper",
+    "original": "NCR Goggles",
+    "translation": "NCR 护目镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_NCRTrooperPack.gogglesup_ncrtrooper",
+    "original": "NCR Goggles",
+    "translation": "NCR 护目镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_NCRTrooperPack.helmet_ncrtrooper",
+    "original": "NCR Trooper Helmet",
+    "translation": "NCR士兵制式头盔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_NCRTrooperPack.jacket_ncrtrooper",
+    "original": "NCR Trooper Jacket",
+    "translation": "NCR 士兵夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_NCRTrooperPack.mantle_ncrtrooper",
+    "original": "NCR Trooper Mantle",
+    "translation": "NCR 士兵披风",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_NCRTrooperPack.mask_ncrtrooper",
+    "original": "NCR Trooper Scarf",
+    "translation": "NCR 士兵围巾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_NCRTrooperPack.pants_ncrtrooper",
+    "original": "NCR Trooper Pants",
+    "translation": "NCR 士兵长裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_NCRTrooperPack.scarf_ncrtrooper",
+    "original": "NCR Trooper Scarf",
+    "translation": "NCR 士兵围巾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_NCRTrooperPack.vest_ncrtrooper",
+    "original": "NCR Trooper Vest",
+    "translation": "NCR 士兵背心",
+    "stage": 1
+  },
+  {
+    "key": "NCR_MakeTrooperGoogles",
+    "original": "Make NCR Trooper Googles",
+    "translation": "制作 NCR 士兵护目镜",
+    "stage": 1
+  },
+  {
+    "key": "NCR_MakeTrooperHelmet",
+    "original": "Make NCR Helmet",
+    "translation": "制作NCR头盔",
+    "stage": 1
+  },
+  {
+    "key": "NCR_Mantle",
+    "original": "Sew NCR Mantle",
+    "translation": "缝制 NCR 披风",
+    "stage": 1
+  },
+  {
+    "key": "NCR_SewArmyBeret",
+    "original": "Sew NCR Army Beret",
+    "translation": "缝制 NCR军贝雷帽",
+    "stage": 1
+  },
+  {
+    "key": "NCR_SewBandolier",
+    "original": "Sew NCR Bandolier",
+    "translation": "缝制 NCR子弹带",
+    "stage": 1
+  },
+  {
+    "key": "NCR_SewBelt",
+    "original": "Sew NCR Belt",
+    "translation": "缝制 NCR腰带",
+    "stage": 1
+  },
+  {
+    "key": "NCR_SewBoots",
+    "original": "Sew NCR Boots",
+    "translation": "缝制 NCR军靴",
+    "stage": 1
+  },
+  {
+    "key": "NCR_SewFirstReconBeret",
+    "original": "Sew NCR First Recon Beret",
+    "translation": "缝制 NCR第一侦查营贝雷帽",
+    "stage": 1
+  },
+  {
+    "key": "NCR_SewLeatherGloves",
+    "original": "Sew NCR Leather Gloves",
+    "translation": "缝制 NCR 皮手套",
+    "stage": 1
+  },
+  {
+    "key": "NCR_SewMantle",
+    "original": "Sew NCR Mantle",
+    "translation": "缝制 NCR护肩",
+    "stage": 1
+  },
+  {
+    "key": "NCR_SewNeckguard",
+    "original": "Sew NCR Scarf",
+    "translation": "缝制 NCR围巾",
+    "stage": 1
+  },
+  {
+    "key": "NCR_SewTrooperJacket",
+    "original": "Sew NCR Trooper Jacket",
+    "translation": "缝制 NCR士兵夹克",
+    "stage": 1
+  },
+  {
+    "key": "NCR_SewTrooperPants",
+    "original": "Sew NCR Trooper Pants",
+    "translation": "缝制 NCR士兵长裤",
+    "stage": 1
+  },
+  {
+    "key": "NCR_SewTroopervest",
+    "original": "Sew NCR Trooper Vest",
+    "translation": "缝制 NCR士兵背心",
+    "stage": 1
+  },
+  {
+    "key": "NCR_troopergoogles",
+    "original": "Make NCR Trooper Googles",
+    "translation": "制作NCR护目镜",
+    "stage": 1
+  },
+  {
+    "key": "NCR_troopervest",
+    "original": "Sew NCR Trooper Vest",
+    "translation": "缝制 NCR士兵背心",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_NCR_MakeTrooperGoogles",
+    "original": "NCR_Make Trooper Googles",
+    "translation": "制作 NCR 士兵护目镜",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_NCR_MakeTrooperHelmet",
+    "original": "NCR_Make Trooper Helmet",
+    "translation": "制作 NCR 士兵头盔",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_NCR_SewArmyBeret",
+    "original": "NCR_Sew Army Beret",
+    "translation": "缝制 NCR 军队贝雷帽",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_NCR_SewBandolier",
+    "original": "NCR_Sew Bandolier",
+    "translation": "缝制 NCR 弹药带",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_NCR_SewBelt",
+    "original": "NCR_Sew Belt",
+    "translation": "缝制 NCR 腰带",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_NCR_SewBoots",
+    "original": "NCR_Sew Boots",
+    "translation": "缝制 NCR 靴子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_NCR_SewFirstReconBeret",
+    "original": "NCR_Sew First Recon Beret",
+    "translation": "缝制 NCR 贝雷帽[第一侦察兵]",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_NCR_SewLeatherGloves",
+    "original": "NCR_Sew Leather Gloves",
+    "translation": "缝制 NCR 皮手套",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_NCR_SewMantle",
+    "original": "NCR_Sew Mantle",
+    "translation": "缝制 NCR 披风",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_NCR_SewNeckguard",
+    "original": "NCR_Sew Neckguard",
+    "translation": "缝制 NCR 颈部护具",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_NCR_SewTrooperJacket",
+    "original": "NCR_Sew Trooper Jacket",
+    "translation": "缝制 NCR 士兵夹克",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_NCR_SewTrooperPants",
+    "original": "NCR_Sew Trooper Pants",
+    "translation": "缝制 NCR 士兵长裤",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_NCR_SewTroopervest",
+    "original": "NCR_Sew Troopervest",
+    "translation": "缝制 NCR 士兵背心",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_NCR_Wasteland",
+    "original": "DIY Desert Armor for the Pre-Apocalypse Man.<br>Why wait for the bombs to drop? Start crafting now!",
+    "translation": "为末日生存者设计的DIY沙漠装甲<br>为什么要等炸弹落下？现在就开始制作！",
+    "stage": 1
+  }
+]

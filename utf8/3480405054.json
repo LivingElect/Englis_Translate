@@ -1,0 +1,3020 @@
+[
+  {
+    "key": "ContextMenu_S4_ATM_Use",
+    "original": "Use ATM",
+    "translation": "使用ATM",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_S4_AirDrop_Open",
+    "original": "Open Supply Box",
+    "translation": "打开空投箱",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_S4_BuyBox_Open",
+    "original": "Open Delivery Box",
+    "translation": "打开收货箱",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_S4_Cash_Check",
+    "original": "Check Cash",
+    "translation": "检查现金",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_S4_Cash_Check_All",
+    "original": "Check All Cash",
+    "translation": "检查全部现金",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_S4_Com_CardReader_Install",
+    "original": "Install Card Reader",
+    "translation": "安装读卡器",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_S4_Com_On",
+    "original": "Turn on Computer",
+    "translation": "启动电脑",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_S4_Com_PowerBar_Install",
+    "original": "Install Power Bar for Computer",
+    "translation": "安装电脑电源条",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_S4_Com_Satellite_Install",
+    "original": "Connect Satellite Antenna",
+    "translation": "连接卫星天线",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_S4_Com_Use",
+    "original": "Use Computer",
+    "translation": "使用电脑",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_S4_PostBox_Sell",
+    "original": "Put Item in Sale Box",
+    "translation": "放入寄售箱",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_S4_Signal_Install",
+    "original": "Install Signal",
+    "translation": "安装信号器",
+    "stage": 1
+  },
+  {
+    "key": "HIND_AirDrop_NotDrop1",
+    "original": "<bzzt..> There won't be enough supplies tomorrow... <bzzt..>",
+    "translation": "<滋滋..> 明天的补给物资不足... <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_AirDrop_NotDrop2",
+    "original": "<bzzt..> No supplies are scheduled... <bzzt..>",
+    "translation": "<滋滋..> 没有空投计划... <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_AirDrop_TodayDrop",
+    "original": "<bzzt..> Supplies will be dropped tomorrow... <bzzt..>",
+    "translation": "<滋滋..> 空投物资将于明天投放... <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_Area_Brandenburg",
+    "original": "<bzzt..> Supplies will be dropped in Brandenburg... <bzzt..>",
+    "translation": "<滋滋..> 物资将投放在勃兰登堡... <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_Area_EchoCreek",
+    "original": "<bzzt..> Supplies will be dropped in Echo Creek... <bzzt..>",
+    "translation": "<滋滋..> 物资将投放在回声溪... <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_Area_Ekron",
+    "original": "<bzzt..> Supplies will be dropped in Ekron... <bzzt..>",
+    "translation": "<滋滋..> 物资将投放在伊克伦... <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_Area_Fail1",
+    "original": "<bzzt..> We performed a reconnaissance for tomorrow's supply drop but... <bzzt..>",
+    "translation": "<滋滋..> 我们对明天的空投地点进行了侦察，但是... <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_Area_Fail2",
+    "original": "<bzzt..> We couldn't find a suitable drop location... <bzzt..>",
+    "translation": "<滋滋..> 未能找到合适的投放地点... <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_Area_Fail3",
+    "original": "<bzzt..> Therefore, there will be no supply drop tomorrow. <bzzt..>",
+    "translation": "<滋滋..> 因此，明天将没有空投。 <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_Area_FallasLake",
+    "original": "<bzzt..> Supplies will be dropped in Fallas Lake... <bzzt..>",
+    "translation": "<滋滋..> 物资将投放在法拉斯湖... <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_Area_Irvington",
+    "original": "<bzzt..> Supplies will be dropped in Irvington... <bzzt..>",
+    "translation": "<滋滋..> 物资将投放在欧文顿... <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_Area_Louisville",
+    "original": "<bzzt..> Supplies will be dropped in Louisville... <bzzt..>",
+    "translation": "<滋滋..> 物资将投放在路易斯维尔... <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_Area_MarchRidge",
+    "original": "<bzzt..> Supplies will be dropped in March Ridge... <bzzt..>",
+    "translation": "<滋滋..> 物资将投放在马奇里奇... <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_Area_Muldraugh",
+    "original": "<bzzt..> Supplies will be dropped in Muldraugh... <bzzt..>",
+    "translation": "<滋滋..> 物资将投放在莫德劳... <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_Area_ReXYZ",
+    "original": "<bzzt..> Repeating the message... <bzzt..>",
+    "translation": "<滋滋..> 重复广播... <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_Area_Riverside",
+    "original": "<bzzt..> Supplies will be dropped in Riverside... <bzzt..>",
+    "translation": "<滋滋..> 物资将投放在河畔镇... <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_Area_Rosewood",
+    "original": "<bzzt..> Supplies will be dropped in Rosewood... <bzzt..>",
+    "translation": "<滋滋..> 物资将投放在罗斯伍德... <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_Area_WestPoint",
+    "original": "<bzzt..> Supplies will be dropped in West Point... <bzzt..>",
+    "translation": "<滋滋..> 物资将投放在西点镇... <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_Area_XYZ",
+    "original": "<bzzt..> Coordinates are X: %d, Y: %d ... <bzzt..>",
+    "translation": "<滋滋..> 坐标 X: %d, Y: %d ... <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_DropType",
+    "original": "<bzzt..> The supply drop includes... <bzzt..>",
+    "translation": "<滋滋..> 空投物资包括... <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_DropType_Ammo",
+    "original": "<bzzt..> Ammunition... <bzzt..>",
+    "translation": "<滋滋..> 弹药... <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_DropType_Book",
+    "original": "<bzzt..> Books... <bzzt..>",
+    "translation": "<滋滋..> 书籍... <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_DropType_Etc",
+    "original": "<bzzt..> Miscellaneous items... <bzzt..>",
+    "translation": "<滋滋..> 杂项物资... <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_DropType_Food",
+    "original": "<bzzt..> Food... <bzzt..>",
+    "translation": "<滋滋..> 食物... <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_DropType_Materials",
+    "original": "<bzzt..> Construction materials... <bzzt..>",
+    "translation": "<滋滋..> 建筑材料... <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_DropType_Medical",
+    "original": "<bzzt..> Medical supplies... <bzzt..>",
+    "translation": "<滋滋..> 医疗用品... <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_DropType_Weapon",
+    "original": "<bzzt..> Weapons and ammunition... <bzzt..>",
+    "translation": "<滋滋..> 武器和弹药... <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_Intro1",
+    "original": "<bzzt..> Hello. This is Jondo from HIND. <bzzt..>",
+    "translation": "<滋滋..> 喂？这里是HIND公司的琼多。 <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "HIND_Intro2",
+    "original": "<bzzt..> We will begin today's radio transmission. <bzzt..>",
+    "translation": "<滋滋..> 现在开始今日的无线电广播。 <滋滋..>",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_All",
+    "original": "View All",
+    "translation": "全部",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Money",
+    "original": "Cash",
+    "translation": "现金",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Reg",
+    "original": "Registered Items",
+    "translation": "已注册物品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Balance",
+    "original": "Balance Inquiry",
+    "translation": "余额查询",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Balance_Info",
+    "original": "Card Balance",
+    "translation": "卡片余额",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Cancel",
+    "original": "Cancel",
+    "translation": "取消",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Clear",
+    "original": "Clear All",
+    "translation": "清空",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_CompleteMsg_Deposit",
+    "original": "Deposit completed.",
+    "translation": "存款完成",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_CompleteMsg_MainCard",
+    "original": "This card has been set as the main account.",
+    "translation": "已设为主账户卡片",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_CompleteMsg_Password_Change",
+    "original": "Password changed.",
+    "translation": "密码修改成功",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_CompleteMsg_Password_OK",
+    "original": "Password verified.",
+    "translation": "密码验证成功",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_CompleteMsg_Password_Setting",
+    "original": "Password set.",
+    "translation": "密码设置成功",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_CompleteMsg_ReturnCard",
+    "original": "Card removed.",
+    "translation": "卡片已取出",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_CompleteMsg_Transfer",
+    "original": "Transfer completed.",
+    "translation": "转账完成",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_CompleteMsg_Withdraw",
+    "original": "Withdrawal completed.",
+    "translation": "取款完成",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Deposit",
+    "original": "Deposit",
+    "translation": "存款",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Deposit_InsertBox",
+    "original": "Cash Insertion Slot",
+    "translation": "现金插入口",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Deposit_InsertCash",
+    "original": "Inserted Cash",
+    "translation": "已插入现金",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Deposit_Ok",
+    "original": "Deposit",
+    "translation": "存款",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Exit",
+    "original": "Exit",
+    "translation": "退出",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Home",
+    "original": "Welcome to ZomBank.",
+    "translation": "欢迎来到佐姆银行",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Info_Balance",
+    "original": "The balance of %s's card (Card Number: %d) is as follows.",
+    "translation": "%s的卡片余额 (卡号: %d)如下",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Info_Check",
+    "original": "Please enter the password.",
+    "translation": "请输入密码",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Info_Deposit",
+    "original": "Please insert the cash into the cash insertion slot below.",
+    "translation": "请将现金放入下方的现金插入口",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Info_First",
+    "original": "Please enter the password to set.",
+    "translation": "请输入要设置的密码",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Info_FirstCheck",
+    "original": "Please re-enter the password to set.",
+    "translation": "请再次输入要设置的密码",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Info_Home",
+    "original": "Please select a menu to use.",
+    "translation": "请选择要使用的菜单",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Info_MainCard",
+    "original": "Do you want to set this card as your main account?",
+    "translation": "是否将此卡设为主账户？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Info_New",
+    "original": "Please enter the new password to change.",
+    "translation": "请输入要修改的新密码",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Info_NewCheck",
+    "original": "Please re-enter the new password.",
+    "translation": "请再次输入新密码",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Info_TransferCard",
+    "original": "Select the recipient and enter the transfer amount.",
+    "translation": "选择收款人并输入转账金额",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Info_TransferCash",
+    "original": "Select the recipient and insert the cash into the cash insertion slot below.",
+    "translation": "选择收款人并将现金放入插入口",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Info_Withdraw",
+    "original": "Please enter the amount you want to withdraw.",
+    "translation": "请输入取款金额",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_MainCard",
+    "original": "Set Main Account",
+    "translation": "设置主账户",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Money_Value",
+    "original": "$ %s",
+    "translation": "$ %s",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_Deposit_Action",
+    "original": "Depositing...",
+    "translation": "存款中...",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_Deposit_NoCash",
+    "original": "No cash inserted. Please insert cash into the cash slot.",
+    "translation": "未插入现金，请放入现金",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_EmptyCart",
+    "original": "The shopping cart is empty.",
+    "translation": "购物车为空",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_EntryZero",
+    "original": "Invalid amount entered.",
+    "translation": "输入金额无效",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_Error",
+    "original": "Error: ",
+    "translation": "错误：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_LowBalance",
+    "original": "Insufficient card balance.",
+    "translation": "卡片余额不足",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_MainCard_Master",
+    "original": "You cannot set a card you do not own as your main account.",
+    "translation": "不能将非本人卡片设为主账户",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_NewPassword_Sync",
+    "original": "The new password does not match.",
+    "translation": "新密码不匹配",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_NotCardPassword",
+    "original": "Card password verification is required.",
+    "translation": "需要验证卡片密码",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_NotCardPasswordTry",
+    "original": "Check the password and try again.",
+    "translation": "请检查密码后重试",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_NotCardReaderInstall",
+    "original": "Card reader is not installed.",
+    "translation": "读卡器未安装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_NotDeliveryAddress",
+    "original": "No delivery address set.",
+    "translation": "未设置送货地址",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_NotDeliveryAddressTry",
+    "original": "Please install the signal device to set the delivery address.",
+    "translation": "请安装信号设备设置送货地址",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_NotInvItems",
+    "original": "Not enough items in inventory.",
+    "translation": "物品栏物品不足",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_NotMainCard",
+    "original": "No main account set to receive the payment.",
+    "translation": "未设置收款主账户",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_NotShopBuyAuthority",
+    "original": "Not enough purchase level to buy this item.",
+    "translation": "购买权限不足",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_NotShopInsertCard",
+    "original": "The card required for payment is not inserted.",
+    "translation": "未插入支付用卡片",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_NotShopSellAuthority",
+    "original": "Not enough sell level to sell this item.",
+    "translation": "出售 权限不足",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_NotShopStock",
+    "original": "The item is out of stock in the shop.",
+    "translation": "商店无该商品库存",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_Password_Fail",
+    "original": "Incorrect password.",
+    "translation": "密码错误",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_Password_Max",
+    "original": "Password cannot exceed 4 characters.",
+    "translation": "密码不能超过4个字符",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_Password_Min",
+    "original": "Password must be 4 characters long.",
+    "translation": "密码必须为4个字符",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_Password_None",
+    "original": "Password cannot contain spaces.",
+    "translation": "密码不能包含空格",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_Password_Sync",
+    "original": "The password to change does not match.",
+    "translation": "修改密码不匹配",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_Transfer_Action",
+    "original": "Transferring...",
+    "translation": "转账中...",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_Transfer_ReceiverFail",
+    "original": "No recipient selected.",
+    "translation": "未选择收款人",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_Username_Fail",
+    "original": "Username does not match.",
+    "translation": "用户名不匹配",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Msg_Withdraw_Action",
+    "original": "Withdrawing...",
+    "translation": "取款中...",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Ok",
+    "original": "OK",
+    "translation": "确定",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_PasswordChange",
+    "original": "Change Password",
+    "translation": "修改密码",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Password_Check",
+    "original": "Check Password",
+    "translation": "验证密码",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Password_First",
+    "original": "Set Initial Password",
+    "translation": "设置初始密码",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Password_FirstCheck",
+    "original": "Confirm Initial Password",
+    "translation": "确认初始密码",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Password_New",
+    "original": "Change Password",
+    "translation": "修改密码",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Password_NewCheck",
+    "original": "Confirm New Password",
+    "translation": "确认新密码",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Receiver_Value",
+    "original": "%s [Card Number: %d]",
+    "translation": "%s [卡号: %d]",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Setting",
+    "original": "Settings",
+    "translation": "设置",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Title",
+    "original": "ATM",
+    "translation": "ATM",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Transfer",
+    "original": "Transfer",
+    "translation": "转账",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Transfer_Card",
+    "original": "(Card) Account Transfer",
+    "translation": " (卡片)账户转账",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Transfer_Cash",
+    "original": "(Cash) Account Transfer",
+    "translation": " (现金)账户转账",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Transfer_Ok",
+    "original": "Transfer",
+    "translation": "转账",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Transfer_Receiver",
+    "original": "Receiver",
+    "translation": "收款人",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Transfer_SendMoney",
+    "original": "Transfer Amount",
+    "translation": "转账金额",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Undo",
+    "original": "Home Screen",
+    "translation": "返回主屏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Withdraw",
+    "original": "Withdraw",
+    "translation": "取款",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Withdraw_Box",
+    "original": "Withdrawal Amount",
+    "translation": "取款金额",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Withdraw_Cash",
+    "original": "Withdrawable Amount",
+    "translation": "可取金额",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Withdraw_Ok",
+    "original": "Withdraw",
+    "translation": "取款",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_BJ_Msg_Betting",
+    "original": "The bet amount is more than the card balance.",
+    "translation": "下注金额超过卡片余额",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_BJ_Msg_Lack_Balance",
+    "original": "Insufficient balance",
+    "translation": "余额不足",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_BJ_Msg_NotInsertCard",
+    "original": "No card inserted for betting.",
+    "translation": "未插入下注用卡片",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Bank_AccountActivity",
+    "original": "History",
+    "translation": "交易记录",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Bank_AllFilter",
+    "original": "All history",
+    "translation": "全部记录",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Bank_Btn_AllFilter",
+    "original": "View all",
+    "translation": "查看全部",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Bank_Btn_DepositFilter",
+    "original": "View deposits only",
+    "translation": "只看存款",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Bank_Btn_FirstPage",
+    "original": "Go to the first page",
+    "translation": "前往首页",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Bank_Btn_LastPage",
+    "original": "Go to the last page",
+    "translation": "前往末页",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Bank_Btn_RemoveCard",
+    "original": "Remove card",
+    "translation": "注销卡片",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Bank_Btn_ReplacementCard",
+    "original": "Replacemen card",
+    "translation": "补办卡片",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Bank_Btn_WithdrawFilter",
+    "original": "View withdrawals only",
+    "translation": "只看取款",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Bank_DepositFilter",
+    "original": "Deposit history",
+    "translation": "存款记录",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Bank_Home",
+    "original": "Home",
+    "translation": "主页",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Bank_Msg_DeliveryFail",
+    "original": "There is no signal device installed near the computer.",
+    "translation": "电脑附近没有安装信号设备。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Bank_Msg_DeliveryFailTry",
+    "original": "Please use a computer near the signal device or install the signal device nearby.",
+    "translation": "请在信号设备附近使用电脑或在当前位置安装信号设备。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Bank_Msg_Home1",
+    "original": "Welcome to ZomBank, %s.",
+    "translation": "欢迎来到佐姆银行，%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Bank_Msg_Home2",
+    "original": "ZomBank will safely store and manage your assets.",
+    "translation": "佐姆银行将安全地保管和管理您的资产。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Bank_Msg_Home3",
+    "original": "Currently, ZomBank offers services such as money transfer, transaction history inquiries, card cancellation, and reissuance.",
+    "translation": "目前，佐姆银行提供转账、交易记录查询、卡片注销和补办等服务。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Bank_Msg_Home4",
+    "original": "We will continue to strive to provide even better service quality.",
+    "translation": "我们将继续努力，为您提供更优质的服务。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Bank_Msg_Remove1",
+    "original": "Do you want to remove this card?",
+    "translation": "您确定要注销这张卡吗？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Bank_Msg_Remove2",
+    "original": "All card information will be deleted and the balance will not be refunded.",
+    "translation": "所有卡片信息将被删除，卡内余额不予退还。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Bank_Msg_Remove3",
+    "original": "Even if you have the physical card, it will be unusable as the information is deleted.",
+    "translation": "即使您持有实体卡，由于信息已被删除，该卡也将无法使用。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Bank_Msg_Replacement1",
+    "original": "Do you want to replacemen this card? A replacemen fee of 10% of the card balance will be added.",
+    "translation": "您确定要补办此卡吗？将收取卡片余额的10%作为补办费用。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Bank_Msg_Replacement2",
+    "original": "The replacemen will be delivered to a nearby delivery address within 2 hours. replacemen is not possible if you are not near the delivery address.",
+    "translation": "补办的卡片将在2小时内送达附近的收货地址。若您不在收货地址附近，则无法补办。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Bank_Msg_Replacement3",
+    "original": "The old card will become unusable and a new card will be issued and delivered.",
+    "translation": "旧卡将失效，新卡将被签发并配送。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Bank_MyProfile",
+    "original": "My Profile",
+    "translation": "我的账户",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Bank_Transfer",
+    "original": "Transfer",
+    "translation": "转账",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Bank_WithdrawFilter",
+    "original": "Withdrawal history",
+    "translation": "取款记录",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_BlackJack_Betting",
+    "original": "Bet Amount",
+    "translation": "下注金额",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_BlackJack_DealerBusts",
+    "original": "Congratulations! You won due to the dealer busting.",
+    "translation": "恭喜！庄家爆牌你赢了",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_BlackJack_DealerPoint",
+    "original": "Dealer's Card Total",
+    "translation": "庄家手牌总数",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_BlackJack_DoubleDown",
+    "original": "Double Down",
+    "translation": "双倍下注",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_BlackJack_GameRestart",
+    "original": "Restart Game",
+    "translation": "重新开始",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_BlackJack_GameStart",
+    "original": "Start Game",
+    "translation": "开始游戏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_BlackJack_Hit",
+    "original": "Hit",
+    "translation": "要牌",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_BlackJack_PlayerBusts",
+    "original": "Oh no! You lost due to a bust.",
+    "translation": "糟糕！你爆牌输了",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_BlackJack_PlayerLose",
+    "original": "Oh no! You lost to the dealer.",
+    "translation": "糟糕！你输给了庄家",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_BlackJack_PlayerWin",
+    "original": "Congratulations! You won against the dealer.",
+    "translation": "恭喜！你战胜了庄家",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_BlackJack_Point",
+    "original": "My Card Total",
+    "translation": "我的手牌总数",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_BlackJack_Stand",
+    "original": "Stand",
+    "translation": "停牌",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_BlackJack_Total",
+    "original": "Total Profit",
+    "translation": "总盈利",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_COM_AM",
+    "original": "AM",
+    "translation": "上午",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_COM_PM",
+    "original": "PM",
+    "translation": "下午",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_CardReader_Insert",
+    "original": "Inserted",
+    "translation": "已插入",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_CardReader_Install",
+    "original": "Available",
+    "translation": "可用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_CardReader_NeedNetwork",
+    "original": "Internet connection required",
+    "translation": "需要互联网连接",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_CardReader_UnInsert",
+    "original": "Empty",
+    "translation": "空置",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_CardReader_UnInstall",
+    "original": "Device Not Installed",
+    "translation": "设备未安装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Cart_Buy",
+    "original": "Buy",
+    "translation": "购买",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Cart_BuyCart",
+    "original": "Purchase Cart",
+    "translation": "购买清单",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Cart_BuyInfo",
+    "original": "Item Price: $ %s / Stock: %s items / Discount Rate: %s",
+    "translation": "物品价格：$ %s / 库存：%s件 / 折扣率：%s",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Cart_Change",
+    "original": "Change",
+    "translation": "修改",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Cart_Delivery",
+    "original": "Delivery Address",
+    "translation": "送货地址",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Cart_DisplayName",
+    "original": "Item Name: %s",
+    "translation": "物品名称：%s",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Cart_NormalDelivery",
+    "original": "Standard Delivery (Fee: $ %s)",
+    "translation": "标准配送 (运费：$ %s)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Cart_QuickDelivery",
+    "original": "Rocket Delivery (Fee: $ %s)",
+    "translation": "火箭配送 (运费：$ %s)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Cart_Remove",
+    "original": "Remove from Cart",
+    "translation": "移出清单",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Cart_Sell",
+    "original": "Sell",
+    "translation": "出售 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Cart_SellCart",
+    "original": "Sale Cart",
+    "translation": "出售 清单",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Cart_SellInfo",
+    "original": "Sell Price: $ %s / Inventory: %s items / Commission: %s",
+    "translation": "出售 价格：$ %s / 库存：%s件 / 手续费：%s",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Cart_TotalAmount",
+    "original": "Total Item Quantity: %s items",
+    "translation": "总物品数量：%s件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Cart_TotalBuy",
+    "original": "Total Purchase Price: $ %s",
+    "translation": "总购买价：$ %s",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Cart_TotalBuyPrice",
+    "original": "Total Item Price: $ %s",
+    "translation": "总物品价格：$ %s",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Cart_TotalSell",
+    "original": "Total Sale Price: $ %s",
+    "translation": "总出售价：$ %s",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Cart_TotalSellPrice",
+    "original": "Total Sale Price: $ %s",
+    "translation": "总出售价格：$ %s",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Com_Btn_Buy",
+    "original": "Buy",
+    "translation": "购买",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Com_Btn_Cancel",
+    "original": "Cancel",
+    "translation": "取消",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Com_Btn_CardChnage",
+    "original": "Change Card",
+    "translation": "更换卡片",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Com_Btn_CardInsert",
+    "original": "Insert Card",
+    "translation": "插入卡片",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Com_Btn_CardReturn",
+    "original": "Remove Card",
+    "translation": "取出卡片",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Com_Btn_OK",
+    "original": "OK",
+    "translation": "确定",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Com_Btn_Sell",
+    "original": "Sell",
+    "translation": "出售 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Com_Msg_Error",
+    "original": "Error",
+    "translation": "错误",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Hide_Password",
+    "original": "Hide Password",
+    "translation": "隐藏密码",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ItemCat_All",
+    "original": "View All",
+    "translation": "全部",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ItemCat_AllView",
+    "original": "All Sales List",
+    "translation": "全部销售列表",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ItemCat_Ammo",
+    "original": "Ammunition",
+    "translation": "弹药",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ItemCat_Books",
+    "original": "Books, Magazines",
+    "translation": "书籍杂志",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ItemCat_Clothing",
+    "original": "Clothing",
+    "translation": "服装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ItemCat_Etc",
+    "original": "Miscellaneous",
+    "translation": "其他",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ItemCat_Favorite",
+    "original": "Favorite Items",
+    "translation": "收藏物品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ItemCat_Food",
+    "original": "Food",
+    "translation": "食物",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ItemCat_GunParts",
+    "original": "Gun Parts",
+    "translation": "枪械零件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ItemCat_HandGun",
+    "original": "Handgun",
+    "translation": "手枪",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ItemCat_HotItem",
+    "original": "Recommended Items",
+    "translation": "推荐物品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ItemCat_InvItem",
+    "original": "Sellable Items",
+    "translation": "可出售物品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ItemCat_Medical",
+    "original": "Medical",
+    "translation": "医疗",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ItemCat_Rifle",
+    "original": "Rifle",
+    "translation": "步枪",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ItemCat_Shotgun",
+    "original": "Shotgun",
+    "translation": "霰弹枪",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ItemCat_Tools",
+    "original": "Tools",
+    "translation": "工具",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ItemCat_VehicleParts",
+    "original": "Vehicle Parts",
+    "translation": "车辆零件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Item_CardNumber",
+    "original": "[Card Number: %d]",
+    "translation": "[卡号：%d]",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Item_CreditCard",
+    "original": "Credit Card: %s",
+    "translation": "信用卡：%s",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Item_Unused",
+    "original": "[Unused]",
+    "translation": "[未使用]",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_CardBalance",
+    "original": "Card Balance: ",
+    "translation": "卡片余额：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_CardBox",
+    "original": "Owned Cards: ",
+    "translation": "持有卡片：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_CardInfo",
+    "original": "Card Information: ",
+    "translation": "卡片信息：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_CardInsert",
+    "original": "Insertion Status: ",
+    "translation": "插入状态：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_CardMaster",
+    "original": "Card Owner: ",
+    "translation": "持卡人：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_CardNumber",
+    "original": "Card Number: ",
+    "translation": "卡号：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_CardPassword",
+    "original": "Card Password: ",
+    "translation": "卡片密码：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_CardReader",
+    "original": "Card Reader: ",
+    "translation": "读卡器：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_ChangePassword",
+    "original": "Password to Change: ",
+    "translation": "修改密码：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_ChangePasswordChenk",
+    "original": "Password to Change Check: ",
+    "translation": "确认修改密码：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_Computer",
+    "original": "Computer: ",
+    "translation": "电脑：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_Connection",
+    "original": "Connection: ",
+    "translation": "连接：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_ContractCorp",
+    "original": "Network Provider: ",
+    "translation": "网络供应商：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_ContractPeriod",
+    "original": "Contract Period: ",
+    "translation": "合约期限：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_ContractState",
+    "original": "Contract Status: ",
+    "translation": "合约状态：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_Description",
+    "original": "Description: ",
+    "translation": "描述：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_Deviece",
+    "original": "Device: ",
+    "translation": "设备：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_ID",
+    "original": "Connection ID: ",
+    "translation": "连接ID：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_IPv4Address",
+    "original": "IPv4 Address: ",
+    "translation": "IPv4地址：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_IPv4Connectivity",
+    "original": "IPv4 Connectivity: ",
+    "translation": "IPv4连接：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_Media",
+    "original": "Media: ",
+    "translation": "媒体：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_MyCardInfo",
+    "original": "[My Card Information]",
+    "translation": "[我的卡片信息]",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_NetPack",
+    "original": "Internet Package Selection: ",
+    "translation": "网络套餐选择：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_Network",
+    "original": "Network: ",
+    "translation": "网络：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_NetworkState",
+    "original": "Network State: ",
+    "translation": "网络状态：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_NewPassword",
+    "original": "New Password: ",
+    "translation": "新密码：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_NewPasswordCheck",
+    "original": "New Password Check: ",
+    "translation": "确认新密码：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_OldPassword",
+    "original": "Old Password: ",
+    "translation": "旧密码：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_Password",
+    "original": "Password: ",
+    "translation": "密码：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_Registered",
+    "original": "User: ",
+    "translation": "用户：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_SatelliteDish",
+    "original": "Satellite Antenna: ",
+    "translation": "卫星天线：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_System",
+    "original": "System: ",
+    "translation": "系统：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Label_Username",
+    "original": "Username: ",
+    "translation": "用户名：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Msg_Card_CheckPassword",
+    "original": "Enter the card password and try the payment again.",
+    "translation": "输入卡片密码后重试支付",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Msg_Card_NotInsert",
+    "original": "Card has not been inserted into the computer.",
+    "translation": "卡片未插入电脑",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Msg_Card_PlzInsert",
+    "original": "Please insert a usable card into the card reader.",
+    "translation": "请插入可用卡片到读卡器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Msg_Card_UnderBalance",
+    "original": "Card balance is insufficient.",
+    "translation": "卡片余额不足",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Msg_Password_Chnage_Fail",
+    "original": "The password to change does not match.",
+    "translation": "修改密码不匹配",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Msg_Password_Fail",
+    "original": "Password does not match.",
+    "translation": "密码不匹配",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Msg_Password_NewChnage_Fail",
+    "original": "The new password does not match.",
+    "translation": "新密码不匹配",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Msg_Password_None",
+    "original": "Password cannot contain spaces.",
+    "translation": "密码不能包含空格",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Msg_Password_Over",
+    "original": "Password cannot exceed 4 characters.",
+    "translation": "密码不能超过4个字符",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Msg_Password_Under",
+    "original": "Password must be 4 characters long.",
+    "translation": "密码必须为4个字符",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Msg_UserName_Fail",
+    "original": "Username does not match.",
+    "translation": "用户名不匹配",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_MyCom_CPU",
+    "original": "Zomtium(r) II Processor",
+    "translation": "佐姆提姆 (r) II 处理器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_MyCom_CPUCopr",
+    "original": "Zomtel ZBX(ZB) Technology",
+    "translation": "佐姆特尔 ZBX (ZB) 技术",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_MyCom_Edition",
+    "original": "First Edition.",
+    "translation": "初版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_MyCom_Installed",
+    "original": "Installed",
+    "translation": "已安装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_MyCom_OS",
+    "original": "Zomdows 88 First Edition",
+    "translation": "Zomdows 88 初版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_MyCom_OsCorp",
+    "original": "ZomSoft Corporation",
+    "translation": "佐姆软件公司",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_MyCom_Ram",
+    "original": "128.0MB RAM",
+    "translation": "128.0MB 内存",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_MyCom_Uninstalled",
+    "original": "Not Installed",
+    "translation": "未安装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_MyCom_Version",
+    "original": "1.1.2017 B",
+    "translation": "1.1.3412 B",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_MyCom_Zomdow",
+    "original": "Zomsoft Zomdows 88",
+    "translation": "佐姆软件 Zomdows 88",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Network_Available",
+    "original": "Available",
+    "translation": "可用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Network_Connected",
+    "original": "Connected",
+    "translation": "已连接",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Network_Corp",
+    "original": "HIND Corp. Survivor Network",
+    "translation": "HIND公司幸存者网络",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Network_Internet",
+    "original": "Internet",
+    "translation": "互联网",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Network_Limit",
+    "original": "Limited Usage",
+    "translation": "限制使用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Network_PCIe",
+    "original": "HIND Corp. Satellite PCIe Controller",
+    "translation": "HIND公司卫星PCIe控制器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Network_UnAvailable",
+    "original": "Unavailable",
+    "translation": "不可用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Network_UnConnected",
+    "original": "Not Connected",
+    "translation": "未连接",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Network_UnKnown",
+    "original": "Unknown",
+    "translation": "未知",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_SNetwork_1Day",
+    "original": "1-Day Package",
+    "translation": "1天套餐",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_SNetwork_31Day",
+    "original": "31-Day Package",
+    "translation": "31天套餐",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_SNetwork_365Day",
+    "original": "365-Day Package",
+    "translation": "365天套餐",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_SNetwork_7Day",
+    "original": "7-Day Package",
+    "translation": "7天套餐",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_SNetwork_DayText1",
+    "original": "A package for using network services for %s days",
+    "translation": "可使用%s天的网络服务套餐",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_SNetwork_DayText2",
+    "original": "If you have remaining time, %s days will be extended.",
+    "translation": "若有剩余时间，将延长%s天",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_SNetwork_DayText3",
+    "original": "Price: $ %s",
+    "translation": "价格：$ %s",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_SNetwork_RecipBtn",
+    "original": "Get Card Reader Recipe",
+    "translation": "获取读卡器图纸",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_SNetwork_Text1",
+    "original": "Welcome to Survivor Network, %s.",
+    "translation": "欢迎来到幸存者网络，%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_SNetwork_Text2",
+    "original": "Survivor Network provides the best quality, speed, and data capacity services.",
+    "translation": "幸存者网络提供最优质的速度和数据容量服务",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_SNetwork_Text3",
+    "original": "We provide more than just services, we offer hope in this damned world.",
+    "translation": "我们提供的不仅是服务，更是这个末日世界的希望",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_SNetwork_Text4",
+    "original": "In fact, we probably have no other choice but our service.",
+    "translation": "事实上，除了我们的服务你可能别无选择",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_SNetwork_Text5",
+    "original": "We appreciate your interest and support!",
+    "translation": "感谢您的关注与支持！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Settings_ComLock",
+    "original": "Computer Password Lock Setting",
+    "translation": "电脑密码锁定设置",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Settings_Info",
+    "original": "The computer's status will change according to the settings below.",
+    "translation": "电脑状态将根据以下设置改变",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Settings_RemoveCardReader",
+    "original": "Remove Card Reader from Computer",
+    "translation": "从电脑移除读卡器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Settings_RemovePowerBar",
+    "original": "Remove Power Outlet",
+    "translation": "移除电源插座",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Settings_RemoveSatellite",
+    "original": "Remove Satellite Antenna Connection Cable",
+    "translation": "移除卫星天线连接线",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Settings_Time24",
+    "original": "Use 24-Hour Time Format",
+    "translation": "使用24小时制",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdminMsgBox",
+    "original": "OK",
+    "translation": "确定",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdminMsgBox_AddData1",
+    "original": "Do you want to overwrite the add-on data in the shop?",
+    "translation": "确定要覆盖商店的插件数据吗？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdminMsgBox_AddData2",
+    "original": "The existing registered items will be changed according to the add-on data.",
+    "translation": "现有注册物品将按插件数据更改",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdminMsgBox_AddData3",
+    "original": "The items not in the add-on data will not change.",
+    "translation": "插件数据没有的物品不会改变",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdminMsgBox_AddData_Tooltip",
+    "original": "This will overwrite the add-on data in the shop.<br>Existing registered items will be updated according to the add-on data, and items not included in the add-on data will remain unchanged.",
+    "translation": "这将覆盖商店的插件数据<br>现有注册物品将按插件数据更新，未包含物品保持不变",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdminMsgBox_AllReset1",
+    "original": "Do you want to remove all items registered in the shop?",
+    "translation": "确定要删除商店所有注册物品吗？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdminMsgBox_AllReset2",
+    "original": "All data in the shop will be erased.",
+    "translation": "商店所有数据将被清除",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdminMsgBox_AllReset3",
+    "original": "The erased data cannot be restored.",
+    "translation": "被清除的数据无法恢复",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdminMsgBox_AllReset_Tooltip",
+    "original": "This will remove all items registered in the shop.<br>All settings will be erased and cannot be restored.",
+    "translation": "这将移除商店所有注册物品<br>所有设置将被清除且无法恢复",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdminMsgBox_ExportData1",
+    "original": "Do you want to export the shop data to an add-on file?",
+    "translation": "确定要将商店数据导出为插件文件吗？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdminMsgBox_ExportData2",
+    "original": "The add-on data will be saved in the folder",
+    "translation": "插件数据将保存至文件夹",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdminMsgBox_ExportData3",
+    "original": "Zomboid/Lua/S4Economy. Please refer to the mod page.",
+    "translation": "Zomboid/Lua/S4Economy 请参考模组页面",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdminMsgBox_ExportData_Tooltip",
+    "original": "This will export the shop data to an add-on file.<br>The file will be saved in the user/Zomboid/Lua/S4Economy folder (save file folder), and the file is not automatically loaded.<br>This file can be used to update the mod or for use in a single-player mode.",
+    "translation": "这将导出商店数据为插件文件<br>文件将保存在user/Zomboid/Lua/S4Economy文件夹 (存档文件夹)，文件不会自动加载<br>此文件可用于更新模组或单人模式使用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdminMsgBox_UpdateData1",
+    "original": "Do you want to update the add-on data in the shop?",
+    "translation": "确定要更新商店的插件数据吗？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdminMsgBox_UpdateData2",
+    "original": "The information of existing items in the shop will not change.",
+    "translation": "商店现有物品信息不会改变",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdminMsgBox_UpdateData3",
+    "original": "Only add-on data not present in the shop will be reflected.",
+    "translation": "仅会添加商店没有的插件数据",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdminMsgBox_UpdateData_Tooltip",
+    "original": "This will update the add-on data in the shop.<br>The existing data in the shop will not be changed, only new items will be added.",
+    "translation": "这将更新商店的插件数据<br>商店现有数据不会改变，仅添加新物品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdmin_All_Reset",
+    "original": "Reset Settings",
+    "translation": "重置设置",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdmin_All_Reset_Tooltip",
+    "original": "This will remove all registered information for the item.",
+    "translation": "这将删除该物品所有注册信息",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdmin_All_Set",
+    "original": "Set All",
+    "translation": "全部设置",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdmin_All_Set_Tooltip",
+    "original": "This button sets all the inputs for the item.<br>Even if some fields are empty, the default settings (0) will be applied.<br>Be cautious as the price may be set to 1.",
+    "translation": "此按钮将设置该物品所有输入项<br>即使部分字段为空，也会应用默认设置 (0)<br>注意价格可能被设为1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdmin_BuyAuthorityBox",
+    "original": "This is the purchase permission setting for the item sold in the shop.<br>If the player does not have the required permission level (rank), they cannot purchase it.<br>Leaving the input blank or entering 0 will allow purchases regardless of rank.",
+    "translation": "这是物品购买权限设置<br>若玩家未达到要求权限等级 (rank)则无法购买<br>留空或输入0则不限权限",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdmin_BuyPriceEntry",
+    "original": "This is the price setting for the item sold in the shop.<br>Leaving the input blank or entering 0 will prevent the item from being sold in the shop.",
+    "translation": "这是商店出售物品的价格设置<br>留空或输入0将不在商店出售",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdmin_Buy_Available",
+    "original": "Available for purchase in the shop (Price: $ %s)",
+    "translation": "可在商店购买 (价格：$ %s)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdmin_CategoryBox",
+    "original": "This is the category setting for the item sold in the shop.<br>Adding categories requires a separate setting mode.<br>If not set, the default category (All) will be applied.",
+    "translation": "这是物品分类设置<br>添加分类需要单独设置模式<br>未设置则应用默认分类 (全部)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdmin_DiscountEntry",
+    "original": "This is the discount setting for the item sold in the shop.<br>The discount is in percentage, and the price will decrease accordingly.<br>Leaving the input blank or entering 0 will not apply any discount.",
+    "translation": "这是物品折扣设置<br>折扣为百分比，价格将相应降低<br>留空或输入0则无折扣",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdmin_HotItem",
+    "original": "This is the hot item setting for the item sold in the shop.<br>If registered, the item will also appear in the hot item category for easier purchase.",
+    "translation": "这是热卖商品设置<br>若注册，该商品会出现在热卖分类方便购买",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdmin_Hotitem_Available",
+    "original": "Hot Item Registered",
+    "translation": "已注册热卖商品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdmin_ItemInfo",
+    "original": "Item Code: %s / Item Category: %s",
+    "translation": "物品代码：%s / 物品分类：%s",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdmin_Item_Info",
+    "original": "Stock: %d <br> Restock Quantity: %d <br> Category: %s <br> Purchase Authority (Rank): %s <br> Sell Authority (Rank): %s <br> Discount: %d",
+    "translation": "库存：%d <br> 补货量：%d <br> 分类：%s <br> 购买权限 (等级)：%d <br> 出售权限 (等级)：%d <br> 折扣：%d",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdmin_NotShopReg",
+    "original": "Not Registered in Shop",
+    "translation": "未在商店注册",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdmin_NotShopReg_Tooltip",
+    "original": "<RGB:1,0,0>Not Registered in Shop",
+    "translation": "<RGB:1,0,0>未在商店注册",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdmin_Not_Reg",
+    "original": "Not Registered",
+    "translation": "未注册",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdmin_RestockEntry",
+    "original": "This is the restocking setting for the item sold in the shop.<br>When the server's restocking time comes, the stock will increase by this amount.<br>Leaving the input blank or entering 0 will prevent the stock from increasing automatically.",
+    "translation": "这是商店物品补货设置<br>当服务器补货时间到达时，库存将增加此数量<br>留空或输入0将不自动补货",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdmin_SellAuthorityBox",
+    "original": "This is the sell permission setting for the item sold in the shop.<br>If the player does not have the required permission level (rank), they cannot sell it.<br>Leaving the input blank or entering 0 will allow sales regardless of rank.",
+    "translation": "这是物品出售权限设置<br>若玩家未达到要求权限等级 (rank)则无法出售<br>留空或输入0则不限权限",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdmin_SellPriceEntry",
+    "original": "This is the price setting for selling the item in the shop.<br>Leaving the input blank or entering 0 will prevent the item from being bought in the shop.",
+    "translation": "这是商店收购物品的价格设置<br>留空或输入0将不收购该物品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdmin_Sell_Available",
+    "original": "Available for sale in the shop (Price: $ %s)",
+    "translation": "可在商店出售 (价格：$ %s)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdmin_Set_Reg",
+    "original": "Registered",
+    "translation": "已注册",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdmin_ShopReg",
+    "original": "Registered in Shop",
+    "translation": "已在商店注册",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdmin_ShopReg_Tooltip",
+    "original": "<RGB:0,1,0>Registered in Shop",
+    "translation": "<RGB:0,1,0>已在商店注册",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdmin_Single_Set",
+    "original": "Change",
+    "translation": "修改",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdmin_Single_Set_Tooltip",
+    "original": "This button allows you to individually change the settings for the item.<br>If the item is not registered, the default settings (0) will be applied when clicked.<br>If both the buy/sell prices are set to 0, the item will not be visible in the shop.",
+    "translation": "此按钮可单独修改物品设置<br>若物品未注册，点击后将应用默认设置 (0)<br>若买卖价格都设为0，商品将不在商店显示",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ShopAdmin_StockEntry",
+    "original": "This is the stock setting for the item sold in the shop.<br>The stock will decrease as players buy it, and the stock will change according to the restocking setting.<br>Leaving the input blank or entering 0 will mark the item as out of stock.",
+    "translation": "这是商店物品库存设置<br>库存会随玩家购买减少，并根据补货设置变化<br>留空或输入0将标记为缺货",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_AddCart",
+    "original": "Add to Cart",
+    "translation": "加入购物车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_Authority0",
+    "original": "Bronze",
+    "translation": "青铜",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_Authority1",
+    "original": "Silver",
+    "translation": "白银",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_Authority2",
+    "original": "Gold",
+    "translation": "黄金",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_Authority3",
+    "original": "Platinum",
+    "translation": "白金",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_Authority4",
+    "original": "Diamond",
+    "translation": "钻石",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_Authority5",
+    "original": "VIP",
+    "translation": "VIP",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_BuyAmount",
+    "original": "Quantity",
+    "translation": "数量",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_BuyAuthority",
+    "original": "Purchase Permission Level: %s",
+    "translation": "购买权限等级：%s",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_BuyAuthorityFail",
+    "original": "<RGB:1,0,0>Insufficient purchase level",
+    "translation": "<RGB:1,0,0>购买权限不足",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_BuyCartInfo",
+    "original": "Total Purchase Price: $ %s / Quantity: %s items / Stock: %s items",
+    "translation": "总购买价：$ %s / 数量：%s件 / 库存：%s件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_BuyPrice",
+    "original": "Item Price: $ %s",
+    "translation": "物品价格：$ %s",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_BuyPriceDiscount",
+    "original": "Item Price: $ %s (Original Price: $ %s)",
+    "translation": "物品价格：$ %s (原价：$ %s)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_BuyStockFail",
+    "original": "<RGB:1,0,0>Out of stock",
+    "translation": "<RGB:1,0,0>缺货",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_Commission",
+    "original": "Commission: %s %s($ %s)",
+    "translation": "手续费：%s %s ($ %s)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_Discount",
+    "original": "Discount Rate: %s",
+    "translation": "折扣率：%s",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_Favorite",
+    "original": "Add to Favorites",
+    "translation": "加入收藏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_FavoriteCancel",
+    "original": "Remove from Favorites",
+    "translation": "移除收藏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_Home1",
+    "original": "Welcome to Good Shop, %s.",
+    "translation": "欢迎来到好商店，%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_Home2",
+    "original": "At Good Shop, we handle a variety of goods with a special supply chain,",
+    "translation": "好商店通过特殊供应链处理各类商品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_Home3",
+    "original": "We charge a small commission for purchasing items.",
+    "translation": "我们收取少量商品购买手续费",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_Home4",
+    "original": "We also guarantee fast and safe delivery with low shipping fees.",
+    "translation": "我们还提供低运费快速安全配送",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_Home5",
+    "original": "With the signal device we developed, we can deliver safely and quickly to any location.",
+    "translation": "通过我们研发的信号设备，可安全快速配送到任何地点",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_Home6",
+    "original": "The recipe for the item is revealed below, so get the recipe for the signal device!",
+    "translation": "物品图纸如下展示，快去获取信号设备图纸吧！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_Home7",
+    "original": "We wish you a safe day today.",
+    "translation": "祝你今天平安",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_Info_Buy",
+    "original": "Item Price: $ %s <br> Stock: %d items",
+    "translation": "物品价格：$ %s <br> 库存：%d件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_Info_DisplayName",
+    "original": "Item Name: %s",
+    "translation": "物品名称：%s",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_InvStock",
+    "original": "Inventory Quantity: %s items",
+    "translation": "物品栏数量：%s件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_Item_Info_Buy",
+    "original": "Item Price: $ %s <br> Stock: %d items",
+    "translation": "物品价格：$ %s <br> 库存：%d件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_Item_Info_BuyAuthority",
+    "original": "Purchase Permission Level: %d",
+    "translation": "购买权限等级：%d",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_Item_Info_Discount",
+    "original": "Discount: %d",
+    "translation": "折扣：%d",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_Item_Info_Sell",
+    "original": "Sell Price: $ %s",
+    "translation": "出售 价格：$ %s",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_Item_Info_SellAuthority",
+    "original": "Sell Permission Level: %d",
+    "translation": "出售 权限等级：%d",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_RecipeBtn",
+    "original": "Get Signal Device Recipe",
+    "translation": "获取信号设备图纸",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_SellAmountFail",
+    "original": "<RGB:1,0,0>Insufficient inventory for sale",
+    "translation": "<RGB:1,0,0>出售物品不足",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_SellAuthority",
+    "original": "Sell Permission Level: %s",
+    "translation": "出售 权限等级：%s",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_SellAuthorityFail",
+    "original": "<RGB:1,0,0>Insufficient sell level",
+    "translation": "<RGB:1,0,0>出售权限不足",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_SellCartInfo",
+    "original": "Total Sale Price: $ %s / Quantity: %s items / Inventory: %s items",
+    "translation": "总出售价：$ %s / 数量：%s件 / 库存：%s件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_SellPrice",
+    "original": "Sell Price: $ %s",
+    "translation": "出售 价格：$ %s",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_Stock",
+    "original": "Shop Stock: %s items",
+    "translation": "商店库存：%s件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_TotalCommission",
+    "original": "Total Commission: $ %s",
+    "translation": "总手续费：$ %s",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_TotalDiscount",
+    "original": "Total Discount: $ %s",
+    "translation": "总折扣：$ %s",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_TotalFixBuyPrice",
+    "original": "Discounted Price: $ %s",
+    "translation": "折后价格：$ %s",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Shop_TotalFixSellPrice",
+    "original": "Commissioned Price: $ %s",
+    "translation": "扣除手续费：$ %s",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Signal_Code",
+    "original": "Signal Device Code: ",
+    "translation": "信号设备代码：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Signal_Duplicate",
+    "original": "Already Installed Location",
+    "translation": "已安装位置",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Signal_Name",
+    "original": "Signal Device Name: ",
+    "translation": "信号设备名称：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Signal_NotInput",
+    "original": "Not Set",
+    "translation": "未设置",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Signal_NotSetting",
+    "original": "Signal Device Needed (Cannot Install)",
+    "translation": "需要信号设备 (不可安装)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Signal_SetCode",
+    "original": "Set Signal Device Code",
+    "translation": "设置信号设备代码",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Signal_SetCode_Tooltip",
+    "original": "Set the signal device code.<br>The selected location will be added as the delivery address.",
+    "translation": "设置信号设备代码<br>选定位置将添加为送货地址",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Signal_SetName",
+    "original": "Set Signal Device Name",
+    "translation": "设置信号设备名称",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Signal_Setting",
+    "original": "Signal Device Set (Installable)",
+    "translation": "信号设备已设置 (可安装)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_Signal_Setup",
+    "original": "Install Signal Device",
+    "translation": "安装信号设备",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_UserSettings_Info",
+    "original": "Set the computer's password.",
+    "translation": "设置电脑密码",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_UserSettings_Info2",
+    "original": "The password check setting for using the computer must be changed separately.",
+    "translation": "使用电脑的密码检查设置需单独更改",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_S4Item.AirDropBox_Ammo",
+    "original": "AirDropBox",
+    "translation": "空投箱 [弹药]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_S4Item.AirDropBox_Etc",
+    "original": "AirDropBox",
+    "translation": "空投箱 [杂项]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_S4Item.AirDropBox_Food",
+    "original": "AirDropBox",
+    "translation": "空投箱 [食物]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_S4Item.AirDropBox_Materials",
+    "original": "AirDropBox",
+    "translation": "空投箱 [建材]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_S4Item.AirDropBox_Medical",
+    "original": "AirDropBox",
+    "translation": "空投箱 [医疗]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_S4Item.AirDropBox_Weapon",
+    "original": "AirDropBox",
+    "translation": "空投箱 [武器]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_S4Item.BuyPackingBox",
+    "original": "Delivery Box",
+    "translation": "收货箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_S4Item.CardReader",
+    "original": "Card Reader",
+    "translation": "读卡器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_S4Item.Money1",
+    "original": "1 Dollar",
+    "translation": "1美元",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_S4Item.Money100",
+    "original": "100 Dollars",
+    "translation": "100美元",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_S4Item.Money10000",
+    "original": "10,000 Dollars",
+    "translation": "10,000美元",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_S4Item.Money10000x100",
+    "original": "10,000 Dollars [100 Pack]",
+    "translation": "10,000美元[100张捆装]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_S4Item.Money100x100",
+    "original": "100 Dollars [100 Pack]",
+    "translation": "100美元[100张捆装]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_S4Item.Money1x100",
+    "original": "1 Dollar [100 Pack]",
+    "translation": "1美元[100张捆装]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_S4Item.SellPackingBox",
+    "original": "Sale Box",
+    "translation": "售货箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_S4Item.Signal",
+    "original": "Signal",
+    "translation": "信号器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CraftS4CardReader",
+    "original": "Craft Card Reader",
+    "translation": "制作读卡器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CraftS4Signal",
+    "original": "Craft Signal",
+    "translation": "制作信号器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority",
+    "original": "S4 Shop Level Settings",
+    "translation": "S4 商店等级设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_BuyAuthority",
+    "original": "---Purchase Level---",
+    "translation": "---购买等级---",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_BuyAuthorityDiamond",
+    "original": "Diamond Level Purchase Amount",
+    "translation": "钻石等级购买金额",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_BuyAuthorityDiamond_tooltip",
+    "original": "The amount required to reach the diamond purchase level.<br>This is the amount to be spent on purchases after the previous level, not the total overall purchase amount.",
+    "translation": "达到钻石购买等级所需的金额。<br>这是在上个等级之后需要花费的购买金额，而非累计总金额。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_BuyAuthorityGold",
+    "original": "Gold Level Purchase Amount",
+    "translation": "黄金等级购买金额",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_BuyAuthorityGold_tooltip",
+    "original": "The amount required to reach the gold purchase level.<br>This is the amount to be spent on purchases after the previous level, not the total overall purchase amount.",
+    "translation": "达到黄金购买等级所需的金额。<br>这是在上个等级之后需要花费的购买金额，而非累计总金额。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_BuyAuthorityPlatinum",
+    "original": "Platinum Level Purchase Amount",
+    "translation": "铂金等级购买金额",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_BuyAuthorityPlatinum_tooltip",
+    "original": "The amount required to reach the platinum purchase level.<br>This is the amount to be spent on purchases after the previous level, not the total overall purchase amount.",
+    "translation": "达到铂金购买等级所需的金额。<br>这是在上个等级之后需要花费的购买金额，而非累计总金额。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_BuyAuthoritySilver",
+    "original": "Silver Level Purchase Amount",
+    "translation": "白银等级购买金额",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_BuyAuthoritySilver_tooltip",
+    "original": "The amount required to reach the silver purchase level.",
+    "translation": "达到白银购买等级所需的金额。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_BuyAuthorityVIP",
+    "original": "VIP Level Purchase Amount",
+    "translation": "VIP等级购买金额",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_BuyAuthorityVIP_tooltip",
+    "original": "The amount required to reach the VIP purchase level.<br>This is the amount to be spent on purchases after the previous level, not the total overall purchase amount.",
+    "translation": "达到VIP购买等级所需的金额。<br>这是在上个等级之后需要花费的购买金额，而非累计总金额。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_BuyAuthority_tooltip",
+    "original": "[No functionality, placeholder for explanation]<br>The following settings are based on the total amount needed for the previous level, not the overall purchase amount.<br>[Example] Default values for total sales amount:<br>Silver Level: $200,000<br>Gold Level: $400,000<br>Platinum Level: $1,000,000<br>Diamond Level: $2,000,000<br>VIP Level: $4,000,000",
+    "translation": "[无功能，仅为说明占位]<br>以下设置基于达到上一等级所需的总金额，而非累计购买金额。<br>[示例] 总销售额默认值：<br>白银等级：20万美元<br>黄金等级：40万美元<br>铂金等级：100万美元<br>钻石等级：200万美元<br>VIP等级：400万美元",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_SellAuthority",
+    "original": "---Sell Level---",
+    "translation": "---销售等级---",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_SellAuthorityDiamond",
+    "original": "Diamond Level Sales Amount",
+    "translation": "钻石等级销售金额",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_SellAuthorityDiamond_tooltip",
+    "original": "The amount required to reach the diamond sales level.<br>This is the amount earned from sales after the previous level, not the total overall sales amount.",
+    "translation": "达到钻石销售等级所需的金额。<br>这是在上个等级之后需要达到的销售金额，而非累计总金额。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_SellAuthorityGold",
+    "original": "Gold Level Sales Amount",
+    "translation": "黄金等级销售金额",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_SellAuthorityGold_tooltip",
+    "original": "The amount required to reach the gold sales level.<br>This is the amount earned from sales after the previous level, not the total overall sales amount.",
+    "translation": "达到黄金销售等级所需的金额。<br>这是在上个等级之后需要达到的销售金额，而非累计总金额。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_SellAuthorityPlatinum",
+    "original": "Platinum Level Sales Amount",
+    "translation": "铂金等级销售金额",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_SellAuthorityPlatinum_tooltip",
+    "original": "The amount required to reach the platinum sales level.<br>This is the amount earned from sales after the previous level, not the total overall sales amount.",
+    "translation": "达到铂金销售等级所需的金额。<br>这是在上个等级之后需要达到的销售金额，而非累计总金额。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_SellAuthoritySilver",
+    "original": "Silver Level Sales Amount",
+    "translation": "白银等级销售金额",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_SellAuthoritySilver_tooltip",
+    "original": "The amount required to reach the silver sales level.",
+    "translation": "达到白银销售等级所需的金额。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_SellAuthorityVIP",
+    "original": "VIP Level Sales Amount",
+    "translation": "VIP等级销售金额",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_SellAuthorityVIP_tooltip",
+    "original": "The amount required to reach the VIP sales level.<br>This is the amount earned from sales after the previous level, not the total overall sales amount.",
+    "translation": "达到VIP销售等级所需的金额。<br>这是在上个等级之后需要达到的销售金额，而非累计总金额。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_SellAuthority_tooltip",
+    "original": "[No functionality, placeholder for explanation]<br>The following settings are based on the total amount needed for the previous level, not the overall sales amount.<br>[Example] Default values for total sales amount:<br>Silver Level: $200,000<br>Gold Level: $400,000<br>Platinum Level: $1,000,000<br>Diamond Level: $2,000,000<br>VIP Level: $4,000,000",
+    "translation": "[无功能，仅为说明占位]<br>以下设置基于达到上一等级所需的总金额，而非累计销售金额。<br>[示例] 总销售额默认值：<br>白银等级：20万美元<br>黄金等级：40万美元<br>铂金等级：100万美元<br>钻石等级：200万美元<br>VIP等级：400万美元",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_SellCommissionBronze",
+    "original": "Bronze Level Sell Commission",
+    "translation": "青铜等级销售手续费",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_SellCommissionBronze_tooltip",
+    "original": "This is the sell commission for the bronze selling level.<br>The value is in percentage, and the specified percentage will be deducted from the selling price.",
+    "translation": "设置青铜销售等级的手续费<br>数值为百分比，将从售价中扣除指定比例。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_SellCommissionDiamond",
+    "original": "Diamond Level Sell Commission",
+    "translation": "钻石等级销售手续费",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_SellCommissionDiamond_tooltip",
+    "original": "This is the sell commission for the diamond selling level.<br>The value is in percentage, and the specified percentage will be deducted from the selling price.",
+    "translation": "设置钻石销售等级的手续费<br>数值为百分比，将从售价中扣除指定比例。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_SellCommissionGold",
+    "original": "Gold Level Sell Commission",
+    "translation": "黄金等级销售手续费",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_SellCommissionGold_tooltip",
+    "original": "This is the sell commission for the gold selling level.<br>The value is in percentage, and the specified percentage will be deducted from the selling price.",
+    "translation": "设置黄金销售等级的手续费<br>数值为百分比，将从售价中扣除指定比例。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_SellCommissionPlatinum",
+    "original": "Platinum Level Sell Commission",
+    "translation": "铂金等级销售手续费",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_SellCommissionPlatinum_tooltip",
+    "original": "This is the sell commission for the platinum selling level.<br>The value is in percentage, and the specified percentage will be deducted from the selling price.",
+    "translation": "设置铂金销售等级的手续费<br>数值为百分比，将从售价中扣除指定比例。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_SellCommissionSilver",
+    "original": "Silver Level Sell Commission",
+    "translation": "白银等级销售手续费",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_SellCommissionSilver_tooltip",
+    "original": "This is the sell commission for the silver selling level.<br>The value is in percentage, and the specified percentage will be deducted from the selling price.",
+    "translation": "设置白银销售等级的手续费<br>数值为百分比，将从售价中扣除指定比例。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_SellCommissionVIP",
+    "original": "VIP Level Sell Commission",
+    "translation": "VIP等级销售手续费",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4Authority_SellCommissionVIP_tooltip",
+    "original": "This is the sell commission for the VIP selling level.<br>The value is in percentage, and the specified percentage will be deducted from the selling price.",
+    "translation": "设置VIP销售等级的手续费<br>数值为百分比，将从售价中扣除指定比例。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox",
+    "original": "S4 Default Settings",
+    "translation": "S4 默认设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_AddonAuto",
+    "original": "Addon Auto Setup",
+    "translation": "插件自动配置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_AddonAuto_tooltip",
+    "original": "For single-player only.<br>When the game starts, addon data will be loaded and the store will be updated.<br>It will not overwrite added items, but if this option is enabled,<br>items set in the addon data will be added back to the store after the game is restarted,<br>even if they are removed from the store.",
+    "translation": "此功能仅限单人游戏。<br>游戏开始时，将加载插件数据并更新商店。<br>这不会覆盖已添加的物品，但如果启用此选项，<br>即使从商店中移除了插件数据中的物品，重启游戏后它们也会被重新添加回商店。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_AirDrop",
+    "original": "Air Drop Availability",
+    "translation": "开启空投",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_AirDropChance",
+    "original": "Air Drop Probability",
+    "translation": "空投概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_AirDropChance_tooltip",
+    "original": "This setting determines the probability of a supply drop.<br>It is the probability that the supply drop will be decided during the broadcast at 10 PM every day.",
+    "translation": "此设置决定空投的发生概率。<br>即每天晚上10点广播时，决定是否进行空投的概率。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_AirDrop_tooltip",
+    "original": "This setting determines whether supplies will be dropped.<br>If enabled, the location of the supplies will be announced via a specific frequency broadcast every day at 10 PM.",
+    "translation": "此设置决定是否启用空投。<br>如果启用，每天晚上10点将通过特定频率的广播公布空投物资的位置。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_Blackjack",
+    "original": "Enable Blackjack",
+    "translation": "启用二十一点",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_Blackjack_tooltip",
+    "original": "This option enables or disables the Blackjack gambling feature.",
+    "translation": "此选项用于启用或禁用二十一点赌博功能。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_DeliveryCommission",
+    "original": "Standard Delivery Fee",
+    "translation": "标准配送费",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_DeliveryCommission_tooltip",
+    "original": "This sets the standard delivery fee.<br>This is an additional amount required on top of the product price for delivery.",
+    "translation": "设置标准配送费用<br>这是在商品价格之外额外收取的配送费用。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_DeliveryTime",
+    "original": "Standard Delivery Time",
+    "translation": "标准配送时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_DeliveryTime_tooltip",
+    "original": "This is the time required for standard delivery.<br>The value is in hours.",
+    "translation": "设置标准配送所需时间<br>数值单位为小时。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_NetPackDiscont31",
+    "original": "Network 31-Day Package Discount Rate",
+    "translation": "31天网络套餐折扣率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_NetPackDiscont31_tooltip",
+    "original": "This sets the discount rate for the 31-day network package.<br>It applies the discount to the price of 31 days worth of the 1-day package.<br>The value is in percentage.",
+    "translation": "设置31天网络套餐的折扣率<br>将应用于1天套餐价格x31天的总价<br>数值为百分比。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_NetPackDiscont365",
+    "original": "Network 365-Day Package Discount Rate",
+    "translation": "365天网络套餐折扣率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_NetPackDiscont365_tooltip",
+    "original": "This sets the discount rate for the 365-day network package.<br>It applies the discount to the price of 31 days worth of the 1-day package.<br>The value is in percentage.",
+    "translation": "设置365天网络套餐的折扣率<br>将应用于1天套餐价格x365天的总价<br>数值为百分比。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_NetPackDiscont7",
+    "original": "Network 7-Day Package Discount Rate",
+    "translation": "7天网络套餐折扣率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_NetPackDiscont7_tooltip",
+    "original": "This sets the discount rate for the 7-day network package.<br>It applies the discount to the price of 7 days worth of the 1-day package.<br>The value is in percentage.",
+    "translation": "设置7天网络套餐的折扣率<br>将应用于1天套餐价格x7天的总价<br>数值为百分比。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_NetworkOneDayPrice",
+    "original": "Network 1-Day Package Price",
+    "translation": "1天网络套餐价格",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_NetworkOneDayPrice_tooltip",
+    "original": "This sets the price for the 1-day network package.<br>This value serves as the base, and prices for other products increase according to the number of days.",
+    "translation": "设置1天网络套餐的价格<br>此价格将作为基准，其他产品的价格根据天数递增。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_QuickDeliveryCommission",
+    "original": "Rocket Delivery Fee",
+    "translation": "急速配送费",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_QuickDeliveryCommission_tooltip",
+    "original": "This sets the rocket delivery fee.<br>This is an additional amount required on top of the product price for rocket delivery.",
+    "translation": "设置急速配送费用<br>这是在商品价格之外额外收取的急速配送费用。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_QuickDeliveryTime",
+    "original": "Rocket Delivery Time",
+    "translation": "急速配送时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_QuickDeliveryTime_tooltip",
+    "original": "This is the time required for rocket delivery.<br>The value is in hours.",
+    "translation": "设置急速配送所需时间<br>数值单位为小时。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_RestcokDate",
+    "original": "Store Restocking Period",
+    "translation": "商店补货周期",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_RestcokDate_tooltip",
+    "original": "This sets the period at which the store restocks based on the configuration.<br>The value is in days.",
+    "translation": "设置商店根据配置进行补货的周期<br>数值单位为天。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_SinglePlay",
+    "original": "Single Play",
+    "translation": "单人游戏",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_S4SandBox_SinglePlay_tooltip",
+    "original": "This value must be checked in Single Play.<br>If not checked in Single Player, the mod will not work.",
+    "translation": "单人游戏时必须勾选此项<br>如果在单人游戏中未勾选，模组将无法运行。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_S4_AirDrop",
+    "original": "Supplies dropped from HIND.<br>You will need a crowbar to open the supplies.<br><br>[Required Item]",
+    "translation": "来自HIND的空投物资。<br>你需要一根撬棍才能打开它。<br><br>[所需物品]",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_S4_AirDrop_Open",
+    "original": "Open Supply Box",
+    "translation": "打开空投箱",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_S4_CardReader_Install",
+    "original": "Install the card reader to use cards on the computer.<br>%s is required for installation.",
+    "translation": "安装读卡器以使用卡片功能<br>安装需要%s。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_S4_ComLockBox",
+    "original": "Set the password check before using the computer.<br>If the password is not set, the setting will not be applied.",
+    "translation": "设置使用电脑前的密码验证<br>若未设置密码，该设置不会生效。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_S4_ComTimeBox",
+    "original": "Set the computer time to a 24-hour format.<br>Not implemented yet.",
+    "translation": "将电脑时间设置为24小时制<br> (功能暂未实现)",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_S4_Computer_NotElectric",
+    "original": "Electricity is required to use the computer.<br>Please provide power by using a generator.",
+    "translation": "使用电脑需要电力供应<br>请使用发电机供电。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_S4_Hide_Password",
+    "original": "Check to hide the password.",
+    "translation": "勾选以隐藏密码",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_S4_NeedItems",
+    "original": "%s: %d / %d",
+    "translation": "%s: %d / %d",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_S4_Needitem",
+    "original": "[Required Item]",
+    "translation": "[所需物品]",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_S4_PowerBar_Install",
+    "original": "Connect the power to the computer.<br>%s is required to connect the power.",
+    "translation": "连接电源以启动电脑<br>需要%s进行电源连接。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_S4_Remove_CardReader",
+    "original": "Remove the card reader connected to the computer.",
+    "translation": "移除电脑连接的读卡器",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_S4_Remove_PowerBar",
+    "original": "Remove the power cable connected to the computer.<br>Removing the power will turn off the computer, and reinstalling is required to use the computer again.",
+    "translation": "移除电脑的电源连接线<br>断电后电脑将关闭，需重新安装才能再次使用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_S4_Remove_Satellite",
+    "original": "Remove the cable connected to the satellite antenna.<br>One less cable will be returned than the one used during installation.",
+    "translation": "移除卫星天线的连接线<br>返还的线材数量比安装时少1个。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_S4_Satellite_FoundTip",
+    "original": "The satellite antenna must be installed within 14 tiles and 3 tiles in height from the computer.",
+    "translation": "卫星天线必须安装在电脑14格范围内且高度差不超过3格。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_S4_Satellite_Install",
+    "original": "Connect the satellite antenna to use the internet on the computer.<br>A satellite antenna must be installed nearby, and an additional %s will be consumed depending on the distance.",
+    "translation": "连接卫星天线以使用网络功能<br>需在附近安装卫星天线，并根据距离额外消耗%s。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_S4_Satellite_NotFound",
+    "original": "Satellite antenna not found.",
+    "translation": "未找到卫星天线",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_S4_ATM_Diposit_InsertBox",
+    "original": "======Original Text Missing====",
+    "translation": "现金插入口",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_S4_ATM_Diposit_InsertCash",
+    "original": "======Original Text Missing====",
+    "translation": "已插入现金",
+    "stage": 2
+  }
+]

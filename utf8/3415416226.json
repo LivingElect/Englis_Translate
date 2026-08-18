@@ -1,0 +1,110 @@
+[
+  {
+    "key": "UI_JB_MoveCorpses_Annoyed_By_The_Dead",
+    "original": "It's too dangerous",
+    "translation": "太危险了",
+    "stage": 1
+  },
+  {
+    "key": "UI_JB_MoveCorpses_Bury_Mass_Grave",
+    "original": "Bury Corpses In Mass Grave",
+    "translation": "将尸体埋葬在葬坑中",
+    "stage": 1
+  },
+  {
+    "key": "UI_JB_MoveCorpses_Change_Highlight_Color",
+    "original": "Change Highlight Color",
+    "translation": "更改高亮颜色",
+    "stage": 1
+  },
+  {
+    "key": "UI_JB_MoveCorpses_Main_Menu",
+    "original": "Auto Move Corpses",
+    "translation": "自动移动尸体",
+    "stage": 1
+  },
+  {
+    "key": "UI_JB_MoveCorpses_Move",
+    "original": "Move All Corpses",
+    "translation": "移动所有尸体",
+    "stage": 1
+  },
+  {
+    "key": "UI_JB_MoveCorpses_New_Version",
+    "original": "New version available!",
+    "translation": "新版本可用！",
+    "stage": 1
+  },
+  {
+    "key": "UI_JB_MoveCorpses_New_Version_Modal",
+    "original": "  Open the Project Zomboid Steam Workshop and search for 3415416226 to get the newest version of this mod  ",
+    "translation": "打开 Project Zomboid 的Steam创意工坊并搜索3415416226以获取此模组的最新版本",
+    "stage": 1
+  },
+  {
+    "key": "UI_JB_MoveCorpses_Out_The_Window",
+    "original": "Throw All Corpses Out A Window",
+    "translation": "将所有尸体扔出窗外",
+    "stage": 1
+  },
+  {
+    "key": "UI_JB_MoveCorpses_Toggle_Safety_Off",
+    "original": "Toggle Safety Off",
+    "translation": "关闭安全模式",
+    "stage": 1
+  },
+  {
+    "key": "UI_JB_MoveCorpses_Toggle_Safety_On",
+    "original": "Toggle Safety On",
+    "translation": "开启安全模式",
+    "stage": 1
+  },
+  {
+    "key": "UI_JB_MoveCorpses_Tooltip_Bury_Mass_Grave",
+    "original": "Bury up to 15 corpses in a grave. Must have a shovel",
+    "translation": "在一个坑中埋葬最多15具尸体.必须有铲子",
+    "stage": 1
+  },
+  {
+    "key": "UI_JB_MoveCorpses_Tooltip_Change_Highlight_Color",
+    "original": "Changes the color of the selection area highlight",
+    "translation": "更改选择区域高亮的颜色",
+    "stage": 1
+  },
+  {
+    "key": "UI_JB_MoveCorpses_Tooltip_Indoors",
+    "original": "Choose a spot to put your corpses then move all corpses in the building and basement to that spot",
+    "translation": "选择一个放置尸体的地点,然后将建筑物和地下室中的所有尸体移动到该地点",
+    "stage": 1
+  },
+  {
+    "key": "UI_JB_MoveCorpses_Tooltip_New_Version",
+    "original": "Search for 3415416226 on the Steam workshop",
+    "translation": "在Steam创意工坊中搜索3415416226",
+    "stage": 1
+  },
+  {
+    "key": "UI_JB_MoveCorpses_Tooltip_Out_The_Window",
+    "original": "Automatically throw all corpses out of the closest window",
+    "translation": "自动将所有尸体从最近的窗户扔出",
+    "stage": 1
+  },
+  {
+    "key": "UI_JB_MoveCorpses_Tooltip_Outside",
+    "original": "Choose a spot to put your corpses then select the corpses you would like to collect and move them to that spot",
+    "translation": "选择一个放置尸体的地点,然后选择你想要收集的尸体并将它们移动到该地点",
+    "stage": 1
+  },
+  {
+    "key": "UI_JB_MoveCorpses_Tooltip_Toggle_Safety_Off",
+    "original": "Safety is currently ON. Toggle Safety Off to ignore any zombies that may be near",
+    "translation": "当前安全模式已开启.关闭安全模式以忽略附近的僵尸",
+    "stage": 1
+  },
+  {
+    "key": "UI_JB_MoveCorpses_Tooltip_Toggle_Safety_On",
+    "original": "Safety is currently OFF. Toggle Safety On to stop auto moving corpses when zombies are near",
+    "translation": "当前安全模式已关闭.开启安全模式以在僵尸附近时停止自动移动尸体",
+    "stage": 1
+  }
+]

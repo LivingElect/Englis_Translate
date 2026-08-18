@@ -1,0 +1,68 @@
+[
+  {
+    "key": "Sandbox_AutoFitness",
+    "original": "Auto Fitness",
+    "translation": "自动健身",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoFitness_ActionDuration",
+    "original": "Fitness Action Duration",
+    "translation": "健身动作时长",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoFitness_ActionDuration_tooltip",
+    "original": "Vanilla version is fixed to 5000000",
+    "translation": "原版固定为5000000毫秒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoFitness_CaloriesModifier",
+    "original": "Calories Modifier",
+    "translation": "热量消耗系数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoFitness_CaloriesModifier_tooltip",
+    "original": "Vanilla version is fixed to 3",
+    "translation": "原版固定为3倍",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoFitness_EnduranceLevelTreshold",
+    "original": "Endurance Level Treshold",
+    "translation": "耐力等级阈值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoFitness_EnduranceLevelTreshold_tooltip",
+    "original": "Vanilla version is fixed to 2",
+    "translation": "原版固定为2级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoFitness_KeepContainerItems",
+    "original": "Keep Container Items",
+    "translation": "保留容器物品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoFitness_KeepContainerItems_tooltip",
+    "original": "Disable this to prevent character from unequipping inventory containers such as backpacks",
+    "translation": "禁用此项可防止角色解除背包等储物容器的装备",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoFitness_ShowExtraInfo",
+    "original": "Show Current Regularity",
+    "translation": "显示当前规律性",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoFitness_ShowExtraInfo_tooltip",
+    "original": "This feature is only available during debug mode when you play vanilla",
+    "translation": "此功能仅在原版调试模式下可用",
+    "stage": 1
+  }
+]

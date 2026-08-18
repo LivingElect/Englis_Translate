@@ -1,0 +1,596 @@
+[
+  {
+    "key": "IGUI_CUI_Display_slot_label",
+    "original": "Display clothing slot labels",
+    "translation": "显示服装槽位标签",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CUI_Display_slot_label_tooltip",
+    "original": "Display or hide slot label",
+    "translation": "显示 / 隐藏槽位标签",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CUI_Slot_button_size",
+    "original": "Clothing slot icon size",
+    "translation": "服装槽位图标尺寸",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CUI_Slot_button_size_tooltip",
+    "original": "Size of the button",
+    "translation": "按钮尺寸",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CUI_Slot_horizontal_spacing",
+    "original": "Clothing slot horizontal spacing",
+    "translation": "服装槽位水平间距",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CUI_Slot_horizontal_spacing_tooltip",
+    "original": "Horizontal gap between the slot icons.",
+    "translation": "槽位图标之间的水平间隔",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CUI_Slot_label_margin",
+    "original": "Clothing slot label margin",
+    "translation": "服装槽位标签边距",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CUI_Slot_label_margin_tooltip",
+    "original": "Distance between the label and icon. Increase to move up",
+    "translation": "标签与图标之间的距离. 增加数值使标签上移",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CUI_Slot_vertical_spacing",
+    "original": "Clothing slot vertical spacing",
+    "translation": "服装槽位垂直间距",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CUI_Slot_vertical_spacing_tooltip",
+    "original": "Vertical gap between the slot icons.",
+    "translation": "槽位图标之间的垂直间隔",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_AmmoStrap",
+    "original": "AmmoStrap",
+    "translation": "弹药带",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Bandage",
+    "original": "Bandage",
+    "translation": "绷带",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_BathRobe",
+    "original": "BathRobe",
+    "translation": "浴袍",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_BellyButton",
+    "original": "Belly",
+    "translation": "腹部",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Belt",
+    "original": "Belt",
+    "translation": "腰带",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_BeltExtra",
+    "original": "BeltE",
+    "translation": "肚脐",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Category_ACC",
+    "original": "ACC",
+    "translation": "扣带",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Category_BODY",
+    "original": "BODY",
+    "translation": "身体",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Category_FEET",
+    "original": "FEET",
+    "translation": "脚",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Category_HANDS",
+    "original": "HANDS",
+    "translation": "手",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Category_HEAD",
+    "original": "HEAD",
+    "translation": "头",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Category_LEGS",
+    "original": "LEGS",
+    "translation": "腿",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Category_TRINKET",
+    "original": "TRINKET",
+    "translation": "饰品",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Category_UNDIES",
+    "original": "UNDIES",
+    "translation": "内衣",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Dress",
+    "original": "Dress",
+    "translation": "礼服",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_EarTop",
+    "original": "EarTop",
+    "translation": "耳上部",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Ears",
+    "original": "Ears",
+    "translation": "耳部",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Eyes",
+    "original": "Eyes",
+    "translation": "眼睛",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_FannyPackBack",
+    "original": "Fanny B",
+    "translation": "后腰包",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_FannyPackFront",
+    "original": "Fanny F",
+    "translation": "前腰包",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_FullHat",
+    "original": "F Hat",
+    "translation": "全帽",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_FullHelmet",
+    "original": "Helmet",
+    "translation": "头盔",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_FullSuit",
+    "original": "FullSuit",
+    "translation": "套装",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_FullSuitHead",
+    "original": "HFullSuit",
+    "translation": "防护衣",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_FullTop",
+    "original": "Full Top",
+    "translation": "外部套装",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_HandPlateLeft",
+    "original": "Plate L",
+    "translation": "左护手",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_HandPlateRight",
+    "original": "Plate R",
+    "translation": "右护手",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Hands",
+    "original": "Hands",
+    "translation": "手",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Hat",
+    "original": "Hat",
+    "translation": "帽子",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Jacket",
+    "original": "Jacket",
+    "translation": "外套",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_JacketHat",
+    "original": "JacketHat",
+    "translation": "连帽外套",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_LeftEye",
+    "original": "L Eye",
+    "translation": "左眼",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_LeftWrist",
+    "original": "L Wrist",
+    "translation": "左腕",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Left_MiddleFinger",
+    "original": "LM Finger",
+    "translation": "左中指",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Left_RingFinger",
+    "original": "LR Finger",
+    "translation": "左无名指",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Legs1",
+    "original": "Legs1",
+    "translation": "腿部1",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_LowerBody",
+    "original": "Kilt",
+    "translation": "下装",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_MakeUp_Eyes",
+    "original": "MUEyes",
+    "translation": "眼妆",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_MakeUp_EyesShadow",
+    "original": "MUEyesS",
+    "translation": "眼影",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_MakeUp_FullFace",
+    "original": "MUFace",
+    "translation": "面妆",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_MakeUp_Lips",
+    "original": "MULips",
+    "translation": "唇妆",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Mask",
+    "original": "Mask",
+    "translation": "面罩",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_MaskEyes",
+    "original": "MaskEye",
+    "translation": "眼罩面罩",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_MaskFull",
+    "original": "F Mask",
+    "translation": "全面罩",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Neck",
+    "original": "Neck",
+    "translation": "颈部",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Necklace",
+    "original": "Necklace",
+    "translation": "项链",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Necklace_Long",
+    "original": "LNecklace",
+    "translation": "长项链",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Nose",
+    "original": "Nose",
+    "translation": "鼻子",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Pants",
+    "original": "Pants",
+    "translation": "裤子",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Pauldrons",
+    "original": "Pauldrons",
+    "translation": "肩甲",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_RightEye",
+    "original": "R Eye ",
+    "translation": "右眼",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_RightWrist",
+    "original": "R Wrist",
+    "translation": "右腕",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Right_MiddleFinger",
+    "original": "RM Finger",
+    "translation": "右中指",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Right_RingFinger",
+    "original": "RR Finger",
+    "translation": "右无名指",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Scarf",
+    "original": "Scarf",
+    "translation": "围巾",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_ShinPlateLeft",
+    "original": "Plate L",
+    "translation": "左护胫",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_ShinPlateRight",
+    "original": "Plate R",
+    "translation": "右护胫",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Shirt",
+    "original": "Shirt",
+    "translation": "衬衫",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Shoes",
+    "original": "Shoes",
+    "translation": "鞋",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_ShortSleeveShirt",
+    "original": "SS Shirt",
+    "translation": "短袖衬衫",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Skirt",
+    "original": "Skirt",
+    "translation": "半身裙",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Socks",
+    "original": "Socks",
+    "translation": "袜子",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_SpecialBelt",
+    "original": "ScrapBelt",
+    "translation": "废料腰带",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_SpecialMask",
+    "original": "Scrap Mask",
+    "translation": "废料面具",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Sweater",
+    "original": "Sweater",
+    "translation": "毛衣",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_SweaterHat",
+    "original": "SweaterHat",
+    "translation": "连帽衣",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_SwordSheath",
+    "original": "Sheath",
+    "translation": "剑鞘",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Tail",
+    "original": "Tail",
+    "translation": "尾巴",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_TankTop",
+    "original": "TankTop",
+    "translation": "背心",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_ThighLeft",
+    "original": "Thigh L",
+    "translation": "左腿",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_ThighRight",
+    "original": "Thigh R",
+    "translation": "右腿",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Torso1Legs1",
+    "original": "Torso1L1",
+    "translation": "腿部",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_TorsoExtra",
+    "original": "Torso Ex",
+    "translation": "躯干扩展",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_TorsoRig",
+    "original": "Rig 1",
+    "translation": "装备带 1",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_TorsoRig2",
+    "original": "Rig 2",
+    "translation": "装备带 2",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Tshirt",
+    "original": "Tshirt",
+    "translation": "T恤",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Underwear",
+    "original": "Underwear",
+    "translation": "内衣",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_UnderwearBottom",
+    "original": "UndBot",
+    "translation": "下身内衣",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_UnderwearExtra1",
+    "original": "UndExt1",
+    "translation": "内衣额外1",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_UnderwearExtra2",
+    "original": "UndExt2",
+    "translation": "内衣额外2",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_UnderwearInner",
+    "original": "UndInn",
+    "translation": "内裤",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_UnderwearTop",
+    "original": "UndTop",
+    "translation": "上身内衣",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_UpperArmLeft",
+    "original": "Arm L",
+    "translation": "左臂",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_UpperArmRight",
+    "original": "Arm R",
+    "translation": "右臂",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_Wound",
+    "original": "Wound",
+    "translation": "伤口",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_ZedDmg",
+    "original": "ZedDmg",
+    "translation": "伤害",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_no_items_avaliable",
+    "original": "No avaliable item in inventory",
+    "translation": "库存中无可用的物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_waistbags",
+    "original": "WaistBag",
+    "translation": "腰包",
+    "stage": 1
+  },
+  {
+    "key": "UI_CUI_window_title",
+    "original": "Equipped items",
+    "translation": "装备物品",
+    "stage": 1
+  }
+]

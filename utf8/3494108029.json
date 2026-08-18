@@ -1,0 +1,224 @@
+[
+  {
+    "key": "UI_ModOptions_SRM_DynamicMenu",
+    "original": "Dynamic Menu (Recommended)",
+    "translation": "动态菜单 (推荐)",
+    "stage": 1
+  },
+  {
+    "key": "UI_ModOptions_SRM_DynamicMenu_Tooltip",
+    "original": "Display menu slices dynamically based on the contents of the player's inventory",
+    "translation": "根据玩家的物品栏内容动态显示菜单部分",
+    "stage": 1
+  },
+  {
+    "key": "UI_ModOptions_SRM_FilterTainted",
+    "original": "Filter Tainted",
+    "translation": "过滤污染物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_ModOptions_SRM_FilterTainted_Tooltip",
+    "original": "Filters out tainted items from the radial menu.",
+    "translation": "从圆形菜单中过滤污染的物品。",
+    "stage": 1
+  },
+  {
+    "key": "UI_ModOptions_SRM_Keybind",
+    "original": "Open Radial Menu Key",
+    "translation": "打开圆形菜单的按键",
+    "stage": 1
+  },
+  {
+    "key": "UI_ModOptions_SRM_Keybind_Tooltip",
+    "original": "Key to open the Radial Menu",
+    "translation": "用于打开圆形菜单的按键",
+    "stage": 1
+  },
+  {
+    "key": "UI_ModOptions_SRM_RequireHold",
+    "original": "Hold Key to Show Menu",
+    "translation": "按住按键以显示菜单",
+    "stage": 1
+  },
+  {
+    "key": "UI_ModOptions_SRM_RequireHoldForJoypad",
+    "original": "Hold Controller Button to Show Menu",
+    "translation": "按住控制器按钮以显示菜单",
+    "stage": 1
+  },
+  {
+    "key": "UI_ModOptions_SRM_RequireHoldForJoypad_Tooltip",
+    "original": "The radial menu will remain open while the controller button is held",
+    "translation": "按住控制器按钮时，圆形菜单将保持打开",
+    "stage": 1
+  },
+  {
+    "key": "UI_ModOptions_SRM_RequireHold_Tooltip",
+    "original": "The radial menu will remain open while the key is held",
+    "translation": "按住按键时，圆形菜单将保持打开",
+    "stage": 1
+  },
+  {
+    "key": "UI_ModOptions_SRM_ShowItemCount",
+    "original": "Show Item Count",
+    "translation": "显示物品数量",
+    "stage": 1
+  },
+  {
+    "key": "UI_ModOptions_SRM_ShowItemCount_Tooltip",
+    "original": "Show the number of items in each menu slice when multiple items exist.",
+    "translation": "当有多个物品时，在每个菜单分区显示物品数量。",
+    "stage": 1
+  },
+  {
+    "key": "UI_ModOptions_SRM_ShowSliceTooltips",
+    "original": "Show Tooltips",
+    "translation": "显示工具提示",
+    "stage": 1
+  },
+  {
+    "key": "UI_ModOptions_SRM_ShowSliceTooltips_Tooltip",
+    "original": "Show tooltips when hovering over a menu slice.",
+    "translation": "将鼠标悬停在菜单部分时显示工具提示。",
+    "stage": 1
+  },
+  {
+    "key": "UI_ModOptions_SRM_ShowUnwanted",
+    "original": "Show Unwanted",
+    "translation": "显示不需要的",
+    "stage": 1
+  },
+  {
+    "key": "UI_ModOptions_SRM_ShowUnwanted_Tooltip",
+    "original": "Show Unwanted items in the radial menu.",
+    "translation": "在圆形菜单中显示不需要的物品。",
+    "stage": 1
+  },
+  {
+    "key": "UI_SRM_Equipped",
+    "original": "Equipped ",
+    "translation": "已装备 ",
+    "stage": 1
+  },
+  {
+    "key": "UI_SRM_Next",
+    "original": "Next",
+    "translation": "下一个",
+    "stage": 1
+  },
+  {
+    "key": "UI_SRM_NoAlarmSelected",
+    "original": "No alarm selected.",
+    "translation": "未选择任何闹钟。",
+    "stage": 1
+  },
+  {
+    "key": "UI_SRM_NoBookSelected",
+    "original": "No book selected.",
+    "translation": "未选择任何书籍。",
+    "stage": 1
+  },
+  {
+    "key": "UI_SRM_NoDrinkSelected",
+    "original": "No drink selected.",
+    "translation": "未选择任何饮料。",
+    "stage": 1
+  },
+  {
+    "key": "UI_SRM_NoFoodSelected",
+    "original": "No food selected.",
+    "translation": "未选择任何食物。",
+    "stage": 1
+  },
+  {
+    "key": "UI_SRM_NoLighterSelected",
+    "original": "I need a lighter.",
+    "translation": "我需要一个打火机。",
+    "stage": 1
+  },
+  {
+    "key": "UI_SRM_NoMedsSelected",
+    "original": "No medical item selected.",
+    "translation": "未选择任何药物。",
+    "stage": 1
+  },
+  {
+    "key": "UI_SRM_NoRecipeFound",
+    "original": "I can't use this on its own.",
+    "translation": "我无法单独使用这个。",
+    "stage": 1
+  },
+  {
+    "key": "UI_SRM_NoResearchSelected",
+    "original": "No researchable recipe selected.",
+    "translation": "未选择可研究的配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_SRM_NoSmokeSelected",
+    "original": "No smokable item selected.",
+    "translation": "未选择任何可抽的物品。",
+    "stage": 1
+  },
+  {
+    "key": "UI_SRM_NothingSelected",
+    "original": "Nothing selected.",
+    "translation": "未选择任何内容。",
+    "stage": 1
+  },
+  {
+    "key": "UI_SRM_NothingToAlarm",
+    "original": "Nothing to set an alarm on.",
+    "translation": "没有可设置闹钟的物品。",
+    "stage": 1
+  },
+  {
+    "key": "UI_SRM_NothingToDo",
+    "original": "Nothing to do.",
+    "translation": "没有事情可做。",
+    "stage": 1
+  },
+  {
+    "key": "UI_SRM_NothingToDrink",
+    "original": "Nothing to drink.",
+    "translation": "没有可喝的东西。",
+    "stage": 1
+  },
+  {
+    "key": "UI_SRM_NothingToEat",
+    "original": "Nothing to eat.",
+    "translation": "没有可吃的东西。",
+    "stage": 1
+  },
+  {
+    "key": "UI_SRM_NothingToMedicate",
+    "original": "Nothing to medicate myself with.",
+    "translation": "没有可用的药物。",
+    "stage": 1
+  },
+  {
+    "key": "UI_SRM_NothingToRead",
+    "original": "Nothing to read.",
+    "translation": "没有可阅读的东西。",
+    "stage": 1
+  },
+  {
+    "key": "UI_SRM_NothingToResearch",
+    "original": "Nothing to research.",
+    "translation": "没有可研究的内容。",
+    "stage": 1
+  },
+  {
+    "key": "UI_SRM_NothingToSmoke",
+    "original": "Nothing to smoke.",
+    "translation": "没有可抽的东西。",
+    "stage": 1
+  },
+  {
+    "key": "UI_SRM_TakeCigaretteAndSmoke",
+    "original": "Take Cigarette and Smoke",
+    "translation": "拿香烟并吸烟",
+    "stage": 1
+  }
+]

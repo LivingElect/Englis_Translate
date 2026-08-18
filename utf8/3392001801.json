@@ -1,0 +1,98 @@
+[
+  {
+    "key": "IGUI_Excavation_Dig",
+    "original": "Dig",
+    "translation": "挖掘",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Excavation_DigStairs",
+    "original": "Dig stairs",
+    "translation": "挖掘楼梯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Excavation_DigWall",
+    "original": "Dig through wall",
+    "translation": "挖掘墙壁",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Excavation_Options_HideCursorAfterDigging",
+    "original": "Hide dig cursor after digging",
+    "translation": "挖掘后隐藏光标",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Excavation_Options_HideCursorAfterDigging_tooltip",
+    "original": "Whether to hide the dig cursor after selecting a tile to dig.",
+    "translation": "选择挖掘图块后是否隐藏光标.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Excavation_Options_TryFixCutaways",
+    "original": "Refresh cutaways",
+    "translation": "刷新透视",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Excavation_Options_TryFixCutaways_tooltip",
+    "original": "Refreshes the cutaway system around all player characters. May help in situations where walls are blocking vision of your character.",
+    "translation": "刷新所有玩家角色周围的透视系统.在墙壁阻挡角色视线的情况下可能会有所帮助.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Excavation",
+    "original": "Excavation",
+    "translation": "挖掘",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Excavation_DisableDepthLimit",
+    "original": "(UNSTABLE) Disable depth limit",
+    "translation": " (不稳定) 禁用深度限制",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Excavation_DisableDepthLimit_tooltip",
+    "original": "Allows digging stairs below -1. <br> <RED> This can cause severe graphical glitches that may trigger eplilepsy.",
+    "translation": "允许在地表以下 -1 层挖掘楼梯. <br> <RED> 这可能导致严重的图形故障,可能引发闪烁.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Excavation_NeedDirtSack",
+    "original": "You need %1 Sacks to do this.",
+    "translation": "你需要 %1 个麻袋来完成此操作.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Excavation_NeedPickaxeForStone",
+    "original": "You need a pickaxe to dig through stone.",
+    "translation": "你需要镐来挖掘石头.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Excavation_NeedShovelForDirt",
+    "original": "You need a shovel to dig through dirt.",
+    "translation": "你需要铲子来挖掘泥土.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Excavation_NoPath",
+    "original": "No reachable location to dig from.",
+    "translation": "没有可到达的挖掘位置.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Excavation_TooExhausted",
+    "original": "Too exhausted to dig.",
+    "translation": "太累了,无法挖掘.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Excavation_WaterTile",
+    "original": "Wall is holding back water.",
+    "translation": "墙壁阻挡了水流.",
+    "stage": 1
+  }
+]

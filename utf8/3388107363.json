@@ -1,0 +1,62 @@
+[
+  {
+    "key": "ContextMenu_SlingStyle1",
+    "original": "Front \\",
+    "translation": "正面 \\ (从左上到右下)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SlingStyle2",
+    "original": "Front /",
+    "translation": "正面 / (从右上到左下)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SlingStyle3",
+    "original": "Front --",
+    "translation": "正面 -- (横置)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SlingStyle4",
+    "original": "Back",
+    "translation": "背面",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SlingA",
+    "original": "Rifle Sling",
+    "translation": "步枪背带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SlingAalt",
+    "original": "Rifle Sling",
+    "translation": "步枪背带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SlingAalt2",
+    "original": "Rifle Sling",
+    "translation": "步枪背带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SlingAalt3",
+    "original": "Rifle Sling",
+    "translation": "步枪背带",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeRifleSling",
+    "original": "Make Rifle Sling",
+    "translation": "制作步枪背带",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_SlingBindings",
+    "original": "Extra Hotkeys",
+    "translation": "额外的快捷键",
+    "stage": 1
+  }
+]

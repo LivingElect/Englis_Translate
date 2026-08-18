@@ -1,0 +1,38 @@
+[
+  {
+    "key": "ItemName_Base.BeltInHand",
+    "original": "Belt (Weapon)",
+    "translation": "皮带 (武器)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Buckle",
+    "original": "Buckle",
+    "translation": "皮带扣",
+    "stage": 1
+  },
+  {
+    "key": "NotUseBeltAsWeapon",
+    "original": "Not Use Belt as Weapon",
+    "translation": "不用皮带当武器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_NotUseBeltAsWeapon",
+    "original": "Not Use Belt As Weapon",
+    "translation": "不用皮带当武器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseBeltAsWeapon",
+    "original": "Use Belt As Weapon",
+    "translation": "用皮带当武器",
+    "stage": 1
+  },
+  {
+    "key": "UseBeltAsWeapon",
+    "original": "Use Belt as Weapon",
+    "translation": "用皮带当武器",
+    "stage": 1
+  }
+]

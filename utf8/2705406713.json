@@ -1,0 +1,188 @@
+[
+  {
+    "key": "ItemName_Base.127x99mm",
+    "original": "12.7x99mm (.50 BMG) Round",
+    "translation": "12.7×99毫米 (.50 BMG) 子弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.127x99mmCarton",
+    "original": "12.7x99mm (.50 BMG) Carton",
+    "translation": "12.7×99毫米 (.50 BMG) 弹药 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.127x99mmCartonBig",
+    "original": "12.7x99mm (.50 BMG) Big Carton",
+    "translation": "12.7x99毫米 (.50 BMG)大弹药箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.127x99mmClip",
+    "original": "12.7x99mm (.50 BMG) Ammo Box",
+    "translation": "12.7×99毫米 (.50 BMG) 弹链箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.127x99mmHE",
+    "original": "(NOT USED)12.7x99mm HE (.50 BMG HE) Round",
+    "translation": " (NOT USED)12.7×99毫米高爆弹 (.50 BMG HE)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.20x102mm",
+    "original": "20mm Round",
+    "translation": "20毫米弹药",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.20x102mmHE",
+    "original": "(NOT USED)20mm HE Round",
+    "translation": " (NOT USED)20毫米高爆弹药",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Browning_M22",
+    "original": "Browning M2HB",
+    "translation": "勃朗宁M2HB重机枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_PetrolCan_20L2",
+    "original": "Military Gas Can 20L",
+    "translation": "军用汽油罐20升",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Vehicle_Antenna",
+    "original": "Military Vehicle Antenna",
+    "translation": "军用车辆天线",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Vehicle_Antenna2",
+    "original": "Military Vehicle Antenna",
+    "translation": "军用车辆天线",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PC_ammunition",
+    "original": "PC_ammunition",
+    "translation": "PC 弹药",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PC_ammunitionCOAX",
+    "original": "PC_ammunitionCOAX",
+    "translation": "PC 同轴机枪弹药",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Tire_8_Lugs2",
+    "original": "Tire - 8 Lugs",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Tire_8_LugsB2",
+    "original": "Tire - 8 Lugs B",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Tire_8_LugsC2",
+    "original": "Tire - 8 Lugs B",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Tire_Military_8_Lugs",
+    "original": "Tire - Military 8 Lugs",
+    "translation": "军用轮胎-8螺栓式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Tire_Military_8_Lugs2",
+    "original": "Tire - Military 8 Lugs",
+    "translation": "军用轮胎-8螺栓式",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenCartonOf127x99mm",
+    "original": "Open Carton Of127x99mm",
+    "translation": "打开箱装12.7x99mm弹药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenCartonOf127x99mmBig",
+    "original": "Open Carton Of127x99mm Big",
+    "translation": "打开12.7x99毫米大弹药箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Place127x99mmInCarton",
+    "original": "Place127x99mm In Carton",
+    "translation": "将12.7x99mm弹药装箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Place127x99mmInCartonBig",
+    "original": "Place127x99mm In Carton Big",
+    "translation": "将12.7x99毫米弹药装入大弹药箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Fuid_Container_MilitaryGasCan20L",
+    "original": "======Original Text Missing====",
+    "translation": "军用油桶 20L",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehiclePartTrack_1",
+    "original": "======Original Text Missing====",
+    "translation": "左侧履带",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehiclePartTrack_2",
+    "original": "======Original Text Missing====",
+    "translation": "右侧履带",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehiclePartCatTurrent",
+    "original": "======Original Text Missing====",
+    "translation": "炮塔",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehiclePartCatArmor",
+    "original": "======Original Text Missing====",
+    "translation": "装甲",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehiclePartArmor",
+    "original": "======Original Text Missing====",
+    "translation": "装甲",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehiclePartBrowning_M2",
+    "original": "======Original Text Missing====",
+    "translation": "勃朗宁M2HB重机枪",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehiclePartTurrent",
+    "original": "======Original Text Missing====",
+    "translation": "火炮",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehiclePartCatTankTurrent",
+    "original": "======Original Text Missing====",
+    "translation": "坦克炮塔",
+    "stage": 2
+  }
+]

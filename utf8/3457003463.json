@@ -1,0 +1,1472 @@
+[
+  {
+    "key": "Base.BigheadCarp",
+    "original": "Bighead Carp",
+    "translation": "鳙鱼",
+    "stage": 1
+  },
+  {
+    "key": "Base.BrownTrout",
+    "original": "Brown Trout",
+    "translation": "褐鳟",
+    "stage": 1
+  },
+  {
+    "key": "Base.BullheadCatfish",
+    "original": "Bullhead Catfish",
+    "translation": "牛头鲶",
+    "stage": 1
+  },
+  {
+    "key": "Base.CommonCarp",
+    "original": "Common Carp",
+    "translation": "鲤鱼",
+    "stage": 1
+  },
+  {
+    "key": "Base.CompositeFishingRod",
+    "original": "Composite Fishing Rod",
+    "translation": "复合钓竿",
+    "stage": 1
+  },
+  {
+    "key": "Base.CompositeFishingRodBreak",
+    "original": "Composite Fishing Rod (No Line)",
+    "translation": "复合材料钓竿 (无鱼线)",
+    "stage": 1
+  },
+  {
+    "key": "Base.FiberglassFishingRod",
+    "original": "Fiberglass Fishing Rod",
+    "translation": "玻璃纤维钓竿",
+    "stage": 1
+  },
+  {
+    "key": "Base.FiberglassFishingRodBreak",
+    "original": "Fiberglass Fishing Rod (No Line)",
+    "translation": "玻璃纤维钓竿 (无鱼线)",
+    "stage": 1
+  },
+  {
+    "key": "Base.FishHelmet",
+    "original": "Swallowed Whole Helmet",
+    "translation": "吞噬头盔",
+    "stage": 1
+  },
+  {
+    "key": "Base.FishinCap",
+    "original": "Fishin' Cap",
+    "translation": "钓鱼帽",
+    "stage": 1
+  },
+  {
+    "key": "Base.GrassCarp",
+    "original": "Grass Carp",
+    "translation": "草鱼",
+    "stage": 1
+  },
+  {
+    "key": "Base.LakeSturgeon",
+    "original": "Lake Sturgeon",
+    "translation": "湖鲟",
+    "stage": 1
+  },
+  {
+    "key": "Base.Lamprey",
+    "original": "Lamprey",
+    "translation": "七鳃鳗",
+    "stage": 1
+  },
+  {
+    "key": "Base.LongnoseGar",
+    "original": "Longnose Gar",
+    "translation": "长吻鳄鱼鱼",
+    "stage": 1
+  },
+  {
+    "key": "Base.LongnoseSpear",
+    "original": "Longnose Spear",
+    "translation": "长嘴矛",
+    "stage": 1
+  },
+  {
+    "key": "Base.NorthernPike",
+    "original": "Northern Pike",
+    "translation": "北方狗鱼",
+    "stage": 1
+  },
+  {
+    "key": "Base.RainbowTrout",
+    "original": "Rainbow Trout",
+    "translation": "虹鳟",
+    "stage": 1
+  },
+  {
+    "key": "Base.SilverCarp",
+    "original": "Silver Carp",
+    "translation": "银鲤",
+    "stage": 1
+  },
+  {
+    "key": "Base.Spiffish",
+    "original": "Spiffish (Easter Egg)",
+    "translation": "斯皮鱼 (彩蛋)",
+    "stage": 1
+  },
+  {
+    "key": "Base.SpiffishSlammer",
+    "original": "Spiffish Slammer",
+    "translation": "花斑鱼锤",
+    "stage": 1
+  },
+  {
+    "key": "Base.SpottedGar",
+    "original": "Spotted Gar",
+    "translation": "斑点鳄鱼鱼",
+    "stage": 1
+  },
+  {
+    "key": "Base.SpottedSpear",
+    "original": "Spotted Spear",
+    "translation": "斑点鱼矛",
+    "stage": 1
+  },
+  {
+    "key": "Base.ZedFish",
+    "original": "Zed Fish (Easter Egg)",
+    "translation": "僵尸鱼 (彩蛋)",
+    "stage": 1
+  },
+  {
+    "key": "Base.zitcastercuirass",
+    "original": "Fish Scale Body Armor",
+    "translation": "鱼鳞护甲",
+    "stage": 1
+  },
+  {
+    "key": "Base.zitcastergreavel",
+    "original": "Fish Scale Shin Armor - Left",
+    "translation": "鱼鳞小腿护甲 - 左",
+    "stage": 1
+  },
+  {
+    "key": "Base.zitcastergreaver",
+    "original": "Fish Scale Shin Armor - Right",
+    "translation": "鱼鳞小腿护甲 - 右",
+    "stage": 1
+  },
+  {
+    "key": "Base.zitcastershoulderl",
+    "original": "Fish Scale Shoulder Armor - Left",
+    "translation": "鱼鳞肩甲 - 左",
+    "stage": 1
+  },
+  {
+    "key": "Base.zitcastershoulderr",
+    "original": "Fish Scale Shoulder Armor - Right",
+    "translation": "鱼鳞肩甲 - 右",
+    "stage": 1
+  },
+  {
+    "key": "Base.zitcasterthighl",
+    "original": "Fish Scale Thigh Armor - Left",
+    "translation": "鱼鳞大腿护甲 - 左",
+    "stage": 1
+  },
+  {
+    "key": "Base.zitcasterthighr",
+    "original": "Fish Scale Thigh Armor - Right",
+    "translation": "鱼鳞大腿护甲 - 右",
+    "stage": 1
+  },
+  {
+    "key": "Base.zitcastervambracel",
+    "original": "Fish Scale Forearm Armor - Left",
+    "translation": "鱼鳞前臂护甲 - 左",
+    "stage": 1
+  },
+  {
+    "key": "Base.zitcastervambracer",
+    "original": "Fish Scale Forearm Armor - Right",
+    "translation": "鱼鳞前臂护甲 - 右",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.CasterMag1",
+    "original": "Caster's Tools (Rod Fishing)",
+    "translation": "Caster的工具 (钓竿钓鱼)",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.CasterMag2",
+    "original": "Caster's Apparel (Tailoring)",
+    "translation": "Caster的服装 (裁缝)",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.CasterMag3",
+    "original": "Caster's Decor (Rod Fishing)",
+    "translation": "Caster的装饰 (钓竿钓鱼)",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.CasterMag4",
+    "original": "How to Extract Fish Oil (For Dummies)",
+    "translation": "如何提取鱼油 (新手指南)",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.ClamShell",
+    "original": "Clam Shell",
+    "translation": "蛤蜊壳",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.FishBoneHead",
+    "original": "Fish Bone Head",
+    "translation": "鱼骨头",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.FishBones",
+    "original": "Fish Bones",
+    "translation": "鱼骨",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.FishBonesBundle",
+    "original": "Fish Bones Bundle",
+    "translation": "鱼骨束",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.FishEyes",
+    "original": "Fish Eyes",
+    "translation": "鱼眼",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.FishFilletHalf",
+    "original": "Halved Fish Fillet",
+    "translation": "半块鱼片",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.FishOil",
+    "original": "Fish Oil",
+    "translation": "鱼油",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.FishingRodMould",
+    "original": "Fishing Rod Mould",
+    "translation": "钓竿模具",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.ImprovedFishingLine",
+    "original": "Improved Fishing Line",
+    "translation": "改良型钓线",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.ImprovedInsectLure",
+    "original": "Improved Insect Lure",
+    "translation": "改良型昆虫饵",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.ImprovedJigLure",
+    "original": "Improved Jig Lure",
+    "translation": "改良型假饵",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.ImprovedMinnowLure",
+    "original": "Improved Minnow Lure",
+    "translation": "改良型小鱼饵",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.ImprovedSoftLure",
+    "original": "Improved Soft Lure",
+    "translation": "改良型软饵",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.ImprovedSpoonLure",
+    "original": "Improved Spoon Lure",
+    "translation": "改良型勺形鱼饵",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.LargeFishScales",
+    "original": "Large Fish Scales",
+    "translation": "大鱼鳞",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.LargeFishScalesBundle",
+    "original": "Large Fish Scales Bundle",
+    "translation": "大鱼鳞束",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.LargeFishScalesDirty",
+    "original": "Large Fish Scales (Dirty)",
+    "translation": "大鱼鳞 (脏)",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.LargeFishScalesDirtyBundle",
+    "original": "Large Fish Scales Bundle (Dirty)",
+    "translation": "大鱼鳞束 (脏)",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.Pearl",
+    "original": "Pearl",
+    "translation": "珍珠",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.SmallFishScales",
+    "original": "Small Fish Scales",
+    "translation": "小鱼鳞",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.SmallFishScalesBundle",
+    "original": "Small Fish Scales Bundle",
+    "translation": "小鱼鳞束",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.SoftLure",
+    "original": "Soft Lure",
+    "translation": "软饵",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.SpoonLure",
+    "original": "Spoon Lure",
+    "translation": "勺形鱼饵",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.StrangeFish",
+    "original": "Strange Fish? (Easter Egg)",
+    "translation": "奇怪的鱼？ (彩蛋)",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.TribTrophy1",
+    "original": "SeconMass' Trophy",
+    "translation": "SeconMass的奖杯",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.TribTrophy2",
+    "original": "MrAtomicDuck's Camera",
+    "translation": "MrAtomicDuck的相机",
+    "stage": 1
+  },
+  {
+    "key": "CasterPlus.TribTrophy3",
+    "original": "Awpenheimer's Camera",
+    "translation": "Awpenheimer的相机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BigheadCarp",
+    "original": "Bighead Carp",
+    "translation": "鳙鱼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BrownTrout",
+    "original": "Brown Trout",
+    "translation": "褐鳟",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BullheadCatfish",
+    "original": "Bullhead Catfish",
+    "translation": "大头鲶鱼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CommonCarp",
+    "original": "Common Carp",
+    "translation": "鲤鱼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CompositeFishingRod",
+    "original": "Composite Fishing Rod",
+    "translation": "复合钓竿",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CompositeFishingRodBreak",
+    "original": "Composite Fishing Rod (No Line)",
+    "translation": "复合钓竿 (无线)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FiberglassFishingRod",
+    "original": "Fiberglass Fishing Rod",
+    "translation": "玻璃纤维钓竿",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FiberglassFishingRodBreak",
+    "original": "Fiberglass Fishing Rod (No Line)",
+    "translation": "玻璃纤维钓竿 (无线)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FishHelmet",
+    "original": "Swallowed Whole Helmet",
+    "translation": "囫囵吞枣头盔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FishinCap",
+    "original": "Fishin' Cap",
+    "translation": "钓鱼帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GrassCarp",
+    "original": "Grass Carp",
+    "translation": "草鱼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.LakeSturgeon",
+    "original": "Lake Sturgeon",
+    "translation": "湖鲟",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Lamprey",
+    "original": "Lamprey",
+    "translation": "七鳃鳗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.LongnoseGar",
+    "original": "Longnose Gar",
+    "translation": "长吻雀鳝",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.LongnoseSpear",
+    "original": "Longnose Spear",
+    "translation": "长吻鱼叉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.NorthernPike",
+    "original": "Northern Pike",
+    "translation": "北方狗鱼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RainbowTrout",
+    "original": "Rainbow Trout",
+    "translation": "虹鳟",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SilverCarp",
+    "original": "Silver Carp",
+    "translation": "白鲢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Spiffish",
+    "original": "Spiffish (Easter Egg)",
+    "translation": "斯皮菲鱼 (彩蛋)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SpiffishSlammer",
+    "original": "Spiffish Slammer",
+    "translation": "斯皮菲鱼锤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SpottedGar",
+    "original": "Spotted Gar",
+    "translation": "斑点雀鳝",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SpottedSpear",
+    "original": "Spotted Spear",
+    "translation": "斑点鱼叉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ZedFish",
+    "original": "Zed Fish (Easter Egg)",
+    "translation": "丧尸鱼 (彩蛋)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.agartrophy",
+    "original": "Alligator Gar Trophy (Placeable)",
+    "translation": "鳄雀鳝奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.bcarptrophy",
+    "original": "Bighead Carp Trophy (Placeable)",
+    "translation": "鳙鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.bcatfishtrophy",
+    "original": "Bullhead Catfish Trophy (Placeable)",
+    "translation": "大头鲶鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.bcrappietrophy",
+    "original": "Black Crappie Trophy (Placeable)",
+    "translation": "黑莓鲈奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.bluecatfishtrophy",
+    "original": "Blue Catfish Trophy (Placeable)",
+    "translation": "蓝鲶鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.bluegilltrophy",
+    "original": "Bluegill Trophy (Placeable)",
+    "translation": "蓝鳃太阳鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.btrouttrophy",
+    "original": "Brown Trout Trophy (Placeable)",
+    "translation": "褐鳟奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ccarptrophy",
+    "original": "Common Carp Trophy (Placeable)",
+    "translation": "鲤鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ccatfishtrophy",
+    "original": "Channel Catfish Trophy (Placeable)",
+    "translation": "斑点叉尾鮰鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fcatfishtrophy",
+    "original": "Flathead Catfish Trophy (Placeable)",
+    "translation": "扁头鲶鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fdrumtrophy",
+    "original": "Freshwater Drum Trophy (Placeable)",
+    "translation": "淡水石首鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fishoilextractor",
+    "original": "Portable Fish Oil Extractor",
+    "translation": "便携鱼油提取器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.gcarptrophy",
+    "original": "Grass Carp Trophy (Placeable)",
+    "translation": "草鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.gsunfishtrophy",
+    "original": "Green Sunfish Trophy (Placeable)",
+    "translation": "绿太阳鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.lampreytrophy",
+    "original": "Lamprey Trophy (Placeable)",
+    "translation": "七鳃鳗奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.largebasstrophy",
+    "original": "Largemouth Bass Trophy (Placeable)",
+    "translation": "大口黑鲈奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.lgartrophy",
+    "original": "Longnose Gar Trophy (Placeable)",
+    "translation": "长吻雀鳝奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.lsturgeontrophy",
+    "original": "Lake Sturgeon Trophy (Placeable)",
+    "translation": "湖鲟奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.musktrophy",
+    "original": "Muskellunge Trophy (Placeable)",
+    "translation": "北美狗鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.npiketrophy",
+    "original": "Northern Pike Trophy (Placeable)",
+    "translation": "北方狗鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.paddlefishtrophy",
+    "original": "Paddlefish Trophy (Placeable)",
+    "translation": "匙吻鲟奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.rsunfishtrophy",
+    "original": "Redear Sunfish Trophy (Placeable)",
+    "translation": "红耳太阳鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.rtrouttrophy",
+    "original": "Rainbow Trout Trophy (Placeable)",
+    "translation": "虹鳟奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.saugertrophy",
+    "original": "Sauger Trophy (Placeable)",
+    "translation": "加拿大梭鲈奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.scarptrophy",
+    "original": "Silver Carp Trophy (Placeable)",
+    "translation": "白鲢奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.sgartrophy",
+    "original": "Spotted Gar Trophy (Placeable)",
+    "translation": "斑点雀鳝奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.smallbasstrophy",
+    "original": "Smallmouth Bass Trophy (Placeable)",
+    "translation": "小口黑鲈奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.spiffishtrophy",
+    "original": "Spiffish Trophy (Placeable)",
+    "translation": "斯皮菲鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.spotbasstrophy",
+    "original": "Spotted Bass Trophy (Placeable)",
+    "translation": "斑点黑鲈奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.stripebasstrophy",
+    "original": "Striped Bass Trophy (Placeable)",
+    "translation": "条纹鲈奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.walleyetrophy",
+    "original": "Walleye Trophy (Placeable)",
+    "translation": "金鲈奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.wcrappietrophy",
+    "original": "White Crappie Trophy (Placeable)",
+    "translation": "白莓鲈奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.whitebasstrophy",
+    "original": "White Bass Trophy (Placeable)",
+    "translation": "白鲈奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.woodpond2",
+    "original": "Large Wooden Fishing Pond",
+    "translation": "大型木质渔池",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.yperchtrophy",
+    "original": "Yellow Perch Trophy (Placeable)",
+    "translation": "黄鲈奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.zedfishtrophy",
+    "original": "Zedfish Trophy (Placeable)",
+    "translation": "丧尸鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.zitcastercuirass",
+    "original": "Fish Scale Body Armor",
+    "translation": "鱼鳞胸甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.zitcastergreavel",
+    "original": "Fish Scale Shin Armor - Left",
+    "translation": "鱼鳞胫甲 - 左",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.zitcastergreaver",
+    "original": "Fish Scale Shin Armor - Right",
+    "translation": "鱼鳞胫甲 - 右",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.zitcastershoulderl",
+    "original": "Fish Scale Shoulder Armor - Left",
+    "translation": "鱼鳞肩甲 - 左",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.zitcastershoulderr",
+    "original": "Fish Scale Shoulder Armor - Right",
+    "translation": "鱼鳞肩甲 - 右",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.zitcasterthighl",
+    "original": "Fish Scale Thigh Armor - Left",
+    "translation": "鱼鳞腿甲 - 左",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.zitcasterthighr",
+    "original": "Fish Scale Thigh Armor - Right",
+    "translation": "鱼鳞腿甲 - 右",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.zitcastervambracel",
+    "original": "Fish Scale Forearm Armor - Left",
+    "translation": "鱼鳞前臂甲 - 左",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.zitcastervambracer",
+    "original": "Fish Scale Forearm Armor - Right",
+    "translation": "鱼鳞前臂甲 - 右",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.CasterMag1",
+    "original": "Caster's Tools (Rod Fishing)",
+    "translation": "垂钓者工具 (竿钓)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.CasterMag2",
+    "original": "Caster's Apparel (Tailoring)",
+    "translation": "垂钓者服饰 (缝制)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.CasterMag3",
+    "original": "Caster's Decor (Rod Fishing)",
+    "translation": "垂钓者装饰 (竿钓)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.CasterMag4",
+    "original": "How to Extract Fish Oil (For Dummies)",
+    "translation": "傻瓜式鱼油提取指南",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.ClamShell",
+    "original": "Clam Shell",
+    "translation": "蛤蜊壳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.FishBoneHead",
+    "original": "Fish Bone Head",
+    "translation": "鱼头骨",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.FishBones",
+    "original": "Fish Bones",
+    "translation": "鱼骨",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.FishBonesBundle",
+    "original": "Fish Bones Bundle",
+    "translation": "鱼骨捆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.FishEyes",
+    "original": "Fish Eyes",
+    "translation": "鱼眼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.FishFilletHalf",
+    "original": "Halved Fish Fillet",
+    "translation": "半片鱼排",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.FishOil",
+    "original": "Fish Oil",
+    "translation": "鱼油",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.FishingRodMould",
+    "original": "Fishing Rod Mould",
+    "translation": "钓竿模具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.ImprovedFishingLine",
+    "original": "Improved Premium Fishing Line",
+    "translation": "改良版优质渔线",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.ImprovedInsectLure",
+    "original": "Improved Insect Lure",
+    "translation": "改良版昆虫饵",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.ImprovedJigLure",
+    "original": "Improved Jig Lure",
+    "translation": "改良版铅头钓钩组饵",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.ImprovedMinnowLure",
+    "original": "Improved Minnow Lure",
+    "translation": "改良版米诺鱼饵",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.ImprovedSoftLure",
+    "original": "Improved Soft Lure",
+    "translation": "改良版软饵",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.ImprovedSpoonLure",
+    "original": "Improved Spoon Lure",
+    "translation": "改良版匙型饵",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.LargeFishScales",
+    "original": "Large Fish Scales",
+    "translation": "大鱼鳞",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.LargeFishScalesBundle",
+    "original": "Large Fish Scales Bundle",
+    "translation": "大鱼鳞捆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.LargeFishScalesDirty",
+    "original": "Large Fish Scales (Dirty)",
+    "translation": "大鱼鳞 (肮脏)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.LargeFishScalesDirtyBundle",
+    "original": "Large Fish Scales Bundle (Dirty)",
+    "translation": "大鱼鳞捆 (肮脏)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.Pearl",
+    "original": "Pearl",
+    "translation": "珍珠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.SmallFishScales",
+    "original": "Small Fish Scales",
+    "translation": "小鱼鳞",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.SmallFishScalesBundle",
+    "original": "Small Fish Scales Bundle",
+    "translation": "小鱼鳞捆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.SoftLure",
+    "original": "Soft Lure",
+    "translation": "软饵",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.SpoonLure",
+    "original": "Spoon Lure",
+    "translation": "匙型饵",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.StrangeFish",
+    "original": "Strange Fish? (Easter Egg)",
+    "translation": "奇怪的鱼? (彩蛋)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.TribTrophy1",
+    "original": "SeconMass' Trophy",
+    "translation": "赛肯麦斯的奖杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.TribTrophy2",
+    "original": "MrAtomicDuck's Camera",
+    "translation": "阿托米克达克先生的相机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CasterPlus.TribTrophy3",
+    "original": "Awpenheimer's Camera",
+    "translation": "奥本海默的相机",
+    "stage": 1
+  },
+  {
+    "key": "Portable_Extractor",
+    "original": "Portable Fish Oil Extractor",
+    "translation": "便携式鱼油提取器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Bundle_Fish_Bones",
+    "original": "Bundle Fish Bones",
+    "translation": "打包鱼骨",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Bundle_Large_Fish_Scales",
+    "original": "Bundle Large Fish Scales",
+    "translation": "打包大鱼鳞",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Bundle_Small_Fish_Scales",
+    "original": "Bundle Small Fish Scales",
+    "translation": "打包小鱼鳞",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Carve_Fishing_Mould",
+    "original": "Carve Fishing Mould",
+    "translation": "雕刻钓竿模具",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Crude_Fish_Oil_Extraction",
+    "original": "Crude Fish Oil Extraction",
+    "translation": "粗制鱼油提取",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Fix_Composite_Rod",
+    "original": "Fix Composite Rod",
+    "translation": "修理复合钓竿",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Fix_Fiberglass_Rod",
+    "original": "Fix Fiberglass Rod",
+    "translation": "修理玻璃纤维钓竿",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Forge_Composite_Rod",
+    "original": "Forge Composite Rod",
+    "translation": "锻造复合钓竿",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Forge_Fiberglass_Rod",
+    "original": "Forge Fiberglass Rod",
+    "translation": "锻造玻璃纤维钓竿",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Harvest_Fish_Materials",
+    "original": "Harvest Fish Materials",
+    "translation": "采集鱼类材料",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Antibiotics",
+    "original": "Make Antibiotics",
+    "translation": "制作抗生素",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Fish_Scale_Body_Armor",
+    "original": "Make Fish Scale Body Armor",
+    "translation": "制作鱼鳞护甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Fish_Scale_Greaves",
+    "original": "Make Fish Scale Greaves",
+    "translation": "制作鱼鳞护腿",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Fish_Scale_Shoulders",
+    "original": "Make Fish Scale Shoulders",
+    "translation": "制作鱼鳞肩甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Fish_Scale_Thighs",
+    "original": "Make Fish Scale Thighs",
+    "translation": "制作鱼鳞大腿甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Fish_Scale_Vambraces",
+    "original": "Make Fish Scale Vambraces",
+    "translation": "制作鱼鳞护臂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Fish_Trophy",
+    "original": "Make Fish Trophy",
+    "translation": "制作鱼类奖杯",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Glue_From_Scales",
+    "original": "Make Glue From Scales",
+    "translation": "用鱼鳞制胶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Improved_Fishing_Line",
+    "original": "Make Improved Fishing Line",
+    "translation": "制作改良型钓线",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Improved_Insect_Lure",
+    "original": "Make Improved Insect Lure",
+    "translation": "制作改良型昆虫饵",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Improved_Jig_Lure",
+    "original": "Make Improved Jig Lure",
+    "translation": "制作改良型假饵",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Improved_Minnow_Lure",
+    "original": "Make Improved Minnow Lure",
+    "translation": "制作改良型小鱼饵",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Improved_Soft_Lure",
+    "original": "Make Improved Soft Lure",
+    "translation": "制作改良型软饵",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Improved_Spoon_Lure",
+    "original": "Make Improved Spoon Lure",
+    "translation": "制作改良型勺形鱼饵",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Longnose_Spear",
+    "original": "Make Longnose Spear",
+    "translation": "制作长嘴矛",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Spiffish_Slammer",
+    "original": "Make Spiffish Slammer",
+    "translation": "制作花斑鱼锤",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Spotted_Spear",
+    "original": "Make Spotted Spear",
+    "translation": "制作斑点鱼矛",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Wooden_Pond",
+    "original": "Make Wooden Pond",
+    "translation": "制作木制鱼塘",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Open_Clam_Shell",
+    "original": "Open Clam Shell",
+    "translation": "打开蛤蜊壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Reclaim_From_River",
+    "original": "Reclaim From River",
+    "translation": "河中回收",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Refined_Fish_Oil_Extraction",
+    "original": "Refined Fish Oil Extraction",
+    "translation": "精制鱼油提取",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Repair_Fish_Scale_Armor",
+    "original": "Repair Fish Scale Armor",
+    "translation": "修复鱼鳞护甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Take_Manual",
+    "original": "Take Manual",
+    "translation": "手动操作",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Throw_Fish_Back",
+    "original": "Throw Fish Back",
+    "translation": "放生鱼类",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Unbundle_Fish_Bones",
+    "original": "Unbundle Fish Bones",
+    "translation": "解开鱼骨束",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Unbundle_Large_Fish_Scales",
+    "original": "Unbundle Large Fish Scales",
+    "translation": "解开大鱼鳞束",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Unbundle_Small_Fish_Scales",
+    "original": "Unbundle Small Fish Scales",
+    "translation": "解开小鱼鳞束",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ClamShell",
+    "original": "Can be opened to obtain pearls",
+    "translation": "可以打开以获取珍珠",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FishBoneHead",
+    "original": "Can be used for Fishing Trophies",
+    "translation": "可用于钓鱼奖杯",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FishingRodMould",
+    "original": "Can be used in a Forge to create an improved fishing rod",
+    "translation": "「可以在锻炉中用来制作改良的钓鱼竿」",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Pearl",
+    "original": "Can be used for Clothing and improving lures",
+    "translation": "可用于服装和改善诱饵",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SmallFishScales",
+    "original": "Can be used for Armor and Glue",
+    "translation": "可用于护甲和胶水",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_StrangeFish",
+    "original": "[Easter Egg Item] referencing players 'throwing sledgehammers in rivers'",
+    "translation": "[复活节彩蛋物品] 参考玩家‘把大锤扔进河里’",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_TribTrophy1",
+    "original": "Congratulations to Reddit user SeconMass4, for being the first user to post about my mod!",
+    "translation": "恭喜Reddit用户SeconMass4，成为第一个发布关于我的模组的用户！",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_TribTrophy2",
+    "original": "Thank you to MrAtomicDuck for covering my mod on his youtube channel!",
+    "translation": "感谢MrAtomicDuck在他的YouTube频道介绍我的模组！",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_TribTrophy3",
+    "original": "Thank you to Awpenheimer for covering my mod on his youtube channel!",
+    "translation": "感谢Awpenheimer在他的YouTube频道介绍我的模组！",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_CasterPlus",
+    "original": "CasterPlus",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Wooden_FishingPond",
+    "original": "Large Wooden Fishing Pond",
+    "translation": "大型木制钓鱼池",
+    "stage": 1
+  },
+  {
+    "key": "agar_FishTrophy",
+    "original": "Alligator Gar Trophy (Placeable)",
+    "translation": "鳄雀鳝奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "bcarp_FishTrophy",
+    "original": "Bighead Carp Trophy (Placeable)",
+    "translation": "鳙鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "bcatfish_FishTrophy",
+    "original": "Bullhead Catfish Trophy (Placeable)",
+    "translation": "牛头鲶奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "bcrappie_FishTrophy",
+    "original": "Black Crappie Trophy (Placeable)",
+    "translation": "黑鲈鲷奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "bluecatfish_FishTrophy",
+    "original": "Blue Catfish Trophy (Placeable)",
+    "translation": "蓝鲶奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "bluegill_FishTrophy",
+    "original": "Bluegill Trophy (Placeable)",
+    "translation": "蓝鳃太阳鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "btrout_FishTrophy",
+    "original": "Brown Trout Trophy (Placeable)",
+    "translation": "褐鳟奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ccarp_FishTrophy",
+    "original": "Common Carp Trophy (Placeable)",
+    "translation": "鲤鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "ccatfish_FishTrophy",
+    "original": "Channel Catfish Trophy (Placeable)",
+    "translation": "沟鲶奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "fcatfish_FishTrophy",
+    "original": "Flathead Catfish Trophy (Placeable)",
+    "translation": "平头鲶奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "fdrum_FishTrophy",
+    "original": "Freshwater Drum Trophy (Placeable)",
+    "translation": "淡水鼓鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "gcarp_FishTrophy",
+    "original": "Grass Carp Trophy (Placeable)",
+    "translation": "草鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "gsunfish_FishTrophy",
+    "original": "Green Sunfish Trophy (Placeable)",
+    "translation": "绿太阳鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "lamprey_FishTrophy",
+    "original": "Lamprey Trophy (Placeable)",
+    "translation": "七鳃鳗奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "largebass_FishTrophy",
+    "original": "Largemouth Bass Trophy (Placeable)",
+    "translation": "大口黑鲈奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "lgar_FishTrophy",
+    "original": "Longnose Gar Trophy (Placeable)",
+    "translation": "长吻鳄鱼鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "lsturgeon_FishTrophy",
+    "original": "Lake Sturgeon Trophy (Placeable)",
+    "translation": "湖鲟奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "muskellunge_FishTrophy",
+    "original": "Muskellunge Trophy (Placeable)",
+    "translation": "面斑狗鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "npike_FishTrophy",
+    "original": "Northern Pike Trophy (Placeable)",
+    "translation": "北方狗鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "paddlefish_FishTrophy",
+    "original": "Paddlefish Trophy (Placeable)",
+    "translation": "匙吻鲟奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "rsunfish_FishTrophy",
+    "original": "Redear Sunfish Trophy (Placeable)",
+    "translation": "红耳太阳鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "rtrout_FishTrophy",
+    "original": "Rainbow Trout Trophy (Placeable)",
+    "translation": "虹鳟奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "sauger_FishTrophy",
+    "original": "Sauger Trophy (Placeable)",
+    "translation": "梭鲈奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "scarp_FishTrophy",
+    "original": "Silver Carp Trophy (Placeable)",
+    "translation": "银鲤奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "sgar_FishTrophy",
+    "original": "Spotted Gar Trophy (Placeable)",
+    "translation": "斑点鳄鱼鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "smallbass_FishTrophy",
+    "original": "Smallmouth Bass Trophy (Placeable)",
+    "translation": "小口黑鲈奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "spiffish_FishTrophy",
+    "original": "Spiffish Trophy (Placeable)",
+    "translation": "斯皮鱼奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "spotbass_FishTrophy",
+    "original": "Spotted Bass Trophy (Placeable)",
+    "translation": "斑点鲈奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "stripebass_FishTrophy",
+    "original": "Striped Bass Trophy (Placeable)",
+    "translation": "条纹鲈奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "walleye_FishTrophy",
+    "original": "Walleye Trophy (Placeable)",
+    "translation": "玻璃梭鲈奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "wcrappie_FishTrophy",
+    "original": "White Crappie Trophy (Placeable)",
+    "translation": "白鲈鲷奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "whitebass_FishTrophy",
+    "original": "White Bass Trophy (Placeable)",
+    "translation": "白鲈奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "yperch_FishTrophy",
+    "original": "Yellow Perch Trophy (Placeable)",
+    "translation": "黄鲈奖杯 (可放置)",
+    "stage": 1
+  },
+  {
+    "key": "zedfish_FishTrophy",
+    "original": "Zedfish Trophy (Placeable)",
+    "translation": "僵尸鱼奖杯 (可放置)",
+    "stage": 1
+  }
+]

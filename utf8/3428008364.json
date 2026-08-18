@@ -1,0 +1,500 @@
+[
+  {
+    "key": "IGUI_VehicleName86chevyK5blazer",
+    "original": "'86 Chevrolet K5 Blazer",
+    "translation": "'86款雪佛兰K5开拓者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86chevyK5ksp",
+    "original": "'86 Chevrolet K5 KSP",
+    "translation": "'86款雪佛兰K5州警版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86chevyK5pd",
+    "original": "'86 Chevrolet K5 PD",
+    "translation": "'86款雪佛兰K5警用版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86chevyM1008",
+    "original": "'86 Chevrolet M1008",
+    "translation": "'86款雪佛兰M1008",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86chevyM1009",
+    "original": "'86 Chevrolet M1009",
+    "translation": "'86款雪佛兰M1009",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86chevyM1009mp",
+    "original": "'86 Chevrolet M1009 MP",
+    "translation": "'86款雪佛兰M1009宪兵版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86chevyM1010",
+    "original": "'86 Chevrolet M1010",
+    "translation": "'86款雪佛兰M1010",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86chevyM1028",
+    "original": "'86 Chevrolet M1028",
+    "translation": "'86款雪佛兰M1028",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86chevyM1031",
+    "original": "'86 Chevrolet M1031",
+    "translation": "'86款雪佛兰M1031",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailerM101A2cargo",
+    "original": "'86 M101A2 Cargo Trailer",
+    "translation": "'86款M101A2货运拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCUCV86BedAddons",
+    "original": "Truck Bed Addons",
+    "translation": "货箱附加组件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCUCV86Roofrack",
+    "original": "Roofrack Storage",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCUCV86SpareTire",
+    "original": "Spare Tire",
+    "translation": "备胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCUCVDoorFL",
+    "original": "Left Storage Lid",
+    "translation": "左侧前舱门",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCUCVDoorFR",
+    "original": "Right Storage Lid",
+    "translation": "右侧前舱门",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCUCVDoorRL",
+    "original": "Left Storage Lids",
+    "translation": "左侧后舱门",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCUCVDoorRR",
+    "original": "Right Storage Lids",
+    "translation": "右侧后舱门",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDAMNStretcher",
+    "original": "Stretcher",
+    "translation": "担架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM1008Trunk",
+    "original": "Trunk Storage",
+    "translation": "后部储物空间",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM1009Trunk",
+    "original": "Trunk Storage",
+    "translation": "后部储物空间",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM1010Trunk",
+    "original": "Floor Storage",
+    "translation": "底部储物空间",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM101A2Tarp",
+    "original": "Trailer Tarp cover",
+    "translation": "拖车防水篷布",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM101A2Trunk",
+    "original": "Trailer storage",
+    "translation": "拖车储物空间",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM1028Trunk",
+    "original": "Trunk Storage",
+    "translation": "后部储物空间",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM1031StorageBL",
+    "original": "Left Bottom Storage",
+    "translation": "左下储物舱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM1031StorageBR",
+    "original": "Right Bottom Storage",
+    "translation": "右下储物舱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM1031StorageFL",
+    "original": "Left Front Storage",
+    "translation": "左前储物舱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM1031StorageFR",
+    "original": "Right Front Storage",
+    "translation": "右前储物舱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM1031StorageML",
+    "original": "Left Middle Storage",
+    "translation": "左中储物舱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM1031StorageMR",
+    "original": "Right Middle Storage",
+    "translation": "右中储物舱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM1031StorageRL",
+    "original": "Left Rear Storage",
+    "translation": "左后储物舱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM1031StorageRR",
+    "original": "Right Rear Storage",
+    "translation": "右后储物舱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM1031Trunk",
+    "original": "Trunk Storage",
+    "translation": "后部储物空间",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80chevyM1010Tailgate2",
+    "original": "86 Chevrolet CUCV M1010 Doors",
+    "translation": "86款雪佛兰M1010双开门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80chevyM1028Tailgate2",
+    "original": "86 Chevrolet CUCV M1028 Tailgate",
+    "translation": "86款雪佛兰M1028尾门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.80chevyM1031Tailgate2",
+    "original": "86 Chevrolet CUCV M1031 Tailgate",
+    "translation": "86款雪佛兰M1031尾门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.86chevy1028Mudflaps2",
+    "original": "86 Chevrolet CUCV 1028 Mudflaps",
+    "translation": "86款雪佛兰M1028挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.86chevyCUCVBackWindowArmor",
+    "original": "86 Chevrolet CUCV Back Window Armor",
+    "translation": "86款雪佛兰CUCV后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.86chevyCUCVBedPlanks2",
+    "original": "86 Chevrolet CUCV Bed Planks",
+    "translation": "86款雪佛兰CUCV货箱木板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.86chevyCUCVBedTarp2",
+    "original": "86 Chevrolet CUCV Bed Tarp",
+    "translation": "86款雪佛兰CUCV货箱防水布",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.86chevyCUCVBullbarFrontB",
+    "original": "86 Chevrolet Heavy Duty Bullbar",
+    "translation": "86款雪佛兰重型防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.86chevyCUCVBullbarFrontC",
+    "original": "86 Chevrolet PD Bullbar",
+    "translation": "86款雪佛兰警用防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.86chevyCUCVBumperRear1",
+    "original": "86 Chevrolet CUCV Rear Bumper",
+    "translation": "86款雪佛兰CUCV后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.86chevyCUCVBumperRear2",
+    "original": "86 Chevrolet CUCV Rear Bumper with Mudflaps",
+    "translation": "86款雪佛兰CUCV带挡泥板后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.86chevyCUCVEngineDoor2",
+    "original": "86 Chevrolet CUCV Hood",
+    "translation": "86款雪佛兰CUCV引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.86chevyCUCVFrontWindowArmor",
+    "original": "86 Chevrolet CUCV Front Window Armor",
+    "translation": "86款雪佛兰CUCV前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.86chevyCUCVMagazine",
+    "original": "86 Chevrolet CUCV Auto Manual",
+    "translation": "86款雪佛兰CUCV汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.86chevyCUCVSeatFront2",
+    "original": "86 Chevrolet CUCV Front Seat",
+    "translation": "86款雪佛兰CUCV前座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.86chevyCUCVSeatRear2",
+    "original": "86 Chevrolet CUCV Rear Seat",
+    "translation": "86款雪佛兰CUCV后座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.86chevyCUCVWindshieldArmor",
+    "original": "86 Chevrolet CUCV Windshield Armor",
+    "translation": "86款雪佛兰CUCV挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.86chevyCUCVWindshieldRearArmor",
+    "original": "86 Chevrolet CUCV Windshield Rear Armor",
+    "translation": "86款雪佛兰CUCV后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.86chevyCUCVstorageLid2",
+    "original": "86 Chevrolet CUCV M1031 Storage Lid",
+    "translation": "86款雪佛兰M1031储物舱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.86chevyCUCVstorageLids2",
+    "original": "86 Chevrolet CUCV M1031 Storage Lids",
+    "translation": "86款雪佛兰M1031储物舱盖组",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.86chevyK5Tailgate2",
+    "original": "86 Chevrolet M1009/K5 Tailgate",
+    "translation": "86款雪佛兰M1009/K5尾门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.86chevyM1008Tailgate2",
+    "original": "86 Chevrolet CUCV M1008 Tailgate",
+    "translation": "86款雪佛兰M1008尾门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.86chevyM1010WindshieldRear2",
+    "original": "86 Chevrolet CUCV M1010 Windshield Rear",
+    "translation": "86款雪佛兰M1010后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.86chevyM1010WindshieldRearArmor",
+    "original": "86 Chevrolet CUCV M1010 Windshield Rear Armor",
+    "translation": "86款雪佛兰M1010后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80chevyCK.MakeHood",
+    "original": "Make 80s Chevrolet C/K Hood",
+    "translation": "制造80年代雪佛兰C/K引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80chevyM1010.MakeTrunkLid",
+    "original": "Make 86 Chevrolet M1010 Tailgate",
+    "translation": "制造86款雪佛兰M1010尾门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80chevyM1028.MakeTrunkLid",
+    "original": "Make 86 Chevrolet M1028 Tailgate",
+    "translation": "制造86款雪佛兰M1028尾门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80chevyM1031.MakeTrunkLid",
+    "original": "Make 86 Chevrolet M1031 Tailgate",
+    "translation": "制造86款雪佛兰M1031尾门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86chevy1028.MakeMudflaps",
+    "original": "Make 86 Chevrolet M1028 Mudflaps",
+    "translation": "制造86款雪佛兰M1028挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86chevyCUCV.MakeBackWindowArmor",
+    "original": "Make 86 Chevrolet CUCV Back Window Armor",
+    "translation": "制造86款雪佛兰CUCV后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86chevyCUCV.MakeBedPlanks",
+    "original": "Make 86 Chevrolet CUCV Bed Planks",
+    "translation": "制造86款雪佛兰CUCV货箱木板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86chevyCUCV.MakeBedTarp",
+    "original": "Make 86 Chevrolet CUCV Bed Tarp",
+    "translation": "制造86款雪佛兰CUCV货箱防水布",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86chevyCUCV.MakeFrontHeavyBullbar",
+    "original": "Make 86 Chevrolet CUCV Heavy Bullbar",
+    "translation": "制造86款雪佛兰CUCV重型防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86chevyCUCV.MakeFrontSeat",
+    "original": "Make 86 Chevrolet CUCV Front Seat",
+    "translation": "制造86款雪佛兰CUCV前座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86chevyCUCV.MakeFrontWindowArmor",
+    "original": "Make 86 Chevrolet CUCV Front Window Armor",
+    "translation": "制造86款雪佛兰CUCV前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86chevyCUCV.MakeFrontWindshieldArmor",
+    "original": "Make 86 Chevrolet CUCV Front Windshield Armor",
+    "translation": "制造86款雪佛兰CUCV前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86chevyCUCV.MakeHood",
+    "original": "86chevy CUCV. Make Hood",
+    "translation": "制作86款雪佛兰CUCV引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86chevyCUCV.MakePDBullbar",
+    "original": "Make 86 Chevrolet CUCV PD Bullbar",
+    "translation": "制造86款雪佛兰CUCV警用防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86chevyCUCV.MakeRearBumper",
+    "original": "Make 86 Chevrolet CUCV Rear Bumper",
+    "translation": "制造86款雪佛兰CUCV后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86chevyCUCV.MakeRearBumperMudflaps",
+    "original": "Make 86 Chevrolet CUCV Rear Bumper with Mudflaps",
+    "translation": "制造86款雪佛兰CUCV带挡泥板后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86chevyCUCV.MakeRearSeat",
+    "original": "Make 86 Chevrolet CUCV Rear Seat",
+    "translation": "制造86款雪佛兰CUCV后座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86chevyCUCV.MakeRearWindshieldArmor",
+    "original": "Make 86 Chevrolet CUCV Rear Windshield Armor",
+    "translation": "制造86款雪佛兰CUCV后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86chevyCUCV.MakeTrunkLid",
+    "original": "Make 86 Chevrolet CUCV Storage Lid",
+    "translation": "制造86款雪佛兰CUCV储物舱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86chevyCUCV.MakeTrunkLids",
+    "original": "Make 86 Chevrolet CUCV Storage Lids",
+    "translation": "制造86款雪佛兰CUCV储物舱盖组",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86chevyK5.MakeTrunkLid",
+    "original": "Make 86 Chevrolet M1009/K5 Trunk Lid",
+    "translation": "制造86款雪佛兰M1009/K5后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86chevyM1008.MakeTrunkLid",
+    "original": "Make 86 Chevrolet M1008 Tailgate",
+    "translation": "制造86款雪佛兰M1008尾门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86chevyM1010.MakeRearWindshieldArmor",
+    "original": "Make 86 Chevrolet M1010 Rear Windshield Armor",
+    "translation": "制造86款雪佛兰M1010后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeRearSeat",
+    "original": "93ford F350. Make Rear Seat",
+    "translation": "制造93款福特F系列后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_M101A2.MakeTarp",
+    "original": "Make M101 Trailer Tarp",
+    "translation": "制造M101拖车防水篷布",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_M101A2.MakeTrunkLid",
+    "original": "Make M101 Trailer Trunk Lid",
+    "translation": "制造M101拖车舱门",
+    "stage": 1
+  }
+]

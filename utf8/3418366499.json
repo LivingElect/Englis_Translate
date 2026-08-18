@@ -1,0 +1,770 @@
+[
+  {
+    "key": "ContextMenu_KatanaSheath_WearBack",
+    "original": "Wear (Back)",
+    "translation": "佩戴 (背部)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_KatanaSheath_WearHip",
+    "original": "Wear (Hip)",
+    "translation": "佩戴 (腰部)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HotbarAttachment_KatanaSheath",
+    "original": "Sheath Katana (Back)",
+    "translation": "武士刀鞘 (背部)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HotbarAttachment_KatanaSheathHip",
+    "original": "Sheath Katana (Hip)",
+    "translation": "武士刀鞘 (腰部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.EpicKatana",
+    "original": "Epic Katana",
+    "translation": "史诗武士刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.EpicKatana_Blade",
+    "original": "Epic Katana Blade",
+    "translation": "史诗武士刀刀刃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.EpicKatana_Handle",
+    "original": "Epic Katana Handle",
+    "translation": "史诗武士刀刀柄",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.KatanaSheathBlack",
+    "original": "Katana Sheath (Black)",
+    "translation": "武士刀鞘 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.KatanaSheathBlue",
+    "original": "Katana Sheath (Blue)",
+    "translation": "武士刀鞘 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.KatanaSheathBrown",
+    "original": "Katana Sheath (Brown)",
+    "translation": "武士刀鞘 (棕)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.KatanaSheathGreen",
+    "original": "Katana Sheath (Green)",
+    "translation": "武士刀鞘 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.KatanaSheathGrey",
+    "original": "Katana Sheath (Grey)",
+    "translation": "武士刀鞘 (灰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.KatanaSheathHipBlack",
+    "original": "Katana Sheath Hip (Black)",
+    "translation": "武士刀鞘 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.KatanaSheathHipBlue",
+    "original": "Katana Sheath Hip (Blue)",
+    "translation": "武士刀鞘 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.KatanaSheathHipBrown",
+    "original": "Katana Sheath Hip (Brown)",
+    "translation": "武士刀鞘 (棕)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.KatanaSheathHipGreen",
+    "original": "Katana Sheath Hip (Green)",
+    "translation": "武士刀鞘 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.KatanaSheathHipGrey",
+    "original": "Katana Sheath Hip (Grey)",
+    "translation": "武士刀鞘 (灰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.KatanaSheathHipOrange",
+    "original": "Katana Sheath Hip (Orange)",
+    "translation": "武士刀鞘 (橙)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.KatanaSheathHipPink",
+    "original": "Katana Sheath Hip (Pink)",
+    "translation": "武士刀鞘 (粉)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.KatanaSheathHipPurple",
+    "original": "Katana Sheath Hip (Purple)",
+    "translation": "武士刀鞘 (紫)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.KatanaSheathHipRed",
+    "original": "Katana Sheath Hip (Red)",
+    "translation": "武士刀鞘 (红)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.KatanaSheathHipWhite",
+    "original": "Katana Sheath Hip (White)",
+    "translation": "武士刀鞘 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.KatanaSheathHipWood",
+    "original": "Katana Sheath Hip (Wood)",
+    "translation": "武士刀鞘 (木制)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.KatanaSheathOrange",
+    "original": "Katana Sheath (Orange)",
+    "translation": "武士刀鞘 (橙)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.KatanaSheathPink",
+    "original": "Katana Sheath (Pink)",
+    "translation": "武士刀鞘 (粉)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.KatanaSheathPurple",
+    "original": "Katana Sheath (Purple)",
+    "translation": "武士刀鞘 (紫)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.KatanaSheathRed",
+    "original": "Katana Sheath (Red)",
+    "translation": "武士刀鞘 (红)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.KatanaSheathWhite",
+    "original": "Katana Sheath (White)",
+    "translation": "武士刀鞘 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.KatanaSheathWood",
+    "original": "Katana Sheath (Wood)",
+    "translation": "武士刀鞘 (木制)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.LKMagEpic",
+    "original": "How to Forge a Epic Katana",
+    "translation": "如何制作史诗武士刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.LKMagLegendary",
+    "original": "How to Forge a Legendary Katana",
+    "translation": "如何制作传奇武士刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.LKMagRare",
+    "original": "How to Forge a Rare Katana",
+    "translation": "如何制作稀有武士刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.LegendaryKatana",
+    "original": "Legendary Katana",
+    "translation": "传奇武士刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.LegendaryKatanaBlack",
+    "original": "Legendary Katana (Black)",
+    "translation": "传说武士刀 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.LegendaryKatanaBlue",
+    "original": "Legendary Katana (Blue)",
+    "translation": "传说武士刀 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.LegendaryKatanaBrown",
+    "original": "Legendary Katana (Brown)",
+    "translation": "传说武士刀 (棕)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.LegendaryKatanaGreen",
+    "original": "Legendary Katana (Green)",
+    "translation": "传说武士刀 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.LegendaryKatanaGrey",
+    "original": "Legendary Katana (Grey)",
+    "translation": "传说武士刀 (灰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.LegendaryKatanaPink",
+    "original": "Legendary Katana (Pink)",
+    "translation": "传说武士刀 (粉)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.LegendaryKatanaPurple",
+    "original": "Legendary Katana (Purple)",
+    "translation": "传说武士刀 (紫)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.LegendaryKatanaRed",
+    "original": "Legendary Katana (Red)",
+    "translation": "传说武士刀 (红)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.LegendaryKatanaWhite",
+    "original": "Legendary Katana (White)",
+    "translation": "传说武士刀 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.LegendaryKatana_Blade",
+    "original": "Legendary Katana Blade",
+    "translation": "传奇武士刀刀刃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.LegendaryKatana_Handle",
+    "original": "Legendary Katana Handle",
+    "translation": "传奇武士刀刀柄",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.RareKatana",
+    "original": "Rare Katana",
+    "translation": "稀有武士刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.RareKatana_Blade",
+    "original": "Rare Katana Blade",
+    "translation": "稀有武士刀刀刃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LK.RareKatana_Handle",
+    "original": "Rare Katana Handle",
+    "translation": "稀有武士刀刀柄",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeEpicKatana",
+    "original": "Make Epic Katana",
+    "translation": "制作史诗武士刀",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeEpicKatanaBlade",
+    "original": "Make Epic Katana Blade",
+    "translation": "制作史诗武士刀刀刃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeEpicKatanaHandle",
+    "original": "Make Epic Katana Handle",
+    "translation": "制作史诗武士刀刀柄",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeKatanaSheathBlack",
+    "original": "Craft Katana Sheath (Black)",
+    "translation": "制作武士刀鞘 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeKatanaSheathBlue",
+    "original": "Craft Katana Sheath (Blue)",
+    "translation": "制作武士刀鞘 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeKatanaSheathBrown",
+    "original": "Craft Katana Sheath (Brown)",
+    "translation": "制作武士刀鞘 (棕)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeKatanaSheathGreen",
+    "original": "Craft Katana Sheath (Green)",
+    "translation": "制作武士刀鞘 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeKatanaSheathGrey",
+    "original": "Craft Katana Sheath (Grey)",
+    "translation": "制作武士刀鞘 (灰)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeKatanaSheathOrange",
+    "original": "Craft Katana Sheath (Orange)",
+    "translation": "制作武士刀鞘 (橙)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeKatanaSheathPink",
+    "original": "Craft Katana Sheath (Pink)",
+    "translation": "制作武士刀鞘 (粉)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeKatanaSheathPurple",
+    "original": "Craft Katana Sheath (Purple)",
+    "translation": "制作武士刀鞘 (紫)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeKatanaSheathRed",
+    "original": "Craft Katana Sheath (Red)",
+    "translation": "制作武士刀鞘 (红)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeKatanaSheathWhite",
+    "original": "Craft Katana Sheath (White)",
+    "translation": "制作武士刀鞘 (白)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeKatanaSheathWood",
+    "original": "Craft Katana Sheath (Wood)",
+    "translation": "制作武士刀鞘 (木制)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeLegendaryKatana",
+    "original": "Make Legendary Katana",
+    "translation": "制作传奇武士刀",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeLegendaryKatanaBlack",
+    "original": "Paint Legendary Katana Black",
+    "translation": "涂装传说武士刀 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeLegendaryKatanaBlade",
+    "original": "Make Legendary Katana Blade",
+    "translation": "制作传奇武士刀刀刃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeLegendaryKatanaBlue",
+    "original": "Paint Legendary Katana Blue",
+    "translation": "涂装传说武士刀 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeLegendaryKatanaBrown",
+    "original": "Paint Legendary Katana Brown",
+    "translation": "涂装传说武士刀 (棕)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeLegendaryKatanaGreen",
+    "original": "Paint Legendary Katana Green",
+    "translation": "涂装传说武士刀 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeLegendaryKatanaGrey",
+    "original": "Paint Legendary Katana Grey",
+    "translation": "涂装传说武士刀 (灰)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeLegendaryKatanaHandle",
+    "original": "Make Legendary Katana Handle",
+    "translation": "制作传奇武士刀刀柄",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeLegendaryKatanaPink",
+    "original": "Paint Legendary Katana Pink",
+    "translation": "涂装传说武士刀 (粉)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeLegendaryKatanaPurple",
+    "original": "Paint Legendary Katana Purple",
+    "translation": "涂装传说武士刀 (紫)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeLegendaryKatanaRed",
+    "original": "Paint Legendary Katana Red",
+    "translation": "涂装传说武士刀 (红)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeLegendaryKatanaWhite",
+    "original": "Paint Legendary Katana White",
+    "translation": "涂装传说武士刀 (白)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeRareKatana",
+    "original": "Make Rare Katana",
+    "translation": "制作稀有武士刀",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeRareKatanaBlade",
+    "original": "Make Rare Katana Blade",
+    "translation": "制作稀有武士刀刀刃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeRareKatanaHandle",
+    "original": "Make Rare Katana Handle",
+    "translation": "制作稀有武士刀刀柄",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO",
+    "original": "Legendary Katana",
+    "translation": "传奇武士刀",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_ChanceOneInEpic",
+    "original": "Probability of the Epic katana breaking",
+    "translation": "史诗武士刀的损坏概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_ChanceOneInEpic_tooltip",
+    "original": "<RGB:0,1,0>This parameter specifies the breaking modifier of <RGB:0.64,0.21,0.93>the Epic katana.\\n <RGB:0,1,0>The greater the less likely it is that a hit will damage the weapon <RGB:1,1,1>",
+    "translation": "<RGB:0,1,0>此参数指定了<RGB:0.64,0.21,0.93>史诗武士刀的损坏修正值。\\n <RGB:0,1,0>该值越大，攻击时武器受损的可能性越小 <RGB:1,1,1>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_ChanceOneInLegendary",
+    "original": "Probability of the legendary katana breaking",
+    "translation": "传奇武士刀的损坏概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_ChanceOneInLegendary_tooltip",
+    "original": "<RGB:0,1,0>This parameter specifies the breaking modifier of <RGB:1,0.5,0>the legendary katana.\\n <RGB:0,1,0>The greater the less likely it is that a hit will damage the weapon  <RGB:1,1,1>",
+    "translation": "<RGB:0,1,0>此参数指定了<RGB:1,0.5,0>传奇武士刀的损坏修正值。\\n <RGB:0,1,0>该值越大，攻击时武器受损的可能性越小 <RGB:1,1,1>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_ChanceOneInRare",
+    "original": "Probability of the Rare katana breaking",
+    "translation": "稀有武士刀的损坏概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_ChanceOneInRare_tooltip",
+    "original": "<RGB:0,1,0>This parameter specifies the breaking modifier of <RGB:0,0.44,0.87>the Rare katana.\\n <RGB:0,1,0>The greater the less likely it is that a hit will damage the weapon  <RGB:1,1,1>",
+    "translation": "<RGB:0,1,0>此参数指定了<RGB:0,0.44,0.87>稀有武士刀的损坏修正值。\\n <RGB:0,1,0>该值越大，攻击时武器受损的可能性越小 <RGB:1,1,1>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_ConditionMaxEpic",
+    "original": "Durability of the Epic katana",
+    "translation": "史诗武士刀的耐久度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_ConditionMaxEpic_tooltip",
+    "original": "<RGB:0,1,0>This parameter specifies the durability points of <RGB:0.64,0.21,0.93>the Epic katana.\\n <RGB:0,1,0>The larger it is, the more durability it will have. <RGB:1,1,1>",
+    "translation": "<RGB:0,1,0>此参数指定了<RGB:0.64,0.21,0.93>史诗武士刀的耐久点数。\\n <RGB:0,1,0>该值越大，武士刀的耐久度越高。 <RGB:1,1,1>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_ConditionMaxLegendary",
+    "original": "Durability of the legendary katana",
+    "translation": "传奇武士刀的耐久度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_ConditionMaxLegendary_tooltip",
+    "original": "<RGB:0,1,0>This parameter specifies the durability points of <RGB:1,0.5,0>the legendary katana.\\n <RGB:0,1,0>The larger it is, the more durability it will have. <RGB:1,1,1>",
+    "translation": "<RGB:0,1,0>此参数指定了<RGB:1,0.5,0>传奇武士刀的耐久点数。\\n <RGB:0,1,0>该值越大，武士刀的耐久度越高。 <RGB:1,1,1>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_ConditionMaxRare",
+    "original": "Durability of the Rare katana",
+    "translation": "稀有武士刀的耐久度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_ConditionMaxRare_tooltip",
+    "original": "<RGB:0,1,0>This parameter specifies the durability points of <RGB:0,0.44,0.87>the Rare katana.\\n <RGB:0,1,0>The larger it is, the more durability it will have. <RGB:1,1,1>",
+    "translation": "<RGB:0,1,0>此参数指定了<RGB:0,0.44,0.87>稀有武士刀的耐久点数。\\n <RGB:0,1,0>该值越大，武士刀的耐久度越高。 <RGB:1,1,1>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_DropBEK",
+    "original": "Chance of finding blade of Epic katanas",
+    "translation": "找到史诗武士刀刀刃的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_DropBEK_tooltip",
+    "original": "<RGB:0,1,0>Chance of finding blade of Epic katanas, higher value higher probability",
+    "translation": "<RGB:0,1,0>找到史诗武士刀刀刃的几率，数值越高，概率越大",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_DropBLK",
+    "original": "Chance of finding blade of Legendary katanas",
+    "translation": "找到传奇武士刀刀刃的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_DropBLK_tooltip",
+    "original": "<RGB:0,1,0>Chance of finding blade of Legendary katanas, higher value higher probability",
+    "translation": "<RGB:0,1,0>找到传奇武士刀刀刃的几率，数值越高，概率越大",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_DropBRK",
+    "original": "Chance of finding blade of Rare katanas",
+    "translation": "找到稀有武士刀刀刃的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_DropBRK_tooltip",
+    "original": "<RGB:0,1,0>Chance of finding blade of Rare katanas, higher value higher probability",
+    "translation": "<RGB:0,1,0>找到稀有武士刀刀刃的几率，数值越高，概率越大",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_DropEK",
+    "original": "Chance of finding Epic katanas",
+    "translation": "找到史诗武士刀的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_DropEK_tooltip",
+    "original": "<RGB:0,1,0>Chance of finding Epic katanas, higher value higher probability",
+    "translation": "<RGB:0,1,0>找到史诗武士刀的几率，数值越高，概率越大",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_DropHEK",
+    "original": "Chance of finding handle of Epic katanas",
+    "translation": "找到史诗武士刀刀柄的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_DropHEK_tooltip",
+    "original": "<RGB:0,1,0>Chance of finding handle of Epic katanas, higher value higher probability",
+    "translation": "<RGB:0,1,0>找到史诗武士刀刀柄的几率，数值越高，概率越大",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_DropHLK",
+    "original": "Chance of finding handle of Legendary katanas",
+    "translation": "找到传奇武士刀刀柄的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_DropHLK_tooltip",
+    "original": "<RGB:0,1,0>Chance of finding handle of Legendary katanas, higher value higher probability",
+    "translation": "<RGB:0,1,0>找到传奇武士刀刀柄的几率，数值越高，概率越大",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_DropHRK",
+    "original": "Chance of finding handle of Rare katanas",
+    "translation": "找到稀有武士刀刀柄的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_DropHRK_tooltip",
+    "original": "<RGB:0,1,0>Chance of finding handle of Rare katanas, higher value higher probability",
+    "translation": "<RGB:0,1,0>稀有武士刀刀柄掉落几率，值越高几率越大",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_DropLK",
+    "original": "Chance of finding Legendary katanas",
+    "translation": "找到传奇武士刀的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_DropLKS",
+    "original": "Chance to find Katana Sheath",
+    "translation": "武士刀鞘掉落几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_DropLKS_tooltip",
+    "original": "<RGB:0,1,0>Chance to find Katana Sheath, higher value means higher probability",
+    "translation": "<RGB:0,1,0>武士刀鞘掉落几率，值越高几率越大",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_DropLK_tooltip",
+    "original": "<RGB:0,1,0>Chance of finding Legendary katanas, higher value higher probability",
+    "translation": "<RGB:0,1,0>找到传奇武士刀的几率，数值越高，概率越大",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_DropMEK",
+    "original": "Chance of finding recipe of Epic katanas",
+    "translation": "找到史诗武士刀配方的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_DropMEK_tooltip",
+    "original": "<RGB:0,1,0>Chance of finding recipe of Epic katanas, higher value higher probability",
+    "translation": "<RGB:0,1,0>找到史诗武士刀配方的几率，数值越高，概率越大",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_DropMLK",
+    "original": "Chance of finding recipe of Legendary katanas",
+    "translation": "找到传奇武士刀配方的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_DropMLK_tooltip",
+    "original": "<RGB:0,1,0>Chance of finding recipe of Legendary katanas, higher value higher probability",
+    "translation": "<RGB:0,1,0>找到传奇武士刀配方的几率，数值越高，概率越大",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_DropMRK",
+    "original": "Chance of finding recipe of Rare katanas",
+    "translation": "找到稀有武士刀配方的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_DropMRK_tooltip",
+    "original": "<RGB:0,1,0>Chance of finding recipe of Rare katanas, higher value higher probability",
+    "translation": "<RGB:0,1,0>找到稀有武士刀配方的几率，数值越高，概率越大",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_DropRK",
+    "original": "Chance of finding Rare katanas",
+    "translation": "找到稀有武士刀的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_DropRK_tooltip",
+    "original": "<RGB:0,1,0>Chance of finding Rare katanas, higher value higher probability",
+    "translation": "<RGB:0,1,0>找到稀有武士刀的几率，数值越高，概率越大",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_StartWithEK",
+    "original": "Start with Epic Katana and its sheath (DEBUG MODE)",
+    "translation": "初始携带史诗武士刀及鞘 (调试模式)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_StartWithEK_tooltip",
+    "original": "<RGB:0,1,0>If checked, the player will start the game with a Epic Katana and its sheath in their inventory.",
+    "translation": "<RGB:0,1,0>启用后，玩家将以史诗武士刀及其鞘开始游戏。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_StartWithLK",
+    "original": "Start with Legendary Katana and its sheath (DEBUG MODE)",
+    "translation": "初始携带传说武士刀及鞘 (调试模式)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_StartWithLK_tooltip",
+    "original": "<RGB:0,1,0>If checked, the player will start the game with a legendary Katana and its sheath in their inventory.",
+    "translation": "<RGB:0,1,0>启用后，玩家将以传说武士刀及其鞘开始游戏。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_StartWithRK",
+    "original": "Start with Rare Katana and its sheath (DEBUG MODE)",
+    "translation": "初始携带稀有武士刀及鞘 (调试模式)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_StartWithRK_tooltip",
+    "original": "<RGB:0,1,0>If checked, the player will start the game with a Rare Katana and its sheath in their inventory.",
+    "translation": "<RGB:0,1,0>启用后，玩家将以稀有武士刀及其鞘开始游戏。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ESwordMaster",
+    "original": "Epic Sword Master",
+    "translation": "史诗剑术大师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ESwordMasterdesc",
+    "original": "Epic master in the art of the long blade. Learn the recipes to craft rare and epic katanas. <LINE> +2 Long Blades",
+    "translation": "剑术中的史诗大师。学习制作稀有和史诗武士刀的配方。<LINE> 长刀 +2",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_LSwordMaster",
+    "original": "Legendary Sword Master",
+    "translation": "传奇剑术大师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_LSwordMasterdesc",
+    "original": "Legendary master in the art of the long blade. Learn the recipes to craft rare, epic, and legendary katanas. <LINE> +3 Long Blades",
+    "translation": "剑术中的传奇大师。学习制作稀有、史诗和传奇武士刀的配方。<LINE> 长刀 +3",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_RSwordMaster",
+    "original": "Rare Sword Master",
+    "translation": "稀有剑术大师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_RSwordMasterdesc",
+    "original": "Rare master in the art of the long blade. Learn the recipes to craft rare katanas. <LINE> +1 Long Blades",
+    "translation": "剑术中的稀有大师。学习制作稀有武士刀的配方。<LINE> 长刀 +1",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LKO_UseKatanaAttachment",
+    "original": "======Original Text Missing====",
+    "translation": "启用与战术刀鞘 (Tactical Sheaths B42) 的兼容性",
+    "stage": 2
+  }
+]

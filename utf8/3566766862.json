@@ -1,0 +1,974 @@
+[
+  {
+    "key": "UI_TM_AliveHour",
+    "original": "Hours Captured: <LINE> - %1 hours",
+    "translation": "捕获时长：<LINE> - %1 小时",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Animal_bird",
+    "original": "Bird",
+    "translation": "鸟",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Animal_mouse",
+    "original": "Mouse",
+    "translation": "老鼠",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Animal_rabbit",
+    "original": "Rabbit",
+    "translation": "兔子",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Animal_raccoon",
+    "original": "Raccoon",
+    "translation": "浣熊",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Animal_rat",
+    "original": "Rat",
+    "translation": "大鼠",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Animal_squirrel",
+    "original": "Squirrel",
+    "translation": "松鼠",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_AutoHourly",
+    "original": "Hourly auto-refresh (while window is open)",
+    "translation": "窗口打开时每小时自动刷新",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_AutoHourly_Tooltip",
+    "original": "If enabled, the list updates automatically each in-game hour while the window is visible.",
+    "translation": "启用后，在窗口可见时列表会每个游戏小时自动刷新。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_BaitAge",
+    "original": "Bait Age: <LINE> - trapBaitDay = %1",
+    "translation": "诱饵年龄：<LINE> - trapBaitDay = %1",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_BaitDaysFresh",
+    "original": "Bait Days Fresh: <LINE> - From item script = %1",
+    "translation": "诱饵新鲜天数：<LINE> - 来自物品脚本 = %1",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_BaitFactorLine",
+    "original": "- Bait [%1]: %2%",
+    "translation": "- 诱饵[%1]：%2%",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_BaitFactorsFor",
+    "original": "Bait factors for %1:",
+    "translation": "“%1”的诱饵因素：",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_BaitFactorsTitle",
+    "original": "Bait factors:",
+    "translation": "诱饵因素：",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_BaitNotSuitable",
+    "original": "Bait not suitable for this trap. Chance: 0%",
+    "translation": "该诱饵不适用于此陷阱。概率：0%",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_BreakPerHour",
+    "original": "- Break per hour (far from player): 1/(40 * %1) = %2%",
+    "translation": "- 每小时损坏 (远离玩家时)：1/ (40 × %1) = %2%",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Btn_Auto",
+    "original": "Auto",
+    "translation": "自动",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Btn_Full",
+    "original": "Full",
+    "translation": "完整",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Btn_Refresh",
+    "original": "Refresh",
+    "translation": "刷新",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Btn_Reset",
+    "original": "Reset",
+    "translation": "重置",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Btn_Vector",
+    "original": "Vector",
+    "translation": "连线",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_ChanceFactors",
+    "original": "Chance Factors:",
+    "translation": "概率因素：",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Choose",
+    "original": "Choose...",
+    "translation": "选择…",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_ChunksHelp",
+    "original": "Chunks (8×8 tiles) <LINE> Rule: the trap is far enough if EITHER axis (absolute-value) > 9 chunks",
+    "translation": "区块 (8×8 格)<LINE> 规则：若至少一条轴 (X、Y)的绝对值 > 9 区块，则陷阱距离足够远",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Col_AliveHour",
+    "original": "Hours Captured",
+    "translation": "捕获时长",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Col_Animal",
+    "original": "Animal",
+    "translation": "动物",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Col_Bait",
+    "original": "Bait",
+    "translation": "诱饵",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Col_Chance",
+    "original": "Chance",
+    "translation": "概率",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Col_Chunks",
+    "original": "Chunks",
+    "translation": "区块",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Col_DUS",
+    "original": "Days Remaining",
+    "translation": "剩余天数",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Col_Distance",
+    "original": "Distance",
+    "translation": "距离",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Col_Number",
+    "original": "#",
+    "translation": "编号",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Col_Player",
+    "original": "Player",
+    "translation": "玩家",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Col_Precond",
+    "original": "Pre.",
+    "translation": "条件",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Col_ShowHide",
+    "original": "Show",
+    "translation": "显示",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Col_Skill",
+    "original": "Skill",
+    "translation": "技能",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Col_Trap",
+    "original": "Trap",
+    "translation": "陷阱",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Col_Zone",
+    "original": "Zone",
+    "translation": "区域",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_CombinedAllZones",
+    "original": "Combined all zones: %1",
+    "translation": "所有区域合并：%1",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_CurrentBait",
+    "original": "Current bait: %1",
+    "translation": "当前诱饵：%1",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_CurrentBait_None",
+    "original": "Current bait: None",
+    "translation": "当前诱饵：无",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_DUS_Tip",
+    "original": "Days Fresh: %1 <LINE> Bait age: %2 <LINE> Days remaining: %3",
+    "translation": "新鲜天数：%1 <LINE> 诱饵年龄：%2 <LINE> 剩余天数：%3",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Destroyed",
+    "original": "Destroyed",
+    "translation": "已损坏",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_DestroyedLostBait",
+    "original": "Destroyed: bait is lost.",
+    "translation": "已损坏：诱饵丢失。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_DestroyedNoCatch",
+    "original": "Trap destroyed: cannot catch animals.",
+    "translation": "陷阱已损坏：无法捕获动物。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_DistanceHere",
+    "original": "Distance: 0 tiles <LINE> Direction: here",
+    "translation": "距离：0 格 <LINE> 航向：此处",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_DistanceLine",
+    "original": "Distance: %1 tiles <LINE> Direction: %2° (%3) <LINE> (0 = North, 90 = East, -90 = West)",
+    "translation": "距离：%1 格 <LINE> 航向：%2° (%3)<LINE> (0 = 北，90 = 东，-90 = 西)",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_FormulaEquation",
+    "original": "- Chance = ceil(Trap + Bait + 1.5*Skill)/100 * ceil(Zone + 1.5*Skill)/100",
+    "translation": "- 概率 = ceil (陷阱 + 诱饵 + 1.5×技能)/100 × ceil (区域 + 1.5×技能)/100",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_FormulaPerZone",
+    "original": "Formula per zone:",
+    "translation": "单区公式：",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_FreshSuffix",
+    "original": "(fresh)",
+    "translation": " (新鲜)",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_FreshnessMath",
+    "original": "Freshness math: <LINE> + Days Fresh: %1 <LINE> - Age: %2 <LINE> = Days Until Stale: %3",
+    "translation": "新鲜度计算：<LINE> + 新鲜天数：%1 <LINE> - 年龄：%2 <LINE> = 变质前天数：%3",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_GenericFactorLine",
+    "original": "- %1: %2%",
+    "translation": "- %1：%2%",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_Animal_Long",
+    "original": "Animal type. <LINE> - Green: Captured animal (marked with '*'). <LINE> - Orange: Unsuitable bait.",
+    "translation": "动物类型。<LINE> - 绿色：已捕获 (以“*”标记)。<LINE> - 橙色：诱饵不合适。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_Animal_Short",
+    "original": "Animal type. A caught animal is marked with a green '*'.",
+    "translation": "动物类型。捕获时以绿色“*”标记。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_Bait_Long",
+    "original": "Bait placed in the trap. <LINE> It affects species odds and must be fresh.",
+    "translation": "陷阱中的诱饵。<LINE> 影响各物种概率，且必须保持新鲜。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_Bait_Short",
+    "original": "Bait type. <LINE> - Affects catch probability. <LINE> - Must be fresh.",
+    "translation": "诱饵类型。<LINE> - 影响概率。<LINE> - 必须新鲜。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_Chance_Long",
+    "original": "Per-hour catch probability (combined across the trap's zones). <LINE> Formula per zone: <LINE> Chance = ceil(Trap + Bait + 1.5*Skill)/100 * ceil(Zone + 1.5*Skill)/100",
+    "translation": "每小时捕获概率 (对陷阱的各区域合并)。<LINE> 单区公式：<LINE> 概率 = ceil (陷阱 + 诱饵 + 1.5×技能)/100 × ceil (区域 + 1.5×技能)/100",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_Chance_Short",
+    "original": "Per-hour catch probability. Cell tooltips show the breakdown.",
+    "translation": "每小时概率。单元显示计算细节。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_Chunks_Long",
+    "original": "Distance in whole 8×8-tile chunks from the player to the trap. <LINE> Rule: the trap is far enough if the absolute value on either axis (X or Y) exceeds 9 chunks.",
+    "translation": "玩家到陷阱的整区块距离 (每区块 8×8 格)。<LINE> 规则：沿任一轴 (X 或 Y)绝对值超过 9 区块即足够远。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_Chunks_Short",
+    "original": "Offset in 8×8-tile chunks: (cX,cY). Far enough if |cX|>9 or |cY|>9.",
+    "translation": "以 8×8 格为单位的区块偏移:(cX,cY)。满足 |cX|>9 或 |cY|>9 即可。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_DUS_Long",
+    "original": "Days remaining for the bait to stay fresh. <LINE> Negative means how many days ago it became stale. <LINE> Updated daily at 0:00.",
+    "translation": "诱饵保持新鲜的剩余天数。<LINE> 负值：已经过去的天数。<LINE> 每天 0:00 更新。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_DUS_Short",
+    "original": "Days until the bait stops being fresh (negative = stale days).",
+    "translation": "诱饵失去新鲜的剩余天数 (负值=已过天数)。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_Distance_Long",
+    "original": "Offset in tiles (grid squares) from the player to the trap: (X,Y). <LINE> Sign: X>0 East, Y>0 South. <LINE> The cell tooltip shows distance and compass heading.",
+    "translation": "从玩家到陷阱的网格偏移:(X,Y)。<LINE> 符号：X>0 东，Y>0 南。<LINE> 单元提示显示距离与航向。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_Distance_Short",
+    "original": "Offset in tiles from you to the trap: (X,Y). <LINE> X>0 East, Y>0 South.",
+    "translation": "到陷阱的格偏移:(X,Y)。<LINE> X>0 东，Y>0 南。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_HoursAlive_Long",
+    "original": "Hours an animal has been inside the trap. <LINE> Longer simulates more hunger/thirst and a higher risk of the animal dying. <LINE> The value is maintained between captures by the original game (without mods). <LINE> - For monitoring purposes, it remains visible here even if there is no animal. <LINE> - The 'Trap Catch Timer Fix' mod resets this to 0 upon capture/cleanup.",
+    "translation": "动物在陷阱中的小时数。<LINE> 越久=饥渴越高且更易死亡。<LINE> 数值在多次捕获间保留 (vanilla)。<LINE> - 用于跟踪，即使无动物也可见。<LINE> - 模组“Trap Catch Timer Fix”在捕获/清空时重置。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_HoursAlive_Short",
+    "original": "Hours an animal has been in the trap.",
+    "translation": " (若有)动物在陷阱中的小时数。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_Num_Long",
+    "original": "Sequential index of the trap in this list.",
+    "translation": "列表中的顺序索引。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_Num_Short",
+    "original": "Trap number.",
+    "translation": "陷阱编号。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_Player_Long",
+    "original": "Name of the player who placed the trap.",
+    "translation": "放置该陷阱的玩家名字。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_Player_Short",
+    "original": "Player who placed the trap.",
+    "translation": "放置陷阱的玩家。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_Pre_Long",
+    "original": "Preconditions for the trap to work: <LINE> - Distance: >9 chunks on either axis (X or Y). <LINE> - Suitable bait placed. <LINE> - Bait is fresh. <LINE> - Trap is in a listed zone for the animal.",
+    "translation": "陷阱运行条件：<LINE> - 距离：沿任一轴 (X 或 Y)>9 区块。<LINE> - 合适的诱饵。<LINE> - 新鲜的诱饵。<LINE> - 陷阱位于该动物允许的区域。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_Pre_Short",
+    "original": "Preconditions: >9 chunks on X or Y; bait placed & fresh; zone listed.",
+    "translation": "条件：X 或 Y >9 区块；有诱饵且新鲜；区域在列表中。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_Show_Long",
+    "original": "Toggle per-trap visibility in the list. <LINE> When 'Show all' is OFF, only rows marked Shown are visible. <LINE> Use the 'Show all' button above to temporarily ignore hidden rows.",
+    "translation": "切换列表中各陷阱行的可见性。<LINE> 关闭“显示全部”时，仅显示标为“已显示”的行。<LINE> 使用“显示全部”可临时忽略隐藏行。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_Show_Short",
+    "original": "Per-trap visibility. Hidden rows are ignored when 'Show all' is OFF.",
+    "translation": "每个陷阱的可见性。关闭“显示全部”时，隐藏的行被忽略。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_Skill_Long",
+    "original": "Player %1 level when the trap was placed. <LINE> Re-baiting with a different level does not change this.",
+    "translation": "玩家放置陷阱时的%1等级。<LINE> 之后用不同等级重新放置诱饵不会改变该值。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_Skill_Short",
+    "original": "%1 level when the trap was placed.",
+    "translation": "放置时的%1等级。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_Trap_Long",
+    "original": "Trap type. <LINE> It affects species odds and the trap's strength (resistance to losing bait or breaking).",
+    "translation": "陷阱类型。<LINE> 影响各物种概率与强度 (抗诱饵损耗/破损)。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_Trap_Short",
+    "original": "Trap type. Affects odds and trap strength.",
+    "translation": "陷阱类型。影响概率与强度。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_Zone_Long",
+    "original": "One or more zones where the trap sits. <LINE> It affects catch probabilities per species.",
+    "translation": "陷阱所在的一个或多个区域。<LINE> 它们会影响各物种的捕获几率。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hdr_Zone_Short",
+    "original": "Zones the trap is in. Affects odds per animal.",
+    "translation": "包含陷阱的区域。影响概率。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Hidden",
+    "original": "Hidden",
+    "translation": "已隐藏",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_InvalidBaitNoFactors",
+    "original": "- No bait or invalid bait: no per-animal factors",
+    "translation": "- 未放置或不正确的诱饵：无物种因素",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_LoseBaitPerHour",
+    "original": "- Lose bait per hour: 1/(%1 + 10) = %2%",
+    "translation": "- 每小时损耗诱饵：1/ (%1 + 10) = %2%",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_MenuTip_DefaultCols",
+    "original": "Choose which columns will be visible after pressing \\\\\"%1\\\\\".",
+    "translation": "选择按“%1”后应可见的列。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_MenuTip_ResetToFactory",
+    "original": "Restore the default options to their original values.",
+    "translation": "将选项重置为默认值。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_MenuTip_ShownCols",
+    "original": "Toggle which columns are currently visible.",
+    "translation": "选择当前可见的列。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Menu_ApplyDefaultsNow",
+    "original": "Apply defaults now",
+    "translation": "立即应用默认值",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Menu_DefaultCols",
+    "original": "Default columns",
+    "translation": "默认列",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Menu_ResetToFactory",
+    "original": "Apply factory defaults",
+    "translation": "恢复默认设置",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Menu_ShownCols",
+    "original": "Shown columns",
+    "translation": "可见列",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_NO",
+    "original": "NO",
+    "translation": "不要",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_No",
+    "original": "No",
+    "translation": "否",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_NoBaitPlaced",
+    "original": "No bait placed.",
+    "translation": "未放置诱饵。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_None",
+    "original": "None",
+    "translation": "无",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_NotAvailable",
+    "original": "N/A",
+    "translation": "不适用",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_OK",
+    "original": "OK",
+    "translation": "确定",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_OpenClose",
+    "original": "Open/Close Trap Manager",
+    "translation": "打开/关闭 Trap Manager",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_OpenClose_Tooltip",
+    "original": "Choose the hotkey used to toggle the Trap Manager window.",
+    "translation": "选择用于显示/隐藏 Trap Manager 窗口的按键。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Opt_ResetCol_Tooltip",
+    "original": "Show this column after pressing Reset.",
+    "translation": "在重置后显示此列。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Opt_VerboseTips",
+    "original": "Explanatory tooltips",
+    "translation": "说明性提示",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Opt_VerboseTips_Tooltip",
+    "original": "Show longer, more detailed header tooltips.",
+    "translation": "显示更长、更详细的标题提示。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_PlayerPlaced",
+    "original": "Player who placed the trap: <LINE> - %1",
+    "translation": "放置陷阱的玩家：<LINE> - %1",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Preconditions",
+    "original": "Preconditions: <LINE> - Distance: %1 <LINE> - Bait placed: %2 <LINE> - Fresh bait: %3",
+    "translation": "条件：<LINE> - 距离：%1 <LINE> - 已放置诱饵：%2 <LINE> - 诱饵新鲜：%3",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Preconditions_Zone",
+    "original": "Preconditions: <LINE> - Distance: %1 <LINE> - Bait placed: %2 <LINE> - Fresh bait: %3 <LINE> - Zone listed for animal: %4",
+    "translation": "条件：<LINE> - 距离：%1 <LINE> - 已放置诱饵：%2 <LINE> - 诱饵新鲜：%3 <LINE> - 动物的允许区域：%4",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_ResetColumns_Help",
+    "original": "Tick the columns you want to be visible when you press the Reset button in the Trap Manager window.",
+    "translation": "勾选在 Trap Manager 中按下“重置”后应可见的列。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_ResetColumns_Title",
+    "original": "Columns shown after pressing Reset",
+    "translation": "重置后可见的列",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Road",
+    "original": "Road",
+    "translation": "道路",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_RottenBaitZero",
+    "original": "- Rotten bait. Chance: 0%",
+    "translation": "- 诱饵已腐烂。概率：0%",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_RottenSuffix",
+    "original": "(rotten)",
+    "translation": " (腐烂)",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_ShowAll",
+    "original": "Show all",
+    "translation": "显示全部",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_ShowHideTip",
+    "original": "Click to toggle visibility. <LINE> When 'Show all' is OFF: Shown=visible, Hidden=hidden.",
+    "translation": "点击切换可见性。<LINE> 当“显示全部”关闭：显示=可见，隐藏=隐藏。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Shown",
+    "original": "Shown",
+    "translation": "已显示",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Sim_PickAll",
+    "original": "Pick Animal, Trap, Bait, Zone, and Skill to preview per-zone chance.",
+    "translation": "选择动物、陷阱、诱饵、区域和技能，以查看每个区域的概率。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Sim_PickAnimal",
+    "original": "Pick an animal. <LINE> - It will auto-fill trap/bait/zone dropdowns with valid values. <LINE> - It also enables detailed tooltips on those controls.",
+    "translation": "选择动物。<LINE> - 自动填充陷阱/诱饵/区域列表为可用值。<LINE> - 也启用这些控件的详细提示。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Sim_PickTrap",
+    "original": "Choose the trap type placed. <LINE> Choose an animal first.",
+    "translation": "选择已放置陷阱的类型。<LINE> 先选择动物。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_SimulatorIgnores",
+    "original": "Conditions of distance and bait freshness are omitted.",
+    "translation": "忽略距离与诱饵新鲜度条件。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_SizeRange",
+    "original": "- Size range: %1 - %2",
+    "translation": "- 体型范围：%1 - %2",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_SkillFactorLine",
+    "original": "- Skill [%1]: +%2% (applied twice)",
+    "translation": "- 技能[%1]：+%2% (应用两次)",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_TimeWindow",
+    "original": "Time: %1:00 - %2:00 -> %3",
+    "translation": "时间窗口：%1:00 - %2:00 -> %3",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Tip_AliveHour",
+    "original": "Hours Captured: <LINE> - Hours an animal has been in the trap (animalAliveHour).",
+    "translation": "捕获时长：<LINE> - 动物在陷阱中的小时数 (animalAliveHour)。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Tip_Bait_Column",
+    "original": "Bait column: <LINE> - Shows current bait and freshness. <LINE> Select an animal in the simulator row above to see bait factors per animal.",
+    "translation": "“诱饵”列：<LINE> - 显示当前诱饵及其新鲜度。<LINE> 在上方选择动物以查看各物种系数。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Tip_Btn_Auto",
+    "original": "Toggle live auto-refresh while the window is open.",
+    "translation": "切换窗口打开时的自动刷新。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Tip_Btn_Full",
+    "original": "Show all columns and resize window to fit.",
+    "translation": "显示所有列并调整窗口大小。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Tip_Btn_Refresh",
+    "original": "Refresh the list right now.",
+    "translation": "立即刷新列表。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Tip_Btn_Reset",
+    "original": "Reset layout to defaults (keeps row visibility).",
+    "translation": "恢复默认布局 (保留行可见性)。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Tip_Btn_ShowAll",
+    "original": "Temporarily ignore hidden rows. <LINE> When OFF, only rows marked Shown are visible.",
+    "translation": "临时忽略隐藏行。<LINE> 关闭时仅显示“已显示”的行。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Tip_Btn_Vector",
+    "original": "Draws a line from you to the trap under the cursor. <LINE> The line persists even if the cursor leaves the window.",
+    "translation": "从你到光标下陷阱画一条线。<LINE> 即使离开窗口也会保留。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Tip_Chance",
+    "original": "Chance column: <LINE> - Combined chance across all zones per hour. <LINE> Formula per zone: <LINE> - Chance = ceil(Trap + Bait + 1.5*Skill)/100 * ceil(Zone + 1.5*Skill)/100",
+    "translation": "“概率”列：<LINE> - 所有区域合并后的每小时概率。<LINE> 单区公式：<LINE> - 概率 = ceil (陷阱 + 诱饵 + 1.5×技能)/100 × ceil (区域 + 1.5×技能)/100",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Tip_DUS",
+    "original": "Days Until Stale: <LINE> - Days the bait will remain fresh. <LINE> - Red when negative. <LINE> Updated once a day at 0:00.",
+    "translation": "剩余天数：<LINE> - 诱饵保持新鲜的天数。<LINE> - 为负则用红色显示。<LINE> 每天 0:00 更新。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Tip_Player",
+    "original": "Player: <LINE> - Name of the player who placed the trap (or current player if unknown).",
+    "translation": "玩家：<LINE> - 放置该陷阱的玩家名字 (未知时为当前玩家)。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Tip_Skill",
+    "original": "Skill column: <LINE> - Shows %1 skill level when the player placed the trap.",
+    "translation": "“技能”列：<LINE> - 放置陷阱时玩家的%1等级。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Tip_Trap_Column",
+    "original": "Trap column: <LINE> - Shows the trap type placed. <LINE> Select an animal in the simulator row above to see trap factors per animal.",
+    "translation": "“陷阱”列：<LINE> - 显示已放置的陷阱类型。<LINE> 在上方选择动物以查看各物种系数。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Tip_Zone_Column",
+    "original": "Zone column: <LINE> - Shows the zones the trap is in. <LINE> Select an animal in the simulator row above to see per-zone base chances.",
+    "translation": "“区域”列：<LINE> - 显示陷阱所在的区域。<LINE> 在上方选择动物以查看各区域基础概率。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Title",
+    "original": "Trap Manager",
+    "translation": "陷阱管理器 (Trap Manager)",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_TrapFactorLine",
+    "original": "- Trap [%1]: %2%",
+    "translation": "- 陷阱[%1]：%2%",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_TrapFactors",
+    "original": "Trap factors",
+    "translation": "陷阱因素",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_TrapFactorsFor",
+    "original": "Trap factors for %1:",
+    "translation": "“%1”的陷阱因素：",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_TrapStrength",
+    "original": "Trap strength: %1",
+    "translation": "陷阱强度：%1",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_TrapStrengthNote",
+    "original": "Note: trap strength affects bait loss and break chances",
+    "translation": "注意：陷阱强度会影响诱饵损耗与破损",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Unknown",
+    "original": "Unknown",
+    "translation": "未知",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Vector_Tooltip",
+    "original": "When enabled, draws a line from you to the trap under the mouse. <LINE> The line persists even if the cursor leaves the window.",
+    "translation": "启用后，从你到光标下陷阱画一条线。<LINE> 即使光标离开窗口，线也会保留。",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Yes",
+    "original": "Yes",
+    "translation": "是",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_ZoneFactorLine",
+    "original": "- Zone [%1]: %2%",
+    "translation": "- 区域[%1]：%2%",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_ZoneFactorsFor",
+    "original": "Zone factors for %1:",
+    "translation": "“%1”的区域因素：",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_ZoneFactorsTitle",
+    "original": "Zone factors:",
+    "translation": "区域因素：",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Zone_BirchForest",
+    "original": "Birch Forest",
+    "translation": "桦木林",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Zone_BirchMixForest",
+    "original": "Birch Mixed Forest",
+    "translation": "混交林 (桦木)",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Zone_DeepForest",
+    "original": "Deep Forest",
+    "translation": "深林",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Zone_Farm",
+    "original": "Farm",
+    "translation": "农场",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Zone_FarmForest",
+    "original": "Farm Forest",
+    "translation": "农场林",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Zone_FarmLand",
+    "original": "Farmland",
+    "translation": "农田",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Zone_FarmMixForest",
+    "original": "Farm Mixed Forest",
+    "translation": "农场混交林",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Zone_Forest",
+    "original": "Forest",
+    "translation": "森林",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Zone_OrganicForest",
+    "original": "Organic Forest",
+    "translation": "原生林",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Zone_PHForest",
+    "original": "PH Forest",
+    "translation": "PH 森林",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Zone_PHMixForest",
+    "original": "PH Mixed Forest",
+    "translation": "PH 混交林",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Zone_PRForest",
+    "original": "PR Forest",
+    "translation": "PR 森林",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Zone_TownZone",
+    "original": "Town",
+    "translation": "市区",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Zone_TrailerPark",
+    "original": "Trailer Park",
+    "translation": "拖车公园",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Zone_Vegitation",
+    "original": "Vegetation",
+    "translation": "草地",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_ZonesBases",
+    "original": "- Zones: %1",
+    "translation": "- 区域：%1",
+    "stage": 1
+  },
+  {
+    "key": "UI_TM_Zone_Unknown",
+    "original": "======Original Text Missing====",
+    "translation": "那里什么也没有",
+    "stage": 2
+  }
+]

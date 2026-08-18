@@ -1,0 +1,242 @@
+[
+  {
+    "key": "IGUI_VehicleName91geoMetro",
+    "original": "'91 Geo Metro",
+    "translation": "'91款吉优都市",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartGEO91Roofrack",
+    "original": "Roofrack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartGEO91Trunk",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.91geoMetroBumperFront0",
+    "original": "91 Geo Metro Front Bumper",
+    "translation": "91款吉优都市前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.91geoMetroBumperRear0",
+    "original": "91 Geo Metro Rear Bumper",
+    "translation": "91款吉优都市后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.91geoMetroEngineDoor1",
+    "original": "91 Geo Metro Hood",
+    "translation": "91款吉优都市引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.91geoMetroFrontDoor1",
+    "original": "91 Geo Metro Front Door",
+    "translation": "91款吉优都市前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.91geoMetroFrontSideWindow1",
+    "original": "91 Geo Metro Front Side Window",
+    "translation": "91款吉优都市前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.91geoMetroFrontWindowArmor",
+    "original": "91 Geo Metro Front Window Armor",
+    "translation": "91款吉优都市前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.91geoMetroMagazine",
+    "original": "91 Geo Metro Auto Manual",
+    "translation": "91款吉优都市汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.91geoMetroRearSideWindow1",
+    "original": "91 Geo Metro Rear Side Window",
+    "translation": "91款吉优都市后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.91geoMetroRearWindowArmor",
+    "original": "91 Geo Metro Rear Window Armor",
+    "translation": "91款吉优都市后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.91geoMetroRearWindshield1",
+    "original": "91 Geo Metro Rear Windshield",
+    "translation": "91款吉优都市后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.91geoMetroReinforcedBumperFront1",
+    "original": "91 Geo Metro Reinforced Bumper",
+    "translation": "91款吉优都市强化前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.91geoMetroRoofrack0",
+    "original": "91 Geo Metro Wooden Roofrack",
+    "translation": "91款吉优都市木质车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.91geoMetroRoofrack1",
+    "original": "91 Geo Metro Metal Roofrack",
+    "translation": "91款吉优都市金属车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.91geoMetroSeatFront1",
+    "original": "91 Geo Metro Front Seat",
+    "translation": "91款吉优都市前座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.91geoMetroSeatRear1",
+    "original": "91 Geo Metro Rear Seat",
+    "translation": "91款吉优都市后座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.91geoMetroTire1",
+    "original": "91 Geo Metro Tire",
+    "translation": "91款吉优都市轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.91geoMetroTrunkDoor1",
+    "original": "91 Geo Metro Trunk Lid",
+    "translation": "91款吉优都市后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.91geoMetroWindshield1",
+    "original": "91 Geo Metro Windshield",
+    "translation": "91款吉优都市挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.91geoMetroWindshieldArmor",
+    "original": "91 Geo Metro Windshield Armor",
+    "translation": "91款吉优都市挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.91geoMetroWindshieldRearArmor",
+    "original": "91 Geo Metro Rear Windshield Armor",
+    "translation": "91款吉优都市后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_91geoMetro.MakeFrontDoor",
+    "original": "Make 91 Geo Metro Front Door",
+    "translation": "制造91款吉优都市前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_91geoMetro.MakeFrontSeat",
+    "original": "Make 91 Geo Metro Front Seat",
+    "translation": "制造91款吉优都市前座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_91geoMetro.MakeFrontSideWindow",
+    "original": "Make 91 Geo Metro Front Side Window",
+    "translation": "制造91款吉优都市前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_91geoMetro.MakeFrontWindowWoodenArmor",
+    "original": "Make 91 Geo Metro Front Window Wooden Armor",
+    "translation": "制造91款吉优都市前窗木质装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_91geoMetro.MakeFrontWindshield",
+    "original": "Make 91 Geo Metro Front Windshield",
+    "translation": "制造91款吉优都市前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_91geoMetro.MakeFrontWindshieldWoodenArmor",
+    "original": "Make 91 Geo Metro Front Windshield Wooden Armor",
+    "translation": "制造91款吉优都市前挡风玻璃木质装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_91geoMetro.MakeHood",
+    "original": "Make 91 Geo Metro Hood",
+    "translation": "制造91款吉优都市引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_91geoMetro.MakeMetalRoofrack",
+    "original": "Make 91 Geo Metro Metal Roofrack",
+    "translation": "制造91款吉优都市金属车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_91geoMetro.MakeRearSeat",
+    "original": "Make 91 Geo Metro Rear Seat",
+    "translation": "制造91款吉优都市后座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_91geoMetro.MakeRearSideWindow",
+    "original": "Make 91 Geo Metro Rear Side Window",
+    "translation": "制造91款吉优都市后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_91geoMetro.MakeRearWindowWoodenArmor",
+    "original": "Make 91 Geo Metro Rear Window Wooden Armor",
+    "translation": "制造91款吉优都市后窗木质装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_91geoMetro.MakeRearWindshield",
+    "original": "Make 91 Geo Metro Rear Windshield",
+    "translation": "制造91款吉优都市后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_91geoMetro.MakeRearWindshieldWoodenArmor",
+    "original": "Make 91 Geo Metro Rear Windshield Wooden Armor",
+    "translation": "制造91款吉优都市后挡风玻璃木质装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_91geoMetro.MakeReinforcedBumper",
+    "original": "Make 91 Geo Metro Reinforced Bumper",
+    "translation": "制造91款吉优都市强化保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_91geoMetro.MakeTire",
+    "original": "Make 91 Geo Metro Tire",
+    "translation": "制造91款吉优都市轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_91geoMetro.MakeTrunkLid",
+    "original": "Make 91 Geo Metro Trunk Lid",
+    "translation": "制造91款吉优都市后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_91geoMetro.MakeWoodenRoofrack",
+    "original": "Make 91 Geo Metro Wooden Roofrack",
+    "translation": "制造91款吉优都市木质车顶行李架",
+    "stage": 1
+  }
+]

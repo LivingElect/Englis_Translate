@@ -1,0 +1,188 @@
+[
+  {
+    "key": "IGUI_VehicleName99fordCVPI",
+    "original": "'99 Ford Crown Victoria Police Interceptor",
+    "translation": "99款福特皇冠维多利亚警用拦截车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName99fordCVPIunmarked",
+    "original": "'99 Ford Crown Victoria Unmarked",
+    "translation": "99款福特皇冠维多利亚无标识版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCVPI99Barrier",
+    "original": "Cab Barrier",
+    "translation": "驾驶舱隔离栏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCVPI99Trunk",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.99fordCVPIBumperFront0",
+    "original": "99 Ford CVPI Front Bumper",
+    "translation": "99款福特CVPI标准前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.99fordCVPIBumperFront1",
+    "original": "99 Ford CVPI Push Bumper",
+    "translation": "99款福特CVPI防撞保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.99fordCVPIBumperRear0",
+    "original": "99 Ford CVPI Rear Bumper",
+    "translation": "99款福特CVPI后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.99fordCVPICabBarrier1",
+    "original": "99 Ford CVPI Cab Barrier",
+    "translation": "99款福特CVPI驾驶舱隔离栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.99fordCVPIEngineDoor1",
+    "original": "99 Ford CVPI Hood",
+    "translation": "99款福特CVPI引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.99fordCVPIFrontDoor1",
+    "original": "99 Ford CVPI Front Door",
+    "translation": "99款福特CVPI前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.99fordCVPIFrontSideWindow1",
+    "original": "99 Ford CVPI Front Side Window",
+    "translation": "99款福特CVPI前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.99fordCVPIMagazine",
+    "original": "99 Ford CVPI Auto Manual",
+    "translation": "99款福特CVPI汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.99fordCVPIRearDoor1",
+    "original": "99 Ford CVPI Rear Door",
+    "translation": "99款福特CVPI后车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.99fordCVPIRearSideWindow1",
+    "original": "99 Ford CVPI Rear Side Window",
+    "translation": "99款福特CVPI后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.99fordCVPIRearWindshield1",
+    "original": "99 Ford CVPI Rear Windshield",
+    "translation": "99款福特CVPI后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.99fordCVPISeatFront1",
+    "original": "99 Ford CVPI Front Seat",
+    "translation": "99款福特CVPI前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.99fordCVPISeatRear1",
+    "original": "99 Ford CVPI Rear Seat",
+    "translation": "99款福特CVPI后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.99fordCVPITrunkDoor1",
+    "original": "99 Ford CVPI Trunk Lid",
+    "translation": "99款福特CVPI后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.99fordCVPIWindshield1",
+    "original": "99 Ford CVPI Windshield",
+    "translation": "99款福特CVPI前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_99fordCVPI.CabBarrier",
+    "original": "Cab 99 Ford CVPI Barrier",
+    "translation": "制造99款福特CVPI驾驶舱隔离栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_99fordCVPI.MakeFrontDoor",
+    "original": "Make 99 Ford CVPI Front Door",
+    "translation": "制造99款福特CVPI前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_99fordCVPI.MakeFrontSeat",
+    "original": "Make 99 Ford CVPI Front Seat",
+    "translation": "制造99款福特CVPI前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_99fordCVPI.MakeFrontSideWindow",
+    "original": "Make 99 Ford CVPI Front Side Window",
+    "translation": "制造99款福特CVPI前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_99fordCVPI.MakeFrontWindshield",
+    "original": "Make 99 Ford CVPI Front Windshield",
+    "translation": "制造99款福特CVPI前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_99fordCVPI.MakeHood",
+    "original": "Make 99 Ford CVPI Hood",
+    "translation": "制造99款福特CVPI引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_99fordCVPI.MakePushBumper1",
+    "original": "Make 99 Ford CVPI Push Bumper",
+    "translation": "制造99款福特CVPI防撞保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_99fordCVPI.MakeRearDoor",
+    "original": "Make 99 Ford CVPI Rear Door",
+    "translation": "制造99款福特CVPI后车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_99fordCVPI.MakeRearSeat",
+    "original": "Make 99 Ford CVPI Rear Seat",
+    "translation": "制造99款福特CVPI后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_99fordCVPI.MakeRearSideWindow",
+    "original": "Make 99 Ford CVPI Rear Side Window",
+    "translation": "制造99款福特CVPI后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_99fordCVPI.MakeRearWindshield",
+    "original": "Make 99 Ford CVPI Rear Windshield",
+    "translation": "制造99款福特CVPI后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_99fordCVPI.MakeTrunkLid",
+    "original": "Make 99 Ford CVPI Trunk Lid",
+    "translation": "制造99款福特CVPI后备箱盖",
+    "stage": 1
+  }
+]

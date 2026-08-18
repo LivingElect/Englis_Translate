@@ -1,0 +1,644 @@
+[
+  {
+    "key": "ContextMenu_BackLeft",
+    "original": "Wear on Back Left",
+    "translation": "穿戴于左后侧",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_BackRight",
+    "original": "Wear on Back Right",
+    "translation": "穿戴于背后右侧",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Bigger",
+    "original": "Bigger",
+    "translation": "放大尺寸",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_DownVisor",
+    "original": "Face shield Down",
+    "translation": "摘掉面罩",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LegsLeft",
+    "original": "Wear on Left Leg",
+    "translation": "穿戴于左腿",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LegsRight",
+    "original": "Wear on Right Leg",
+    "translation": "穿戴于右腿",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Smaller",
+    "original": "Smaller",
+    "translation": "缩小尺寸",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UpVisor",
+    "original": "Face shield Up",
+    "translation": "面罩抬起",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.Bag_FedraGasTank",
+    "original": "Oxygen Tank",
+    "translation": "氧气罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.Bag_LeatherPocketBackLeft",
+    "original": "Leather Pocket",
+    "translation": "皮革后包 (左)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.Bag_LeatherPocketBackRight",
+    "original": "Leather Pocket",
+    "translation": "皮革后包 (右)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.Bag_LeatherPocketLegLeft",
+    "original": "Leather Pocket",
+    "translation": "皮革腿包 (左)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.Bag_LeatherPocketLegRight",
+    "original": "Leather Pocket",
+    "translation": "皮革腿包 (右)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.Bag_SCARBackPack",
+    "original": "Improvised Backpack",
+    "translation": "简易背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.Bag_SCARLeatherBackpack",
+    "original": "Leather Backpack",
+    "translation": "皮革背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.Bag_TLOULeatherPouchLeft",
+    "original": "Leather Pouch",
+    "translation": "皮革小包 (左)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.Bag_TLOULeatherPouchRight",
+    "original": "Leather Pouch",
+    "translation": "皮革小包 (右)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.FedraArmband",
+    "original": "Armband (FEDRA)",
+    "translation": "臂章 (联邦紧急灾难应对局)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.FedraArmband_Big",
+    "original": "Armband (FEDRA)",
+    "translation": "臂章 (联邦紧急灾难应对局)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.FedraHazmatSuit",
+    "original": "FEDRA Hazmat Suit",
+    "translation": "联邦紧急灾难应对局防化服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.FedraHazmatSuitNoHood",
+    "original": "FEDRA Hazmat Suit",
+    "translation": "联邦紧急灾难应对局防化服 (无兜帽)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.FedraShield",
+    "original": "FEDRA Riot Shield",
+    "translation": "联邦紧急灾难应对局防暴盾牌",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.FedraShield2",
+    "original": "FEDRA Riot Shield",
+    "translation": "联邦紧急灾难应对局防暴盾牌 (型号2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.FedraShoulderArmor",
+    "original": "FEDRA Shoulder Armor",
+    "translation": "联邦紧急灾难应对局肩甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.FedraShoulderArmorBigger",
+    "original": "FEDRA Shoulder Armor",
+    "translation": "联邦紧急灾难应对局重型肩甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.FireflyArmband",
+    "original": "Armband (FIREFLY)",
+    "translation": "臂章 (火萤)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.FireflyArmband_Big",
+    "original": "Armband (FIREFLY)",
+    "translation": "臂章 (火萤)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.Hat_FedraCap",
+    "original": "FEDRA Cap",
+    "translation": "联邦紧急灾难应对局军帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.Hat_FedraGasMask",
+    "original": "FEDRA Gas Mask",
+    "translation": "联邦紧急灾难应对局防毒面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.Hat_FedraGasMasknofilter",
+    "original": "FEDRA Gas Mask (No Filter)",
+    "translation": "联邦紧急灾难应对局防毒面具 (无滤芯)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.Hat_FedraHelmet_Closed",
+    "original": "FEDRA Helmet",
+    "translation": "联邦紧急灾难应对局头盔 (闭合)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.Hat_FedraHelmet_Open",
+    "original": "FEDRA Helmet",
+    "translation": "联邦紧急灾难应对局头盔 (开启)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.Jacket_SCARS",
+    "original": "Seraphite's Jacket",
+    "translation": "疤脸帮夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.Jacket_SCARS_NoHood",
+    "original": "Seraphite's Jacket",
+    "translation": "疤脸帮夹克 (无兜帽)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.SCARArmband",
+    "original": "Armband (SCAR)",
+    "translation": "臂章 (华盛顿解放阵线)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.SCARArmband_Big",
+    "original": "Armband (SCAR)",
+    "translation": "臂章 (华盛顿解放阵线)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.SCARHandmadeApron",
+    "original": "Handmade Apron",
+    "translation": "手工围裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.SCARHandmadeGloves",
+    "original": "Handmade Gloves",
+    "translation": "手工手套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.SCARHandmadePants",
+    "original": "Handmade Pants",
+    "translation": "手工长裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.SCARHandmadePantsShort",
+    "original": "Handmade Pants(Short)",
+    "translation": "手工短裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.SCARHandmadeShirt",
+    "original": "Handmade Shirt",
+    "translation": "手工缝制衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.SCARHandmadeShirtShort",
+    "original": "Handmade Shirt(Short)",
+    "translation": "手工短袖衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.SCARHandmadeShoes",
+    "original": "Handmade Shoes",
+    "translation": "手工鞋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.SCARScythe",
+    "original": "Seraphite Scythe",
+    "translation": "疤脸帮镰刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.Suit_Fedra",
+    "original": "FEDRA Full Uniform",
+    "translation": "联邦紧急灾难应对局全套制服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.Suit_Fedra3d",
+    "original": "FEDRA Full Uniform",
+    "translation": "联邦紧急灾难应对局全套制服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.Vest_Fedra",
+    "original": "FEDRA Bulletproof Vest",
+    "translation": "联邦紧急灾难应对局防弹背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.Vest_Fedra2",
+    "original": "FEDRA Bulletproof Vest",
+    "translation": "联邦紧急灾难应对局防弹背心 (型号2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.Vest_Fedra2Bigger",
+    "original": "FEDRA Bulletproof Vest",
+    "translation": "联邦紧急灾难应对局重型防弹背心 (型号2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.Vest_FedraBigger",
+    "original": "FEDRA Bulletproof Vest",
+    "translation": "联邦紧急灾难应对局重型防弹背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.WLFArmband",
+    "original": "Armband (WLF)",
+    "translation": "臂章 (华盛顿解放阵线)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.WLFArmband_Big",
+    "original": "Armband (WLF)",
+    "translation": "臂章 (华盛顿解放阵线)",
+    "stage": 1
+  },
+  {
+    "key": "MakeFEDRAArmband",
+    "original": "Make FEDRA Armband",
+    "translation": "制作联邦紧急灾难应对局臂章",
+    "stage": 1
+  },
+  {
+    "key": "MakeFireflyArmband",
+    "original": "Make Firefly Armband",
+    "translation": "制作火萤臂章",
+    "stage": 1
+  },
+  {
+    "key": "MakeSeraphiteArmband",
+    "original": "Make Seraphite Armband",
+    "translation": "制作疤脸帮臂章",
+    "stage": 1
+  },
+  {
+    "key": "MakeWLFArmband",
+    "original": "Make WLF Armband",
+    "translation": "制作华盛顿解放阵线臂章",
+    "stage": 1
+  },
+  {
+    "key": "PutFilterOnFEDRAGasMask",
+    "original": "Put Filter On FEDRA Gas Mask",
+    "translation": "为联邦紧急灾难应对局防毒面具安装过滤罐",
+    "stage": 1
+  },
+  {
+    "key": "PutFilterOnWornFEDRAGasMask",
+    "original": "Put Filter On Worn FEDRA Gas Mask",
+    "translation": "为已佩戴的联邦紧急灾难应对局防毒面具安装过滤罐",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeFEDRAArmband",
+    "original": "Make FEDRA Armband",
+    "translation": "制作联邦紧急灾难应对局臂章",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeFireflyArmband",
+    "original": "Make Firefly Armband",
+    "translation": "制作火萤臂章",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSeraphiteArmband",
+    "original": "Make Seraphite Armband",
+    "translation": "制作疤脸帮臂章",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeWLFArmband",
+    "original": "Make WLF Armband",
+    "translation": "制作华盛顿解放阵线臂章",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PutFilterOnFEDRAGasMask",
+    "original": "Put Filter On FEDRA Gas Mask",
+    "translation": "为联邦紧急灾难应对局防毒面具安装过滤罐",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PutFilterOnWornFEDRAGasMask",
+    "original": "Put Filter On Worn FEDRA Gas Mask",
+    "translation": "为已佩戴的联邦紧急灾难应对局防毒面具安装过滤罐",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewBigLeatherBackpack",
+    "original": "Sew Big Leather Backpack",
+    "translation": "缝制 大号背包 (皮革)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewHandmadeGloves",
+    "original": "Sew Handmade Gloves",
+    "translation": "缝制 手工手套",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewHandmadePants",
+    "original": "Sew Handmade Pants",
+    "translation": "缝制 手工裤子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewHandmadeShirt",
+    "original": "Sew Handmade Shirt",
+    "translation": "缝制 手工衬衫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewHandmadeShoes",
+    "original": "Sew Handmade Shoes",
+    "translation": "缝制 手工鞋子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewImprovisedBackpack",
+    "original": "Sew Improvised Backpack",
+    "translation": "缝制 简易背包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewLeatherApron",
+    "original": "Sew Leather Apron",
+    "translation": "缝制 围裙 (皮革)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewLeatherPocket",
+    "original": "Sew Leather Pocket",
+    "translation": "缝制 附加口袋 (皮革)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewLeatherPouch",
+    "original": "Sew Leather Pouch",
+    "translation": "缝制 附加小包 (皮革)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ShortenPants",
+    "original": "Shorten Pants",
+    "translation": "改短裤子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ShortenShirt",
+    "original": "Shorten Shirt",
+    "translation": "改短衬衫",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TLOUClothes",
+    "original": "TLOU Outfits Seraphites",
+    "translation": "《最后生还者》疤脸帮服装套装",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TLOU_SCARSPAWN",
+    "original": "Spawn Chance of Seraphite's Zombies of 1000000",
+    "translation": "疤脸帮丧尸生成概率 (百万分之一)",
+    "stage": 1
+  },
+  {
+    "key": "SewBigLeatherBackpack",
+    "original": "Make Leather Backpack",
+    "translation": "制作背包 (皮革)",
+    "stage": 1
+  },
+  {
+    "key": "SewHandmadeGloves",
+    "original": "Make Handmade Gloves",
+    "translation": "制作手工手套",
+    "stage": 1
+  },
+  {
+    "key": "SewHandmadePants",
+    "original": "Make Handmade Pants",
+    "translation": "制作手工裤子",
+    "stage": 1
+  },
+  {
+    "key": "SewHandmadeShirt",
+    "original": "Make Handmade Shirt",
+    "translation": "制作手工衬衫",
+    "stage": 1
+  },
+  {
+    "key": "SewHandmadeShoes",
+    "original": "Make Handmade Shoes",
+    "translation": "制作手工鞋子",
+    "stage": 1
+  },
+  {
+    "key": "SewImprovisedBackpack",
+    "original": "Make Improvised Backpack",
+    "translation": "制作简易背包",
+    "stage": 1
+  },
+  {
+    "key": "SewLeatherApron",
+    "original": "Make Leather Handmade Apron",
+    "translation": "制作手工围裙 (皮革)",
+    "stage": 1
+  },
+  {
+    "key": "SewLeatherPocket",
+    "original": "Make Leather Attachable Pocket",
+    "translation": "制作附加口袋 (皮革)",
+    "stage": 1
+  },
+  {
+    "key": "SewLeatherPouch",
+    "original": "Make Leather Attachable Pouch",
+    "translation": "制作附加小包 (皮革)",
+    "stage": 1
+  },
+  {
+    "key": "ShortenPants",
+    "original": "Shorten Pants",
+    "translation": "改短裤子",
+    "stage": 1
+  },
+  {
+    "key": "ShortenShirt",
+    "original": "Shorten Shirt",
+    "translation": "改短衬衫",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_TLOU",
+    "original": "TLOU",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_TLOU.LeatherWaterBottle2Empty",
+    "original": "======Original Text Missing====",
+    "translation": "皮质水壶 (空)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_TLOU.LeatherWaterBottle2Full",
+    "original": "======Original Text Missing====",
+    "translation": "皮质水壶 (满)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_TLOU.LeatherWaterBottleEmpty",
+    "original": "======Original Text Missing====",
+    "translation": "皮质水壶 (空)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_TLOU.LeatherWaterBottleFull",
+    "original": "======Original Text Missing====",
+    "translation": "皮质水壶 (满)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_FEDRA_Armband",
+    "original": "======Original Text Missing====",
+    "translation": "制作联邦紧急灾难应对局臂章",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Fine_Leather_Pocket",
+    "original": "======Original Text Missing====",
+    "translation": "制作精制皮革口袋",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Firefly_Armband",
+    "original": "======Original Text Missing====",
+    "translation": "制作火萤臂章",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Improvised_Backpack",
+    "original": "======Original Text Missing====",
+    "translation": "制作简易背包",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Improvised_Gloves",
+    "original": "======Original Text Missing====",
+    "translation": "制作简易手套",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Improvised_Pants",
+    "original": "======Original Text Missing====",
+    "translation": "制作简易长裤",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Improvised_Shirt",
+    "original": "======Original Text Missing====",
+    "translation": "制作简易衬衫",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Improvised_Shirt_Short",
+    "original": "======Original Text Missing====",
+    "translation": "制作简易短袖衬衫",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Improvised_Shoes",
+    "original": "======Original Text Missing====",
+    "translation": "制作简易鞋",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Leather_Backpack",
+    "original": "======Original Text Missing====",
+    "translation": "制作皮革背包",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Leather_Water_Bottle",
+    "original": "======Original Text Missing====",
+    "translation": "制作皮革水壶",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_WLF_Armband",
+    "original": "======Original Text Missing====",
+    "translation": "制作华盛顿解放阵线臂章",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_TLOUClothesFedra",
+    "original": "======Original Text Missing====",
+    "translation": "最后生还者联邦紧急灾难应对局服装套装",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_TLOU_FEDRASOLDIERSPAWN",
+    "original": "======Original Text Missing====",
+    "translation": "联邦紧急灾难应对局士兵丧尸生成概率 (百万分之一)",
+    "stage": 2
+  }
+]

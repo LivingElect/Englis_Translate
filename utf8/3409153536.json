@@ -1,0 +1,554 @@
+[
+  {
+    "key": "ItemName_Ducks.BlowupBaseballBat",
+    "original": "Duck Blowup Bat",
+    "translation": "鸭子充气棒球棍",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.DuckAdhesiveBandageBox",
+    "original": "Box of Duck Adhesive Bandages",
+    "translation": "鸭子创可贴盒装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.DuckBalloon_Black",
+    "original": "Black Duck Balloon",
+    "translation": "黑色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.DuckBalloon_Blue",
+    "original": "Blue Duck Balloon",
+    "translation": "蓝色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.DuckBalloon_Gold",
+    "original": "Gold Duck Balloon",
+    "translation": "金色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.DuckBalloon_Green",
+    "original": "Green Duck Balloon",
+    "translation": "绿色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.DuckBalloon_Orange",
+    "original": "Orange Duck Balloon",
+    "translation": "橙色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.DuckBalloon_Pink",
+    "original": "Pink Duck Balloon",
+    "translation": "粉色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.DuckBalloon_Purple",
+    "original": "Purple Duck Balloon",
+    "translation": "紫色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.DuckBalloon_Rainbow",
+    "original": "Rainbow Duck Balloon",
+    "translation": "彩虹鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.DuckBalloon_Red",
+    "original": "Red Duck Balloon",
+    "translation": "红色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.DuckBalloon_Spiffo",
+    "original": "Spiffo Duck Balloon",
+    "translation": "斯皮福鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.DuckBalloon_White",
+    "original": "White Duck Balloon",
+    "translation": "白色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.DuckBalloon_Yellow",
+    "original": "Yellow Duck Balloon",
+    "translation": "黄色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.DuckBalloon_Zed",
+    "original": "Zed Duck Balloon",
+    "translation": "丧尸鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.DuckBalloons_Pack",
+    "original": "Pack of Duck Balloons",
+    "translation": "鸭子气球套装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.DuckBandaid",
+    "original": "Duck Bandaid - Adhesive",
+    "translation": "鸭子创可贴",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Duck_Magazine1",
+    "original": "Quacking Good Read",
+    "translation": "鸭子精选杂志",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Duck_Magazine2",
+    "original": "Quacking Great Read",
+    "translation": "鸭子精品杂志",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Duck_Magazine3",
+    "original": "Ducks Ultimate",
+    "translation": "终极鸭子杂志",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.FlatDuckBalloon_Black",
+    "original": "Flat Black Duck Balloon",
+    "translation": "瘪掉的黑色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.FlatDuckBalloon_Blue",
+    "original": "Flat Blue Duck Balloon",
+    "translation": "瘪掉的蓝色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.FlatDuckBalloon_Gold",
+    "original": "Flat Gold Duck Balloon",
+    "translation": "瘪掉的金色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.FlatDuckBalloon_Green",
+    "original": "Flat Green Duck Balloon",
+    "translation": "瘪掉的绿色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.FlatDuckBalloon_Orange",
+    "original": "Flat Orange Duck Balloon",
+    "translation": "瘪掉的橙色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.FlatDuckBalloon_Pink",
+    "original": "Flat Pink Duck Balloon",
+    "translation": "瘪掉的粉色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.FlatDuckBalloon_Purple",
+    "original": "Flat Purple Duck Balloon",
+    "translation": "瘪掉的紫色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.FlatDuckBalloon_Rainbow",
+    "original": "Flat Rainbow Duck Balloon",
+    "translation": "瘪掉的彩虹鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.FlatDuckBalloon_Red",
+    "original": "Flat Red Duck Balloon",
+    "translation": "瘪掉的红色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.FlatDuckBalloon_Spiffo",
+    "original": "Flat Spiffo Duck Balloon",
+    "translation": "瘪掉的斯皮福鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.FlatDuckBalloon_White",
+    "original": "Flat White Duck Balloon",
+    "translation": "瘪掉的白色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.FlatDuckBalloon_Yellow",
+    "original": "Flat Yellow Duck Balloon",
+    "translation": "瘪掉的黄色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.FlatDuckBalloon_Zed",
+    "original": "Flat Zed Duck Balloon",
+    "translation": "瘪掉的丧尸鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Jacket_Leather_Duck",
+    "original": "Leather Jacket - Duck",
+    "translation": "鸭子图案皮夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Rubberducky_Black",
+    "original": "Black Rubber Duck",
+    "translation": "黑色橡皮鸭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Rubberducky_Black_Charm",
+    "original": "Black Rubber Ducky Charm",
+    "translation": "黑色橡皮鸭挂饰",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Rubberducky_Blue",
+    "original": "Blue Rubber Duck",
+    "translation": "蓝色橡皮鸭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Rubberducky_Blue_Charm",
+    "original": "Blue Rubber Ducky Charm",
+    "translation": "蓝色橡皮鸭挂饰",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Rubberducky_Gold",
+    "original": "Gold Rubber Duck",
+    "translation": "金色橡皮鸭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Rubberducky_Gold_Charm",
+    "original": "Gold Rubber Ducky Charm",
+    "translation": "金色橡皮鸭挂饰",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Rubberducky_Green",
+    "original": "Green Rubber Duck",
+    "translation": "绿色橡皮鸭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Rubberducky_Green_Charm",
+    "original": "Green Rubber Ducky Charm",
+    "translation": "绿色橡皮鸭挂饰",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Rubberducky_Orange",
+    "original": "Orange Rubber Duck",
+    "translation": "橙色橡皮鸭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Rubberducky_Orange_Charm",
+    "original": "Orange Rubber Ducky Charm",
+    "translation": "橙色橡皮鸭挂饰",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Rubberducky_Pink",
+    "original": "Pink Rubber Duck",
+    "translation": "粉色橡皮鸭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Rubberducky_Pink_Charm",
+    "original": "Pink Rubber Ducky Charm",
+    "translation": "粉色橡皮鸭挂饰",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Rubberducky_Purple",
+    "original": "Purple Rubber Duck",
+    "translation": "紫色橡皮鸭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Rubberducky_Purple_Charm",
+    "original": "Purple Rubber Ducky Charm",
+    "translation": "紫色橡皮鸭挂饰",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Rubberducky_Rainbow",
+    "original": "Rainbow Rubber Duck",
+    "translation": "彩虹橡皮鸭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Rubberducky_Rainbow_Charm",
+    "original": "Rainbow Rubber Ducky Charm",
+    "translation": "彩虹橡皮鸭挂饰",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Rubberducky_Red",
+    "original": "Red Rubber Duck",
+    "translation": "红色橡皮鸭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Rubberducky_Red_Charm",
+    "original": "Red Rubber Ducky Charm",
+    "translation": "红色橡皮鸭挂饰",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Rubberducky_Spiffo",
+    "original": "Spiffo Rubber Duck",
+    "translation": "斯皮福橡皮鸭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Rubberducky_Spiffo_Charm",
+    "original": "Spiffo Rubber Ducky Charm",
+    "translation": "斯皮福橡皮鸭挂饰",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Rubberducky_White",
+    "original": "White Rubber Duck",
+    "translation": "白色橡皮鸭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Rubberducky_White_Charm",
+    "original": "White Rubber Ducky Charm",
+    "translation": "白色橡皮鸭挂饰",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Rubberducky_Yellow",
+    "original": "Yellow Rubber Duck",
+    "translation": "黄色橡皮鸭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Rubberducky_Zed",
+    "original": "Zed Rubber Duck",
+    "translation": "丧尸橡皮鸭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Rubberducky_Zed_Charm",
+    "original": "Zed Rubber Ducky Charm",
+    "translation": "丧尸橡皮鸭挂饰",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Shirt_BoobTube_Duck",
+    "original": "Duck Bandeau",
+    "translation": "小鸭裹胸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Shirt_CropTopNoArm_Duck",
+    "original": "Duck Crop Top",
+    "translation": "小鸭露脐上衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Shirt_CropTop_Duck",
+    "original": "Duck Crop Top - Arms",
+    "translation": "小鸭短袖露脐装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Trousers_Denim_Duck",
+    "original": "Jeans - Duck Patches",
+    "translation": "鸭子补丁牛仔裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Ducks.Tshirt_DefaultTexture_Duck",
+    "original": "Duck T-shirt",
+    "translation": "小鸭图案T恤",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Inflate_Black_DuckBalloon",
+    "original": "Inflate Black Duck Balloon",
+    "translation": "吹胀黑色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Inflate_Blue_DuckBalloon",
+    "original": "Inflate_Blue_Duck Balloon",
+    "translation": "吹胀蓝色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Inflate_Gold_DuckBalloon",
+    "original": "Inflate_Gold_Duck Balloon",
+    "translation": "吹胀金色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Inflate_Green_DuckBalloon",
+    "original": "Inflate_Green_Duck Balloon",
+    "translation": "吹胀绿色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Inflate_Orange_DuckBalloon",
+    "original": "Inflate_Orange_Duck Balloon",
+    "translation": "吹胀橙色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Inflate_Pink_DuckBalloon",
+    "original": "Inflate_Pink_Duck Balloon",
+    "translation": "吹胀粉色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Inflate_Purple_DuckBalloon",
+    "original": "Inflate_Purple_Duck Balloon",
+    "translation": "吹胀紫色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Inflate_Rainbow_DuckBalloon",
+    "original": "Inflate_Rainbow_Duck Balloon",
+    "translation": "吹胀彩虹鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Inflate_Red_DuckBalloon",
+    "original": "Inflate_Red_Duck Balloon",
+    "translation": "吹胀红色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Inflate_Spiffo_DuckBalloon",
+    "original": "Inflate_Spiffo_Duck Balloon",
+    "translation": "吹胀斯皮福鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Inflate_White_DuckBalloon",
+    "original": "Inflate_White_Duck Balloon",
+    "translation": "吹胀白色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Inflate_Yellow_DuckBalloon",
+    "original": "Inflate_Yellow_Duck Balloon",
+    "translation": "吹胀黄色鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Inflate_Zed_DuckBalloon",
+    "original": "Inflate_Zed_Duck Balloon",
+    "translation": "吹胀丧尸鸭子气球",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenDuckBalloonsPack",
+    "original": "Open Duck Balloons Pack",
+    "translation": "打开鸭子气球套装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PackBoxOfDuckAdhesiveBandages",
+    "original": "Pack Box Of Duck Adhesive Bandages",
+    "translation": "封装鸭子创可贴盒装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintDuckBlack",
+    "original": "Paint Duck Black",
+    "translation": "将橡皮鸭涂成黑色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintDuckBlue",
+    "original": "Paint Duck Blue",
+    "translation": "将橡皮鸭涂成蓝色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintDuckGreen",
+    "original": "Paint Duck Green",
+    "translation": "将橡皮鸭涂成绿色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintDuckOrange",
+    "original": "Paint Duck Orange",
+    "translation": "将橡皮鸭涂成橙色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintDuckPink",
+    "original": "Paint Duck Pink",
+    "translation": "将橡皮鸭涂成粉色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintDuckPurple",
+    "original": "Paint Duck Purple",
+    "translation": "将橡皮鸭涂成紫色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintDuckRainbow",
+    "original": "Paint Duck Rainbow",
+    "translation": "将橡皮鸭涂成彩虹色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintDuckRed",
+    "original": "Paint Duck Red",
+    "translation": "将橡皮鸭涂成红色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintDuckWhite",
+    "original": "Paint Duck White",
+    "translation": "将橡皮鸭涂成白色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnpackBoxOfDuckAdhesiveBandages",
+    "original": "Unpack Box Of Duck Adhesive Bandages",
+    "translation": "拆封鸭子创可贴盒装",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_DuckBandaid",
+    "original": "A cute duck bandaid. Slightly better at stopping bleeding and making you smile!\\\";",
+    "translation": "可爱的鸭子创可贴。止血效果略好，还能让你会心一笑！",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Balloons",
+    "original": "Balloons",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_CraftCat_Painting",
+    "original": "Painting",
+    "translation": "",
+    "stage": 0
+  }
+]

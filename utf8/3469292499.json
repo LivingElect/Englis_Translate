@@ -1,0 +1,734 @@
+[
+  {
+    "key": "UI_BanditsCreator_AI_Assault",
+    "original": "Assault",
+    "translation": "突击队",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_AI_Assault_Tooltip",
+    "original": "May spawn as an assault group.",
+    "translation": "可能以突击小队形式生成",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_AI_Campers",
+    "original": "Campers",
+    "translation": "露营者",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_AI_Campers_Tooltip",
+    "original": "May spawn with tent base in wilderness.",
+    "translation": "可能在野外生成帐篷营地",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_AI_Companions",
+    "original": "Companions",
+    "translation": "同伴",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_AI_Companions_Tooltip",
+    "original": "Will follow the player.",
+    "translation": "会跟随玩家",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_AI_Defenders",
+    "original": "Defenders",
+    "translation": "守卫",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_AI_Defenders_Tooltip",
+    "original": "May spawn in barricaded buildings.",
+    "translation": "可能生成在设有路障的建筑内",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_AI_Friendly",
+    "original": "Friendly",
+    "translation": "友善",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_AI_Friendly_Tooltip",
+    "original": "Will not attack human players.",
+    "translation": "不会攻击人类玩家",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_AI_Roadblock",
+    "original": "Roadblock",
+    "translation": "路障组",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_AI_Roadblock_Tooltip",
+    "original": "May organize a road blockade.",
+    "translation": "可能组织道路封锁",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_AI_Wanderer",
+    "original": "Wanderer",
+    "translation": "流浪者",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_AI_Wanderer_Tooltip",
+    "original": "FIXME",
+    "translation": "待完善",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Appearance",
+    "original": "Appearance",
+    "translation": "外观",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Back",
+    "original": "Back",
+    "translation": "返回",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Bag",
+    "original": "Bag",
+    "translation": "背包",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Bag_Tooltip",
+    "original": "Bag carried on back.",
+    "translation": "背在背后的背包",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Bandit_Clan",
+    "original": "BANDIT CLAN",
+    "translation": "强盗派系",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Bandit_Clans",
+    "original": "BANDIT CLANS",
+    "translation": "强盗派系",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Bandit_Creator",
+    "original": "BANDIT CREATOR",
+    "translation": "强盗编辑器",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Beard",
+    "original": "Beard",
+    "translation": "胡须",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_BodyLocation_Bags",
+    "original": "Bags",
+    "translation": "容器",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_BodyLocation_Bottom",
+    "original": "Bottom",
+    "translation": "下装",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_BodyLocation_BottomArmor",
+    "original": "BottomArmor",
+    "translation": "下身护甲",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_BodyLocation_Face",
+    "original": "Face",
+    "translation": "面部",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_BodyLocation_Feet",
+    "original": "Feet",
+    "translation": "足部",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_BodyLocation_Hands",
+    "original": "Hands",
+    "translation": "手部",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_BodyLocation_Head",
+    "original": "Head",
+    "translation": "头部",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_BodyLocation_Holsters",
+    "original": "Holsters",
+    "translation": "枪套",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_BodyLocation_Neck",
+    "original": "Neck",
+    "translation": "颈部",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_BodyLocation_Suit",
+    "original": "Suit",
+    "translation": "套装",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_BodyLocation_TopArmor",
+    "original": "Top Armor",
+    "translation": "上身护甲",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_BodyLocation_TopExtra",
+    "original": "Top Extra",
+    "translation": "附加服装",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_BodyLocation_TopJacket",
+    "original": "Top Jacket",
+    "translation": "外套",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_BodyLocation_TopShirt",
+    "original": "Top Shirt",
+    "translation": "上衣",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_BodyLocation_Underwear",
+    "original": "Underwear",
+    "translation": "内衣",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Cancel",
+    "original": "Cancel",
+    "translation": "取消",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Carriables",
+    "original": "Carriables",
+    "translation": "携带物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Clan_Name",
+    "original": "Clan Name",
+    "translation": "派系名称",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Clan_Settings",
+    "original": "Clan Settings",
+    "translation": "派系设置",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Clone",
+    "original": "Clone",
+    "translation": "克隆",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Close",
+    "original": "Close",
+    "translation": "关闭",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Day_Start_End",
+    "original": "Day start/end",
+    "translation": "起始/结束天数",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Day_Start_End_Tooltip",
+    "original": "Timeframe in which clan may spawn. \\nIn signle player games, days number refer to the world age. \\nIn multiplayer games, days refer to the number of survived days for a player near whom the spawn will occur. \\nIn both cases days are counted from zero.",
+    "translation": "派系可能生成的时间范围\\n单机游戏中，天数指世界存活天数\\n多人游戏中，天数指生成点附近玩家的存活天数\\n两种情况都从第0天开始计数",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Endurance",
+    "original": "Endurance",
+    "translation": "耐力",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Endurance_Tooltip",
+    "original": "[not implemented yet]",
+    "translation": "[尚未实现]",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise",
+    "original": "Expertise",
+    "translation": "专长",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_0",
+    "original": "None",
+    "translation": "无",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_0_Tooltip",
+    "original": "No expertise",
+    "translation": "无专长",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_1",
+    "original": "Assasin",
+    "translation": "刺客",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_10",
+    "original": "Thief",
+    "translation": "窃贼",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_10_Tooltip",
+    "original": "Can steal items from Player's base.",
+    "translation": "能从玩家基地偷窃物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_11",
+    "original": "Repairman",
+    "translation": "修理工",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_11_Tooltip",
+    "original": "Will carry useful tools and items.",
+    "translation": "会携带实用工具和物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_12",
+    "original": "Tracker",
+    "translation": "追踪者",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_12_Tooltip",
+    "original": "Can find player more easily, carries maps.",
+    "translation": "更容易发现玩家，携带地图",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_13",
+    "original": "Trapper",
+    "translation": "陷阱师",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_13_Tooltip",
+    "original": "Will plant bear traps for the Player.",
+    "translation": "会为玩家布置捕熊陷阱",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_14",
+    "original": "Traitor",
+    "translation": "背叛者",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_14_Tooltip",
+    "original": "If spawned as friendly, may turn hostile in a random moment.",
+    "translation": "若以友善状态生成，可能随机时刻转为敌对",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_15",
+    "original": "Sacrificer",
+    "translation": "自爆者",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_15_Tooltip",
+    "original": "Will explode when dying.",
+    "translation": "死亡时会爆炸",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_16",
+    "original": "Zombiemaster",
+    "translation": "尸群操控者",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_16_Tooltip",
+    "original": "Will bring zombies to player location by emiting a loud sound.",
+    "translation": "通过发出巨响将僵尸引向玩家位置",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_1_Tooltip",
+    "original": "Will only apprach the player if unseen, can kill with a single knife stab, will not speak nor make walking noise.",
+    "translation": "只会在不被发现时接近玩家，能用小刀一击必杀，不会说话且移动无声",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_2",
+    "original": "Breaker",
+    "translation": "破坏者",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_2_Tooltip",
+    "original": "Can easily break barricades and doors, carries extra tools",
+    "translation": "能轻松破坏路障和门，携带额外工具",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_3",
+    "original": "Electrician",
+    "translation": "电工",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_3_Tooltip",
+    "original": "Can sabotage generators or other electrical equipment, can remove bulbs.",
+    "translation": "能破坏发电机或其他电子设备，能拆除灯泡",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_4",
+    "original": "Cook",
+    "translation": "厨师",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_4_Tooltip",
+    "original": "Can steal or sabotage player crops, carries extra food.",
+    "translation": "能偷窃或破坏玩家作物，携带额外食物",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_5",
+    "original": "Goblin",
+    "translation": "地精",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_5_Tooltip",
+    "original": "Will plant waste, dirt or other inpurinities in player base.",
+    "translation": "会在玩家基地放置垃圾、污物等杂质",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_6",
+    "original": "Infected",
+    "translation": "感染者",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_6_Tooltip",
+    "original": "Has recently been infected and can bite the player to transfer the Knox Virus.",
+    "translation": "近期被感染，可通过咬伤传播诺克斯病毒",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_7",
+    "original": "Mechanic",
+    "translation": "机械师",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_7_Tooltip",
+    "original": "Can sabotage cars and steal fuel, carries extra tools and a gas carnister.",
+    "translation": "能破坏车辆和偷窃燃油，携带额外工具和汽油罐",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_8",
+    "original": "Medic",
+    "translation": "医疗兵",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_8_Tooltip",
+    "original": "Can not only heal himself but also his comrades, carries extra medical equipment.",
+    "translation": "不仅能治疗自己还能治疗同伴，携带额外医疗用品",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_9",
+    "original": "Recon",
+    "translation": "侦察兵",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_9_Tooltip",
+    "original": "Can move very fast, has high endurance.",
+    "translation": "移动速度极快，耐力极高",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Expertise_Tooltip",
+    "original": "You can assign up to 3 expertise skills for each bandit.",
+    "translation": "每个强盗最多可分配3项专长技能",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Gender_And_Skin",
+    "original": "Gender & Skin",
+    "translation": "性别与肤色",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Group_Size",
+    "original": "Group size min/max",
+    "translation": "小组人数 最小/最大",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Group_Size_Max_Tooltip",
+    "original": "Maximum number of bandits during one spawn. Total members of the clan must be equal or higher that the max value.",
+    "translation": "单次生成的最大强盗数量。派系总人数必须大于等于最大值",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Group_Size_Min_Tooltip",
+    "original": "Minimum number of bandits during one spawn.",
+    "translation": "单次生成的最小强盗数量",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Hair",
+    "original": "Hair",
+    "translation": "发型",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Health",
+    "original": "Health",
+    "translation": "生命值",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Health_Tooltip",
+    "original": "Health determines how hard it is to kill the bandit.",
+    "translation": "决定强盗的生存能力",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Hourly_Spawn_Chance",
+    "original": "Spawn chance (%)",
+    "translation": "生成概率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Hourly_Spawn_Chance_Tooltip",
+    "original": "Average nominal chance of a spawn per hour.",
+    "translation": "每小时的平均标称生成概率",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Makeup",
+    "original": "Makeup",
+    "translation": "妆容",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Melee",
+    "original": "Melee",
+    "translation": "近战武器",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Melee_Tooltip",
+    "original": "Melee weapon. If empty, the bandit will fight using bare hands.",
+    "translation": "近战武器。留空则强盗会徒手战斗",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Name",
+    "original": "Name",
+    "translation": "名称",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_New_Clan",
+    "original": "New Clan",
+    "translation": "新建派系",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Outfit",
+    "original": "Outfit",
+    "translation": "服装",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Primary_Ammo_Tooltip",
+    "original": "The amount of ammo boxes. Total number of rounds will be divided into magazines or carried unpacked for non-magazine weapons. ",
+    "translation": "弹药箱数量。总子弹数将分配至弹匣，非弹匣武器则散装携带",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Primary_Gun",
+    "original": "Primary gun",
+    "translation": "主武器",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Primary_Gun_Tooltip",
+    "original": "Primary handgun kept on back.",
+    "translation": "背在背后的主要枪械",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Properties",
+    "original": "Properties",
+    "translation": "属性",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Pull_From_Server",
+    "original": "Pull From Server",
+    "translation": "从服务器拉取",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Push_To_Server",
+    "original": "Sync To Server",
+    "translation": "推送到服务器",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Save",
+    "original": "Save",
+    "translation": "保存",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Save_To",
+    "original": "Save to",
+    "translation": "保存至",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Save_To_Tooltip",
+    "original": "Creation saved to LOCAL will be stored locally and NOT get overwritten by future mod updates.\\nSaving to mods puts creation inside a corresponding mod folder making it susceptible to future mod updates.",
+    "translation": "保存到LOCAL的内容将存储在本地，不会被后续模组更新覆盖\\n保存到模组会将内容放入对应模组文件夹，可能被后续模组更新覆盖",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Secondary_Ammo_Tooltip",
+    "original": "The amount of ammo boxes. Total number of rounds will be divided into magazines or carried unpacked for non-magazine weapons. ",
+    "translation": "弹药箱数量。总子弹数将分配至弹匣，非弹匣武器则散装携带",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Secondary_Gun",
+    "original": "Secondary gun",
+    "translation": "副武器",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Secondary_Gun_Tooltip",
+    "original": "Secondary side handgun.",
+    "translation": "次要随身枪械",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Sight",
+    "original": "Sight",
+    "translation": "视力",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Sight_Tooltip",
+    "original": "Sight determines ranged weapon accuracy. Additionally, for higher values, scope will be added to a rifle if bandit has one. Scope will impact weapon max range.",
+    "translation": "决定远程武器准度。数值较高时，若强盗持有步枪会自动配备瞄准镜，影响武器最大射程",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Spawn_AI",
+    "original": "Spawn AI",
+    "translation": "生成AI",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Strength",
+    "original": "Strength",
+    "translation": "力量",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Strength_Tooltip",
+    "original": "Strength determines how much damage bandit deals to enemies in melee combat and when thumping objects.",
+    "translation": "决定强盗近战攻击和破坏物体时的伤害",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Zone_Occurance",
+    "original": "Zone occurance",
+    "translation": "区域生成",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Zone_Occurance_Any",
+    "original": "Any",
+    "translation": "任意区域",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Zone_Occurance_Any_Tooltip",
+    "original": "Bandits have equal chance to spawn in any zone.",
+    "translation": "强盗在任何区域都有均等生成概率",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Zone_Occurance_Urban",
+    "original": "Only urban",
+    "translation": "仅城市",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Zone_Occurance_Urban_Tooltip",
+    "original": "Bandits will spawn only in urban areas.",
+    "translation": "强盗只会在城市区域生成",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Zone_Occurance_Wilderness",
+    "original": "Only wilderness",
+    "translation": "仅野外",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditsCreator_Zone_Occurance_Wilderness_Tooltip",
+    "original": "Bandits will only spawn outside of cities and towns.",
+    "translation": "强盗只会在城市之外的荒野生成",
+    "stage": 1
+  }
+]

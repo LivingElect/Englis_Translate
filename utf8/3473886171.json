@@ -1,0 +1,296 @@
+[
+  {
+    "key": "ContextMenu_OpenFarmingWiki",
+    "original": "Open FarmingWiki",
+    "translation": "打开农业Wiki",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWikiUI_Title",
+    "original": "FarmingWiki",
+    "translation": "农耕百科",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_AllMonths",
+    "original": "All Months",
+    "translation": "所有月份",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_HarvestableCount",
+    "original": "Number of Harvestable Crops",
+    "translation": "可收获次数",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_Month1",
+    "original": "January",
+    "translation": "一月",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_Month10",
+    "original": "October",
+    "translation": "十月",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_Month11",
+    "original": "November",
+    "translation": "十一月",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_Month12",
+    "original": "December",
+    "translation": "十二月",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_Month2",
+    "original": "February",
+    "translation": "二月",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_Month3",
+    "original": "March",
+    "translation": "三月",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_Month4",
+    "original": "April",
+    "translation": "四月",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_Month5",
+    "original": "May",
+    "translation": "五月",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_Month6",
+    "original": "June",
+    "translation": "六月",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_Month7",
+    "original": "July",
+    "translation": "七月",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_Month8",
+    "original": "August",
+    "translation": "八月",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_Month9",
+    "original": "September",
+    "translation": "九月",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_MonthlyFilter",
+    "original": "Filter By Month",
+    "translation": "按月份筛选",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_Name",
+    "original": "Crop Name",
+    "translation": "作物名称",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_aphidsBane",
+    "original": "Immune to Aphids & Prevents Aphids in Adjacent Tiles",
+    "translation": "蚜虫免疫·周边防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_aphidsProof",
+    "original": "Immune to Aphids",
+    "translation": "蚜虫免疫",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_badMonth",
+    "original": "Months When Sowing Is Not Allowed",
+    "translation": "禁播月份",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_badMonthHardyLevel",
+    "original": "Growth Stage That Can Survive Bad Months",
+    "translation": "逆境存活阶段",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_bestMonth",
+    "original": "Best Months for Bonus Harvest (Less Disease)",
+    "translation": "丰收月份 (低病害)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_coldHardy",
+    "original": "Cold Resistance",
+    "translation": "抗寒性",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_false",
+    "original": "False",
+    "translation": "否",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_fliesBane",
+    "original": "Immune to Rot Flies & Prevents Them in Adjacent Tiles",
+    "translation": "腐蝇免疫·周边防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_fliesProof",
+    "original": "Immune to Rot Flies",
+    "translation": "腐蝇免疫",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_fullGrown",
+    "original": "Fully Grown Stage",
+    "translation": "完全成熟阶段",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_growBack",
+    "original": "Growth Stage After Multi-Harvest",
+    "translation": "再生阶段",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_harvestLevel",
+    "original": "Growth Stage for Harvest",
+    "translation": "可收获阶段",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_isFlower",
+    "original": "Is Flower (Reduces Unhappiness, Boredom, and Stress When Harvested)",
+    "translation": "花卉特性 (收获时缓解忧郁/厌烦/压力)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_mothBane",
+    "original": "Immune to Mildew & Prevents Mildew in Adjacent Tiles",
+    "translation": "霉粉病免疫·周边防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_mothProof",
+    "original": "Immune to Mildew",
+    "translation": "霉粉病免疫",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_produceExtra",
+    "original": "Extra Produce Crop ID",
+    "translation": "额外产物ID",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_riskMonth",
+    "original": "Months With Cursing Risk",
+    "translation": "诅咒风险期",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_rotTime",
+    "original": "Time Until Rot After Full Growth",
+    "translation": "成熟后腐坏倒计时",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_scytheHarvest",
+    "original": "Harvestable with Scythe",
+    "translation": "镰刀收割",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_seedName",
+    "original": "Seed Name",
+    "translation": "种子名称",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_seedTypes",
+    "original": "Items Usable as Seeds",
+    "translation": "可用作种子的物品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_slugsBane",
+    "original": "Immune to Slugs & Prevents Slugs in Adjacent Tiles",
+    "translation": "蛞蝓免疫·周边防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_slugsProof",
+    "original": "Immune to Slugs",
+    "translation": "蛞蝓免疫",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_sowMonth",
+    "original": "Months Suitable for Sowing",
+    "translation": "适播月份",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_timeToGrow",
+    "original": "Time Required for One Growth Stage",
+    "translation": "单阶段生长耗时",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_true",
+    "original": "True",
+    "translation": "是",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_vegetableName",
+    "original": "Crop ID",
+    "translation": "作物ID",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_waterLvl",
+    "original": "Minimum Water Required",
+    "translation": "最低需水量",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_waterLvlMax",
+    "original": "Maximum Water Allowed",
+    "translation": "最高蓄水量",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FarmingWiki_waterNeeded",
+    "original": "Minimum Water Needed for Growth",
+    "translation": "生长必需水量",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FarmingWiki",
+    "original": "FarmingWiki",
+    "translation": "农业Wiki",
+    "stage": 1
+  }
+]

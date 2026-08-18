@@ -1,0 +1,86 @@
+[
+  {
+    "key": "IGUI_VehicleNameisoContainer2",
+    "original": "ISO Container with one door",
+    "translation": "ISO标准单门集装箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameisoContainer3tanker",
+    "original": "ISO Fuel Tank",
+    "translation": "ISO标准油罐集装箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameisoContainer4",
+    "original": "ISO Container with two doors",
+    "translation": "ISO标准双门集装箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameisoContainer5",
+    "original": "ISO Container wrecked",
+    "translation": "破损ISO标准集装箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartISOTrunk1",
+    "original": "Container Storage",
+    "translation": "集装箱存储区",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartISOTrunk2",
+    "original": "Container Storage",
+    "translation": "集装箱存储区",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartISOTrunk3",
+    "original": "Tanker Storage Box",
+    "translation": "油罐存储箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartISOTrunk4",
+    "original": "Wrecked Container Storage",
+    "translation": "破损集装箱存储区",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.IsoContainerDoubleTrunkDoor2",
+    "original": "Container Double Door",
+    "translation": "集装箱双门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.IsoContainerTankerTrunkDoor2",
+    "original": "Tank Door",
+    "translation": "集装箱油罐盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.IsoContainerTrunkDoor2",
+    "original": "Container Door",
+    "translation": "集装箱单门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ISO.MakeContainerDoor",
+    "original": "Make Container Door",
+    "translation": "制造集装箱单门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ISO.MakeContainerDoubleDoor",
+    "original": "Make Container Double Door",
+    "translation": "制造集装箱双门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ISO.MakeContainerTankerLid",
+    "original": "Make Container Tanker Lid",
+    "translation": "制造集装箱油罐盖",
+    "stage": 1
+  }
+]

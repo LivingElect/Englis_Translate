@@ -1,0 +1,1970 @@
+[
+  {
+    "key": "ContextMenu_EquipToolbelt",
+    "original": "Wear",
+    "translation": "穿上",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_ncBeverageJug1",
+    "original": "Beverage Jug",
+    "translation": "饮料桶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_ncBeverageJug2",
+    "original": "Beverage Jug",
+    "translation": "饮料桶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_ncBeverageJug3",
+    "original": "Beverage Jug",
+    "translation": "饮料桶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_ncBeverageJug4",
+    "original": "Beverage Jug",
+    "translation": "饮料桶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_ncBeverageJugOpen1",
+    "original": "Open Beverage Jug",
+    "translation": "开盖饮料桶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_ncBeverageJugOpen2",
+    "original": "Open Beverage Jug",
+    "translation": "开盖饮料桶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_ncBeverageJugOpen3",
+    "original": "Open Beverage Jug",
+    "translation": "开盖饮料桶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_ncBeverageJugOpen4",
+    "original": "Open Beverage Jug",
+    "translation": "开盖饮料桶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_ncDishTub1",
+    "original": "Dish Tub",
+    "translation": "洗碗盆",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_ncDishTub2",
+    "original": "Dish Tub",
+    "translation": "洗碗盆",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_ncDishTub3",
+    "original": "Dish Tub",
+    "translation": "洗碗盆",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_ncHalfGallon1",
+    "original": "Half Gallon Jug",
+    "translation": "半加仑水瓶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_ncHalfGallon2",
+    "original": "Half Gallon Jug",
+    "translation": "半加仑水瓶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_ncKidFlask1",
+    "original": "Child Flask",
+    "translation": "儿童水壶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_ncKidFlask2",
+    "original": "Child Flask",
+    "translation": "儿童水壶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_ncKidFlaskOpen1",
+    "original": "Open Child Flask",
+    "translation": "开盖儿童水壶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_ncKidFlaskOpen2",
+    "original": "Open Child Flask",
+    "translation": "开盖儿童水壶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_ncPitcher1",
+    "original": "Pitcher",
+    "translation": "玻璃水壶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_ncPitcher2",
+    "original": "Pitcher",
+    "translation": "塑料水壶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_ncWaterCarrier",
+    "original": "Water Carrier",
+    "translation": "运水桶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCammocan30",
+    "original": ".30 Cal Ammo Can",
+    "translation": ".30公厘弹药罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCammocan50",
+    "original": ".50 Cal Ammo Can",
+    "translation": ".50公厘弹药罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbasket",
+    "original": "Basket",
+    "translation": "篮子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbasket_forage",
+    "original": "Foraging Basket",
+    "translation": "採集篮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejug_01",
+    "original": "Beverage Jug",
+    "translation": "饮料桶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejug_02",
+    "original": "Beverage Jug",
+    "translation": "饮料桶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejug_03",
+    "original": "Beverage Jug",
+    "translation": "饮料桶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejug_04",
+    "original": "Beverage Jug",
+    "translation": "饮料桶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejugopen_01",
+    "original": "Open Beverage Jug",
+    "translation": "开盖饮料桶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejugopen_02",
+    "original": "Open Beverage Jug",
+    "translation": "开盖饮料桶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejugopen_03",
+    "original": "Open Beverage Jug",
+    "translation": "开盖饮料桶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejugopen_04",
+    "original": "Open Beverage Jug",
+    "translation": "开盖饮料桶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbreadbox",
+    "original": "Bread Box",
+    "translation": "麵包盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbreadbox_crafted",
+    "original": "Bread Box",
+    "translation": "麵包盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCcanteenfull",
+    "original": "Canteen of Water",
+    "translation": "装水的水罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCcanvastote",
+    "original": "Canvas Tote",
+    "translation": "帆布包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCcardboard_large",
+    "original": "Cardboard Box Large",
+    "translation": "大型瓦愣纸箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCcardboard_medium",
+    "original": "Cardboard Box Medium",
+    "translation": "中型瓦愣纸箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCcardboard_small",
+    "original": "Cardboard Box Small",
+    "translation": "小型瓦愣纸箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCcdbinder",
+    "original": "CD Binder",
+    "translation": "CD收纳包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCcdcase",
+    "original": "CD Case",
+    "translation": "CD盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCcoffeecan",
+    "original": "Coffee Can Wide",
+    "translation": "宽咖啡罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCcoffeecan_open",
+    "original": "Coffee Can Slim",
+    "translation": "窄咖啡罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCcoffeecan_slim",
+    "original": "Coffee Can Slim",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCcoffeecan_wide",
+    "original": "Coffee Can Wide",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCcoffin",
+    "original": "Coffin",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCcomponentkit_g",
+    "original": "Component Kit",
+    "translation": "零件套件箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCcomponentkit_w",
+    "original": "Component Kit",
+    "translation": "零件套件箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCcookiejar",
+    "original": "Cookie Jar",
+    "translation": "饼乾盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCcutleryroll",
+    "original": "Cutlery Roll",
+    "translation": "工具收纳包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCdishtub_01",
+    "original": "Dish Tub",
+    "translation": "洗碗盆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCdishtub_02",
+    "original": "Dish Tub",
+    "translation": "洗碗盆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCdishtub_03",
+    "original": "Dish Tub",
+    "translation": "洗碗盆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCdonutbox",
+    "original": "Pastry Box",
+    "translation": "甜甜圈盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCfakerock",
+    "original": "Fake Rock",
+    "translation": "彷真岩石",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCfilefolder",
+    "original": "File Folder",
+    "translation": "档案夹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCfishingcreel",
+    "original": "Fishing Creel",
+    "translation": "鱼篮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCforagepouch_back",
+    "original": "Foraging Pouch",
+    "translation": "採集腰包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCforagepouch_back_crafted",
+    "original": "Foraging Pouch",
+    "translation": "採集腰包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCforagepouch_front",
+    "original": "Foraging Pouch",
+    "translation": "採集腰包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCforagepouch_front_crafted",
+    "original": "Foraging Pouch",
+    "translation": "採集腰包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NChalfgaljug_01",
+    "original": "Half Gallon Jug",
+    "translation": "半加仑水瓶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NChalfgaljug_02",
+    "original": "Half Gallon Jug",
+    "translation": "半加仑水瓶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NChardwareorganizer",
+    "original": "Hardware Organizer",
+    "translation": "工具收纳架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCjewelrybox",
+    "original": "Jewelry Box",
+    "translation": "珠宝盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCjewelrybox_crafted",
+    "original": "Jewelry Box",
+    "translation": "珠宝盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCjug",
+    "original": "Water Carrier",
+    "translation": "运水桶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCkidsflask_01",
+    "original": "Kids Flask",
+    "translation": "儿童水瓶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCkidsflask_02",
+    "original": "Kids Flask",
+    "translation": "儿童水瓶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCkidsflaskopen_01",
+    "original": "Open Kids Flask",
+    "translation": "开盖儿童水瓶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCkidsflaskopen_02",
+    "original": "Open Kids Flask",
+    "translation": "开盖儿童水瓶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCkindlingbox",
+    "original": "Kindling Box",
+    "translation": "柴薪箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCkindlingbox_crafted",
+    "original": "Kindling Box",
+    "translation": "柴薪箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NClockbox",
+    "original": "Lock Box",
+    "translation": "上锁盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCmilkcrate",
+    "original": "Milk Crate",
+    "translation": "牛奶箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCmilkcratelong",
+    "original": "Milk Crate Large",
+    "translation": "大型牛奶箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCpetcarrier",
+    "original": "Pet Carrier",
+    "translation": "宠物携带笼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCpiggybank",
+    "original": "Piggy Bank",
+    "translation": "小猪扑满",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCpitcher_01",
+    "original": "Pitcher",
+    "translation": "玻璃水壶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCpitcher_02",
+    "original": "Pitcher",
+    "translation": "塑料水壶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCpizzabox",
+    "original": "Pizza Box",
+    "translation": "披萨盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCpizzaboxpw",
+    "original": "Pizza Box",
+    "translation": "披萨盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCplastictote_large",
+    "original": "Plastic Tote Large",
+    "translation": "大型塑胶搬运箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCplastictote_medium",
+    "original": "Plastic Tote Medium",
+    "translation": "中型塑胶搬运箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCplastictote_small",
+    "original": "Plastic Tote Small",
+    "translation": "小型塑胶搬运箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCplasticware",
+    "original": "Plasticware",
+    "translation": "塑胶餐具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCplasticware_small",
+    "original": "Plasticware Small",
+    "translation": "小型塑胶餐具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCplasticware_tall",
+    "original": "Plasticware Tall",
+    "translation": "长型塑胶餐具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCroadsidekit",
+    "original": "Roadside Kit",
+    "translation": "车辆应急工具包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCroughbox",
+    "original": "Rough Box",
+    "translation": "粗糙木箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCsandwichbag",
+    "original": "Sandwich Bag",
+    "translation": "多层收纳袋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCsandwichbagbox",
+    "original": "Sandwich Bag Box",
+    "translation": "多层收纳盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCshoebox",
+    "original": "Shoebox",
+    "translation": "鞋盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCshoppingbasket",
+    "original": "Shopping Basket",
+    "translation": "购物篮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCspicerack",
+    "original": "Spice Rack",
+    "translation": "香料架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCspicerack_crafted",
+    "original": "Spice Rack",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCspiffokeeper",
+    "original": "Spiffo Keeper",
+    "translation": "Spiffo收纳箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCtacklebox",
+    "original": "Tackle Box",
+    "translation": "摺叠工具箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCtackleboxlarge",
+    "original": "Tackle Box Large",
+    "translation": "大型摺叠工具箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCtissuebox",
+    "original": "Tissue Box",
+    "translation": "卫生纸盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCtoolbelt",
+    "original": "Tool Belt",
+    "translation": "工具带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCtravelkit",
+    "original": "Travel Kit",
+    "translation": "旅行随身包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCtrunkorganizer",
+    "original": "Trunk Organizer",
+    "translation": "车厢收纳盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CloseNCContainer",
+    "original": "Close Lidded Container",
+    "translation": "关闭带盖容器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_HollowOutRock",
+    "original": "Hollow Out Rock",
+    "translation": "挖空石头",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBreadBox",
+    "original": "Make Bread Box",
+    "translation": "制作面包箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCoffin",
+    "original": "Make Coffin",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_MakeForagingPouch",
+    "original": "Make Foraging Pouch",
+    "translation": "制作搜寻袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeJewelryBox",
+    "original": "Make Jewelry Box",
+    "translation": "制作首饰盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeKindlingBox",
+    "original": "Make Kindling Box",
+    "translation": "制作柴火箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSpiceRack",
+    "original": "Make Spice Rack",
+    "translation": "制作调料架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenNCContainer",
+    "original": "Open Lidded Container",
+    "translation": "打开带盖容器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ScrapFirewood",
+    "original": "Make Firewood",
+    "translation": "制作柴火",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ScrapLargeKindling",
+    "original": "Scrap Large Kindling",
+    "translation": "分解大柴火",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ScrapMediumKindling",
+    "original": "Scrap Medium Kindling",
+    "translation": "分解中柴火",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ScrapSmallKindling",
+    "original": "Scrap Small Kindling",
+    "translation": "分解小柴火",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc",
+    "original": "New Containers",
+    "translation": "New Containers",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_ammocan30",
+    "original": ".30 Cal Ammo Can",
+    "translation": ".30公厘弹药罐",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_ammocan30_tooltip",
+    "original": "Spawn multiplier for the .30 cal ammo can",
+    "translation": ".30公厘弹药罐的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_ammocan50",
+    "original": ".50 Cal Ammo Can",
+    "translation": ".50公厘弹药罐",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_ammocan50_tooltip",
+    "original": "Spawn multiplier for the .50 cal ammo can",
+    "translation": ".50公厘弹药罐的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_basket",
+    "original": "Basket",
+    "translation": "篮子",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_basket_forage",
+    "original": "Foraging Basket",
+    "translation": "採集篮",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_basket_forage_tooltip",
+    "original": "Spawn multiplier for the foraging basket",
+    "translation": "採集篮的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_basket_tooltip",
+    "original": "Spawn multiplier for the basket",
+    "translation": "篮子的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_beveragejug",
+    "original": "Beverage Jugs",
+    "translation": "饮品壶",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_beveragejug_tooltip",
+    "original": "Spawn multiplier for the beverage jugs",
+    "translation": "饮品壶的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_breadbox",
+    "original": "Bread Box",
+    "translation": "麵包盒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_breadbox_tooltip",
+    "original": "Spawn multiplier for the bread box",
+    "translation": "麵包盒的的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_canteen",
+    "original": "Canteen",
+    "translation": "水罐",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_canteen_tooltip",
+    "original": "Spawn multiplier for the canteen",
+    "translation": "水罐的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_canteenmilitary",
+    "original": "Canteen Military",
+    "translation": "军用水罐",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_canteenmilitary_tooltip",
+    "original": "Spawn multiplier for the military canteen",
+    "translation": "军用水罐的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_canvastote",
+    "original": "Canvas Tote",
+    "translation": "帆布袋",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_canvastote_tooltip",
+    "original": "Spawn multiplier for the canvas tote",
+    "translation": "帆布袋的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_cardboard_large",
+    "original": "Cardboard Box, Large",
+    "translation": "大型瓦愣纸箱",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_cardboard_large_tooltip",
+    "original": "Spawn multiplier for the large cardboard box",
+    "translation": "大型瓦愣纸箱的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_cardboard_medium",
+    "original": "Cardboard Box, Medium",
+    "translation": "中型瓦愣纸箱",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_cardboard_medium_tooltip",
+    "original": "Spawn multiplier for the medium cardboard box",
+    "translation": "瓦愣纸箱的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_cardboard_small",
+    "original": "Cardboard Box, Small",
+    "translation": "小型瓦愣纸箱",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_cardboard_small_tooltip",
+    "original": "Spawn multiplier for the small cardboard box",
+    "translation": "小型瓦愣纸箱的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_cdbinder",
+    "original": "CD Binder",
+    "translation": "CD收纳包",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_cdbinder_tooltip",
+    "original": "Spawn multiplier for the cd binder",
+    "translation": "CD收纳包的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_cdcase",
+    "original": "CD Case",
+    "translation": "CD盒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_cdcase_tooltip",
+    "original": "Spawn multiplier for the cd case",
+    "translation": "CD盒的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_coffeecan",
+    "original": "Coffee Can",
+    "translation": "咖啡罐",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_coffeecan_tooltip",
+    "original": "Spawn multiplier for the coffee can",
+    "translation": "咖啡罐的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_componentkit",
+    "original": "Component Kit",
+    "translation": "零件套件箱",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_componentkit_tooltip",
+    "original": "Spawn multiplier for the component kit",
+    "translation": "零件套件箱的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_cookiejar",
+    "original": "Cookie Jar",
+    "translation": "饼乾罐",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_cookiejar_tooltip",
+    "original": "Spawn multiplier for the cookie jar",
+    "translation": "饼乾罐的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_cutleryroll",
+    "original": "Cutlery Roll",
+    "translation": "工具收纳包",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_cutleryroll_tooltip",
+    "original": "Spawn multiplier for the cutlery roll",
+    "translation": "工具收纳包的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_dishtub",
+    "original": "Dish Tub",
+    "translation": "餐具洗滌篮",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_dishtub_tooltip",
+    "original": "Spawn multiplier for the dish tub",
+    "translation": "餐具洗滌篮的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_donutbox",
+    "original": "Donut Box",
+    "translation": "甜甜圈纸盒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_donutbox_tooltip",
+    "original": "Spawn multiplier for the donut box",
+    "translation": "甜甜圈纸盒的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_fakerock",
+    "original": "Fake Rock",
+    "translation": "彷真岩石",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_fakerock_tooltip",
+    "original": "Spawn multiplier for the fakerock",
+    "translation": "彷真岩石的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_filefolder",
+    "original": "File Folder",
+    "translation": "档案夹",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_filefolder_tooltip",
+    "original": "Spawn multiplier for the file folder",
+    "translation": "档案夹",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_fishingcreel",
+    "original": "Fishing Creel",
+    "translation": "鱼篮",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_fishingcreel_tooltip",
+    "original": "Spawn multiplier for the fishing creel",
+    "translation": "鱼篮的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_flask",
+    "original": "Flask",
+    "translation": "小酒壶",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_flask_tooltip",
+    "original": "Spawn multiplier for the flask",
+    "translation": "小酒壶的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_foragepouch",
+    "original": "Foraging Pouch",
+    "translation": "採集腰包",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_foragepouch_tooltip",
+    "original": "Spawn multiplier for the foraging pouch",
+    "translation": "採集腰包的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_halfgaljug",
+    "original": "Half Gallon Jug",
+    "translation": "半加仑塑胶罐",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_halfgaljug_tooltip",
+    "original": "Spawn multiplier for the half gallon jug",
+    "translation": "半加仑塑胶罐的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_hardwareorganizer",
+    "original": "Hardware Organizer",
+    "translation": "工具收纳架",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_hardwareorganizer_tooltip",
+    "original": "Spawn multiplier for the hardware organizer",
+    "translation": "工具收纳架的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_jewelrybox",
+    "original": "Jewelry Box",
+    "translation": "珠宝盒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_jewelrybox_tooltip",
+    "original": "Spawn multiplier for the jewelry box",
+    "translation": "珠宝盒的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_jug",
+    "original": "Water Carrier",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_newcontainersnc_jug_tooltip",
+    "original": "Spawn multiplier for the water carrier",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_newcontainersnc_kidsflask",
+    "original": "Kids Flask",
+    "translation": "儿童用小水壶",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_kidsflask_tooltip",
+    "original": "Spawn multiplier for the kids flask",
+    "translation": "儿童用小水壶的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_kindlingbox",
+    "original": "Kindling Box",
+    "translation": "柴薪箱",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_kindlingbox_tooltip",
+    "original": "Spawn multiplier for the kindling box",
+    "translation": "柴薪箱的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_lockbox",
+    "original": "Lock Box",
+    "translation": "上锁盒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_lockbox_tooltip",
+    "original": "Spawn multiplier for the lock box",
+    "translation": "上锁盒的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_milkcrate",
+    "original": "Milk Crate",
+    "translation": "牛奶箱",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_milkcrate_tooltip",
+    "original": "Spawn multiplier for the milk crate",
+    "translation": "牛奶箱的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_milkcratelong",
+    "original": "Milk Crate, Long",
+    "translation": "长型牛奶箱",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_milkcratelong_tooltip",
+    "original": "Spawn multiplier for the long milk crate",
+    "translation": "的生成乘数长型牛奶箱",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_petcarrier",
+    "original": "Pet Carrier",
+    "translation": "宠物携带笼",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_petcarrier_tooltip",
+    "original": "Spawn multiplier for the pet carrier",
+    "translation": "宠物携带笼的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_piggybank",
+    "original": "Piggy Bank",
+    "translation": "小猪扑满",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_piggybank_tooltip",
+    "original": "Spawn multiplier for the piggy bank",
+    "translation": "小猪扑满的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_pitcher_01",
+    "original": "Pitcher, Glass",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_newcontainersnc_pitcher_01_tooltip",
+    "original": "Spawn multiplier for the glass pitcher",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_newcontainersnc_pitcher_02",
+    "original": "Pitcher, Plastic",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_newcontainersnc_pitcher_02_tooltip",
+    "original": "Spawn multiplier for the plastic pitcher",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_newcontainersnc_pizzabox",
+    "original": "Pizza Box",
+    "translation": "披萨盒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_pizzabox_tooltip",
+    "original": "Spawn multiplier for the pizza box",
+    "translation": "披萨盒的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_plastictote_large",
+    "original": "Plastic Tote, Large",
+    "translation": "大型塑胶搬运箱",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_plastictote_large_tooltip",
+    "original": "Spawn multiplier for the large plastic tote",
+    "translation": "塑胶搬运箱的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_plastictote_medium",
+    "original": "Plastic Tote, Medium",
+    "translation": "中型塑胶搬运箱",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_plastictote_medium_tooltip",
+    "original": "Spawn multiplier for the medium plastic tote",
+    "translation": "中型塑胶搬运箱的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_plastictote_small",
+    "original": "Plastic Tote, Small",
+    "translation": "小型塑胶搬运箱",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_plastictote_small_tooltip",
+    "original": "Spawn multiplier for the small plastic tote",
+    "translation": "小型塑胶搬运箱的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_plasticware",
+    "original": "Plasticware",
+    "translation": "塑胶餐具",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_plasticware_small",
+    "original": "Plasticware, Small",
+    "translation": "小型塑料餐具",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_plasticware_small_tooltip",
+    "original": "Spawn multiplier for the small plasticware",
+    "translation": "小型塑料餐具的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_plasticware_tall",
+    "original": "Plasticware, Tall",
+    "translation": "长形塑料餐具",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_plasticware_tall_tooltip",
+    "original": "Spawn multiplier for the tall plasticware",
+    "translation": "长形塑料餐具的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_plasticware_tooltip",
+    "original": "Spawn multiplier for the plasticware",
+    "translation": "塑胶餐具的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_roadsidekit",
+    "original": "Roadside Kit",
+    "translation": "车辆应急工具包",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_roadsidekit_tooltip",
+    "original": "Spawn multiplier for the roadside kit",
+    "translation": "车辆应急工具包的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_roughbox",
+    "original": "Rough Box",
+    "translation": "粗糙木箱",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_roughbox_tooltip",
+    "original": "Spawn multiplier for the rough box",
+    "translation": "粗糙木箱的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_sandwichbag",
+    "original": "Sandwich Bag",
+    "translation": "多层收纳袋",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_sandwichbag_tooltip",
+    "original": "Spawn multiplier for the sandwich bag",
+    "translation": "多层收纳袋的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_sandwichbagbox",
+    "original": "Sandwich Bag Box",
+    "translation": "多层收纳盒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_sandwichbagbox_tooltip",
+    "original": "Spawn multiplier for the sandwich bag box",
+    "translation": "多层收纳盒的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_shoebox",
+    "original": "Shoebox",
+    "translation": "鞋盒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_shoebox_tooltip",
+    "original": "Spawn multiplier for the shoebox",
+    "translation": "鞋盒的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_shoppingbasket",
+    "original": "Shopping Basket",
+    "translation": "购物篮",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_shoppingbasket_tooltip",
+    "original": "Spawn multiplier for the shopping basket",
+    "translation": "购物篮的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_spicerack",
+    "original": "Spice Rack",
+    "translation": "香料架",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_spicerack_tooltip",
+    "original": "Spawn multiplier for the spice rack",
+    "translation": "香料架的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_spiffokeeper",
+    "original": "Spiffo Keeper",
+    "translation": "Spiffo收纳箱",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_spiffokeeper_tooltip",
+    "original": "Spawn multiplier for the spiffo keeper",
+    "translation": "Spiffo收纳箱的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_tacklebox",
+    "original": "Tackle Box",
+    "translation": "摺叠工具箱",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_tacklebox_tooltip",
+    "original": "Spawn multiplier for the tackle box",
+    "translation": "摺叠工具箱的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_tackleboxlarge",
+    "original": "Tackle Box, Large",
+    "translation": "大型摺叠工具箱",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_tackleboxlarge_tooltip",
+    "original": "Spawn multiplier for the large tackle box",
+    "translation": "大型摺叠工具箱的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_tissuebox",
+    "original": "Tissue Box",
+    "translation": "卫生纸盒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_tissuebox_tooltip",
+    "original": "Spawn multiplier for the tissue box",
+    "translation": "卫生纸盒的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_travelkit",
+    "original": "Travel Kit",
+    "translation": "旅行随身包",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_travelkit_tooltip",
+    "original": "Spawn multiplier for the travel kit",
+    "translation": "旅行随身包的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_trunkorganizer",
+    "original": "Trunk Organizer",
+    "translation": "车厢收纳盒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_trunkorganizer_tooltip",
+    "original": "Spawn multiplier for the trunk organizer",
+    "translation": "车厢收纳盒的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_woodcarrier",
+    "original": "Wood Carrier",
+    "translation": "木桶",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_newcontainersnc_woodcarrier_tooltip",
+    "original": "Spawn multiplier for the wood carrier",
+    "translation": "木桶的生成乘数",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClothingType_SpecialBelt",
+    "original": "Tool Belt",
+    "translation": "工具带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejugempty_01",
+    "original": "======Original Text Missing====",
+    "translation": "空的饮品壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejugempty_02",
+    "original": "======Original Text Missing====",
+    "translation": "空的饮品壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejugempty_03",
+    "original": "======Original Text Missing====",
+    "translation": "空的饮品壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejugempty_04",
+    "original": "======Original Text Missing====",
+    "translation": "空的饮品壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejugfull_01",
+    "original": "======Original Text Missing====",
+    "translation": "装水的饮品壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejugfull_02",
+    "original": "======Original Text Missing====",
+    "translation": "装水的饮品壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejugfull_03",
+    "original": "======Original Text Missing====",
+    "translation": "装水的饮品壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejugfull_04",
+    "original": "======Original Text Missing====",
+    "translation": "装水的饮品壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejugopenempty_01",
+    "original": "======Original Text Missing====",
+    "translation": "打开的空饮品壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejugopenempty_02",
+    "original": "======Original Text Missing====",
+    "translation": "打开的空饮品壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejugopenempty_03",
+    "original": "======Original Text Missing====",
+    "translation": "打开的空饮品壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejugopenempty_04",
+    "original": "======Original Text Missing====",
+    "translation": "打开的空饮品壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejugopenfull_01",
+    "original": "======Original Text Missing====",
+    "translation": "打开的装水饮品壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejugopenfull_02",
+    "original": "======Original Text Missing====",
+    "translation": "打开的装水饮品壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejugopenfull_03",
+    "original": "======Original Text Missing====",
+    "translation": "打开的装水饮品壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejugopenfull_04",
+    "original": "======Original Text Missing====",
+    "translation": "打开的装水饮品壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejugsoda_01",
+    "original": "======Original Text Missing====",
+    "translation": "装有饮料的饮品壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejugsoda_02",
+    "original": "======Original Text Missing====",
+    "translation": "装有饮料的饮品壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejugsoda_03",
+    "original": "======Original Text Missing====",
+    "translation": "装有饮料的饮品壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCbeveragejugsoda_04",
+    "original": "======Original Text Missing====",
+    "translation": "装有饮料的饮品壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCcanteenempty",
+    "original": "======Original Text Missing====",
+    "translation": "空的水罐",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCcanteenmilitaryempty",
+    "original": "======Original Text Missing====",
+    "translation": "空的军用水罐",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCcanteenmilitaryfull",
+    "original": "======Original Text Missing====",
+    "translation": "装水的军用水罐",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCdishtubempty_01",
+    "original": "======Original Text Missing====",
+    "translation": "空的餐具洗涤篮",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCdishtubempty_02",
+    "original": "======Original Text Missing====",
+    "translation": "空的餐具洗涤篮",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCdishtubempty_03",
+    "original": "======Original Text Missing====",
+    "translation": "空的餐具洗涤篮",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCdishtubfull_01",
+    "original": "======Original Text Missing====",
+    "translation": "装水的餐具洗涤蓝",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCdishtubfull_02",
+    "original": "======Original Text Missing====",
+    "translation": "装水的餐具洗涤蓝",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCdishtubfull_03",
+    "original": "======Original Text Missing====",
+    "translation": "装水的餐具洗涤蓝",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCflaskcoffee",
+    "original": "======Original Text Missing====",
+    "translation": "装咖啡的水瓶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCflaskempty",
+    "original": "======Original Text Missing====",
+    "translation": "空水瓶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCflaskfull",
+    "original": "======Original Text Missing====",
+    "translation": "装水水瓶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCflaskopenempty",
+    "original": "======Original Text Missing====",
+    "translation": "打开的空水瓶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCflaskopenfull",
+    "original": "======Original Text Missing====",
+    "translation": "打开的装水水瓶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCflasktea",
+    "original": "======Original Text Missing====",
+    "translation": "装茶的水瓶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NChalfgaljugempty_01",
+    "original": "======Original Text Missing====",
+    "translation": "空的半加仑塑胶罐",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NChalfgaljugempty_02",
+    "original": "======Original Text Missing====",
+    "translation": "空的半加仑塑胶罐",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NChalfgaljugfull_01",
+    "original": "======Original Text Missing====",
+    "translation": "'装水的半加仑塑胶罐",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NChalfgaljugfull_02",
+    "original": "======Original Text Missing====",
+    "translation": "装水的半加仑塑胶罐",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCjugempty",
+    "original": "======Original Text Missing====",
+    "translation": "空的水桶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCjugfull",
+    "original": "======Original Text Missing====",
+    "translation": "装水的水桶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCkidsflaskempty_01",
+    "original": "======Original Text Missing====",
+    "translation": "空儿童用小水壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCkidsflaskempty_02",
+    "original": "======Original Text Missing====",
+    "translation": "空儿童用小水壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCkidsflaskfull_01",
+    "original": "======Original Text Missing====",
+    "translation": "装水儿童用小水壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCkidsflaskfull_02",
+    "original": "======Original Text Missing====",
+    "translation": "装水儿童用小水壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCkidsflaskopenempty_01",
+    "original": "======Original Text Missing====",
+    "translation": "打开的空儿童用小水壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCkidsflaskopenempty_02",
+    "original": "======Original Text Missing====",
+    "translation": "打开的空儿童用小水壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCkidsflaskopenfull_01",
+    "original": "======Original Text Missing====",
+    "translation": "打开的装水儿童用小水壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCkidsflaskopenfull_02",
+    "original": "======Original Text Missing====",
+    "translation": "打开的装水儿童用小水壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCkidsflasksoup_01",
+    "original": "======Original Text Missing====",
+    "translation": "装汤儿童用小水壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCkidsflasksoup_02",
+    "original": "======Original Text Missing====",
+    "translation": "装汤儿童用小水壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCkidsflaskstew_01",
+    "original": "======Original Text Missing====",
+    "translation": "装粥儿童用小水壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCkidsflaskstew_02",
+    "original": "======Original Text Missing====",
+    "translation": "装粥儿童用小水壶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCpitcherempty_01",
+    "original": "======Original Text Missing====",
+    "translation": "空的水罐",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCpitcherempty_02",
+    "original": "======Original Text Missing====",
+    "translation": "空的水罐",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCpitcherfull_01",
+    "original": "======Original Text Missing====",
+    "translation": "装水水罐",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCpitcherfull_02",
+    "original": "======Original Text Missing====",
+    "translation": "装水水罐",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCwoodcarrier",
+    "original": "======Original Text Missing====",
+    "translation": "木桶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCwoodcarrier_crafted",
+    "original": "======Original Text Missing====",
+    "translation": "木桶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCwoodcarrierempty",
+    "original": "======Original Text Missing====",
+    "translation": "空木桶",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCwoodcarrierempty_crafted",
+    "original": "======Original Text Missing====",
+    "translation": "空木桶",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Close_Flask",
+    "original": "======Original Text Missing====",
+    "translation": "阖上水瓶",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Close_Kids_Flask",
+    "original": "======Original Text Missing====",
+    "translation": "阖上儿童用水瓶",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Fill_Beverage_Jug_with_Soda",
+    "original": "======Original Text Missing====",
+    "translation": "用饮料填满饮品罐",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Hollow_out_Rock",
+    "original": "======Original Text Missing====",
+    "translation": "挖空石头",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Load_Wood_Carrier",
+    "original": "======Original Text Missing====",
+    "translation": "装载木桶",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_2_Kids_Flasks_of_Soup",
+    "original": "======Original Text Missing====",
+    "translation": "製作2个儿童用汤瓶",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_2_Kids_Flasks_of_Stew",
+    "original": "======Original Text Missing====",
+    "translation": "製作2个儿童用炖菜瓶",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Bread_Box",
+    "original": "======Original Text Missing====",
+    "translation": "製作麵包盒",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Firewood",
+    "original": "======Original Text Missing====",
+    "translation": "製作柴火",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Flask_of_Coffee",
+    "original": "======Original Text Missing====",
+    "translation": "製作咖啡水瓶",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Flask_of_Tea",
+    "original": "======Original Text Missing====",
+    "translation": "製作茶水瓶",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Foraging_Pouch",
+    "original": "======Original Text Missing====",
+    "translation": "製作採集腰包",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Jewelry_Box",
+    "original": "======Original Text Missing====",
+    "translation": "製作珠宝盒",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Kindling",
+    "original": "======Original Text Missing====",
+    "translation": "製作柴薪",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Kindling_Box",
+    "original": "======Original Text Missing====",
+    "translation": "製作盒哔",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Spice_Rack",
+    "original": "======Original Text Missing====",
+    "translation": "製作香料架哔",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Wood_Carrier",
+    "original": "======Original Text Missing====",
+    "translation": "製作木桶",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Open_Flask",
+    "original": "======Original Text Missing====",
+    "translation": "打开水瓶",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Open_Kids_Flask",
+    "original": "======Original Text Missing====",
+    "translation": "打开儿童用水瓶",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Remove_Jug_Cover",
+    "original": "======Original Text Missing====",
+    "translation": "拆下罐盖",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Replace_Jug_Cover",
+    "original": "======Original Text Missing====",
+    "translation": "更换罐盖",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Unload_Wood_Carrier",
+    "original": "======Original Text Missing====",
+    "translation": "清空木桶",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_newcontainersnc_jugempty",
+    "original": "======Original Text Missing====",
+    "translation": "水桶",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_newcontainersnc_jugempty_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "水桶的生成乘数",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_newcontainersnc_pitcherempty_01",
+    "original": "======Original Text Missing====",
+    "translation": "玻璃水罐",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_newcontainersnc_pitcherempty_01_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "玻璃水罐的生成乘数",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_newcontainersnc_pitcherempty_02",
+    "original": "======Original Text Missing====",
+    "translation": "塑胶水罐",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_newcontainersnc_pitcherempty_02_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "塑胶水罐的生成乘数",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCsandwhichbag",
+    "original": "======Original Text Missing====",
+    "translation": "自封袋",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_newcontainersnc.NCsandwhichbagbox",
+    "original": "======Original Text Missing====",
+    "translation": "自封袋盒",
+    "stage": 2
+  }
+]

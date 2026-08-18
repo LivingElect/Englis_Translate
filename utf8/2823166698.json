@@ -1,0 +1,176 @@
+[
+  {
+    "key": "IGUI_HotbarAttachment_P4DuffelBagHandle",
+    "original": "Handle",
+    "translation": "背包提手",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HotbarAttachment_P4DuffelBagHookLeft",
+    "original": "Left Hook",
+    "translation": "背包左侧挂钩",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HotbarAttachment_P4DuffelBagHookRight",
+    "original": "Right Hook",
+    "translation": "背包右侧挂钩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledBag.P4DuffelBagBhb",
+    "original": "Duffel Bag (BHB)",
+    "translation": "旅行袋 (BHB)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledBag.P4DuffelBagBhbr",
+    "original": "Duffel Bag (BHBR)",
+    "translation": "旅行袋 (BHBR)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledBag.P4DuffelBagHb",
+    "original": "Duffel Bag (HB)",
+    "translation": "旅行袋 (HB)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledBag.P4DuffelBagHbr",
+    "original": "Duffel Bag (HBR)",
+    "translation": "旅行袋 (HBR)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledBag.P4DuffelBagMb",
+    "original": "Duffel Bag (MB)",
+    "translation": "旅行袋 (MB)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledBag.P4DuffelBagMbr",
+    "original": "Duffel Bag (MBR)",
+    "translation": "旅行袋 (MBR)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledBag.P4DuffelBagP4",
+    "original": "Duffel Bag (P4)",
+    "translation": "旅行袋 (P4)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4MakeDuffelBagP4",
+    "original": "Make Special Duffel Bag",
+    "translation": "制作特殊旅行袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4RemakeDuffelBagBhb",
+    "original": "Remake into Duffel Bag",
+    "translation": "改造为旅行袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4RemakeDuffelBagBhbr",
+    "original": "Remake into Duffel Bag (Random Color)",
+    "translation": "改造为旅行袋 (随机颜色)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4RemakeDuffelBagHb",
+    "original": "Remake into Duffel Bag",
+    "translation": "改造为旅行袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4RemakeDuffelBagHbr",
+    "original": "Remake into Duffel Bag (Random Color)",
+    "translation": "改造为旅行袋 (随机颜色)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4RemakeDuffelBagMb",
+    "original": "Remake into Duffel Bag",
+    "translation": "改造为旅行袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4RemakeDuffelBagMbr",
+    "original": "Remake into Duffel Bag (Random Color)",
+    "translation": "改造为旅行袋 (随机颜色)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MySoCalledBag_Options_EnableHandleSlot_Name",
+    "original": "Enable Handle Slot",
+    "translation": "启用背包提手栏位",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MySoCalledBag_Options_EnableHandleSlot_Tooltip",
+    "original": "Changing this option requires reloading your save data.<br>If your equipped duffel bag does not match the current settings, unequipping and re-equipping it will apply the changes.",
+    "translation": "更改此设置后需要重新载入存档数据.<br>如果已装备的旅行袋与当前设置产生冲突, 那么在卸下并重新装备后才会使更改生效.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MySoCalledBag_Options_EnableHookLeftSlot_Name",
+    "original": "Enable Left Hook Slot",
+    "translation": "启用背包左侧挂钩栏位",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MySoCalledBag_Options_EnableHookLeftSlot_Tooltip",
+    "original": "Changing this option requires reloading your save data.<br>If your equipped duffel bag does not match the current settings, unequipping and re-equipping it will apply the changes.",
+    "translation": "更改此设置后需要重新载入存档数据.<br>如果已装备的旅行袋与当前设置产生冲突, 那么在卸下并重新装备后才会使更改生效.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MySoCalledBag_Options_EnableHookRightSlot_Name",
+    "original": "Enable Right Hook Slot",
+    "translation": "启用背包右侧挂钩栏位",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MySoCalledBag_Options_EnableHookRightSlot_Tooltip",
+    "original": "Changing this option requires reloading your save data.<br>If your equipped duffel bag does not match the current settings, unequipping and re-equipping it will apply the changes.",
+    "translation": "更改此设置后需要重新载入存档数据.<br>如果已装备的旅行袋与当前设置产生冲突, 那么在卸下并重新装备后才会使更改生效.",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bag_ShotgunSwnoffBag_LB",
+    "original": "======Original Text Missing====",
+    "translation": "行李袋",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_P4ConvertDuffelBagBhb",
+    "original": "======Original Text Missing====",
+    "translation": "转换为可改造旅行袋",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_P4ConvertDuffelBagHb",
+    "original": "======Original Text Missing====",
+    "translation": "转换为可改造旅行袋",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_P4ConvertDuffelBagLb",
+    "original": "======Original Text Missing====",
+    "translation": "转换为可改造旅行袋",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_P4ConvertDuffelBagMb",
+    "original": "======Original Text Missing====",
+    "translation": "转换为可改造旅行袋",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_Recipe_P4ConvertDuffelBag",
+    "original": "======Original Text Missing====",
+    "translation": "注意：转换后无法恢复原状。",
+    "stage": 2
+  }
+]

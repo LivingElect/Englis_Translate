@@ -1,0 +1,680 @@
+[
+  {
+    "key": "ItemName_Base.Armor_Chain_stal",
+    "original": "Chainmail Hauberk",
+    "translation": "锁子甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Armor_Gambeson_stal",
+    "original": "Cloth Gambeson",
+    "translation": "欧洲护甲夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bardiche_stal",
+    "original": "Bardiche",
+    "translation": "月刃长柄斧",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BattleAxe_stal",
+    "original": "Norse Short Axe",
+    "translation": "北欧手斧",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Broadsword_stal",
+    "original": "Schiavonia",
+    "translation": "笼手剑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cutlass_stal",
+    "original": "Cutlass",
+    "translation": "欧式弯刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Dagger_stal",
+    "original": "Swiss Dagger",
+    "translation": "瑞士匕首",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Dao_stal",
+    "original": "Dao",
+    "translation": "中式砍刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Falcata_stal",
+    "original": "Falcata",
+    "translation": "罗马反曲刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Falchion_stal",
+    "original": "Falchion",
+    "translation": "欧洲短刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Falx_stal",
+    "original": "Falx",
+    "translation": "达西安镰刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Gladius_stal",
+    "original": "Gladius",
+    "translation": "罗马短剑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Gloves_Chain_stal",
+    "original": "Chainmail Gloves",
+    "translation": "锁子甲手套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Guisarme_stal",
+    "original": "Guisarme",
+    "translation": "欧洲草铁",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_GreatHelm_stal",
+    "original": "Crusader Great Helm",
+    "translation": "十字军头盔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_SpangenHelm_2_stal",
+    "original": "Viking Helmet II",
+    "translation": "维京头盔II",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_SpangenHelm_stal",
+    "original": "Viking Helmet",
+    "translation": "维京头盔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jian_stal",
+    "original": "Jian",
+    "translation": "中式剑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Kanabo_stal",
+    "original": "Kanabo",
+    "translation": "日本金砕棒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Katana",
+    "original": "Katana",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Khopesh_stal",
+    "original": "Khopesh",
+    "translation": "古埃及镰形刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.LeatherStrop_stal",
+    "original": "Leather Strop",
+    "translation": "革砥",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.LongAxe_stal",
+    "original": "Norse Long Axe",
+    "translation": "北欧长柄斧",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.LongSword_stal",
+    "original": "Longsword",
+    "translation": "欧式长剑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mace_stal",
+    "original": "Italian Mace",
+    "translation": "意大利手锤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Macuahuitl_stal",
+    "original": "Macuahuitl",
+    "translation": "黑曜石砍刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Masakari_stal",
+    "original": "Masakari",
+    "translation": "日式长柄斧",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Maul_stal",
+    "original": "Spanish Maul",
+    "translation": "西班牙钉头锤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Messer_stal",
+    "original": "Messer",
+    "translation": "德国双手刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Montante_stal",
+    "original": "Zweihänder",
+    "translation": "德国双手剑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Nagamaki_stal",
+    "original": "Nagamaki",
+    "translation": "长卷",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Naginata_stal",
+    "original": "Naginata",
+    "translation": "薙刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Poleaxe_stal",
+    "original": "Poleaxe",
+    "translation": "欧洲长柄斧",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pudao_stal",
+    "original": "Pudao",
+    "translation": "中式朴刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Sabre_stal",
+    "original": "Sabre",
+    "translation": "匈牙利佩刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SawbackCutlass_stal",
+    "original": "Sawback Cutlass",
+    "translation": "欧洲锯背弯刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SawbackFalchion_stal",
+    "original": "Sawback Falchion",
+    "translation": "欧洲锯背短刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SawbackSword_stal",
+    "original": "Sawback Sword",
+    "translation": "欧洲锯背剑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Seax_stal",
+    "original": "Seax",
+    "translation": "撒克逊刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shamshir_stal",
+    "original": "Scimitar",
+    "translation": "阿拉伯弯刀r",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Spatha_stal",
+    "original": "Spatha",
+    "translation": "罗马长剑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Spear_stal",
+    "original": "Ancient Spear",
+    "translation": "欧洲古代长矛",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Tepoztli_stal",
+    "original": "Tepoztli",
+    "translation": "阿兹特克手斧",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TomahawkBone_stal",
+    "original": "Jawbone Tomahawk",
+    "translation": "北美骨刃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Tomahawk_stal",
+    "original": "Tomahawk",
+    "translation": "北美战斧",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WarClubBone_stal",
+    "original": "Jawbone Tomahawk",
+    "translation": "下颚骨飞斧 战争俱乐部",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WarClubStock_stal",
+    "original": "War Club",
+    "translation": "远古下颚飞斧 战争俱乐部",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WarHammer_stal",
+    "original": "War Hammer",
+    "translation": "欧式战锤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WireRings_stal",
+    "original": "Chain Rings",
+    "translation": "锁子甲金属圈",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Stalhansch.Bardiche_stal",
+    "original": "Bardiche",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.BattleAxe_stal",
+    "original": "Battle Axe",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Broadsword_stal",
+    "original": "Basket-hilted Sword",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Cutlass_stal",
+    "original": "Cutlass",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Dagger_stal",
+    "original": "Dagger",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Dao_stal",
+    "original": "Dao",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Falcata_stal",
+    "original": "Falcata",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Falchion_stal",
+    "original": "Falchion",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Falx_stal",
+    "original": "Falx",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Gladius_stal",
+    "original": "Gladius",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Guisarme_stal",
+    "original": "Guisarme",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Jian_stal",
+    "original": "Jian",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Kanabo_stal",
+    "original": "Kanabo",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Khopesh_stal",
+    "original": "Khopesh",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.LeatherStrop_stal",
+    "original": "Leather Strop",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.LongAxe_stal",
+    "original": "Long Axe",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.LongSword_stal",
+    "original": "Long Sword",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.LongSword_x_stal",
+    "original": "Long Sword",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Mace_stal",
+    "original": "Mace",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Macuahuitl_stal",
+    "original": "Macuahuitl",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Masakari_stal",
+    "original": "Masakari",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Maul_stal",
+    "original": "Maul",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Messer_stal",
+    "original": "Messer",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Montante_stal",
+    "original": "Zweihänder",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Montante_x_stal",
+    "original": "Zweihänder",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Nagamaki_stal",
+    "original": "Nagamaki",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Naginata_stal",
+    "original": "Naginata",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Poleaxe_stal",
+    "original": "Poleaxe",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Pudao_stal",
+    "original": "Pudao",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Sabre_stal",
+    "original": "Sabre",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.SawbackCutlass_stal",
+    "original": "Sawback Sword",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.SawbackFalchion_stal",
+    "original": "Sawback Falchion",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.SawbackSword_stal",
+    "original": "Sawback Sword",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Seax_stal",
+    "original": "Seax",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Shamshir_stal",
+    "original": "Scimitar",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Spatha_stal",
+    "original": "Spatha",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Spear_stal",
+    "original": "Spear",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Tepoztli_stal",
+    "original": "Tepoztli",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.TomahawkBone_stal",
+    "original": "Jawbone Tomahawk",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.Tomahawk_stal",
+    "original": "Tomahawk",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.WarClubBone_stal",
+    "original": "Jawbone War Club",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.WarClubStock_stal",
+    "original": "Ancient War Club",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.WarHammer_stal",
+    "original": "War Hammer",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Stalhansch.WireRings_stal",
+    "original": "Chainmail Segment",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "MakeChainmail",
+    "original": "Make Chainmail Rings",
+    "translation": "制作锁子甲金属圈",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeChainmail",
+    "original": "Make Chainmail",
+    "translation": "制作锁子甲金属圈",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeChainmailArmor",
+    "original": "Make Chainmail Hauberk",
+    "translation": "制作锁子甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeChainmailGloves",
+    "original": "Make Chainmail Gauntlets",
+    "translation": "制作锁子甲手套",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ZevonArmorChain_rate",
+    "original": "Chainmail Armor",
+    "translation": "锁子盔甲",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ZevonArmorChain_tooltip",
+    "original": "Sets the spawn rate of chainmail armor. (Found in anthropology, and fancy wardrobes)",
+    "translation": "设置锁子甲盔甲的生成率。 (在anthropology和橱中发现)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ZevonArmsAncient_rate",
+    "original": "Ancient Arms",
+    "translation": "古老武器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ZevonArmsAncient_tooltip",
+    "original": "Sets the spawn rate of ancient weapons: Khopesh, Gladius, Falx, etc.",
+    "translation": "设置古老武器的生成率:古埃及镰形刀、罗马短剑、达西安镰刀等。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ZevonArmsAsian_rate",
+    "original": "Asian Arms",
+    "translation": "亚洲武器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ZevonArmsAsian_tooltip",
+    "original": "Sets the spawn rate of asian weapons: Dao, Naginata, Jian, etc.",
+    "translation": "设置亚洲武器 (中式刀剑、 薙刀等)的生成率。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ZevonArmsEuro_rate",
+    "original": "European Arms",
+    "translation": "欧洲武器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ZevonArmsEuro_tooltip",
+    "original": "Sets the spawn rate of european weapons: Long Sword, Poleaxe, Mace, etc.",
+    "translation": "设置欧洲武器的生成率：长剑、长柄斧、手锤等。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ZevonArmsExotic_rate",
+    "original": "Exotic Arms",
+    "translation": "风味武器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ZevonArmsExotic_tooltip",
+    "original": "Sets the spawn rate of indigenous weapons: War Club, Tomahawk, Macuahuitl, etc.",
+    "translation": "设置土著武器的生成率：战争俱乐部系列、北美战斧、黑曜石砍刀等.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ZevonArmsModern_rate",
+    "original": "Enlightenment Arms",
+    "translation": "启蒙时期武器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ZevonArmsModern_tooltip",
+    "original": "Sets the spawn rate of 1800s enlightenment weapons: Sabre, Cutlasse, Sawback Sword, etc.",
+    "translation": "设置19世纪启蒙时期武器的生成率：匈牙利佩刀、欧式弯刀、锯背剑等",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ZevonMedieval",
+    "original": "Zevon's Historical Arms and Armor",
+    "translation": "Zevon的古代武器与盔甲",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Blacksmith",
+    "original": "Blacksmith",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.LongSword_x_stal",
+    "original": "======Original Text Missing====",
+    "translation": "欧式长剑",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Montante_x_stal",
+    "original": "======Original Text Missing====",
+    "translation": "德国双手剑",
+    "stage": 2
+  }
+]

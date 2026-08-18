@@ -1,0 +1,512 @@
+[
+  {
+    "key": "UI_P4MedicalMeister_Messages_Warn_Bleeding2",
+    "original": "There is nothing to stop bleeding.",
+    "translation": "没有止血用品",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Messages_Warn_Bored2",
+    "original": "There is nothing to read.",
+    "translation": "没有书或杂志",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Messages_Warn_Endurance2",
+    "original": "There is no Ginseng.",
+    "translation": "没有高丽参",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Messages_Warn_HasACold2",
+    "original": "There is no Common Mallow.",
+    "translation": "没有金钱薄荷",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Messages_Warn_HasACold3",
+    "original": "There is no Tissue.",
+    "translation": "没有纸巾",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Messages_Warn_HasOtherAction",
+    "original": "Other action is in progress.",
+    "translation": "正在执行其他动作",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Messages_Warn_Hungry2",
+    "original": "There is nothing to eat.",
+    "translation": "没有可吃的食物",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Messages_Warn_Pain2",
+    "original": "There is no Painkillers.",
+    "translation": "没有止痛药",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Messages_Warn_Panic2",
+    "original": "There is no Beta Blockers.",
+    "translation": "没有β受体阻滞剂",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Messages_Warn_Sick2",
+    "original": "There is no Lemongrass.",
+    "translation": "没有柠檬草",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Messages_Warn_StillEffectable",
+    "original": "The previous treatment is still in effect.",
+    "translation": "上次治疗效果仍在持续",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Messages_Warn_Stress2",
+    "original": "There is nothing to read.",
+    "translation": "没有书或杂志",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Messages_Warn_Stress3",
+    "original": "There is no Cigarette or anything to lit.",
+    "translation": "没有香烟或点火工具",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Messages_Warn_Thirst2",
+    "original": "There is nothing to drink.",
+    "translation": "没有可喝的饮料",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Messages_Warn_Thirst3",
+    "original": "There is nothing to drink.",
+    "translation": "没有可喝的饮料",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Messages_Warn_Thirst4",
+    "original": "There is no food containing water.",
+    "translation": "没有含水的食物",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Messages_Warn_Tired2",
+    "original": "There is no Vitamins.",
+    "translation": "没有维生素片",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Messages_Warn_Unhappy2",
+    "original": "There is no Antidepressants.",
+    "translation": "没有抗抑郁药",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Messages_Warn_Wet2",
+    "original": "There is nothing to wipe your body.",
+    "translation": "没有擦身体的物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_BleedingAction_ListItem1",
+    "original": "Nothing",
+    "translation": "不处理",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_BleedingAction_ListItem2",
+    "original": "Apply Bandage",
+    "translation": "包扎伤口",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_BleedingAction_Name",
+    "original": "Action for Bleeding",
+    "translation": "出血处理",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_BleedingAction_Tooltip",
+    "original": "Select action for Bleeding.",
+    "translation": "选择出血处理方式",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_BoredAction_ListItem1",
+    "original": "Nothing",
+    "translation": "不处理",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_BoredAction_ListItem2",
+    "original": "Read Book or Magazine",
+    "translation": "读书或杂志",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_BoredAction_Name",
+    "original": "Action for Bored",
+    "translation": "无聊处理",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_BoredAction_Tooltip",
+    "original": "Select action for Bored.",
+    "translation": "选择无聊处理方式",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_EnduranceAction_ListItem1",
+    "original": "Nothing",
+    "translation": "不处理",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_EnduranceAction_ListItem2",
+    "original": "Use Ginseng",
+    "translation": "使用高丽参",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_EnduranceAction_Name",
+    "original": "Action for Endurance",
+    "translation": "耐力处理",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_EnduranceAction_Tooltip",
+    "original": "Select action for Endurance.",
+    "translation": "选择耐力处理方式",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_HasAColdAction2_Name",
+    "original": "Action for HasACold (2nd)",
+    "translation": "感冒处理 (备选)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_HasAColdAction2_Tooltip",
+    "original": "Select 2nd action for HasACold.",
+    "translation": "选择感冒处理方式 (备选)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_HasAColdAction_ListItem1",
+    "original": "Nothing",
+    "translation": "不处理",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_HasAColdAction_ListItem2",
+    "original": "Use Common Mallow",
+    "translation": "使用金钱薄荷",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_HasAColdAction_ListItem3",
+    "original": "Use Tissue",
+    "translation": "使用纸巾",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_HasAColdAction_Name",
+    "original": "Action for HasACold (1st)",
+    "translation": "感冒处理 (首选)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_HasAColdAction_Tooltip",
+    "original": "Select 1st action for HasACold.",
+    "translation": "选择感冒处理方式 (首选)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_HungryAction_ListItem1",
+    "original": "Nothing",
+    "translation": "不处理",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_HungryAction_ListItem2",
+    "original": "Eat Food",
+    "translation": "吃食物",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_HungryAction_Name",
+    "original": "Action for Hungry",
+    "translation": "饥饿处理",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_HungryAction_Tooltip",
+    "original": "Select action for Hungry.",
+    "translation": "选择饥饿处理方式",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_HungryShowFoodName_Name",
+    "original": "[Hungry/Thirsty] Show food names",
+    "translation": "[饥饿/口渴]显示食物名称",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_HungryShowFoodName_Tooltip",
+    "original": "Show food names when an action is performed for Hungry/Thirsty.",
+    "translation": "在处理饥饿/口渴时显示所使用的食物名称",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_PainAction_ListItem1",
+    "original": "Nothing",
+    "translation": "不处理",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_PainAction_ListItem2",
+    "original": "Use Painkillers",
+    "translation": "使用止痛药",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_PainAction_Name",
+    "original": "Action for Pain",
+    "translation": "疼痛处理",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_PainAction_Tooltip",
+    "original": "Select action for Pain.",
+    "translation": "选择疼痛处理方式",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_PanicAction_ListItem1",
+    "original": "Nothing",
+    "translation": "不处理",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_PanicAction_ListItem2",
+    "original": "Use Beta Blockers",
+    "translation": "使用β受体阻滞剂",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_PanicAction_Name",
+    "original": "Action for Panic",
+    "translation": "恐慌处理",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_PanicAction_Tooltip",
+    "original": "Select action for Panic.",
+    "translation": "选择恐慌处理方式",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_ShowEffectRemaining_Name",
+    "original": "[Common] Show effect remaining",
+    "translation": "[通用]显示剩余效果",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_ShowEffectRemaining_Tooltip",
+    "original": "If the previous treatment is still in effect, the remaining amount is additionally displayed.",
+    "translation": "当上次治疗仍有效时，额外显示剩余效果时间",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_SickAction_ListItem1",
+    "original": "Nothing",
+    "translation": "不处理",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_SickAction_ListItem2",
+    "original": "Use Lemongrass",
+    "translation": "使用柠檬草",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_SickAction_Name",
+    "original": "Action for Sick",
+    "translation": "疾病处理",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_SickAction_Tooltip",
+    "original": "Select action for Sick.",
+    "translation": "选择疾病处理方式",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_StressAction2_Name",
+    "original": "Action for Stress (2nd)",
+    "translation": "压力处理 (备选)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_StressAction2_Tooltip",
+    "original": "Select 2nd action for Stress.",
+    "translation": "选择压力处理方式 (备选)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_StressAction_ListItem1",
+    "original": "Nothing",
+    "translation": "不处理",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_StressAction_ListItem2",
+    "original": "Read Book or Magazine",
+    "translation": "读书或杂志",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_StressAction_ListItem3",
+    "original": "Smoke a Cigarette",
+    "translation": "抽烟",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_StressAction_Name",
+    "original": "Action for Stress (1st)",
+    "translation": "压力处理 (首选)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_StressAction_Tooltip",
+    "original": "Select 1st action for Stress.",
+    "translation": "选择压力处理方式 (首选)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_ThirstAction2_Name",
+    "original": "Action for Thirsty (2nd)",
+    "translation": "口渴处理 (备选)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_ThirstAction2_Tooltip",
+    "original": "Select 2nd action for Thirsty.",
+    "translation": "选择口渴处理方式 (备选)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_ThirstAction_ListItem1",
+    "original": "Nothing",
+    "translation": "不处理",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_ThirstAction_ListItem2",
+    "original": "Drink Beverages",
+    "translation": "喝饮料",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_ThirstAction_ListItem3",
+    "original": "Drink Beverages (Including sealed)",
+    "translation": "喝饮料 (包括未开封的)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_ThirstAction_ListItem4",
+    "original": "Eat Food Containing Water",
+    "translation": "吃含水食物",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_ThirstAction_Name",
+    "original": "Action for Thirsty (1st)",
+    "translation": "口渴处理 (首选)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_ThirstAction_Tooltip",
+    "original": "Select 1st action for Thirsty.",
+    "translation": "选择口渴处理方式 (首选)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_TiredAction_ListItem1",
+    "original": "Nothing",
+    "translation": "不处理",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_TiredAction_ListItem2",
+    "original": "Use Vitamins",
+    "translation": "使用维生素片",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_TiredAction_Name",
+    "original": "Action for Tired",
+    "translation": "疲劳处理",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_TiredAction_Tooltip",
+    "original": "Select action for Tired.",
+    "translation": "选择疲劳处理方式",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_UnhappyAction_ListItem1",
+    "original": "Nothing",
+    "translation": "不处理",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_UnhappyAction_ListItem2",
+    "original": "Use Antidepressants",
+    "translation": "使用抗抑郁药",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_UnhappyAction_Name",
+    "original": "Action for Unhappy",
+    "translation": "不开心处理",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_UnhappyAction_Tooltip",
+    "original": "Select action for Unhappy.",
+    "translation": "选择不开心处理方式",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_WetAction_ListItem1",
+    "original": "Nothing",
+    "translation": "不处理",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_WetAction_ListItem2",
+    "original": "Dry self",
+    "translation": "擦干身体",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_WetAction_Name",
+    "original": "Action for Wet",
+    "translation": "淋湿处理",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MedicalMeister_Options_WetAction_Tooltip",
+    "original": "Select action for Wet.",
+    "translation": "选择淋湿处理方式",
+    "stage": 1
+  }
+]

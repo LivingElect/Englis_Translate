@@ -1,0 +1,44 @@
+[
+  {
+    "key": "ContextMenu_Configure_Container",
+    "original": "Configure Container",
+    "translation": "配置容器",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Put_Assigned_Containers",
+    "original": "Put in Assigned Containers",
+    "translation": "放入指定容器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Exclude",
+    "original": "Exclude",
+    "translation": "排除",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Include",
+    "original": "Include",
+    "translation": "包含",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Unassign",
+    "original": "Unassign",
+    "translation": "取消分配",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_Claire_Rat",
+    "original": "Claire",
+    "translation": "克莱尔老鼠帽",
+    "stage": 1
+  },
+  {
+    "key": "UI_ConfigureContainer",
+    "original": "  <CENTRE> <SIZE:medium> This is the Container Configuration Panel. <LINE> <LINE> <SIZE:small> <LEFT>  Here you can determine which type of item category the container will receive. <LINE> <LINE>  Once you've configured your container, you can select which item to transfer, right click, and select \\\"Put in Assigned Containers\\\".  <LINE> <LINE> Clicking \\\"Transfer All\\\" + Shift will move all valid content in nearby designated containers. ",
+    "translation": "  <CENTRE> <SIZE:medium> 这是容器配置面板。 <LINE> <LINE> <SIZE:small> <LEFT> 在这里，您可以确定容器将接收哪种类型的物品类别。 <LINE> <LINE> 配置好容器后，您可以选择要转移的物品，右键单击并选择“放入指定容器”。 <LINE> <LINE> 点击“全部转移” + Shift 会将附近指定容器中的所有有效内容移动。",
+    "stage": 1
+  }
+]

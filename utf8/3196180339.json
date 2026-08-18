@@ -1,0 +1,218 @@
+[
+  {
+    "key": "IGUI_VehicleName87chevySuburban",
+    "original": "'87 Chevrolet Suburban",
+    "translation": "'87款雪佛兰Suburban",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName87chevySuburbanCUCV",
+    "original": "'87 Chevrolet Suburban CUCV",
+    "translation": "'87款雪佛兰Suburban军用多用途车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName87chevySuburbanOP",
+    "original": "'87 Chevrolet Suburban Offroad Pack",
+    "translation": "'87款雪佛兰Suburban越野套件版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSUB87RoofLights",
+    "original": "Roof Lights",
+    "translation": "车顶警示灯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSUB87Roofrack",
+    "original": "Roofrack Storage",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSUB87SideCan0",
+    "original": "Side Can",
+    "translation": "侧置油桶",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSUB87SideCan1",
+    "original": "Side Can",
+    "translation": "侧置油桶",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSUB87SideSteps",
+    "original": "Side Steps",
+    "translation": "侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSUB87SideStorage",
+    "original": "Side Storage",
+    "translation": "侧边储物箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSUB87Trunk",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87chevySuburbanBackWindowArmor",
+    "original": "87 Chevrolet Suburban Back Window Armor",
+    "translation": "87款雪佛兰Suburban后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87chevySuburbanEngineDoor2",
+    "original": "87 Chevrolet Suburban Hood",
+    "translation": "87款雪佛兰Suburban引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87chevySuburbanFrontWindowArmor",
+    "original": "87 Chevrolet Suburban Front Window Armor",
+    "translation": "87款雪佛兰Suburban前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87chevySuburbanMagazine",
+    "original": "87 Chevrolet Suburban Auto Manual",
+    "translation": "87款雪佛兰Suburban汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87chevySuburbanRearWindowArmor",
+    "original": "87 Chevrolet Suburban Rear Window Armor",
+    "translation": "87款雪佛兰Suburban后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87chevySuburbanRoofLights2",
+    "original": "87 Chevrolet Suburban Roof Lights",
+    "translation": "87款雪佛兰Suburban车顶警示灯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87chevySuburbanRoofrack2",
+    "original": "87 Chevrolet Suburban Roofrack",
+    "translation": "87款雪佛兰Suburban车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87chevySuburbanSeatFront2",
+    "original": "87 Chevrolet Suburban Front Seat",
+    "translation": "87款雪佛兰Suburban前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87chevySuburbanSeatRear2",
+    "original": "87 Chevrolet Suburban Rear Seat",
+    "translation": "87款雪佛兰Suburban后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87chevySuburbanSideStorage2",
+    "original": "87 Chevrolet Suburban Side Storage",
+    "translation": "87款雪佛兰Suburban侧边储物箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87chevySuburbanTire2",
+    "original": "87 Chevrolet Suburban Tire",
+    "translation": "87款雪佛兰Suburban轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87chevySuburbanTrunkDoor2",
+    "original": "87 Chevrolet Suburban Trunk Lid",
+    "translation": "87款雪佛兰Suburban后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87chevySuburbanWindshieldArmor",
+    "original": "87 Chevrolet Suburban Windshield Armor",
+    "translation": "87款雪佛兰Suburban前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87chevySuburbanWindshieldRearArmor",
+    "original": "87 Chevrolet Suburban Windshield Rear Armor",
+    "translation": "87款雪佛兰Suburban后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87chevySuburban.MakeBackWindowArmor",
+    "original": "Make 87 Chevrolet Suburban Back Window Armor",
+    "translation": "制造87款雪佛兰Suburban后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87chevySuburban.MakeFrontSeat",
+    "original": "Make 87 Chevrolet Suburban Front Seat",
+    "translation": "制造87款雪佛兰Suburban前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87chevySuburban.MakeFrontWindowArmor",
+    "original": "Make 87 Chevrolet Suburban Front Window Armor",
+    "translation": "制造87款雪佛兰Suburban前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87chevySuburban.MakeFrontWindshieldArmor",
+    "original": "Make 87 Chevrolet Suburban Front Windshield Armor",
+    "translation": "制造87款雪佛兰Suburban前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87chevySuburban.MakeHood",
+    "original": "Make 87 Chevrolet Suburban Hood",
+    "translation": "制造87款雪佛兰Suburban引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87chevySuburban.MakeRearSeat",
+    "original": "Make 87 Chevrolet Suburban Rear Seat",
+    "translation": "制造87款雪佛兰Suburban后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87chevySuburban.MakeRearWindowArmor",
+    "original": "Make 87 Chevrolet Suburban Rear Window Armor",
+    "translation": "制造87款雪佛兰Suburban后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87chevySuburban.MakeRearWindshieldArmor",
+    "original": "Make 87 Chevrolet Suburban Rear Windshield Armor",
+    "translation": "制造87款雪佛兰Suburban后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87chevySuburban.MakeRoofrack",
+    "original": "Make 87 Chevrolet Suburban Roofrack",
+    "translation": "制造87款雪佛兰Suburban车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87chevySuburban.MakeSideStorage",
+    "original": "Make 87 Chevrolet Suburban Side Storage",
+    "translation": "制造87款雪佛兰Suburban侧边储物箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87chevySuburban.MakeTire",
+    "original": "Make 87 Chevrolet Suburban Tire",
+    "translation": "制造87款雪佛兰Suburban轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87chevySuburban.MakeTrunkLid",
+    "original": "Make 87 Chevrolet Suburban Trunk Lid",
+    "translation": "制造87款雪佛兰Suburban后备箱盖",
+    "stage": 1
+  }
+]

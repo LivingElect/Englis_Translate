@@ -1,0 +1,98 @@
+[
+  {
+    "key": "UI_options_BM_Super_Speed_Settings_Reset",
+    "original": "Reset to Default",
+    "translation": "重置为默认",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_BM_Super_Speed_Settings_Reset_Text",
+    "original": "Reset to Default",
+    "translation": "重置为默认值",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_BM_Super_Speed_Settings_description",
+    "original": "Adjust the speed multipliers for F4, F5, and F6 keys.",
+    "translation": "调整F4、F5和F6键的速度倍率",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_BM_Super_Speed_Settings_f4_apply",
+    "original": "Apply numbers",
+    "translation": "应用数值",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_BM_Super_Speed_Settings_f4_number",
+    "original": "Custom F4 number",
+    "translation": "自定义F4数值",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_BM_Super_Speed_Settings_f4_slider",
+    "original": "F4 Speed Multiplier",
+    "translation": "F4速度倍率",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_BM_Super_Speed_Settings_f4_slider_tooltip",
+    "original": "Set the multiplier for F4",
+    "translation": "设置F4倍率",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_BM_Super_Speed_Settings_f5_apply",
+    "original": "Apply to F5",
+    "translation": "应用至F5",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_BM_Super_Speed_Settings_f5_number",
+    "original": "Custom F5 number",
+    "translation": "自定义F5数值",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_BM_Super_Speed_Settings_f5_slider",
+    "original": "F5 Speed Multiplier",
+    "translation": "F5 速度倍率",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_BM_Super_Speed_Settings_f5_slider_tooltip",
+    "original": "Set the multiplier for F5",
+    "translation": "设置F5倍率",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_BM_Super_Speed_Settings_f6_apply",
+    "original": "Apply to F6",
+    "translation": "应用至F6",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_BM_Super_Speed_Settings_f6_number",
+    "original": "Custom F6 number",
+    "translation": "自定义 F6 数值",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_BM_Super_Speed_Settings_f6_slider",
+    "original": "F6 Speed Multiplier",
+    "translation": "F6速度倍率",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_BM_Super_Speed_Settings_f6_slider_tooltip",
+    "original": "Set the multiplier for F6",
+    "translation": "设置F6倍率",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_BM_Super_Speed_Settings_title",
+    "original": "BM Super Speed Settings",
+    "translation": "BM超级速度设置",
+    "stage": 1
+  }
+]

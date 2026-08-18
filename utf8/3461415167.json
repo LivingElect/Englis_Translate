@@ -1,0 +1,140 @@
+[
+  {
+    "key": "ItemName_Bicycle.Bicycle",
+    "original": "Bicycle",
+    "translation": "自行车",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Bicycle.Bicycle_Basket",
+    "original": "Bicycle Basket",
+    "translation": "自行车篮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Bicycle.Bicycle_Crate",
+    "original": "Bicycle Crate",
+    "translation": "自行车分格箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Bicycle.Bicycle_Lamp",
+    "original": "Bicycle Lamp",
+    "translation": "自行车灯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Bicycle.Bicycle_Pedals",
+    "original": "Pedals",
+    "translation": "自行车脚蹬",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Bicycle.Bicycle_Saddlebag",
+    "original": "Bicycle Saddlebags",
+    "translation": "自行车挂包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Bicycle.Bicycle_WheelFrontItem",
+    "original": "Front Wheel",
+    "translation": "前轮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Bicycle.Bicycle_WheelRearItem",
+    "original": "Rear Wheel",
+    "translation": "后轮",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ConvertFlashlightToLamp",
+    "original": "Turn flashlight into bicycle lamp",
+    "translation": "将手电筒改装为自行车灯",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ConvertFrontWheel",
+    "original": "Make Rear Wheel",
+    "translation": "制作前轮",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ConvertLampToFlashlight",
+    "original": "Turn bicycle lamp into flashlight",
+    "translation": "将自行车灯改装为手电筒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ConvertRearWheel",
+    "original": "Make Front Wheel",
+    "translation": "制作后轮",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeWoodenBicycleCrate",
+    "original": "Make a wooden crate that can be attached to a bicycle",
+    "translation": "制作能附在自行车上的木质分隔箱",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_Basket",
+    "original": "Basket",
+    "translation": "车篮",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_Crate",
+    "original": "Crate",
+    "translation": "分格箱",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_FrontWheel",
+    "original": "Front Wheel",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Tooltip_weapon_Lamp",
+    "original": "Lamp",
+    "translation": "车灯",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_RearWheel",
+    "original": "Rear Wheel",
+    "translation": "后轮",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_Saddlebag",
+    "original": "Saddlebag",
+    "translation": "挂包",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Electrical",
+    "original": "Electrical",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Bicycle.Basket",
+    "original": "======Original Text Missing====",
+    "translation": "自行车篮",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Bicycle.Crate",
+    "original": "======Original Text Missing====",
+    "translation": "自行车分格箱",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Bicycle.Saddlebag",
+    "original": "======Original Text Missing====",
+    "translation": "自行车挂包",
+    "stage": 2
+  }
+]

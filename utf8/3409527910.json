@@ -1,0 +1,50 @@
+[
+  {
+    "key": "ContextMenu_P4AlarmSyndrome_UnsetAlarm",
+    "original": "Unset Alarm",
+    "translation": "取消闹钟",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4AlarmSyndrome_UnsetAllAlarm",
+    "original": "All of the above",
+    "translation": "全部取消",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4AlarmSyndrome_Options_AutoUnset_Name",
+    "original": "Auto Unset",
+    "translation": "自动取消",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4AlarmSyndrome_Options_AutoUnset_Tooltip",
+    "original": "Automatically unsets the alarm when an item is picked up.",
+    "translation": "拾取物品时自动取消闹钟.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4AlarmSyndrome_Options_ShowIcon_Name",
+    "original": "Show Icon",
+    "translation": "显示图标",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4AlarmSyndrome_Options_ShowIcon_Tooltip",
+    "original": "Displays an icon on items with an alarm set.",
+    "translation": "在设置了闹钟的物品上显示图标.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4AlarmSyndrome_Options_ShowMenu_Name",
+    "original": "Show Unset Menu",
+    "translation": "显示取消菜单",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4AlarmSyndrome_Options_ShowMenu_Tooltip",
+    "original": "Adds a menu in the context menu to unset alarms directly without displaying the alarm setting panel.",
+    "translation": "在右键菜单中添加一个选项,无需打开闹钟设置面板即可直接取消闹钟.",
+    "stage": 1
+  }
+]

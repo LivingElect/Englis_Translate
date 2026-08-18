@@ -1,0 +1,470 @@
+[
+  {
+    "key": "ContextMenu_VehicleUnhotwire",
+    "original": "======Original Text Missing====",
+    "translation": "解除短接发动机",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_VehicleUnhotwireSkill",
+    "original": "You need <br>Electrical level 1 and<br>Mechanics level 2 <br>to un-hotwire",
+    "translation": "你需要 <br> 电工技能 1 级和 <br> 技工技能 2 级 <br> 才能解除短接",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_perks_Lockpicking",
+    "original": "Lockpicking",
+    "translation": "开锁",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_perks_Miscellaneous",
+    "original": "Miscellaneous",
+    "translation": "杂项",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_zreIsReinforced",
+    "original": "I can't do this, because the door is reinforced!",
+    "translation": "我没法这样做, 因为这门加固过的!",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BetLock.AlarmMag",
+    "original": "Alarms for dummies",
+    "translation": "家用警报杂志",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BetLock.BobbyPin",
+    "original": "Bobby pin",
+    "translation": "锁器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BetLock.HandmadeBobbyPin",
+    "original": "Handmade bobby pin",
+    "translation": "发夹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BetLock.LockpickingMag",
+    "original": "Lockpicking for dummies",
+    "translation": "万能开锁杂志",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Create_BobbyPin",
+    "original": "Create bobby pin",
+    "translation": "制作发夹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Create_BobbyPin2",
+    "original": "Create bobby pin",
+    "translation": "制作发夹",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Lockpicking",
+    "original": "The Best Lockpicking",
+    "translation": "最佳开锁",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MultiplierConfig_Lockpicking",
+    "original": "Lockpicking Multiplier",
+    "translation": "开锁倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MultiplierConfig_Lockpicking_tooltip",
+    "original": "Rate at which Lockpicking skill levels up. (Works only if 'Use Global Multiplier' is off)",
+    "translation": "开锁技能升级速度的倍率. (仅在 \"使用全局倍率\" 关闭时生效)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TheBestLockpicking_LockpickingMode",
+    "original": "Lockpicking Mode",
+    "translation": "开锁模式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TheBestLockpicking_LockpickingMode_Values_option1",
+    "original": "Old",
+    "translation": "旧版",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TheBestLockpicking_LockpickingMode_Values_option2",
+    "original": "New (may be bugs)",
+    "translation": "新版 (可能存在错误)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TheBestLockpicking_LockpickingMode_tooltip",
+    "original": "Choose the lockpicking system: Old (simple) or New (with pins).",
+    "translation": "选择开锁系统: 旧版 (简易) 或新版 (使用发夹)",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BetLock_AlarmMag",
+    "original": "Magazine to learn how to check for alarms. You can check a vehicle or house for alarms",
+    "translation": "学习警报的杂志。您可以检查车辆/房屋的警报",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BetLock_BobbyPin",
+    "original": "Item for lockpicking. Used with a screwdriver. Skill must be learned from lockpicking magazine",
+    "translation": "用于开锁的物品。还需要螺丝刀，并且必须从开锁杂志中学习开锁",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BetLock_LockpickingMag",
+    "original": "Magazine to learn lockpicking. You can lockpick doors and vehicles with a bobby pin",
+    "translation": "学习开锁的杂志。您可以通过发夹或撬棍打开门，窗，车辆。",
+    "stage": 1
+  },
+  {
+    "key": "UI_BetLock_Average",
+    "original": "Average",
+    "translation": "一般",
+    "stage": 1
+  },
+  {
+    "key": "UI_BetLock_CheckAlarm",
+    "original": "Check for alarms",
+    "translation": "检查警报",
+    "stage": 1
+  },
+  {
+    "key": "UI_BetLock_Easy",
+    "original": "Easy",
+    "translation": "简单",
+    "stage": 1
+  },
+  {
+    "key": "UI_BetLock_Hard",
+    "original": "Hard",
+    "translation": "困难",
+    "stage": 1
+  },
+  {
+    "key": "UI_BetLock_LockpickDoorBobbyPin",
+    "original": "Lockpick door<br>with bobby pin",
+    "translation": "带开锁工具的门",
+    "stage": 1
+  },
+  {
+    "key": "UI_BetLock_LockpickDoorCrowBar",
+    "original": "Lockpick door<br>with crowbar",
+    "translation": "带撬棍的门",
+    "stage": 1
+  },
+  {
+    "key": "UI_BetLock_TooDifficult",
+    "original": "Too difficult",
+    "translation": "太难了",
+    "stage": 1
+  },
+  {
+    "key": "UI_BetLock_VeryEasy",
+    "original": "Very easy",
+    "translation": "非常容易",
+    "stage": 1
+  },
+  {
+    "key": "UI_BetLock_VeryHard",
+    "original": "Very hard",
+    "translation": "非常困难",
+    "stage": 1
+  },
+  {
+    "key": "UI_BobbyPinIgnition",
+    "original": "Lockpick ignition",
+    "translation": "点火开关点火",
+    "stage": 1
+  },
+  {
+    "key": "UI_Controls_BobbyPin",
+    "original": "Controls: WASD and Mouse",
+    "translation": "控制：WASD和鼠标",
+    "stage": 1
+  },
+  {
+    "key": "UI_Controls_Crowbar",
+    "original": "Controls: Space",
+    "translation": "控制：空格",
+    "stage": 1
+  },
+  {
+    "key": "UI_Controls_Hotwire",
+    "original": "Find and connect 2 ignition wires",
+    "translation": "找到并连接4条点火线",
+    "stage": 1
+  },
+  {
+    "key": "UI_Controls_Hotwire_Hard",
+    "original": "Find and connect 4 ignition wires",
+    "translation": "查找并连接 4 根点火线",
+    "stage": 1
+  },
+  {
+    "key": "UI_ForceUnlock",
+    "original": "Force unlock",
+    "translation": "强制解锁",
+    "stage": 1
+  },
+  {
+    "key": "UI_Lockpick",
+    "original": "Lockpick",
+    "translation": "开锁",
+    "stage": 1
+  },
+  {
+    "key": "UI_Lockpick_Door",
+    "original": "Door (Lockpicking)",
+    "translation": "门 (开锁)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Lockpick_Window",
+    "original": "Window (Lockpicking)",
+    "translation": "窗 (开锁)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Lockpick_bobbypin",
+    "original": "with bobby pin",
+    "translation": "用发夹",
+    "stage": 1
+  },
+  {
+    "key": "UI_Lockpick_crowbar",
+    "original": "with crowbar",
+    "translation": "用撬棍",
+    "stage": 1
+  },
+  {
+    "key": "UI_Lockpicking",
+    "original": "Lockpicking",
+    "translation": "开锁",
+    "stage": 1
+  },
+  {
+    "key": "UI_Lockpicking_BreakLock",
+    "original": "Break Lock: ",
+    "translation": "锁具损坏率: ",
+    "stage": 1
+  },
+  {
+    "key": "UI_Lockpicking_BreakPick",
+    "original": "Break Pick: ",
+    "translation": "工具损坏率: ",
+    "stage": 1
+  },
+  {
+    "key": "UI_Lockpicking_Difficulty",
+    "original": "Difficulty: ",
+    "translation": "难度: ",
+    "stage": 1
+  },
+  {
+    "key": "UI_Lockpicking_ForceUnlock",
+    "original": "Force Unlock: ",
+    "translation": "强制开锁率: ",
+    "stage": 1
+  },
+  {
+    "key": "UI_Lockpicking_Tension",
+    "original": "Tension: ",
+    "translation": "扭力: ",
+    "stage": 1
+  },
+  {
+    "key": "UI_Lockpicking_Window_Title",
+    "original": "Lockpicking",
+    "translation": "开锁界面",
+    "stage": 1
+  },
+  {
+    "key": "UI_Manual_Btn",
+    "original": "Manual",
+    "translation": "手册",
+    "stage": 1
+  },
+  {
+    "key": "UI_Manual_Chapter1_Text",
+    "original": "Pin tumbler mechanism is commonly used and most available mechanism for padlocks and cylinder door locks.<br>Main elements of pin tumbler lock mechanisms for us are <RGB:FF0000>driver pins</RGB>, <RGB:00FF00>key pins</RGB> and <RGB:0101F4>lock cylinder</RGB>.<br><RGB:FF0000>Driver pins</RGB> drive <RGB:00FF00>key pins</RGB> into <RGB:0101F4>the holes of the lock cylinder</RGB>. <RGB:00FF00>Key pins</RGB> are the parts that interact with any key.<br>When all <RGB:FF0000>driver pins</RGB> <RGB:E9BE45>align on the outer edge</RGB> of <RGB:0101F4>the lock cylinder</RGB>. <RGB:0101F4>Lock cylinder</RGB> becomes unbound.<br>With a rotational force (for example by sturdy bent hairpin) an unbound lock opens without opposition.<br>Same things happen with the correct key. By putting the key in, <RGB:FF0000>driver pins</RGB> align at the edge of <RGB:0101F4>the lock cylinder</RGB> and the lock gets unbound.<br>By turning it, it unlocks. With a wrong key <RGB:FF0000>driver pins</RGB> won't get aligned, the lock doesn't get unbind and turning the key won't be possible.",
+    "translation": "弹子锁结构常见于挂锁和圆柱门锁中. <br> 对我们而言, 弹子锁的主要构件包括<RGB:FF0000>上弹子</RGB>、<RGB:00FF00>下弹子</RGB>和<RGB:0101F4>锁芯</RGB>. <br> <RGB:FF0000>上弹子</RGB>将<RGB:00FF00>下弹子</RGB>压入<RGB:0101F4>锁芯的孔洞</RGB>, <RGB:00FF00>下弹子</RGB>是与钥匙直接接触的部件. <br> 当所有<RGB:FF0000>上弹子</RGB><RGB:E9BE45>在锁芯外缘对齐</RGB>时, <RGB:0101F4>锁芯</RGB>即解除约束. <br> 此时施加旋转力 (例如用坚固的弯曲发夹), 无约束的锁具便会顺利开启. <br> 使用正确钥匙时原理相同: 钥匙插入后, <RGB:FF0000>上弹子</RGB>在<RGB:0101F4>锁芯</RGB>边缘对齐, 锁具解除约束, 转动钥匙即可开锁. <br> 若使用错误钥匙, <RGB:FF0000>上弹子</RGB>无法对齐, 锁具保持约束状态, 钥匙将无法转动.",
+    "stage": 1
+  },
+  {
+    "key": "UI_Manual_Chapter1_Title",
+    "original": "How Does Pin Tumbler Locks Work",
+    "translation": "弹子锁工作原理",
+    "stage": 1
+  },
+  {
+    "key": "UI_Manual_Chapter2_Text",
+    "original": "While a key, both align pins and apply rotational force. Lockpicking separates rotational force and pin alignment goals into different tools.<br>Rotation force is handled by <RGB:0101F4>the tension bar</RGB> and pin alignment handled by <RGB:FF4F1D>the picker</RGB>.<br>These two tools must be used together to compensate for the fact that they can't align all the pins at the same time as a key does.<br>Since it is hard to see small changes in tension we will use this tension meter to visualize the amount of tension applied.<br>When the rotational force is applied to a lock with <RGB:0101F4>a tension bar</RGB>, pins get stuck by a particular order called <RGB:42B18D>binding order</RGB>. The order is determined by imperfections of the lock mechanism.<br><RGB:E9BE45>Binding pin</RGB> is the one that you should set other pins. This also fits the <RGB:42B18D>binding order</RGB> as it should be.<br>When too much tension is applied, current <RGB:E9BE45>binding pin</RGB> will be the first one to get <RGB:FF0000>stuck</RGB>. <RGB:FF0000>Stuck pins</RGB> don't move.<br>Once enough tension is applied and the pin is lifted by <RGB:FF4F1D>picker</RGB> to correct position. <RGB:00FF00>Pin gets set</RGB> with a click sound. After this next pin in <RGB:42B18D>binding order</RGB>, will be <RGB:E9BE45>binding pin</RGB>.<br>As pins get set, tension needs to be raised for the next <RGB:E9BE45>binding pin</RGB> to respond.<br>If tension gets too low, <RGB:00FF00>set pins</RGB> and <RGB:FF0000>stuck pins</RGB> will start to fall according to <RGB:42B18D>binding order</RGB> with a click.<br>When all pins set the lock becomes unbound and it can be opened by further rotating the <RGB:0101F4>tension bar</RGB> (increasing tension).<br>Every lock has its own <RGB:42B18D>binding order</RGB> and it wouldn't change the second time you pick the same lock.",
+    "translation": "钥匙能同时实现弹子对齐与施力旋转, 而撬锁则将这两个功能分配给不同工具:  <br> <RGB:0101F4>扭矩扳手</RGB>负责施加旋转力, <RGB:FF4F1D>撬针</RGB>负责对齐弹子. <br> 由于无法像钥匙般同步对齐所有弹子, 需协调使用这两种工具. <br> 鉴于细微扭力变化难以察觉, 我们将通过扭力计可视化显示施力程度. <br> 当用<RGB:0101F4>扭矩扳手</RGB>对锁具施力时, 弹子会按<RGB:42B18D>绑定顺序</RGB>卡滞, 该顺序由锁具机制的精密度决定. <br> <RGB:E9BE45>绑定弹子</RGB>是需优先处理的弹子, 也符合<RGB:42B18D>绑定顺序</RGB>的规律. <br> 扭力过大时, 当前<RGB:E9BE45>绑定弹子</RGB>会<RGB:FF0000>卡死</RGB>而无法移动. <br> 当扭力适中且<RGB:FF4F1D>撬针</RGB>将弹子抬至正确位置时, <RGB:00FF00>弹子会伴随咔嗒声就位</RGB>, 接着按<RGB:42B18D>绑定顺序</RGB>处理下一个<RGB:E9BE45>绑定弹子</RGB>. <br> 每设置一个弹子, 需增加扭力以激活后续弹子. <br> 若扭力不足, <RGB:00FF00>就位的弹子</RGB>和<RGB:FF0000>卡死的弹子</RGB>将按<RGB:42B18D>绑定顺序</RGB>回落并发出咔嗒声. <br> 所有弹子就位后, 锁具解除约束, 此时可继续转动<RGB:0101F4>扭矩扳手</RGB> (增加扭力) 开锁. <br> 每把锁的<RGB:42B18D>绑定顺序</RGB>唯一且不会改变.",
+    "stage": 1
+  },
+  {
+    "key": "UI_Manual_Chapter2_Title",
+    "original": "How Does Lockpicking Works",
+    "translation": "撬锁原理",
+    "stage": 1
+  },
+  {
+    "key": "UI_Manual_Chapter3_Text",
+    "original": "Purpose of the game is opening the lock by finding the right tension range for each pin and setting them according to <RGB:42B18D>binding order</RGB>.<br>Use the A and D keys to adjust tension. With a low lockpicking skill, your hands will tremble, which can subsequently lead to excessive tension. Too much tension can break your tools!<br>Move the mouse to lift each pin. Listen for a click when it sets correctly.<br>When all pins are set, you can open the lock by increasing the tension to the end.",
+    "translation": "游戏目标是通过寻找每个弹子的合适扭力范围, 按<RGB:42B18D>绑定顺序</RGB>设置弹子来开启锁具. <br> 使用 A 和 D 键调整扭力. 开锁技能较低时, 手部颤抖可能导致扭力过大, 进而损坏工具! <br> 移动鼠标抬起弹子, 听到咔嗒声说明设置成功. <br> 所有弹子就位后, 将扭力调至最大即可开锁.",
+    "stage": 1
+  },
+  {
+    "key": "UI_Manual_Chapter3_Title",
+    "original": "How to Lockpick",
+    "translation": "撬锁技巧",
+    "stage": 1
+  },
+  {
+    "key": "UI_Manual_Chapter4_Text",
+    "original": "Security pins are made to make locks harder to manipulate with other tools than its key.<br>When used, security pins replace <RGB:E9BE45>driver pins</RGB>.<br><RGB:FF0000>Mushroom pins</RGB> are usually replace by first and last driver pin to make lock harder to pick.<br>What is special about <RGB:FF0000>mushroom pin</RGB> is, when too much tension is used to set the pin, pin makes a false set with a click sound.<br>To avoid false set you need to keep tension bellow a certain amount. While this amount is always the same, it's place changes according to pin.<br>Another way to overcome this is keeping <RGB:FF0000>mushroom pin</RGB> above its neck.",
+    "translation": "安全弹子用于增加非钥匙工具撬锁的难度. <br> 安全弹子会替换<RGB:E9BE45>上弹子</RGB>, <RGB:FF0000>蘑菇形弹子</RGB>通常替换首尾两粒上弹子以提升防护性. <br> 其特征是: 当用过大扭力设置时, 会发出假性就位的咔嗒声. <br> 避免假性就位需将扭力控制在特定值以下, 该阈值因弹子位置而异. <br> 另一种解决方案是将<RGB:FF0000>蘑菇形弹子</RGB>持续抬升过其颈部凸起.",
+    "stage": 1
+  },
+  {
+    "key": "UI_Manual_Chapter4_Title",
+    "original": "Mushroom pins",
+    "translation": "蘑菇形安全弹子",
+    "stage": 1
+  },
+  {
+    "key": "UI_Manual_Close",
+    "original": "Close",
+    "translation": "关闭",
+    "stage": 1
+  },
+  {
+    "key": "UI_Manual_Next",
+    "original": ">",
+    "translation": ">",
+    "stage": 1
+  },
+  {
+    "key": "UI_Manual_Prev",
+    "original": "<",
+    "translation": "<",
+    "stage": 1
+  },
+  {
+    "key": "UI_Manual_TOC_Title",
+    "original": "Table of Contents",
+    "translation": "目录",
+    "stage": 1
+  },
+  {
+    "key": "UI_Manual_Title",
+    "original": "Lockpicking Manual",
+    "translation": "开锁指南",
+    "stage": 1
+  },
+  {
+    "key": "UI_NoElectricity",
+    "original": "No electricity",
+    "translation": "电力中断",
+    "stage": 1
+  },
+  {
+    "key": "UI_cant_check_alarm",
+    "original": "I can't pinpoint it",
+    "translation": "我无法查明",
+    "stage": 1
+  },
+  {
+    "key": "UI_chance_break_lock",
+    "original": "Chance to break lock: ",
+    "translation": "开锁中断风险: ",
+    "stage": 1
+  },
+  {
+    "key": "UI_chance_break_window",
+    "original": "Chance to break window: ",
+    "translation": "窗户中断风险: ",
+    "stage": 1
+  },
+  {
+    "key": "UI_door_is_locked",
+    "original": "The door is already closed",
+    "translation": "门已经关上了",
+    "stage": 1
+  },
+  {
+    "key": "UI_door_is_unlocked",
+    "original": "The door is already open",
+    "translation": "门已经打开",
+    "stage": 1
+  },
+  {
+    "key": "UI_enduranceRequire",
+    "original": "I have high exertion",
+    "translation": "我有高强度运动",
+    "stage": 1
+  },
+  {
+    "key": "UI_enduranceRequireCar",
+    "original": "Can't lockpick!<br>I have:<br>High exertion",
+    "translation": "不能开锁！<br>我有：<br>高强度",
+    "stage": 1
+  },
+  {
+    "key": "UI_is_alarm",
+    "original": "There is an alarm",
+    "translation": "有警报",
+    "stage": 1
+  },
+  {
+    "key": "UI_is_no_alarm",
+    "original": "No alarm",
+    "translation": "没有警报",
+    "stage": 1
+  },
+  {
+    "key": "UI_strengthRequire",
+    "original": "Not enough strength (Strength < 4)",
+    "translation": "强度不够 (强度 < 4)",
+    "stage": 1
+  },
+  {
+    "key": "UI_strengthRequireCar",
+    "original": "Can't lockpick!<br>Not enough strength...<br>(Strength < 4)",
+    "translation": "不能开锁！<br>力量不够...<br> (力量 < 4)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_nimblefingers",
+    "original": "Locksmith",
+    "translation": "锁匠",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_nimblefingersDesc",
+    "original": "Starts with knowledge of picking/breaking locks <br> and how to check vehicle/building for alarms",
+    "translation": "你已经了解了如何撬锁开锁的知识，以及如何检查车辆/建筑物中的警报",
+    "stage": 1
+  },
+  {
+    "key": "UI_window_is_unlocked",
+    "original": "The window is already open",
+    "translation": "窗户已经打开",
+    "stage": 1
+  },
+  {
+    "key": "UI_zRe_isLocked",
+    "original": "i can't do this! because is locked!",
+    "translation": "无法操作! 因为已上锁!",
+    "stage": 1
+  }
+]

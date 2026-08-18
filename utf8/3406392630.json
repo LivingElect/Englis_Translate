@@ -1,0 +1,218 @@
+[
+  {
+    "key": "CrushSaltRock",
+    "original": "Crush Salt Rocks",
+    "translation": "粉碎岩盐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Skittles.CannedBeef",
+    "original": "Jar of Beef",
+    "translation": "牛肉 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Skittles.CannedBeef_Open",
+    "original": "Opened Jar of Beef",
+    "translation": "已打开的罐装牛肉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Skittles.CannedFish",
+    "original": "Jar of Fish",
+    "translation": "鱼肉 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Skittles.CannedFish_Open",
+    "original": "Opened Jar of Fish",
+    "translation": "已打开的罐装鱼肉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Skittles.CannedPork",
+    "original": "Jar of Pork",
+    "translation": "猪肉 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Skittles.CannedPork_Open",
+    "original": "Opened Jar of Pork",
+    "translation": "已打开的罐装猪肉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Skittles.CannedVenison",
+    "original": "Jar of Venison",
+    "translation": "鹿肉 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Skittles.CannedVenison_Open",
+    "original": "Opened Jar of Venison",
+    "translation": "已打开的罐装鹿肉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Skittles.CuredBeef",
+    "original": "Cured Beef",
+    "translation": "腌牛肉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Skittles.CuredFish",
+    "original": "Cured Fish",
+    "translation": "腌鱼肉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Skittles.CuredPork",
+    "original": "Cured Pork",
+    "translation": "腌猪肉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Skittles.CuredVenison",
+    "original": "Cured Venison",
+    "translation": "腌鹿肉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Skittles.DriedBeef",
+    "original": "Beef Jerky",
+    "translation": "牛肉干",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Skittles.DriedPork",
+    "original": "Pork Jerky",
+    "translation": "猪肉干",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Skittles.MashedBerries",
+    "original": "Mashed Berries",
+    "translation": "浆果泥",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Skittles.Pemmican",
+    "original": "Pemmican",
+    "translation": "干肉饼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Skittles.SaltRock",
+    "original": "Salt Rock",
+    "translation": "岩盐",
+    "stage": 1
+  },
+  {
+    "key": "MakeCuredMeat",
+    "original": "Make Cured Meat",
+    "translation": "制作腌肉",
+    "stage": 1
+  },
+  {
+    "key": "MakeJam",
+    "original": "Make Jam from Mashed Berries",
+    "translation": "用浆果泥制作果酱",
+    "stage": 1
+  },
+  {
+    "key": "MakeJarredMeat",
+    "original": "Make Jar of Meat",
+    "translation": "制作罐装肉",
+    "stage": 1
+  },
+  {
+    "key": "MakeMashedBerry",
+    "original": "Make Mashed Berries",
+    "translation": "制作浆果泥",
+    "stage": 1
+  },
+  {
+    "key": "MakePemmicanMeat",
+    "original": "Make Pemmican",
+    "translation": "制作干肉饼",
+    "stage": 1
+  },
+  {
+    "key": "OpenJarOfFoodMeat",
+    "original": "Open Jar of Meat",
+    "translation": "打开罐装肉",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CrushSaltRock",
+    "original": "Crush Salt Rock",
+    "translation": "磨碎岩盐",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCuredMeat",
+    "original": "Make Cured Meat",
+    "translation": "制作腌肉",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeJam",
+    "original": "Make Jam",
+    "translation": "制作果酱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeJarredMeat",
+    "original": "Make Jarred Meat",
+    "translation": "制作罐装肉",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeMashedBerry",
+    "original": "Make Mashed Berry",
+    "translation": "制作浆果泥",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePemmicanMeat",
+    "original": "Make Pemmican Meat",
+    "translation": "制作干肉饼",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenJarOfFoodMeat",
+    "original": "Open Jar Of Food Meat",
+    "translation": "打开罐装肉",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ReduceMeatLard",
+    "original": "Reduce Meat Lard",
+    "translation": "制作猪油",
+    "stage": 1
+  },
+  {
+    "key": "ReduceMeatLard",
+    "original": "Reduce Pork Fat for Lard",
+    "translation": "制作猪油",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_CuredMeat",
+    "original": "Safe to eat. Cook for proper longer term preservation",
+    "translation": "可安全食用。烹饪后可长久保存",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_MashedBerry",
+    "original": "Combine with sugar and a saucepan to create jam",
+    "translation": "与糖和煮锅混合制成果酱",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_SaltRock",
+    "original": "Crush in a mortar and pestle to make salt",
+    "translation": "用研钵和杵碾碎制成盐",
+    "stage": 1
+  }
+]

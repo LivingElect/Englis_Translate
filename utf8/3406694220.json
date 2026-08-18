@@ -1,0 +1,548 @@
+[
+  {
+    "key": "ItemName_DFMFoodmod.CannedFruitJam",
+    "original": "Jar of Fruit Jam",
+    "translation": "果酱 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.CannedFruitJam_Open",
+    "original": "Opened Jar of Fruit Jam",
+    "translation": "果酱 (已打开) (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.CannedMarinara",
+    "original": "Jar of Marinara Sauce",
+    "translation": "意大利番茄酱 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.CannedMarinara_Open",
+    "original": "Jar of Marinara Sauce(Opened)",
+    "translation": "意大利番茄酱 (已打开) (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.CannedTomatoPaste",
+    "original": "Jar of Tomato Paste",
+    "translation": "番茄酱 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.CannedTomatoPaste_Open",
+    "original": "Jar of Tomato Paste(Opened)",
+    "translation": "番茄酱 (已打开) (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.CookedCheeseMixture",
+    "original": "Cooked Cheese Mixture",
+    "translation": "奶酪混合物 (已烹饪)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.CookedFruitJam",
+    "original": "Fruit Jam",
+    "translation": "果酱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.CookedMarinara",
+    "original": "Marinara Sauce",
+    "translation": "意大利番茄酱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.CookedTomatoPaste",
+    "original": "Cooked Tomato Paste",
+    "translation": "番茄酱 (已烹饪)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.DriedSugarBeets",
+    "original": "Dried Sugar Beets",
+    "translation": "甜菜 (干)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.DryJarOfYeast",
+    "original": "Jar of Ready Yeast (READY)",
+    "translation": "酵母 (准备就绪) (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.GratedBerries",
+    "original": "Mashed Berries",
+    "translation": "浆果碎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.HamRaw",
+    "original": "Raw Ham",
+    "translation": "火腿 (未烹饪)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.IceChunk",
+    "original": "Ice Chunk",
+    "translation": "冰块",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.IntestineDried",
+    "original": "Dried Intestine",
+    "translation": "猪肠 (干)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.IntestineRaw",
+    "original": "Raw Intestine",
+    "translation": "猪肠 (未烹饪)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.JarOfCrushedBerries",
+    "original": "Jar Of Crushed Berries",
+    "translation": "浆果碎 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.JarOfVinegarBase",
+    "original": "Jar Of Vinegar Base",
+    "translation": "醋基 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.JarOfYeast",
+    "original": "Jar of Yeast",
+    "translation": "酵母 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.PastaDough",
+    "original": "Dough Pasta",
+    "translation": "意面面团",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.RawBeefJerky",
+    "original": "Slice of Beef",
+    "translation": "生牛肉片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.RawCheeseMixture",
+    "original": "Raw Cheese Mixture",
+    "translation": "奶酪混合物 (未烹饪)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.RawDehydratedMeatStick",
+    "original": "Raw Meat Stick",
+    "translation": "生肉干条",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.RawFruitJam",
+    "original": "Raw Fruit Jam",
+    "translation": "果酱 (未烹饪)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.RawHamburgerBun",
+    "original": "Raw Hamburger Bun",
+    "translation": "汉堡面包 (未烹饪)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.RawHotdogBun",
+    "original": "Raw Hot dog Bun",
+    "translation": "热狗面包 (未烹饪)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.RawMarinara",
+    "original": "Raw Marinara",
+    "translation": "意大利番茄酱 (未烹饪)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.RawPasta",
+    "original": "Raw Pasta",
+    "translation": "生意面",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.RawPotatoPancakes",
+    "original": "Raw Potato Pancakes",
+    "translation": "马铃薯饼 (未烹饪)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.RawTacoShell",
+    "original": "Raw Taco Shell",
+    "translation": "塔克饼皮 (未烹饪)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.RawTomatoPaste",
+    "original": "Raw Tomato Paste",
+    "translation": "番茄酱 (未烹饪)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.RawTortilla",
+    "original": "Raw Tortilla",
+    "translation": "玉米片 (未烹饪)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.SalamiRaw",
+    "original": "Raw Salami",
+    "translation": "意大利腊肠 (未烹饪)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.SlicedPorkSausepan",
+    "original": "Sliced Pork (Saucepan)",
+    "translation": "平底煮锅 (猪肉片)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.SlicedSugarBeets",
+    "original": "Sliced Sugar Beets",
+    "translation": "甜菜片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.WildBerryWine",
+    "original": "Bottle of Wild Berry Wine",
+    "translation": "野生浆果酒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.WildBerryWineOpen",
+    "original": "Open Wild Berry Wine",
+    "translation": "野莓酒 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DFMFoodmod.WildYeastBase",
+    "original": "Wild Yeast Base",
+    "translation": "野生酵母基",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Beef_Jerky",
+    "original": "Beef Jerky",
+    "translation": "牛肉干",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Cheese",
+    "original": "Cheese",
+    "translation": "制作奶酪",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dry_the_Intestine",
+    "original": "Dry the Intestine",
+    "translation": "风干猪肠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dry_the_Salami",
+    "original": "Dry the Salami",
+    "translation": "风干意大利腊肠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Fruit_Jam_Jar",
+    "original": "Fruit Jam Jar",
+    "translation": "制作罐装果酱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCabbageRolls",
+    "original": "Make Cabbage Rolls",
+    "translation": "制作卷心菜卷",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_2_Sausage",
+    "original": "Make 2 Sausage",
+    "translation": "制作2个香肠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_5_Raw_Potato_Pancakes",
+    "original": "Make 5 Raw Potato Pancakes",
+    "translation": "制作5个马铃薯饼 (未烹饪)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_5_Raw_Taco_Shell",
+    "original": "Make 5 Raw Taco Shell",
+    "translation": "制作5个塔克饼皮 (未烹饪)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_5_Raw_Tortillas",
+    "original": "Make 5 Raw Tortillas",
+    "translation": "制作5个玉米片 (未烹饪)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Bacon",
+    "original": "Make Bacon",
+    "translation": "制作培根",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Baloney",
+    "original": "Make Baloney",
+    "translation": "制作大香肠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Fruit_Jam",
+    "original": "Make Fruit Jam",
+    "translation": "制作果酱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Ham(Raw)",
+    "original": "Make Ham(Raw)",
+    "translation": "制作火腿 (生的)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Hot_dog",
+    "original": "Make Hot dog",
+    "translation": "制作热狗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Ice_Cream",
+    "original": "Make Ice Cream",
+    "translation": "制作冰淇淋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Lemon_Juice",
+    "original": "Make Lemon Juice",
+    "translation": "制作柠檬汁",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Marinara",
+    "original": "Make Marinara",
+    "translation": "制作意大利番茄酱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Mayonnaise",
+    "original": "Make Mayonnaise",
+    "translation": "制作蛋黄酱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Meat_Stick",
+    "original": "Make Meat Stick",
+    "translation": "制作肉干条",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Pasta_Dough",
+    "original": "Make Pasta Dough",
+    "translation": "制作意面面团",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Raw_Cheese_Mixture(Lemon_Juice)",
+    "original": "Make Raw Cheese Mixture(Lemon Juice)",
+    "translation": "制作生乳酪混合物 (柠檬汁)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Raw_Cheese_Mixture(Vinegar)",
+    "original": "Make Raw Cheese Mixture(Vinegar)",
+    "translation": "制作生乳酪混合物 (醋)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Raw_Hamburger_Bun",
+    "original": "Make Raw Hamburger Bun",
+    "translation": "制作汉堡面包 (未烹饪)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Raw_Hot_dog_Bun",
+    "original": "Make Raw Hot dog Bun",
+    "translation": "制作热狗面包 (未烹饪)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Raw_Pasta",
+    "original": "Make Raw Pasta",
+    "translation": "制作生意面",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Salami(Raw)",
+    "original": "Make Salami(Raw)",
+    "translation": "制作萨拉米香肠 (生的)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Tomato_Paste",
+    "original": "Make Tomato Paste",
+    "translation": "制作番茄酱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Marinara_Jar",
+    "original": "Marinara Jar",
+    "translation": "制作罐装意大利番茄酱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Minced_Meat",
+    "original": "Minced Meat",
+    "translation": "制作碎肉",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Open_Bottle_Of_Wild_Berry_Wine",
+    "original": "Open Bottle Of Wild Berry Wine",
+    "translation": "打开野莓酒瓶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Open_Fruit_Jam_Jar",
+    "original": "Open Fruit Jam Jar",
+    "translation": "打开罐装果酱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Open_Marinara_Jar",
+    "original": "Open Marinara Jar",
+    "translation": "打开罐装意大利番茄酱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Open_Tomato_Paste_Jar",
+    "original": "Open Tomato Paste Jar",
+    "translation": "打开罐装番茄酱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Open_Yeast_Jar",
+    "original": "Open Yeast Jar",
+    "translation": "打开酵母罐",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Pancakes_Craft",
+    "original": "Pancakes Craft",
+    "translation": "制作煎饼",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Return_the_Jar_of_Berry_Wine",
+    "original": "Return the Jar of Berry Wine",
+    "translation": "将莓果酒装回瓶子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Sliced_Beef",
+    "original": "Sliced Beef",
+    "translation": "牛肉片",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Sliced_Pork",
+    "original": "Sliced Pork",
+    "translation": "切片猪肉",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Tomato_Paste_Jar",
+    "original": "Tomato Paste Jar",
+    "translation": "制作罐装番茄酱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Vinegar_Base",
+    "original": "Vinegar Base",
+    "translation": "制作醋基",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Food",
+    "original": "Food",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Grind_Mushrooms_To_Yeast_Base",
+    "original": "======Original Text Missing====",
+    "translation": "将蘑菇研磨成酵母基",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Mashed_Berries",
+    "original": "======Original Text Missing====",
+    "translation": "制作浆果碎",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Berry_Wine",
+    "original": "======Original Text Missing====",
+    "translation": "制作浆果酒",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Sliced_Sugar_Beets",
+    "original": "======Original Text Missing====",
+    "translation": "切片甜菜",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Grind_Mushrooms_To_Yeast_Base_[step1]",
+    "original": "======Original Text Missing====",
+    "translation": "将蘑菇研磨成酵母原料 [步骤一]",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Berry_Wine_[step2]",
+    "original": "======Original Text Missing====",
+    "translation": "酿造莓果酒 [步骤二]",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Mashed_Berries_[step1]",
+    "original": "======Original Text Missing====",
+    "translation": "制作莓果泥 [步骤一]",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Sugar_[step2]",
+    "original": "======Original Text Missing====",
+    "translation": "制作砂糖 [步骤二]",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Yeast_[step2]",
+    "original": "======Original Text Missing====",
+    "translation": "制作酵母 [步骤二]",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Sliced_Sugar_Beets_[step1]",
+    "original": "======Original Text Missing====",
+    "translation": "切甜菜根 [步骤一]",
+    "stage": 2
+  }
+]

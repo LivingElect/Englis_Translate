@@ -1,0 +1,260 @@
+[
+  {
+    "key": "IGUI_MapOption_Buildings",
+    "original": "Buildings",
+    "translation": "建筑",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MapOption_InfiniteZoom",
+    "original": "Infinite Zoom",
+    "translation": "无限缩放",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MapOption_Isometric",
+    "original": "Isometric",
+    "translation": "等轴视角",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MapOption_MiniMapSymbols",
+    "original": "Simplified Symbols",
+    "translation": "简化符号",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MapOption_Symbols",
+    "original": "Symbols",
+    "translation": "符号",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MapOption_TerrainImage",
+    "original": "Terrain Image",
+    "translation": "地形图象",
+    "stage": 1
+  },
+  {
+    "key": "UI_ButtonPanelPosition_Down",
+    "original": "Down",
+    "translation": "下",
+    "stage": 1
+  },
+  {
+    "key": "UI_ButtonPanelPosition_Up",
+    "original": "Up",
+    "translation": "上",
+    "stage": 1
+  },
+  {
+    "key": "UI_MSO_ButtonPanelPosition",
+    "original": "Button Panel Position",
+    "translation": "按钮面板位置",
+    "stage": 1
+  },
+  {
+    "key": "UI_MSO_ButtonPanelPosition_tooltip",
+    "original": "Where the button row will be positioned relative to the minimap.",
+    "translation": "按钮行相对于小地图的显示位置",
+    "stage": 1
+  },
+  {
+    "key": "UI_MSO_InfiniteZoom",
+    "original": "Infinite Zoom",
+    "translation": "扩展缩放限制",
+    "stage": 1
+  },
+  {
+    "key": "UI_MSO_InfiniteZoom_tooltip",
+    "original": "Shows the 'Infinite Zoom' option in the minimap Options Panel.",
+    "translation": "允许突破常规限制，更大幅度地缩放小地图",
+    "stage": 1
+  },
+  {
+    "key": "UI_MSO_ModName",
+    "original": "Minimap Style Options",
+    "translation": "小地图样式选项",
+    "stage": 1
+  },
+  {
+    "key": "UI_MSO_ShowBuildings",
+    "original": "Buildings",
+    "translation": "建筑",
+    "stage": 1
+  },
+  {
+    "key": "UI_MSO_ShowBuildings_tooltip",
+    "original": "Shows the 'Buildings' option in the minimap Options Panel.",
+    "translation": "在小地图上显示或隐藏“建筑”多边形和标签。",
+    "stage": 1
+  },
+  {
+    "key": "UI_MSO_ShowMiniMapSymbols",
+    "original": "Simplified Symbols",
+    "translation": "简化小地图标记",
+    "stage": 1
+  },
+  {
+    "key": "UI_MSO_ShowMiniMapSymbols_tooltip",
+    "original": "Shows the 'Simplified Symbols' option in the minimap Options Panel.",
+    "translation": "启用时，将显示简化版标记而非完整标记",
+    "stage": 1
+  },
+  {
+    "key": "UI_MSO_ShowOptionTooltips",
+    "original": "Show option tooltips",
+    "translation": "显示选项工具提示",
+    "stage": 1
+  },
+  {
+    "key": "UI_MSO_ShowOptionTooltips_tooltip",
+    "original": "When enabled, hovering the Options Panel shows helpful tooltips.",
+    "translation": "启用后，悬停在选项面板上时会显示有用的提示。",
+    "stage": 1
+  },
+  {
+    "key": "UI_MSO_ShowSymbols",
+    "original": "Symbols",
+    "translation": "显示小地图标记",
+    "stage": 1
+  },
+  {
+    "key": "UI_MSO_ShowSymbols_tooltip",
+    "original": "Shows the 'Symbols' option in the minimap Options Panel.",
+    "translation": "在小地图上显示自定义标记",
+    "stage": 1
+  },
+  {
+    "key": "UI_MSO_TIP_Buildings",
+    "original": "Show or hide building polygons and labels on the minimap.",
+    "translation": "在小地图上显示或隐藏建筑多边形和标签。",
+    "stage": 1
+  },
+  {
+    "key": "UI_MSO_TIP_InfiniteZoom",
+    "original": "Allows you to zoom the minimap far beyond the normal limits.",
+    "translation": "允许将小地图缩放到远超常规的范围。",
+    "stage": 1
+  },
+  {
+    "key": "UI_MSO_TIP_Isometric",
+    "original": "Render the minimap in isometric mode.",
+    "translation": "以等距模式显示小地图。",
+    "stage": 1
+  },
+  {
+    "key": "UI_MSO_TIP_MiniMapSymbols",
+    "original": "Show simple symbols instead of detailed symbols and annotations.",
+    "translation": "使用简化符号替代详细符号和标注。",
+    "stage": 1
+  },
+  {
+    "key": "UI_MSO_TIP_Symbols",
+    "original": "Show your own symbols on the minimap.",
+    "translation": "在小地图上显示自定义符号。",
+    "stage": 1
+  },
+  {
+    "key": "UI_MSO_TIP_TerrainImage",
+    "original": "Show more detail with an image representing the terrain type.",
+    "translation": "使用表示地形类型的图像展示更多细节。",
+    "stage": 1
+  },
+  {
+    "key": "UI_MSO_TerrainImage",
+    "original": "Terrain Image",
+    "translation": "地形图像",
+    "stage": 1
+  },
+  {
+    "key": "UI_MSO_TerrainImage_tooltip",
+    "original": "Shows the 'Terrain Image' option in the minimap Options Panel.",
+    "translation": "显示代表地形类型的图像以获取更多细节",
+    "stage": 1
+  },
+  {
+    "key": "UI_MSO_toggleMiniMapKey",
+    "original": "Key to toggle minimap",
+    "translation": "切换小地图按键",
+    "stage": 1
+  },
+  {
+    "key": "UI_MSO_toggleMiniMapKey_tooltip",
+    "original": "Pressing the selected key opens or closes the minimap.",
+    "translation": "按下所选按键可打开或关闭小地图",
+    "stage": 1
+  },
+  {
+    "key": "UI_MSO_MinimapStyleChoice",
+    "original": "======Original Text Missing====",
+    "translation": "小地图风格",
+    "stage": 2
+  },
+  {
+    "key": "UI_MSO_MinimapStyleChoice_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "小地图使用的视觉风格",
+    "stage": 2
+  },
+  {
+    "key": "UI_MSO_Stylev1",
+    "original": "======Original Text Missing====",
+    "translation": "现代 (B42)",
+    "stage": 2
+  },
+  {
+    "key": "UI_MSO_Stylev3",
+    "original": "======Original Text Missing====",
+    "translation": "经典 (B41)",
+    "stage": 2
+  },
+  {
+    "key": "UI_MSO_IgnoreForest",
+    "original": "======Original Text Missing====",
+    "translation": "放大时显示森林细节",
+    "stage": 2
+  },
+  {
+    "key": "UI_MSO_IgnoreForest_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "启用时，放大后会以经典渲染风格显示树木",
+    "stage": 2
+  },
+  {
+    "key": "UI_MSO_ToggleStyleTooltip",
+    "original": "======Original Text Missing====",
+    "translation": "切换小地图风格和视角",
+    "stage": 2
+  },
+  {
+    "key": "UI_MSO_MinZoom",
+    "original": "======Original Text Missing====",
+    "translation": "最小缩放等级",
+    "stage": 2
+  },
+  {
+    "key": "UI_MSO_MinZoom_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "设置可缩小的最远距离 (数值越小视野越广)",
+    "stage": 2
+  },
+  {
+    "key": "UI_MSO_MaxZoom",
+    "original": "======Original Text Missing====",
+    "translation": "最大缩放等级",
+    "stage": 2
+  },
+  {
+    "key": "UI_MSO_MaxZoom_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "设置可放大的最近距离 (数值越高细节越多)",
+    "stage": 2
+  },
+  {
+    "key": "UI_MSO_ToggleSymbolsTooltip",
+    "original": "======Original Text Missing====",
+    "translation": "循环切换小地图标记显示模式：关闭/简洁版/完整版",
+    "stage": 2
+  }
+]

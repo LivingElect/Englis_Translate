@@ -1,0 +1,128 @@
+[
+  {
+    "key": "IGUI_MTA_MainInventory",
+    "original": "Main Inventory",
+    "translation": "主背包",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MTA_MilkToAllContainers",
+    "original": "Milk to all (%1) liquid containers",
+    "translation": "挤奶到所有 (%1) 液体容器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MTA_MilkToContainersIn",
+    "original": "Milk to %1 liquid containers in %2",
+    "translation": "挤奶到 %2 中的 %1 液体容器",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_MTA_containerRestriction",
+    "original": "Container Restrictions",
+    "translation": "容器限制",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_MTA_containerRestriction_capacityTemplate",
+    "original": "%1 L",
+    "translation": "%1 升",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_MTA_containerRestriction_realistic",
+    "original": "Realistic (Buckets Only)",
+    "translation": "现实主义 (仅限桶类)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_MTA_containerRestriction_tooltip",
+    "original": "Which containers can be used for milking.",
+    "translation": "可用于挤奶的容器类型。",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_MTA_containerRestriction_vanilla",
+    "original": "No Restrictions (As in base game)",
+    "translation": "无限制 (如基础游戏)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_MTA_iconsRenderDistance",
+    "original": "Icons Render Distance",
+    "translation": "图标渲染距离",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_MTA_iconsRenderDistance_tooltip",
+    "original": "Distance in tiles for rendering milk status icons (Default: %1).",
+    "translation": "渲染牛奶状态图标的方格距离 (默认值：%1)。",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_MTA_iconsVisibilityThreshold",
+    "original": "Icons Visibility Threshold",
+    "translation": "图标可见性阈值",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_MTA_iconsVisibilityThreshold_never",
+    "original": "Disabled (No Icons)",
+    "translation": "禁用 (无图标)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_MTA_iconsVisibilityThreshold_ready",
+    "original": "Ready (> 1 L)",
+    "translation": "准备就绪 (> 1 升)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_MTA_iconsVisibilityThreshold_small",
+    "original": "Small (> 0.1 L)",
+    "translation": "少量 (> 0.1 升)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_MTA_iconsVisibilityThreshold_tooltip",
+    "original": "Control when milk status icons appear above animals. Disable in case of performance issues.",
+    "translation": "控制牛奶状态图标何时出现在动物上方。如有性能问题请禁用。",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_MTA_iconsVisibilityThreshold_urgent",
+    "original": "Urgent (> Max)",
+    "translation": "紧急 (> 最大值)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_MTA_showMilkNumbers",
+    "original": "Display Milk Amounts on Animal Panel",
+    "translation": "在动物面板显示牛奶量",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_MTA_showMilkNumbers_tooltip",
+    "original": "Display exact milk quantities and limits in animal UI. <LINE> <LINE>Shows current/actual max (total max) values for precise milking management.",
+    "translation": "在动物界面显示确切的牛奶量和限制。 <LINE> <LINE>显示当前/实际最大值 (总最大值) 以便精确管理挤奶。",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_MTA_speedOption",
+    "original": "Milking Speed",
+    "translation": "挤奶速度",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_MTA_speedOption_skillTemplate",
+    "original": "+%1% / level (max: %2x)",
+    "translation": "+%1% / 等级 (最大: %2x)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_MTA_speedOption_tooltip",
+    "original": "Skill-based options (%) scale with Animal Care level, fixed multipliers (x) work constantly.",
+    "translation": "基于技能的选项 (%) 根据动物护理等级缩放，固定倍数 (x) 持续有效。",
+    "stage": 1
+  }
+]

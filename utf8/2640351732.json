@@ -1,0 +1,26 @@
+[
+  {
+    "key": "ContextMenu_AddSpearToGrave",
+    "original": "Add Spear to Grave",
+    "translation": "将长矛插进坑里",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RemoveSpearFromGrave",
+    "original": "Remove Spear from Grave",
+    "translation": "从坑里拔出长矛",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearTraps_SpearTrapsKillPlayer",
+    "original": "Spear Traps Kill Players",
+    "translation": "长矛陷阱会杀死玩家",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearTraps_SpearTrapsKillPlayer_tooltip",
+    "original": "Kill players when they walk over a spear trap",
+    "translation": "玩家踩到长矛陷阱时会被杀死",
+    "stage": 1
+  }
+]

@@ -1,0 +1,338 @@
+[
+  {
+    "key": "UI_BackButton",
+    "original": "BACK",
+    "translation": "返回",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClearButton",
+    "original": "CLEAR",
+    "translation": "清除",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClearFilter",
+    "original": "CLEAR FILTER",
+    "translation": "清除过滤",
+    "stage": 1
+  },
+  {
+    "key": "UI_Dependencies",
+    "original": "Dependencies",
+    "translation": "依赖项",
+    "stage": 1
+  },
+  {
+    "key": "UI_ExportSelected",
+    "original": "EXPORT SELECTED",
+    "translation": "导出选中项",
+    "stage": 1
+  },
+  {
+    "key": "UI_ExportSelectedTooltip",
+    "original": "Export selected maps (from both subscribed and all map mods), file is located in: c:\\users\\user\\zomboid\\lua\\path",
+    "translation": "导出选中地图 (包括订阅和全部地图列表中的选项) ，文件路径：c:\\\\users\\\\用户名\\\\zomboid\\\\lua\\\\路径",
+    "stage": 1
+  },
+  {
+    "key": "UI_FilterMaps",
+    "original": "FILTER MAPS",
+    "translation": "过滤地图",
+    "stage": 1
+  },
+  {
+    "key": "UI_FilterMapsTooltip",
+    "original": "Filter the list of maps based on the cells selected from the dropdown.",
+    "translation": "根据下拉菜单中选择的单元格筛选地图列表.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FindMaps",
+    "original": "FIND MAPS",
+    "translation": "查找地图",
+    "stage": 1
+  },
+  {
+    "key": "UI_FindMapsTooltip",
+    "original": "Find maps that don't conflict with your selected maps.",
+    "translation": "查找与当前选中模组兼容的地图",
+    "stage": 1
+  },
+  {
+    "key": "UI_MLacceptButtonTooltip",
+    "original": "Save changes made to the load order and go back to Map Mod Manager.",
+    "translation": "保存加载顺序调整并返回管理器主界面",
+    "stage": 1
+  },
+  {
+    "key": "UI_MLbackButtonTooltip",
+    "original": "Discard changes made to the load order and go back to Map Mod Manager.",
+    "translation": "放弃加载顺序更改并返回地图模组管理器。",
+    "stage": 1
+  },
+  {
+    "key": "UI_MapModManager",
+    "original": "MAP MOD MANAGER",
+    "translation": "地图模组管理器",
+    "stage": 1
+  },
+  {
+    "key": "UI_ModLoadOrder",
+    "original": "MOD LOAD ORDER",
+    "translation": "调整加载顺序",
+    "stage": 1
+  },
+  {
+    "key": "UI_ModLoadOrderTooltip",
+    "original": "Adjust the load order of active map mods and dependencies.",
+    "translation": "调整已激活模组及其依赖项的加载顺序。",
+    "stage": 1
+  },
+  {
+    "key": "UI_MoveDown",
+    "original": "MOVE DOWN",
+    "translation": "向下移动",
+    "stage": 1
+  },
+  {
+    "key": "UI_MoveDownTooltip",
+    "original": "Move selected map down in the mod load order.",
+    "translation": "将选定模组在加载顺序中下移一位",
+    "stage": 1
+  },
+  {
+    "key": "UI_MoveToTop",
+    "original": "MOVE TO TOP",
+    "translation": "移至顶部",
+    "stage": 1
+  },
+  {
+    "key": "UI_MoveToTopTooltip",
+    "original": "Move selected map to the top of the mod load order.",
+    "translation": "将选定模组提升至加载顺序首位",
+    "stage": 1
+  },
+  {
+    "key": "UI_MoveUp",
+    "original": "MOVE UP",
+    "translation": "向上移动",
+    "stage": 1
+  },
+  {
+    "key": "UI_MoveUpTooltip",
+    "original": "Move selected map up in the mod load order.",
+    "translation": "将选定模组在加载顺序中上移一位",
+    "stage": 1
+  },
+  {
+    "key": "UI_None",
+    "original": "None",
+    "translation": "无",
+    "stage": 1
+  },
+  {
+    "key": "UI_QuickSelect",
+    "original": "QUICK SELECT",
+    "translation": "快速选择",
+    "stage": 1
+  },
+  {
+    "key": "UI_QuickSelectTooltip",
+    "original": "Select maps that don't conflict with your selected maps.",
+    "translation": "选择与当前选中地图无冲突的地图。",
+    "stage": 1
+  },
+  {
+    "key": "UI_RequiredByActive",
+    "original": "Required by active map mods:",
+    "translation": "被激活模组需要：",
+    "stage": 1
+  },
+  {
+    "key": "UI_RequiredByNotSubscribed",
+    "original": "Required by selected and not subscribed:",
+    "translation": "被未订阅模组需要：",
+    "stage": 1
+  },
+  {
+    "key": "UI_RequiredBySubscribed",
+    "original": "Required by selected and subscribed:",
+    "translation": "被已订阅模组需要：",
+    "stage": 1
+  },
+  {
+    "key": "UI_SelectAllActive",
+    "original": "SELECT ACTIVE",
+    "translation": "全选已激活",
+    "stage": 1
+  },
+  {
+    "key": "UI_SelectAllActiveTooltip",
+    "original": "Select/deselect all active map mods to show their locations on the cell grid.",
+    "translation": "全选/取消全选已激活地图模组，在网格中显示其位置。",
+    "stage": 1
+  },
+  {
+    "key": "UI_SelectAllMaps",
+    "original": "SELECT ALL",
+    "translation": "全选所有地图",
+    "stage": 1
+  },
+  {
+    "key": "UI_SelectAllMapsTooltip",
+    "original": "Select all maps available in the database.",
+    "translation": "选择数据库中的所有地图模组",
+    "stage": 1
+  },
+  {
+    "key": "UI_SelectAllSubscribed",
+    "original": "SELECT SUBSCRIBED",
+    "translation": "全选已订阅",
+    "stage": 1
+  },
+  {
+    "key": "UI_SelectAllSubscribedTooltip",
+    "original": "Select/deselect all subscribed map mods to show their locations on the cell grid.",
+    "translation": "全选/取消全选已订阅模组，在网格中显示其覆盖区域",
+    "stage": 1
+  },
+  {
+    "key": "UI_SelectVanillaMaps",
+    "original": "VANILLA MAPS",
+    "translation": "原版地图",
+    "stage": 1
+  },
+  {
+    "key": "UI_SelectVanillaMapsTooltip",
+    "original": "Just select the vanilla maps.",
+    "translation": "仅选择原版基础地图",
+    "stage": 1
+  },
+  {
+    "key": "UI_ToggleAllSelected",
+    "original": "TOGGLE SELECTED",
+    "translation": "切换选中状态",
+    "stage": 1
+  },
+  {
+    "key": "UI_ToggleAllSelectedTooltip",
+    "original": "Toggle the on/off status of all selected map mods that you are subscribed to. Maps selected from the all map mods list won't be toggled on, you need to subscribe to them first.",
+    "translation": "切换已订阅的选中地图模组激活状态。来自全部地图列表的选中项需先订阅才能激活。",
+    "stage": 1
+  },
+  {
+    "key": "UI_ToggleAllSubscribed",
+    "original": "TOGGLE SUBSCRIBED",
+    "translation": "切换订阅状态",
+    "stage": 1
+  },
+  {
+    "key": "UI_ToggleAllSubscribedTooltip",
+    "original": "Toggle the on/off status of all subscribed map mods.",
+    "translation": "批量切换所有已订阅模组的启用状态",
+    "stage": 1
+  },
+  {
+    "key": "UI_UnToggleAllSelected",
+    "original": "UNTOGGLE SELECTED",
+    "translation": "取消切换选中\",   -- 根据实际功能可调整为\"反选已选",
+    "stage": 1
+  },
+  {
+    "key": "UI_UnToggleAllSubscribed",
+    "original": "UNTOGGLE SUBSCRIBED",
+    "translation": "取消切换订阅\",  -- 根据实际功能可调整为\"反选订阅",
+    "stage": 1
+  },
+  {
+    "key": "UI_UnselectAllActive",
+    "original": "UNSELECT ACTIVE",
+    "translation": "取消全选已激活",
+    "stage": 1
+  },
+  {
+    "key": "UI_UnselectAllMaps",
+    "original": "UNSELECT ALL",
+    "translation": "取消全选",
+    "stage": 1
+  },
+  {
+    "key": "UI_UnselectAllMapsTooltip",
+    "original": "Unselect all maps.",
+    "translation": "取消选择所有地图。",
+    "stage": 1
+  },
+  {
+    "key": "UI_UnselectAllSubscribed",
+    "original": "UNSELECT SUBSCRIBED",
+    "translation": "取消全选订阅",
+    "stage": 1
+  },
+  {
+    "key": "UI_acceptButton",
+    "original": "ACCEPT",
+    "translation": "接受",
+    "stage": 1
+  },
+  {
+    "key": "UI_acceptButtonTooltip",
+    "original": "Save changes made to mods and go back to the main menu.",
+    "translation": "保存当前模组配置并返回主菜单",
+    "stage": 1
+  },
+  {
+    "key": "UI_allMapModsLabel",
+    "original": "All Map Mods",
+    "translation": "全部地图模组",
+    "stage": 1
+  },
+  {
+    "key": "UI_backButtonTooltip",
+    "original": "Discard changes made to mods and go back to the main menu.",
+    "translation": "放弃更改并返回主菜单。",
+    "stage": 1
+  },
+  {
+    "key": "UI_helpButton",
+    "original": "HELP",
+    "translation": "帮助说明",
+    "stage": 1
+  },
+  {
+    "key": "UI_helpPanelText",
+    "original": "Map Mod Manager is a tool for identifying cell conflicts between map mods.\\\\n\\\\nWhile conflicts can work with certain maps and careful load orders, it isn't always recommended. Conflicts with vanilla cells are okay, if you don't mind overriding vanilla towns. \\\\n\\\\nHover your mouse over any cell in the grid to tell you what maps are occupying that cell.\\\\n\\\\nGreen and blue cells are the vanilla map.\\\\nPurple cells are map mods that don't have a conflict.\\\\nYellow cells are map mods that override a vanilla area (town).\\\\nRed cells are map mods that conflict with each other.\\\\n\\\\nThe list on the right shows map mods available on the workshop. Select them to show them on the cell grid. If you aren't subscribed or want more information, select the steam icon next to the map name. If you subscribe to a new map, you'll need to restart the game.\\\\n\\\\nThe lists on the left show map mods you're subscribed to and their dependencies. Select them to show them on the cell grid. Toggle them by clicking the checkbox next to the map name. Dependencies appear as you select and toggle maps; hover over a dependency to show if it is required by an active mod, a selected and subscribed mod, or a selected mod you aren't subscribed to. If a dependency is red, you aren't subscribed to it.\\\\n\\\\nAdjust the load order by using the 'Move' buttons underneath the list of subscribed map mods. Generally, you won't need to if cells don't conflict. If cells do conflict, check the Steam Workshop page of the conflicting map mods for advice on load orders.\\\\n\\\\nExport will generate a text file with the selected maps, dependencies and the required multiplayer data to paste into your server config file. File is located in: C:\\Users\\User\\Zomboid\\Lua\\path\\\\n\\\\nButtons have tooltips to tell you exactly what they do.",
+    "translation": "地图模组管理器 (Map Mod Manager) 是一款用于识别地图模组之间单元格冲突的工具.\\\\n\\\\n",
+    "stage": 1
+  },
+  {
+    "key": "UI_increaseGridButton",
+    "original": "INCREASE GRID",
+    "translation": "扩大网格",
+    "stage": 1
+  },
+  {
+    "key": "UI_modLoadOrder",
+    "original": "Mod Load Order",
+    "translation": "模组加载顺序",
+    "stage": 1
+  },
+  {
+    "key": "UI_nextButton",
+    "original": "NEXT",
+    "translation": "下一页",
+    "stage": 1
+  },
+  {
+    "key": "UI_prevButton",
+    "original": "PREV",
+    "translation": "上一页",
+    "stage": 1
+  },
+  {
+    "key": "UI_subscribedMapModsLabel",
+    "original": "Subscribed Map Mods",
+    "translation": "已订阅地图模组",
+    "stage": 1
+  }
+]

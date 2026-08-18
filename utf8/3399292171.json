@@ -1,0 +1,452 @@
+[
+  {
+    "key": "IGUI_BathroomNeed",
+    "original": "Bathroom Need",
+    "translation": "如厕需求",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Beautiful",
+    "original": "Beautiful",
+    "translation": "美观",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BeautyNeed",
+    "original": "Beauty",
+    "translation": "美观度",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Boredom",
+    "original": "Boredom",
+    "translation": "无聊",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CarryWeight",
+    "original": "Carry Weight",
+    "translation": "负重",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Clean",
+    "original": "Clean",
+    "translation": "清洁",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ComfortNeed",
+    "original": "Comfort",
+    "translation": "舒适度",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Dirty",
+    "original": "Dirty",
+    "translation": "肮脏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Drunkenness",
+    "original": "Drunkenness",
+    "translation": "醉酒度",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Endurance",
+    "original": "Endurance",
+    "translation": "耐力",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Fatigue",
+    "original": "Fatigue",
+    "translation": "疲劳",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Fitness",
+    "original": "Fitness",
+    "translation": "体能",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Health",
+    "original": "Health",
+    "translation": "健康",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Hunger",
+    "original": "Hunger",
+    "translation": "饥饿",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HygieneNeed",
+    "original": "Hygiene",
+    "translation": "卫生",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Pain",
+    "original": "Pain",
+    "translation": "疼痛",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Panic",
+    "original": "Panic",
+    "translation": "恐慌",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sanity",
+    "original": "Sanity",
+    "translation": "理智",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sickness",
+    "original": "Sickness",
+    "translation": "疾病",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Stress",
+    "original": "Stress",
+    "translation": "压力",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Temperature",
+    "original": "Temperature",
+    "translation": "体温",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Temperature_Units",
+    "original": "°C",
+    "translation": "°C",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Thirst",
+    "original": "Thirst",
+    "translation": "口渴",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Ugly",
+    "original": "Ugly",
+    "translation": "丑陋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Uncomfortable",
+    "original": "Uncomfortable",
+    "translation": "不适",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Urgent",
+    "original": "Urgent",
+    "translation": "紧急",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VeryComfortable",
+    "original": "Very Comfortable",
+    "translation": "非常舒适",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Weight",
+    "original": "Weight",
+    "translation": "体重",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Weight_Units",
+    "original": "kg",
+    "translation": "kg",
+    "stage": 1
+  },
+  {
+    "key": "Stiffness_Foot_L",
+    "original": "Left Foot Stiffness",
+    "translation": "左脚僵硬",
+    "stage": 1
+  },
+  {
+    "key": "Stiffness_Foot_R",
+    "original": "Right Foot Stiffness",
+    "translation": "右脚僵硬",
+    "stage": 1
+  },
+  {
+    "key": "Stiffness_ForeArm_L",
+    "original": "Left Forearm Stiffness",
+    "translation": "左前臂僵硬",
+    "stage": 1
+  },
+  {
+    "key": "Stiffness_ForeArm_R",
+    "original": "Right Forearm Stiffness",
+    "translation": "右前臂僵硬",
+    "stage": 1
+  },
+  {
+    "key": "Stiffness_Hand_L",
+    "original": "Left Hand Stiffness",
+    "translation": "左手僵硬",
+    "stage": 1
+  },
+  {
+    "key": "Stiffness_Hand_R",
+    "original": "Right Hand Stiffness",
+    "translation": "右手僵硬",
+    "stage": 1
+  },
+  {
+    "key": "Stiffness_Head",
+    "original": "Head Stiffness",
+    "translation": "头部僵硬",
+    "stage": 1
+  },
+  {
+    "key": "Stiffness_LowerLeg_L",
+    "original": "Left Shin Stiffness",
+    "translation": "左小腿僵硬",
+    "stage": 1
+  },
+  {
+    "key": "Stiffness_LowerLeg_R",
+    "original": "Right Shin Stiffness",
+    "translation": "右小腿僵硬",
+    "stage": 1
+  },
+  {
+    "key": "Stiffness_Neck",
+    "original": "Neck Stiffness",
+    "translation": "颈部僵硬",
+    "stage": 1
+  },
+  {
+    "key": "Stiffness_Torso_Lower",
+    "original": "Lower Torso Stiffness",
+    "translation": "下躯干僵硬",
+    "stage": 1
+  },
+  {
+    "key": "Stiffness_Torso_Upper",
+    "original": "Upper Torso Stiffness",
+    "translation": "上躯干僵硬",
+    "stage": 1
+  },
+  {
+    "key": "Stiffness_UpperArm_L",
+    "original": "Left Upper Arm Stiffness",
+    "translation": "左上臂僵硬",
+    "stage": 1
+  },
+  {
+    "key": "Stiffness_UpperArm_R",
+    "original": "Right Upper Arm Stiffness",
+    "translation": "右上臂僵硬",
+    "stage": 1
+  },
+  {
+    "key": "Stiffness_UpperLeg_L",
+    "original": "Left Thigh Stiffness",
+    "translation": "左大腿僵硬",
+    "stage": 1
+  },
+  {
+    "key": "Stiffness_UpperLeg_R",
+    "original": "Right Thigh Stiffness",
+    "translation": "右大腿僵硬",
+    "stage": 1
+  },
+  {
+    "key": "UI_Cancel",
+    "original": "Cancel",
+    "translation": "取消",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_Color_Black",
+    "original": "Black",
+    "translation": "黑色",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_Color_Blue",
+    "original": "Blue",
+    "translation": "蓝色",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_Color_Green",
+    "original": "Green",
+    "translation": "绿色",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_Color_Red",
+    "original": "Red",
+    "translation": "红色",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_Color_White",
+    "original": "White",
+    "translation": "白色",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_Color_Yellow",
+    "original": "Yellow",
+    "translation": "黄色",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_ConfigureKey",
+    "original": "Configure Hotkey",
+    "translation": "设置快捷键",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_DisableFade",
+    "original": "Disable Fade Effect",
+    "translation": "禁用淡出效果",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_DisableOutline",
+    "original": "Disable Outline",
+    "translation": "禁用轮廓",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_EnableFade",
+    "original": "Enable Fade Effect",
+    "translation": "启用淡出效果",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_EnableOutline",
+    "original": "Enable Outline",
+    "translation": "启用轮廓",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_FontSize",
+    "original": "Font Size",
+    "translation": "字体大小",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_Hide",
+    "original": "Hide ",
+    "translation": "隐藏 ",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_HideAll",
+    "original": "Hide All Stats",
+    "translation": "隐藏全部状态",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_Lock",
+    "original": "Lock Window",
+    "translation": "锁定窗口",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_ManageBars",
+    "original": "Manage Bars",
+    "translation": "管理状态条",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_OutlineColor",
+    "original": "Color",
+    "translation": "颜色",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_OutlineSettings",
+    "original": "Outline Settings",
+    "translation": "轮廓设置",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_OutlineThickness",
+    "original": "Thickness",
+    "translation": "粗细",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_PressKey",
+    "original": "Press any key to set the new hotkey...",
+    "translation": "按下任意键设置新快捷键...",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_Presskey",
+    "original": "Press key",
+    "translation": "按键",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_RestoreAll",
+    "original": "Restore All Bars",
+    "translation": "恢复全部状态条",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_RestoreThis",
+    "original": "Restore ",
+    "translation": "恢复 ",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_Separate",
+    "original": "Separate ",
+    "translation": "分离 ",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_Show",
+    "original": "Show ",
+    "translation": "显示 ",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_ShowAll",
+    "original": "Show All Stats",
+    "translation": "显示所有状态",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_ToggleVisibility",
+    "original": "Show/Hide Stats",
+    "translation": "显示/隐藏状态",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_Unlock",
+    "original": "Unlock Window",
+    "translation": "解锁窗口",
+    "stage": 1
+  },
+  {
+    "key": "UI_StatsMenu_VisibilityOptions",
+    "original": "Visibility Options",
+    "translation": "可见性选项",
+    "stage": 1
+  }
+]

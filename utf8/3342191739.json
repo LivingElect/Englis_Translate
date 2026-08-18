@@ -1,0 +1,434 @@
+[
+  {
+    "key": "IGUI_PlayerText_AmDeaf1",
+    "original": "I am deaf!",
+    "translation": "我耳朵聋了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_AmDeaf2",
+    "original": "I can't hear anything anyway...",
+    "translation": "反正我什么也听不见...",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_AmDeaf3",
+    "original": "This won't cure my deafness...",
+    "translation": "这治不好我的耳聋...",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_CantReadYet",
+    "original": "I can't read this yet.",
+    "translation": "我还不能阅读这本杂志. ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AxeManMag",
+    "original": "The Uncanny Axe Man",
+    "translation": "特质杂志 - 伐木工",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BurglarMag",
+    "original": "Guide to Unethical Borrowing",
+    "translation": "特质杂志 - 窃贼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DextrousMag",
+    "original": "Nimble Hands",
+    "translation": "特质杂志 - 眼疾手快",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FastLearnerMag",
+    "original": "Guide to Efficient Learning",
+    "translation": "特质杂志 - 学习神速",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FastReaderMag",
+    "original": "The Art of Speed Reading",
+    "translation": "特质杂志 - 阅读神速",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GracefulMag",
+    "original": "Guide to Grace",
+    "translation": "特质杂志 - 身轻如燕",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HandyMag",
+    "original": "Handyman's Guide",
+    "translation": "特质杂志 - 巧手良工",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.InconspicuousMag",
+    "original": "Don't Look at Me!",
+    "translation": "特质杂志 - 毫不起眼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KeenHearingMag",
+    "original": "What's That Noise?",
+    "translation": "特质杂志 - 听觉灵敏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.NutritionistMag",
+    "original": "Dummy's Quick Guide to Nutrition",
+    "translation": "特质杂志 - 营养学家",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.OrganizedMag",
+    "original": "Neat N' Tidy!",
+    "translation": "特质杂志 - 井井有条",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.OutdoorsmanMag",
+    "original": "Bush Camping Extraordinaire",
+    "translation": "特质杂志 - 户外专家",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SpeedDemonMag",
+    "original": "Demon Behind the Wheel",
+    "translation": "特质杂志 - 超速狂魔",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_GTMAxeManTrait",
+    "original": "Axe Man Trait",
+    "translation": "伐木工特性",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_GTMBurglarTrait",
+    "original": "Burglar Trait",
+    "translation": "窃贼特性",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_GTMDextrousTrait",
+    "original": "Dextrous Trait",
+    "translation": "眼疾手快特性",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_GTMFastLearnerTrait",
+    "original": "Fast Learner Trait",
+    "translation": "学习神速特性",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_GTMFastReaderTrait",
+    "original": "Fast Reader Trait",
+    "translation": "阅读神速特性",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_GTMGracefulTrait",
+    "original": "Graceful Trait",
+    "translation": "身轻如燕特性",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_GTMHandyTrait",
+    "original": "Handy Trait",
+    "translation": "巧手良工特性",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_GTMInconspicuousTrait",
+    "original": "Inconspicuous Trait",
+    "translation": "毫不起眼特性",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_GTMKeenHearingTrait",
+    "original": "Keen Hearing Trait",
+    "translation": "听觉灵敏特性",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_GTMNutritionistTrait",
+    "original": "Nutritionist Trait",
+    "translation": "营养学家特性",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_GTMOrganizedTrait",
+    "original": "Organized Trait",
+    "translation": "井井有条特性",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_GTMOutdoorsmanTrait",
+    "original": "Outdoorsman Trait",
+    "translation": "户外专家特性",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_GTMSpeedDemonTrait",
+    "original": "Speed Demon Trait",
+    "translation": "超速狂魔特性",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags",
+    "original": "Gyde's Trait Magazines",
+    "translation": "Gyde的特质杂志",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_DaysBeforeRead",
+    "original": "Days Before Readable",
+    "translation": "阅读特质杂志等待天数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_DaysBeforeRead_tooltip",
+    "original": "Amount of days before trait magazines can be read, maximum value is 1 year.",
+    "translation": "特质杂志可阅读前需要等待的天数, 最大值是1年. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_ReadDelete",
+    "original": "Consumable Magazines",
+    "translation": "一次性杂志",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_ReadDelete_tooltip",
+    "original": "If enabled, magazines are 1-time use. Reading a magazine will consume the item and remove it from your inventory.",
+    "translation": "启用后，杂志将变为一次性用品。阅读杂志会消耗该物品，并从你的物品栏中移除。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_ReadRemove",
+    "original": "Remove Traits On Read",
+    "translation": "阅读时移除特质",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_ReadRemove_tooltip",
+    "original": "Reading a trait magazine will remove the associated trait if the player has it.",
+    "translation": "阅读特质杂志将移除玩家拥有的相关特质. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_ReplaceTraits",
+    "original": "Replace Negative Traits",
+    "translation": "替换负面特质",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_ReplaceTraits_tooltip",
+    "original": "Reading a trait magazine removes the negative trait and adds the positive counterpart (e.g. Disorganized/Organized). By default, it only removes the negative trait without adding the positive one.",
+    "translation": "阅读特质杂志可以移除负面特质并添加正面对应特质 (例如: 杂乱无章/井井有条). 默认情况下, 它只移除负面特质, 不添加正面特质. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnAxeMan",
+    "original": "\\\"Axe Man\\\" Magazine Spawns",
+    "translation": "生成特质杂志 - 伐木工",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnAxeMan_tooltip",
+    "original": "Disable to stop Axe Man magazine from spawning in game.\\n\\nTrait Description:\\nSwing axes 25% faster (combat and tree cutting).",
+    "translation": "禁用后, 游戏中将不再生成特质杂志 - 伐木工. \\n\\n特质描述: \\n挥斧速度提高25% (战斗和砍树). ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnBurglar",
+    "original": "\\\"Burglar\\\" Magazine Spawns",
+    "translation": "生成特质杂志 - 窃贼",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnBurglar_tooltip",
+    "original": "Disable to stop Burglar magazine from spawning in game.\\n\\nTrait Description:\\nCan hotwire vehicles and has less chance of breaking the lock of a window when forced open.",
+    "translation": "禁用后, 游戏中将不再生成特质杂志 - 窃贼. \\n\\n特质描述: \\n可以短接车辆, 并且在强行打开窗户时破坏锁的几率较小. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnDextrous",
+    "original": "\\\"Dextrous\\\" Magazine Spawns",
+    "translation": "生成特质杂志 - 眼疾手快",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnDextrous_tooltip",
+    "original": "Disable to stop Dextrous magazine from spawning in game.\\n\\nTrait Description:\\n50% inventory transferring time.",
+    "translation": "禁用后, 游戏中将不再生成特质杂志 - 眼疾手快. \\n\\n特质描述: \\n50%的库存转移时间. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnFastLearner",
+    "original": "\\\"Fast Learner\\\" Magazine Spawns",
+    "translation": "生成特质杂志 - 学习神速",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnFastLearner_tooltip",
+    "original": "Disable to stop Fast Learner magazine from spawning in game.\\n\\nTrait Description:\\n130% XP for all skills except Strength and Fitness.",
+    "translation": "禁用后, 游戏中将不再生成特质杂志 - 学习神速. \\n\\n特质描述: \\n除了力量和体格技能外, 所有技能的XP提高130%. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnFastReader",
+    "original": "\\\"Fast Reader\\\" Magazine Spawns",
+    "translation": "生成特质杂志 - 阅读神速 ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnFastReader_tooltip",
+    "original": "Disable to stop Fast Reader magazine from spawning in game.\\n\\nTrait Description:\\n130% reading speed.",
+    "translation": "禁用后, 游戏中将不再生成特质杂志 - 阅读神速. \\n\\n特质描述: \\n阅读速度提高130%. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnGraceful",
+    "original": "\\\"Graceful\\\" Magazine Spawns",
+    "translation": "生成特质杂志 - 身轻如燕",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnGraceful_tooltip",
+    "original": "Disable to stop Graceful magazine from spawning in game.\\n\\nTrait Description:\\n60% footsteps sound radius.\\n90% chance to trip while run/sprint vaulting a low fence or lunging zombies.",
+    "translation": "禁用后, 游戏中将不再生成特质杂志 - 身轻如燕. \\n\\n特质描述: \\n60%的脚步声半径. \\n90%的几率在跑步/冲刺翻越低矮围栏或猛冲僵尸时摔倒. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnHandy",
+    "original": "\\\"Handy\\\" Magazine Spawns",
+    "translation": "生成特质杂志 - 巧手良工 ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnHandy_tooltip",
+    "original": "Disable to stop Handy magazine from spawning in game.\\n\\nTrait Description:\\n+100HP to all constructions.\\nIncreases building speed (≈11%).",
+    "translation": "禁用后, 游戏中将不再生成特质杂志 - 巧手良工 . \\n\\n特质描述: \\n所有建筑的生命值增加100HP. \\n提高建筑速度 (约11%). ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnInconspicuous",
+    "original": "\\\"Inconspicuous\\\" Magazine Spawns",
+    "translation": "生成特质杂志 - 毫不起眼",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnInconspicuous_tooltip",
+    "original": "Disable to stop Inconspicuous magazine from spawning in game.\\n\\nTrait Description:\\n50% chance of zombies spotting you.",
+    "translation": "禁用后, 游戏中将不再生成特质杂志 - 毫不起眼. \\n\\n特质描述: \\n50%的几率被僵尸发现. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnKeenHearing",
+    "original": "\\\"Keen Hearing\\\" Magazine Spawns",
+    "translation": "生成特质杂志 - 听觉灵敏",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnKeenHearing_tooltip",
+    "original": "Disable to stop Keen Hearing magazine from spawning in game.\\n\\nTrait Description:\\n200% perception radius. Zombies that approach from behind will be visible much earlier.",
+    "translation": "禁用后, 游戏中将不再生成特质杂志 - 听觉灵敏. \\n\\n特质描述: \\n200%的感知半径. 更早的发现背后的僵尸. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnNutritionist",
+    "original": "\\\"Nutritionist\\\" Magazine Spawns",
+    "translation": "生成特质杂志 - 营养学家 ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnNutritionist_tooltip",
+    "original": "Disable to stop Nutritionist magazine from spawning in game.\\n\\nTrait Description:\\nAllows the player to see the nutritional values of any food, even those that aren\\\"t packaged.",
+    "translation": "禁用后, 游戏中将不再生成特质杂志 - 营养学家. \\n\\n特质描述: \\n允许玩家查看任何食物的营养值, 即便是没有包装的食物. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnOrganized",
+    "original": "\\\"Organized\\\" Magazine Spawns",
+    "translation": "生成特质杂志 - 井井有条",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnOrganized_tooltip",
+    "original": "Disable to stop Organized magazine from spawning in game.\\n\\nTrait Description:\\n130% capacity for all containers, including boxes, cupboards and cars.",
+    "translation": "禁用后, 游戏中将不再生成特质杂志 - 井井有条. n\\n特质描述: \\n所有容器的容量提高130%, 包括箱子、橱柜和汽车. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnOutdoorsman",
+    "original": "\\\"Outdoorsman\\\" Magazine Spawns",
+    "translation": "生成特质杂志 - 户外专家 ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnOutdoorsman_tooltip",
+    "original": "Disable to stop Outdoorsman magazine from spawning in game.\\n\\nTrait Description:\\n10% chance of catching a cold. 1% or 1.25% chance of getting scratched/lacerated while Walking or Running through trees. Start a fire on campfires with Notched Plank faster.",
+    "translation": "禁用后, 游戏中将不再生成特质杂志 - 户外专家 . \\n\\n特质描述: \\n感冒的几率为10%. 在步行或跑步穿过树木时, 被刮伤或割伤的几率为1%或1.25%. 在篝火上使用刻痕木板更快地点火. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnRate",
+    "original": "Magazine Spawn Rate",
+    "translation": "特质杂志生成率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnRate_option1",
+    "original": "Very Low",
+    "translation": "非常低",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnRate_option2",
+    "original": "Low",
+    "translation": "低",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnRate_option3",
+    "original": "Default",
+    "translation": "默认",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnRate_option4",
+    "original": "High",
+    "translation": "高",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnRate_option5",
+    "original": "Very High",
+    "translation": "非常高",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnRate_tooltip",
+    "original": "Change the frequency of magazine spawns. Refer to workshop page for more information.",
+    "translation": "改变特质杂志生成率. 更多信息请参考创意工坊页面",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnSpeedDemon",
+    "original": "\\\"Speed Demon\\\" Magazine Spawns",
+    "translation": "生成特质杂志 - 超速狂魔",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GydeTraitMags_SpawnSpeedDemon_tooltip",
+    "original": "Disable to stop Speed Demon magazine from spawning in game.\\n\\nTrait Description:\\n200% Gear switching speed, 115% top speed for all vehicles.",
+    "translation": "禁用后, 游戏中将不再生成特质杂志 - 超速狂魔 . \\n\\n特质描述: \\n档位切换速度提高200%, 所有载具的最高速度提高115%. ",
+    "stage": 1
+  }
+]

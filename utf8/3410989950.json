@@ -1,0 +1,68 @@
+[
+  {
+    "key": "Sandbox_TrueCrawl",
+    "original": "True Crawl",
+    "translation": "真实爬行",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueCrawl_CrawlUnderVehiclesEnable",
+    "original": "Crawl Under Vehicles",
+    "translation": "在车辆下方爬行",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueCrawl_CrawlUnderVehiclesEnable_tooltip",
+    "original": "Toggles the ability to Crawl under Vehicles. (YOU MUST BE CRAWLING!) [Default is True, Default Key is X]. ",
+    "translation": "开关在车辆下方爬行的能力. (必须先启用爬行!) [默认开启, 默认按键为 X]. ",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_TrueCrawlUnder_Key",
+    "original": "Crawl Under",
+    "translation": "在车辆下方爬行的按键",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_TrueCrawl_Key",
+    "original": "Crawl Key",
+    "translation": "爬行按键",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueCrawl_AimBonusEnable",
+    "original": "======Original Text Missing====",
+    "translation": "启用瞄准加成",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_TrueCrawl_AimBonusEnable_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "开关俯卧瞄准加成. [默认开启]",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_TrueCrawl_AimingCritChanceBonusWhileProne",
+    "original": "======Original Text Missing====",
+    "translation": "俯卧暴击几率加成",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_TrueCrawl_AimingCritChanceBonusWhileProne_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "设置俯卧瞄准时获得的暴击几率加成. [默认为 50]",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_TrueCrawl_AimingHitChanceBonusWhileProne",
+    "original": "======Original Text Missing====",
+    "translation": "俯卧命中几率加成",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_TrueCrawl_AimingHitChanceBonusWhileProne_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "设置俯卧瞄准时获得的命中几率加成. [默认为 50]",
+    "stage": 2
+  }
+]

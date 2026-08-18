@@ -1,0 +1,44 @@
+[
+  {
+    "key": "ItemName_BicPen.BicPen",
+    "original": "BIC 4-Color Pen",
+    "translation": "四色圆珠笔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BicPen.ComicBicPen",
+    "original": "Comically Large BIC 4-Color Pen (Bicscalibur)",
+    "translation": "滑稽大号笔",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BicPen",
+    "original": "A 4-color pen for writing on the map.",
+    "translation": "一支完好的四色圆珠笔.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ComicBicPen",
+    "original": "A Comically large BIC Pen.<br>Whilst its size may be amusing, Bicscalibur is no joke.<br>This hulking item was forged in the fire of one million Bic lighters,<br>crafted from the steel of 10,000 Bic razor blades.<br>It can also write on paper and the map.",
+    "translation": "一支滑稽的大号笔.  <br>虽然它的大小可能很有趣, 但可不是玩笑<br>这件巨大的物品是在一百万个打火机的火焰中锻造而成, <br>由一万个剃刀刀片的钢制成<br>它也可以在纸上写字.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Map_NeedBicPen",
+    "original": "You need a 4-color BIC pen",
+    "translation": "你需要一支四色圆珠笔",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BicPen",
+    "original": "======Original Text Missing====",
+    "translation": "四色笔",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_BicPen_EasterEggToggle",
+    "original": "======Original Text Missing====",
+    "translation": "允许 (非常罕见的) 滑稽大号笔 (武器) 生成吗?",
+    "stage": 2
+  }
+]

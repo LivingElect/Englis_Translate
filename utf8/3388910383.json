@@ -1,0 +1,182 @@
+[
+  {
+    "key": "ItemName_Base.ahzfitnessarms",
+    "original": "Fitness Compression Sleeves",
+    "translation": "运动紧身袖套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ahzfitnessbra",
+    "original": "Fitness Compression Bra",
+    "translation": "运动紧身胸罩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ahzfitnesspants",
+    "original": "Fitness Compression Underpants",
+    "translation": "运动紧身内裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ahzfitnesssocks",
+    "original": "Fitness Compression Stockings",
+    "translation": "运动紧身丝袜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ahzpleatedminiskirt",
+    "original": "Pleated Miniskirt",
+    "translation": "百褶迷你裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ahzpleatedminiskirt_t",
+    "original": "Pleated Miniskirt (T)",
+    "translation": "百褶迷你裙 (T)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ahzpleatedminiskirt_t_plaid1",
+    "original": "Pleated Miniskirt 1 (T)",
+    "translation": "百褶迷你裙1 (T)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ahzpleatedminiskirt_t_plaid2",
+    "original": "Pleated Miniskirt 2 (T)",
+    "translation": "百褶迷你裙2 (T)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ahzshortpleatedskirt",
+    "original": "Short Pleated Skirt",
+    "translation": "短款百褶裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ahzshortpleatedskirt_close",
+    "original": "Short Pleated Skirt (Tight)",
+    "translation": "短款百褶裙 (紧身)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ahzshortpleatedskirt_t",
+    "original": "Short Pleated Skirt (T)",
+    "translation": "短款百褶裙 (T)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ahzshortpleatedskirt_t_close",
+    "original": "Short Pleated Skirt (T) (Tight)",
+    "translation": "短款百褶裙 (T) (紧身)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ahzshortpleatedskirt_t_plaid1",
+    "original": "Short Pleated Plaid Skirt 1 (T)",
+    "translation": "短款格子百褶裙1 (T)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ahzshortpleatedskirt_t_plaid1_close",
+    "original": "Short Pleated Plaid Skirt 1 (T) (Tight)",
+    "translation": "短款格子百褶裙1 (T) (紧身)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ahzshortpleatedskirt_t_plaid2",
+    "original": "Short Pleated Plaid Skirt 2 (T)",
+    "translation": "短款格子百褶裙2 (T)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ahzshortpleatedskirt_t_plaid2_close",
+    "original": "Short Pleated Plaid Skirt 2 (T) (Tight)",
+    "translation": "短款格子百褶裙2 (T) (紧身)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ahztoplongsleeve",
+    "original": "Long Sleeve Croptop",
+    "translation": "长袖露脐上衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ahztoplongsleevecut",
+    "original": "Long Sleeve Croptop Cut",
+    "translation": "镂空长袖露脐上衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ahzuwhighwaist_t",
+    "original": "High Waisted Underpants",
+    "translation": "高腰内裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ahzuwtightsshort",
+    "original": "Short Underwear Tights",
+    "translation": "短款打底裤",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ahzshortpleatedskirt_t_close",
+    "original": "======Original Text Missing====",
+    "translation": "带裙撑",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_Loosen Skirt",
+    "original": "======Original Text Missing====",
+    "translation": "不带裙撑",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_ahzshortpleatedskirt_close",
+    "original": "======Original Text Missing====",
+    "translation": "带裙撑",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_ahzshortpleatedskirt_t_plaid2_close",
+    "original": "======Original Text Missing====",
+    "translation": "带裙撑",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_ahzshortpleatedskirt",
+    "original": "======Original Text Missing====",
+    "translation": "带裙撑",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_Tighten Skirt",
+    "original": "======Original Text Missing====",
+    "translation": "不带裙撑",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_ahzshortpleatedskirt_t",
+    "original": "======Original Text Missing====",
+    "translation": "带裙撑",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_ahzshortpleatedskirt_t_plaid1_close",
+    "original": "======Original Text Missing====",
+    "translation": "带裙撑",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_ahzshortpleatedskirt_t_plaid2",
+    "original": "======Original Text Missing====",
+    "translation": "带裙撑",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_ahzshortpleatedskirt_t_plaid1",
+    "original": "======Original Text Missing====",
+    "translation": "带裙撑",
+    "stage": 2
+  }
+]

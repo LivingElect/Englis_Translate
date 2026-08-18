@@ -1,0 +1,608 @@
+[
+  {
+    "key": "BuildAutoButcher",
+    "original": "Build Auto Butcher",
+    "translation": "建造自动屠宰机",
+    "stage": 1
+  },
+  {
+    "key": "BuildCleanConveyorLifter",
+    "original": "Build Clean Conveyor Lifter",
+    "translation": "建造清洁传送带升降机",
+    "stage": 1
+  },
+  {
+    "key": "BuildControlTerminal",
+    "original": "Build Milling Machine Control Terminal",
+    "translation": "建造铣床控制终端",
+    "stage": 1
+  },
+  {
+    "key": "BuildConveyor",
+    "original": "Build Conveyor",
+    "translation": "建造传送带",
+    "stage": 1
+  },
+  {
+    "key": "BuildConveyorCorners",
+    "original": "Build Conveyor Corners",
+    "translation": "建造传送带转角",
+    "stage": 1
+  },
+  {
+    "key": "BuildDarkGreenBarrel",
+    "original": "Build Dark Green Barrel",
+    "translation": "建造深绿色桶",
+    "stage": 1
+  },
+  {
+    "key": "BuildDirtyConveyorLifter",
+    "original": "Build Dirty Conveyor Lifter",
+    "translation": "建造脏污传送带升降机",
+    "stage": 1
+  },
+  {
+    "key": "BuildHeavyConveyor",
+    "original": "Build Heavy Conveyor",
+    "translation": "建造重型传送带",
+    "stage": 1
+  },
+  {
+    "key": "BuildIndustrialConveyorOven",
+    "original": "Build Industrial Conveyor Oven",
+    "translation": "建造工业传送带烤箱",
+    "stage": 1
+  },
+  {
+    "key": "BuildLargeMillingMachine",
+    "original": "Build Large Milling Machine",
+    "translation": "建造大型铣床",
+    "stage": 1
+  },
+  {
+    "key": "BuildLightGreenBarrel",
+    "original": "Build Light Green Barrel",
+    "translation": "建造浅绿色桶",
+    "stage": 1
+  },
+  {
+    "key": "BuildMillingMachineDrumExtension",
+    "original": "Build Milling Machine Drum Extension",
+    "translation": "建造铣床筒仓扩展",
+    "stage": 1
+  },
+  {
+    "key": "BuildMillingMachineEntryConveyor",
+    "original": "Build Milling Machine Entry Conveyor",
+    "translation": "建造铣床入口传送带",
+    "stage": 1
+  },
+  {
+    "key": "BuildMillingMachineTowerExtension",
+    "original": "Build Milling Machine Tower Extension",
+    "translation": "建造铣床塔式扩展",
+    "stage": 1
+  },
+  {
+    "key": "BuildOrangeBarrel",
+    "original": "Build Orange Barrel",
+    "translation": "建造橙色桶",
+    "stage": 1
+  },
+  {
+    "key": "BuildOrangeCautionTile",
+    "original": "Build Orange Caution Tile",
+    "translation": "建造橙色警示地砖",
+    "stage": 1
+  },
+  {
+    "key": "BuildOrangeFramedCautionTile",
+    "original": "Build Orange Framed Caution Tile",
+    "translation": "建造橙色边框警示地砖",
+    "stage": 1
+  },
+  {
+    "key": "BuildOrangeLineCautionTile",
+    "original": "Build Orange Line Caution Tile",
+    "translation": "建造橙色线条警示地砖",
+    "stage": 1
+  },
+  {
+    "key": "BuildOverheadExhaustFan",
+    "original": "Build Overhead Exhaust Fan",
+    "translation": "建造顶部排气扇",
+    "stage": 1
+  },
+  {
+    "key": "BuildOverheadTrack",
+    "original": "Build Overhead Track",
+    "translation": "建造顶部轨道",
+    "stage": 1
+  },
+  {
+    "key": "BuildOverheadTrackLifter",
+    "original": "Build Overhead Track Lifter",
+    "translation": "建造顶部轨道升降机",
+    "stage": 1
+  },
+  {
+    "key": "BuildQuadRoboticArms",
+    "original": "Build Quad Robotic Arms",
+    "translation": "建造四重机械臂",
+    "stage": 1
+  },
+  {
+    "key": "BuildQuadRoboticFluidArms",
+    "original": "Build Quad Robotic Fluid Arms",
+    "translation": "建造四重流体机械臂",
+    "stage": 1
+  },
+  {
+    "key": "BuildQuadRoboticSawArms",
+    "original": "Build Quad Robotic Saw Arms",
+    "translation": "建造四重锯机械臂",
+    "stage": 1
+  },
+  {
+    "key": "BuildRoboticArm",
+    "original": "Build Robotic Arm",
+    "translation": "建造机械臂",
+    "stage": 1
+  },
+  {
+    "key": "BuildRoboticClaw",
+    "original": "Build Robotic Claw",
+    "translation": "建造机械爪",
+    "stage": 1
+  },
+  {
+    "key": "BuildRoboticFluidArm",
+    "original": "Build Robotic Fluid Arm",
+    "translation": "建造流体机械臂",
+    "stage": 1
+  },
+  {
+    "key": "BuildRoboticSawArm",
+    "original": "Build Robotic Saw Arm",
+    "translation": "建造锯机械臂",
+    "stage": 1
+  },
+  {
+    "key": "BuildSawmill",
+    "original": "Build Sawmill",
+    "translation": "建造锯木厂",
+    "stage": 1
+  },
+  {
+    "key": "BuildSawmillConveyor",
+    "original": "Build Sawmill Conveyor",
+    "translation": "建造锯木厂传送带",
+    "stage": 1
+  },
+  {
+    "key": "BuildSiloGenerator",
+    "original": "Build Silo Generator",
+    "translation": "建造筒仓发电机",
+    "stage": 1
+  },
+  {
+    "key": "BuildSmallMillingMachine",
+    "original": "Build Small Milling Machine",
+    "translation": "建造小型铣床",
+    "stage": 1
+  },
+  {
+    "key": "BuildUniversalProductionMachine",
+    "original": "Build Universal Production Machine",
+    "translation": "建造通用生产机器",
+    "stage": 1
+  },
+  {
+    "key": "BuildYellowCautionTile",
+    "original": "Build Yellow Caution Tile",
+    "translation": "建造黄色警示地砖",
+    "stage": 1
+  },
+  {
+    "key": "BuildYellowFramedCautionTile",
+    "original": "Build Yellow Framed Caution Tile",
+    "translation": "建造黄色边框警示地砖",
+    "stage": 1
+  },
+  {
+    "key": "BuildYellowLineCautionTile",
+    "original": "Build Yellow Line Caution Tile",
+    "translation": "建造黄色线条警示地砖",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_Barrel",
+    "original": "Barrel",
+    "translation": "桶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_DarkGreenBarrel",
+    "original": "Dark Green Barrel",
+    "translation": "深绿色桶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_LightGreenBarrel",
+    "original": "Light Green Barrel",
+    "translation": "浅绿色桶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_OrangeBarrel",
+    "original": "Orange Barrel",
+    "translation": "橙色桶",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_autobutcher",
+    "original": "Auto Butcher",
+    "translation": "自动屠宰机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_conveyor",
+    "original": "Conveyor",
+    "translation": "传送带",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_conveyorcorner",
+    "original": "Conveyor Corner",
+    "translation": "传送带转角",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_conveyorlifter",
+    "original": "Conveyor Lifter",
+    "translation": "传送带升降机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_heavyconveyor",
+    "original": "Heavy Conveyor",
+    "translation": "重型传送带",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_industrialconveyoroven",
+    "original": "Industrial Conveyor Oven",
+    "translation": "工业传送带烤箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_millingmachine",
+    "original": "Milling Machine",
+    "translation": "铣床",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_millingmachinedrumextension",
+    "original": "Milling Machine Drum Extension",
+    "translation": "铣床筒仓扩展",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_millingmachineentry",
+    "original": "Milling Machine Entry",
+    "translation": "铣床入口",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_millingmachinetowerextension",
+    "original": "Milling Machine Tower Extension",
+    "translation": "铣床塔式扩展",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_sawmill",
+    "original": "Saw Mill",
+    "translation": "锯木厂",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_sawmillconveyor",
+    "original": "Saw Mill Conveyor",
+    "translation": "锯木厂传送带",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_universalproductionmachine",
+    "original": "Universal Production Machine",
+    "translation": "通用生产机器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FactoryPieces.FPCNCandMeMagazine",
+    "original": "Factory Life Magazine Volume 2: CNC & Me!",
+    "translation": "工厂生活杂志 第2卷：CNC与我！",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FactoryPieces.FPConveyourselfMagazine",
+    "original": "Factory Life Magazine Volume 1: Go Conveyourself!",
+    "translation": "工厂生活杂志 第1卷：传送带自建指南！",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FactoryPieces.FPGreenOvenSiloGeneratorDesignManual",
+    "original": "Green Oven Silo Generator Design Manual",
+    "translation": "绿色烤箱筒仓发电机设计手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FactoryPieces.FPISawItAllMagazine",
+    "original": "Factory Life Magazine Volume 3: I SAW it all!",
+    "translation": "工厂生活杂志 第3卷：我见识过一切！",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FactoryPieces.FPSortingOutYourLifeMagazine",
+    "original": "Factory Life Magazine Volume 4: Sorting out your life!",
+    "translation": "工厂生活杂志 第4卷：整理你的人生！",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPAutoButcher",
+    "original": "A machine for the automatic butchering of animals.",
+    "translation": "用于自动屠宰动物的机器。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPBarrel",
+    "original": "A barrel for storing fluids.",
+    "translation": "用于储存液体的桶。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPCNCandMeMagazine",
+    "original": "A magazine that teaches the reader how to create and operate CNC milling machines.",
+    "translation": "一本杂志，教读者如何创建和操作CNC铣床。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPControlTerminal",
+    "original": "Terminal used to control up to three milling machines indirectly.",
+    "translation": "用于间接控制最多三台铣床的终端。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPConveyor",
+    "original": "Factory conveyor for moving materials.",
+    "translation": "工厂传送带，用于移动材料。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPConveyorCorner",
+    "original": "Factory conveyor for moving materials around corners.",
+    "translation": "工厂传送带，用于在拐角处移动材料。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPConveyorLifter",
+    "original": "Factory conveyor for moving materials up and down floors.",
+    "translation": "工厂传送带，用于在楼层之间上下移动材料。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPConveyourselfMagazine",
+    "original": "A magazine that teaches the reader how to create and operate conveyor belts.",
+    "translation": "一本杂志，教读者如何创建和操作传送带。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPHeavyConveyor",
+    "original": "Factory conveyor for moving heavier materials.",
+    "translation": "工厂传送带，用于移动较重的材料。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPISawItAllMagazine",
+    "original": "A magazine that teaches the reader how to create and operate saw mills.",
+    "translation": "一本杂志，教读者如何创建和操作锯木厂。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPIndustrialConveyorOven",
+    "original": "Factory conveyor for cooking food.",
+    "translation": "工厂传送带，用于烹饪食物。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPLargeMillingMachine",
+    "original": "Large milling machine for producing and modifying items.",
+    "translation": "大型铣床，用于生产和修改物品。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPMillingMachineDrumExtension",
+    "original": "Hopper that needs to be placed next to milling machines for input items.",
+    "translation": "料斗，需要放置在铣床旁边以输入物品。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPMillingMachineEntryConveyor",
+    "original": "Factory conveyor entry and exit for milling machines.",
+    "translation": "工厂传送带入口和出口，用于铣床。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPMillingMachineTowerExtension",
+    "original": "Tower cabinet that needs to be placed next to milling machines for input items.",
+    "translation": "塔式柜，需要放置在铣床旁边以输入物品。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPOrangeCautionTile",
+    "original": "A tile overlay that promotes safety in the work place.",
+    "translation": "一种瓷砖覆盖层，用于促进工作场所的安全。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPOrangeFramedCautionTile",
+    "original": "A tile overlay that promotes safety in the work place.",
+    "translation": "一种瓷砖覆盖层，用于促进工作场所的安全。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPOrangeLineCautionTile",
+    "original": "A tile overlay that promotes safety in the work place.",
+    "translation": "一种瓷砖覆盖层，用于促进工作场所的安全。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPOverheadExhaustFan",
+    "original": "Overhead fan for exhausting harmful fumes.",
+    "translation": "顶部风扇，用于排出有害烟雾。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPOverheadTrack",
+    "original": "Tracks for a moving material lifter in factory production.",
+    "translation": "用于工厂生产中移动材料升降机的轨道。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPOverheadTrackLifter",
+    "original": "Track based material lifter for factory production.",
+    "translation": "基于轨道的材料升降机，用于工厂生产。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPQuadRoboticArms",
+    "original": "A set of robotic arms used to move and manipulate materials on a factory production line.",
+    "translation": "一组机械臂，用于在工厂生产线上移动和操作材料。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPQuadRoboticFluidArms",
+    "original": "A set of robotic arms used to move and manipulate liquids on a factory production line.",
+    "translation": "一组机械臂，用于在工厂生产线上移动和操作液体。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPQuadRoboticSawArms",
+    "original": "A set of robotic arms used to saw materials on a factory production line.",
+    "translation": "一组机械臂，用于在工厂生产线上锯切材料。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPRoboticArm",
+    "original": "Robotic Arm used to move and manipulate materials on a factory production line.",
+    "translation": "机械臂，用于在工厂生产线上移动和操作材料。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPRoboticClaw",
+    "original": "Robotic Arm used to move and manipulate materials on a factory production line.",
+    "translation": "机械臂，用于在工厂生产线上移动和操作材料。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPRoboticFluidArm",
+    "original": "Robotic Arm used to move and manipulate fluids on a factory production line.",
+    "translation": "机械臂，用于在工厂生产线上移动和操作液体。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPRoboticSawArm",
+    "original": "Robotic Arm used to saw materials on a factory production line.",
+    "translation": "机械臂，用于在工厂生产线上锯切材料。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPSawmill",
+    "original": "Factory sawmill for roughly cutting materials.",
+    "translation": "工厂锯木厂，用于粗略切割材料。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPSawmillConveyor",
+    "original": "Factory conveyor for moving materials for a sawmill.",
+    "translation": "工厂传送带，用于为锯木厂移动材料。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPSiloGenerator",
+    "original": "Large power supply. Place in or near safehouse and connect. Requires high Electrical level and is fuelled with gas cans. Same range as a portable generator without the toxic fumes as this model is ventilated.",
+    "translation": "大型电源。放置在安全屋内或附近并连接。需要高电气水平，并使用汽油罐作为燃料。与便携式发电机相同的范围，但没有有毒烟雾，因为此型号是通风的。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPSmallMillingMachine",
+    "original": "Small milling machine for producing and modifying items.",
+    "translation": "小型铣床，用于生产和修改物品。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPSortingOutYourLifeMagazine",
+    "original": "A magazine that teaches the reader how to create and operate machines used to sort materials.",
+    "translation": "一本杂志，教读者如何创建和操作用于分类材料的机器。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPUniversalProductionMachine",
+    "original": "The Universal Production Machine(UPM) is used for many tasks including sorting incoming materials by category.",
+    "translation": "通用生产机器 (UPM) 用于多种任务，包括按类别分类传入的材料。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPVehicleLiftFloor",
+    "original": "Floor part of the vehicle lift.",
+    "translation": "车辆升降机的地板部分。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPVehicleLiftFloorEndcap",
+    "original": "Floor endcap part of the vehicle lift.",
+    "translation": "车辆升降机的地板端盖部分。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPVehicleLiftFloorMiddle",
+    "original": "Floor middle part of the vehicle lift.",
+    "translation": "车辆升降机的地板中间部分。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPVehicleLiftOverhead",
+    "original": "Overhead part of the vehicle lift.",
+    "translation": "车辆升降机的顶部部分。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPVehicleLiftOverheadEndcap",
+    "original": "Overhead upright part of the vehicle lift.",
+    "translation": "车辆升降机的顶部直立部分。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPVehicleLiftOverheadMiddle",
+    "original": "Overhead middle part of the vehicle lift.",
+    "translation": "车辆升降机的顶部中间部分。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPYellowCautionTile",
+    "original": "A tile overlay that promotes safety in the work place.",
+    "translation": "一种瓷砖覆盖层，用于促进工作场所的安全。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPYellowFramedCautionTile",
+    "original": "A tile overlay that promotes safety in the work place.",
+    "translation": "一种瓷砖覆盖层，用于促进工作场所的安全。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FPYellowLineCautionTile",
+    "original": "A tile overlay that promotes safety in the work place.",
+    "translation": "一种瓷砖覆盖层，用于促进工作场所的安全。",
+    "stage": 1
+  }
+]

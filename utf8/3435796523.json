@@ -1,0 +1,320 @@
+[
+  {
+    "key": "IGUI_VehicleName88toyotaHiluxSC",
+    "original": "'88 Toyota Hilux",
+    "translation": "'88款丰田海拉克斯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName88toyotaHiluxXC",
+    "original": "'88 Toyota Hilux Xtra Cab",
+    "translation": "'88款丰田海拉克斯加长驾驶室版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName88toyotaHiluxXCS",
+    "original": "'88 Toyota Hilux Xtra Cab Special",
+    "translation": "'88款丰田海拉克斯加长驾驶室特别版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartHLX88Roofrack",
+    "original": "Roofrack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartHLX88TruckBedExtras",
+    "original": "TruckBed Addon",
+    "translation": "货箱附加组件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartHLX88Trunk",
+    "original": "Trunk Storage",
+    "translation": "货箱储物空间",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.88toyotaHiluxBackSideWindow2",
+    "original": "88 Toyota Hilux Back Side Window",
+    "translation": "88款丰田海拉克斯后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.88toyotaHiluxBackWindowArmor",
+    "original": "88 Toyota Hilux Back Window Armor",
+    "translation": "88款丰田海拉克斯后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.88toyotaHiluxBedCap2",
+    "original": "88 Toyota Hilux Bed Cap",
+    "translation": "88款丰田海拉克斯货箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.88toyotaHiluxBullbarFrontA",
+    "original": "88 Toyota Hilux Bullbar",
+    "translation": "88款丰田海拉克斯前防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.88toyotaHiluxBullbarRearA",
+    "original": "88 Toyota Hilux Rear Bullbar",
+    "translation": "88款丰田海拉克斯后防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.88toyotaHiluxBumperFront0",
+    "original": "88 Toyota Hilux Front Bumper",
+    "translation": "88款丰田海拉克斯前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.88toyotaHiluxBumperRear0",
+    "original": "88 Toyota Hilux Rear Bumper",
+    "translation": "88款丰田海拉克斯后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.88toyotaHiluxEngineDoor2",
+    "original": "88 Toyota Hilux Hood",
+    "translation": "88款丰田海拉克斯引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.88toyotaHiluxFrontDoor2",
+    "original": "88 Toyota Hilux Front Door",
+    "translation": "88款丰田海拉克斯前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.88toyotaHiluxFrontSideWindow2",
+    "original": "88 Toyota Hilux Front Side Window",
+    "translation": "88款丰田海拉克斯前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.88toyotaHiluxFrontWindowArmor",
+    "original": "88 Toyota Hilux Front Window Armor",
+    "translation": "88款丰田海拉克斯前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.88toyotaHiluxMagazine",
+    "original": "88 Toyota Hilux Auto Manual",
+    "translation": "88款丰田海拉克斯汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.88toyotaHiluxMudflaps2",
+    "original": "88 Toyota Hilux Mudflaps",
+    "translation": "88款丰田海拉克斯挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.88toyotaHiluxRollbar2",
+    "original": "88 Toyota Hilux Rollbar",
+    "translation": "88款丰田海拉克斯防滚架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.88toyotaHiluxRoofrack2",
+    "original": "88 Toyota Hilux Roofrack",
+    "translation": "88款丰田海拉克斯车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.88toyotaHiluxSeatFront2",
+    "original": "88 Toyota Hilux Front Seat",
+    "translation": "88款丰田海拉克斯前座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.88toyotaHiluxSeatRear2",
+    "original": "88 Toyota Hilux Rear Seat",
+    "translation": "88款丰田海拉克斯后座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.88toyotaHiluxSideSteps2",
+    "original": "88 Toyota Hilux Side Steps",
+    "translation": "88款丰田海拉克斯脚踏板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.88toyotaHiluxTire2",
+    "original": "88 Toyota Hilux Tire",
+    "translation": "88款丰田海拉克斯轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.88toyotaHiluxTrunkDoor2",
+    "original": "88 Toyota Hilux Trunk Lid",
+    "translation": "88款丰田海拉克斯货箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.88toyotaHiluxWindshield2",
+    "original": "88 Toyota Hilux Windshield",
+    "translation": "88款丰田海拉克斯挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.88toyotaHiluxWindshieldArmor",
+    "original": "88 Toyota Hilux Windshield Armor",
+    "translation": "88款丰田海拉克斯挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.88toyotaHiluxWindshieldRear2",
+    "original": "88 Toyota Hilux Rear Windshield",
+    "translation": "88款丰田海拉克斯后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.88toyotaHiluxWindshieldRearArmor",
+    "original": "88 Toyota Hilux Windshield Rear Armor",
+    "translation": "88款丰田海拉克斯后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_88toyotaHilux.MakeBackSideWindow",
+    "original": "Make 88 Toyota Hilux Back Side Window",
+    "translation": "制造88款丰田海拉克斯后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_88toyotaHilux.MakeBackWindowArmor",
+    "original": "Make 88 Toyota Hilux Back Window Armor",
+    "translation": "制造88款丰田海拉克斯后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_88toyotaHilux.MakeBedCap",
+    "original": "Make 88 Toyota Hilux Bed Cap",
+    "translation": "制造88款丰田海拉克斯货箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_88toyotaHilux.MakeFrontBullbar",
+    "original": "Make 88 Toyota Hilux Front Bullbar",
+    "translation": "制造88款丰田海拉克斯前防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_88toyotaHilux.MakeFrontBumper",
+    "original": "Make 88 Toyota Hilux Front Bumper",
+    "translation": "制造88款丰田海拉克斯前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_88toyotaHilux.MakeFrontDoor",
+    "original": "Make 88 Toyota Hilux Front Door",
+    "translation": "制造88款丰田海拉克斯前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_88toyotaHilux.MakeFrontSeat",
+    "original": "Make 88 Toyota Hilux Front Seat",
+    "translation": "制造88款丰田海拉克斯前座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_88toyotaHilux.MakeFrontSideWindow",
+    "original": "Make 88 Toyota Hilux Front Side Window",
+    "translation": "制造88款丰田海拉克斯前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_88toyotaHilux.MakeFrontWindowArmor",
+    "original": "Make 88 Toyota Hilux Front Window Armor",
+    "translation": "制造88款丰田海拉克斯前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_88toyotaHilux.MakeFrontWindshield",
+    "original": "Make 88 Toyota Hilux Front Windshield",
+    "translation": "制造88款丰田海拉克斯前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_88toyotaHilux.MakeFrontWindshieldArmor",
+    "original": "Make 88 Toyota Hilux Front Windshield Armor",
+    "translation": "制造88款丰田海拉克斯前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_88toyotaHilux.MakeHood",
+    "original": "Make 88 Toyota Hilux Hood",
+    "translation": "制造88款丰田海拉克斯引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_88toyotaHilux.MakeMudflaps",
+    "original": "Make 88 Toyota Hilux Mudflaps",
+    "translation": "制造88款丰田海拉克斯挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_88toyotaHilux.MakeRearBullbar",
+    "original": "Make 88 Toyota Hilux Rear Bullbar",
+    "translation": "制造88款丰田海拉克斯后防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_88toyotaHilux.MakeRearBumper",
+    "original": "Make 88 Toyota Hilux Rear Bumper",
+    "translation": "制造88款丰田海拉克斯后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_88toyotaHilux.MakeRearSeat",
+    "original": "Make 88 Toyota Hilux Rear Seat",
+    "translation": "制造88款丰田海拉克斯后座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_88toyotaHilux.MakeRearWindshield",
+    "original": "Make 88 Toyota Hilux Rear Windshield",
+    "translation": "制造88款丰田海拉克斯后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_88toyotaHilux.MakeRearWindshieldArmor",
+    "original": "Make 88 Toyota Hilux Rear Windshield Armor",
+    "translation": "制造88款丰田海拉克斯后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_88toyotaHilux.MakeRollbar",
+    "original": "Make 88 Toyota Hilux Rollbar",
+    "translation": "制造88款丰田海拉克斯防滚架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_88toyotaHilux.MakeRoofrack",
+    "original": "Make 88 Toyota Hilux Roofrack",
+    "translation": "制造88款丰田海拉克斯车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_88toyotaHilux.MakeSidesteps",
+    "original": "Make 88 Toyota Hilux Sidesteps",
+    "translation": "制造88款丰田海拉克斯脚踏板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_88toyotaHilux.MakeTire",
+    "original": "Make 88 Toyota Hilux Tire",
+    "translation": "制造88款丰田海拉克斯轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_88toyotaHilux.MakeTrunkLid",
+    "original": "Make 88 Toyota Hilux Trunk Lid",
+    "translation": "制造88款丰田海拉克斯货箱盖",
+    "stage": 1
+  }
+]

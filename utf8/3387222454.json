@@ -1,0 +1,2660 @@
+[
+  {
+    "key": "ContextMenu_Bag_Ammopack1Back",
+    "original": "Wear",
+    "translation": "佩戴",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Bag_Ammopack1Front",
+    "original": "Wear",
+    "translation": "佩戴",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Bag_Ammopack2Front",
+    "original": "Wear",
+    "translation": "佩戴",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FireMode_22355676239Auto",
+    "original": "Full Auto",
+    "translation": "全自动",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FireMode_22355676239Single",
+    "original": "Semi Auto",
+    "translation": "半自动",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FireMode_308762Auto",
+    "original": "Full Auto",
+    "translation": "全自动",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FireMode_308762Single",
+    "original": "Semi Auto",
+    "translation": "半自动",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FireMode_DoubleBarrel",
+    "original": "Double Barrel",
+    "translation": "双管模式",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FireMode_MAC10Auto",
+    "original": "Full Auto",
+    "translation": "全自动",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FireMode_MAC10Single",
+    "original": "Semi Auto",
+    "translation": "半自动",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FireMode_MGAuto",
+    "original": "Full Auto",
+    "translation": "全自动",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FireMode_MGSingle",
+    "original": "Semi Auto",
+    "translation": "半自动",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FireMode_SMGAuto",
+    "original": "Full Auto",
+    "translation": "全自动",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FireMode_SMGSingle",
+    "original": "Semi Auto",
+    "translation": "半自动",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FireMode_UZIAuto",
+    "original": "Full Auto",
+    "translation": "全自动",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FireMode_UZISingle",
+    "original": "Semi Auto",
+    "translation": "半自动",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_InsertBulletsInMagazine",
+    "original": "Insert %1 Rounds in Magazine",
+    "translation": "将 %1 发子弹装入弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.12gSuppressor",
+    "original": "12g Suppressor",
+    "translation": "霰弹枪消音器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.12gSuppressorImproved",
+    "original": "12g Suppressor (Improved)",
+    "translation": "霰弹枪消音器 (改进型)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.223556Suppressor",
+    "original": ".223/5.56/7.62x39 Suppressor",
+    "translation": "步枪消音器 (.223/5.56/7.62x39)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.223Box",
+    "original": "Box of .223 Rounds",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.223Bullets",
+    "original": ".223 Round",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.223Carton",
+    "original": "Carton of .223 Rounds",
+    "translation": ".223子弹 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.223Clip",
+    "original": ".223 Magazine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.308762Suppressor",
+    "original": ".308/7.62x51 Suppressor",
+    "translation": "步枪消音器 (.308/7.62x51)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.308Box",
+    "original": "Box of .308 Rounds",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.308Bullets",
+    "original": ".308 Round",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.308Carton",
+    "original": "Carton of .308 Rounds",
+    "translation": ".308子弹 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.308Clip",
+    "original": ".308 Remington M788 Magazine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.308Clip_Attachment",
+    "original": ".308 Remington M788 Magazine",
+    "translation": "雷明顿M788弹匣 (.308)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.44Clip",
+    "original": ".44 Magnum Desert Eagle Magazine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.45Clip",
+    "original": ".45 ACP Colt M1911 Magazine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.45Suppressor",
+    "original": ".45 Suppressor",
+    "translation": "消音器 (.45)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.556Box",
+    "original": "Box of 5.56 Rounds",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.556Bullets",
+    "original": "5.56 Round",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.556Carton",
+    "original": "Carton of 5.56 Rounds",
+    "translation": "5.56子弹 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.556Clip",
+    "original": "5.56 STANAG Magazine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.556Clip50",
+    "original": "5.56 Extended Magazine",
+    "translation": "IMI 加利尔弹匣 (5.56)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.556Clip50_Attachment",
+    "original": "5.56 Extended Magazine",
+    "translation": "IMI 加利尔弹匣 (5.56)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.556ClipDrum",
+    "original": "5.56 Drum Magazine",
+    "translation": "步枪弹鼓 (5.56)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.556ClipDrum_Attachment",
+    "original": "5.56 Drum Magazine",
+    "translation": "步枪弹鼓 (5.56)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.556Clip_Attachment",
+    "original": "5.56 STANAG Magazine",
+    "translation": "STANAG标准弹匣 (5.56)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.762Box",
+    "original": "Box of 7.62x51 Rounds",
+    "translation": "7.62x51子弹 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.762Bullets",
+    "original": "7.62x51 Round",
+    "translation": "7.62x51子弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.762Carton",
+    "original": "Carton of 7.62x51 Rounds",
+    "translation": "7.62x51子弹 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.762x39Box",
+    "original": "Box of 7.62x39 Rounds",
+    "translation": "7.62x39子弹 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.762x39Bullets",
+    "original": "7.62x39 Round",
+    "translation": "7.62x39子弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.762x39Carton",
+    "original": "Carton of 7.62x39 Rounds",
+    "translation": "7.62x39子弹 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.762x39Clip",
+    "original": "7.62x39 Magazine",
+    "translation": "步枪弹匣 (7.62x39)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.762x39ClipDrum",
+    "original": "7.62x39 Drum Magazine",
+    "translation": "步枪弹鼓 (7.62x39)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.762x39ClipDrum_Attachment",
+    "original": "7.62x39 Drum Magazine",
+    "translation": "步枪弹鼓 (7.62x39)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.762x39Clip_Attachment",
+    "original": "7.62x39 Magazine",
+    "translation": "步枪弹匣 (7.62x39)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.9mm30Magazine",
+    "original": "9mm SMG Magazine",
+    "translation": "冲锋枪弹匣 (9mm)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.9mm30MagazineDrum",
+    "original": "9mm SMG Drum Magazine",
+    "translation": "冲锋枪弹鼓 (9mm)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.9mm30MagazineDrum_Attachment",
+    "original": "9mm SMG Drum Magazine",
+    "translation": "冲锋枪弹鼓 (9mm)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.9mm30MagazineUZI_Attachment",
+    "original": "9mm SMG Magazine",
+    "translation": "冲锋枪弹匣 (9mm)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.9mm30Magazine_Attachment",
+    "original": "9mm SMG Magazine",
+    "translation": "冲锋枪弹匣 (9mm)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.9mmClip",
+    "original": "9mm Beretta Magazine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.9mmP90Magazine",
+    "original": "9mm P90 Magazine",
+    "translation": "FN P90弹匣 (9mm)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.9mmSuppressor",
+    "original": "9mm Suppressor",
+    "translation": "消音器 (9mm)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AA12",
+    "original": "AA-12 Combat Shotgun",
+    "translation": "AA-12战斗霰弹枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AA12Magazine",
+    "original": "12g AA-12 Drum Magazine",
+    "translation": "AA-12弹鼓 (霰弹)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AA12Magazine_Attachment",
+    "original": "12g AA-12 Drum Magazine",
+    "translation": "AA-12弹鼓 (霰弹)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AK105",
+    "original": "AK-105",
+    "translation": "AK-105",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AK105Clip",
+    "original": "7.62x39 AK-105 Magazine",
+    "translation": "AK-105弹匣 (7.62x39)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AK105Clip_Attachment",
+    "original": "7.62x39 AK-105 Magazine",
+    "translation": "AK-105弹匣 (7.62x39)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AK105Drum",
+    "original": "AK-105",
+    "translation": "AK-105 (弹鼓)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AK105Folded",
+    "original": "AK-105",
+    "translation": "AK-105 (折叠)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AK47",
+    "original": "AK-47",
+    "translation": "AK-47",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AK47Drum",
+    "original": "AK-47",
+    "translation": "AK-47 (弹鼓)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AR15",
+    "original": "AR-15",
+    "translation": "AR-15",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AmmoStrap_Bullets",
+    "original": "Bandolier (Bullets)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.AmmoStrap_Shells",
+    "original": "Bandolier (Shells)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.AmmoStraps",
+    "original": "Ammo Strap",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.AssaultRifle",
+    "original": "M16A2",
+    "translation": "M16A2",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AssaultRifle2",
+    "original": "M14",
+    "translation": "M14",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AssaultRifle2Drum",
+    "original": "M14",
+    "translation": "M14 (弹鼓)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AssaultRifleDrum",
+    "original": "M16A2",
+    "translation": "M16A2 (弹鼓)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bag_Ammopack1Back",
+    "original": "Military Pack",
+    "translation": "军用背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bag_Ammopack1Front",
+    "original": "Ammo Pouches",
+    "translation": "弹药携行包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bag_Ammopack2Front",
+    "original": "Military Pouches",
+    "translation": "军用携行包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BandolierBulletsBelt",
+    "original": "Ammo Belt (Bullets)",
+    "translation": "步枪弹药腰带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BandolierShellsBelt",
+    "original": "Ammo Belt (Shells)",
+    "translation": "霰弹枪弹药腰带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Beretta93R",
+    "original": "Beretta 93R",
+    "translation": "贝雷塔 93R",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Beretta93RDrum",
+    "original": "Beretta 93R",
+    "translation": "贝雷塔 93R (弹鼓)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Beretta93RSMG",
+    "original": "Beretta 93R",
+    "translation": "贝雷塔 93R (冲锋枪)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BoxOfSprings",
+    "original": "Box of Springs",
+    "translation": "弹匣弹簧 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bullets38",
+    "original": ".38 Special Round",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Bullets38Box",
+    "original": "Box of .38 Special Rounds",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Bullets38Carton",
+    "original": "Carton of .38 Special Rounds",
+    "translation": ".38子弹 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bullets44",
+    "original": ".44 Magnum Round",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Bullets44Box",
+    "original": "Box of .44 Magnum Rounds",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Bullets44Carton",
+    "original": "Carton of .44 Magnum Rounds",
+    "translation": ".44子弹 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bullets45",
+    "original": ".45 ACP Round",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Bullets45Box",
+    "original": "Box of .45 ACP Rounds",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Bullets45Carton",
+    "original": "Carton of .45 ACP Rounds",
+    "translation": ".45子弹 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bullets9mm",
+    "original": "9mm Round",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Bullets9mmBox",
+    "original": "Box of 9mm Rounds",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Bullets9mmCarton",
+    "original": "Carton of 9mm Rounds",
+    "translation": "9mm子弹 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CharliesAngel",
+    "original": "Charlie's Angel",
+    "translation": "查理的天使",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CharliesAngelDrum",
+    "original": "Charlie's Angel",
+    "translation": "查理的天使 (弹鼓)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ChokeTubeFull",
+    "original": "Shotgun Choke Tube",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.ChokeTubeImproved",
+    "original": "Double Barrel Shotgun Choke Tube",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.ColtCommando",
+    "original": "Colt Commando",
+    "translation": "柯尔特突击队员",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ColtCommandoDrum",
+    "original": "Colt Commando",
+    "translation": "柯尔特突击队员 (弹鼓)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Compensator",
+    "original": "Compensator",
+    "translation": "制退器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DIYSuppressor",
+    "original": "Suppressor (Homemade)",
+    "translation": "消音器 (自制)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DoubleBarrelShotgun",
+    "original": "Remington Coach Gun",
+    "translation": "雷明顿教练枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DoubleBarrelShotgunSawnoff",
+    "original": "Sawn-off Coach Gun",
+    "translation": "雷明顿教练枪 (锯短)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DoubleBarrelShotgunSawnoffStockless",
+    "original": "Sawn-off Coach Gun (Stockless)",
+    "translation": "雷明顿教练枪 (锯短-无托)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FiberglassStock",
+    "original": "Fiberglass Stock",
+    "translation": "玻璃纤维枪托",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Foregrip1",
+    "original": "Foregrip (Tactical)",
+    "translation": "前握把 (战术)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Foregrip2",
+    "original": "Foregrip (Wood)",
+    "translation": "前握把 (木质)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.G3",
+    "original": "H&K G3",
+    "translation": "H&K G3",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.G3Drum",
+    "original": "H&K G3",
+    "translation": "H&K G3 (弹鼓)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Galil",
+    "original": "IMI Galil",
+    "translation": "IMI 加利尔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Glock17",
+    "original": "Glock 17",
+    "translation": "格洛克17",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GlockMagazine",
+    "original": "9mm Glock 17 Magazine",
+    "translation": "格洛克17弹匣 (9mm)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GunCleaningKit",
+    "original": "Gun Cleaning Kit",
+    "translation": "枪械清洁套件",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GunLight",
+    "original": "Gun Light",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.HKG36",
+    "original": "H&K G36",
+    "translation": "H&K G36",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HKG36C",
+    "original": "H&K G36C",
+    "translation": "H&K G36C",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HKG36CDrum",
+    "original": "H&K G36C",
+    "translation": "H&K G36C (弹鼓)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HKG36Drum",
+    "original": "H&K G36",
+    "translation": "H&K G36 (弹鼓)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HKM23",
+    "original": "H&K MK 23",
+    "translation": "H&K MK23",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HKUSP",
+    "original": "H&K USP M45",
+    "translation": "H&K USP M45",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HomeMadeGunCleaningKit",
+    "original": "Gun Cleaning Kit (Homemade)",
+    "translation": "枪械清洁套件 (自制)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HoneyBadger",
+    "original": "AAC Honey Badger",
+    "translation": "AAC蜜獾突击步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HoneyBadgerDrum",
+    "original": "AAC Honey Badger",
+    "translation": "AAC蜜獾突击步枪 (弹鼓)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HuntingRifle",
+    "original": "Remington M788",
+    "translation": "雷明顿M788",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KrissVector",
+    "original": "KRISS Vector",
+    "translation": "KRISS Vector",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KrissVectorDrum",
+    "original": "KRISS Vector",
+    "translation": "KRISS Vector (弹鼓)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KrissVectorMagazine",
+    "original": ".45 ACP KRISS Vector Magazine",
+    "translation": "KRISS Vector弹匣 (.45)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KrissVectorMagazine_Attachment",
+    "original": ".45 ACP KRISS Vector Magazine",
+    "translation": "KRISS Vector弹匣 (.45)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Laser",
+    "original": "Laser Sight",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.LongRangerPistol",
+    "original": "Sawn-off Long Ranger",
+    "translation": "长巡者手枪 (锯短)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M14Clip",
+    "original": "7.62x51 Magazine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.M14ClipDrum",
+    "original": "7.62x51 Drum Magazine",
+    "translation": "步枪弹鼓 (7.62x51)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M14ClipDrum_Attachment",
+    "original": "7.62x51 Drum Magazine",
+    "translation": "步枪弹鼓 (7.62x51)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M14Clip_Attachment",
+    "original": "7.62x51 Magazine",
+    "translation": "步枪弹匣 (7.62x51)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M16A1",
+    "original": "M16A1",
+    "translation": "M16A1",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M16A1Drum",
+    "original": "M16A1",
+    "translation": "M16A1 (弹鼓)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M249",
+    "original": "M249",
+    "translation": "M249",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M249Clip",
+    "original": "5.56 M249 Box Magazine",
+    "translation": "M249弹链箱 (5.56)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M249Clip_Attachment",
+    "original": "5.56 M249 Box Magazine",
+    "translation": "M249弹链箱 (5.56)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M60",
+    "original": "M60",
+    "translation": "M60",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M60Clip",
+    "original": "7.62x51 M60 Box Magazine",
+    "translation": "M60弹链箱 (7.62x51)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M60Clip_Attachment",
+    "original": "7.62x51 M60 Box Magazine",
+    "translation": "M60弹链箱 (7.62x51)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MAC10",
+    "original": "MAC-10",
+    "translation": "MAC-10",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MAC10Clip",
+    "original": ".45 ACP MAC-10 Magazine",
+    "translation": "MAC-10弹匣 (.45)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MAC10Clip_Attachment",
+    "original": ".45 ACP MAC-10 Magazine",
+    "translation": "MAC-10弹匣 (.45)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MMRecoilPad",
+    "original": "Marksman's Recoil Pad",
+    "translation": "射手枪托垫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP5",
+    "original": "MP5",
+    "translation": "MP5",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP5Drum",
+    "original": "MP5",
+    "translation": "MP5 (弹鼓)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP5SD",
+    "original": "MP5SD",
+    "translation": "MP5SD",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP5SDDrum",
+    "original": "MP5SD",
+    "translation": "MP5SD (弹鼓)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MagazineMag",
+    "original": "Magazine: Rain's Guide to Assembling Gun Magazines",
+    "translation": "枪械弹匣组装指南",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MarlinM1894",
+    "original": "Marlin M1894",
+    "translation": "马林M1894",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MossbergM590T",
+    "original": "Mossberg M590 Tactical",
+    "translation": "莫斯伯格M590战术型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.OldPainless",
+    "original": "Old Painless",
+    "translation": "老止痛药 (转管机枪)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.OldPainlessClip",
+    "original": "5.56 Old Painless Box Magazine",
+    "translation": "老止痛药弹链箱 (5.56)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.OldPainlessClip_Attachment",
+    "original": "5.56 Old Painless Box Magazine",
+    "translation": "老止痛药弹链箱 (5.56)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.P226",
+    "original": "SIG Sauer P226",
+    "translation": "SIG P226",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.P226Magazine",
+    "original": "9mm SIG Sauer P226 Magazine",
+    "translation": "SIG P226弹匣 (9mm)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.P90",
+    "original": "FN P90",
+    "translation": "FN P90",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pistol",
+    "original": "Beretta M92F",
+    "translation": "贝雷塔M92F",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pistol2",
+    "original": "Colt M1911",
+    "translation": "柯尔特M1911",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pistol3",
+    "original": "Desert Eagle",
+    "translation": "沙漠之鹰",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RFNGP_GunCase_1187",
+    "original": "Gun Case (Remington M11-87)",
+    "translation": "枪箱 (雷明顿M11-87)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RFNGP_GunCase_AA12",
+    "original": "Gun Case (AA-12 Combat Shotgun)",
+    "translation": "枪箱 (AA-12战斗霰弹枪)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RFNGP_GunCase_AK47",
+    "original": "Gun Case (AK-47)",
+    "translation": "枪箱 (AK-47)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RFNGP_GunCase_AR15",
+    "original": "Gun Case (AR-15)",
+    "translation": "枪箱 (AR-15)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RFNGP_GunCase_ColtCommando",
+    "original": "Gun Case (Colt Commando)",
+    "translation": "枪箱 (柯尔特突击队员)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RFNGP_GunCase_G3",
+    "original": "Gun Case (H&K G3)",
+    "translation": "枪箱 (H&K G3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RFNGP_GunCase_Galil",
+    "original": "Gun Case (IMI Galil)",
+    "translation": "枪箱 (IMI 加利尔)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RFNGP_GunCase_M16A1",
+    "original": "Gun Case (M16A1)",
+    "translation": "枪箱 (M16A1)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RFNGP_GunCase_M249",
+    "original": "Gun Case (M249)",
+    "translation": "枪箱 (M249)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RFNGP_GunCase_M60",
+    "original": "Gun Case (M60)",
+    "translation": "枪箱 (M60)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RFNGP_GunCase_Moss",
+    "original": "Gun Case (Mossberg M590 Tactical)",
+    "translation": "枪箱 (莫斯伯格M590战术型)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RFNGP_GunCase_RK62",
+    "original": "Gun Case (RK-62)",
+    "translation": "枪箱 (RK-62)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RFNGP_GunCase_RemingtonM24",
+    "original": "Gun Case (Remington M24)",
+    "translation": "枪箱 (雷明顿M24)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RFNGP_GunCase_SPAS12",
+    "original": "Gun Case (SPAS-12)",
+    "translation": "枪箱 (SPAS-12)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RFNGP_PistolCase_Glock",
+    "original": "Handgun Case (Glock 17)",
+    "translation": "手枪箱 (格洛克17)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RFNGP_PistolCase_HKM23",
+    "original": "Handgun Case (H&K MK 23)",
+    "translation": "手枪箱 (H&K MK23)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RK62",
+    "original": "RK-62",
+    "translation": "RK-62",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RK62Drum",
+    "original": "RK-62",
+    "translation": "RK-62 (弹鼓)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RK95",
+    "original": "RK-95",
+    "translation": "RK-95",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RK95Drum",
+    "original": "RK-95",
+    "translation": "RK-95 (弹鼓)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RecoilPad",
+    "original": "Improved Recoil Pad",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.RedDot",
+    "original": "Red Dot Sight",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.RemingtonM1187",
+    "original": "Remington M11-87",
+    "translation": "雷明顿M11-87",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RemingtonM1187Sawnoff",
+    "original": "Sawn-off Remington M11-87",
+    "translation": "雷明顿M11-87 (锯短)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RemingtonM1187SawnoffStockless",
+    "original": "Sawn-off Remington M11-87 (Stockless)",
+    "translation": "雷明顿M11-87 (锯短-无托)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RemingtonM24",
+    "original": "Remington M24",
+    "translation": "雷明顿M24",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Revolver",
+    "original": "S&W M625 Revolver",
+    "translation": "S&W M625左轮手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Revolver_Long",
+    "original": "Colt Anaconda",
+    "translation": "柯尔特巨蟒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Revolver_Short",
+    "original": "S&W M36 Revolver",
+    "translation": "S&W M36左轮手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SKS56",
+    "original": "SKS-56",
+    "translation": "SKS-56",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SOCOMRedDot",
+    "original": "SOCOM Red Dot Sight",
+    "translation": "SOCOM红点镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SPAS12",
+    "original": "SPAS-12",
+    "translation": "SPAS-12",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SawnoffM590T",
+    "original": "Sawn-off Mossberg M590 Tactical",
+    "translation": "莫斯伯格M590战术型 (锯短)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shellholder",
+    "original": "Shellholder",
+    "translation": "霰弹固定带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shotgun",
+    "original": "Remington M870",
+    "translation": "雷明顿M870",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ShotgunSawnoff",
+    "original": "Sawn-off Remington M870",
+    "translation": "雷明顿M870 (锯短)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ShotgunSawnoffStockless",
+    "original": "Sawn-off Remington M870 (Stockless)",
+    "translation": "雷明顿M870 (锯短-无托)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ShotgunShells",
+    "original": "12g Shotgun Shell",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.ShotgunShellsBox",
+    "original": "Box of 12g Shotgun Shells",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.ShotgunShellsCarton",
+    "original": "Carton of 12g Shotgun Shells",
+    "translation": "霰弹枪子弹 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Sling",
+    "original": "Sling",
+    "translation": "枪带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SmithWessonM29",
+    "original": "S&W M29 Revolver",
+    "translation": "S&W M29左轮手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Springs",
+    "original": "Springs",
+    "translation": "弹匣弹簧",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SuppressorMag",
+    "original": "Magazine: Rain's Guide to Suppressing Firearms",
+    "translation": "枪械消音指南",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Thompson",
+    "original": "M1A1 Thompson",
+    "translation": "M1A1 汤普森",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ThompsonDrum",
+    "original": "M1A1 Thompson",
+    "translation": "M1A1 汤普森 (弹鼓)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ThompsonMagazine",
+    "original": ".45 ACP Thompson Magazine",
+    "translation": "汤普森弹匣 (.45)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ThompsonMagazineDrum",
+    "original": ".45 ACP Drum Magazine",
+    "translation": "汤普森弹鼓 (.45)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ThompsonMagazineDrum_Attachment",
+    "original": ".45 ACP Drum Magazine",
+    "translation": "汤普森弹鼓 (.45)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ThompsonMagazine_Attachment",
+    "original": ".45 ACP Thompson Magazine",
+    "translation": "汤普森弹匣 (.45)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TritiumSights",
+    "original": "Fiber Optic Sight",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.USPClip",
+    "original": ".45 ACP H&K Magazine",
+    "translation": "H&K弹匣 (.45)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.UZI",
+    "original": "UZI",
+    "translation": "乌兹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.VarmintRifle",
+    "original": "Long Ranger",
+    "translation": "长巡者步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WaltherP5",
+    "original": "Walther P5",
+    "translation": "瓦尔特P5",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WaltherP5Magazine",
+    "original": "9mm Walther P5 Magazine",
+    "translation": "瓦尔特P5弹匣 (9mm)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WinM1887",
+    "original": "Winchester M1887",
+    "translation": "温彻斯特M1887",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.x2Scope",
+    "original": "x4-x12 Scope",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.x4ACOGScope",
+    "original": "x4 ACOG Scope",
+    "translation": "4倍ACOG瞄准镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.x4Scope",
+    "original": "x4 Scope",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.x8ACOGScope",
+    "original": "x8 ACOG Scope",
+    "translation": "8倍ACOG瞄准镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.x8Scope",
+    "original": "x8 Scope",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Convert.223Boxto5.56Box",
+    "original": "Convert .223 Box to 5.56 Box",
+    "translation": "将盒装.223子弹转换为盒装5.56子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Convert.223to5.56",
+    "original": "Convert. 223to5. 56",
+    "translation": "将 .223子弹 转换为 5.56子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Convert.308to7.62x51",
+    "original": "Convert .308 to 7.62x51",
+    "translation": "将 .308子弹 转换为 7.62x51子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Convert5.56Boxto.223Box",
+    "original": "Convert 5.56 Box to .223 Box",
+    "translation": "将盒装5.56子弹转换为盒装.223子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Convert5.56to.223",
+    "original": "Convert5. 56to. 223",
+    "translation": "将 5.56子弹 转换为 .223子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Convert50.308to7.62x51",
+    "original": "Convert50. 308to7. 62x51",
+    "translation": "转换50发.308弹药为7.62x51",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Convert507.62x51to.308",
+    "original": "Convert507. 62x51to. 308",
+    "translation": "转换50发7.62x51弹药为.308",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Convert7.62x51to.308",
+    "original": "Convert7. 62x51to. 308",
+    "translation": "将 7.62x51子弹 转换为 .308子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Convert762x39MagazinetoAK105Magazine",
+    "original": "Convert 7.62x39 Magazine to AK-105 Magazine",
+    "translation": "改装步枪弹匣 (7.62x39)为AK-105弹匣",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ConvertAK105Magazineto762x39Magazine",
+    "original": "Convert AK-105 Magazine to 7.62x39 Magazine",
+    "translation": "改装AK-105弹匣为步枪弹匣 (7.62x39)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ConvertKrissVectorMagazinetoMAC10Magazine",
+    "original": "Convert Kriss Vector Magazineto MAC10 Magazine",
+    "translation": "改装Kriss Vector弹匣为MAC-10弹匣",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ConvertKrissVectorMagazinetoThompsonMagazine",
+    "original": "Convert Kriss Vector Magazineto Thompson Magazine",
+    "translation": "改装Kriss Vector弹匣为汤普森弹匣",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ConvertMAC10MagazinetoKrissVectorMagazine",
+    "original": "Convert MAC10 Magazineto Kriss Vector Magazine",
+    "translation": "改装MAC-10弹匣为Kriss Vector弹匣",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ConvertMAC10MagazinetoThompsonMagazine",
+    "original": "Convert MAC-10 Magazine to Thompson Magazine",
+    "translation": "将MAC-10弹匣改装为汤普森弹匣",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ConvertThompsonMagazinetoKrissVectorMagazine",
+    "original": "Convert Thompson Magazineto Kriss Vector Magazine",
+    "translation": "改装汤普森弹匣为Kriss Vector弹匣",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ConvertThompsonMagazinetoMAC10Magazine",
+    "original": "Convert Thompson Magazine to MAC-10 Magazine",
+    "translation": "改装汤普森弹匣为MAC-10弹匣",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Convert_.223_to_5.56",
+    "original": "Convert .223 to 5.56",
+    "translation": "转换.223弹药为5.56",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Convert_5.56_to_.223",
+    "original": "Convert 5.56 to .223",
+    "translation": "转换5.56弹药为.223",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Convert_7.62x51to.308",
+    "original": "Convert 7.62x51 to .308",
+    "translation": "转换7.62x51弹药为.308",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_FoldAK105Stock",
+    "original": "Fold AK105 Stock",
+    "translation": "折叠 AK-105枪托",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Gather_Gunpowder_7.62x39",
+    "original": "Gather Gunpowder",
+    "translation": "收集火药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Gather_Gunpowder_7.62x51",
+    "original": "Gather Gunpowder",
+    "translation": "收集火药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make.308RemingtonM788Magazine",
+    "original": "Make .308 Remington M788 Magazine",
+    "translation": "制作雷明顿M788弹匣 (.308)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make.44MagnumDesertEagleMagazine",
+    "original": "Make .44 Magnum Desert Eagle Magazine",
+    "translation": "制作沙漠之鹰弹匣 (.44)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make.45ACPColtM1911Magazine",
+    "original": "Make .45 ACP Colt M1911 Magazine",
+    "translation": "制作柯尔特M1911弹匣 (.45)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make.45ACPThompsonMagazine",
+    "original": "Make .45 ACP Thompson Magazine",
+    "translation": "制作汤普森弹匣 (.45)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make.45MAC10Magazine",
+    "original": "Make .45 ACP MAC-10 Magazine",
+    "translation": "制作MAC-10弹匣 (.45)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make12gAA-12Magazine",
+    "original": "Make 12g AA-12 Drum Magazine",
+    "translation": "制作AA-12弹鼓",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make12gSuppressor",
+    "original": "Make12g Suppressor",
+    "translation": "制作霰弹枪消音器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make12gSuppressorImproved",
+    "original": "Make12g Suppressor Improved",
+    "translation": "制作改进型霰弹枪消音器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make223556Suppressor",
+    "original": "Make223556 Suppressor",
+    "translation": "制作步枪消音器 (.223/5.56/7.62x39)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make308762Suppressor",
+    "original": "Make308762 Suppressor",
+    "translation": "步枪消音器 (.308/7.62x51)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make45Suppressor",
+    "original": "Make45 Suppressor",
+    "translation": "制作消音器 (.45)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make5.56DrumMagazine",
+    "original": "Make5. 56 Drum Magazine",
+    "translation": "制作步枪弹鼓 (5.56)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make5.56ExtendedMagazine",
+    "original": "Make 5.56 Extended Magazine",
+    "translation": "制作IMI 加利尔弹匣 (5.56)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make5.56M249Magazine",
+    "original": "Make 5.56 M249 Box Magazine",
+    "translation": "制作M249弹链箱 (5.56)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make5.56STANAGMagazine",
+    "original": "Make 5.56 STANAG Magazine",
+    "translation": "制作STANAG标准弹匣 (5.56)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make7.62x39DrumMagazine",
+    "original": "Make7. 62x39 Drum Magazine",
+    "translation": "制作步枪弹鼓 (7.62x39)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make7.62x39Magazine",
+    "original": "Make 7.62x39 Magazine",
+    "translation": "制作步枪弹匣 (7.62x39)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make7.62x51DrumMagazine",
+    "original": "Make7. 62x51 Drum Magazine",
+    "translation": "制作步枪弹鼓 (7.62x39)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make7.62x51M60Magazine",
+    "original": "Make 7.62x51 M60 Box Magazine",
+    "translation": "制作M60弹链箱 (7.62x51)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make7.62x51Magazine",
+    "original": "Make 7.62x51 Magazine",
+    "translation": "制作步枪弹匣 (7.62x51)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make9mmBerettaMagazine",
+    "original": "Make 9mm Beretta Magazine",
+    "translation": "制作贝雷塔弹匣 (9mm)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make9mmDrumMagazine",
+    "original": "Make9mm Drum Magazine",
+    "translation": "制作冲锋枪弹鼓 (9mm)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make9mmGlockMagazine",
+    "original": "Make 9mm Glock 17 Magazine",
+    "translation": "制作格洛克17弹匣 (9mm)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make9mmP226Magazine",
+    "original": "Make 9mm SIG Sauer P226 Magazine",
+    "translation": "制作SIG P226弹匣 (9mm)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make9mmP90Magazine",
+    "original": "Make 9mm FN P90 Magazine",
+    "translation": "制作FN P90弹匣 (9mm)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make9mmSMGMagazine",
+    "original": "Make 9mm SMG Magazine",
+    "translation": "制作冲锋枪弹匣 (9mm)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make9mmSuppressor",
+    "original": "Make9mm Suppressor",
+    "translation": "制作消音器 (9mm)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make9mmWaltherP5Magazine",
+    "original": "Make 9mm Walther P5 Magazine",
+    "translation": "制作瓦尔特P5弹匣 (9mm)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBoxOfSprings",
+    "original": "Place Springs in Box",
+    "translation": "将弹匣弹簧装盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeDIYSuppressor",
+    "original": "Make Suppressor (Homemade)",
+    "translation": "制作消音器 (自制)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeKrissVectorMagazine",
+    "original": "Make Kriss Vector Magazine",
+    "translation": "制作Kriss Vector弹匣 (9mm)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeOldPainlessMagazine",
+    "original": "Make Old Painless Magazine",
+    "translation": "制作“老止疼药”弹链箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSprings",
+    "original": "Make Springs",
+    "translation": "制作弹匣弹簧",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeThompsonDrumMagazine",
+    "original": "Make Thompson Drum Magazine",
+    "translation": "制作汤普森弹鼓 (.45)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Gun_Cleaning_Kit",
+    "original": "Make Gun Cleaning Kit",
+    "translation": "制作枪械清洁套件",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenBoxOfBullets501",
+    "original": "Open Box Of Bullets501",
+    "translation": "打开盒装7.62子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenBoxOfSprings",
+    "original": "Open Box of Springs",
+    "translation": "打开盒装弹匣弹簧",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenCartonOfBullets1",
+    "original": "Open Carton Of Bullets1",
+    "translation": "打开箱装7.62子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Open_Box_of_7.62_Ammo",
+    "original": "Open Box of 7.62x51 Rounds",
+    "translation": "打开7.62x51子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Open_Box_of_7.62x39_Ammo",
+    "original": "Open Box of 7.62x39 Rounds",
+    "translation": "打开盒装7.62x39子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Place762RoundsInBox",
+    "original": "Place762 Rounds In Box",
+    "translation": "将7.62x51弹药装盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Place762x39RoundsInBox",
+    "original": "Place762x39 Rounds In Box",
+    "translation": "将7.62x39弹药装盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PlaceBoxesOf762x39AmmoInCarton",
+    "original": "Place 7.62x39 Boxes in Carton",
+    "translation": "将盒装7.62x39子弹装入纸箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PlaceBoxesOf762x51AmmoInCarton",
+    "original": "Place 7.62x51 Boxes in Carton",
+    "translation": "将盒装7.62x51子弹装入纸箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Place_7.62_Ammo_in_Box",
+    "original": "Place 7.62x51 Rounds in Box",
+    "translation": "将7.62x51子弹装入盒中",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Place_7.62x39_Ammo_in_Box",
+    "original": "Place 7.62x39 Rounds in Box",
+    "translation": "将7.62x39子弹装入盒中",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SawOff1187Stock",
+    "original": "Saw Off1187 Stock",
+    "translation": "锯短 雷明顿M11-87枪托",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SawOffCoachGunStock",
+    "original": "Saw Off Coach Gun Stock",
+    "translation": "锯短 雷明顿教练枪枪托",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SawOffLongRanger",
+    "original": "Saw Off Barrel and Stock",
+    "translation": "锯短 长巡者步枪枪管与枪托",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SawOffMossbergM590T",
+    "original": "Saw Off Mossberg M590 Tactical (or maybe don't)",
+    "translation": "锯短 莫斯伯格M590战术型 (建议三思)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SawOffRemingtonM1187",
+    "original": "Saw Off Remington M11-87",
+    "translation": "锯短 雷明顿M11-87",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SawOffRemingtonM870Stock",
+    "original": "Saw Off Remington M870 Stock",
+    "translation": "锯短 雷明顿M870枪托",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnfoldAK105Stock",
+    "original": "Unfold AK105 Stock",
+    "translation": "展开 AK-105枪托",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseBerettaMagazineBeretta93RDrum",
+    "original": "Use Beretta Magazine Beretta93 R Drum",
+    "translation": "将贝雷塔93R改装为弹鼓版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseBerettaMagazineBeretta93RSMG",
+    "original": "Use Beretta Magazine Beretta93 RSMG",
+    "translation": "将贝雷塔93R改装为冲锋枪版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDblStackMagazineAK105",
+    "original": "Use Dbl Stack Magazine AK105",
+    "translation": "将AK-105改装回弹匣版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDblStackMagazineAK47",
+    "original": "Use Dbl Stack Magazine AK47",
+    "translation": "将AK-47改装回弹匣版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDblStackMagazineCharliesAngel",
+    "original": "Use Dbl Stack Magazine Charlies Angel",
+    "translation": "将查理的天使改装回弹匣版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDblStackMagazineColtCommando",
+    "original": "Use Dbl Stack Magazine Colt Commando",
+    "translation": "将柯尔特突击队员改装回弹匣版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDblStackMagazineG3",
+    "original": "Use Dbl Stack Magazine G3",
+    "translation": "将H&K G3改装回弹匣版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDblStackMagazineHKG36",
+    "original": "Use Dbl Stack Magazine HKG36",
+    "translation": "将HKG36改装回弹匣版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDblStackMagazineHKG36C",
+    "original": "Use Dbl Stack Magazine HKG36 C",
+    "translation": "将HKG36 C改装回弹匣版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDblStackMagazineHoneyBadger",
+    "original": "Use Dbl Stack Magazine Honey Badger",
+    "translation": "将AAC蜜獾突击步枪改装回弹匣版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDblStackMagazineKrissVector",
+    "original": "Use Dbl Stack Magazine Kriss Vector",
+    "translation": "将Kriss Vector改装回弹匣版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDblStackMagazineM14",
+    "original": "Use Dbl Stack Magazine M14",
+    "translation": "将M14改装回弹匣版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDblStackMagazineM16A1",
+    "original": "Use Dbl Stack Magazine M16 A1",
+    "translation": "将M16A1改装回弹匣版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDblStackMagazineM16A2",
+    "original": "Use Dbl Stack Magazine M16 A2",
+    "translation": "将M16A2改装回弹匣版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDblStackMagazineMP5",
+    "original": "Use Dbl Stack Magazine MP5",
+    "translation": "将MP5改装回弹匣版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDblStackMagazineMP5SD",
+    "original": "Use Dbl Stack Magazine MP5 SD",
+    "translation": "将MP5SD改装回弹匣版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDblStackMagazineRK62",
+    "original": "Use Dbl Stack Magazine RK62",
+    "translation": "将RK-62改装回弹匣版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDblStackMagazineRK95",
+    "original": "Use Dbl Stack Magazine RK95",
+    "translation": "将RK-95改装回弹匣版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDblStackMagazineThompson",
+    "original": "Use Dbl Stack Magazine Thompson",
+    "translation": "将M1A1汤普森改装回弹匣版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDrumMagazineAK105",
+    "original": "Use Drum Magazine AK105",
+    "translation": "将AK-105改装为弹鼓版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDrumMagazineAK47",
+    "original": "Use Drum Magazine AK47",
+    "translation": "将AK-47改装为弹鼓版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDrumMagazineBeretta93R",
+    "original": "Use Drum Magazine Beretta93 R",
+    "translation": "为贝雷塔93R安装弹鼓",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDrumMagazineCharliesAngel",
+    "original": "Use Drum Magazine Charlies Angel",
+    "translation": "将查理的天使改装为弹鼓版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDrumMagazineColtCommando",
+    "original": "Use Drum Magazine Colt Commando",
+    "translation": "将柯尔特突击队员改装为弹鼓版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDrumMagazineG3",
+    "original": "Use Drum Magazine G3",
+    "translation": "将H&K G3改装为弹鼓版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDrumMagazineHKG36",
+    "original": "Use Drum Magazine HKG36",
+    "translation": "将HKG36改装为弹鼓版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDrumMagazineHKG36C",
+    "original": "Use Drum Magazine HKG36 C",
+    "translation": "将HKG36 C改装为弹鼓版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDrumMagazineHoneyBadger",
+    "original": "Use Drum Magazine Honey Badger",
+    "translation": "将AAC蜜獾突击步枪改装为弹鼓版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDrumMagazineKrissVector",
+    "original": "Use Drum Magazine Kriss Vector",
+    "translation": "将Kriss Vector改装为弹鼓版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDrumMagazineM14",
+    "original": "Use Drum Magazine M14",
+    "translation": "将M14改装为弹鼓版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDrumMagazineM16A1",
+    "original": "Use Drum Magazine M16 A1",
+    "translation": "将M16A1改装为弹鼓版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDrumMagazineM16A2",
+    "original": "Use Drum Magazine M16 A2",
+    "translation": "将M16A2改装为弹鼓版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDrumMagazineMP5",
+    "original": "Use Drum Magazine MP5",
+    "translation": "将MP5改装为弹鼓版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDrumMagazineMP5SD",
+    "original": "Use Drum Magazine MP5 SD",
+    "translation": "将MP5SD改装为弹鼓版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDrumMagazineRK62",
+    "original": "Use Drum Magazine RK62",
+    "translation": "将RK-62改装为弹鼓版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDrumMagazineRK95",
+    "original": "Use Drum Magazine RK95",
+    "translation": "将RK-95改装为弹鼓版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseDrumMagazineThompson",
+    "original": "Use Drum Magazine Thompson",
+    "translation": "将M1A1汤普森改装为弹鼓版",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseSMGMagazineBeretta93R",
+    "original": "Use SMG Magazine Beretta93 R",
+    "translation": "将贝雷塔93R改装回弹匣版",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_OldPainless_SpawnRate",
+    "original": "Old Painless (Minigun)",
+    "translation": "老止痛药 (转管机枪)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_OldPainless_SpawnRate_tooltip",
+    "original": "Sets the spawn rate of Old Painless in military locations.",
+    "translation": "设定军事区域中转管机枪'老止痛药'的刷新概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SuppInGunstore_SuppRate",
+    "original": "Suppressors in Gun Stores",
+    "translation": "枪械商店-消音器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SuppInGunstore_SuppRate_tooltip",
+    "original": "Sets the spawn rate of suppressors in gun stores.",
+    "translation": "设定枪械商店中消音器的刷新概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SuppInMilitary_SuppRate",
+    "original": "Suppressors in Military Locations",
+    "translation": "军事区域-消音器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SuppInMilitary_SuppRate_tooltip",
+    "original": "Sets the spawn rate of suppressors in military locations.",
+    "translation": "设定军事区域中消音器的刷新概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SuppInPolice_SuppRate",
+    "original": "Suppressors in Police Stations",
+    "translation": "警察局-消音器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SuppInPolice_SuppRate_tooltip",
+    "original": "Sets the spawn rate of suppressors in police stations.",
+    "translation": "设定警察局中消音器的刷新概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SuppRate",
+    "original": "Rain's Spawn Rates",
+    "translation": "Rain枪械模组",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_4512Mag",
+    "original": "H&K USP M45, H&K MK 23",
+    "translation": "适用于H&K USP M45/H&K MK23",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_556Clip",
+    "original": "M16A1, M16A2, Colt Commando, AR-15",
+    "translation": "适用于M16A1/M16A2/柯尔特突击队员/AR-15",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_556Clip50",
+    "original": "IMI Galil",
+    "translation": "适用于IMI加利尔",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_556ClipDrum",
+    "original": "M16A1, M16A2, Colt Commando",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Tooltip_762Mag",
+    "original": "M14, H&K G3",
+    "translation": "适用于M14/H&K G3",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_762x39Clip",
+    "original": "AK-47, RK-62, RK-95",
+    "translation": "适用于AK-47/RK-62/RK-95",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_9mmSMGMag",
+    "original": "MP5, UZI",
+    "translation": "适用于MP5/乌兹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_AA12",
+    "original": "12 gauge auto shotgun",
+    "translation": "AA-12自动霰弹枪 使用霰弹枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_AK105",
+    "original": "7.62x39 select-fire assault rifle",
+    "translation": "AK-105突击步枪-可选射击模式 使用7.62x39口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_AK47",
+    "original": "7.62x39 select-fire assault rifle",
+    "translation": "AK-47突击步枪-可选射击模式 使用7.62x39口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_AR15",
+    "original": "5.56 semi-automatic carbine rifle",
+    "translation": "AR-15半自动卡宾枪 使用5.56口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_AmmoStrap",
+    "original": "Increases reloading speed",
+    "translation": "提升装弹速度",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_AmmoStrapBullets",
+    "original": "Increases reloading speed with all rounds except shotgun shells",
+    "translation": "提升除霰弹外所有弹药的装弹速度",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_AmmoStrapShells",
+    "original": "Increases reloading speed with shotgun shells",
+    "translation": "提升霰弹装填速度",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Beretta93R",
+    "original": "9mm machine pistol",
+    "translation": "贝雷塔 93R手枪-可全自动射击 使用9mm子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BerettaM92F",
+    "original": "9mm semi-automatic pistol",
+    "translation": "贝雷塔M92F半自动手枪 使用9mm口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_CharliesAngel",
+    "original": "5.56 select-fire carbine rifle<br>RIP <3",
+    "translation": "查理的天使卡宾枪-可选射击模式 使用5.56口径子弹<br>安息吧 <3",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ChokeTubeFull",
+    "original": "Narrower blast but increased damage",
+    "translation": "缩小散射范围并提升伤害",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ChokeTubeImproved",
+    "original": "Narrower blast but increased damage",
+    "translation": "缩小散射范围并提升伤害",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ColtCommando",
+    "original": "5.56 select-fire carbine rifle",
+    "translation": "柯尔特突击队员卡宾枪-可选射击模式 使用5.56口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ColtM1911",
+    "original": ".45 ACP semi-automatic pistol",
+    "translation": "柯尔特M1911半自动手枪 使用.45口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Compensator",
+    "original": "Reduces recoil, allowing faster firing rate<br>Slightly increases hit chance",
+    "translation": "减少后坐力，提升射速<br>略微增加命中率",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_DesertEagle",
+    "original": ".44 Magnum semi-automatic pistol",
+    "translation": "沙漠之鹰半自动手枪 使用.44口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_DoubleBarrel",
+    "original": "12 gauge double barrel shotgun",
+    "translation": "雷明顿教练双管霰弹枪 使用霰弹枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FiberglassStock",
+    "original": "Reduces carry weight and increases hit chance",
+    "translation": "减轻重量并提升命中率",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Foregrip",
+    "original": "Reduces recoil and aiming time, allowing faster and more accurate firing rate",
+    "translation": "减少后坐力与瞄准时间，提升射速与精准度",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_G3",
+    "original": "7.62x51 select-fire battle rifle",
+    "translation": "H&K G3战斗步枪-可选射击模式 使用7.62x51口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Galil",
+    "original": "5.56 select-fire assault rifle",
+    "translation": "IMI 加利尔突击步枪-可选射击模式 使用5.56口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Glock17",
+    "original": "9mm semi-automatic pistol",
+    "translation": "格洛克17半自动手枪 使用9mm口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_GunCleaningKit",
+    "original": "Small cleaning kit. Contains all essential items for firearm care",
+    "translation": "小型清洁套件，包含枪支保养必备工具",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_GunMagWeaponPart",
+    "original": "This item is useless, you can get rid of it :)<br>Also don't use \\\"remove upgrade\\\" for a magazine, you silly sod.",
+    "translation": "此物品无用，可丢弃<br>请不要用“移除改装件”功能移除弹匣",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Gunzlighter",
+    "original": "A flashlight you can attach to a firearm",
+    "translation": "可安装在枪械上的手电筒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HKM23",
+    "original": ".45 ACP semi-automatic pistol",
+    "translation": "H&K MK23半自动手枪 使用.45口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HKUSP",
+    "original": ".45 ACP semi-automatic pistol",
+    "translation": "H&K USP M45半自动手枪 使用.45口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HoneyBadger",
+    "original": "Integrally suppressed 5.56 select-fire carbine rifle",
+    "translation": "AAC蜜獾突击步枪-可选射击模式 使用5.56口径子弹<br>一体式消音",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_IronSight",
+    "original": "Increases hit chance and maximum range",
+    "translation": "提升命中率与最大射程",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_KrissVector",
+    "original": "Integrally suppressed .45 ACP submachine gun",
+    "translation": "Vector冲锋枪 使用.45口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Laser",
+    "original": "Increases hit chance",
+    "translation": "提升命中率",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_LongRanger",
+    "original": ".223 bolt action rifle",
+    "translation": "长巡者栓动步枪 使用.223口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_LongRangerPistol",
+    "original": ".223 bolt action pistol",
+    "translation": "长巡者 (锯短)栓动手枪 使用.223口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_M14",
+    "original": "7.62x51 select-fire battle rifle",
+    "translation": "M14战斗步枪-可选射击模式 使用7.62x51口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_M16A1",
+    "original": "5.56 select-fire assault rifle",
+    "translation": "M16A2突击步枪-可选射击模式 使用5.56口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_M249",
+    "original": "5.56 light machine gun",
+    "translation": "M249轻机枪 使用5.56口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_M60",
+    "original": "7.62x51 machine gun",
+    "translation": "M60机枪 使用7.62x51口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MAC10",
+    "original": ".45 ACP submachine gun",
+    "translation": "MAC-10冲锋枪 使用.45口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MP5",
+    "original": "9mm submachine gun",
+    "translation": "MP5冲锋枪 使用9mm口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MP5SD",
+    "original": "Integrally suppressed 9mm submachine gun",
+    "translation": "MP5SD冲锋枪-内置消音器 使用9mm口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MarlinM1894",
+    "original": ".44 Magnum lever action rifle",
+    "translation": "马林M1894杠杆式步枪 使用.44口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MossbergM590T",
+    "original": "12 gauge pump action shotgun",
+    "translation": "莫斯伯格M590泵动战术霰弹枪 使用霰弹枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_OldPainless",
+    "original": "5.56 rotary cannon<br>'Payback time'",
+    "translation": "加特林转管机枪 使用5.56口径子弹<br>“清算时刻”",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_P226",
+    "original": "9mm semi-automatic pistol",
+    "translation": "SIG P226半自动手枪 使用9mm口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_P90",
+    "original": "9mm submachine gun",
+    "translation": "P90冲锋枪 使用9mm口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_P90Mag",
+    "original": "FN P90",
+    "translation": "适用于FN P90",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_RK62",
+    "original": "7.62x39 select-fire assault rifle",
+    "translation": "RK-62突击步枪-可选射击模式 使用7.62x39口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_ConvertMagazine",
+    "original": "WARNING: Unload the magazine before converting.",
+    "translation": "警告：改装前请清空弹匣",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_SawoffTactical",
+    "original": "WARNING: Are you absolutely sure you want to saw this particular firearm?",
+    "translation": "警告：确定要截短这把武器?",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_RecoilPad",
+    "original": "Reduces recoil, allowing faster firing rate",
+    "translation": "减少后坐力，提升射速",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_RedDot",
+    "original": "Increases aiming speed, hit chance and maximum range<br>2x as effective as fiber optic sights",
+    "translation": "提升瞄准速度/命中率/最大射程<br>效果为光纤准星的2倍",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_RemingtonM1187",
+    "original": "12 gauge semi-automatic shotgun",
+    "translation": "雷明顿M11-87半自动霰弹枪 使用霰弹枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_RemingtonM24",
+    "original": "7.62x51 bolt action sniper rifle",
+    "translation": "雷明顿M24栓动狙击步枪 使用7.62x51口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_RemingtonM788",
+    "original": ".308 bolt action rifle",
+    "translation": "雷明顿M788栓动步枪 使用.308口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Revolver",
+    "original": ".45 ACP revolver",
+    "translation": "S&W M625左轮手枪 使用.45口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_RevolverLong",
+    "original": ".44 Magnum revolver",
+    "translation": "柯尔特巨蟒左轮手枪 使用.44口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_RevolverShort",
+    "original": ".38 Special revolver",
+    "translation": "S&W M36左轮手枪 使用.38口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SKS56",
+    "original": "7.62x39 semi-automatic carbine rifle",
+    "translation": "SKS-56半自动卡宾枪 使用7.62x39口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SOCOMRedDot",
+    "original": "Increases aiming speed, hit chance and maximum range<br>3x as effective as fiber optic sights",
+    "translation": "提升瞄准速度/命中率/最大射程<br>效果为光纤准星的3倍",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SPAS12",
+    "original": "12 gauge semi-automatic shotgun",
+    "translation": "SPAS-12半自动霰弹枪 使用霰弹枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SWM29",
+    "original": ".44 Magnum revolver<br>'Go ahead, make my day'",
+    "translation": "S&W M29左轮手枪 使用.44口径子弹<br>“来吧，让我高兴高兴”",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SawnoffM590T",
+    "original": "12 gauge pump action shotgun<br>Reduced to a club",
+    "translation": "莫斯伯格M590 (锯短)泵动霰弹枪 使用霰弹枪子弹<br>截短至棍棒长度",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Scope",
+    "original": "Increases both minimum and maximum range",
+    "translation": "提升最小与最大射程",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Scopex2x12",
+    "original": "Slightly increases minimum range<br>Significantly increases maximum range",
+    "translation": "略微提升最小射程<br>显著提升最大射程",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Shellholder",
+    "original": "Increases reloading speed",
+    "translation": "提升霰弹装填速度",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Shotgun",
+    "original": "12 gauge pump action shotgun",
+    "translation": "雷明顿M870泵动霰弹枪 使用霰弹枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Sling",
+    "original": "Reduces carry weight",
+    "translation": "减轻携带重量",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Suppressor",
+    "original": "Reduces (but does not eliminate) the sound level of gunshots",
+    "translation": "降低 (但不消除)枪声",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Thompson",
+    "original": ".45 ACP submachine gun",
+    "translation": "M1A1 汤普森冲锋枪 使用.45口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ThompsonMagazine",
+    "original": "M1A1 Thompson",
+    "translation": "适用于M1A1汤普森",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_UZI",
+    "original": "9mm submachine gun",
+    "translation": "乌兹冲锋枪 使用9mm口径子弹",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_WaltherP5",
+    "original": "9mm semi-automatic pistol<br>Fits well in an ankle holster<br>\\\"Bond, James Bond\\\"",
+    "translation": "瓦尔特P5半自动手枪 使用9mm口径子弹<br>适合脚踝枪套<br>“邦德，詹姆斯·邦德”",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_WinM1887",
+    "original": "12 gauge lever action sawn-off shotgun<br>No stock, kicks like a mule",
+    "translation": "温彻斯特M1887杠杆式截短霰弹枪 使用霰弹枪子弹<br>无枪托，后坐力巨大",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_AmmoStrap",
+    "original": "Ammo Strap",
+    "translation": "子弹带",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_Clip",
+    "original": "Magazine",
+    "translation": "弹匣",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_CustomStock",
+    "original": "Stock",
+    "translation": "枪托",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_Foregrip",
+    "original": "Foregrip",
+    "translation": "前握把",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_GunLight",
+    "original": "Gun Light",
+    "translation": "枪灯",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_LaserSight",
+    "original": "Laser Sight",
+    "translation": "激光指示器",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_Shellholder",
+    "original": "Shellholder",
+    "translation": "霰弹固定带",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_x4ACOGScope",
+    "original": "Increases minimum and maximum range, along with hit chance",
+    "translation": "提升最小/最大射程及命中率",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Weaponry",
+    "original": "Weaponry",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_trait_gunenthusiastRFNGP",
+    "original": "Gun Enthusiast",
+    "translation": "枪械爱好者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_gunenthusiastRFNGPdesc",
+    "original": "A regular at the local firing range.<br>+1 Aiming<br>+1 Reloading<br>+1 Nimble",
+    "translation": "射击场的常客.<br>+1 瞄准<br>+1 装弹<br>+1 灵活",
+    "stage": 1
+  }
+]

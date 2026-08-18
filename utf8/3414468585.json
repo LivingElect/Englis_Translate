@@ -1,0 +1,32 @@
+[
+  {
+    "key": "Sandbox_PZLinux_PurchasePriceMultiplier",
+    "original": "Purchase Price Multiplier",
+    "translation": "商品购买价格倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PZLinux_SalePriceMultiplier",
+    "original": "Sale Price Multiplier",
+    "translation": "商品出售价格倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PZLinux_Settings",
+    "original": "PZLinux",
+    "translation": "PZLinux模组设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DisableVehicleSalvage",
+    "original": "======Original Text Missing====",
+    "translation": "禁用载具拆解",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_VehicleRepairOverhaul",
+    "original": "======Original Text Missing====",
+    "translation": "载具维修大修模组",
+    "stage": 2
+  }
+]

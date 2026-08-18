@@ -1,0 +1,566 @@
+[
+  {
+    "key": "Sandbox_Bandits.BaseSpawnHourlyChance",
+    "original": "NPC base/camp hourly spawn chance [%]",
+    "translation": "NPC营地每小时生成几率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.CarryTorches",
+    "original": "Bandits carry flashlights during night",
+    "translation": "强盗夜间携带手电筒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.DensityScore",
+    "original": "Bandits spawn more in towns",
+    "translation": "强盗在城镇中更为密集",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.DestroyThumpable",
+    "original": "Bandits destroy player constructions",
+    "translation": "强盗会摧毁玩家建筑",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GroupSize",
+    "original": "Fixed Group Size",
+    "translation": "固定团队规模",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GroupSizeMax",
+    "original": "Random Group Size Maximum",
+    "translation": "随机群体规模最大值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GroupSizeMax_tooltip",
+    "original": "Maximum number of bandits to spawn",
+    "translation": "生成的匪徒最大数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GroupSizeMin",
+    "original": "Random Group Size Minimum",
+    "translation": "随机群体规模最小值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GroupSizeMin_tooltip",
+    "original": "Minimum number of bandits to spawn",
+    "translation": "生成的匪徒最小数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GroupSize_tooltip",
+    "original": "Number of bandits to spawn if random group size disabled",
+    "translation": "禁用随机团队规模时，生成的强盗数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.Loadout",
+    "original": "Weapons loadout",
+    "translation": "武器装备配置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.Loadout_option1",
+    "original": "All (ignore loadouts)",
+    "translation": "全部 (忽略配置)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.Loadout_option2",
+    "original": "Civilian",
+    "translation": "民用",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.Loadout_option3",
+    "original": "Police",
+    "translation": "警用",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.Loadout_option4",
+    "original": "Military",
+    "translation": "军用",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.Loadout_option5",
+    "original": "Exotic",
+    "translation": "外来物种",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.Loadout_option6",
+    "original": "Looted",
+    "translation": "掠夺所得",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.Loadout_tooltip",
+    "original": "NPCs from this wave will select weapons from the following table.",
+    "translation": "此波次的NPC将从以下列表中选择武器。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.RandomAmmo",
+    "original": "Random Ammo Minimum",
+    "translation": "随机弹药最小值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.RandomAmmo_tooltip",
+    "original": "Minimum amount of spare magazines carried if random ammo enabled",
+    "translation": "若启用随机弹药，携带的备用弹匣最小数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.RandomHealthMax",
+    "original": "Random Health Maximum",
+    "translation": "随机生命值最大值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.RandomHealthMax_tooltip",
+    "original": "Maximum value for random health if enabled. Higher values may produce unexpected results",
+    "translation": "若启用随机生命值，此为最大值。较高值可能产生意外结果",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.RandomHealthMin",
+    "original": "Random Health Minimum",
+    "translation": "随机生命值最小值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.RandomHealthMin_tooltip",
+    "original": "Minimum value for random health if enabled",
+    "translation": "若启用随机生命值，此为最小值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.RemoveBarricade",
+    "original": "Bandits unbarricade windows and doors",
+    "translation": "强盗会拆除门窗的路障",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.SabotageVehicles",
+    "original": "Bandits immobilize player vehicles [BUGGY]",
+    "translation": "强盗会破坏玩家载具 [可能存在BUG]",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.SneakAtNight",
+    "original": "Bandits sneak during night",
+    "translation": "强盗夜间潜行",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.SpecialWeapons",
+    "original": "Special weapons frequency",
+    "translation": "特殊武器出现频率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.SpecialWeapons_option1",
+    "original": "Common",
+    "translation": "常见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.SpecialWeapons_option2",
+    "original": "Uncommon",
+    "translation": "不常见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.SpecialWeapons_option3",
+    "original": "Rare",
+    "translation": "稀有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.SpecialWeapons_option4",
+    "original": "Very Rare",
+    "translation": "非常稀有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.SpecialWeapons_option5",
+    "original": "Insanely Rare",
+    "translation": "极其稀有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.SpecialWeapons_option6",
+    "original": "Never",
+    "translation": "从不",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.SpecialWeapons_tooltip",
+    "original": "Some loadouts may feature special weapons (automatics, machine guns). Choose how likely they are to appear.",
+    "translation": "某些装备可能包含特殊武器 (自动武器、机枪) 。选择它们的出现概率。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BanditsWeekOne.StartRide",
+    "original": "Start with a ride (depends on spawn area)",
+    "translation": "开局时拥有一辆车 (取决于出生区域)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions",
+    "original": "Bandits Extra Options",
+    "translation": "匪徒额外选项",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.AllowGore",
+    "original": "Show visual gore/injuries",
+    "translation": "显示血腥/受伤视觉效果",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.AllowRaiders",
+    "original": "Allow Raider AI (always find player)",
+    "translation": "启用掠夺者AI (始终能发现玩家)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.AllowRoadblockSandbags",
+    "original": "Allow sandbag roadblocks",
+    "translation": "允许沙袋路障",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.BaseSpawnRadius",
+    "original": "Player base minimum spawn radius",
+    "translation": "玩家基地最小生成半径",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.BaseSpawnRadius_tooltip",
+    "original": "Define a radius around a player base that bandits cannot spawn inside. Recommended to keep low if playing Week One",
+    "translation": "定义匪徒无法在玩家基地周围生成的半径范围。若玩第一周模式，建议设为较低值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.DefenderCooldown",
+    "original": "Days before visited building occupied",
+    "translation": "已访问建筑被占领前的天数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.DefenderCooldown_tooltip",
+    "original": "How many days before any building you've visited for more than 10 minutes of game time can be occupied by defenders",
+    "translation": "你已访问超过10分钟游戏时间的建筑，多少天后可能会被防御者占领",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.GeneratorSettings",
+    "original": "Bandit safehouses have generators",
+    "translation": "匪徒安全屋配备发电机",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.GeneratorSettings_option1",
+    "original": "Always (default)",
+    "translation": "始终 (默认)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.GeneratorSettings_option2",
+    "original": "Always when power off",
+    "translation": "断电时始终",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.GeneratorSettings_option3",
+    "original": "Sometimes when power off",
+    "translation": "断电时有时",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.GeneratorSettings_option4",
+    "original": "Rarely when power off",
+    "translation": "断电时极少",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.GeneratorSettings_option5",
+    "original": "Never",
+    "translation": "从不",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.GeneratorSettings_tooltip",
+    "original": "Adjust when bandit safehouses will spawn with generators",
+    "translation": "调整匪徒安全屋生成时配备发电机的条件",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.Incognito",
+    "original": "Spawn icons do not show hostility",
+    "translation": "生成图标不显示敌意",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.MeleeBalance",
+    "original": "New Bandit Melee Rebalance",
+    "translation": "新匪徒近战平衡",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.MeleeBalance_option1",
+    "original": "Vanilla",
+    "translation": "原版",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.MeleeBalance_option2",
+    "original": "Rebalanced",
+    "translation": "已平衡",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.MeleeBalance_tooltip",
+    "original": "Prevent bandits from performing new melee attacks before their previous one has finished",
+    "translation": "防止匪徒在上一次近战攻击完成前发动新的近战攻击",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.RandomAmmo",
+    "original": "Random ammo",
+    "translation": "随机弹药量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.RandomGroupSize",
+    "original": "Random group sizes",
+    "translation": "随机群体规模",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.RandomHealth",
+    "original": "Random health",
+    "translation": "随机生命值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.RandomLoot",
+    "original": "Random loot %",
+    "translation": "随机战利品百分比",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.RandomLoot_tooltip",
+    "original": "Percentage of normal chance for each loot item to spawn, 100 = normal",
+    "translation": "每种战利品生成的正常概率百分比，100=正常",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.SpawnMultiplier",
+    "original": "General spawn multiplier",
+    "translation": "总体生成倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.SpawnMultiplier_tooltip",
+    "original": "Percentage multiplier for the chance that any NPC group will appear; 50 = half, 100 = normal, 200 = double",
+    "translation": "任何NPC群体出现概率的百分比倍率；50=一半，100=正常，200=两倍",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.TimePersists",
+    "original": "Bandits progress based on world age",
+    "translation": "匪徒强度随世界时间推进",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.VehicleInsertionFX",
+    "original": "Vehicle sounds on bandit spawn",
+    "translation": "匪徒生成时的车辆音效",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.ZoneBoost",
+    "original": "Spawn chance in wrong terrain",
+    "translation": "非偏好地形生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptions.ZoneBoost_tooltip",
+    "original": "Percentage chance for bandit waves to spawn in forage zones they do not prefer",
+    "translation": "匪徒小队在非偏好的觅食区域生成的百分比概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptionsDay1",
+    "original": "Bandits Day 1 Extra Options",
+    "translation": "匪徒第一天额外选项",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptionsDay1.Family",
+    "original": "Starting companions",
+    "translation": "初始同伴",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptionsDay1.Family_option1",
+    "original": "Family",
+    "translation": "家人",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptionsDay1.Family_option2",
+    "original": "Colleagues",
+    "translation": "同事",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptionsDay1.Family_option3",
+    "original": "Random",
+    "translation": "随机",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptionsDay1.Family_option4",
+    "original": "None",
+    "translation": "无",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptionsDay1.Family_tooltip",
+    "original": "Companions added at game start",
+    "translation": "游戏开始时添加的同伴",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptionsDay1.Kaboom",
+    "original": "Enable nuke",
+    "translation": "启用核弹",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptionsDay1.RandomiseGroups",
+    "original": "Randomise groups",
+    "translation": "随机化群体",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptionsDay1.StartEquip",
+    "original": "Starting equipment",
+    "translation": "初始装备",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptionsWeek1",
+    "original": "Bandits Week 1 Extra Options",
+    "translation": "匪徒第一周额外选项",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptionsWeek1.AllowA10",
+    "original": "Enable A10 attacks",
+    "translation": "启用A10攻击",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptionsWeek1.AllowBombing",
+    "original": "Enable bombing",
+    "translation": "启用轰炸",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptionsWeek1.AllowGas",
+    "original": "Enable gas attacks",
+    "translation": "启用毒气攻击",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptionsWeek1.RandomiseGroups",
+    "original": "Randomise groups",
+    "translation": "随机化群体",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptionsWeek1.TrespassTimer",
+    "original": "Trespass grace period",
+    "translation": "非法侵入宽限期",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptionsWeek1.TrespassTimer_option1",
+    "original": "None (vanilla)",
+    "translation": "无 (原版)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptionsWeek1.TrespassTimer_option2",
+    "original": "Very Short",
+    "translation": "极短",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptionsWeek1.TrespassTimer_option3",
+    "original": "Short",
+    "translation": "短",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptionsWeek1.TrespassTimer_option4",
+    "original": "Reasonable",
+    "translation": "适中",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptionsWeek1.TrespassTimer_option5",
+    "original": "Generous",
+    "translation": "较长",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_AddOptionsWeek1.TrespassTimer_tooltip",
+    "original": "Time before you recieve a violent response for trespassing",
+    "translation": "非法侵入后受到暴力回应前的时间",
+    "stage": 1
+  },
+  {
+    "key": "UI_Doctorfail",
+    "original": "First aid failure",
+    "translation": "急救失败",
+    "stage": 1
+  },
+  {
+    "key": "UI_Doctorsucceed",
+    "original": "First aid success",
+    "translation": "急救成功",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_AllowBanditIcons",
+    "original": "Display bandit spawn icons",
+    "translation": "显示匪徒刷新图标",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_AllowBanditIcons_checkBox_tooltip",
+    "original": "Icons must also be enabled in Sandbox settings",
+    "translation": "图标还需在沙盒设置中启用方可显示",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_BanditsAddOptions",
+    "original": "Bandits Additional Options",
+    "translation": "匪徒额外选项",
+    "stage": 1
+  }
+]

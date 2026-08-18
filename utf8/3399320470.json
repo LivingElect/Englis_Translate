@@ -1,0 +1,86 @@
+[
+  {
+    "key": "ItemName_ServingPlatesB42.ClayPlateOmelette",
+    "original": "Plate of Omelette",
+    "translation": "盘装煎蛋 (陶瓷盘)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ServingPlatesB42.ClayPlateRoasted",
+    "original": "Plate of Roasted Meal",
+    "translation": "盘装烤制餐 (陶瓷盘)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ServingPlatesB42.ClayPlateStirFry",
+    "original": "Plate of Stir fry Meal",
+    "translation": "盘装炒制餐 (陶瓷盘)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ServingPlatesB42.PlateOmelette",
+    "original": "Plate of Omelette",
+    "translation": "盘装煎蛋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ServingPlatesB42.PlateRoasted",
+    "original": "Plate of Roasted Meal",
+    "translation": "盘装烤制餐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ServingPlatesB42.PlateStirFry",
+    "original": "Plate of Stir fry Meal",
+    "translation": "盘装炒制餐",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make1ClayPlateFromPan",
+    "original": "Serve Food onto 1 Ceramic Plate",
+    "translation": "将食物盛到1个陶瓷盘",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make1PlateFromPan",
+    "original": "Serve Food onto 1 Plate",
+    "translation": "将食物盛到1个盘子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make2ClayPlatesFromPan",
+    "original": "Divide Food into 2 Ceramic Plates",
+    "translation": "将食物分到2个陶瓷盘",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make2PlatesFromPan",
+    "original": "Divide Food into 2 Plates",
+    "translation": "将食物分到2个盘子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make3ClayPlatesFromPan",
+    "original": "Divide Food into 3 Ceramic Plates",
+    "translation": "将食物分到3个陶瓷盘",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make3PlatesFromPan",
+    "original": "Divide Food into 3 Plates",
+    "translation": "将食物分到3个盘子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make4ClayPlatesFromPan",
+    "original": "Divide Food into 4 Ceramic Plates",
+    "translation": "将食物分到4个陶瓷盘",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make4PlatesFromPan",
+    "original": "Divide Food into 4 Plates",
+    "translation": "将食物分到4个盘子",
+    "stage": 1
+  }
+]

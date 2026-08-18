@@ -1,0 +1,476 @@
+[
+  {
+    "key": "IGUI_DST_Aiming_note_Panic",
+    "original": "Immune to panic gun-damage penalties",
+    "translation": "免疫恐慌导致的枪械伤害惩罚",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Aiming_note_XP",
+    "original": "XP gain reduced ~37%",
+    "translation": "经验获取减少约 37%",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Carpentry_hint_Handy",
+    "original": "(+100 more if you have the Handy trait)",
+    "translation": " (若拥有 \"巧手良工\" 特性, 再 +100)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Carpentry_info_Barricade",
+    "original": "Wood plank barricade HP ≈ 1,000 × barricade mod (≈1.0–1.5 by level)",
+    "translation": "木板路障耐久度 ≈ 1,000 × 路障系数 (约 1.0–1.5, 随等级提升)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Carpentry_val_BarricadeHP",
+    "original": "Barricade HP (wood plank): ~%1",
+    "translation": "路障耐久度 (木板): 约 %1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Carpentry_val_WoodHP",
+    "original": "+%1 Wood HP (built wood structures)",
+    "translation": "+%1 木材耐久度 (建造的木结构)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_CoReq_suffix",
+    "original": "(also requires: %1)",
+    "translation": " (同时需要: %1)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Cooking_note_CookTimeL5",
+    "original": "Cooking time displayed on tooltips",
+    "translation": "提示信息中显示烹饪时间",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Cooking_val_AddTime",
+    "original": "%1s faster to add ingredients",
+    "translation": "添加食材速度加快 %1 秒",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Cooking_val_IngredientUse",
+    "original": "%1% ingredient used",
+    "translation": "%1% 食材用量",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Cooking_val_NutritionBonus",
+    "original": "+%1% nutrition per ingredient",
+    "translation": "+%1% 每份食材营养价值",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Cooking_val_PoisonDetectAll",
+    "original": "Detects any poisoned food",
+    "translation": "可检测出任何有毒食物",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Cooking_val_PoisonDetectUpto",
+    "original": "Detects poison added by cooks up to Level %1",
+    "translation": "可检测出等级 %1 及以下厨师添加的毒素",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Cooking_val_RottenAllowed",
+    "original": "Up to %1% rotten ingredient safely usable",
+    "translation": "最多可安全使用 %1% 腐烂食材",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Core_hdr",
+    "original": "Core effects:",
+    "translation": "核心效果: ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Electrical_hint_GenMagOrOcc",
+    "original": "Read “How to Use Generators” to operate, connect or repair generators",
+    "translation": "阅读《发电机使用指南》以操作、连接或维修发电机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Electrical_val_GenRepair",
+    "original": "Generator repair: +%1% per scrap",
+    "translation": "发电机修复: 每个废料 +%1%",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Electrical_val_HowToUseGen",
+    "original": "Can operate, connect, and repair generators",
+    "translation": "可操作、连接和维修发电机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_FirstAid_hint_Removal",
+    "original": "Higher First Aid improves the chance to remove glass and bullets.",
+    "translation": "更高急救技能提高取出玻璃和子弹的几率.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_FirstAid_val_BandageLife",
+    "original": "+%1% Bandage/poultice duration",
+    "translation": "+%1% 绷带 / 药膏持续时间",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_FirstAid_val_FractureHealMult",
+    "original": "×%1 Fracture healing speed",
+    "translation": "×%1 骨折愈合速度",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_FirstAid_val_FractureMoveSpeed",
+    "original": "%1% Move speed with a fracture",
+    "translation": "%1% 骨折时移动速度",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Fitness_val_AttackSpeed",
+    "original": "+%1% Attack speed",
+    "translation": "+%1% 攻击速度",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Fitness_val_Block",
+    "original": "+%1% Block chance",
+    "translation": "+%1% 格挡几率",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Fitness_val_ClimbTall",
+    "original": "+%1% Tall fence climb chance bonus",
+    "translation": "+%1% 高栅栏攀爬成功率加成",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Fitness_val_EnduranceLossMult",
+    "original": "%1% Endurance loss multiplier",
+    "translation": "%1% 耐力损失倍率",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Fitness_val_EnduranceRegenMult",
+    "original": "%1% Endurance recovery multiplier",
+    "translation": "%1% 耐力恢复倍率",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Fitness_val_Exertion",
+    "original": "-%1% Exertion gain",
+    "translation": "-%1% 体能增长",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Fitness_val_FatigueMult",
+    "original": "%1% Fatigue gain multiplier",
+    "translation": "%1% 疲劳增长倍率",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Fitness_val_Regen",
+    "original": "+%1% Endurance regen",
+    "translation": "+%1% 耐力回复",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Fitness_val_Trip",
+    "original": "-%1% Trip chance",
+    "translation": "-%1% 绊倒几率",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Lightfooted_info_StacksWithNimble",
+    "original": "Stacks with Nimble.",
+    "translation": "与灵巧叠加.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Lightfooted_val_FootstepRadius",
+    "original": "%1 tiles footstep sound radius",
+    "translation": "%1 格脚步声半径",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Multiplier_hdr",
+    "original": "Multipliers:",
+    "translation": "倍率: ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Nimble_info_Stacks",
+    "original": "All movement; stacks with Lightfooted",
+    "translation": "所有移动; 与潜行叠加",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Nimble_val_CombatWalk",
+    "original": "+%1% walk speed in combat stance",
+    "translation": "+%1% 战斗姿态行走速度",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Nimble_val_FootstepNoise",
+    "original": "-%1% footstep noise",
+    "translation": "-%1% 脚步声",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Option_AutoLearn",
+    "original": "Show Auto-Learn Recipes",
+    "translation": "显示自动学会配方",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Option_AutoLearn_tooltip",
+    "original": "Adds any Auto-Learned Recipes to tooltips per-level (Will honour Inventive Trait)",
+    "translation": "在每级技能提示中添加自动学会的配方 (将考虑 \"创新者\" 特性)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Option_UnlockBuild",
+    "original": "Show Buildable Recipes",
+    "translation": "显示可建造配方",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Option_UnlockBuild_tooltip",
+    "original": "Adds any Buildable Recipes to tooltips per-level",
+    "translation": "在每级技能提示中添加可建造的配方",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Option_UnlockCraft",
+    "original": "Show Craftable Recipes",
+    "translation": "显示可制作配方",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Option_UnlockCraft_tooltip",
+    "original": "Adds any Craftable Recipes to tooltips per-level",
+    "translation": "在每级技能提示中添加可制作的配方",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Reloading_note_XP",
+    "original": "XP gain reduced ~37%",
+    "translation": "经验获取减少约 37%",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Running_val_RunSpeed",
+    "original": "+%1% run speed",
+    "translation": "+%1% 奔跑速度",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_ShortBlade_val_JawStabMult",
+    "original": "×%1 Jaw-stab chance multiplier",
+    "translation": "×%1 处决几率倍率",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Sneaking_info_Stacks",
+    "original": "Only applies while crouched; stacks with Lightfooted, Nimble, footwear & traits.",
+    "translation": "仅在蹲下时生效; 与潜行、灵巧技能、鞋类及特性效果叠加.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Sneaking_val_SneakDetect_Neg",
+    "original": "-%1% detection while crouched",
+    "translation": "-%1% 蹲下时被察觉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Sneaking_val_SneakDetect_Pos",
+    "original": "+%1% detection while crouched",
+    "translation": "+%1% 蹲下时被察觉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Sneaking_val_SneakNoise_Reduction",
+    "original": "-%1% footstep noise while crouched",
+    "translation": "-%1% 蹲下时脚步声",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Strength_auto_GenericCarry",
+    "original": "Carry capacity scales with Strength and other factors.",
+    "translation": "携带容量随力量等级及其他因素提升.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Strength_stat_HeavierLoads",
+    "original": "Allows carrying heavier loads.",
+    "translation": "允许携带更重的负荷.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Strength_stat_MeleeDamage",
+    "original": "Increases melee damage.",
+    "translation": "增加近战伤害.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Strength_val_Block",
+    "original": "+%1% Block chance",
+    "translation": "+%1% 格挡几率",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Strength_val_Carry",
+    "original": "Carry capacity: %1",
+    "translation": "携带容量: %1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Strength_val_ClimbTall",
+    "original": "+%1% Tall fence climb chance bonus",
+    "translation": "+%1% 高栅栏攀爬成功率加成",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Strength_val_MeleeMult",
+    "original": "%1% Melee damage multiplier",
+    "translation": "%1% 近战伤害倍率",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Strength_val_MuscleStrain",
+    "original": "-%1% Muscle strain gain",
+    "translation": "-%1% 肌肉劳损增长",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Strength_val_PushKD_Base",
+    "original": "%1% Push knockdown multiplier",
+    "translation": "%1% 推搡击倒倍率",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Strength_val_PushKD_Strong",
+    "original": "%1% Push knockdown with Strong",
+    "translation": "%1% 强力推搡击倒",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Trait_Active",
+    "original": "Trait active: %1",
+    "translation": "特性生效: %1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Trait_Cleared",
+    "original": "Negative traits removed.",
+    "translation": "负面特性已移除.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Trait_Gained",
+    "original": "Trait gained: %1",
+    "translation": "获得特性: %1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Trait_Removed",
+    "original": "Trait removed: %1",
+    "translation": "特性移除: %1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Weapon_BruiserBonus",
+    "original": "Bruiser Bonus:",
+    "translation": "重击者加成",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Weapon_BruiserBonus_val_Damage",
+    "original": "+%1% Damage",
+    "translation": "+%1% 伤害",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Weapon_BruiserBonus_val_Endurance",
+    "original": "-%1% Endurance cost",
+    "translation": "-%1% 耐力消耗",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Weapon_BruiserBonus_val_Range",
+    "original": "+%1% Attack range",
+    "translation": "+%1% 攻击范围",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Weapon_val_BaseMult",
+    "original": "×%1 Damage multiplier",
+    "translation": "×%1 伤害倍率",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Weapon_val_Block",
+    "original": "+%1% Block chance",
+    "translation": "+%1% 格挡几率",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Weapon_val_Crit",
+    "original": "+%1% Critical chance",
+    "translation": "+%1% 暴击几率",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Weapon_val_InjuryNeg",
+    "original": "-%1% Injury chance",
+    "translation": "-%1% 致伤几率",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Weapon_val_InjuryPos",
+    "original": "+%1% Injury chance",
+    "translation": "+%1% 致伤几率",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Weapon_val_MuscleStrain",
+    "original": "-%1% Muscle strain gain",
+    "translation": "-%1% 肌肉劳损增长",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_Weapon_val_Speed",
+    "original": "+%1% Attack speed",
+    "translation": "+%1% 攻击速度",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_hdr_BuildReqBase",
+    "original": "Buildables [Unlocked]:",
+    "translation": "可建造项 [已解锁]: ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_hdr_CraftReqBase",
+    "original": "Recipes [Unlocked]:",
+    "translation": "配方 [已解锁]: ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_hdr_RecipesAuto",
+    "original": "Recipes [Auto-learned]:",
+    "translation": "配方 [自动学会]: ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DST_hdr_RecipesAutoInventive",
+    "original": "Recipes [Inventive-learned]:",
+    "translation": "配方 [创新者学会]: ",
+    "stage": 1
+  }
+]

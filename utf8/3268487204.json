@@ -1,0 +1,4244 @@
+[
+  {
+    "key": "IGUI_Bandits_Bandits_Killed",
+    "original": "Bandits Killed",
+    "translation": "已击杀暴徒数",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Female_1_1",
+    "original": "Knock! Knock! Motherf**ker",
+    "translation": "咚咚！咚咚！混蛋！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Female_1_2",
+    "original": "I am coming in whether you like ir or not! Punk!",
+    "translation": "不管你愿不愿意，我都要进来了！废物！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Female_1_3",
+    "original": "Open this fucking door!",
+    "translation": "打开这该死的门！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Female_1_4",
+    "original": "I am going in!",
+    "translation": "我要进来了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Female_1_5",
+    "original": "You'd better get ready 'coz I'm comming in!",
+    "translation": "你最好做好准备，因为我马上就进来了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Female_1_6",
+    "original": "I'll bust that door now!",
+    "translation": "我现在就砸开这扇门！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Female_2_1",
+    "original": "Break it down!",
+    "translation": "砸开它！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Female_2_2",
+    "original": "Open it up!",
+    "translation": "把门打开！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Female_2_3",
+    "original": "We're comming in!",
+    "translation": "我们要进来了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Female_2_4",
+    "original": "We need to get through!",
+    "translation": "我们得进去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Female_2_5",
+    "original": "Get that thing open!",
+    "translation": "把那玩意儿打开！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Female_2_6",
+    "original": "Destroy that shit!",
+    "translation": "毁了这破东西！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Female_3_1",
+    "original": "Wreck it!",
+    "translation": "弄开它！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Female_3_2",
+    "original": "Destroy that!",
+    "translation": "砸坏它！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Female_3_3",
+    "original": "Open the door!",
+    "translation": "开门！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Female_3_4",
+    "original": "We need to destroy it.",
+    "translation": "我们得弄开它！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Female_3_5",
+    "original": "Breach the door now!",
+    "translation": "破门！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Female_3_6",
+    "original": "I'm breaching in!",
+    "translation": "我要闯进去了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Female_4_1",
+    "original": "Breach in!",
+    "translation": "突破进去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Female_4_2",
+    "original": "Break it!",
+    "translation": "砸了它！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Female_4_3",
+    "original": "Break that thing!",
+    "translation": "砸了那玩意儿！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Female_4_4",
+    "original": "Destroy that thing!",
+    "translation": "毁了那玩意儿！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Female_4_5",
+    "original": "Destroy that now!",
+    "translation": "现在就毁了它！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Female_4_6",
+    "original": "Breach the door!",
+    "translation": "突破这扇门！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_101_1",
+    "original": "Wchodzimy!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_101_2",
+    "original": "Otwieraj to gowno!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_101_3",
+    "original": "Jedziemy!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_101_4",
+    "original": "Napierdalamy!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_101_5",
+    "original": "Puk! Puk! Kurwa!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_101_6",
+    "original": "Wbijamy na pełnej!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_1_1",
+    "original": "Open that door!",
+    "translation": "把门弄开！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_1_2",
+    "original": "Breach that door!",
+    "translation": "直接把门撞开！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_1_3",
+    "original": "Open it!",
+    "translation": "打开它！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_1_4",
+    "original": "Let's break in!",
+    "translation": "我们闯进去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_1_5",
+    "original": "Knock! Knock!",
+    "translation": "开开门！开开门！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_1_6",
+    "original": "Get through that door!",
+    "translation": "从这扇门进去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_2_1",
+    "original": "We're coming in now punk!",
+    "translation": "我们来了！小孬货！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_2_2",
+    "original": "Here we come!",
+    "translation": "我他妈来了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_2_3",
+    "original": "I will get you! I promise!",
+    "translation": "我会逮到你的，我发誓！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_2_4",
+    "original": "Let's go and trash this dump!",
+    "translation": "来吧，让我们把这蠢货搞死！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_2_5",
+    "original": "Open that sucker!",
+    "translation": "把门开开，贱人！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_2_6",
+    "original": "Open this door now!",
+    "translation": "开门！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_3_1",
+    "original": "Breach that door!",
+    "translation": "突破那扇门！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_3_2",
+    "original": "Get through that door!",
+    "translation": "冲进门去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_3_3",
+    "original": "Knock! Knock!",
+    "translation": "咚咚！咚咚！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_3_4",
+    "original": "Let's break in!",
+    "translation": "咱们闯进去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_3_5",
+    "original": "Open it!",
+    "translation": "开门！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_3_6",
+    "original": "Open that door!",
+    "translation": "打开那扇门！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_4_1",
+    "original": "Open it!",
+    "translation": "开门！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_4_2",
+    "original": "Get it open!",
+    "translation": "把它打开！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_4_3",
+    "original": "Open it up!",
+    "translation": "把门打开！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_4_4",
+    "original": "Get inside!",
+    "translation": "进去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_4_5",
+    "original": "Gotta get in!",
+    "translation": "必须进去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBreach_Male_4_6",
+    "original": "Get it open!",
+    "translation": "把它打开！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBurn_Male_101_1",
+    "original": "!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBurn_Male_101_2",
+    "original": "!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBurn_Male_101_3",
+    "original": "!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBurn_Male_1_1",
+    "original": "Aaargh! Put me out! Put me out! Put me out!",
+    "translation": "啊啊啊！ 灭火！ 灭火！ 灭火！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBurn_Male_1_2",
+    "original": "Aaargh! Put me out! Put me out! Put me out!",
+    "translation": "啊啊啊！ 灭火！ 灭火！ 灭火！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBurn_Male_1_3",
+    "original": "Aaargh! Put me out! Put me out! Put me out!",
+    "translation": "啊啊啊！ 灭火！ 灭火！ 灭火！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBurn_Male_2_1",
+    "original": "Aaargh! Put me out! Put me out! Put me out!",
+    "translation": "啊啊啊！ 灭火！ 灭火！ 灭火！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBurn_Male_2_2",
+    "original": "Aaargh! Put me out! Put me out! Put me out!",
+    "translation": "啊啊啊！ 灭火！ 灭火！ 灭火！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBurn_Male_2_3",
+    "original": "Aaargh! Put me out! Put me out! Put me out!",
+    "translation": "啊啊啊！ 灭火！ 灭火！ 灭火！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBurn_Male_3_1",
+    "original": "Aaargh! Put me out! Put me out! Put me out!",
+    "translation": "啊—我草—！把火灭了！把火灭了！把火灭了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBurn_Male_3_2",
+    "original": "Aaargh! Put me out! Put me out! Put me out!",
+    "translation": "啊——！把火灭了！把火灭了！把火灭了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBurn_Male_3_3",
+    "original": "Aaargh! Put me out! Put me out! Put me out!",
+    "translation": "啊—我草—！把火灭了！把火灭了！把火灭了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBurn_Male_4_1",
+    "original": "Aaargh! Put me out! Put me out! Put me out!",
+    "translation": "啊——！把火灭了！把火灭了！把火灭了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBurn_Male_4_2",
+    "original": "Aaargh! Put me out! Put me out! Put me out!",
+    "translation": "我草啊——！把火灭了！把火灭了！把火灭了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSBurn_Male_4_3",
+    "original": "Aaargh! Put me out! Put me out! Put me out!",
+    "translation": "啊——！把火灭了！把火灭了！把火灭了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Female_1_1",
+    "original": "Where're you going? Jackass!",
+    "translation": "你要去哪儿？蠢货！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Female_1_2",
+    "original": "Stop that car! Now!",
+    "translation": "停车！立刻停！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Female_1_3",
+    "original": "Stop that vehicle!",
+    "translation": "停下那辆车！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Female_1_4",
+    "original": "I want you out of that car!",
+    "translation": "我要你从车里出来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Female_1_5",
+    "original": "Driving away just like that?",
+    "translation": "就这么开车跑了？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Female_1_6",
+    "original": "Driving away just like that?",
+    "translation": "就这么开车跑了？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Female_2_1",
+    "original": "Get out of the vehicle!",
+    "translation": "从车里出来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Female_2_2",
+    "original": "Step out of the car!",
+    "translation": "从车里下来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Female_2_3",
+    "original": "Stop!",
+    "translation": "停！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Female_2_4",
+    "original": "Stop the car!",
+    "translation": "停车！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Female_2_5",
+    "original": "I want you to stop the car!",
+    "translation": "我要你停车！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Female_2_6",
+    "original": "Stop the car asshole!",
+    "translation": "停车，混蛋！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Female_3_1",
+    "original": "Hop out of the vehicle!",
+    "translation": "从车里出来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Female_3_2",
+    "original": "Get out of the car!",
+    "translation": "说你呢，从车里出来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Female_3_3",
+    "original": "Get out!",
+    "translation": "出来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Female_3_4",
+    "original": "Get out of that vehicle!",
+    "translation": "从那辆车里出来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Female_3_5",
+    "original": "======Original Text Missing====",
+    "translation": "",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Female_3_6",
+    "original": "======Original Text Missing====",
+    "translation": "",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Female_4_1",
+    "original": "Get out of the vehicle you coward!",
+    "translation": "从车里出来，懦夫！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Female_4_2",
+    "original": "Get out now!",
+    "translation": "现在就出来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Female_4_3",
+    "original": "Stop that car!",
+    "translation": "停车！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Female_4_4",
+    "original": "Stop right now!",
+    "translation": "立刻停！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Female_4_5",
+    "original": "Stop the vehicle!",
+    "translation": "停下那辆车！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Female_4_6",
+    "original": "Stop the fucking car!",
+    "translation": "停下这该死的车！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_101_1",
+    "original": "Wysiadaj z auta!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_101_2",
+    "original": "Wyskakuj z wozu!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_101_3",
+    "original": "Wyjazd z bryki!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_101_4",
+    "original": "Wypierdalaj na zewnatrz!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_101_5",
+    "original": "Wyskakuj! Juz!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_101_6",
+    "original": "Wysiadka kolego!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_1_1",
+    "original": "Get out of vehicle!",
+    "translation": "从车里出来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_1_2",
+    "original": "Stop that vehicle!",
+    "translation": "把车停下！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_1_3",
+    "original": "Get out of the vehicle!",
+    "translation": "我说了从车里出来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_1_4",
+    "original": "Get out of vehicle!",
+    "translation": "从车里滚出来！马上！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_1_5",
+    "original": "Get out of that vehicle!",
+    "translation": "从那辆车里滚出来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_1_6",
+    "original": "Stop that vehicle now!",
+    "translation": "我说了，把车停下！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_2_1",
+    "original": "Get out!",
+    "translation": "出去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_2_2",
+    "original": "Get out of the vehicle now!",
+    "translation": "从车里滚出去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_2_3",
+    "original": "Get out of there you stupid coward!",
+    "translation": "从那里滚出来，你个孬种二百五！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_2_4",
+    "original": "Step off the vehicle now!",
+    "translation": "从车里走出来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_2_5",
+    "original": "======Original Text Missing====",
+    "translation": "",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_2_6",
+    "original": "======Original Text Missing====",
+    "translation": "",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_3_1",
+    "original": "Get out of the vehicle!",
+    "translation": "从车里出来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_3_2",
+    "original": "Get out of the vehicle!",
+    "translation": "从车里出来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_3_3",
+    "original": "Get out of that vehicle!",
+    "translation": "从那辆车里出来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_3_4",
+    "original": "Get out of the vehicle!",
+    "translation": "从车里出来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_3_5",
+    "original": "Stop that vehicle now!",
+    "translation": "现在就停下那辆车！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_3_6",
+    "original": "Stop that vehicle!",
+    "translation": "停下那辆车！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_4_1",
+    "original": "Out of that vehicle!",
+    "translation": "从车里出来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_4_2",
+    "original": "Get the hell out!",
+    "translation": "滚出来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_4_3",
+    "original": "Get out of the vehicle!",
+    "translation": "从车里出来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_4_4",
+    "original": "Out of the vehicle now!",
+    "translation": "现在就从车里出来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_4_5",
+    "original": "Stop the vehicle and get out!",
+    "translation": "停车，然后出来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSCar_Male_4_6",
+    "original": "Out of the f***ing vehicle!",
+    "translation": "从这该死的车里出来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_101_1",
+    "original": "!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_101_2",
+    "original": "!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_101_3",
+    "original": "!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_101_4",
+    "original": "!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_101_5",
+    "original": "!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_101_6",
+    "original": "!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_1_1",
+    "original": "Aaaaaargh!",
+    "translation": "啊啊啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_1_2",
+    "original": "Aaaaaargh!",
+    "translation": "啊啊啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_1_3",
+    "original": "Aaaaaargh!",
+    "translation": "啊啊啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_1_4",
+    "original": "Aaaaaargh!",
+    "translation": "啊啊啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_1_5",
+    "original": "Aaaaaargh!",
+    "translation": "啊啊啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_1_6",
+    "original": "Aaaaaargh!",
+    "translation": "啊啊啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_2_1",
+    "original": "Aaaaaargh!",
+    "translation": "啊啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_2_2",
+    "original": "Aaaaaargh!",
+    "translation": "啊啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_2_3",
+    "original": "Aaaaaargh!",
+    "translation": "啊啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_2_4",
+    "original": "Aaaaaargh!",
+    "translation": "啊啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_2_5",
+    "original": "Aaaaaargh!",
+    "translation": "啊啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_2_6",
+    "original": "Aaaaaargh!",
+    "translation": "啊啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_3_1",
+    "original": "Aaaaaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_3_2",
+    "original": "Aaaaaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_3_3",
+    "original": "Aaaaaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_3_4",
+    "original": "Aaaaaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_3_5",
+    "original": "Aaaaaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_3_6",
+    "original": "Aaaaaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_4_1",
+    "original": "Aaaaaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_4_2",
+    "original": "Aaaaaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_4_3",
+    "original": "Aaaaaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_4_4",
+    "original": "Aaaaaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_4_5",
+    "original": "Aaaaaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDead_Male_4_6",
+    "original": "Aaaaaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Female_1_1",
+    "original": "Oh that was too easy!",
+    "translation": "哦，这也太简单了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Female_1_2",
+    "original": "Goobye to you!",
+    "translation": "再见了您嘞！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Female_1_3",
+    "original": "He's down!",
+    "translation": "他倒下了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Female_1_4",
+    "original": "We got you now!",
+    "translation": "我们现在逮到你了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Female_1_5",
+    "original": "He's dead!",
+    "translation": "他死了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Female_1_6",
+    "original": "Oh that was too easy!",
+    "translation": "哦，这也太简单了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Female_2_1",
+    "original": "Oh that was so easy!",
+    "translation": "哦，这也太简单了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Female_2_2",
+    "original": "Ahahah! Gotcha!",
+    "translation": "哈哈！逮到你了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Female_2_3",
+    "original": "Honestly, I was expecting more.",
+    "translation": "说真的，我还以为会难点呢。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Female_2_4",
+    "original": "He's loot is mine!",
+    "translation": "他的战利品归我了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Female_2_5",
+    "original": "You've messed with the wrong lady, pal!",
+    "translation": "小子，你惹错人了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Female_2_6",
+    "original": "Time for a nap, I guess.",
+    "translation": "看来该睡一觉了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Female_3_1",
+    "original": "Oh that was too easy!",
+    "translation": "这也太轻松了吧！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Female_3_2",
+    "original": "Goobye to you!",
+    "translation": "拜拜了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Female_3_3",
+    "original": "He's down!",
+    "translation": "搞定他了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Female_3_4",
+    "original": "We got you now!",
+    "translation": "我们逮到你了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Female_3_5",
+    "original": "He's dead!",
+    "translation": "他没气儿了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Female_3_6",
+    "original": "Oh that was too easy!",
+    "translation": "噢哦，太简单了吧！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Female_4_1",
+    "original": "Time for a longer nap, I guess.",
+    "translation": "看来得睡个长觉了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Female_4_2",
+    "original": "Now that was quick.",
+    "translation": "真够快的。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Female_4_3",
+    "original": "Sleep wll my dear :)",
+    "translation": "睡个好觉哦，亲爱的:)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Female_4_4",
+    "original": "Look! Such a hero!",
+    "translation": "瞧啊！多勇敢的英雄！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Female_4_5",
+    "original": "Well... Good night.",
+    "translation": "好吧……晚安。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Female_4_6",
+    "original": "Alright. The show is over.",
+    "translation": "好了，表演结束了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_101_1",
+    "original": "Lezec, psie!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_101_2",
+    "original": "Dostał!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_101_3",
+    "original": "Oberwał!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_101_4",
+    "original": "Lezy!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_101_5",
+    "original": "Gleba! Kurwa!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_101_6",
+    "original": "Masz! Kurwo!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_101_7",
+    "original": "Ma pozamiatane.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_101_8",
+    "original": "Na glebe! Juz!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_1_1",
+    "original": "Ahahahahaha!",
+    "translation": "啊哈哈哈哈！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_1_2",
+    "original": "Ahahahahaha! What a joke!",
+    "translation": "啊哈哈哈哈！太他妈好笑了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_1_3",
+    "original": "Loser!",
+    "translation": "臭傻逼！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_1_4",
+    "original": "That's another one!",
+    "translation": "又搞定一个！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_1_5",
+    "original": "Next time pal!",
+    "translation": "下次投胎见咯！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_1_6",
+    "original": "Oh I'm so sorry.. not!",
+    "translation": "对不起....哈哈不！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_1_7",
+    "original": "And that's how you died.",
+    "translation": "砰...!轻轻松松杀死你！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_1_8",
+    "original": "Oh I'm so sorry ;)",
+    "translation": "噢，我可真是不好意思啊！ :)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_2_1",
+    "original": "You don't mess with bandits!",
+    "translation": "你惹错人了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_2_2",
+    "original": "Well I'll be damned! I thought you had more than that!",
+    "translation": "哈哈，我可真是罪过啊，你就这点本事？！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_2_3",
+    "original": "Sucks to suck, eh buddy?",
+    "translation": "废物就是废，对吧？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_2_4",
+    "original": "You ain't so tough now, as***le!",
+    "translation": "你觉得你很强吗，烂屁眼子！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_2_5",
+    "original": "Still wanna mess with me now?",
+    "translation": "怎么，还想和我比划比划？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_2_6",
+    "original": "Ahahahaha! Oh did you see that?",
+    "translation": "哈哈哈哈！你看到了吗？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_3_1",
+    "original": "Hahahahahahaha!",
+    "translation": "哈哈哈哈哈哈！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_3_2",
+    "original": "Hahahahahahaha! What a joke!",
+    "translation": "哈哈哈哈哈哈！真可笑！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_3_3",
+    "original": "Loser!",
+    "translation": "废物！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_3_4",
+    "original": "That's another one!",
+    "translation": "又搞定一个！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_3_5",
+    "original": "better luck next time, pal!",
+    "translation": "下次好运吧，伙计！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_3_6",
+    "original": "Oh I'm so sorry! Hahahah.. Not!",
+    "translation": "哦，真抱歉啊！哈哈……才怪！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_3_7",
+    "original": "And that's how you died.",
+    "translation": "这就是你的死法。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_3_8",
+    "original": "Hahahahahahaha! What a joke.",
+    "translation": "哈哈哈哈哈哈！真可笑。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_4_1",
+    "original": "Got the bastard!",
+    "translation": "搞定这混蛋了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_4_2",
+    "original": "Got him!",
+    "translation": "逮到他了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_4_3",
+    "original": "Got the son of a bitch!",
+    "translation": "搞定这狗娘养的！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_4_4",
+    "original": "I got another one!",
+    "translation": "又搞定一个！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_4_5",
+    "original": "Got the f***er!",
+    "translation": "搞定这该死的！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_4_6",
+    "original": "Yep, f***ing dead!",
+    "translation": "对，死透了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_4_7",
+    "original": "Yep, they're dead!",
+    "translation": "对，他们死了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDeath_Male_4_8",
+    "original": "Yeah, they're toast!",
+    "translation": "是啊，他们完蛋了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Female_1_1",
+    "original": "What the hell are you doing in my place!",
+    "translation": "你他妈的在我地盘上干什么！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Female_1_2",
+    "original": "Get the hell out of here!",
+    "translation": "滚出去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Female_1_3",
+    "original": "Intruder alert!",
+    "translation": "发现入侵者！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Female_1_4",
+    "original": "Get out! Now!",
+    "translation": "出去！立刻出去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Female_2_1",
+    "original": "Get out!",
+    "translation": "出去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Female_2_2",
+    "original": "Get out now!",
+    "translation": "现在就出去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Female_2_3",
+    "original": "We've got an intruder!",
+    "translation": "我们发现入侵者了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Female_2_4",
+    "original": "Wrong place pal!",
+    "translation": "来错地方了，伙计！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Female_3_1",
+    "original": "Nobody invited you here!",
+    "translation": "没人请你来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Female_3_2",
+    "original": "This is my place!",
+    "translation": "这是我的地盘！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Female_3_3",
+    "original": "Get out of here now!",
+    "translation": "从这里滚出去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Female_3_4",
+    "original": "I want you out of my house now!",
+    "translation": "我要你从我家里出去，马上！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Female_4_1",
+    "original": "What the?",
+    "translation": "什么情况？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Female_4_2",
+    "original": "Get your wreched ass out of here!",
+    "translation": "把你这该死的屁股挪出去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Female_4_3",
+    "original": "Mother fucker I want you out of here!",
+    "translation": "混蛋，我要你滚出去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Female_4_4",
+    "original": "You stepped in the wrong place!",
+    "translation": "你踏错地方了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Male_101_1",
+    "original": "Co jest kurwa? Wypadaj z tad!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Male_101_2",
+    "original": "Gnoju, wyjazd z mojego miejsca!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Male_101_3",
+    "original": "Kurwa! Zly adres, zajebie cie!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Male_101_4",
+    "original": "Sie kurwa puka! Wypad!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Male_1_1",
+    "original": "Hey! What do you think you are doing in here?",
+    "translation": "嘿！你觉得你进来很酷吗？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Male_1_2",
+    "original": "I want you out of here! Now!",
+    "translation": "从里面滚出来，马上！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Male_1_3",
+    "original": "I didn't invite you in here! Get out!",
+    "translation": "你觉得我是邀请你来做客了吗？滚！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Male_1_4",
+    "original": "What the hell do you think you're doing in here?",
+    "translation": "你他妈觉得到这里面来很酷吗？啊？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Male_2_1",
+    "original": "Hey! This is my turf, buddy!",
+    "translation": "嘿！这是我的地盘，老兄！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Male_2_2",
+    "original": "What the hell are you doing here!",
+    "translation": "你他妈在我的地方上搞什么？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Male_2_3",
+    "original": "You'd be wise to leave here, bud!",
+    "translation": "如果你有脑子的话就最好马上滚，兄弟！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Male_2_4",
+    "original": "You made yourself a wrong turn pal! Get out of here!",
+    "translation": "你走错路了兄弟，现在给我滚出去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Male_3_1",
+    "original": "Hey! What do you think you are doing in here?",
+    "translation": "喂！你以为你在这儿干什么呢？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Male_3_2",
+    "original": "!!!",
+    "translation": "！！！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Male_3_3",
+    "original": "I want you out of here! Now!",
+    "translation": "我要你出去！立刻出去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Male_3_4",
+    "original": "What the hell you think you're doing here!",
+    "translation": "你他妈以为你在这儿干什么！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Male_4_1",
+    "original": "What? Get the f*** out of here!",
+    "translation": "什么？给我滚出去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Male_4_2",
+    "original": "What? Get the f*** out of here!",
+    "translation": "什么？给我滚出去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Male_4_3",
+    "original": "Hey! Get out of here!",
+    "translation": "喂！滚出去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDefender_Spot_Male_4_4",
+    "original": "Get the hell out!",
+    "translation": "滚出去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDragdown_Male_101_1",
+    "original": "!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDragdown_Male_101_2",
+    "original": "!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDragdown_Male_101_3",
+    "original": "!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDragdown_Male_1_1",
+    "original": "Aaargh! Aaaaaargh! Aaaaaaaaaaargh!",
+    "translation": "啊啊啊！ 啊啊啊啊啊！ 啊啊啊啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDragdown_Male_1_2",
+    "original": "Aaargh! Aaaaaargh! Aaaaaaaaaaargh!",
+    "translation": "啊啊啊！ 啊啊啊啊啊！ 啊啊啊啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDragdown_Male_1_3",
+    "original": "Aaargh! Aaaaaargh! Aaaaaaaaaaargh!",
+    "translation": "啊啊啊！ 啊啊啊啊啊！ 啊啊啊啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDragdown_Male_2_1",
+    "original": "Aaargh! Aaaaaargh! Aaaaaaaaaaargh!",
+    "translation": "啊啊啊！ 啊啊啊啊啊！ 啊啊啊啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDragdown_Male_2_2",
+    "original": "Aaargh! Aaaaaargh! Aaaaaaaaaaargh!",
+    "translation": "啊啊啊！ 啊啊啊啊啊！ 啊啊啊啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDragdown_Male_2_3",
+    "original": "Aaargh! Aaaaaargh! Aaaaaaaaaaargh!",
+    "translation": "啊啊啊！ 啊啊啊啊啊！ 啊啊啊啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDragdown_Male_3_1",
+    "original": "Aaargh! Aaaaaargh! Aaaaaaaaaaargh!",
+    "translation": "啊——！啊——！啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDragdown_Male_3_2",
+    "original": "Aaargh! Aaaaaargh! Aaaaaaaaaaargh!",
+    "translation": "啊——！啊——！啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDragdown_Male_3_3",
+    "original": "Aaargh! Aaaaaargh! Aaaaaaaaaaargh!",
+    "translation": "啊——！啊——！啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDragdown_Male_4_1",
+    "original": "Aaargh! Aaaaaargh! Aaaaaaaaaaargh!",
+    "translation": "啊——！啊——！啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDragdown_Male_4_2",
+    "original": "Aaargh! Aaaaaargh! Aaaaaaaaaaargh!",
+    "translation": "啊——！啊——！啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSDragdown_Male_4_3",
+    "original": "Aaargh! Aaaaaargh! Aaaaaaaaaaargh!",
+    "translation": "啊——！啊——！啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Female_3_1",
+    "original": "啊啊啊！ ",
+    "translation": "啊啊啊！ ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Female_3_10",
+    "original": "哇喔！",
+    "translation": "哇喔！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Female_3_11",
+    "original": "救救我！",
+    "translation": "救救我！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Female_3_12",
+    "original": "啊啊啊！ ",
+    "translation": "啊啊啊！ ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Female_3_13",
+    "original": "啊啊啊！ ",
+    "translation": "啊啊啊！ ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Female_3_14",
+    "original": "啊别这样！",
+    "translation": "啊别这样！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Female_3_2",
+    "original": "啊啊啊！ ",
+    "translation": "啊啊啊！ ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Female_3_3",
+    "original": "啊啊啊！ ",
+    "translation": "啊啊啊！ ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Female_3_4",
+    "original": "呀！",
+    "translation": "呀！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Female_3_5",
+    "original": "噢！",
+    "translation": "噢！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Female_3_6",
+    "original": "啊啊啊！ ",
+    "translation": "啊啊啊！ ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Female_3_7",
+    "original": "不要！",
+    "translation": "不要！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Female_3_8",
+    "original": "我伤到了！",
+    "translation": "我伤到了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Female_3_9",
+    "original": "我受伤了！",
+    "translation": "我受伤了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_101_1",
+    "original": "Ała! Kurwa!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_101_10",
+    "original": "Aa!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_101_11",
+    "original": "Uu!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_101_12",
+    "original": "Spierdalaj!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_101_13",
+    "original": "A.. a..!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_101_14",
+    "original": "A.. a..!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_101_2",
+    "original": "O kurwa! Ja pierdole!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_101_3",
+    "original": "Ała!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_101_4",
+    "original": "A!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_101_5",
+    "original": "Uh!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_101_6",
+    "original": "Ua!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_101_7",
+    "original": "To bolalo!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_101_8",
+    "original": "Szlag!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_101_9",
+    "original": "Ty kutasie! Zajebie cie!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_1_1",
+    "original": "Aaargh! I'm hit!",
+    "translation": "啊啊啊！ 我受伤了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_1_10",
+    "original": "Aaargh! Shit!",
+    "translation": "啊啊啊！ 他妈的！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_1_11",
+    "original": "Aaargh! F**k!",
+    "translation": "啊啊啊！ 狗操的！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_1_12",
+    "original": "Aaargh!",
+    "translation": "啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_1_13",
+    "original": "Aaargh!",
+    "translation": "啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_1_14",
+    "original": "Aaargh!",
+    "translation": "啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_1_2",
+    "original": "Aaargh!",
+    "translation": "啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_1_3",
+    "original": "Aaargh!",
+    "translation": "啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_1_4",
+    "original": "Aaargh!",
+    "translation": "啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_1_5",
+    "original": "Aaargh!",
+    "translation": "啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_1_6",
+    "original": "Aaargh! You mother f**!",
+    "translation": "啊啊啊！ 你个狗杂种！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_1_7",
+    "original": "Aaargh! I'm hit!",
+    "translation": "啊啊啊！ 我受伤了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_1_8",
+    "original": "Aaargh!",
+    "translation": "啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_1_9",
+    "original": "Aaargh!",
+    "translation": "啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_2_1",
+    "original": "Aaargh!",
+    "translation": "啊啊啊！ ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_2_10",
+    "original": "Aaargh! Shit!",
+    "translation": "啊啊啊！ 妈的！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_2_11",
+    "original": "Aaargh! F**k!",
+    "translation": "啊啊啊！ 操！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_2_12",
+    "original": "F**k!",
+    "translation": "操他妈的！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_2_13",
+    "original": "Damnit!",
+    "translation": "妈的，妈的！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_2_14",
+    "original": "Aaargh!",
+    "translation": "啊啊啊！ ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_2_2",
+    "original": "Aaargh! Shit!",
+    "translation": "啊啊啊！ 妈的！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_2_3",
+    "original": "F**k!",
+    "translation": "他妈的！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_2_4",
+    "original": "Aaargh!",
+    "translation": "啊啊啊！ ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_2_5",
+    "original": "Aaargh!",
+    "translation": "啊啊啊！ ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_2_6",
+    "original": "Aaargh! You mother f**!",
+    "translation": "啊啊啊！ 你个没屁眼的贱货！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_2_7",
+    "original": "Aaargh! I'm hit!",
+    "translation": "啊啊啊！ 我受伤了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_2_8",
+    "original": "Aaargh!",
+    "translation": "啊啊啊！ ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_2_9",
+    "original": "Aaargh!",
+    "translation": "啊啊啊！ ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_3_1",
+    "original": "Aaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_3_10",
+    "original": "Aaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_3_11",
+    "original": "Aaargh!",
+    "translation": "啊—草—！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_3_12",
+    "original": "Aaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_3_13",
+    "original": "Aaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_3_14",
+    "original": "Aaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_3_2",
+    "original": "Aaargh! I'm hit!",
+    "translation": "啊—草—！我中枪了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_3_3",
+    "original": "Aaargh! I'm hit!",
+    "translation": "啊——！我中枪了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_3_4",
+    "original": "Aaargh!",
+    "translation": "啊—草—！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_3_5",
+    "original": "Aaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_3_6",
+    "original": "Aaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_3_7",
+    "original": "Aaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_3_8",
+    "original": "Aaargh!",
+    "translation": "啊—草—！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_3_9",
+    "original": "Aaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_4_1",
+    "original": "Aaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_4_10",
+    "original": "Aaargh!",
+    "translation": "啊—草—！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_4_11",
+    "original": "Aaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_4_12",
+    "original": "Aaargh!",
+    "translation": "啊—草—！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_4_13",
+    "original": "Aaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_4_14",
+    "original": "Aaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_4_2",
+    "original": "Aaargh! I'm hit!",
+    "translation": "啊——！我中枪了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_4_3",
+    "original": "Aaargh! I'm hit!",
+    "translation": "啊—草—！我中枪了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_4_4",
+    "original": "Aaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_4_5",
+    "original": "Aaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_4_6",
+    "original": "Aaargh!",
+    "translation": "啊—草—！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_4_7",
+    "original": "Aaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_4_8",
+    "original": "Aaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSHit_Male_4_9",
+    "original": "Aaargh!",
+    "translation": "啊——！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Female_1_1",
+    "original": "In there!",
+    "translation": "在里面！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Female_1_2",
+    "original": "Right there, inside!",
+    "translation": "就在那儿，里面！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Female_1_3",
+    "original": "Right in the building!",
+    "translation": "就在那栋楼里！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Female_2_1",
+    "original": "He must be inside the building!",
+    "translation": "他肯定在楼里！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Female_2_2",
+    "original": "The fu**er is inside!",
+    "translation": "那混蛋在里面！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Female_2_3",
+    "original": "He's hiding inside!",
+    "translation": "他躲在里面！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Female_3_1",
+    "original": "We've got to get inside!",
+    "translation": "必须得进里面去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Female_3_2",
+    "original": "Quick! We need to go in!",
+    "translation": "快快快！我们得马上进去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Female_3_3",
+    "original": "He's inside!",
+    "translation": "他在里面！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Female_4_1",
+    "original": "Outside!",
+    "translation": "在外面！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Female_4_2",
+    "original": "Outside! Now!",
+    "translation": "在外面！立刻出去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Female_4_3",
+    "original": "Clear!",
+    "translation": "安全了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Male_101_1",
+    "original": "Kurwa wjezdzamy na chate!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Male_101_2",
+    "original": "Szczur zaszył sie w srodku.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Male_101_3",
+    "original": "Kurwa wchodzimy!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Male_1_1",
+    "original": "They went inside! Over there!",
+    "translation": "他们躲进去了，就在那！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Male_1_2",
+    "original": "I saw you go inside you little p**ck.",
+    "translation": "我看见你躲那儿了，你个蠢猪！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Male_1_3",
+    "original": "Let's go check in here.",
+    "translation": "走，检查检查那里！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Male_2_1",
+    "original": "Let's check inside!",
+    "translation": "进去看看！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Male_2_2",
+    "original": "I saw them do inside! Over there!",
+    "translation": "我看见他们就在里面！就在那个位置！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Male_2_3",
+    "original": "I can see you in there you bastard!",
+    "translation": "我都看到你了，烂人！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Male_3_1",
+    "original": "They went inside! Over there!",
+    "translation": "他们进去了！在那边！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Male_3_2",
+    "original": "I saw you ent inside you little s**t!",
+    "translation": "我看见你进去了，你这小混蛋！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Male_3_3",
+    "original": "Let's go check in here!",
+    "translation": "咱们去这儿里面看看！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Male_4_1",
+    "original": "They over there! Inside!",
+    "translation": "他们在那儿！在里面！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Male_4_2",
+    "original": "They're inside! Over there!",
+    "translation": "他们在里面！在那边！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSInside_Male_4_3",
+    "original": "I know you're in there!",
+    "translation": "我知道你在里面！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Female_1_1",
+    "original": "Outside!",
+    "translation": "在外面！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Female_1_2",
+    "original": "He's running outside!",
+    "translation": "他跑到外面去了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Female_1_3",
+    "original": "Clear! Move out!",
+    "translation": "安全了！撤出去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Female_2_1",
+    "original": "The building's clear!",
+    "translation": "这栋楼安全了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Female_2_2",
+    "original": "I've spotted one outside!",
+    "translation": "我看见外面有一个！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Female_2_3",
+    "original": "Move! He's running away!",
+    "translation": "快追！他跑了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Female_3_1",
+    "original": "He might be outside now.",
+    "translation": "他一定是跑出去了",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Female_3_2",
+    "original": "Go out!",
+    "translation": "快出去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Female_3_3",
+    "original": "Move outside!",
+    "translation": "正在朝外面走！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Female_4_1",
+    "original": "Moving in.",
+    "translation": "正在进入。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Female_4_2",
+    "original": "Inside the building!",
+    "translation": "在楼里！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Female_4_3",
+    "original": "Get in that building!",
+    "translation": "进那栋楼里去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Male_101_1",
+    "original": "Pusto!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Male_101_2",
+    "original": "Wyjazd!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Male_101_3",
+    "original": "Wypad z baru! Spierdolił mi!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Male_1_1",
+    "original": "Outside! I spotted them outside!",
+    "translation": "在外面，我看见他们在外面！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Male_1_2",
+    "original": "They're outside! Over there!",
+    "translation": "他们在外面，就在那！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Male_1_3",
+    "original": "They're escaping outside!",
+    "translation": "他们要逃到外面去了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Male_2_1",
+    "original": "There! Outside! Over there!",
+    "translation": "那，在外面！就在那！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Male_2_2",
+    "original": "They must have slipped away.",
+    "translation": "他们一定是溜掉了",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Male_2_3",
+    "original": "The house is empty.",
+    "translation": "这房里没人",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Male_3_1",
+    "original": "Outside! I've spotted them outside!",
+    "translation": "在外面！我看见他们在外面！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Male_3_2",
+    "original": "They're outside! Over there!",
+    "translation": "他们在外面！在那边！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Male_3_3",
+    "original": "They're escaping outside!",
+    "translation": "他们逃到外面去了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Male_4_1",
+    "original": "Outside!",
+    "translation": "在外面！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Male_4_2",
+    "original": "There! Outside!",
+    "translation": "在那儿！在外面！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSOutside_Male_4_3",
+    "original": "Outside! Right there!",
+    "translation": "在外面！就在那儿！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Female_1_1",
+    "original": "Reloading!",
+    "translation": "正在换弹！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Female_1_2",
+    "original": "Reload!",
+    "translation": "换弹！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Female_1_3",
+    "original": "Shit! I'm empty!",
+    "translation": "该死！没子弹了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Female_1_4",
+    "original": "Wait! I need to reload!",
+    "translation": "等等！我得换弹！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Female_1_5",
+    "original": "I'm out!",
+    "translation": "我没子弹了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Female_1_6",
+    "original": "Reload!",
+    "translation": "换弹！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Female_2_1",
+    "original": "Reloading!",
+    "translation": "正在换弹！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Female_2_2",
+    "original": "Cover my ass!",
+    "translation": "掩护我！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Female_2_3",
+    "original": "Need to reload!",
+    "translation": "得换弹了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Female_2_4",
+    "original": "I need ammo!",
+    "translation": "我需要弹药！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Female_2_5",
+    "original": "I'm out! Reload!",
+    "translation": "我没子弹了！换弹！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Female_2_6",
+    "original": "Reloading my shit!",
+    "translation": "换弹了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Female_3_1",
+    "original": "I'm out!",
+    "translation": "子弹打光了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Female_3_2",
+    "original": "Reloading!",
+    "translation": "换弹匣！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Female_3_3",
+    "original": "Reload!",
+    "translation": "换弹！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Female_3_4",
+    "original": "I need to reload!",
+    "translation": "我要换弹了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Female_3_5",
+    "original": "Cover me while I reload!",
+    "translation": "掩护，我要换弹！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Female_3_6",
+    "original": "Changing mag!",
+    "translation": "换弹匣！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Female_4_1",
+    "original": "Reload!",
+    "translation": "换弹！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Female_4_2",
+    "original": "Reloading!",
+    "translation": "正在换弹！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Female_4_3",
+    "original": "Cover me...",
+    "translation": "掩护我……",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Female_4_4",
+    "original": "Fuck... I need to reload!",
+    "translation": "该死……我得换弹！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Female_4_5",
+    "original": "Fuck, I'm empty!",
+    "translation": "该死，没子弹了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Female_4_6",
+    "original": "Come on! Come on!",
+    "translation": "快点！快点！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_101_1",
+    "original": "Laduję sprzet",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_101_2",
+    "original": "Muszę przeładowac gnata!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_101_3",
+    "original": "Gdzie jest moje ammo!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_101_4",
+    "original": "Kurwa musze przeładowac!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_101_5",
+    "original": "Ja pierdole! Reload!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_101_6",
+    "original": "Ja pierdole! Gdzie jest mag?",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_1_1",
+    "original": "Reloading!",
+    "translation": "换弹匣！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_1_2",
+    "original": "I'm reloading!",
+    "translation": "我要换弹匣！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_1_3",
+    "original": "Cover me while I reload!",
+    "translation": "掩护，我要换弹！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_1_4",
+    "original": "Ah.. Gotta load up!",
+    "translation": "啊！..得换弹了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_1_5",
+    "original": "Ah damn! Come on! Get in!!",
+    "translation": "啊，他妈的！快点快点！装进去啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_1_6",
+    "original": "I got to load up!",
+    "translation": "我得换弹了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_2_1",
+    "original": "Cover my ass while I reload!",
+    "translation": "他妈的掩护！我要装弹了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_2_2",
+    "original": "Reloading! Cover me!",
+    "translation": "换弹匣！掩护！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_2_3",
+    "original": "I'm reloading here!",
+    "translation": "我要换弹匣！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_2_4",
+    "original": "Damn! This thing's out!",
+    "translation": "妈的，打光了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_2_5",
+    "original": "Reloading!",
+    "translation": "换弹！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_2_6",
+    "original": "Damn! I gotta reload!",
+    "translation": "妈的，我得换弹！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_3_1",
+    "original": "Reloading!",
+    "translation": "正在换弹！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_3_2",
+    "original": "I'm reloading!",
+    "translation": "我在换弹！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_3_3",
+    "original": "Cover me while I reload!",
+    "translation": "我换弹的时候掩护我！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_3_4",
+    "original": "Damn! Gotta load up!",
+    "translation": "该死！得装弹了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_3_5",
+    "original": "Oh damn! Come on! Get in!",
+    "translation": "哦该死！快点！装进去！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_3_6",
+    "original": "Gotta load up!",
+    "translation": "得装弹了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_4_1",
+    "original": "Reloading!",
+    "translation": "正在换弹！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_4_2",
+    "original": "I'm reloading!",
+    "translation": "我在换弹！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_4_3",
+    "original": "I'm reloading.",
+    "translation": "我在换弹。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_4_4",
+    "original": "Cover me, gotta reload!",
+    "translation": "掩护我，得换弹！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_4_5",
+    "original": "Gotta reload this!",
+    "translation": "得换弹了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSReloading_Male_4_6",
+    "original": "Reloading this!",
+    "translation": "换弹中！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSRoom_Bathroom_Female_1_1",
+    "original": "He's right there in the kitchen!",
+    "translation": "他就在厨房那儿！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSRoom_Bathroom_Female_2_1",
+    "original": "He's hiding somewhere!",
+    "translation": "他藏在什么地方！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSRoom_Bathroom_Female_3_1",
+    "original": "He's right there in the kitchen!",
+    "translation": "他就躲在厨房里！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSRoom_Bathroom_Female_4_1",
+    "original": "In the bathroom!",
+    "translation": "在浴室里！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSRoom_Bathroom_Male_101_1",
+    "original": "Pewnie jest w kiblu.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSRoom_Bathroom_Male_1_1",
+    "original": "Oh I'll bet you they're in that bathroom.",
+    "translation": "我和你打赌，他们就躲在浴室里",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSRoom_Bathroom_Male_2_1",
+    "original": "Check the bathroom!",
+    "translation": "看看浴室！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSRoom_Bathroom_Male_3_1",
+    "original": "Who wants to bet they're in the bathroom?",
+    "translation": "谁赌他们在浴室里？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSRoom_Bathroom_Male_4_1",
+    "original": "Look in the bathroom!",
+    "translation": "去浴室看看！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSRoom_Kitchen_Female_1_1",
+    "original": "He's barricaded in the toilet!",
+    "translation": "他把自己堵在卫生间里了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSRoom_Kitchen_Female_2_1",
+    "original": "In the kitchen!",
+    "translation": "在厨房里！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSRoom_Kitchen_Female_3_1",
+    "original": "He's barricaded in the toilet!",
+    "translation": "他把厕所门堵上了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSRoom_Kitchen_Female_4_1",
+    "original": "Check in the kitchen!",
+    "translation": "去厨房看看！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSRoom_Kitchen_Male_101_1",
+    "original": "Pewnie siedzi w kuchni.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSRoom_Kitchen_Male_1_1",
+    "original": "Let's check out the kitchen.",
+    "translation": "走，搜搜厨房！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSRoom_Kitchen_Male_2_1",
+    "original": "Check the kitchen!",
+    "translation": "检查厨房！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSRoom_Kitchen_Male_3_1",
+    "original": "Let's go look into the kitchen.",
+    "translation": "咱们去厨房找找。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSRoom_Kitchen_Male_4_1",
+    "original": "You checked the kitchen?",
+    "translation": "你检查过厨房了吗？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Female_1_1",
+    "original": "Twelve o'clock!",
+    "translation": "正前方！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Female_1_2",
+    "original": "I see him!",
+    "translation": "我看见他了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Female_1_3",
+    "original": "I see him!",
+    "translation": "我看见他了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Female_1_4",
+    "original": "We've got him!",
+    "translation": "我们找到他了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Female_1_5",
+    "original": "We've got company!",
+    "translation": "有情况！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Female_1_6",
+    "original": "Look right there!",
+    "translation": "看那儿！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Female_2_1",
+    "original": "Hey asshole!",
+    "translation": "喂，混蛋！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Female_2_2",
+    "original": "Got one here!",
+    "translation": "这儿有一个！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Female_2_3",
+    "original": "There! Right there!",
+    "translation": "在那儿！就在那儿！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Female_2_4",
+    "original": "Surprise motherf**ker!",
+    "translation": "惊喜吧，混蛋！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Female_2_5",
+    "original": "Get that bastard!",
+    "translation": "抓住那个混蛋！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Female_2_6",
+    "original": "Get that son of a bi**h!",
+    "translation": "抓住那个婊子养的！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Female_3_1",
+    "original": "Hands up!",
+    "translation": "把手举起来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Female_3_2",
+    "original": "I see him!",
+    "translation": "我看见他了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Female_3_3",
+    "original": "Over here!",
+    "translation": "就在那！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Female_3_4",
+    "original": "Stop right now!",
+    "translation": "给我停住！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Female_3_5",
+    "original": "Target spotted!",
+    "translation": "发现目标！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Female_3_6",
+    "original": "You!",
+    "translation": "嘿，就是你！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Female_4_1",
+    "original": "Time to die!",
+    "translation": "去死吧！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Female_4_2",
+    "original": "I see one!",
+    "translation": "我看见一个！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Female_4_3",
+    "original": "We've got company!",
+    "translation": "有情况！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Female_4_4",
+    "original": "Get this son of a bitch!",
+    "translation": "抓住这个狗娘养的！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Female_4_5",
+    "original": "Got one here!",
+    "translation": "这儿有一个！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Female_4_6",
+    "original": "Right there!",
+    "translation": "就在那儿！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_101_1",
+    "original": "Tam! Widze skurwiela!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_101_2",
+    "original": "Jest! Widze gnoja!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_101_3",
+    "original": "Kogo my tu mamy, kurwa!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_101_4",
+    "original": "Kurwa napierdalamy ich!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_101_5",
+    "original": "Jest! tam!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_101_6",
+    "original": "Zrobie ci dziure w dupie!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_1_1",
+    "original": "I see them!",
+    "translation": "我看见他们了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_1_2",
+    "original": "They're right there!",
+    "translation": "他们就在那里！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_1_3",
+    "original": "Got you mother f***er!",
+    "translation": "抓住你了，狗娘养的！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_1_4",
+    "original": "Oh shit! They're here!",
+    "translation": "他妈的，他们在那！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_1_5",
+    "original": "They're over here!",
+    "translation": "在那，他们在那！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_1_6",
+    "original": "There! Right there!",
+    "translation": "这里，就在这！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_2_1",
+    "original": "They're here! Get them!",
+    "translation": "他们就在那，抓住他们！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_2_2",
+    "original": "There they are! Jump'em!!",
+    "translation": "在那，在那！逮住他们！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_2_3",
+    "original": "We got you now!",
+    "translation": "我们抓到你了！！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_2_4",
+    "original": "...!",
+    "translation": "...！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_2_5",
+    "original": "Hi! There you are!",
+    "translation": "哈，你在这啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_2_6",
+    "original": "Break their f**king legs!",
+    "translation": "把他们的腿打折！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_3_1",
+    "original": "I see them!",
+    "translation": "我看见他们了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_3_2",
+    "original": "They're right there!",
+    "translation": "他们就在那儿！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_3_3",
+    "original": "Look who decided to show up!",
+    "translation": "看看谁来了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_3_4",
+    "original": "I've got you little puke",
+    "translation": "抓到你了，小混蛋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_3_5",
+    "original": "They're over here!",
+    "translation": "他们在这儿！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_3_6",
+    "original": "There! They're right there!",
+    "translation": "在那儿！他们就在那儿！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_4_1",
+    "original": "I see him!",
+    "translation": "我看见他了！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_4_2",
+    "original": "There they are!",
+    "translation": "他们在那儿！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_4_3",
+    "original": "There!",
+    "translation": "在那儿！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_4_4",
+    "original": "Right there!",
+    "translation": "就在那儿！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_4_5",
+    "original": "Over there!",
+    "translation": "在那边！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSSpotted_Male_4_6",
+    "original": "Twelve o'clock!",
+    "translation": "正前方！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSThief_Spot_Male_101_1",
+    "original": "Oddawaj sprzet gnoju!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSThief_Spot_Male_101_2",
+    "original": "Dzien dorby kurwa! Oddajesz loot!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSThief_Spot_Male_101_3",
+    "original": "Bierzemy fanty!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSThief_Spot_Male_101_4",
+    "original": "Zgarniamy sprzet!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSThief_Spot_Male_1_1",
+    "original": "You there! Stop! Drop all your shit and nobody gets hurt!",
+    "translation": "你！站住！把东西都放下，没人会受伤！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSThief_Spot_Male_1_2",
+    "original": "You'd better give us everything you've got! Now!",
+    "translation": "最好把所有东西都交出来！现在就交！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSThief_Spot_Male_1_3",
+    "original": "Give us everything you've got and we promise we won't hurt you!",
+    "translation": "把所有东西都交出来，我们保证不伤害你！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSThief_Spot_Male_1_4",
+    "original": "Give us all that you've got, asshole!",
+    "translation": "把所有东西都交出来，混蛋！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSThief_Spot_Male_1_5",
+    "original": "Stop! All we want is your shit, not you! Don't make this harder for us!",
+    "translation": "站住！我们只想要你的东西，不是你的命！别逼我们动手！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSThief_Spot_Male_1_6",
+    "original": "Stop! Drop everything on the floor!",
+    "translation": "站住！把所有东西都放地上！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSThief_Spot_Male_2_1",
+    "original": "Drop all the loot you've got on you, pal!",
+    "translation": "把你身上的战利品都放下，伙计！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSThief_Spot_Male_2_2",
+    "original": "Give us all you have, you son of a b**ch!",
+    "translation": "把所有东西都交出来，你这狗娘养的！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSThief_Spot_Male_2_3",
+    "original": "Drop everything you have on you!",
+    "translation": "把你身上所有东西都放下！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSThief_Spot_Male_2_4",
+    "original": "Give us everything you have on you, you wh**e",
+    "translation": "把你身上所有东西都交出来，你这贱人",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSThief_Spot_Male_2_5",
+    "original": "You drop everything you've got on the floor, right now!",
+    "translation": "现在就把你所有东西都放地上！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSThief_Spot_Male_2_6",
+    "original": "Stop right there you damn varmit! Give us everything you have!",
+    "translation": "站住，你这该死的杂种！把所有东西都交出来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSThief_Spot_Male_4_1",
+    "original": "You! Give me everything you've got!",
+    "translation": "你！把所有东西都交出来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSThief_Spot_Male_4_2",
+    "original": "Empty your pockets! Hand it all over!",
+    "translation": "掏空你的口袋！全都交出来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSThief_Spot_Male_4_3",
+    "original": "Hand it over! Everything you've got!",
+    "translation": "交出来！所有东西都交出来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSThief_Spot_Male_4_4",
+    "original": "You better give me your stuff! Hand it over, everything!",
+    "translation": "最好把东西给我！交出来，所有东西！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSThief_Spot_Male_4_5",
+    "original": "I want everything you've got!",
+    "translation": "我要你所有东西！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSThief_Spot_Male_4_6",
+    "original": "One f***ing chance! Give me everything you've got!",
+    "translation": "给你一次机会！把所有东西都交出来！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSUpstairs_Female_1_1",
+    "original": "He's on the upper floor!",
+    "translation": "他在楼上！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSUpstairs_Female_1_2",
+    "original": "Must be upstairs!",
+    "translation": "肯定在楼上！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSUpstairs_Female_1_3",
+    "original": "Move to the upper floor.",
+    "translation": "去楼上。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSUpstairs_Female_2_1",
+    "original": "Use the stairs! He's up there!",
+    "translation": "走楼梯！他在上面！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSUpstairs_Female_2_2",
+    "original": "Use the stairs! He's up there!",
+    "translation": "走楼梯！他在上面！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSUpstairs_Female_2_3",
+    "original": "Use the stairs! He's up there!",
+    "translation": "走楼梯！他在上面！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSUpstairs_Female_3_1",
+    "original": "Use the stairs! He's up there!",
+    "translation": "走楼梯！他就在上面！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSUpstairs_Female_4_1",
+    "original": "Move to the upper floor.",
+    "translation": "去楼上。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSUpstairs_Female_4_2",
+    "original": "Upstairs! Check upstairs!",
+    "translation": "楼上！去楼上看看！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSUpstairs_Female_4_3",
+    "original": "They're up there! Move!",
+    "translation": "他们在上面！快上！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSUpstairs_Male_101_1",
+    "original": "Debil, siedzi na gorze!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSUpstairs_Male_1_1",
+    "original": "Check upstairs!",
+    "translation": "去楼上搜搜！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSUpstairs_Male_2_1",
+    "original": "Check upstairs!",
+    "translation": "去检查楼上！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSUpstairs_Male_3_1",
+    "original": "Check upstairs!",
+    "translation": "去楼上看看！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bandits_Speech_ZSUpstairs_Male_4_1",
+    "original": "Upstairs!",
+    "translation": "楼上！",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Bandits.Book",
+    "original": "Zombie Book",
+    "translation": "僵尸书籍",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Bandits.Bucket",
+    "original": "Zombie Bucket",
+    "translation": "僵尸水桶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Bandits.Cigarette",
+    "original": "Zombie Cigarette",
+    "translation": "僵尸香烟",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Bandits.PropaneTorch",
+    "original": "Zombie Propane Torch",
+    "translation": "僵尸丙烷喷灯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Bandits.WateringCan",
+    "original": "Zombie Watering Can",
+    "translation": "僵尸洒水壶",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits",
+    "original": "Bandits",
+    "translation": "Bandits (后末日暴徒) 详细设定",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.ArrivaPanic",
+    "original": "Attacking bandits trigger temporary panic",
+    "translation": "猎杀型暴徒会短暂的使玩家恐慌",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.ArrivalIcon",
+    "original": "Icon marker leading to bandit spawn point",
+    "translation": "使用带箭头图标指示暴徒的刷新位置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.ArrivalSoundLevel",
+    "original": "Attacking bandits sound volume",
+    "translation": "猎杀型暴徒发出的声响程度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.ArrivalWakeUp",
+    "original": "Attacking bandits wake up targeted player",
+    "translation": "猎杀型暴徒刷新时将会迫使玩家从睡眠中醒来",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.BaseSpawnHourlyChance",
+    "original": "Bandit base/camp hourly spawn chance (if location allows) [%]",
+    "translation": "暴徒营地每小时刷新率 (百分比)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.BleedOut",
+    "original": "Hurt Bandits may bleed and die",
+    "translation": "暴徒被击伤可能会流血至死",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.BuildBridge",
+    "original": "Bandits may build bridges on water",
+    "translation": "暴徒是否可以横跨水面建桥",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.BuildRoadblock",
+    "original": "Bandit road blockades",
+    "translation": "土匪封锁道路",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.Captions",
+    "original": "Bandits speech text captions",
+    "translation": "启用暴徒语音文本字幕",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.CarryTorches",
+    "original": "Bandits carry flashflights during night-time",
+    "translation": "暴徒是否在夜间携带手电筒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.CorpseSwapper",
+    "original": "Attempt to remove frozen standing corpses",
+    "translation": "尝试移除冻结的站立尸体",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.DefenderLootAmount",
+    "original": "Defender/Base loot amount",
+    "translation": "占山为王型暴徒/营地的物资掉率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.DefenderMaxOccupants",
+    "original": "Maximum number of bandit defenders in a buidling",
+    "translation": "建筑物内土匪防御者的最大数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.DefenderSpawnHourlyChance",
+    "original": "Bandit defenders hourly spawn chance [%]",
+    "translation": "占山为王型暴徒每小时刷新率 (百分比)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.DensityScore",
+    "original": "Bandit spawn rate boosted in towns and lowered in secluded areas",
+    "translation": "基于区域的暴徒刷新率调整",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.DestroyDoor",
+    "original": "Bandits may destroy doors",
+    "translation": "暴徒是否可以破坏门",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.DestroyThumpable",
+    "original": "Bandits may destroy player build structures",
+    "translation": "暴徒是否可以摧毁玩家制造的建筑物",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.EnemyBehaviour",
+    "original": "Enemy AI model",
+    "translation": "行为逻辑",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.EnemyBehaviour_option1",
+    "original": "BANDIT: RANDOM",
+    "translation": "匪徒：随机",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.EnemyBehaviour_option10",
+    "original": "RANDOM (BANDIT/FRIENDLY)",
+    "translation": "随机 (匪徒/友方)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.EnemyBehaviour_option2",
+    "original": "BANDIT: RAIDER",
+    "translation": "匪徒：掠夺者",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.EnemyBehaviour_option2_tooltip",
+    "original": "Dangerous Bandits able to track you in any location.",
+    "translation": "危险匪徒，可在任何位置追踪你。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.EnemyBehaviour_option3",
+    "original": "BANDIT: WANDERER",
+    "translation": "匪徒：漫游者",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.EnemyBehaviour_option3_tooltip",
+    "original": "Standard Bandits",
+    "translation": "标准匪徒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.EnemyBehaviour_option4",
+    "original": "BANDIT: GUARD",
+    "translation": "匪徒：守卫",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.EnemyBehaviour_option4_tooltip",
+    "original": "Stationary Bandits that acivate when see players.",
+    "translation": "静止匪徒，看到玩家后激活",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.EnemyBehaviour_option5",
+    "original": "BANDIT: THIEF",
+    "translation": "匪徒：小偷",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.EnemyBehaviour_option5_tooltip",
+    "original": "They steal and never attack first.",
+    "translation": "只会偷窃，从不主动攻击",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.EnemyBehaviour_option6",
+    "original": "BANDIT: RANDOM (NO-RAIDER)",
+    "translation": "匪徒：随机 (无掠夺者)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.EnemyBehaviour_option7",
+    "original": "FRIENDLY: INDIFFERENT",
+    "translation": "友方：冷漠",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.EnemyBehaviour_option7_tooltip",
+    "original": "Friendlies living their lifes.",
+    "translation": "友好角色，正常生活",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.EnemyBehaviour_option8",
+    "original": "FRIENDLY: COMPANION",
+    "translation": "友方：同伴",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.EnemyBehaviour_option8_tooltip",
+    "original": "Friendlies joining you.",
+    "translation": "会加入你的友好角色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.EnemyBehaviour_option9",
+    "original": "FRIENDLY: RANDOM",
+    "translation": "友方：随机",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.EnemyBehaviour_tooltip",
+    "original": "Enemy AI behaviour model",
+    "translation": "决定这些NPC的行为模式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.EnterVehicles",
+    "original": "Friendlies may enter player vehicles [BUGGY]",
+    "translation": "友军可进入球员车辆 [BUGGY]",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.FirstDay",
+    "original": "Day Start",
+    "translation": "开始刷新期限",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.FirstDay_tooltip",
+    "original": "The number of days the player has survived after which the spawn starts",
+    "translation": "在游戏时间内的多少天后能够被刷新出来",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.FriendlyChance",
+    "original": "Friendly chance [%]",
+    "translation": "友好几率 (百分比)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.FriendlyChance_tooltip",
+    "original": "Chance of a bandit group to be friendly toward players",
+    "translation": "决定该类别的NPC有多大可能对玩家是友好的",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GeneratorCutoff",
+    "original": "Bandits may disable power generators",
+    "translation": "暴徒是否可以关掉发电机",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GroupName",
+    "original": "Group Type",
+    "translation": "阵营归属",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GroupName_option1",
+    "original": "Desperate Citizens                                                     \\n First survivors of the apocalypse. They they owe their lives more to chance than to skill.",
+    "translation": "绝望的居民                                                     \\n 末日后的第一批幸存者，他们能活下来更多是因为运气",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GroupName_option10",
+    "original": "Hunters                                                                          \\n A group that welcomed the new hunting season with pleasure, with no need for hunters license.",
+    "translation": "猎人                                                                          \\n 一群欢迎这场全新狩猎季节到来的人，不过他们并非真正的猎人",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GroupName_option11",
+    "original": "Holy Reclaimers                                                          \\n A religious sect with a brand new set of 10 commandments.",
+    "translation": "神圣归取者                                                          \\n 拥有十条戒律的新兴宗教团体",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GroupName_option12",
+    "original": "Government Scientists                                              \\n Survived thanks to access to retroviral drugs and specialized protective clothing, acting without any desire to heal anyone anymore.",
+    "translation": "政府科研人员                                              \\n 得益于逆病毒药物和防护全面的装备让这群公务员免受侵害，不过现在他们已经不再想着如何拯救世界了",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GroupName_option13",
+    "original": "Doomrider Clan                                                            \\n A well-organized gang focused on mainly looting, with no remorse if someone dies along the way.",
+    "translation": "末日骑士                                                            \\n 组织良好、执行严格的团体，专门劫掠各种物资，他们才不在乎有人会因此死去",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GroupName_option14",
+    "original": "Private Militia                                                          \\n Deserted from the army just before the government collapse, with access to unlimited weapons and ammo.",
+    "translation": "私人武装                                                          \\n 政府倒台前就已被军队除名。这些前军事人员可以获取几乎无穷无尽的武器和弹药",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GroupName_option15",
+    "original": "Death's Legion                                                            \\n The most numerous, danegerous and best equipped clan around, supported by the richest man in Louisville.",
+    "translation": "死亡军团                                                            \\n 人数众多、装备精良、极度危险，只有路易斯维尔最富有的大人物才能支撑得起如此规模团体的运转",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GroupName_option16",
+    "original": "New Hope Order                                                            \\n A New World Government initiative to rebuild and restore order.",
+    "translation": "新秩序                                                            \\n 在末世中组成的新世界政府，实地倡导重建恢复人类社会秩序",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GroupName_option2",
+    "original": "Psychopaths                                                                   \\n Incapable of feeling any fear or pain, simply left the Louisville hospital while others died in panic.",
+    "translation": "精神病患者                                                                   \\n 在其他人死于惊恐中时就跑出了路易斯维尔医院，这群人已经感受不到任何恐惧或痛苦了",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GroupName_option3",
+    "original": "Cannibals                                                                       \\n Survived mainly by having high skill in wielding a cleaver, later by having access to high-protein food.",
+    "translation": "食人族                                                                       \\n 起初靠着熟练的砍刀技巧活了下来，后来靠着高蛋白质的食物活了下来",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GroupName_option4",
+    "original": "Criminals                                                                       \\n Without unnecessary conscience nor moral constraints, easily adapted to the new conditions after the outbreak of the pandemic.",
+    "translation": "罪犯                                                                       \\n 由于没有那些不必要的良心和道德约束，他们很容易在这种大灾难的环境里活下来",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GroupName_option5",
+    "original": "Inmates                                                                           \\n After the outbreak in Knox prison they managed to flee and resocialize with the new community.",
+    "translation": "逃犯                                                                           \\n 在诺克斯监狱的暴乱后，这些犯人设法逃了出来并试图运营起他们的新社群",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GroupName_option6",
+    "original": "Police                                                                             \\n Called to serve and protect, having access to weapons from the first day, quickly seized the opportunity to form a gang.",
+    "translation": "警察                                                                             \\n 服务人民，保护人民！这些人一开始就能合法的全副武装，但现在哪还有规矩可言？",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GroupName_option7",
+    "original": "Preppers                                                                         \\n Lunatics who apparently were right about the end of the world, actually welcomed the first day of the apocalypse.",
+    "translation": "生存狂                                                                         \\n 那些疯癫的人对世界末日的预期竟然如此准！他们从这场灾难的第一天开始就已经乐开了花",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GroupName_option8",
+    "original": "Veterans                                                                         \\n The patriots, hardened by war, knew how to deal with the new enemy, and how not to lose their honor.",
+    "translation": "老兵                                                                         \\n 爱国者们会因战争爆发而变得更加坚定，他们知道如何对付新的敌人，以及捍卫自己的荣誉",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GroupName_option9",
+    "original": "Boozehounds Brigade                                                   \\n Daily visits to the local tavern cemented their friendship, survived by being together and working as a group.",
+    "translation": "豪饮猎犬旅                                                   \\n 每天都要一同去酒馆畅饮着欢唱友谊地久天长，这些家伙在末世中靠着相互合作活了下来",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GroupName_tooltip",
+    "original": "Character of the group",
+    "translation": "决定使用哪种阵营的外观",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GroupSize",
+    "original": "Group Size",
+    "translation": "队伍成员数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GroupSize_tooltip",
+    "original": "Number of bandits to spawn",
+    "translation": "决定每次刷出多少个NPC",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GunReflexMin",
+    "original": "Weapon minimum aiming time [ticks]",
+    "translation": "暴徒使用枪械时的最小瞄准时间 (基于tick值)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.GunReflexRand",
+    "original": "Weapon random surplus maximum aiming time [ticks]",
+    "translation": "暴徒使用枪械时的随机额外瞄准时间 (基于tick值)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.HasPistolChance",
+    "original": "Pistol Chance [%]",
+    "translation": "携带手枪几率 (百分比)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.HasPistolChance_tooltip",
+    "original": "Chance that the bandits will carry a loaded pisto",
+    "translation": "决定NPC有多可能会装备有一把装弹好的手枪",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.HasRifleChance",
+    "original": "Rifle chance [%]",
+    "translation": "携带步枪几率 (百分比)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.HasRifleChance_tooltip",
+    "original": "Chance that the bandits will carry a loaded rifle",
+    "translation": "决定NPC有多可能会装备有一把装弹好的步枪",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.HitModel",
+    "original": "Player damage hit model",
+    "translation": "Hitbox计算方式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.HitModel_option1",
+    "original": "Vanilla (more compatibile)",
+    "translation": "原版 (兼容性更好)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.HitModel_option2",
+    "original": "Bandits",
+    "translation": "模组自带",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.HitModel_tooltip",
+    "original": "How damage is calculated",
+    "translation": "此选项决定对人体造成伤害时的模型计算方式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.Infection",
+    "original": "Bandits may become infected and zombify",
+    "translation": "暴徒被僵尸啃咬可能会致使感染并僵尸化",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.KillCounter",
+    "original": "Bandit kill counter",
+    "translation": "启用暴徒击杀数统计",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.LastDay",
+    "original": "Date End",
+    "translation": "停止刷新期限",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.LastDay_tooltip",
+    "original": "The number of days the player has survived after which the spawn ends",
+    "translation": "在游戏时间内的多少天后不再能够被刷新出来",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.LimitedEndurance",
+    "original": "Bandits have limited endurance",
+    "translation": "限制暴徒的体力值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.OriginalBandits",
+    "original": "Only LOCAL and other mod bandits allowed to spawn",
+    "translation": "仅允许本地匪徒及其他模组匪徒生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.OverallAccuracy",
+    "original": "Bandit global weapon accuracy",
+    "translation": "暴徒使用枪械的精准度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.OverallAccuracy_option1",
+    "original": "Stormtrooper Mode",
+    "translation": "星球大战暴风兵",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.OverallAccuracy_option2",
+    "original": "Can't Hit the Broad Side of a Barn",
+    "translation": "打个车库门都难",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.OverallAccuracy_option3",
+    "original": "Occasional Marksman",
+    "translation": "有时候射得挺准",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.OverallAccuracy_option4",
+    "original": "Sharpshooter on a Good Day",
+    "translation": "职业射手还运好",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.OverallAccuracy_option5",
+    "original": "Laser-Guided Ninja",
+    "translation": "激光制导镭射眼",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.OverallAccuracy_tooltip",
+    "original": "Bandit global weapon accuracy",
+    "translation": "此选项为全局变量，作用于所有类别/阵营的暴徒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.PistolMagCount",
+    "original": "Pistol Mag. Count",
+    "translation": "手枪弹匣数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.PistolMagCount_tooltip",
+    "original": "The number of extra magazines bandit will carry for a pistol",
+    "translation": "决定NPC会携带多少备用的手枪弹匣",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.PistolRange",
+    "original": "Max Bandit pistol range [squares]",
+    "translation": "暴徒使用手枪时的最大射击距离 (以游戏中的区块为单位)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.RemoveBarricade",
+    "original": "Bandits may remove planks or metal sheets from windows and doors",
+    "translation": "暴徒是否可以移除门窗上的加固",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.RifleMagCount",
+    "original": "Rifle Mag. Count",
+    "translation": "步枪弹匣数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.RifleMagCount_tooltip",
+    "original": "The number of extra magazines bandit will carry for a rifle",
+    "translation": "决定NPC会携带多少备用的步枪弹匣",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.RifleRange",
+    "original": "Max Bandit rifle range [squares]",
+    "translation": "暴徒使用步枪时的最大射击距离 (以游戏中的区块为单位)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.RunAway",
+    "original": "Hurt Bandits may run away",
+    "translation": "暴徒被击伤可能会逃跑",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.SabotageCrops",
+    "original": "Bandits may destroy player crops",
+    "translation": "强盗可能会毁坏玩家的庄稼",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.SabotageVehicles",
+    "original": "Bandits may immobilize player vehicles",
+    "translation": "暴徒是否可以设计让玩家的载具罢工",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.SizeMultiplier",
+    "original": "Modifies the global number of spawned bandits",
+    "translation": "调整匪徒生成的全局数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.SmashWindow",
+    "original": "Bandits may smash windows",
+    "translation": "暴徒是否可以打碎窗户",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.SneakAtNight",
+    "original": "Bandits sneak during night-time",
+    "translation": "暴徒是否会在夜间潜行行动",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.SpawnDistance",
+    "original": "Spawn Distance",
+    "translation": "刷新距离",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.SpawnDistance_tooltip",
+    "original": "How far the bandits will spawn from the player[squares]",
+    "translation": "决定每次在距离玩家多远的地方刷新出暴徒 (以游戏中的区块为单位)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.SpawnHourlyChance",
+    "original": "Hourly Spawn Chance [%]",
+    "translation": "每小时刷新率 (百分比)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.SpawnHourlyChance_tooltip",
+    "original": "Chance of the clan to spawn in a given hour",
+    "translation": "每小时内有多大概率会刷新指定阵营的暴徒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.SpawnMultiplier",
+    "original": "Modifies the global chance of bandit spawn",
+    "translation": "调整匪徒生成的全局概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.Speak",
+    "original": "Bandits speak",
+    "translation": "暴徒是否能会说话/语音",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.StunlockHitSpeed",
+    "original": "Player hit animation speed (higher value means less stunlock)",
+    "translation": "玩家命中动画速度 (数值越高，眩晕时间越短)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.Surrender",
+    "original": "Hurt Bandits may surrender",
+    "translation": "暴徒被击伤后有概率投降",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.Theft",
+    "original": "Bandits may steal items from your base",
+    "translation": "强盗可能会从您的基地偷窃物品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.WaveEnabled",
+    "original": "Clan spawning enabled",
+    "translation": "启用该类别的暴徒生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.WaveEnabledTooltip",
+    "original": "Clan spawning enabled",
+    "translation": "启用帮派生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_Clan_1",
+    "original": "Bandits Clan 1",
+    "translation": "暴徒类别1",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_Clan_10",
+    "original": "Bandits Clan 10",
+    "translation": "暴徒类别10",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_Clan_11",
+    "original": "Bandits Clan 11",
+    "translation": "暴徒类别11",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_Clan_12",
+    "original": "Bandits Clan 12",
+    "translation": "暴徒类别12",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_Clan_13",
+    "original": "Bandits Clan 13",
+    "translation": "暴徒类别13",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_Clan_14",
+    "original": "Bandits Clan 14",
+    "translation": "暴徒类别14",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_Clan_15",
+    "original": "Bandits Clan 15",
+    "translation": "暴徒类别15",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_Clan_16",
+    "original": "Bandits Clan 16",
+    "translation": "暴徒类别16",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_Clan_2",
+    "original": "Bandits Clan 2",
+    "translation": "暴徒类别2",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_Clan_3",
+    "original": "Bandits Clan 3",
+    "translation": "暴徒类别3",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_Clan_4",
+    "original": "Bandits Clan 4",
+    "translation": "暴徒类别4",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_Clan_5",
+    "original": "Bandits Clan 5",
+    "translation": "暴徒类别5",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_Clan_6",
+    "original": "Bandits Clan 6",
+    "translation": "暴徒类别6",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_Clan_7",
+    "original": "Bandits Clan 7",
+    "translation": "暴徒类别7",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_Clan_8",
+    "original": "Bandits Clan 8",
+    "translation": "暴徒类别8",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_Clan_9",
+    "original": "Bandits Clan 9",
+    "translation": "暴徒类别9",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits_General",
+    "original": "Bandits General",
+    "translation": "Bandits (后末日暴徒) 通用设定",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_Bandits",
+    "original": "Bandits",
+    "translation": "Bandits (后末日暴徒)",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_POSTS",
+    "original": "Manage Guardposts",
+    "translation": "变更Bandits模组NPC的警戒位置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bandits.ArrivalWakeUp_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "最好开启，避免刚睡醒就被围观死在床上",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_Bandits.BaseSpawnHourlyChance_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "在地形允许的情况下，会随机挑选地方改造然后生成物品",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_Bandits.DensityScore_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "刷新率会依据区域调整：城镇区域将增加，野外区域则相反",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_Bandits.KillCounter_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "这会切入角色信息菜单UI的代码进行修改。如遇兼容性问题，停用该选项",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_Bandits.LimitedEndurance_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "以免他们能够无休止的狂奔和攻击你",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_Bandits.WaveEnabled_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "不启用这种NPC就不会被刷出来",
+    "stage": 2
+  }
+]

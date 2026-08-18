@@ -1,0 +1,86 @@
+[
+  {
+    "key": "Sandbox_DebugInfo",
+    "original": "Show Debug Information on Zombies",
+    "translation": "显示僵尸的调试信息",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DebugInfo_tooltip",
+    "original": "Shows Debug Info on Zombies.\\n",
+    "translation": "显示僵尸的调试信息.\\n",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FrozenEnabled",
+    "original": "Freeze Enabled:",
+    "translation": "已启用冻结:",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FrozenEnabled_tooltip",
+    "original": "Enable/Disable this mod without removing it",
+    "translation": "在无需移除模组的前提下, 启用/禁用此模组",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FrozenFreezepoint",
+    "original": "Zombid freeze temperature",
+    "translation": "僵尸冻结温度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FrozenFreezepoint_tooltip",
+    "original": "Set freeze point on zombies\\n\\n0'C (32'F) = Water freezes solid\\n-5'C (25'F) = Shivering cold\\n-10'C (14'F) = Teeth chattering\\n-15'C (5'F) = Face starts hurting\\n",
+    "translation": "设置僵尸的冻结温度\\n\\n0'C (32'F) = 水结冰\\n-5'C (25'F) = 寒冷刺骨\\n-10'C (14'F) = 牙齿打颤\\n-15'C (5'F) = 脸开始疼\\n",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FrozenZombies",
+    "original": "SubZero Zombies TWD",
+    "translation": "僵尸低温冻结 (行尸走肉)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SlowerEnabled",
+    "original": "Before-Freeze Enabled:",
+    "translation": "冻结前已启用:",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SlowerEnabled_tooltip",
+    "original": "Enable/Disable this mod without removing it",
+    "translation": "在无需移除模组的前提下, 启用/禁用此模组",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SlowerFreezepoint",
+    "original": "Zombid before-freeze temperature",
+    "translation": "僵尸冻结前的减速温度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SlowerFreezepoint_tooltip",
+    "original": "Set slower walk point on zombies\\n\\n0'C (32'F) = Water freezes solid\\n-5'C (25'F) = Shivering cold\\n-10'C (14'F) = Teeth chattering\\n-15'C (5'F) = Face starts hurting\\n",
+    "translation": "设置僵尸的减速温度\\n\\n0'C (32'F) = 水结冰\\n-5'C (25'F) = 寒冷刺骨\\n-10'C (14'F) = 牙齿打颤\\n-15'C (5'F) = 脸开始疼\\n",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SlowerLunging",
+    "original": "Before-Freeze",
+    "translation": "冻结前",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TimeUntilFrozen",
+    "original": "Time before zombie is frozen",
+    "translation": "僵尸冻结所需时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TimeUntilFrozen_tooltip",
+    "original": "How many ticks before zombie becomes frozen when exposed to cold temperatures\\n",
+    "translation": "僵尸暴露在低温下冻结前需要多少刻\\n",
+    "stage": 1
+  }
+]

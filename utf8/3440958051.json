@@ -1,0 +1,98 @@
+[
+  {
+    "key": "UI_prof_ascetic",
+    "original": "Ascetic",
+    "translation": "苦行者",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_convict",
+    "original": "Convict",
+    "translation": "囚犯",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_hunter",
+    "original": "Hunting Guide",
+    "translation": "狩猎向导",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_mailman",
+    "original": "Mailman",
+    "translation": "邮差",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_paramedic",
+    "original": "Paramedic",
+    "translation": "急救员",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_priest",
+    "original": "Priest",
+    "translation": "牧师",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_soldier",
+    "original": "National Guard",
+    "translation": "士兵",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_vagrant",
+    "original": "Vagrant",
+    "translation": "流浪者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_improviser",
+    "original": "Resourceful",
+    "translation": "足智多谋",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_improviserdesc",
+    "original": "Can craft shivs, aerosol bombs, and smoke bombs.",
+    "translation": "可以制作尖锥、气溶胶炸弹和烟雾弹。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_navigator",
+    "original": "Navigator",
+    "translation": "导航员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_navigatordesc",
+    "original": "Spawns with a mail satchel containing maps of Knox Country and some miscellaneous mail.",
+    "translation": "生成时携带一个邮差包，里面装有诺克斯县的地图和一些杂项邮件。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_tranquil",
+    "original": "Tranquil",
+    "translation": "处变不惊",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_tranquildesc",
+    "original": "Remains unfazed by what would make others panic.",
+    "translation": "面对足以让别人惊慌失措的场面也能保持镇定。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_scholar",
+    "original": "======Original Text Missing====",
+    "translation": "学者",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_scholardesc",
+    "original": "======Original Text Missing====",
+    "translation": "可以通过在纸上书写神圣经文来安抚心灵。其他幸存者阅读后也会感到平静。",
+    "stage": 2
+  }
+]

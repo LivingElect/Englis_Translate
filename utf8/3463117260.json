@@ -1,0 +1,3932 @@
+[
+  {
+    "key": "3TileGreenGarageDoor",
+    "original": "3 Tile Green Garage Door",
+    "translation": "3格绿色车库门",
+    "stage": 1
+  },
+  {
+    "key": "3TileRedWindowGarageDoor",
+    "original": "3 Tile Red Window Garage Door",
+    "translation": "3格带窗红色车库门",
+    "stage": 1
+  },
+  {
+    "key": "3TileRollingGarageDoor",
+    "original": "3 Tile Rolling Garage Door",
+    "translation": "3格卷帘车库门",
+    "stage": 1
+  },
+  {
+    "key": "3TileRollingWindowGarageDoor",
+    "original": "3 Tile Rolling Window Garage Door",
+    "translation": "3格带窗卷帘车库门",
+    "stage": 1
+  },
+  {
+    "key": "3TileWhiteGarageDoor",
+    "original": "3 Tile White Garage Door",
+    "translation": "3格白色车库门",
+    "stage": 1
+  },
+  {
+    "key": "50sSeat",
+    "original": "50s Seat",
+    "translation": "50年代风格座椅",
+    "stage": 1
+  },
+  {
+    "key": "AntiqueOutdoorLamp",
+    "original": "Antique Outdoor Lamp",
+    "translation": "复古户外灯",
+    "stage": 1
+  },
+  {
+    "key": "AntiqueOven",
+    "original": "Antique Oven",
+    "translation": "复古烤箱",
+    "stage": 1
+  },
+  {
+    "key": "ArchedWhiteWoodenWindow",
+    "original": "Arched White Wooden Window",
+    "translation": "白色木质拱形窗户",
+    "stage": 1
+  },
+  {
+    "key": "AutumGrassFloor",
+    "original": "Autum Grass Floor",
+    "translation": "秋日草地",
+    "stage": 1
+  },
+  {
+    "key": "BarBlackWallBar",
+    "original": "Bar Black Wall Bar",
+    "translation": "黑色墙面吧台",
+    "stage": 1
+  },
+  {
+    "key": "BarBrownWallBar",
+    "original": "Bar Brown Wall Bar",
+    "translation": "棕色墙面吧台",
+    "stage": 1
+  },
+  {
+    "key": "Barbecue",
+    "original": "Barbecue",
+    "translation": "烧烤架",
+    "stage": 1
+  },
+  {
+    "key": "BathroomBrownRug",
+    "original": "Bathroom Brown Rug",
+    "translation": "浴室棕色地毯",
+    "stage": 1
+  },
+  {
+    "key": "BathroomPurpleRug",
+    "original": "Bathroom Purple Rug",
+    "translation": "浴室紫色地毯",
+    "stage": 1
+  },
+  {
+    "key": "BatteredCardboardBox",
+    "original": "Battered Cardboard Box",
+    "translation": "破旧纸箱",
+    "stage": 1
+  },
+  {
+    "key": "BedroomDrawers",
+    "original": "Bedroom Drawers",
+    "translation": "卧室抽屉柜",
+    "stage": 1
+  },
+  {
+    "key": "BeigeAsphaltCornerFloor",
+    "original": "Beige Asphalt Corner Floor",
+    "translation": "米黄色沥青转角地板",
+    "stage": 1
+  },
+  {
+    "key": "BeigeAsphaltFloor",
+    "original": "Beige Asphalt Floor",
+    "translation": "米黄色沥青地板",
+    "stage": 1
+  },
+  {
+    "key": "BeigeGravelCornerFloor",
+    "original": "Beige Gravel Corner Floor",
+    "translation": "米黄色碎石转角地板",
+    "stage": 1
+  },
+  {
+    "key": "BeigeGravelEdgeFloor",
+    "original": "Beige Gravel Edge Floor",
+    "translation": "米黄色碎石边缘地板",
+    "stage": 1
+  },
+  {
+    "key": "BeigeGravelFloor",
+    "original": "Beige Gravel Floor",
+    "translation": "米黄色碎石地板",
+    "stage": 1
+  },
+  {
+    "key": "BeigeSink",
+    "original": "Beige Sink",
+    "translation": "米黄色水槽",
+    "stage": 1
+  },
+  {
+    "key": "BeigeSmoothTilesFloor",
+    "original": "Beige Smooth Tiles Floor",
+    "translation": "米黄色光滑瓷砖地板",
+    "stage": 1
+  },
+  {
+    "key": "BigCardboardBox",
+    "original": "Big Cardboard Box",
+    "translation": "大型纸箱",
+    "stage": 1
+  },
+  {
+    "key": "BigWallShelves",
+    "original": "Big Wall Shelves",
+    "translation": "大型墙面货架",
+    "stage": 1
+  },
+  {
+    "key": "BigWallShelvesCorner",
+    "original": "Big Wall Shelves Corner",
+    "translation": "大型墙面货架转角",
+    "stage": 1
+  },
+  {
+    "key": "BirchwoodCounter",
+    "original": "Birchwood Counter",
+    "translation": "桦木柜台",
+    "stage": 1
+  },
+  {
+    "key": "BirchwoodCounterCorner",
+    "original": "Birchwood Counter Corner",
+    "translation": "桦木柜台转角",
+    "stage": 1
+  },
+  {
+    "key": "BirchwoodFloatingCounter",
+    "original": "Birchwood Floating Counter",
+    "translation": "桦木悬浮式柜台",
+    "stage": 1
+  },
+  {
+    "key": "BlackBarCounter",
+    "original": "Black Bar Counter",
+    "translation": "黑色吧台",
+    "stage": 1
+  },
+  {
+    "key": "BlackBarCounterCorner",
+    "original": "Black Bar Counter Corner",
+    "translation": "黑色吧台转角",
+    "stage": 1
+  },
+  {
+    "key": "BlackDoor",
+    "original": "Black Door",
+    "translation": "黑色门",
+    "stage": 1
+  },
+  {
+    "key": "BlackFancyArmchair",
+    "original": "Black Fancy Armchair",
+    "translation": "精致黑色扶手椅",
+    "stage": 1
+  },
+  {
+    "key": "BlackMetalDoor",
+    "original": "Black Metal Door",
+    "translation": "黑色金属门",
+    "stage": 1
+  },
+  {
+    "key": "BlackModernLowTable",
+    "original": "Black Modern Low Table",
+    "translation": "黑色现代矮桌",
+    "stage": 1
+  },
+  {
+    "key": "BlackOfficeChair",
+    "original": "Black Office Chair",
+    "translation": "黑色办公椅",
+    "stage": 1
+  },
+  {
+    "key": "BlackPanelDoor",
+    "original": "Black Panel Door",
+    "translation": "黑色镶板门",
+    "stage": 1
+  },
+  {
+    "key": "BleachedLargeTable",
+    "original": "Bleached Large Table",
+    "translation": "漂白大型桌子",
+    "stage": 1
+  },
+  {
+    "key": "BlueBed",
+    "original": "Blue Bed",
+    "translation": "蓝色床",
+    "stage": 1
+  },
+  {
+    "key": "BlueComboWasherDryer",
+    "original": "Blue Combo Washer/Dryer",
+    "translation": "蓝色洗烘一体机",
+    "stage": 1
+  },
+  {
+    "key": "BlueComfyArmchair",
+    "original": "Blue Comfy Armchair",
+    "translation": "蓝色舒适扶手椅",
+    "stage": 1
+  },
+  {
+    "key": "BlueDoor",
+    "original": "Blue Door",
+    "translation": "蓝色门",
+    "stage": 1
+  },
+  {
+    "key": "BlueDumpster",
+    "original": "Blue Dumpster",
+    "translation": "蓝色大型垃圾桶",
+    "stage": 1
+  },
+  {
+    "key": "BlueFridge",
+    "original": "Blue Fridge",
+    "translation": "冰箱 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "BlueMetalDoor",
+    "original": "Blue Metal Door",
+    "translation": "蓝色金属门",
+    "stage": 1
+  },
+  {
+    "key": "BluePlasticChair",
+    "original": "Blue Plastic Chair",
+    "translation": "蓝色塑料椅",
+    "stage": 1
+  },
+  {
+    "key": "BlueRattanArmchair",
+    "original": "Blue Rattan Armchair",
+    "translation": "蓝色藤编扶手椅",
+    "stage": 1
+  },
+  {
+    "key": "BlueRattanCouch",
+    "original": "Blue Rattan Couch",
+    "translation": "蓝色藤编沙发",
+    "stage": 1
+  },
+  {
+    "key": "BlueSeat",
+    "original": "Blue Seat",
+    "translation": "蓝色座椅",
+    "stage": 1
+  },
+  {
+    "key": "BlueWallLocker",
+    "original": "Blue Wall Locker",
+    "translation": "蓝色壁挂式储物柜",
+    "stage": 1
+  },
+  {
+    "key": "BordeauxRug",
+    "original": "Bordeaux Rug",
+    "translation": "波尔多红地毯",
+    "stage": 1
+  },
+  {
+    "key": "BordeauxRugCorner",
+    "original": "Bordeaux Rug Corner",
+    "translation": "波尔多红地毯转角",
+    "stage": 1
+  },
+  {
+    "key": "BordeauxSideRug",
+    "original": "Bordeaux Side Rug",
+    "translation": "波尔多红侧边地毯",
+    "stage": 1
+  },
+  {
+    "key": "BordeauxVictorian1Rug",
+    "original": "Bordeaux Victorian 1 Rug",
+    "translation": "波尔多红维多利亚风格1号地毯",
+    "stage": 1
+  },
+  {
+    "key": "BordeauxVictorian2Rug",
+    "original": "Bordeaux Victorian 2 Rug",
+    "translation": "波尔多红维多利亚风格2号地毯",
+    "stage": 1
+  },
+  {
+    "key": "BrickWallBench",
+    "original": "Brick Wall Bench",
+    "translation": "砖墙长椅",
+    "stage": 1
+  },
+  {
+    "key": "BroadWhiteLargeTable",
+    "original": "Broad White Large Table",
+    "translation": "宽面白色大型桌子",
+    "stage": 1
+  },
+  {
+    "key": "BrownBarCounter",
+    "original": "Brown Bar Counter",
+    "translation": "棕色吧台",
+    "stage": 1
+  },
+  {
+    "key": "BrownBarCounterCorner",
+    "original": "Brown Bar Counter Corner",
+    "translation": "棕色吧台转角",
+    "stage": 1
+  },
+  {
+    "key": "BrownDoor",
+    "original": "Brown Door",
+    "translation": "棕色门",
+    "stage": 1
+  },
+  {
+    "key": "BrownGlassSlidingDoor",
+    "original": "Brown Glass Sliding Door",
+    "translation": "棕色玻璃推拉门",
+    "stage": 1
+  },
+  {
+    "key": "BrownLargeTable",
+    "original": "Brown Large Table",
+    "translation": "棕色大型桌子",
+    "stage": 1
+  },
+  {
+    "key": "BrownLazyArmchair",
+    "original": "Brown Lazy Armchair",
+    "translation": "棕色懒人扶手椅",
+    "stage": 1
+  },
+  {
+    "key": "BrownLazyCouch",
+    "original": "Brown Lazy Couch",
+    "translation": "棕色懒人沙发",
+    "stage": 1
+  },
+  {
+    "key": "BrownLowTable",
+    "original": "Brown Low Table",
+    "translation": "棕色矮桌",
+    "stage": 1
+  },
+  {
+    "key": "BrownMetalStairs",
+    "original": "Brown Metal Stairs",
+    "translation": "棕色金属楼梯",
+    "stage": 1
+  },
+  {
+    "key": "BrownOfficeLargeDesk",
+    "original": "Brown Office Large Desk",
+    "translation": "棕色办公大书桌",
+    "stage": 1
+  },
+  {
+    "key": "BrownPanelDoor",
+    "original": "Brown Panel Door",
+    "translation": "棕色镶板门",
+    "stage": 1
+  },
+  {
+    "key": "BrownWindowDoor",
+    "original": "Brown Door with Window",
+    "translation": "棕色带窗门",
+    "stage": 1
+  },
+  {
+    "key": "BrownWoodenStairs",
+    "original": "Brown Wooden Stairs",
+    "translation": "棕色木质楼梯",
+    "stage": 1
+  },
+  {
+    "key": "BunkBed",
+    "original": "Bunk Bed",
+    "translation": "上下铺床",
+    "stage": 1
+  },
+  {
+    "key": "CarLiftLowerPart",
+    "original": "Car Lift Lower Part",
+    "translation": "汽车举升机下部组件",
+    "stage": 1
+  },
+  {
+    "key": "CarLiftMiddleMiddlePart",
+    "original": "Car Lift Middle Middle Part",
+    "translation": "汽车举升机中中部组件",
+    "stage": 1
+  },
+  {
+    "key": "CarLiftPillar",
+    "original": "Car Lift Pillar",
+    "translation": "汽车举升机立柱",
+    "stage": 1
+  },
+  {
+    "key": "CarLiftUpperMiddlePart",
+    "original": "Car Lift Upper Middle Part",
+    "translation": "汽车举升机上中部组件",
+    "stage": 1
+  },
+  {
+    "key": "CeramicFloorAcaciaTiles",
+    "original": "Ceramic Acacia Floor Tiles",
+    "translation": "金合欢木纹理陶瓷地板砖",
+    "stage": 1
+  },
+  {
+    "key": "CeramicFloorBeigeCheckeredTiles",
+    "original": "Ceramic Beige Checkered Floor Tiles",
+    "translation": "米黄色格子陶瓷地板砖",
+    "stage": 1
+  },
+  {
+    "key": "CeramicFloorBirchwoodTiles",
+    "original": "Ceramic Birchwood Floor Tiles",
+    "translation": "桦木纹理陶瓷地板砖",
+    "stage": 1
+  },
+  {
+    "key": "CeramicFloorBlackDiagonalTiles",
+    "original": "Ceramic Black Diagonal Floor Tiles",
+    "translation": "黑色斜纹陶瓷地板砖",
+    "stage": 1
+  },
+  {
+    "key": "CeramicFloorBlackTiles",
+    "original": "Ceramic Black Floor Tiles",
+    "translation": "黑色陶瓷地板砖",
+    "stage": 1
+  },
+  {
+    "key": "CeramicFloorBlueCheckeredTiles",
+    "original": "Ceramic Blue Checkered Floor Tiles",
+    "translation": "蓝色格子陶瓷地板砖",
+    "stage": 1
+  },
+  {
+    "key": "CeramicFloorBrownCheckeredTiles",
+    "original": "Ceramic Brown Checkered Floor Tiles",
+    "translation": "棕色格子陶瓷地板砖",
+    "stage": 1
+  },
+  {
+    "key": "CeramicFloorBrownDiagonalTiles",
+    "original": "Ceramic Brown Diagonal Floor Tiles",
+    "translation": "棕色斜纹陶瓷地板砖",
+    "stage": 1
+  },
+  {
+    "key": "CeramicFloorBrownTiles",
+    "original": "Ceramic Brown Floor Tiles",
+    "translation": "棕色陶瓷地板砖",
+    "stage": 1
+  },
+  {
+    "key": "CeramicFloorCinnamonTiles",
+    "original": "Ceramic Cinnamon Floor Tiles",
+    "translation": "肉桂色陶瓷地板砖",
+    "stage": 1
+  },
+  {
+    "key": "CeramicFloorDarkGreySquaresTiles",
+    "original": "Ceramic Dark Grey Squares Floor Tiles",
+    "translation": "深灰色方块陶瓷地板砖",
+    "stage": 1
+  },
+  {
+    "key": "CeramicFloorDarkGreyTiles",
+    "original": "Ceramic Dark Grey Floor Tiles",
+    "translation": "深灰色陶瓷地板砖",
+    "stage": 1
+  },
+  {
+    "key": "CeramicFloorGreenDiagonalTiles",
+    "original": "Ceramic Green Diagonal Floor Tiles",
+    "translation": "绿色斜纹陶瓷地板砖",
+    "stage": 1
+  },
+  {
+    "key": "CeramicFloorGreenTiles",
+    "original": "Ceramic Green Floor Tiles",
+    "translation": "绿色陶瓷地板砖",
+    "stage": 1
+  },
+  {
+    "key": "CeramicFloorGreyCheckeredTiles",
+    "original": "Ceramic Grey Checkered Floor Tiles",
+    "translation": "灰色格子陶瓷地板砖",
+    "stage": 1
+  },
+  {
+    "key": "CeramicFloorGreyDiagonalTiles",
+    "original": "Ceramic Grey Diagonal Floor Tiles",
+    "translation": "灰色斜纹陶瓷地板砖",
+    "stage": 1
+  },
+  {
+    "key": "CeramicFloorGreySquaresTiles",
+    "original": "Ceramic Grey Squares Floor Tiles",
+    "translation": "灰色方块陶瓷地板砖",
+    "stage": 1
+  },
+  {
+    "key": "CeramicFloorGreyTiles",
+    "original": "Ceramic Grey Floor Tiles",
+    "translation": "灰色陶瓷地板砖",
+    "stage": 1
+  },
+  {
+    "key": "CeramicFloorHardwoodTiles",
+    "original": "Ceramic Hardwood Floor Tiles",
+    "translation": "硬木纹理陶瓷地板砖",
+    "stage": 1
+  },
+  {
+    "key": "CeramicFloorPurpleTiles",
+    "original": "Ceramic Purple Floor Tiles",
+    "translation": "紫色陶瓷地板砖",
+    "stage": 1
+  },
+  {
+    "key": "CeramicFloorWhiteCheckeredTiles",
+    "original": "Ceramic White Checkered Floor Tiles",
+    "translation": "白色格子陶瓷地板砖",
+    "stage": 1
+  },
+  {
+    "key": "CeramicFloorWhiteDiagonalTiles",
+    "original": "Ceramic White Diagonal Floor Tiles",
+    "translation": "白色斜纹陶瓷地板砖",
+    "stage": 1
+  },
+  {
+    "key": "CeramicFloorYellowCheckeredTiles",
+    "original": "Ceramic Yellow Checkered Floor Tiles",
+    "translation": "黄色格子陶瓷地板砖",
+    "stage": 1
+  },
+  {
+    "key": "CeramicFloorYellowDiagonalTiles",
+    "original": "Ceramic Yellow Diagonal Floor Tiles",
+    "translation": "黄色斜纹陶瓷地板砖",
+    "stage": 1
+  },
+  {
+    "key": "ChainlinkAndRazorWireHighFence",
+    "original": "Chainlink And Razor Wire High Fence",
+    "translation": "链式铁丝网带刀片高围栏",
+    "stage": 1
+  },
+  {
+    "key": "ChainlinkAndRazorWireHighFenceCorner",
+    "original": "Chainlink And Razor Wire High Fence Corner",
+    "translation": "链式铁丝网带刀片高围栏转角",
+    "stage": 1
+  },
+  {
+    "key": "ChainlinkAndRazorWireHighFencePost",
+    "original": "Chainlink And Razor Wire High Fence Post",
+    "translation": "链式铁丝网带刀片高围栏立柱",
+    "stage": 1
+  },
+  {
+    "key": "CherryDoor",
+    "original": "Cherry Door",
+    "translation": "樱桃木门",
+    "stage": 1
+  },
+  {
+    "key": "ChromeMicrowave",
+    "original": "Chrome Microwave",
+    "translation": "镀铬微波炉",
+    "stage": 1
+  },
+  {
+    "key": "ChromeSink",
+    "original": "Chrome Sink",
+    "translation": "镀铬水槽",
+    "stage": 1
+  },
+  {
+    "key": "ChromeWindow",
+    "original": "Chrome Window",
+    "translation": "镀铬边框窗户",
+    "stage": 1
+  },
+  {
+    "key": "ChurchPew",
+    "original": "Church Pew",
+    "translation": "教堂长椅",
+    "stage": 1
+  },
+  {
+    "key": "ClothesStand",
+    "original": "Clothes Stand",
+    "translation": "衣物架",
+    "stage": 1
+  },
+  {
+    "key": "ConcreteCornerFloor",
+    "original": "Concrete Corner Floor",
+    "translation": "混凝土转角地板",
+    "stage": 1
+  },
+  {
+    "key": "ConcreteFloor",
+    "original": "Concrete Floor",
+    "translation": "混凝土地板",
+    "stage": 1
+  },
+  {
+    "key": "ConcreteRoadBlock",
+    "original": "Concrete Road Block",
+    "translation": "混凝土路障",
+    "stage": 1
+  },
+  {
+    "key": "ConcreteWheelStop",
+    "original": "Concrete Wheel Stop",
+    "translation": "混凝土车轮挡块",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LookAtBlueprints",
+    "original": "Look At Blueprints",
+    "translation": "查看蓝图",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_StartSketchingBlueprints",
+    "original": "Start Sketching Blueprints",
+    "translation": "开始绘制蓝图",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_TooDarkToDraw",
+    "original": "Too dark to draw.",
+    "translation": "光线太暗，无法绘制。",
+    "stage": 1
+  },
+  {
+    "key": "DarkAsphaltCornerFloor",
+    "original": "Dark Asphalt Corner Floor",
+    "translation": "深色沥青转角地板",
+    "stage": 1
+  },
+  {
+    "key": "DarkAsphaltEdgeFloor",
+    "original": "Dark Asphalt Edge Floor",
+    "translation": "深色沥青边缘地板",
+    "stage": 1
+  },
+  {
+    "key": "DarkAsphaltFloor",
+    "original": "Dark Asphalt Floor",
+    "translation": "深色沥青地板",
+    "stage": 1
+  },
+  {
+    "key": "DarkBrownWoodenStairs",
+    "original": "Dark Brown Wooden Stairs",
+    "translation": "深棕色木质楼梯",
+    "stage": 1
+  },
+  {
+    "key": "DarkCounter",
+    "original": "Dark Counter",
+    "translation": "深色柜台",
+    "stage": 1
+  },
+  {
+    "key": "DarkCounterCorner",
+    "original": "Dark Counter Corner",
+    "translation": "深色柜台转角",
+    "stage": 1
+  },
+  {
+    "key": "DarkGreenRug",
+    "original": "Dark Green Rug",
+    "translation": "深绿色地毯",
+    "stage": 1
+  },
+  {
+    "key": "DarkGreenRugCorner",
+    "original": "Dark Green Rug Corner",
+    "translation": "深绿色地毯转角",
+    "stage": 1
+  },
+  {
+    "key": "DarkGreenSideRug",
+    "original": "Dark Green Side Rug",
+    "translation": "深绿色侧边地毯",
+    "stage": 1
+  },
+  {
+    "key": "DarkGreenVictorian1Rug",
+    "original": "Dark Green Victorian 1 Rug",
+    "translation": "深绿色维多利亚风格1号地毯",
+    "stage": 1
+  },
+  {
+    "key": "DarkGreenVictorian2Rug",
+    "original": "Dark Green Victorian 2 Rug",
+    "translation": "深绿色维多利亚风格2号地毯",
+    "stage": 1
+  },
+  {
+    "key": "DarkGreyRug",
+    "original": "Dark Grey Rug",
+    "translation": "深灰色地毯",
+    "stage": 1
+  },
+  {
+    "key": "DarkGreySideRug",
+    "original": "Dark Grey Side Rug",
+    "translation": "深灰色侧边地毯",
+    "stage": 1
+  },
+  {
+    "key": "DarkGreySmoothTilesFloor",
+    "original": "Dark Grey Smooth Tiles Floor",
+    "translation": "深灰色光滑瓷砖地板",
+    "stage": 1
+  },
+  {
+    "key": "DarkIndustrialSink",
+    "original": "Dark Industrial Sink",
+    "translation": "深色工业级水槽",
+    "stage": 1
+  },
+  {
+    "key": "DarkLargeTable",
+    "original": "Dark Large Table",
+    "translation": "深色大型桌子",
+    "stage": 1
+  },
+  {
+    "key": "DarkOakLargeTable",
+    "original": "Dark Oak Large Table",
+    "translation": "深色橡木大型桌子",
+    "stage": 1
+  },
+  {
+    "key": "DarkPurpleRug",
+    "original": "Dark Purple Rug",
+    "translation": "深紫色地毯",
+    "stage": 1
+  },
+  {
+    "key": "DarkPurpleRugCorner",
+    "original": "Dark Purple Rug Corner",
+    "translation": "深紫色地毯转角",
+    "stage": 1
+  },
+  {
+    "key": "DarkPurpleSideRug",
+    "original": "Dark Purple Side Rug",
+    "translation": "深紫色侧边地毯",
+    "stage": 1
+  },
+  {
+    "key": "DarkPurpleVictorian1Rug",
+    "original": "Dark Purple Victorian 1 Rug",
+    "translation": "深紫色维多利亚风格1号地毯",
+    "stage": 1
+  },
+  {
+    "key": "DarkPurpleVictorian2Rug",
+    "original": "Dark Purple Victorian 2 Rug",
+    "translation": "深紫色维多利亚风格2号地毯",
+    "stage": 1
+  },
+  {
+    "key": "DarkWoodenChair",
+    "original": "Dark Wooden Chair",
+    "translation": "深色木椅",
+    "stage": 1
+  },
+  {
+    "key": "DarkWoodenLargeTable",
+    "original": "Dark Wooden Large Table",
+    "translation": "深色木质大型桌子",
+    "stage": 1
+  },
+  {
+    "key": "DeluxeShower",
+    "original": "Deluxe Shower",
+    "translation": "豪华淋浴间",
+    "stage": 1
+  },
+  {
+    "key": "DinerCounter",
+    "original": "Diner Counter",
+    "translation": " diner (diner 指美式小餐馆) 柜台",
+    "stage": 1
+  },
+  {
+    "key": "DinerCounterCorner",
+    "original": "Diner Counter Corner",
+    "translation": " diner 柜台转角",
+    "stage": 1
+  },
+  {
+    "key": "DoorMat",
+    "original": "Door Mat",
+    "translation": "门垫",
+    "stage": 1
+  },
+  {
+    "key": "DoubleMetalBlackGlassLeftDoor",
+    "original": "Double Metal Black Glass Left Door",
+    "translation": "黑色玻璃双开金属左门",
+    "stage": 1
+  },
+  {
+    "key": "DoubleMetalBlackGlassRightDoor",
+    "original": "Double Metal Black Glass Right Door",
+    "translation": "黑色玻璃双开金属右门",
+    "stage": 1
+  },
+  {
+    "key": "DoubleMetalGreyLeftDoor",
+    "original": "Double Metal Grey Left Door",
+    "translation": "灰色双开金属左门",
+    "stage": 1
+  },
+  {
+    "key": "DoubleMetalGreyRightDoor",
+    "original": "Double Metal Grey Right Door",
+    "translation": "灰色双开金属右门",
+    "stage": 1
+  },
+  {
+    "key": "DoubleMetalOrangeKitchenGlassLeftDoor",
+    "original": "Double Metal Orange Kitchen Glass Left Door",
+    "translation": "橙色厨房玻璃双开金属左门",
+    "stage": 1
+  },
+  {
+    "key": "DoubleMetalOrangeKitchenGlassRightDoor",
+    "original": "Double Metal Orange Kitchen Glass Right Door",
+    "translation": "橙色厨房玻璃双开金属右门",
+    "stage": 1
+  },
+  {
+    "key": "DoublePaneBlackDoor",
+    "original": "Double Pane Black Door",
+    "translation": "双玻璃黑色门",
+    "stage": 1
+  },
+  {
+    "key": "ElevatorStairs",
+    "original": "Elevator Stairs",
+    "translation": "电梯配套楼梯",
+    "stage": 1
+  },
+  {
+    "key": "FadedGrassFloor",
+    "original": "Faded Grass Floor",
+    "translation": "枯萎草地",
+    "stage": 1
+  },
+  {
+    "key": "FancyBed",
+    "original": "Fancy Bed",
+    "translation": "精致床",
+    "stage": 1
+  },
+  {
+    "key": "FancyBlueRug",
+    "original": "Fancy Blue Rug",
+    "translation": "精致蓝色地毯",
+    "stage": 1
+  },
+  {
+    "key": "FancyBlueRugCorner",
+    "original": "Fancy Blue Rug Corner",
+    "translation": "精致蓝色地毯转角",
+    "stage": 1
+  },
+  {
+    "key": "FancyBrownRug",
+    "original": "Fancy Brown Rug",
+    "translation": "精致棕色地毯",
+    "stage": 1
+  },
+  {
+    "key": "FancyBrownRugCorner",
+    "original": "Fancy Brown Rug Corner",
+    "translation": "精致棕色地毯转角",
+    "stage": 1
+  },
+  {
+    "key": "FancyDarkDrawers",
+    "original": "Fancy Dark Drawers",
+    "translation": "精致深色抽屉柜",
+    "stage": 1
+  },
+  {
+    "key": "FancyDarkLargeTable",
+    "original": "Fancy Dark Large Table",
+    "translation": "精致深色大型桌子",
+    "stage": 1
+  },
+  {
+    "key": "FancyDarkWardrobe",
+    "original": "Fancy Dark Wardrobe",
+    "translation": "精致深色衣柜",
+    "stage": 1
+  },
+  {
+    "key": "FancyGreenRug",
+    "original": "Fancy Green Rug",
+    "translation": "精致绿色地毯",
+    "stage": 1
+  },
+  {
+    "key": "FancyGreenRugCorner",
+    "original": "Fancy Green Rug Corner",
+    "translation": "精致绿色地毯转角",
+    "stage": 1
+  },
+  {
+    "key": "FancyGreyLightPost",
+    "original": "Fancy Grey Light Post",
+    "translation": "精致灰色灯杆",
+    "stage": 1
+  },
+  {
+    "key": "FancyLargeTable",
+    "original": "Fancy Large Table",
+    "translation": "精致大型桌子",
+    "stage": 1
+  },
+  {
+    "key": "FancyLightPost",
+    "original": "Fancy Light Post",
+    "translation": "精致灯杆",
+    "stage": 1
+  },
+  {
+    "key": "FancyLowTable",
+    "original": "Fancy Low Table",
+    "translation": "精致矮桌",
+    "stage": 1
+  },
+  {
+    "key": "FancyOakDrawers",
+    "original": "Fancy Oak Drawers",
+    "translation": "精致橡木抽屉柜",
+    "stage": 1
+  },
+  {
+    "key": "FancyOakWardrobe",
+    "original": "Fancy Oak Wardrobe",
+    "translation": "精致橡木衣柜",
+    "stage": 1
+  },
+  {
+    "key": "FancyOrangeRug",
+    "original": "Fancy Orange Rug",
+    "translation": "精致橙色地毯",
+    "stage": 1
+  },
+  {
+    "key": "FancyOrangeRugCorner",
+    "original": "Fancy Orange Rug Corner",
+    "translation": "精致橙色地毯转角",
+    "stage": 1
+  },
+  {
+    "key": "FancyOutdoorLamp",
+    "original": "Fancy Outdoor Lamp",
+    "translation": "精致户外灯",
+    "stage": 1
+  },
+  {
+    "key": "FancyOutdoorsBench",
+    "original": "Fancy Outdoors Bench",
+    "translation": "精致户外长椅",
+    "stage": 1
+  },
+  {
+    "key": "FancyToilet",
+    "original": "Fancy Toilet",
+    "translation": "精致马桶",
+    "stage": 1
+  },
+  {
+    "key": "FancyWhiteArmchair",
+    "original": "Fancy White Armchair",
+    "translation": "精致白色扶手椅",
+    "stage": 1
+  },
+  {
+    "key": "FancyWhiteDrawers",
+    "original": "Fancy White Drawers",
+    "translation": "精致白色抽屉柜",
+    "stage": 1
+  },
+  {
+    "key": "FancyWhiteWardrobe",
+    "original": "Fancy White Wardrobe",
+    "translation": "精致白色衣柜",
+    "stage": 1
+  },
+  {
+    "key": "Fireplace",
+    "original": "Fireplace",
+    "translation": "壁炉",
+    "stage": 1
+  },
+  {
+    "key": "FireplaceDouble",
+    "original": "Double Fireplace",
+    "translation": "双开门壁炉",
+    "stage": 1
+  },
+  {
+    "key": "FloodLights",
+    "original": "Flood Lights",
+    "translation": "泛光灯",
+    "stage": 1
+  },
+  {
+    "key": "FloorBeigeCarpet",
+    "original": "Beige Carpet",
+    "translation": "米黄色地毯",
+    "stage": 1
+  },
+  {
+    "key": "FloorBlackCarpet",
+    "original": "Black Carpet",
+    "translation": "黑色地毯",
+    "stage": 1
+  },
+  {
+    "key": "FloorBlueCarpet",
+    "original": "Blue Carpet",
+    "translation": "蓝色地毯",
+    "stage": 1
+  },
+  {
+    "key": "FloorBordeauxCarpet",
+    "original": "Bordeaux Carpet",
+    "translation": "波尔多红地毯",
+    "stage": 1
+  },
+  {
+    "key": "FloorBrownCarpet",
+    "original": "Brown Carpet",
+    "translation": "棕色地毯",
+    "stage": 1
+  },
+  {
+    "key": "FloorDarkGreyCarpet",
+    "original": "Dark Grey Carpet",
+    "translation": "深灰色地毯",
+    "stage": 1
+  },
+  {
+    "key": "FloorDarkRedCarpet",
+    "original": "Dark Red Carpet",
+    "translation": "深红色地毯",
+    "stage": 1
+  },
+  {
+    "key": "FloorGreenCarpet",
+    "original": "Green Carpet",
+    "translation": "绿色地毯",
+    "stage": 1
+  },
+  {
+    "key": "FloorGreenesGroceryCarpet",
+    "original": "Greenes Grocery Carpet",
+    "translation": "Greenes 杂货店专用地毯",
+    "stage": 1
+  },
+  {
+    "key": "FloorGreyCarpet",
+    "original": "Grey Carpet",
+    "translation": "灰色地毯",
+    "stage": 1
+  },
+  {
+    "key": "FloorGreyCurlyCarpet",
+    "original": "Grey Curly Carpet",
+    "translation": "灰色卷毛地毯",
+    "stage": 1
+  },
+  {
+    "key": "FloorLightGreenCarpet",
+    "original": "Light Green Carpet",
+    "translation": "浅绿色地毯",
+    "stage": 1
+  },
+  {
+    "key": "FloorPurpleCarpet",
+    "original": "Purple Carpet",
+    "translation": "紫色地毯",
+    "stage": 1
+  },
+  {
+    "key": "FloorRedCarpet",
+    "original": "Red Carpet",
+    "translation": "红色地毯",
+    "stage": 1
+  },
+  {
+    "key": "FloorVioletCarpet",
+    "original": "Violet Carpet",
+    "translation": "紫罗兰色地毯",
+    "stage": 1
+  },
+  {
+    "key": "FloorWhiteCarpet",
+    "original": "White Carpet",
+    "translation": "白色地毯",
+    "stage": 1
+  },
+  {
+    "key": "FloorYellowCarpet",
+    "original": "Yellow Carpet",
+    "translation": "黄色地毯",
+    "stage": 1
+  },
+  {
+    "key": "FoldingChair",
+    "original": "Folding Chair",
+    "translation": "折叠椅",
+    "stage": 1
+  },
+  {
+    "key": "FossoilBlueWindowDoor",
+    "original": "Fossoil Blue Door with Window",
+    "translation": "Fossoil (品牌) 蓝色带窗门",
+    "stage": 1
+  },
+  {
+    "key": "FossoilCounter",
+    "original": "Fossoil Counter",
+    "translation": "Fossoil (品牌) 柜台",
+    "stage": 1
+  },
+  {
+    "key": "FossoilCounterCorner",
+    "original": "Fossoil Counter Corner",
+    "translation": "Fossoil (品牌) 柜台转角",
+    "stage": 1
+  },
+  {
+    "key": "FossoilGarbageBin",
+    "original": "Fossoil Garbage Bin",
+    "translation": "Fossoil (品牌) 垃圾桶",
+    "stage": 1
+  },
+  {
+    "key": "FryersClubIndustrial",
+    "original": "Fryers Club Industrial 2000",
+    "translation": "Fryers Club工业级2000型炸炉",
+    "stage": 1
+  },
+  {
+    "key": "Gas2GoCounter",
+    "original": "Gas2Go Counter",
+    "translation": "Gas2Go (加油站品牌) 柜台",
+    "stage": 1
+  },
+  {
+    "key": "Gas2GoCounterCorner",
+    "original": "Gas2Go Counter Corner",
+    "translation": "Gas2Go (加油站品牌) 柜台转角",
+    "stage": 1
+  },
+  {
+    "key": "Gas2GoRedWindowDoor",
+    "original": "Gas 2 Go Red Door with Window",
+    "translation": "Gas2Go (加油站品牌) 红色带窗门",
+    "stage": 1
+  },
+  {
+    "key": "GenericCooledShelves",
+    "original": "Generic Cooled Shelves",
+    "translation": "通用冷藏货架",
+    "stage": 1
+  },
+  {
+    "key": "GenericShopCounter",
+    "original": "Generic Shop Counter",
+    "translation": "通用商店柜台",
+    "stage": 1
+  },
+  {
+    "key": "GenericShopCounterCorner",
+    "original": "Generic Shop Counter Corner",
+    "translation": "通用商店柜台转角",
+    "stage": 1
+  },
+  {
+    "key": "GlassDisplayCounter",
+    "original": "Glass Display Counter",
+    "translation": "玻璃展示柜",
+    "stage": 1
+  },
+  {
+    "key": "GlassDisplayCounterCorner",
+    "original": "Glass Display Counter",
+    "translation": "玻璃展示柜转角",
+    "stage": 1
+  },
+  {
+    "key": "GlassDisplayStand",
+    "original": "Glass Display Stand",
+    "translation": "玻璃展示架",
+    "stage": 1
+  },
+  {
+    "key": "GravelCornerFloor",
+    "original": "Gravel Corner Floor",
+    "translation": "碎石转角地板",
+    "stage": 1
+  },
+  {
+    "key": "GravelEdgeFloor",
+    "original": "Gravel Edge Floor",
+    "translation": "碎石边缘地板",
+    "stage": 1
+  },
+  {
+    "key": "GreenComfyArmchair",
+    "original": "Green Comfy Armchair",
+    "translation": "绿色舒适扶手椅",
+    "stage": 1
+  },
+  {
+    "key": "GreenComfyCouch",
+    "original": "Green Comfy Couch",
+    "translation": "绿色舒适沙发",
+    "stage": 1
+  },
+  {
+    "key": "GreenCounter",
+    "original": "Green Counter",
+    "translation": "绿色柜台",
+    "stage": 1
+  },
+  {
+    "key": "GreenCounterCorner",
+    "original": "Green Counter Corner",
+    "translation": "绿色柜台转角",
+    "stage": 1
+  },
+  {
+    "key": "GreenDinnerChair",
+    "original": "Green Dinner Chair",
+    "translation": "绿色餐椅",
+    "stage": 1
+  },
+  {
+    "key": "GreenFridge",
+    "original": "Green Fridge",
+    "translation": "冰箱 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "GreenGarbageBin",
+    "original": "Green Garbage Bin",
+    "translation": "绿色垃圾桶",
+    "stage": 1
+  },
+  {
+    "key": "GreenMilitaryCrate",
+    "original": "Green Military Crate",
+    "translation": "绿色军用木箱",
+    "stage": 1
+  },
+  {
+    "key": "GreenOven",
+    "original": "Green Oven",
+    "translation": "绿色烤箱",
+    "stage": 1
+  },
+  {
+    "key": "GreyChair",
+    "original": "Grey Chair",
+    "translation": "灰色椅子",
+    "stage": 1
+  },
+  {
+    "key": "GreyFileCabinet",
+    "original": "Grey File Cabinet",
+    "translation": "灰色文件柜",
+    "stage": 1
+  },
+  {
+    "key": "GreyGarbageBin",
+    "original": "Grey Garbage Bin",
+    "translation": "灰色垃圾桶",
+    "stage": 1
+  },
+  {
+    "key": "GreyLazyArmchair",
+    "original": "Grey Lazy Armchair",
+    "translation": "灰色懒人扶手椅",
+    "stage": 1
+  },
+  {
+    "key": "GreyLazyCouch",
+    "original": "Grey Lazy Couch",
+    "translation": "灰色懒人沙发",
+    "stage": 1
+  },
+  {
+    "key": "GreyMilitaryCrate",
+    "original": "Grey Military Crate",
+    "translation": "灰色军用木箱",
+    "stage": 1
+  },
+  {
+    "key": "GreyOven",
+    "original": "Grey Oven",
+    "translation": "灰色烤箱",
+    "stage": 1
+  },
+  {
+    "key": "GreySmoothTilesFloor",
+    "original": "Grey Smooth Tiles Floor",
+    "translation": "灰色光滑瓷砖地板",
+    "stage": 1
+  },
+  {
+    "key": "GroceryDisplayCounter",
+    "original": "Grocery Display Counter",
+    "translation": "杂货店展示柜",
+    "stage": 1
+  },
+  {
+    "key": "GroceryTrapezoidCounter",
+    "original": "Grocery Trapezoid Counter",
+    "translation": "杂货店梯形柜台",
+    "stage": 1
+  },
+  {
+    "key": "HangingToilet",
+    "original": "Hanging Toilet",
+    "translation": "壁挂式马桶",
+    "stage": 1
+  },
+  {
+    "key": "HescoBarrier",
+    "original": "Hesco Barrier",
+    "translation": "防爆土堤 (Hesco 为防爆设施品牌)",
+    "stage": 1
+  },
+  {
+    "key": "HospitalBed",
+    "original": "Hospital Bed",
+    "translation": "病床",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Builders_Sketchbook",
+    "original": "Builder's Sketchbook",
+    "translation": "建筑师速写本",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Appliances_Bathroom",
+    "original": "Appliances Bathroom",
+    "translation": "家电设备 - 卫浴",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Appliances_Cooking",
+    "original": "Appliances Cooking",
+    "translation": "家电设备 - 烹饪",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Appliances_Fridges",
+    "original": "Appliances Fridges",
+    "translation": "家电设备 - 冰箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Appliances_Laundry",
+    "original": "Appliances Laundry",
+    "translation": "家电设备 - 洗衣",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Containers_Bookshelves",
+    "original": "Containers Bookshelves",
+    "translation": "储物容器 - 书架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Containers_Commercial",
+    "original": "Containers Commercial",
+    "translation": "储物容器 - 商用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Containers_Crates",
+    "original": "Containers Crates",
+    "translation": "储物容器 - 木箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Containers_Metal",
+    "original": "Containers Metal",
+    "translation": "储物容器 - 金属制",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Containers_Residential",
+    "original": "Containers Residential",
+    "translation": "储物容器 - 家用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Containers_Trashcans",
+    "original": "Containers Trashcans",
+    "translation": "储物容器 - 垃圾桶",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Decorations_Garage",
+    "original": "Decorations Garage",
+    "translation": "装饰物品 - 车库",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Decorations_Outdoor",
+    "original": "Decorations Outdoor",
+    "translation": "装饰物品 - 户外",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Decorations_Roadway",
+    "original": "Decorations Roadway",
+    "translation": "装饰物品 - 道路",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Decorations_Rugs",
+    "original": "Decorations Rugs",
+    "translation": "装饰物品 - 地毯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Doors_Garage",
+    "original": "Doors Garage",
+    "translation": "门具 - 车库门",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Doors_Metal",
+    "original": "Doors Metal",
+    "translation": "门具 - 金属门",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Doors_Wooden",
+    "original": "Doors Wooden",
+    "translation": "门具 - 木门",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Fences_High",
+    "original": "Fences High",
+    "translation": "围栏 - 高围栏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Fences_Low",
+    "original": "Fences Low",
+    "translation": "围栏 - 矮围栏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Floors_Carpets",
+    "original": "Floors Carpets",
+    "translation": "地板 - 地毯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Floors_Ceramic",
+    "original": "Floors Ceramic",
+    "translation": "地板 - 陶瓷砖",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Floors_Concrete",
+    "original": "Floors Concrete",
+    "translation": "地板 - 混凝土",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Floors_Metal",
+    "original": "Floors Metal",
+    "translation": "地板 - 金属",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Floors_Natural",
+    "original": "Floors Natural",
+    "translation": "地板 - 天然材质",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Floors_Paved",
+    "original": "Floors Paved",
+    "translation": "地板 - 铺装地面",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Floors_Wooden",
+    "original": "Floors Wooden",
+    "translation": "地板 - 木质",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Furniture_Beds",
+    "original": "Furniture Beds",
+    "translation": "家具 - 床具",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Furniture_Dressers",
+    "original": "Furniture Dressers",
+    "translation": "家具 - 抽屉柜",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Furniture_Seating",
+    "original": "Furniture Seating",
+    "translation": "家具 - 座椅",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Furniture_Tables",
+    "original": "Furniture Tables",
+    "translation": "家具 - 桌椅",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Lighting",
+    "original": "Lighting",
+    "translation": "照明设备",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Masonry",
+    "original": "Masonry",
+    "translation": "砖石结构",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Other",
+    "original": "Other",
+    "translation": "其他",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Stairs_Metal",
+    "original": "Stairs Metal",
+    "translation": "楼梯 - 金属楼梯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Stairs_Wood",
+    "original": "Stairs Wood",
+    "translation": "楼梯 - 木质楼梯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Welding",
+    "original": "Welding",
+    "translation": "焊接制品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Category_Windows",
+    "original": "Windows",
+    "translation": "窗户",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Chapter",
+    "original": "Chapter %1: %2",
+    "translation": "第%1章：%2",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Chapter_Appliances",
+    "original": "Appliances",
+    "translation": "家电设备",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Chapter_Containers",
+    "original": "Containers",
+    "translation": "储物容器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Chapter_Decorations",
+    "original": "Decorations",
+    "translation": "装饰物品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Chapter_Doors",
+    "original": "Doors",
+    "translation": "门具",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Chapter_Fences",
+    "original": "Fences",
+    "translation": "围栏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Chapter_Floors",
+    "original": "Floors",
+    "translation": "地板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Chapter_Furniture",
+    "original": "Furniture",
+    "translation": "家具",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Chapter_Lighting",
+    "original": "Lighting",
+    "translation": "照明设备",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Chapter_Masonry",
+    "original": "Masonry",
+    "translation": "砖石结构",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Chapter_Other",
+    "original": "Other",
+    "translation": "其他",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Chapter_Stairs",
+    "original": "Stairs",
+    "translation": "楼梯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Chapter_Welding",
+    "original": "Welding",
+    "translation": "焊接制品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sketchbook_Chapter_Windows",
+    "original": "Windows",
+    "translation": "窗户",
+    "stage": 1
+  },
+  {
+    "key": "IndustrialFridge",
+    "original": "Industrial Fridge",
+    "translation": "工业级冰箱",
+    "stage": 1
+  },
+  {
+    "key": "IndustrialOven",
+    "original": "Industrial Oven",
+    "translation": "工业级烤箱",
+    "stage": 1
+  },
+  {
+    "key": "IndustrialSink",
+    "original": "Industrial Sink",
+    "translation": "工业级水槽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ArchitecturalDigest_RugsCarpets",
+    "original": "Magazine: Architectural Digest - Rugs & Carpets",
+    "translation": "杂志：《建筑文摘》- 地毯与地垫特辑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AsphaltMixturePowder",
+    "original": "Bag of Asphalt Mixture Powder",
+    "translation": "沥青混合粉 (袋装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BucketAsphaltMixtureFull",
+    "original": "Bucket of Asphalt Mixture",
+    "translation": "桶装沥青混合物",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BuildersSketchbook",
+    "original": "Builder's Sketchbook",
+    "translation": "建筑师速写本",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DecorationsGuide_RoadwayGarage",
+    "original": "Magazine: Decoration Guide - Roadway & Garage",
+    "translation": "杂志：《装饰指南》- 道路与车库装饰特辑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FineWoodWorking_DoorsWindows",
+    "original": "Magazine: Fine Wood Working - Doors & Windows",
+    "translation": "杂志：《精细木工》- 门窗制作特辑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FineWoodWorking_Furniture_BedsCouchesArmchairs",
+    "original": "Magazine: Fine Wood Working - Beds Couches & Armchairs",
+    "translation": "杂志：《精细木工》- 床具、沙发与扶手椅特辑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FineWoodWorking_Furniture_ChairsBenches",
+    "original": "Magazine: Fine Wood Working - Chairs & Benches",
+    "translation": "杂志：《精细木工》- 座椅与长椅特辑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FineWoodWorking_Furniture_Counters",
+    "original": "Magazine: Fine Wood Working - Counters",
+    "translation": "杂志：《精细木工》- 柜台制作特辑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FineWoodWorking_Furniture_Crates",
+    "original": "Magazine: Fine Wood Working - Crates",
+    "translation": "杂志：《精细木工》- 木箱制作特辑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FineWoodWorking_Furniture_DesksTables",
+    "original": "Magazine: Fine Wood Working - Desks & Tables",
+    "translation": "杂志：《精细木工》- 书桌与餐桌特辑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FineWoodWorking_Furniture_Dressers",
+    "original": "Magazine: Fine Wood Working - Dressers",
+    "translation": "杂志：《精细木工》- 抽屉柜制作特辑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FlooringGuide_Ceramic",
+    "original": "Magazine: Flooring Guide - Ceramic Tiles",
+    "translation": "杂志：《地板指南》- 陶瓷地砖特辑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FlooringGuide_Paved",
+    "original": "Magazine: Flooring Guide - Paved Surfaces",
+    "translation": "杂志：《地板指南》- 铺装地面特辑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HomeMechanix_Bathroom",
+    "original": "Magazine: Home Mechanix - Bathroom Appliances",
+    "translation": "杂志：《家庭机械师》- 卫浴家电特辑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.InsulationFoam",
+    "original": "Insulation Foam",
+    "translation": "绝缘泡沫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.OldHouseJournal_WoodenFloors",
+    "original": "Magazine: Old House Journal - Wooden Floors",
+    "translation": "杂志：《老房日志》- 木质地板特辑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PlasticSheet",
+    "original": "Plastic Sheet",
+    "translation": "塑料薄板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PlasticSheetSmall",
+    "original": "Plastic Sheet Small",
+    "translation": "小型塑料薄板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PopularMechanics_HomeAppliances",
+    "original": "Magazine: Popular Mechanics - Home Appliances",
+    "translation": "杂志：《大众机械师》- 家用家电特辑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PopularMechanics_Lighting",
+    "original": "Magazine: Popular Mechanics - Lighting",
+    "translation": "杂志：《大众机械师》- 照明设备特辑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ProjectsInMetal_Diverse",
+    "original": "Magazine: Projects In Metal",
+    "translation": "杂志：《金属工艺项目集》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RefrigerantBottle",
+    "original": "Refrigerant Bottle",
+    "translation": "制冷剂瓶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RefrigeratorCompressor",
+    "original": "Refrigerator Compressor",
+    "translation": "冰箱压缩机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RubberSeal",
+    "original": "Rubber Seal",
+    "translation": "橡胶密封圈",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SmallRubberTube",
+    "original": "Small Rubber Tube",
+    "translation": "小型橡胶管",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TheFamilyHandyman_StairsFences",
+    "original": "Magazine: The Family Handyman - Stairs & Fences",
+    "translation": "杂志：《家庭杂工》- 楼梯与围栏特辑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ThinCopperPipe",
+    "original": "Thin Copper Pipe",
+    "translation": "细铜管",
+    "stage": 1
+  },
+  {
+    "key": "JorgeForeguyBarbecue",
+    "original": "Jorge Foreguy Barbecue",
+    "translation": "Jorge Foreguy牌烧烤架",
+    "stage": 1
+  },
+  {
+    "key": "LargeClothesRack",
+    "original": "Large Clothes Rack",
+    "translation": "大型衣帽架",
+    "stage": 1
+  },
+  {
+    "key": "LargeDeluxeBath",
+    "original": "Large Deluxe Bath",
+    "translation": "豪华大浴缸",
+    "stage": 1
+  },
+  {
+    "key": "LargeFancyBed",
+    "original": "Large Fancy Bed",
+    "translation": "大型精致床",
+    "stage": 1
+  },
+  {
+    "key": "LargeFridge",
+    "original": "Large Fridge",
+    "translation": "大型冰箱",
+    "stage": 1
+  },
+  {
+    "key": "LargeMetalShelves",
+    "original": "Large Metal Shelves",
+    "translation": "大型金属货架",
+    "stage": 1
+  },
+  {
+    "key": "LargeModernBed",
+    "original": "Large Modern Bed",
+    "translation": "大型现代风格床",
+    "stage": 1
+  },
+  {
+    "key": "LargeOakBed",
+    "original": "Large Oak Bed",
+    "translation": "大型橡木床",
+    "stage": 1
+  },
+  {
+    "key": "LargeShopShelves",
+    "original": "Large Shop Shelves",
+    "translation": "大型商店货架",
+    "stage": 1
+  },
+  {
+    "key": "LargeWardrobe",
+    "original": "Large Wardrobe",
+    "translation": "大型衣柜",
+    "stage": 1
+  },
+  {
+    "key": "LeftBarBlackWallBar",
+    "original": "Left Bar Black Wall Bar",
+    "translation": "左侧黑色墙面吧台",
+    "stage": 1
+  },
+  {
+    "key": "LeftBarBrownWallBar",
+    "original": "Left Bar Brown Wall Bar",
+    "translation": "左侧棕色墙面吧台",
+    "stage": 1
+  },
+  {
+    "key": "LightAsphaltCornerFloor",
+    "original": "Light Asphalt Corner Floor",
+    "translation": "浅色沥青转角地板",
+    "stage": 1
+  },
+  {
+    "key": "LightAsphaltEdgeFloor",
+    "original": "Light Asphalt Edge Floor",
+    "translation": "浅色沥青边缘地板",
+    "stage": 1
+  },
+  {
+    "key": "LightAsphaltFloor",
+    "original": "Light Asphalt Floor",
+    "translation": "浅色沥青地板",
+    "stage": 1
+  },
+  {
+    "key": "LightLowTable",
+    "original": "Light Low Table",
+    "translation": "浅色矮桌",
+    "stage": 1
+  },
+  {
+    "key": "LightOakLargeTable",
+    "original": "Light Oak Large Table",
+    "translation": "浅色橡木大型桌子",
+    "stage": 1
+  },
+  {
+    "key": "LightRoundLargeTable",
+    "original": "Light Round Large Table",
+    "translation": "浅色圆形大型桌子",
+    "stage": 1
+  },
+  {
+    "key": "LightSwitchLeftSide",
+    "original": "Light Switch Left Side",
+    "translation": "左侧电灯开关",
+    "stage": 1
+  },
+  {
+    "key": "LightSwitchRightSide",
+    "original": "Light Switch Right Side",
+    "translation": "右侧电灯开关",
+    "stage": 1
+  },
+  {
+    "key": "LightWoodDrawers",
+    "original": "Light Wood Drawers",
+    "translation": "浅色木质抽屉柜",
+    "stage": 1
+  },
+  {
+    "key": "LightWoodRestaurantLargeTable",
+    "original": "Light Wood Restaurant Large Table",
+    "translation": "浅色木质餐厅大型桌子",
+    "stage": 1
+  },
+  {
+    "key": "LightWoodWardrobe",
+    "original": "Light Wood Wardrobe",
+    "translation": "浅色木质衣柜",
+    "stage": 1
+  },
+  {
+    "key": "LightwoodLargeDesk",
+    "original": "Lightwood Large Desk",
+    "translation": "浅色木质大书桌",
+    "stage": 1
+  },
+  {
+    "key": "LongDarkLowTable",
+    "original": "Long Dark Low Table",
+    "translation": "深色长条矮桌",
+    "stage": 1
+  },
+  {
+    "key": "LongLightLowTable",
+    "original": "Long Light Low Table",
+    "translation": "浅色长条矮桌",
+    "stage": 1
+  },
+  {
+    "key": "LongLowDoubleTable",
+    "original": "Long Low Double Table",
+    "translation": "双层长条矮桌",
+    "stage": 1
+  },
+  {
+    "key": "LongLowTable",
+    "original": "Long Low Table",
+    "translation": "长条矮桌",
+    "stage": 1
+  },
+  {
+    "key": "LowToilet",
+    "original": "Low Toilet",
+    "translation": "矮款马桶",
+    "stage": 1
+  },
+  {
+    "key": "LowWoodenGreyFence",
+    "original": "Low Wooden Grey Fence",
+    "translation": "灰色木质矮围栏",
+    "stage": 1
+  },
+  {
+    "key": "LowWoodenGreyFenceCorner",
+    "original": "Low Wooden Grey Fence Corner",
+    "translation": "灰色木质矮围栏转角",
+    "stage": 1
+  },
+  {
+    "key": "LowWoodenGreyFencePost",
+    "original": "Low Wooden Grey Fence Post",
+    "translation": "灰色木质矮围栏立柱",
+    "stage": 1
+  },
+  {
+    "key": "LowWoodenRailing",
+    "original": "Low Wooden Railing",
+    "translation": "木质矮栏杆",
+    "stage": 1
+  },
+  {
+    "key": "LowWoodenRailingCorner",
+    "original": "Low Wooden Railing Corner",
+    "translation": "木质矮栏杆转角",
+    "stage": 1
+  },
+  {
+    "key": "LowWoodenRailingCornerTallPost",
+    "original": "Low Wooden Railing Corner with Tall Post",
+    "translation": "木质矮栏杆带高立柱转角",
+    "stage": 1
+  },
+  {
+    "key": "LowWoodenRailingPost",
+    "original": "Low Wooden Railing Post",
+    "translation": "木质矮栏杆立柱",
+    "stage": 1
+  },
+  {
+    "key": "LowWoodenRailingTallPost",
+    "original": "Low Wooden Railing Tall Post",
+    "translation": "木质矮栏杆高立柱",
+    "stage": 1
+  },
+  {
+    "key": "LowWoodenWhitePicketFence",
+    "original": "Low Wooden White Picket Fence",
+    "translation": "白色尖桩木质矮围栏",
+    "stage": 1
+  },
+  {
+    "key": "LowWoodenWhitePicketFenceCorner",
+    "original": "Low Wooden White Picket Fence Corner",
+    "translation": "白色尖桩木质矮围栏转角",
+    "stage": 1
+  },
+  {
+    "key": "LowWoodenWhitePicketFencePost",
+    "original": "Low Wooden White Picket Fence Post",
+    "translation": "白色尖桩木质矮围栏立柱",
+    "stage": 1
+  },
+  {
+    "key": "LowWoodenWhiteRailing",
+    "original": "Low Wooden White Railing",
+    "translation": "白色木质矮栏杆",
+    "stage": 1
+  },
+  {
+    "key": "LowWoodenWhiteRailingCorner",
+    "original": "Low Wooden White Railing Corner",
+    "translation": "白色木质矮栏杆转角",
+    "stage": 1
+  },
+  {
+    "key": "LowWoodenWhiteRailingCornerTallPost",
+    "original": "Low Wooden White Railing Corner with Tall Post",
+    "translation": "白色木质矮栏杆带高立柱转角",
+    "stage": 1
+  },
+  {
+    "key": "LowWoodenWhiteRailingPost",
+    "original": "Low Wooden White Railing Post",
+    "translation": "白色木质矮栏杆立柱",
+    "stage": 1
+  },
+  {
+    "key": "LowWoodenWhiteRailingTallPost",
+    "original": "Low Wooden White Railing Tall Post",
+    "translation": "白色木质矮栏杆高立柱",
+    "stage": 1
+  },
+  {
+    "key": "MailBox",
+    "original": "Mail Box",
+    "translation": "私人邮箱",
+    "stage": 1
+  },
+  {
+    "key": "MallGarbageBin",
+    "original": "Mall Garbage Bin",
+    "translation": "商场垃圾桶",
+    "stage": 1
+  },
+  {
+    "key": "MedicalMetalCounter",
+    "original": "Medical Metal Counter",
+    "translation": "医疗用金属柜台",
+    "stage": 1
+  },
+  {
+    "key": "MediumAsphaltCornerFloor",
+    "original": "Medium Asphalt Corner Floor",
+    "translation": "中色沥青转角地板",
+    "stage": 1
+  },
+  {
+    "key": "MediumAsphaltEdgeFloor",
+    "original": "Medium Asphalt Edge Floor",
+    "translation": "中色沥青边缘地板",
+    "stage": 1
+  },
+  {
+    "key": "MediumAsphaltFloor",
+    "original": "Medium Asphalt Floor",
+    "translation": "中色沥青地板",
+    "stage": 1
+  },
+  {
+    "key": "MetalBrownRailroadFloor",
+    "original": "Metal Brown Railroad Floor",
+    "translation": "棕色金属铁轨地板",
+    "stage": 1
+  },
+  {
+    "key": "MetalElevatorFloor1",
+    "original": "Metal Elevator Floor",
+    "translation": "1号金属电梯地板",
+    "stage": 1
+  },
+  {
+    "key": "MetalElevatorFloor2",
+    "original": "Metal Elevator Floor",
+    "translation": "2号金属电梯地板",
+    "stage": 1
+  },
+  {
+    "key": "MetalGreenIndustrialFloor",
+    "original": "Metal Green Industrial Floor",
+    "translation": "绿色金属工业地板",
+    "stage": 1
+  },
+  {
+    "key": "MetalGreyIndustrialFloor",
+    "original": "Metal Grey Industrial Floor",
+    "translation": "灰色金属工业地板",
+    "stage": 1
+  },
+  {
+    "key": "MetalGreyRailroadPanelFloor",
+    "original": "Metal Grey Railroad Panel Floor",
+    "translation": "灰色金属铁轨面板地板",
+    "stage": 1
+  },
+  {
+    "key": "MetalRustyMeshFloor",
+    "original": "Metal Rusty Mesh Floor",
+    "translation": "生锈金属网格地板",
+    "stage": 1
+  },
+  {
+    "key": "MetalRustyMeshGrateFloor",
+    "original": "Metal Rusty Mesh Grate Floor",
+    "translation": "生锈金属网格格栅地板",
+    "stage": 1
+  },
+  {
+    "key": "MetalSteelBarsFloor",
+    "original": "Metal Steel Bars Floor",
+    "translation": "金属钢条地板",
+    "stage": 1
+  },
+  {
+    "key": "MilitaryLocker",
+    "original": "Military Locker",
+    "translation": "军用储物柜",
+    "stage": 1
+  },
+  {
+    "key": "MiniFridge",
+    "original": "Mini Fridge",
+    "translation": "迷你冰箱",
+    "stage": 1
+  },
+  {
+    "key": "MirrorAndDrawers",
+    "original": "Mirror And Drawers",
+    "translation": "带镜抽屉柜",
+    "stage": 1
+  },
+  {
+    "key": "ModernCounter",
+    "original": "Modern Counter",
+    "translation": "现代风格柜台",
+    "stage": 1
+  },
+  {
+    "key": "ModernCounterCorner",
+    "original": "Modern Counter Corner",
+    "translation": "现代风格柜台转角",
+    "stage": 1
+  },
+  {
+    "key": "ModernOutdoorLamp",
+    "original": "Modern Outdoor Lamp",
+    "translation": "现代户外灯",
+    "stage": 1
+  },
+  {
+    "key": "ModernOven",
+    "original": "Modern Oven",
+    "translation": "现代风格烤箱",
+    "stage": 1
+  },
+  {
+    "key": "ModernStairs",
+    "original": "Modern Stairs",
+    "translation": "现代风格楼梯",
+    "stage": 1
+  },
+  {
+    "key": "MotelCounter",
+    "original": "Motel Counter",
+    "translation": "汽车旅馆柜台",
+    "stage": 1
+  },
+  {
+    "key": "MotelCounterCorner",
+    "original": "Low Motel Counter Corner",
+    "translation": "汽车旅馆矮柜台转角",
+    "stage": 1
+  },
+  {
+    "key": "NeonOpenSign",
+    "original": "Neon Open Sign",
+    "translation": "霓虹“营业中”招牌",
+    "stage": 1
+  },
+  {
+    "key": "OakBarCounter",
+    "original": "Oak Bar Counter",
+    "translation": "橡木吧台",
+    "stage": 1
+  },
+  {
+    "key": "OakBarCounterCorner",
+    "original": "Oak Bar Counter Corner",
+    "translation": "橡木吧台转角",
+    "stage": 1
+  },
+  {
+    "key": "OakCounter",
+    "original": "Oak Counter",
+    "translation": "橡木柜台",
+    "stage": 1
+  },
+  {
+    "key": "OakCounterCorner",
+    "original": "Oak Counter Corner",
+    "translation": "橡木柜台转角",
+    "stage": 1
+  },
+  {
+    "key": "OakLargeTable",
+    "original": "Oak Large Table",
+    "translation": "橡木大型桌子",
+    "stage": 1
+  },
+  {
+    "key": "OakRoundLargeTable",
+    "original": "Oak Round Large Table",
+    "translation": "橡木圆形大型桌子",
+    "stage": 1
+  },
+  {
+    "key": "OfficeLargeDesk",
+    "original": "Office Large Desk",
+    "translation": "办公大书桌",
+    "stage": 1
+  },
+  {
+    "key": "OldAsphaltCornerFloor",
+    "original": "Old Asphalt Corner Floor",
+    "translation": "旧款沥青转角地板",
+    "stage": 1
+  },
+  {
+    "key": "OldAsphaltEdgeFloor",
+    "original": "Old Asphalt Edge Floor",
+    "translation": "旧款沥青边缘地板",
+    "stage": 1
+  },
+  {
+    "key": "OldAsphaltFloor",
+    "original": "Old Asphalt Floor",
+    "translation": "旧款沥青地板",
+    "stage": 1
+  },
+  {
+    "key": "OrangeDumpster",
+    "original": "Orange Dumpster",
+    "translation": "橙色大型垃圾桶",
+    "stage": 1
+  },
+  {
+    "key": "OrangeModernArmchair",
+    "original": "Orange Modern Armchair",
+    "translation": "橙色现代扶手椅",
+    "stage": 1
+  },
+  {
+    "key": "OrangeModernCouch",
+    "original": "Orange Modern Couch",
+    "translation": "橙色现代沙发",
+    "stage": 1
+  },
+  {
+    "key": "OvalLightPost",
+    "original": "Oval Light Post",
+    "translation": "椭圆形灯杆",
+    "stage": 1
+  },
+  {
+    "key": "OvalOutdoorLamp",
+    "original": "Oval Outdoor Lamp",
+    "translation": "椭圆形户外灯",
+    "stage": 1
+  },
+  {
+    "key": "ParkBench",
+    "original": "Park Bench",
+    "translation": "公园长椅",
+    "stage": 1
+  },
+  {
+    "key": "PileOCrepeBlueWindowDoor",
+    "original": "Pile O' Crepe Blue Door with Window",
+    "translation": "Pile O' Crepe (店铺品牌) 蓝色带窗门",
+    "stage": 1
+  },
+  {
+    "key": "PileOCrepeOrangeMetalDoor",
+    "original": "Pile O' Crepe Orange Metal Door",
+    "translation": "Pile O' Crepe (店铺品牌) 橙色金属门",
+    "stage": 1
+  },
+  {
+    "key": "PizzaWhirledBrownWindowDoor",
+    "original": "Pizza Whirled Brown Door with Window",
+    "translation": "Pizza Whirled (披萨店品牌) 棕色带窗门",
+    "stage": 1
+  },
+  {
+    "key": "PizzaWhirledCounter",
+    "original": "Pizza Whirled Counter",
+    "translation": "Pizza Whirled (披萨店品牌) 柜台",
+    "stage": 1
+  },
+  {
+    "key": "PizzaWhirledCounterCorner",
+    "original": "Pizza Whirled Counter Corner",
+    "translation": "Pizza Whirled (披萨店品牌) 柜台转角",
+    "stage": 1
+  },
+  {
+    "key": "PizzaWhirledGreenMetalDoor",
+    "original": "Pizza Whirled Green Metal Door",
+    "translation": "Pizza Whirled (披萨店品牌) 绿色金属门",
+    "stage": 1
+  },
+  {
+    "key": "PizzaWhirledSeat",
+    "original": "Pizza Whirled Seat",
+    "translation": "Pizza Whirled (披萨店品牌) 座椅",
+    "stage": 1
+  },
+  {
+    "key": "PlainFridge",
+    "original": "Plain Fridge",
+    "translation": "简易冰箱",
+    "stage": 1
+  },
+  {
+    "key": "PlasticLargeTable",
+    "original": "Plastic Large Table",
+    "translation": "塑料大型桌子",
+    "stage": 1
+  },
+  {
+    "key": "PlasticLowTable",
+    "original": "Plastic Low Table",
+    "translation": "塑料矮桌",
+    "stage": 1
+  },
+  {
+    "key": "PopsicleFridge",
+    "original": "Popsicle Fridge",
+    "translation": "冰棒专用冰箱",
+    "stage": 1
+  },
+  {
+    "key": "PostBarrier",
+    "original": "Post Barrier",
+    "translation": "立柱式路障",
+    "stage": 1
+  },
+  {
+    "key": "PublicGarbageBin",
+    "original": "Public Garbage Bin",
+    "translation": "公共垃圾桶",
+    "stage": 1
+  },
+  {
+    "key": "PublicMailBox",
+    "original": "Public Mail Box",
+    "translation": "公共邮箱",
+    "stage": 1
+  },
+  {
+    "key": "PurpleRattanArmchair",
+    "original": "Purple Rattan Armchair",
+    "translation": "紫色藤编扶手椅",
+    "stage": 1
+  },
+  {
+    "key": "PurpleRattanCouch",
+    "original": "Purple Rattan Couch",
+    "translation": "紫色藤编沙发",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBucketAsphaltMixture",
+    "original": "Mix Bucket of Asphalt Mixture",
+    "translation": "制作桶装沥青混合物",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBuildersSketchbook",
+    "original": "Make Builder's Sketchbook",
+    "translation": "制作建筑师速写本",
+    "stage": 1
+  },
+  {
+    "key": "RecycleBin",
+    "original": "Recycle Bin",
+    "translation": "回收垃圾桶",
+    "stage": 1
+  },
+  {
+    "key": "RedFridge",
+    "original": "Red Fridge",
+    "translation": "冰箱 (红)",
+    "stage": 1
+  },
+  {
+    "key": "RedMetalDoor",
+    "original": "Red Metal Door",
+    "translation": "红色金属门",
+    "stage": 1
+  },
+  {
+    "key": "RedModernArmchair",
+    "original": "Red Modern Armchair",
+    "translation": "红色现代扶手椅",
+    "stage": 1
+  },
+  {
+    "key": "RedOven",
+    "original": "Red Oven",
+    "translation": "红色烤箱",
+    "stage": 1
+  },
+  {
+    "key": "RedWoodenChair",
+    "original": "Red Wooden Chair",
+    "translation": "红色木椅",
+    "stage": 1
+  },
+  {
+    "key": "RightBarBlackWallBar",
+    "original": "Right Bar Black Wall Bar",
+    "translation": "右侧黑色墙面吧台",
+    "stage": 1
+  },
+  {
+    "key": "RightBarBrownWallBar",
+    "original": "Right Bar Brown Wall Bar",
+    "translation": "右侧棕色墙面吧台",
+    "stage": 1
+  },
+  {
+    "key": "RoadBlock",
+    "original": "Road Block",
+    "translation": "路障",
+    "stage": 1
+  },
+  {
+    "key": "RoadConeBig",
+    "original": "Road Cone Big",
+    "translation": "大型路锥",
+    "stage": 1
+  },
+  {
+    "key": "RoadConeSmall",
+    "original": "Road Cone Small",
+    "translation": "小型路锥",
+    "stage": 1
+  },
+  {
+    "key": "RoughWoodenDoor",
+    "original": "Rough Wooden Door",
+    "translation": "粗制木质门",
+    "stage": 1
+  },
+  {
+    "key": "RoundBin",
+    "original": "Round Bin",
+    "translation": "圆形垃圾桶",
+    "stage": 1
+  },
+  {
+    "key": "RoundOutdoorLamp",
+    "original": "Round Outdoor Lamp",
+    "translation": "圆形户外灯",
+    "stage": 1
+  },
+  {
+    "key": "RoundedGlassDisplayCounter",
+    "original": "Rounded Glass Display Counter",
+    "translation": "弧形玻璃展示柜",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BuildablesExpansion",
+    "original": "Buildables Expansion",
+    "translation": "建筑扩展",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BuildablesExpansion_unlockingMethod_option1",
+    "original": "Both: Learned or Sketched",
+    "translation": "两者结合：学习或绘制",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BuildablesExpansion_unlockingMethod_option2",
+    "original": "Magazine Only",
+    "translation": "仅通过杂志",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BuildablesExpansion_unlockingMethod_option3",
+    "original": "Sketchbook Only",
+    "translation": "仅通过速写本",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UnlockingMethod",
+    "original": "Buildables Unlocking Method",
+    "translation": "建筑解锁方式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UnlockingMethod_tooltip",
+    "original": "Controls how buildable recipes are learned and shown in the build menu. <BR> Choose between magazine reading, sketchbook drawing, or a combination of both.",
+    "translation": "控制建筑配方的学习方式及其在建造菜单中的显示。<BR>可选择通过阅读杂志、绘制速写本，或两种方式结合。",
+    "stage": 1
+  },
+  {
+    "key": "SeaHorseBrownWindowDoor",
+    "original": "Sea Horse Brown Door with Window",
+    "translation": "海马牌棕色带窗门",
+    "stage": 1
+  },
+  {
+    "key": "SeahorseCoffeeCounter",
+    "original": "Seahorse Coffee Counter",
+    "translation": "海马咖啡店柜台",
+    "stage": 1
+  },
+  {
+    "key": "SeahorseCoffeeCounterCorner",
+    "original": "Seahorse Coffee Counter Corner",
+    "translation": "海马咖啡店柜台转角",
+    "stage": 1
+  },
+  {
+    "key": "SecurityDoor",
+    "original": "Security Door",
+    "translation": "安全门",
+    "stage": 1
+  },
+  {
+    "key": "ShopDisplayCounter",
+    "original": "Shop Display Counter",
+    "translation": "商店展示柜",
+    "stage": 1
+  },
+  {
+    "key": "SimpleBed",
+    "original": "Simple Bed",
+    "translation": "简易床",
+    "stage": 1
+  },
+  {
+    "key": "SimpleLargeTable",
+    "original": "Simple Large Table",
+    "translation": "简易大型桌子",
+    "stage": 1
+  },
+  {
+    "key": "SimpleWoodenStairs",
+    "original": "Simple Wooden Stairs",
+    "translation": "简易木质楼梯",
+    "stage": 1
+  },
+  {
+    "key": "SinglePaneBlackDoor",
+    "original": "Single Pane Black Door",
+    "translation": "单玻璃黑色门",
+    "stage": 1
+  },
+  {
+    "key": "SinglePaneChestnutDoor",
+    "original": "Single Pane Chestnut Door",
+    "translation": "单玻璃栗色门",
+    "stage": 1
+  },
+  {
+    "key": "SliderWindow",
+    "original": "Slider Window",
+    "translation": "推拉窗",
+    "stage": 1
+  },
+  {
+    "key": "SmallClothesRack",
+    "original": "Small Clothes Rack",
+    "translation": "小型衣帽架",
+    "stage": 1
+  },
+  {
+    "key": "SmallTableWithDrawer",
+    "original": "Small Table With Drawer",
+    "translation": "带抽屉小桌子",
+    "stage": 1
+  },
+  {
+    "key": "SmallWoodenCrate",
+    "original": "Small Wooden Crate",
+    "translation": "小型木质木箱",
+    "stage": 1
+  },
+  {
+    "key": "SmoothLargeTable",
+    "original": "Smooth Large Table",
+    "translation": "光滑大型桌子",
+    "stage": 1
+  },
+  {
+    "key": "SmoothPlasticLargeTable",
+    "original": "Smooth Plastic Large Table",
+    "translation": "光滑塑料大型桌子",
+    "stage": 1
+  },
+  {
+    "key": "SpiffoLoungeSeat",
+    "original": "Spiffo's Lounge Seat",
+    "translation": "Spiffo's (品牌) 休闲座椅",
+    "stage": 1
+  },
+  {
+    "key": "SpiffoOrangeWindowDoor",
+    "original": "Spiffo's Orange Door with Window",
+    "translation": "Spiffo's (品牌) 橙色带窗门",
+    "stage": 1
+  },
+  {
+    "key": "SpiffoTypeALargeTable",
+    "original": "Spiffo's Type A Large Table",
+    "translation": "Spiffo's (品牌) A型大型桌子",
+    "stage": 1
+  },
+  {
+    "key": "SpiffoTypeBLargeTable",
+    "original": "Spiffo's Type B Large Table",
+    "translation": "Spiffo's (品牌) B型大型桌子",
+    "stage": 1
+  },
+  {
+    "key": "SpiffosBin",
+    "original": "Spiffo's Bin",
+    "translation": "Spiffo's (品牌) 垃圾桶",
+    "stage": 1
+  },
+  {
+    "key": "SpiffosCounter",
+    "original": "Spiffo's Counter",
+    "translation": "Spiffo's (品牌) 柜台",
+    "stage": 1
+  },
+  {
+    "key": "SpiffosCounterCorner",
+    "original": "Spiffo's Counter Corner",
+    "translation": "Spiffo's (品牌) 柜台转角",
+    "stage": 1
+  },
+  {
+    "key": "SpiffosRedMetalDoor",
+    "original": "Spiffo's Red Metal Door",
+    "translation": "Spiffo's (品牌) 红色金属门",
+    "stage": 1
+  },
+  {
+    "key": "SquareTheaterCounter",
+    "original": "Square Theater Counter",
+    "translation": "方形影院柜台",
+    "stage": 1
+  },
+  {
+    "key": "StandingVault",
+    "original": "Standing Vault",
+    "translation": "立式保险柜",
+    "stage": 1
+  },
+  {
+    "key": "Standpipe",
+    "original": "Standpipe",
+    "translation": "竖管 (供水/供油)",
+    "stage": 1
+  },
+  {
+    "key": "SteelFridge",
+    "original": "Steel Fridge",
+    "translation": "钢制冰箱",
+    "stage": 1
+  },
+  {
+    "key": "StretcherBed",
+    "original": "Stretcher Bed",
+    "translation": "担架床",
+    "stage": 1
+  },
+  {
+    "key": "SturdyBench",
+    "original": "Sturdy Bench",
+    "translation": "坚固长椅",
+    "stage": 1
+  },
+  {
+    "key": "TallLightPost",
+    "original": "Tall Light Post",
+    "translation": "高杆路灯",
+    "stage": 1
+  },
+  {
+    "key": "TanDoor",
+    "original": "Tan Door",
+    "translation": "棕褐色门",
+    "stage": 1
+  },
+  {
+    "key": "TanMetalDoor",
+    "original": "Tan Metal Door",
+    "translation": "棕褐色金属门",
+    "stage": 1
+  },
+  {
+    "key": "TheaterCounter",
+    "original": "Theater Counter",
+    "translation": "影院柜台",
+    "stage": 1
+  },
+  {
+    "key": "TheaterCounterCorner",
+    "original": "Theater Counter Corner",
+    "translation": "影院柜台转角",
+    "stage": 1
+  },
+  {
+    "key": "TiledWindow",
+    "original": "Tiled Window",
+    "translation": "瓷砖边框窗户",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SketchBook_AlreadySketched",
+    "original": "Already sketched in this Builder's Sketchbook",
+    "translation": "已在本建筑师速写本中绘制",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SketchBook_CanSketch",
+    "original": "Can sketch",
+    "translation": "可绘制",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SketchBook_CannotSketch",
+    "original": "Cannot sketch",
+    "translation": "不可绘制",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SketchBook_SketchStatus",
+    "original": "Sketch status:",
+    "translation": "绘制状态：",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_armchairDesc",
+    "original": "A comfy armchair for when you're<br>too tired to keep running",
+    "translation": "舒适的扶手椅，<br>当你累到跑不动的时候",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_barbecueDesc",
+    "original": "A barbecue for grilling flesh<br>because the undead aren't picky",
+    "translation": "烧烤架，用来烤肉……<br>反正亡灵也不挑",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_bigWroughtFenceDesc",
+    "original": "A big iron fence to keep out the living<br>or the dead - doesn't really matter",
+    "translation": "大型铁围栏，挡住生者或死者——<br>其实也没什么区别",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_bookshelvesDesc",
+    "original": "Shelves to store books... because knowledge<br>is still important - right?",
+    "translation": "书架，用来放书……<br>知识总还是重要的吧？",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_cardboardCrateDesc",
+    "original": "A simple cardboard crate that might just<br>be as temporary as your survival",
+    "translation": "简易纸箱，<br>或许和你的生存一样转瞬即逝",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_carpetFloorDesc",
+    "original": "Soft enough to muffle the screams<br>for a little while at least",
+    "translation": "柔软到能暂时掩盖尖叫的声音，<br>至少能撑一会儿",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_chairsDesc",
+    "original": "Chairs for sitting... if you're<br>ever lucky enough to stop moving",
+    "translation": "椅子，用来坐……<br>如果你有幸能停下来的话",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_commercialCounterDesc",
+    "original": "A wooden counter with storage for when<br>you're looting and maybe crafting",
+    "translation": "带储物空间的木质柜台，<br>适合搜刮物资或制作物品时使用",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_commercialCounterNoCraftDesc",
+    "original": "Sturdy counter for storage that won't<br>let you down like your last hope",
+    "translation": "坚固的储物柜台，<br>不会像你最后的希望那样让你失望",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_concreteFloorDesc",
+    "original": "A surface as hard as your will to<br>survive. It'll outlast you",
+    "translation": "地面坚硬如你求生的意志，<br>比你的生命更持久",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_couchesDesc",
+    "original": "Couches for lounging... or for<br>hiding from the horde",
+    "translation": "沙发，用来躺……<br>或者躲起来避开尸群",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_dressersDesc",
+    "original": "Dressers for storing clothes you'll<br>never wear again",
+    "translation": "抽屉柜，存放你再也不会穿的衣服",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_electricOvenDesc",
+    "original": "An oven to bake your last hopes...<br>assuming you have power",
+    "translation": "烤箱，用来烘焙你最后的希望……<br>前提是还有电",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_fireplaceDesc",
+    "original": "A fireplace for warmth... or just to watch<br>the world burn in comfort",
+    "translation": "壁炉，提供温暖……<br>或舒适地看着世界燃烧",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_floatingCounterDesc",
+    "original": "Wall-mounted counter to save space because<br>you're always running out of it",
+    "translation": "壁挂式柜台节省空间，<br>毕竟你总是缺这点地方",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_fridgeDesc",
+    "original": "Keep your food cold or store your<br>dreams of a better tomorrow",
+    "translation": "冷藏食物，或者储存你对<br>美好明天的幻想",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_garageDecorationsDesc",
+    "original": "Decorative items for garages... for when<br>you're hiding in plain sight",
+    "translation": "车库装饰品……<br>当你需要藏在显眼处时用",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_lampDesc",
+    "original": "A lamp to shine light on your<br>inevitable doom",
+    "translation": "台灯，照亮你<br>不可避免的末日",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_laundryMachinesDesc",
+    "original": "Machines for washing clothes...<br>if you're feeling optimistic",
+    "translation": "洗衣机和烘干机……<br>如果你还抱有一丝乐观的话",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_lightPostDesc",
+    "original": "A post-mounted light to attract more zombies.<br>What could go wrong?",
+    "translation": "柱式路灯，吸引更多丧尸。<br>还能出什么岔子呢？",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_lightSwitchDesc",
+    "original": "A switch to turn on the light...<br>if it's still working",
+    "translation": "电灯开关……<br>前提是还能亮",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_metalClothesStandDesc",
+    "original": "A stand for hanging clothes... because running<br>from zombies is a fashion statement",
+    "translation": "挂衣服的架子……<br>毕竟在丧尸群中奔跑也是一种时尚宣言",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_metalContainerDesc",
+    "original": "A sturdy container for your valuables... if<br>you have any left",
+    "translation": "坚固的容器，存放你的贵重物品……<br>如果你还剩下些什么的话",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_metalLockerDesc",
+    "original": "A metal locker to keep your gear safe - or<br>just lock away your despair",
+    "translation": "金属储物柜，保护你的装备安全——<br>或者只是用来锁起你的绝望",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_microwaveOvenDesc",
+    "original": "A microwave for quick meals because who<br>has time for real cooking?",
+    "translation": "微波炉，快速加热食物用，<br>谁还有时间正经做饭呢？",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_militaryCrateDesc",
+    "original": "A crate tough enough to hold your hopes and<br>dreams... or ammo or whichever",
+    "translation": "坚固的箱子，足以装下你的希望与梦想……<br>或者弹药之类的东西",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_outdoorDecorationsDesc",
+    "original": "Decorations for your garden.",
+    "translation": "花园装饰品。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_pavedFloorDesc",
+    "original": "For when you're tired of tripping<br>over the undead and want something sturdier",
+    "translation": "当你厌倦了被亡灵绊倒时，<br>或许需要更坚固的地面",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_roadwayDecorationsDesc",
+    "original": "Decorations for roads and paths...<br>or just more ways to die",
+    "translation": "道路装饰……<br>或者说，只是更多的死亡陷阱",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_rugsDesc",
+    "original": "Rugs to add comfort or distract from<br>the stench of the apocalypse",
+    "translation": "地毯，增添舒适感，<br>或掩盖世界末日的恶臭",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_showerDesc",
+    "original": "A shower for when you remember the last<br>time you felt clean",
+    "translation": "淋浴器，让你回忆起<br>最后一次感觉干净的时刻",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_sinksDesc",
+    "original": "A sink to wash away the filth of<br>the world... if the water still works",
+    "translation": "洗手池，洗去世间污秽……<br>前提是还有水能用",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_toiletDesc",
+    "original": "Because even in the end times - you've<br>got to take care of business",
+    "translation": "因为即便是末日，<br>也总得解决人生大事",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_trashCanDesc",
+    "original": "A container for trash... including all your<br>failed attempts at survival",
+    "translation": "装垃圾的容器……<br>包括你所有失败的生存尝试",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_vegetableBasketDesc",
+    "original": "A basket for fresh produce... assuming you<br>survive long enough to eat it",
+    "translation": "装新鲜蔬果的篮子……<br>前提是你能活到享用它们的那天",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_washingBinDesc",
+    "original": "A bin for storing clothes... maybe for when<br>you're too tired to wash them",
+    "translation": "装脏衣服的桶……<br>或许是因为你累到懒得洗了",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_windowsDesc",
+    "original": "Windows to watch the world burn...<br>from a safe distance",
+    "translation": "窗户，用来观望世界燃烧……<br>保持安全距离的那种",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_woodFloorDesc",
+    "original": "Because even the undead deserve a nice<br>wooden floor to shuffle across",
+    "translation": "即便是亡灵，也值得在<br>漂亮的木地板上蹒跚",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_woodenCrateDesc",
+    "original": "A basic wooden storage crate - perfect for<br>storing the things you'll never use",
+    "translation": "一个基础的木制储物箱——非常适合<br>存放那些你永远不会用的东西",
+    "stage": 1
+  },
+  {
+    "key": "Trailer1Window",
+    "original": "Trailer Window",
+    "translation": "1号拖车窗户",
+    "stage": 1
+  },
+  {
+    "key": "Trailer2Window",
+    "original": "Trailer Window",
+    "translation": "2号拖车窗户",
+    "stage": 1
+  },
+  {
+    "key": "TrailerCounter",
+    "original": "Trailer Counter",
+    "translation": "拖车柜台",
+    "stage": 1
+  },
+  {
+    "key": "TrailerFixedBench",
+    "original": "Trailer Fixed Bench",
+    "translation": "拖车固定长椅",
+    "stage": 1
+  },
+  {
+    "key": "TrailerFloatingCounter",
+    "original": "Trailer Floating Counter",
+    "translation": "拖车悬浮式柜台",
+    "stage": 1
+  },
+  {
+    "key": "TrailerFridgeA",
+    "original": "Built-in Trailer Fridge 1",
+    "translation": "拖车嵌入式冰箱1号",
+    "stage": 1
+  },
+  {
+    "key": "TrailerFridgeB",
+    "original": "Built-in Trailer Fridge 2",
+    "translation": "拖车嵌入式冰箱2号",
+    "stage": 1
+  },
+  {
+    "key": "TrapezoidShopShelves",
+    "original": "Trapezoid Shop Shelves",
+    "translation": "梯形商店货架",
+    "stage": 1
+  },
+  {
+    "key": "TwinBed",
+    "original": "Twin Bed",
+    "translation": "单人床",
+    "stage": 1
+  },
+  {
+    "key": "VegetableBasket",
+    "original": "Vegetable Basket",
+    "translation": "蔬菜篮",
+    "stage": 1
+  },
+  {
+    "key": "VerdantGrassFloor",
+    "original": "Verdant Grass Floor",
+    "translation": "翠绿草地",
+    "stage": 1
+  },
+  {
+    "key": "Victorian1Armchair",
+    "original": "Victorian 1 Armchair",
+    "translation": "维多利亚风格1号扶手椅",
+    "stage": 1
+  },
+  {
+    "key": "Victorian1Couch",
+    "original": "Victorian 1 Couch",
+    "translation": "维多利亚风格1号沙发",
+    "stage": 1
+  },
+  {
+    "key": "Victorian2Armchair",
+    "original": "Victorian 2 Armchair",
+    "translation": "维多利亚风格2号扶手椅",
+    "stage": 1
+  },
+  {
+    "key": "Victorian2Couch",
+    "original": "Victorian 2 Couch",
+    "translation": "维多利亚风格2号沙发",
+    "stage": 1
+  },
+  {
+    "key": "Victorian3Armchair",
+    "original": "Victorian 3 Armchair",
+    "translation": "维多利亚风格3号扶手椅",
+    "stage": 1
+  },
+  {
+    "key": "Victorian3Couch",
+    "original": "Victorian 3 Couch",
+    "translation": "维多利亚风格3号沙发",
+    "stage": 1
+  },
+  {
+    "key": "Victorian4Armchair",
+    "original": "Victorian 4 Armchair",
+    "translation": "维多利亚风格4号扶手椅",
+    "stage": 1
+  },
+  {
+    "key": "Victorian4Couch",
+    "original": "Victorian 4 Couch",
+    "translation": "维多利亚风格4号沙发",
+    "stage": 1
+  },
+  {
+    "key": "Victorian5Armchair",
+    "original": "Victorian 5 Armchair",
+    "translation": "维多利亚风格5号扶手椅",
+    "stage": 1
+  },
+  {
+    "key": "Victorian5Couch",
+    "original": "Victorian 5 Couch",
+    "translation": "维多利亚风格5号沙发",
+    "stage": 1
+  },
+  {
+    "key": "Victorian6Armchair",
+    "original": "Victorian 6 Armchair",
+    "translation": "维多利亚风格6号扶手椅",
+    "stage": 1
+  },
+  {
+    "key": "Victorian6Couch",
+    "original": "Victorian 6 Couch",
+    "translation": "维多利亚风格6号沙发",
+    "stage": 1
+  },
+  {
+    "key": "WallBin",
+    "original": "Wall Bin",
+    "translation": "壁挂式垃圾桶",
+    "stage": 1
+  },
+  {
+    "key": "WallVault",
+    "original": "Wall Vault",
+    "translation": "壁挂式保险柜",
+    "stage": 1
+  },
+  {
+    "key": "WashingBin",
+    "original": "Washing Bin",
+    "translation": "洗衣桶",
+    "stage": 1
+  },
+  {
+    "key": "WheelieBin",
+    "original": "Wheelie Bin",
+    "translation": "带轮垃圾桶",
+    "stage": 1
+  },
+  {
+    "key": "WhiteClothingDryer",
+    "original": "White Clothing Dryer",
+    "translation": "白色烘干机",
+    "stage": 1
+  },
+  {
+    "key": "WhiteCounter",
+    "original": "White Counter",
+    "translation": "白色柜台",
+    "stage": 1
+  },
+  {
+    "key": "WhiteCounterCorner",
+    "original": "White Counter Corner",
+    "translation": "白色柜台转角",
+    "stage": 1
+  },
+  {
+    "key": "WhiteDisplayCounter",
+    "original": "White Display Counter",
+    "translation": "白色展示柜",
+    "stage": 1
+  },
+  {
+    "key": "WhiteDoor",
+    "original": "White Door",
+    "translation": "白色门",
+    "stage": 1
+  },
+  {
+    "key": "WhiteFancyShelves",
+    "original": "White Fancy Shelves",
+    "translation": "白色精致货架",
+    "stage": 1
+  },
+  {
+    "key": "WhiteFileCabinet",
+    "original": "White File Cabinet",
+    "translation": "白色文件柜",
+    "stage": 1
+  },
+  {
+    "key": "WhiteFridge",
+    "original": "White Fridge",
+    "translation": "冰箱 (白)",
+    "stage": 1
+  },
+  {
+    "key": "WhiteGlassSlidingDoor",
+    "original": "White Glass Sliding Door",
+    "translation": "白色玻璃推拉门",
+    "stage": 1
+  },
+  {
+    "key": "WhiteHangingSink",
+    "original": "White Hanging Sink",
+    "translation": "白色壁挂式水槽",
+    "stage": 1
+  },
+  {
+    "key": "WhiteIndustrialFridge",
+    "original": "White Industrial Fridge",
+    "translation": "白色工业级冰箱",
+    "stage": 1
+  },
+  {
+    "key": "WhiteIndustrialWoodenStairs",
+    "original": "White Industrial Wooden Stairs",
+    "translation": "白色工业风木质楼梯",
+    "stage": 1
+  },
+  {
+    "key": "WhiteLazyArmchair",
+    "original": "White Lazy Armchair",
+    "translation": "白色懒人扶手椅",
+    "stage": 1
+  },
+  {
+    "key": "WhiteLazyCouch",
+    "original": "White Lazy Couch",
+    "translation": "白色懒人沙发",
+    "stage": 1
+  },
+  {
+    "key": "WhiteMetalDoor",
+    "original": "White Metal Door",
+    "translation": "白色金属门",
+    "stage": 1
+  },
+  {
+    "key": "WhiteMicrowave",
+    "original": "White Microwave",
+    "translation": "白色微波炉",
+    "stage": 1
+  },
+  {
+    "key": "WhiteModernArmchair",
+    "original": "White Modern Armchair",
+    "translation": "白色现代扶手椅",
+    "stage": 1
+  },
+  {
+    "key": "WhiteMotelWoodenStairs",
+    "original": "White Motel Wooden Stairs",
+    "translation": "白色汽车旅馆木质楼梯",
+    "stage": 1
+  },
+  {
+    "key": "WhitePanelDoor",
+    "original": "White Panel Door",
+    "translation": "白色镶板门",
+    "stage": 1
+  },
+  {
+    "key": "WhiteSink",
+    "original": "White Sink",
+    "translation": "白色水槽",
+    "stage": 1
+  },
+  {
+    "key": "WhiteSmoothTilesFloor",
+    "original": "White Smooth Tiles Floor",
+    "translation": "白色光滑瓷砖地板",
+    "stage": 1
+  },
+  {
+    "key": "WhiteStandingSink",
+    "original": "White Standing Sink",
+    "translation": "白色落地式水槽",
+    "stage": 1
+  },
+  {
+    "key": "WhiteStrippedCounter",
+    "original": "White Stripped Counter",
+    "translation": "白色条纹柜台",
+    "stage": 1
+  },
+  {
+    "key": "WhiteStrippedCounterCorner",
+    "original": "White Stripped Counter Corner",
+    "translation": "白色条纹柜台转角",
+    "stage": 1
+  },
+  {
+    "key": "WhiteStrippedDisplayStand",
+    "original": "White Stripped Display Stand",
+    "translation": "白色条纹展示架",
+    "stage": 1
+  },
+  {
+    "key": "WhiteTiledWindow",
+    "original": "White Tiled Window",
+    "translation": "白色瓷砖边框窗户",
+    "stage": 1
+  },
+  {
+    "key": "WhiteWashingMachine",
+    "original": "White Washing Machine",
+    "translation": "白色洗衣机",
+    "stage": 1
+  },
+  {
+    "key": "WhiteWindow",
+    "original": "White Window",
+    "translation": "白色窗户",
+    "stage": 1
+  },
+  {
+    "key": "WhiteWindowDoor",
+    "original": "White Door with Window",
+    "translation": "白色带窗门",
+    "stage": 1
+  },
+  {
+    "key": "WhiteWindowMetalDoor",
+    "original": "White Metal Door with Window",
+    "translation": "白色带窗金属门",
+    "stage": 1
+  },
+  {
+    "key": "WhiteWoodenChair",
+    "original": "White Wooden Chair",
+    "translation": "白色木椅",
+    "stage": 1
+  },
+  {
+    "key": "WiredHighFence",
+    "original": "Wired High Fence",
+    "translation": "带铁丝网高围栏",
+    "stage": 1
+  },
+  {
+    "key": "WiredHighFenceCorner",
+    "original": "Wired High Fence Corner",
+    "translation": "带铁丝网高围栏转角",
+    "stage": 1
+  },
+  {
+    "key": "WiredRazorHighFence",
+    "original": "Wired Razor High Fence",
+    "translation": "带刀片铁丝网高围栏",
+    "stage": 1
+  },
+  {
+    "key": "WiredRazorHighFenceCorner",
+    "original": "Wired Razor High Fence Corner",
+    "translation": "带刀片铁丝网高围栏转角",
+    "stage": 1
+  },
+  {
+    "key": "WoodFloorBirchwood",
+    "original": "Birchwood Floor",
+    "translation": "桦木纹理地板",
+    "stage": 1
+  },
+  {
+    "key": "WoodFloorChestnut",
+    "original": "Chestnut Wood Floor",
+    "translation": "栗木纹理地板",
+    "stage": 1
+  },
+  {
+    "key": "WoodFloorCinnamon",
+    "original": "Cinnamon Wood Floor",
+    "translation": "肉桂木纹理地板",
+    "stage": 1
+  },
+  {
+    "key": "WoodFloorFinewood",
+    "original": "Finewood Floor",
+    "translation": "细木纹理地板",
+    "stage": 1
+  },
+  {
+    "key": "WoodFloorHardwood",
+    "original": "Hardwood Floor",
+    "translation": "硬木纹理地板",
+    "stage": 1
+  },
+  {
+    "key": "WoodFloorOakwood",
+    "original": "Oakwood Floor",
+    "translation": "橡木纹理地板",
+    "stage": 1
+  },
+  {
+    "key": "WoodFloorPinewood",
+    "original": "Pine Wood Floor",
+    "translation": "松木纹理地板",
+    "stage": 1
+  },
+  {
+    "key": "WoodFloorWidePlank",
+    "original": "Wide Plank Floor",
+    "translation": "宽木板地板",
+    "stage": 1
+  },
+  {
+    "key": "WoodenChair",
+    "original": "Wooden Chair",
+    "translation": "木质椅子",
+    "stage": 1
+  },
+  {
+    "key": "WoodenCounter",
+    "original": "Wooden Counter",
+    "translation": "木质柜台",
+    "stage": 1
+  },
+  {
+    "key": "WoodenCounterCorner",
+    "original": "Wooden Counter Corner",
+    "translation": "木质柜台转角",
+    "stage": 1
+  },
+  {
+    "key": "WoodenDecorativeHighFence",
+    "original": "Wooden Decorative High Fence",
+    "translation": "木质装饰性高围栏",
+    "stage": 1
+  },
+  {
+    "key": "WoodenDecorativeHighFencePost",
+    "original": "Wooden Decorative High Fence Post",
+    "translation": "木质装饰性高围栏立柱",
+    "stage": 1
+  },
+  {
+    "key": "WoodenDoor",
+    "original": "Wooden Door",
+    "translation": "木质门",
+    "stage": 1
+  },
+  {
+    "key": "WoodenHighFence",
+    "original": "Wooden High Fence",
+    "translation": "木质高围栏",
+    "stage": 1
+  },
+  {
+    "key": "WoodenHighFenceCorner",
+    "original": "Wooden High Fence Corner",
+    "translation": "木质高围栏转角",
+    "stage": 1
+  },
+  {
+    "key": "WoodenHighFencePost",
+    "original": "Wooden High Fence Post",
+    "translation": "木质高围栏立柱",
+    "stage": 1
+  },
+  {
+    "key": "WroughtIronHighFence",
+    "original": "Wrought Iron High Fence",
+    "translation": "锻铁高围栏",
+    "stage": 1
+  },
+  {
+    "key": "WroughtIronHighFenceCorner",
+    "original": "Wrought Iron High Fence Corner",
+    "translation": "锻铁高围栏转角",
+    "stage": 1
+  },
+  {
+    "key": "WroughtIronHighFencePost",
+    "original": "Wrought Iron High Fence Post",
+    "translation": "锻铁高围栏立柱",
+    "stage": 1
+  },
+  {
+    "key": "WroughtIronLowFence",
+    "original": "Wrought Iron Low Fence",
+    "translation": "锻铁矮围栏",
+    "stage": 1
+  },
+  {
+    "key": "WroughtIronLowFenceCorner",
+    "original": "Wrought Iron Low Fence Corner",
+    "translation": "锻铁矮围栏转角",
+    "stage": 1
+  },
+  {
+    "key": "WroughtIronLowFencePost",
+    "original": "Wrought Iron Low Fence Post",
+    "translation": "锻铁矮围栏立柱",
+    "stage": 1
+  },
+  {
+    "key": "YellowBrownWoodenStairs",
+    "original": "Yellow Brown Wooden Stairs",
+    "translation": "黄棕色木质楼梯",
+    "stage": 1
+  },
+  {
+    "key": "YellowModernArmchair",
+    "original": "Yellow Modern Armchair",
+    "translation": "黄色现代扶手椅",
+    "stage": 1
+  },
+  {
+    "key": "YellowModernCouch",
+    "original": "Yellow Modern Couch",
+    "translation": "黄色现代沙发",
+    "stage": 1
+  },
+  {
+    "key": "YellowWallLocker",
+    "original": "Yellow Wall Locker",
+    "translation": "黄色壁挂式储物柜",
+    "stage": 1
+  },
+  {
+    "key": "ZippeeCounter",
+    "original": "Zippee Counter",
+    "translation": "Zippee (店铺品牌) 柜台",
+    "stage": 1
+  },
+  {
+    "key": "ZippeeCounterCorner",
+    "original": "Zippee Counter Corner",
+    "translation": "Zippee (店铺品牌) 柜台转角",
+    "stage": 1
+  },
+  {
+    "key": "RedMobileToolCabinet",
+    "original": "======Original Text Missing====",
+    "translation": "红色移动式工具柜",
+    "stage": 2
+  },
+  {
+    "key": "DogHouse",
+    "original": "======Original Text Missing====",
+    "translation": "狗窝",
+    "stage": 2
+  },
+  {
+    "key": "MakeshiftTarget",
+    "original": "======Original Text Missing====",
+    "translation": "简易制作的靶标",
+    "stage": 2
+  },
+  {
+    "key": "CeramicFloorRedCheckeredTiles",
+    "original": "======Original Text Missing====",
+    "translation": "陶瓷地面红格瓷砖",
+    "stage": 2
+  },
+  {
+    "key": "CeramicFloorWhiteBlackTiles",
+    "original": "======Original Text Missing====",
+    "translation": "陶瓷地面黑白瓷砖",
+    "stage": 2
+  },
+  {
+    "key": "CeramicTurquoiseTiles",
+    "original": "======Original Text Missing====",
+    "translation": "青绿色光面瓷砖地面",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Lighting",
+    "original": "======Original Text Missing====",
+    "translation": "灯",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Windows",
+    "original": "======Original Text Missing====",
+    "translation": "窗户",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Appliances_Bathroom",
+    "original": "======Original Text Missing====",
+    "translation": "卫浴设备",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Appliances_Cooking",
+    "original": "======Original Text Missing====",
+    "translation": "烹饪设备",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Appliances_Fridges",
+    "original": "======Original Text Missing====",
+    "translation": "冰箱",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Appliances_Laundry",
+    "original": "======Original Text Missing====",
+    "translation": " 洗衣设备",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Containers_Bookshelves",
+    "original": "======Original Text Missing====",
+    "translation": "书架",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Containers_Commercial",
+    "original": "======Original Text Missing====",
+    "translation": "商用容器",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Containers_Crates",
+    "original": "======Original Text Missing====",
+    "translation": "木箱",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Containers_Metal",
+    "original": "======Original Text Missing====",
+    "translation": "金属容器",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Containers_Residential",
+    "original": "======Original Text Missing====",
+    "translation": "家用容器",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Containers_Trashcans",
+    "original": "======Original Text Missing====",
+    "translation": "垃圾桶",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Decorations_Garage",
+    "original": "======Original Text Missing====",
+    "translation": "车库装饰",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Decorations_Outdoor",
+    "original": "======Original Text Missing====",
+    "translation": "户外",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Decorations_Roadway",
+    "original": "======Original Text Missing====",
+    "translation": "道路装饰",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Decorations_Rugs",
+    "original": "======Original Text Missing====",
+    "translation": "地毯",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Doors_Garage",
+    "original": "======Original Text Missing====",
+    "translation": "车库门",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Doors_Metal",
+    "original": "======Original Text Missing====",
+    "translation": "金属门",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Doors_Wooden",
+    "original": "======Original Text Missing====",
+    "translation": "木门",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Fences_High",
+    "original": "======Original Text Missing====",
+    "translation": "高围栏",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Fences_Low",
+    "original": "======Original Text Missing====",
+    "translation": "矮围栏",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Floors_Carpets",
+    "original": "======Original Text Missing====",
+    "translation": "地毯",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Floors_Ceramic",
+    "original": "======Original Text Missing====",
+    "translation": "陶瓷地板",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Floors_Concrete",
+    "original": "======Original Text Missing====",
+    "translation": "混凝土地板",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Floors_Metal",
+    "original": "======Original Text Missing====",
+    "translation": " 金属地板",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Floors_Natural",
+    "original": "======Original Text Missing====",
+    "translation": "天然材质地板",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Floors_Paved",
+    "original": "======Original Text Missing====",
+    "translation": "铺装地面地板",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Floors_Wooden",
+    "original": "======Original Text Missing====",
+    "translation": "木质地板",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Furniture_Beds",
+    "original": "======Original Text Missing====",
+    "translation": "床具",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Furniture_Dressers",
+    "original": "======Original Text Missing====",
+    "translation": "抽屉柜",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Furniture_Seating",
+    "original": "======Original Text Missing====",
+    "translation": "座椅",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Furniture_Tables",
+    "original": "======Original Text Missing====",
+    "translation": "桌椅",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Stairs_Metal",
+    "original": "======Original Text Missing====",
+    "translation": "金属楼梯",
+    "stage": 2
+  },
+  {
+    "key": "UI_CraftCat_Stairs_wood",
+    "original": "======Original Text Missing====",
+    "translation": "木质楼梯",
+    "stage": 2
+  }
+]

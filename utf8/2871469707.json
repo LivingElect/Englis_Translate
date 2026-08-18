@@ -1,0 +1,122 @@
+[
+  {
+    "key": "UI_drop_category",
+    "original": "Drop all (Category)",
+    "translation": "丢弃全部 (按种类)",
+    "stage": 1
+  },
+  {
+    "key": "UI_drop_category_tooltip",
+    "original": "Drop items by category:",
+    "translation": "按种类丢弃物品：",
+    "stage": 1
+  },
+  {
+    "key": "UI_drop_floor",
+    "original": "Drop all on the floor (Category)",
+    "translation": "全部丢在地上 (按种类)",
+    "stage": 1
+  },
+  {
+    "key": "UI_drop_items_button",
+    "original": "Transfer Category",
+    "translation": "转移种类",
+    "stage": 1
+  },
+  {
+    "key": "UI_drop_items_button_tooltip",
+    "original": "Transfer all items of the same category from your inventory to the current loot container.",
+    "translation": "放入所有与容器中相同种类的物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_drop_offset",
+    "original": "Transfer Category offset",
+    "translation": "转移种类偏移",
+    "stage": 1
+  },
+  {
+    "key": "UI_drop_offset_tooltip",
+    "original": "Transfer Category button offset relative to the Transfer All button.",
+    "translation": "转移种类按钮相对于转移全部按钮的偏移。",
+    "stage": 1
+  },
+  {
+    "key": "UI_grab_category",
+    "original": "Grab all (Category)",
+    "translation": "捡起全部 (按种类)",
+    "stage": 1
+  },
+  {
+    "key": "UI_grab_category_tooltip",
+    "original": "Grab items by category:",
+    "translation": "按种类捡起物品：",
+    "stage": 1
+  },
+  {
+    "key": "UI_hide_drop_key",
+    "original": "Hide Transfer Category",
+    "translation": "隐藏转移种类",
+    "stage": 1
+  },
+  {
+    "key": "UI_hide_drop_key_tooltip",
+    "original": "Hides the Transfer Category button from the inventory UI. Map restart is required.",
+    "translation": "从物品栏界面隐藏转移种类按钮。需要重启地图。",
+    "stage": 1
+  },
+  {
+    "key": "UI_hide_loot_key",
+    "original": "Hide Loot Category",
+    "translation": "隐藏搜括种类",
+    "stage": 1
+  },
+  {
+    "key": "UI_hide_loot_key_tooltip",
+    "original": "Hides the Loot Category button from the inventory UI. Map restart is required.",
+    "translation": "从物品栏界面隐藏搜括种类按钮。需要重启地图。",
+    "stage": 1
+  },
+  {
+    "key": "UI_loot_items_button",
+    "original": "Loot Category",
+    "translation": "搜括种类",
+    "stage": 1
+  },
+  {
+    "key": "UI_loot_items_button_tooltip",
+    "original": "Loot all items of the same category from the current loot container to your inventory.",
+    "translation": "搜括所有与当前物品库中相同种类的物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_loot_offset",
+    "original": "Loot Category offset",
+    "translation": "搜括种类偏移",
+    "stage": 1
+  },
+  {
+    "key": "UI_loot_offset_tooltip",
+    "original": "Loot Category button offset relative to the Take All button.",
+    "translation": "搜括种类按钮相对于拿取全部按钮的偏移。",
+    "stage": 1
+  },
+  {
+    "key": "UI_mod_button",
+    "original": "Modifier Button",
+    "translation": "修饰按钮",
+    "stage": 1
+  },
+  {
+    "key": "UI_mod_button_tooltip",
+    "original": "Hold this button along with Drop or Loot to initiate the action.",
+    "translation": "按住此按钮并同时按丢弃或搜括以执行该操作。",
+    "stage": 1
+  },
+  {
+    "key": "UI_mod_integrity_check_failed",
+    "original": "Mod integrity check failed. Some features may not work correctly. Check installed mods.",
+    "translation": "模组完整性检查失败。某些功能可能无法正常工作。请检查已安装的模组。",
+    "stage": 1
+  }
+]

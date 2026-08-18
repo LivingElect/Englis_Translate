@@ -1,0 +1,518 @@
+[
+  {
+    "key": "ContextMenu_DownJacketOpen",
+    "original": "Hood Down Open",
+    "translation": "放下兜帽并敞开",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_DownJacketOpenRolledUpSleeves",
+    "original": "Hood Down Open Rolled Up Sleeves",
+    "translation": "放下兜帽、敞开并卷起袖子",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_DownJacketRolledUpSleeves",
+    "original": "Hood Down Rolled Up Sleeves",
+    "translation": "放下兜帽并卷起袖子",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FaceShield_DOWN",
+    "original": "Visor Down",
+    "translation": "放下面罩",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FaceShield_UP",
+    "original": "Visor Up",
+    "translation": "掀开面罩",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_HeadsetsHelmet",
+    "original": "Put On Under Helmet",
+    "translation": "戴在头盔下",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_HipLeft",
+    "original": "Left Hip",
+    "translation": "左侧臀部",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_HipLeftArmor",
+    "original": "Left Hip Armor",
+    "translation": "左侧臀部装甲",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_HipRight",
+    "original": "Right Hip",
+    "translation": "右侧臀部",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_HipRightArmor",
+    "original": "Right Hip Armor",
+    "translation": "右侧臀部装甲",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_JacketOpen",
+    "original": "Open",
+    "translation": "敞开",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_JacketOpenRolledUpSleeves",
+    "original": "Open Rolled Up Sleeves",
+    "translation": "展开袖子",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_JacketRolledUpSleeves",
+    "original": "Rolled Up Sleeves",
+    "translation": "卷起袖子",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_NoBelts",
+    "original": "No Belts",
+    "translation": "无绑带",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_PutOn",
+    "original": "Put On",
+    "translation": "穿上",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RollUpPants",
+    "original": "Roll Up",
+    "translation": "卷起裤腿",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Tight",
+    "original": "Tight",
+    "translation": "收紧",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_TuckPants",
+    "original": "Tuck",
+    "translation": "扎进裤子",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UpJacketOpen",
+    "original": "Hood Up Open",
+    "translation": "竖起兜帽并敞开",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UpJacketOpenRolledUpSleeves",
+    "original": "Hood Up Open Rolled Up Sleeves",
+    "translation": "竖起兜帽、敞开并卷起袖子",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UpJacketRolledUpSleeves",
+    "original": "Hood Up Rolled Up Sleeves",
+    "translation": "竖起兜帽并卷起袖子",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_WithBelts",
+    "original": "With Belts",
+    "translation": "有绑带",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_BulletproofVest",
+    "original": "Bulletproof Vest",
+    "translation": "防弹背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Backpack_Cerberus",
+    "original": "Backpack Cerberus",
+    "translation": "地狱犬背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Backpack_Cerberus_Tight",
+    "original": "Backpack Cerberus",
+    "translation": "地狱犬紧身背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BulletproofVest_Cerberus",
+    "original": "BulletproofVest Cerberus",
+    "translation": "地狱犬防弹背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BulletproofVest_Cerberus_AssaultKit",
+    "original": "BulletproofVest Cerberus (Assault Kit)",
+    "translation": "地狱犬防弹背心 (突击套装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BulletproofVest_Cerberus_AssaultLightKit",
+    "original": "BulletproofVest Cerberus (Assault Light Kit)",
+    "translation": "地狱犬防弹背心 (轻型突击套装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BulletproofVest_Cerberus_FullProtectionKit",
+    "original": "BulletproofVest Cerberus (Full Protection Kit)",
+    "translation": "地狱犬防弹背心 (全防护套装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BulletproofVest_Cerberus_HighMobilityKit",
+    "original": "BulletproofVest Cerberus (High Mobility Kit)",
+    "translation": "地狱犬防弹背心 (高机动套装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ChestRigs_Cerberus",
+    "original": "Chest Rigs Cerberus",
+    "translation": "地狱犬胸挂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ChestRigs_Cerberus_NoBelts",
+    "original": "Chest Rigs Cerberus",
+    "translation": "地狱犬胸挂 (无绑带)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ChestRigs_Cerberus_Tight",
+    "original": "Chest Rigs Cerberus",
+    "translation": "地狱犬紧身胸挂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ElbowPads_Cerberus",
+    "original": "ElbowPads Cerberus",
+    "translation": "地狱犬护肘",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ElbowPads_Cerberus_Tight",
+    "original": "ElbowPads Cerberus",
+    "translation": "地狱犬护肘 (紧身款)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FannyPack_Cerberus",
+    "original": "Tactical Fanny Pack Cerberus (Back)",
+    "translation": "地狱犬战术腰包 (后)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FannyPack_Cerberus_Front",
+    "original": "Tactical Fanny Pack Cerberus (Front)",
+    "translation": "地狱犬战术腰包 (前)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Glasses_Goggles_Cerberus",
+    "original": "Goggles Cerberus",
+    "translation": "地狱犬护目镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Glasses_Tactical_Cerberus",
+    "original": "Tactical Glasses Cerberus",
+    "translation": "地狱犬战术眼镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GlovesFingerless_Cerberus",
+    "original": "Fingerless Gloves Cerberus",
+    "translation": "地狱犬露指手套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Gloves_Cerberus",
+    "original": "Gloves Cerberus",
+    "translation": "地狱犬手套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_BaseballCap_Cerberus",
+    "original": "Baseball Cap Cerberus",
+    "translation": "地狱犬棒球帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_BaseballCap_Cerberus_Reverse",
+    "original": "Baseball Cap Cerberus",
+    "translation": "地狱犬反戴棒球帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Headsets_Cerberus",
+    "original": "Headsets Cerberus",
+    "translation": "地狱犬耳机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Headsets_Cerberus_Helmet",
+    "original": "Headsets Cerberus",
+    "translation": "地狱犬头盔耳机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Helmet_Cerberus",
+    "original": "Helmet Cerberus",
+    "translation": "地狱犬头盔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Helmet_Cerberus_NoBelts",
+    "original": "Helmet Cerberus",
+    "translation": "地狱犬头盔 (无绑带)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Helmet_Mandible_Cerberus",
+    "original": "Mandible Cerberus",
+    "translation": "地狱犬下颌护甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HipBag_Cerberus_ArmorLeft",
+    "original": "Hip Bag Cerberus (Left)",
+    "translation": "地狱犬装甲臀包 (左)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HipBag_Cerberus_ArmorRight",
+    "original": "Hip Bag Cerberus (Right)",
+    "translation": "地狱犬装甲臀包 (右)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HipBag_Cerberus_Left",
+    "original": "Hip Bag Cerberus (Left)",
+    "translation": "地狱犬臀包 (左)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HipBag_Cerberus_Right",
+    "original": "Hip Bag Cerberus (Right)",
+    "translation": "地狱犬臀包 (右)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Lightweight_Cerberus",
+    "original": "Lightweight Jacket Cerberus",
+    "translation": "地狱犬轻量夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Lightweight_Cerberus_RolledUpSleeves",
+    "original": "Lightweight Jacket Cerberus",
+    "translation": "地狱犬轻量夹克 (卷袖)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KneePads_Cerberus",
+    "original": "KneePads Cerberus",
+    "translation": "地狱犬护膝",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KneePads_Cerberus_Tight",
+    "original": "KneePads Cerberus",
+    "translation": "地狱犬护膝 (紧身款)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MaskFull_BallisticMask_Cerberus",
+    "original": "Ballistic Mask",
+    "translation": "地狱犬弹道面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MaskFull_BallisticMask_Cerberus-Blood",
+    "original": "Ballistic Mask",
+    "translation": "地狱犬防弹面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MaskFull_BallisticMask_Cerberus_NoBelts",
+    "original": "Ballistic Mask",
+    "translation": "地狱犬弹道面具 (无绑带)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MaskFull_BallisticMask_Cerberus_NoBelts-Blood",
+    "original": "Ballistic Mask",
+    "translation": "地狱犬防弹面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mask_Balaclava_Cerberus",
+    "original": "Balaclava Cerberus",
+    "translation": "地狱犬巴拉克拉瓦头套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mask_BandanaMask_Cerberus",
+    "original": "Bandana Mask Cerberus",
+    "translation": "地狱犬头巾面罩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pants_Classic_Cerberus",
+    "original": "Cargo Pants Cerberus",
+    "translation": "地狱犬经典长裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pants_Classic_Cerberus_RollUp",
+    "original": "Cargo Pants Cerberus",
+    "translation": "地狱犬经典长裤 (卷边)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pants_Classic_Cerberus_Tuck",
+    "original": "Cargo Pants Cerberus",
+    "translation": "地狱犬经典长裤 (扎入)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pants_Shorts_Cerberus",
+    "original": "Shorts Cerberus",
+    "translation": "地狱犬短裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pants_Skinny_Cerberus",
+    "original": "Pants Cerberus",
+    "translation": "地狱犬紧身裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pants_Skinny_Cerberus_RollUp",
+    "original": "Pants Cerberus",
+    "translation": "地狱犬紧身裤 (卷边)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Cerberus",
+    "original": "Shirt Cerberus",
+    "translation": "地狱犬衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Cerberus_Open",
+    "original": "Shirt Cerberus",
+    "translation": "地狱犬衬衫 (敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Cerberus_OpenRolledUpSleeves",
+    "original": "Shirt Cerberus",
+    "translation": "地狱犬衬衫 (敞开/卷袖)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Cerberus_RolledUpSleeves",
+    "original": "Shirt Cerberus",
+    "translation": "地狱犬衬衫 (卷袖)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_NeckholderShort_Cerberus",
+    "original": "Short Neckholder Shirt Cerberus",
+    "translation": "地狱犬短款挂脖衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Neckholder_Cerberus",
+    "original": "Neckholder Shirt Cerberus",
+    "translation": "地狱犬挂脖衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_ShortSleeve_Cerberus",
+    "original": "Short Sleeve Shirt Cerberus",
+    "translation": "地狱犬短袖衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_ShortSleeve_Cerberus_Open",
+    "original": "Short Sleeve Shirt Cerberus",
+    "translation": "地狱犬短袖衬衫 (敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_TankTopShort_Cerberus",
+    "original": "Short Tank Top Cerberus",
+    "translation": "地狱犬短款背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_TankTop_Cerberus",
+    "original": "Tank Top Cerberus",
+    "translation": "地狱犬背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_TshirtShort_Cerberus",
+    "original": "Short Tshirt Cerberus",
+    "translation": "地狱犬短款T恤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Tshirt_Cerberus",
+    "original": "Tshirt Cerberus",
+    "translation": "地狱犬 T恤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shoes_TacticalBoots_Cerberus",
+    "original": "Tactical Boots Cerberus",
+    "translation": "地狱犬战术靴",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Stockings_Cerberus",
+    "original": "Stockings Cerberus",
+    "translation": "地狱犬长筒袜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Tights_Cerberus",
+    "original": "Tights Cerberus",
+    "translation": "地狱犬紧身袜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Medias_Cerberus",
+    "original": "======Original Text Missing====",
+    "translation": "地狱犬袜子",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.shirt_neckholderShort_Cerberus",
+    "original": "======Original Text Missing====",
+    "translation": "地狱犬短款颈托衬衫",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.shirt_neckholder_Cerberus",
+    "original": "======Original Text Missing====",
+    "translation": "地狱犬颈托衬衫",
+    "stage": 2
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "key": "ContextMenu_Break_Ampule",
+    "original": "Break Ampule",
+    "translation": "打碎安瓿瓶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TheyKnew.MysteriousHazmat",
+    "original": "Mysterious Hazmat Suit",
+    "translation": "秘密生化防护服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TheyKnew.MysteriousSatchel",
+    "original": "Tactical Satchel",
+    "translation": "战术背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TheyKnew.Zomboxivir",
+    "original": "Zomboxivir Ampule",
+    "translation": "疫苗安瓿",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TheyKnew.Zomboxolone",
+    "original": "Zomboxolone Pack",
+    "translation": "病毒延缓剂 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TheyKnew.ZomboxolonePill",
+    "original": "Zomboxolone Pills",
+    "translation": "病毒延缓剂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TheyKnew.Zomboxycycline",
+    "original": "Zomboxycycline Pack",
+    "translation": "病毒阻断剂 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TheyKnew.ZomboxycyclinePill",
+    "original": "Zomboxycycline Pill",
+    "translation": "病毒阻断剂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_GetAZomboxolone",
+    "original": "Get a Zomboxolone pill",
+    "translation": "获得一颗僵尸奥洛酮药片",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_GetAZomboxycycline",
+    "original": "Get a Zomboxycycline pill",
+    "translation": "获得一颗僵尸氧环素药片",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TheyKnew",
+    "original": "They Knew",
+    "translation": "他们知道",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TheyKnew_HazmatSpawnChance",
+    "original": "Spawn Frequency for Hazmat Zombie",
+    "translation": "防护服僵尸生成频率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TheyKnew_HazmatSpawnChance_tooltip",
+    "original": "Spawn Frequency for Hazmat Zombie",
+    "translation": "防护服僵尸生成频率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TheyKnew_ZomboxivirLootChance",
+    "original": "Zomboxivir loot rate.",
+    "translation": "僵尸抗病安瓿掉落率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TheyKnew_ZomboxivirLootChance_tooltip",
+    "original": "Drop Chance out of 100",
+    "translation": "百分之一的掉落几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TheyKnew_ZomboxoloneLootChance",
+    "original": "Zomboxolone loot rate.",
+    "translation": "僵尸奥洛酮掉落率 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TheyKnew_ZomboxoloneLootChance_tooltip",
+    "original": "Drop Chance out of 100",
+    "translation": "百分之一的掉落几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TheyKnew_ZomboxycyclineLootChance",
+    "original": "Zomboxycycline loot rate.",
+    "translation": "僵尸氧环素掉落率 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TheyKnew_ZomboxycyclineLootChance_tooltip",
+    "original": "Drop Chance out of 100",
+    "translation": "百分之一的掉落几率",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Zomboxivir",
+    "original": "Inhaled vapor in a glass tube, cures a zombie virus infection.",
+    "translation": "玻璃管中的吸入式蒸汽,可治愈僵尸病毒感染.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Zomboxolone",
+    "original": "Treats the zombie virus, but cannot cure it. Gives you more time before you turn.",
+    "translation": "可治疗僵尸病毒,但无法治愈.为你提供更多变异前的时间.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Zomboxycycline",
+    "original": "Prevents the zombie virus from infecting you for 24 hours.",
+    "translation": "在24小时内预防僵尸病毒感染.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ZomboxoloneBuff",
+    "original": "You feel better.",
+    "translation": "你感觉好多了.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ZomboxoloneNotInfected",
+    "original": "You don't feel any different.",
+    "translation": "你没有任何不同的感觉.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ZomboxycyclineBuff",
+    "original": "Zomboxycycline takes effect.",
+    "translation": "僵尸氧环素生效了.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ZomboxycyclineBuffExpire",
+    "original": "Zomboxycycline effect fades.",
+    "translation": "僵尸氧环素的效果消失了.",
+    "stage": 1
+  }
+]

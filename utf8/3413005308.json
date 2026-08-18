@@ -1,0 +1,800 @@
+[
+  {
+    "key": "IGUI_ItemCat_Ammo",
+    "original": "Ammunition",
+    "translation": "武器 - 弹药",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Appear",
+    "original": "Appearance",
+    "translation": "外貌",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Clean",
+    "original": "Cleaning",
+    "translation": "清洁",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_ClothAcc",
+    "original": "Clothing - Accessory",
+    "translation": "服装 - 附件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_ClothArm",
+    "original": "Clothing - Arms/Hands",
+    "translation": "服装 - 胳臂/手",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_ClothBack",
+    "original": "Clothing - Backpack",
+    "translation": "服装 - 背包",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_ClothBag",
+    "original": "Clothing - Bag",
+    "translation": "服装 - 包",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_ClothBody",
+    "original": "Clothing - Body",
+    "translation": "服装 - 身体",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_ClothFeet",
+    "original": "Clothing - Feet",
+    "translation": "服装 - 脚部",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_ClothHead",
+    "original": "Clothing - Head",
+    "translation": "服装 - 头部",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_ClothJew",
+    "original": "Clothing - Jewelry",
+    "translation": "服装 - 首饰",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_ClothLeg",
+    "original": "Clothing - Legs",
+    "translation": "服装 - 腿部",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_ClothMisc",
+    "original": "Clothing - Misc",
+    "translation": "服装 - 其他",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_ClothUnder",
+    "original": "Clothing - Underwear",
+    "translation": "服装 - 内衣",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Collect",
+    "original": "Collectable",
+    "translation": "收藏品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Cont",
+    "original": "Container",
+    "translation": "容器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Cook",
+    "original": "Cooking",
+    "translation": "烹饪",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_CookB",
+    "original": "Cooking - Brewing",
+    "translation": "烹饪 - 酿造品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Craft",
+    "original": "Crafting",
+    "translation": "工艺",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_CraftAmmo",
+    "original": "Crafting - Ammunition",
+    "translation": "工艺 - 弹药",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_CraftCarp",
+    "original": "Crafting - Carpentry",
+    "translation": "工艺 - 木工",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_CraftElec",
+    "original": "Crafting - Electronics",
+    "translation": "工艺 - 电子产品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_CraftMas",
+    "original": "Crafting - Masonry",
+    "translation": "工艺 - 石匠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_CraftMetal",
+    "original": "Crafting - Metalworking",
+    "translation": "工艺 - 金属加工",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_CraftTailor",
+    "original": "Crafting - Tailoring",
+    "translation": "工艺 - 裁缝",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Drugs",
+    "original": "Drugs",
+    "translation": "药物",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Elec",
+    "original": "Electronics",
+    "translation": "电子",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_FoodA",
+    "original": "Food - Alcohol",
+    "translation": "食物 - 酒精饮品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_FoodB",
+    "original": "Food - Beverage",
+    "translation": "食物 - 饮料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_FoodN",
+    "original": "Food - Non-Perishable",
+    "translation": "食物 - 不易腐烂",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_FoodP",
+    "original": "Food - Perishable",
+    "translation": "食物 - 易腐烂",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Fuel",
+    "original": "Fuel",
+    "translation": "燃料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Furn",
+    "original": "Furniture",
+    "translation": "家具",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Junk",
+    "original": "Junk",
+    "translation": "垃圾",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Key",
+    "original": "Key",
+    "translation": "钥匙",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_LitC",
+    "original": "Literature - Cartography",
+    "translation": "文献 - 地图",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_LitE",
+    "original": "Literature - Entertainment",
+    "translation": "文献 - 娱乐",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_LitR",
+    "original": "Literature - Recipe",
+    "translation": "文献 - 食谱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_LitS",
+    "original": "Literature - Skill",
+    "translation": "文献 - 技能",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_LitW",
+    "original": "Literature - Writing",
+    "translation": "文献 - 写作",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Mech",
+    "original": "Mechanics",
+    "translation": "机械",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Med",
+    "original": "Medical",
+    "translation": "医疗",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_MediaA",
+    "original": "Media - Audio",
+    "translation": "媒体 - 音频",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_MediaG",
+    "original": "Media - Game",
+    "translation": "媒体 - 游戏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_MediaV",
+    "original": "Media - Video",
+    "translation": "媒体 - 视频",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Misc",
+    "original": "Misc",
+    "translation": "其他",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Paint",
+    "original": "Paint",
+    "translation": "油漆",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_SurCamp",
+    "original": "Survival - Camping",
+    "translation": "生存 - 露营",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_SurFarm",
+    "original": "Survival - Farming",
+    "translation": "生存 - 农业",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_SurFish",
+    "original": "Survival - Fishing",
+    "translation": "生存 - 钓鱼",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_SurTrap",
+    "original": "Survival - Trapping",
+    "translation": "生存 - 诱捕",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Tool",
+    "original": "Tool",
+    "translation": "工具",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_WepAmmoMag",
+    "original": "Weapon - Magazine",
+    "translation": "武器 - 弹匣",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_WepAmmoMagF",
+    "original": "Weapon - Magazine(Fixed)",
+    "translation": "武器 - 弹匣 (固定)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_WepBomb",
+    "original": "Weapon - Bomb",
+    "translation": "武器 - 炸弹",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_WepBow",
+    "original": "Weapon - Bow",
+    "translation": "武器 - 弓",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_WepFire",
+    "original": "Weapon - Firearm",
+    "translation": "武器 - 火器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_WepMelee",
+    "original": "Weapon - Melee",
+    "translation": "武器 - 近战",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_WepPart",
+    "original": "Weapon - Part",
+    "translation": "武器 - 零件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_WepRange",
+    "original": "Weapon - Ranged",
+    "translation": "武器 - 远程",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_WepShield",
+    "original": "Weapon - Shield",
+    "translation": "武器 - 盾牌",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BluePen",
+    "original": "Pen - Blue",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.LightBulb",
+    "original": "Light Bulb - White",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.LightBulbBlue",
+    "original": "Light Bulb - Blue",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.LightBulbCyan",
+    "original": "Light Bulb - Cyan",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.LightBulbGreen",
+    "original": "Light Bulb - Green",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.LightBulbMagenta",
+    "original": "Light Bulb - Magenta",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.LightBulbOrange",
+    "original": "Light Bulb - Orange",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.LightBulbPink",
+    "original": "Light Bulb - Pink",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.LightBulbPurple",
+    "original": "Light Bulb - Purple",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.LightBulbRed",
+    "original": "Light Bulb - Red",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.LightBulbYellow",
+    "original": "Light Bulb - Yellow",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.LogStacks2",
+    "original": "Log Stack of Two",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.LogStacks3",
+    "original": "Log Stack of Three",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.LogStacks4",
+    "original": "Log Stack of Four",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.PaintBlack",
+    "original": "Paint - Black",
+    "translation": "油漆 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintBlue",
+    "original": "Paint - Blue",
+    "translation": "油漆 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintBrown",
+    "original": "Paint - Brown",
+    "translation": "油漆 (棕)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintCyan",
+    "original": "Paint - Cyan",
+    "translation": "油漆 (青)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintGreen",
+    "original": "Paint - Green",
+    "translation": "油漆 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintGrey",
+    "original": "Paint - Grey",
+    "translation": "油漆 (灰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintLightBlue",
+    "original": "Paint - Light Blue",
+    "translation": "油漆 (浅蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintLightBrown",
+    "original": "Paint - Light Brown",
+    "translation": "油漆 (浅棕)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintOrange",
+    "original": "Paint - Orange",
+    "translation": "油漆 (橙)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintPink",
+    "original": "Paint - Pink",
+    "translation": "油漆 (粉)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintPurple",
+    "original": "Paint - Purple",
+    "translation": "油漆 (紫)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintRed",
+    "original": "Paint - Red",
+    "translation": "油漆 (红)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintTurquoise",
+    "original": "Paint - Turquoise",
+    "translation": "油漆 (青绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintWhite",
+    "original": "Paint - White",
+    "translation": "油漆 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintYellow",
+    "original": "Paint - Yellow",
+    "translation": "油漆 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pen",
+    "original": "Pen - Black",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Radio",
+    "original": "Radio",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.RedPen",
+    "original": "Pen - Red",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Radio.HamRadio1",
+    "original": "Radio - HAM",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Radio.HamRadio2",
+    "original": "Radio - Military",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Radio.HamRadioMakeShift",
+    "original": "Radio - Makeshift HAM",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Radio.RadioBlack",
+    "original": "Radio - ValuTech",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Radio.RadioMakeShift",
+    "original": "Radio - Makeshift",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Radio.RadioRed",
+    "original": "Radio - Premium Technologies",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Radio.TvAntique",
+    "original": "Television - Antique",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Radio.TvBlack",
+    "original": "Television - ValuTech",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Radio.TvWideScreen",
+    "original": "Television - Premium Technologies",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Radio.WalkieTalkie1",
+    "original": "Walkie Talkie - Toys-R-Mine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Radio.WalkieTalkie2",
+    "original": "Walkie Talkie - ValuTech",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Radio.WalkieTalkie3",
+    "original": "Walkie Talkie - Premium Technologies",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Radio.WalkieTalkie4",
+    "original": "Walkie Talkie - Tactical",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Radio.WalkieTalkie5",
+    "original": "Walkie Talkie - Military",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Radio.WalkieTalkieMakeShift",
+    "original": "Walkie Talkie - Makeshift",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Tooltip_BookTitle",
+    "original": "Book Title",
+    "translation": "书名",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BookTitle_1",
+    "original": "%1 for Beginners",
+    "translation": "%1 适合初级",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BookTitle_3",
+    "original": "%1 for Intermediates",
+    "translation": "%1 适合中级",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BookTitle_5",
+    "original": "%1 for Advanced",
+    "translation": "%1 适合高级",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BookTitle_7",
+    "original": "%1 for Experts",
+    "translation": "%1 适合专家",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BookTitle_9",
+    "original": "%1 for Masters",
+    "translation": "%1 适合大师",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BookTitle_Blacksmith",
+    "original": "Smithing",
+    "translation": "锻造",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BookTitle_Carpentry",
+    "original": "Carpentry",
+    "translation": "木工",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BookTitle_Cooking",
+    "original": "Cooking",
+    "translation": "烹饪",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BookTitle_Driving",
+    "original": "Driving",
+    "translation": "驾驶",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BookTitle_Electricity",
+    "original": "Electricity",
+    "translation": "电工",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BookTitle_Farming",
+    "original": "Farming",
+    "translation": "耕作",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BookTitle_FirstAid",
+    "original": "First Aid",
+    "translation": "急救",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BookTitle_Fishing",
+    "original": "Fishing",
+    "translation": "钓鱼",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BookTitle_Foraging",
+    "original": "Foraging",
+    "translation": "搜寻",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BookTitle_Mechanics",
+    "original": "Mechanics",
+    "translation": "技工",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BookTitle_MetalWelding",
+    "original": "Metalwork",
+    "translation": "金工",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BookTitle_Scavenging",
+    "original": "Scavenging",
+    "translation": "拾荒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BookTitle_Tailoring",
+    "original": "Tailoring",
+    "translation": "缝纫",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BookTitle_Tinkering",
+    "original": "Tinkering",
+    "translation": "改装",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BookTitle_Trapping",
+    "original": "Trapping",
+    "translation": "诱捕",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BookTitle_FlintKnapping",
+    "original": "======Original Text Missing====",
+    "translation": "打火石",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_BookTitle_Carving",
+    "original": "======Original Text Missing====",
+    "translation": "雕刻",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_BookTitle_Aiming",
+    "original": "======Original Text Missing====",
+    "translation": "瞄准",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_BookTitle_Reloading",
+    "original": "======Original Text Missing====",
+    "translation": "装填",
+    "stage": 2
+  }
+]

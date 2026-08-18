@@ -1,0 +1,38 @@
+[
+  {
+    "key": "IGUI_REQ_Efficiency",
+    "original": "Efficiency",
+    "translation": "效率",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_REQ_RestorationPreview",
+    "original": "Details",
+    "translation": "详情",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_REQ_Restore",
+    "original": "Restore",
+    "translation": "修复",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_REQ_enginePartsPerIteration",
+    "original": "Engine Parts Multiplier",
+    "translation": "引擎零件消耗倍数",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_REQ_enginePartsPerIteration_tooltip",
+    "original": "Number of Spare Engine Parts consumed per restoration iteration. Lower values make restoration easier (requires fewer materials), higher values make it more challenging (requires more materials). Range: 1-5, Default: 2",
+    "translation": "每次修复迭代消耗的备用引擎零件数量。<br>值越低，修复越容易 (所需材料更少) ；值越高，修复越困难 (所需材料更多) 。范围：1-5，默认值：2",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_REQ_title",
+    "original": "Restore Engine Quality",
+    "translation": "修复引擎品质",
+    "stage": 1
+  }
+]

@@ -1,0 +1,2276 @@
+[
+  {
+    "key": "ItemName_ATA2.ATA2ItemContainer",
+    "original": "ATA2ItemContainer",
+    "translation": "调试容器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ATA2.ATABullbar1Item",
+    "original": "Standart Bullbar",
+    "translation": "普通保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ATA2.ATABullbar2Item",
+    "original": "Police Bullbar",
+    "translation": "警用保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ATA2.ATABullbar3Item",
+    "original": "Bullbar with lights",
+    "translation": "保险杠 (带灯)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ATA2.ATABullbarPoliceItem1",
+    "original": "Police Bullbar",
+    "translation": "警用防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ATA2.ATAFendersWideItem",
+    "original": "Wide Fenders",
+    "translation": "宽扰流板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ATA2.ATAFrontRoofLightItem",
+    "original": "Roof Lights",
+    "translation": "车顶灯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ATA2.ATASkirtsSideItem",
+    "original": "Side Skirts",
+    "translation": "侧裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ATA2.ATASpoilerFrontItem",
+    "original": "Spoiler Lip",
+    "translation": "扰流唇",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ATA2.ATASpoilerRear1Item",
+    "original": "Standart Spoiler",
+    "translation": "普通扰流板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ATA2.ATASpoilerRear2Item",
+    "original": "High Spoiler",
+    "translation": "高扰流板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Aquatsar.BoatMag",
+    "original": "Repair Your Boats Magazine",
+    "translation": "修理船只杂志",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Aquatsar.BoatPropeller",
+    "original": "Boat Propeller",
+    "translation": "船用螺旋桨",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Aquatsar.Compass",
+    "original": "Compass",
+    "translation": "罗盘",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Aquatsar.DeflatedTireTube",
+    "original": "Deflated Tire Tube",
+    "translation": "泄了气的轮胎内胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Aquatsar.DivingMask",
+    "original": "Diving Mask",
+    "translation": "潜水面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Aquatsar.Lifebuoy",
+    "original": "Lifebuoy",
+    "translation": "救生圈",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Aquatsar.ManualStarter",
+    "original": "Manual Starter",
+    "translation": "手动启动器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Aquatsar.Sails",
+    "original": "Sails",
+    "translation": "帆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Aquatsar.SwimMag",
+    "original": "Swimming Times Magazine",
+    "translation": "游泳时代杂志",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Aquatsar.TaintedLiterature",
+    "original": "Tainted literature",
+    "translation": "污点文学",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Aquatsar.TireTube",
+    "original": "Tire Tube",
+    "translation": "轮胎内胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATABMWe36SpoilerRear1Item",
+    "original": "Bumer 36E - low spoiler",
+    "translation": "宝马 E36 - 低位扰流板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATABMWe36SpoilerRear2Item",
+    "original": "Bumer 36E - middle spoiler",
+    "translation": "宝马 E36 - 中位扰流板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATABMWe36SpoilerRear3Item",
+    "original": "Bumer 36E - high spoiler",
+    "translation": "宝马 E36 - 高位扰流板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATABMWe36TuningMag",
+    "original": "Magazine «Autotsar Tuning Atelier - Bumer 36E»",
+    "translation": "杂志《沙皇改装工作室 - 宝马 E36》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATADatsun240zBumperItem",
+    "original": "Dadsun 240Z - Front Bumper",
+    "translation": "达特桑240Z - 前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATADatsun240zBumperRearItem",
+    "original": "Dadsun 240Z - Rear Bumper",
+    "translation": "达特桑240Z - 后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATADatsun240zHood2Item3",
+    "original": "Dadsun 240Z - Ram Air Hood",
+    "translation": "达特桑240Z - 冲压引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATADodgeTuningMag",
+    "original": "Magazine «Autotsar Tuning Atelier - Dadge Steals RT»",
+    "translation": "杂志 «Autotsar改装工作室r - 道奇 RT»",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAJeepBumper1Item",
+    "original": "Jaap Wrungel - Classic bumper",
+    "translation": "吉普牧马人-经典保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAJeepBumper2Item",
+    "original": "Jaap Wrungel - Winch bumper",
+    "translation": "吉普牧马人-绞车保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAJeepBumper3Item",
+    "original": "Jaap Wrungel - Bullbar",
+    "translation": "吉普牧马人-普通保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAJeepRoofTentItem",
+    "original": "Jaap Wrungel - Roof Tent",
+    "translation": "吉普牧马人—车顶帐篷",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAJeepSnorkelItem",
+    "original": "Jaap Wrungel - Schnorkel",
+    "translation": "吉普牧马人—通气管",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATALutonTuningMag",
+    "original": "Magazine «Autotsar Tuning Atelier - MolksAgen Luton Van»",
+    "translation": "杂志 «Autotsar改装 - MolksAgen Luton Van»",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMotoBMWClassicMuffler",
+    "original": "BWM R80/7 - serial muffler",
+    "translation": "宝马R80/7 摩托串行消声器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMotoBMWCustomMuffler",
+    "original": "BWM R80/7 - custom muffler",
+    "translation": "宝马R80/7 摩托定制消声器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMotoBMWGasTank",
+    "original": "BWM R80/7 - gastank",
+    "translation": "宝马R80/7 摩托油箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMotoBMWModernTire",
+    "original": "BWM R80/7 - modern tire",
+    "translation": "宝马R80/7 摩托轮胎 (高级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMotoBMWNormalTire",
+    "original": "BWM R80/7 - normal tire",
+    "translation": "宝马R80/7 摩托轮胎 (普通)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMotoBMWOldTire",
+    "original": "BWM R80/7 - old tire",
+    "translation": "宝马R80/7 摩托轮胎 (廉价)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMotoBMWSeat",
+    "original": "BWM R80/7 - serial seat",
+    "translation": "宝马R80/7 摩托串行座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMotoBMWSeatCustom",
+    "original": "BWM R80/7 - custom seat",
+    "translation": "宝马R80/7 摩托定制座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMotoBagBMW1",
+    "original": "BWM R80/7 - motobag",
+    "translation": "宝马R80/7 摩托包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMotoBagBMW2",
+    "original": "BWM R80/7 - motobag enhanced",
+    "translation": "宝马R80/7 摩托包 (大)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMotoHarleyBag",
+    "original": "Xarley-Davitsan Sportstep - motobag",
+    "translation": "哈雷戴维森 摩托包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMotoHarleyGasTank",
+    "original": "Xarley-Davitsan Sportstep - gastank",
+    "translation": "哈雷戴维森 摩托油箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMotoHarleyHolster",
+    "original": "Xarley-Davitsan Sportstep - holster",
+    "translation": "哈雷戴维森 摩托皮套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMotoHarleyModernTire",
+    "original": "Xarley-Davitsan Sportstep - modern tire",
+    "translation": "哈雷戴维森 摩托轮胎 (高级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMotoHarleyMuffler",
+    "original": "Xarley-Davitsan Sportstep - muffler",
+    "translation": "哈雷戴维森 摩托减音器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMotoHarleyNormalTire",
+    "original": "Xarley-Davitsan Sportstep - normal tire",
+    "translation": "哈雷戴维森 摩托轮胎 (普通)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMotoHarleyOldTire",
+    "original": "Xarley-Davitsan Sportstep - old tire",
+    "translation": "哈雷戴维森 摩托轮胎 (廉价)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMotoHarleySeat",
+    "original": "Xarley-Davitsan Sportstep - seat",
+    "translation": "哈雷戴维森 摩托座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMotoQuadSeat",
+    "original": "Suvzuki Quadruiner - seat",
+    "translation": "铃木四轮摩托 摩托座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMustang66BumperItem",
+    "original": "Fjord Mustard '66 - Front Bumper",
+    "translation": "福特野马 - 前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMustang66BumperRearItem",
+    "original": "Fjord Mustard '66 - Rear Bumper",
+    "translation": "福特野马 - 后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMustang66Hood2Item3",
+    "original": "Fjord Mustard '66 - Ram Air Hood",
+    "translation": "福特野马 - 冲压引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMustang66Hood3Item3",
+    "original": "Fjord Mustard '66 - Mongoose Hood",
+    "translation": "福特野马 - 猫鼬引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMustang66TrunkDoor3",
+    "original": "Fjord Mustard '66 - Trunk Door Mod.",
+    "translation": "福特野马 - 改装行李箱门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMustangHood2Item3",
+    "original": "Mustard - Cowl Hood",
+    "translation": "福特野马—缸头罩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMustangHood3Item3",
+    "original": "Mustard - Ram Air Hood",
+    "translation": "福特野马—冲压罩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMustangHood4Item3",
+    "original": "Mustard - Mongoose Hood",
+    "translation": "福特野马—猫鼬罩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAPetyarbuiltTuningMag",
+    "original": "Magazine «Autotsar Tuning Atelier - Petyarbuilt 379»",
+    "translation": "沙皇改装工作室<彼得比尔特 379重型卡车>",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATASamaraHood2Item3",
+    "original": "Samara - Ram Air Hood",
+    "translation": "萨马拉 - 冲压引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATASamaraHood3Item3",
+    "original": "Samara - Mongoose Hood",
+    "translation": "萨马拉 - 猫鼬引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATATuningChevalierSamara",
+    "original": "Magazine «Autotsar Tuning Atelier - Chevalier Samara»",
+    "translation": "杂志《沙皇改装工作室 - 萨马拉骑士》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATATuningDatsun240z",
+    "original": "Magazine «Autotsar Tuning Atelier - Dadsun 240Z»",
+    "translation": "杂志《沙皇改装工作室 - 达特桑240Z》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATATuningFordMustang",
+    "original": "Magazine «Autotsar Tuning Atelier - Fjord Mustard»",
+    "translation": "沙皇改装工作室<福特野马>",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAVanDeRumbaTuningMag",
+    "original": "Magazine «Autotsar Tuning Atelier - DeRumba Van»",
+    "translation": "沙皇改装工作室<德伦巴面包车>",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.AtTuningMagBus",
+    "original": "Magazine «Autotsar Tuning Atelier - Bear Bus»",
+    "translation": "沙皇改装工作室<巴士>",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.AtTuningMagJeep",
+    "original": "Magazine «Autotsar Tuning Atelier - Jaap Wrungel»",
+    "translation": "沙皇改装工作室<吉普牧马人>",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.1000Tank1",
+    "original": "Tank 1000",
+    "translation": "船油箱 (大)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.1000Tank2",
+    "original": "Tank 1000",
+    "translation": "船油箱 (大)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.1000Tank3",
+    "original": "Tank 1000",
+    "translation": "船油箱 (大)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.500Tank1",
+    "original": "Tank 500",
+    "translation": "船油箱 (小)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.500Tank2",
+    "original": "Tank 500",
+    "translation": "船油箱 (小)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.500Tank3",
+    "original": "Tank 500",
+    "translation": "船油箱 (小)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA1000Trunk",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA1000Trunk1",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA1000Trunk2",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA1000Trunk3",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA1100Trunk",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA1100Trunk1",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA1100Trunk2",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA1100Trunk3",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA1200Trunk",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA1200Trunk1",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA1200Trunk2",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA1200Trunk3",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA150Trunk",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA150Trunk1",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA150Trunk2",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA150Trunk3",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA200Trunk",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA200Trunk1",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA200Trunk2",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA200Trunk3",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA250Trunk",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA250Trunk1",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA250Trunk2",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA250Trunk3",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA300Trunk",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA300Trunk1",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA300Trunk2",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA300Trunk3",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA400Trunk",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA400Trunk1",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA400Trunk2",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA400Trunk3",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA500Trunk",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA500Trunk1",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA500Trunk2",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA500Trunk3",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA600Trunk",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA600Trunk1",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA600Trunk2",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA600Trunk3",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA700Trunk",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA700Trunk1",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA700Trunk2",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA700Trunk3",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA800Trunk",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA800Trunk1",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA800Trunk2",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA800Trunk3",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA900Trunk",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA900Trunk1",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA900Trunk2",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATA900Trunk3",
+    "original": "Standard Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATAFreestorageTrunk",
+    "original": "Big Trunk",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATAProtectionWheelsChain",
+    "original": "Chain",
+    "translation": "锁链",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATARoofLightItem",
+    "original": "Roof lights",
+    "translation": "车顶灯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATASleepingBag",
+    "original": "ATASleepingBag",
+    "translation": "睡袋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATASpoilerFront",
+    "original": "ATASpoilerFront",
+    "translation": "前扰流板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BoatMotorName_Default_Item",
+    "original": "No name",
+    "translation": "没有名字",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BoatMotorName_NP_Item",
+    "original": "Nautilus P.",
+    "translation": "鹦鹉螺 P.",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BoatMotorName_Orianna_Item",
+    "original": "M/Y Orianna",
+    "translation": "奥利安娜号摩托艇",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SailingYachtName_Default_Item",
+    "original": "No name",
+    "translation": "没有名字",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SailingYachtName_La_Brigandine",
+    "original": "La Brigandine",
+    "translation": "双桅帆船号",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SailingYachtName_Sakharov_Item",
+    "original": "Akademik Sakharov",
+    "translation": "萨哈罗夫院士号",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TransportCounter",
+    "original": "Portable shelf",
+    "translation": "小型柜台",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TransportCupboard",
+    "original": "Portable cupboard",
+    "translation": "小型衣柜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TransportDrawer",
+    "original": "Portable drawer",
+    "translation": "小型抽屉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TransportFreezer",
+    "original": "Portable freezer",
+    "translation": "紧凑型冰柜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TransportFridge",
+    "original": "Portable fridge",
+    "translation": "紧凑型冰箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TransportMedicine",
+    "original": "Portable medicine",
+    "translation": "医药柜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TransportMicrowave",
+    "original": "Portable microwave",
+    "translation": "紧凑型微波炉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TransportOven",
+    "original": "Portable oven",
+    "translation": "紧凑型烤炉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TransportSeatBoxWooden",
+    "original": "Wooden seat",
+    "translation": "木制座椅盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TransportShelve",
+    "original": "Portable shelve",
+    "translation": "小型货架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TMC.CartContainer",
+    "original": "Supermarket cart",
+    "translation": "超市购物车",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TMC.CartContainer2",
+    "original": "Supermarket cart",
+    "translation": "超市购物车",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TMC.TrolleyContainer",
+    "original": "Trolley",
+    "translation": "手推车",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TMC.TrolleyContainer2",
+    "original": "Trolley",
+    "translation": "手推车",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Tsarcraft.TCBoombox",
+    "original": "Boombox 'Kazakhstan-102-stereo'",
+    "translation": "录音机 '先锋-102-立体声'",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Tsarcraft.TCVinylplayer",
+    "original": "Vinyl player 'Elektronika S1-01'",
+    "translation": "黑胶唱片机 '雅玛 S1-01'",
+    "stage": 1
+  },
+  {
+    "key": "RM_11dbace9-34b4-4bf0-a469-72f859e38817",
+    "original": "A temporary field igniter is installed at the front of the vehicle.",
+    "translation": "一个临时的场点火器安装在车辆的前部。",
+    "stage": 1
+  },
+  {
+    "key": "RM_1b2c21b5-5544-4315-bf43-7cce81df977a",
+    "original": "To create it you need a SAW and a HAMMER.",
+    "translation": "要制作它，你需要一把锯子和一把锤子。",
+    "stage": 1
+  },
+  {
+    "key": "RM_1bc5d239-2239-44a3-883a-40dc46a2ed22",
+    "original": "Hi, I'm Kirk Cameron, your host for the Secrets of the Back to the Future trilogy.",
+    "translation": "大家好，我是柯克·卡梅隆，欢迎收看《回到未来》三部曲的秘密。",
+    "stage": 1
+  },
+  {
+    "key": "RM_1d60ca93-10a2-4ae4-b981-bead0ccc13bb",
+    "original": "Weld the strips together using a PROPANE TORCH. The main thing is not to forget to wear a WELDER MASK.",
+    "translation": "用丙烷喷灯把金属条焊在一起。最重要的是，别忘了戴上焊工面罩。",
+    "stage": 1
+  },
+  {
+    "key": "RM_23129c7b-f27a-44fd-b7c7-e9d115344908",
+    "original": "And as you can see, we have plenty of letters to choose from.",
+    "translation": "如你所见，我们收到了很多观众来信。",
+    "stage": 1
+  },
+  {
+    "key": "RM_2e477d67-bbe4-430e-9fa3-a45ed4a67f28",
+    "original": "Well, Tommy, Ronald Cobb - one of the creators of the design of the time machine",
+    "translation": "好的，汤米，罗纳德·科布——时间机器的设计者之一",
+    "stage": 1
+  },
+  {
+    "key": "RM_2faca267-0718-4432-b419-f4a2a632ece1",
+    "original": "In the third part of the movie, we had a box of electronic components installed on the trunk lid of the car.",
+    "translation": "在电影的第三部里，我们在车的行李箱盖上安装了一个装有电子元件的盒子。",
+    "stage": 1
+  },
+  {
+    "key": "RM_31dd5924-5183-4153-80ab-769fbc0660dd",
+    "original": "Saw two PLANKS and staple them together with four NAILS.",
+    "translation": "锯两块木板，然后用四颗钉子把它们钉在一起。",
+    "stage": 1
+  },
+  {
+    "key": "RM_31f27fe9-dee1-4087-be80-e891ceef0b5c",
+    "original": "Oh, hey, it looks like our first question. Mister Tommy from small village near Louisville writes:",
+    "translation": "哦，嘿，看来我们有第一个问题了。来自路易斯维尔附近一个小村庄的汤米先生写道：",
+    "stage": 1
+  },
+  {
+    "key": "RM_38a45b73-267a-4591-85a8-bf4cffd2a353",
+    "original": "This telegram just arrived for you.",
+    "translation": "这封电报是刚给您送来的。",
+    "stage": 1
+  },
+  {
+    "key": "RM_3e0787cd-04dd-41e2-ae94-80eacae14a7f",
+    "original": "Hey, fella! Are you, Kirk Cameron?",
+    "translation": "嘿，伙计！你是柯克·卡梅隆吗？",
+    "stage": 1
+  },
+  {
+    "key": "RM_3fd282a0-2bf8-46c7-a1fb-20acad597565",
+    "original": ".... white noise ....",
+    "translation": "……白噪音……",
+    "stage": 1
+  },
+  {
+    "key": "RM_43f2af88-6233-47c4-82bb-eb791d969745",
+    "original": "Uuuh.. yes, sir.",
+    "translation": "呃……是的，先生。",
+    "stage": 1
+  },
+  {
+    "key": "RM_4bd75e5b-38b9-4afa-906b-13110f870b35",
+    "original": "and I would like to make it into a time machine. Please share the recipes for making it.",
+    "translation": "我也想把它改造成一台时间机器。请分享一下制作配方。",
+    "stage": 1
+  },
+  {
+    "key": "RM_6af3cdc2-0ecb-4e45-822c-40776874fc13",
+    "original": "four METAL SHEETS, two METAL PIPES, one PLASTIC PIPE,",
+    "translation": "四块金属板，两根金属管，一根塑料管，",
+    "stage": 1
+  },
+  {
+    "key": "RM_6b313cde-29af-45f5-92fc-0e33474d2b5d",
+    "original": "These are probably all the basic components of a time machine that you can assemble for your DoLorean.",
+    "translation": "这大概就是为你的德罗宁组装时间机器所需的所有基本零件了。",
+    "stage": 1
+  },
+  {
+    "key": "RM_7186a2c3-bae5-476d-9fc8-9fd48e61b7a7",
+    "original": "Hi, Tommy. The most recognizable part of the car is, of course, the nuclear reactor.",
+    "translation": "你好，汤米。这辆车最容易辨认的部分，当然是核反应堆。",
+    "stage": 1
+  },
+  {
+    "key": "RM_76e5864b-3ba6-4090-be18-7c86ef7b0f90",
+    "original": "Then secure the box to the trunk lid with two BELT.",
+    "translation": "然后用两条皮带把盒子固定在行李箱盖上。",
+    "stage": 1
+  },
+  {
+    "key": "RM_7ba54590-d688-474b-8f01-6f23cba5f944",
+    "original": "four sets of SCRAP ELECTRONICS and two ELECTRIC WIRES.",
+    "translation": "四份电子废料和两条电线。",
+    "stage": 1
+  },
+  {
+    "key": "RM_7d3f6fb3-d71e-4392-8ab5-51fcaa2dda47",
+    "original": "Recording of the program 'Secrets of the Back to the Future Trilogy",
+    "translation": "《回到未来三部曲的秘密》节目录像",
+    "stage": 1
+  },
+  {
+    "key": "RM_7fd66305-3eab-46fd-aa3e-7e2f5e65a454",
+    "original": "as well as share the recipe for making them at home.",
+    "translation": "并分享在家制作它们的配方。",
+    "stage": 1
+  },
+  {
+    "key": "RM_803c516d-a209-4ba8-9695-8865653d0fce",
+    "original": "Home VHS: recording of the program 'Secrets of the Back to the Future Trilogy",
+    "translation": "家用录像带：《回到未来三部曲的秘密》节目录像",
+    "stage": 1
+  },
+  {
+    "key": "RM_8c569ba7-bc7e-4b2c-8882-4bd254681ad4",
+    "original": "Of course, you can't do without a SAW, WELDER MASK and PROPANE TORCH.",
+    "translation": "当然，你少不了一把锯子、电焊面罩和丙烷喷灯。",
+    "stage": 1
+  },
+  {
+    "key": "RM_9c308872-d3ef-4779-8ac9-62c9859b7bd7",
+    "original": "After installing the previous two elements you can connect them to each other with two ELECTRIC WIRES.",
+    "translation": "安装好前两个元件后，你可以用两根电线将它们连接起来。",
+    "stage": 1
+  },
+  {
+    "key": "RM_a39dc379-1c4b-46d8-822a-1994600feeff",
+    "original": "Screw the resulting structure to the body with a SCREWDRIVER on the five SCREWS.",
+    "translation": "用螺丝刀和五颗螺丝，把做好的结构拧到车身上。",
+    "stage": 1
+  },
+  {
+    "key": "RM_a6be6e3e-c12d-4bfe-8e1c-77d56d593c63",
+    "original": "Install a pair of SCRAP ELECTRONICS in the box and connect them with ELECTRIC WIRES.",
+    "translation": "在盒子里装上两份电子废料，并用电线把它们连接起来。",
+    "stage": 1
+  },
+  {
+    "key": "RM_b0126d9a-d6e4-41d4-b1f7-6c3f3cfd7c8f",
+    "original": "And most importantly, don't forget to remove the REAR DOOR and REAR SIDE WINDOWS from the vehicle.",
+    "translation": "最重要的是，别忘了拆掉车上的后舱盖和后侧窗。",
+    "stage": 1
+  },
+  {
+    "key": "RM_bda9d4c1-e323-48c8-b5ac-81734d508854",
+    "original": "That's right!",
+    "translation": "没错！",
+    "stage": 1
+  },
+  {
+    "key": "RM_bea141c7-cac8-4a09-ae8a-71a28e43ad21",
+    "original": "Someone made a recording of a small part of the program.",
+    "translation": "有人录下了一小段节目内容。",
+    "stage": 1
+  },
+  {
+    "key": "RM_d31ced35-15db-4386-9ed2-56e9b3e2934b",
+    "original": "To create it, take a METAL SHEET and cut it with a SAW.",
+    "translation": "要制作它，拿一块金属板用锯子切割。",
+    "stage": 1
+  },
+  {
+    "key": "RM_d70054a8-9cd3-4b3f-a484-b13fc10b6c26",
+    "original": "Attach a pair of SCRAP ELECTRONICS, connect everything with ELECTRIC WIRES.",
+    "translation": "装上两份电子废料，然后用电线把所有东西都连起来。",
+    "stage": 1
+  },
+  {
+    "key": "RM_db4261f1-1da2-4731-9b8e-374d4fba9461",
+    "original": "You can make something similar out of your hood. To do this you will need:",
+    "translation": "你可以用你的引擎盖做出类似的东西。为此，你需要：",
+    "stage": 1
+  },
+  {
+    "key": "RM_e29c79b1-7561-4025-add7-1b9118ba2c7b",
+    "original": "agreed to tell us more about the basic elements of the car,",
+    "translation": "同意告诉我们更多关于这辆车基本元件的信息，",
+    "stage": 1
+  },
+  {
+    "key": "RM_e4f6c5b4-20f7-4189-a50d-a12ad183c3c8",
+    "original": "For me?",
+    "translation": "给我的？",
+    "stage": 1
+  },
+  {
+    "key": "RM_e69229cf-277a-492f-bbe8-551df8e98980",
+    "original": "We'll answer some of the burning questions that back to the future fans all over the world have asked us.",
+    "translation": "我们将回答一些全世界《回到未来》粉丝向我们提出的热点问题。",
+    "stage": 1
+  },
+  {
+    "key": "RM_f60958bc-c76f-41c8-a7fb-71eb82ea7a08",
+    "original": "Dear creators of Back to the Future, I, too, have a DoLorean car,",
+    "translation": "亲爱的《回到未来》创作者们，我也有辆德罗宁汽车，",
+    "stage": 1
+  },
+  {
+    "key": "RM_fdbc9ed1-030e-4a86-bec0-250ac6358e1a",
+    "original": "Otherwise you don't have enough space to install the reactor.",
+    "translation": "否则你没有足够的空间来安装反应堆。",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ATABMWe36Recipes",
+    "original": "BMW 36E Tuning",
+    "translation": "BMW 36E改装手册",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ATABusRecipes",
+    "original": "Bus Tuning",
+    "translation": "巴士改装手册",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ATADatsun240zRecipes",
+    "original": "Dadsun 240z Tuning",
+    "translation": "达特桑240Z改装手册",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ATADeLorianBTTFRecipes",
+    "original": "Recipe for a time machine",
+    "translation": "时间机器改装手册",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ATADeLorianRecipes",
+    "original": "DMG DoLorean Tuning",
+    "translation": "DMG德罗宁改装手册",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ATADodgeRecipes",
+    "original": "Dadge Tuning",
+    "translation": "改装手册",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ATAJeepRecipes",
+    "original": "Jaap Tuning",
+    "translation": "吉普改装手册",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ATALutonRecipes",
+    "original": "MolksAgen Luton Van Tuning",
+    "translation": "谟尔森·卢顿货车改装手册",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ATAMustangRecipes",
+    "original": "Fjord Mustard Tuning",
+    "translation": "福特野马改装手册",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ATAPetyarbuiltRecipes",
+    "original": "Petyarbuilt 379 Tuning",
+    "translation": "鹦鹉379改装手册",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ATASamaraRecipes",
+    "original": "Chevalier Samara Tuning",
+    "translation": "萨马拉骑士改装手册",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ATAVanDeRumbaRecipes",
+    "original": "DeRumba Van Tuning",
+    "translation": "德伦巴面包车改装手册",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Basic_Tuning",
+    "original": "Basic Tuning",
+    "translation": "车辆改装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Cut_ATABullbar1Item",
+    "original": "Cut Bullbar",
+    "translation": "切割保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Cut_ATABullbar2Item",
+    "original": "Cut Bullbar",
+    "translation": "切割保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Cut_ATAFendersWideItem",
+    "original": "Cut Fenders",
+    "translation": "切割挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Cut_ATAJeepBumper1Item",
+    "original": "Jaap Wrungel - Cut Bumper",
+    "translation": "吉普牧马人-切割保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Cut_ATAJeepBumper2Item",
+    "original": "Jaap Wrungel - Cut Bumper",
+    "translation": "吉普牧马人-切割保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Cut_ATAJeepBumper3Item",
+    "original": "Jaap Wrungel - Cut Bumper",
+    "translation": "吉普牧马人-切割保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Cut_ATAMustangHoodItem",
+    "original": "Mustard - Cut Hood",
+    "translation": "福特野马-切割引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Cut_ATAProtectionWheelsItem",
+    "original": "Cut Wheel protection",
+    "translation": "切割车轮防护",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Cut_ATASamaraHoodItem",
+    "original": "Samara - Cut Hood",
+    "translation": "切割萨马拉骑士引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Cut_ATASkirtsSideItem",
+    "original": "Cut Skirts",
+    "translation": "切割侧裙",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Cut_ATASpoilerFrontItem",
+    "original": "Cut Front Spoiler",
+    "translation": "切割扰流板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Cut_ATASpoilerRear1Item",
+    "original": "Cut Rear Spoiler",
+    "translation": "切割扰流板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Cut_ATASpoilerRear2Item",
+    "original": "Cut Rear Spoiler",
+    "translation": "切割扰流板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Extract_Tire_Tube",
+    "original": "Extract Tire Tube",
+    "translation": "提取轮胎内胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Flatten_Tire_Tube",
+    "original": "Flatten Tire Tube",
+    "translation": "压扁轮胎内胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Inflate_Tire_Tube",
+    "original": "Inflate Tire Tube",
+    "translation": "给内胎充气",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_ATABusKengur1Item",
+    "original": "Make ATA Bus Kengur1 Item",
+    "translation": "巴士-制作保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_ATAMotoBMWCustomMuffler",
+    "original": "BWM R80/7 - make a custom muffler",
+    "translation": "制作宝马R80/7 定制消声器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_ATAProtectionWheelsItem",
+    "original": "Make Wheel protection",
+    "translation": "制作车轮防护",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_TransportCounter",
+    "original": "Build Portable shelf",
+    "translation": "制作便携架子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_TransportCupboard",
+    "original": "Build Portable cupboard",
+    "translation": "制作便携橱柜",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_TransportShelve",
+    "original": "Build Portable shelve",
+    "translation": "制作便携货架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_a_compact_fridge",
+    "original": "Make a compact fridge",
+    "translation": "制作紧凑冰箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_a_compact_microwave",
+    "original": "Make a compact microwave",
+    "translation": "制作紧凑微波炉",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_a_compact_stove",
+    "original": "Make a compact stove",
+    "translation": "制作紧凑炉子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Performance_Boat_Mechanics",
+    "original": "Performance Boat Mechanics",
+    "translation": "性能船力学",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Powerboats_Mechanics",
+    "original": "Powerboats Mechanics",
+    "translation": "摩托艇力学",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Sailboats_Mechanics",
+    "original": "Sailboats Mechanics",
+    "translation": "帆船力学",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Swimming",
+    "original": "Best Swimming Technique",
+    "translation": "最佳游泳技术",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BoatDashboard_SpeedValueButton",
+    "original": "Change units of measurement",
+    "translation": "更改测量单位",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Boat_LowBattery",
+    "original": "Low battery level",
+    "translation": "电量不足",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Compact_Appliance",
+    "original": "Can be installed in some vehicles and trailers",
+    "translation": "可以安装在一些车辆和拖车上",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_ATABMWe36TuningMag",
+    "original": "After reading this issue, you will get basic tuning knowledge and learn how to<br>create protection, bullbars and racks for Bumer 36E",
+    "translation": "阅读本期杂志后，你将获得基本的改装知识，并学会如何为宝马 E36<br>制作防护、保险杠和支架",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_ATADodgeTuningMag",
+    "original": "After reading this issue, you will get basic tuning knowledge and learn how to<br>create protection, bullbars and racks for Dadge Steals RT",
+    "translation": "阅读后，您将获得基本的调优知识，并学习如何<br>为 道奇RT 制作保护、防撞杆和支架",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_ATAPetyarbuiltTuningMag",
+    "original": "After reading this issue, you will get basic tuning knowledge and learn how to<br>create protection for Petyarbuilt 379",
+    "translation": "阅读后，您将获得基本的调优知识并学习如何<br>为 Petyarbuilt 379 制作保护",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_ATATuningChevalierSamara",
+    "original": "After reading this issue, you will get basic tuning knowledge and learn how to<br>create protection, a bullbar and a roof rack for Chevalier Samara",
+    "translation": "阅读之后,您将获得萨马拉改装知识<br>并学会如何为骑士萨马拉制作防护、保险杠和车顶架",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_ATATuningFordMustang",
+    "original": "After reading this issue, you will get basic tuning knowledge and learn how to<br>create protection, a bullbar and a roof rack for Fjord Mustard",
+    "translation": "阅读后你将获得福特野马基本的改装知识<br>并学会如何制作车窗防护,保险杠和车顶架",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_ATATuningMagDeRumba",
+    "original": "After reading this issue, you will get basic tuning knowledge and learn how to<br>create protection for DeRumba Van",
+    "translation": "阅读本期杂志后，你将获得基本的改装知识，并学会如何为<br>德伦巴面包车制作防护",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_ATATuningMagLuton",
+    "original": "After reading this issue, you will get basic tuning knowledge and learn how to<br>create protection for MolksAgen Luton Van",
+    "translation": "阅读后，您将获得基本的调优知识并学习如何<br>为 MolksAgen Luton Van 制作保护",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_ATATuningMagUniversal",
+    "original": "After reading this issue, you will get basic tuning knowledge. You will learn<br>to create universal protection for windows, study the drawings of different types of trunks<br>and understand how to make the car bumper more lethal.",
+    "translation": "阅读后您将获得基本的强化车辆知识<br>为窗户制作通用防护装置<br>研究不同类型行李箱的图纸<br>了解如何使汽车保险杠更具杀伤力",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_AtTuningMagBus",
+    "original": "In this issue you will learn how to prepare your bus for the zombie apocalypse,<br>learn how to create protection for windows and wheels, understand how to make<br>an effective grill and how to make a roomy roof rack.",
+    "translation": "你将学习如何为丧尸启示录准备你的巴士<br>学习如何为窗户和车轮制作防护<br>了解如何用临时手段制作一个有效的保险杠<br>以及如何制作一个车顶架",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_AtTuningMagJeep",
+    "original": "After reading this issue you will get basic tuning knowledge and learn how to create protection, bumpers, roof rails and additional trunks for Jaap Wrungel",
+    "translation": "阅读后你将获得吉普车基本的改装知识<br>并学会如何制作车窗防护,保险杠,车顶栏杆和额外的行李箱",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_BoatMag",
+    "original": "Instructive manual containing diagrams and common maintenance<br>tasks for popular boat models.",
+    "translation": "包含图表和常见船型维护<br>任务的指导手册",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_BoatMechanic",
+    "original": "Boat type",
+    "translation": "船只类型",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_Boombox",
+    "original": "Foreign boombox. Doesn't get local radio,<br>but can play cassettes. Powered by batteries.",
+    "translation": "国外的录音机,没有本地频道,<br>但可以播放磁带。由电池供电.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_SwimMag",
+    "original": "Мagazine about the most effective swimming methods. Interview with the best swimmers in the country.<br>Reviews of swimming trunks, caps and goggles.",
+    "translation": "关于最有效游泳方法的杂志。采访该国最优秀的游泳运动员。<br>泳裤、泳帽和泳镜评论。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_Vinyl",
+    "original": "It needs electricity and connected speakers to function.",
+    "translation": "它需要电力和连接的扬声器才能运行.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_kengur",
+    "original": "You have come up with a new type of bullwhip.<br>All that's left to do is to study your drawings more closely.",
+    "translation": "你已经想出了一种新型的保险杠<br>但还是得要仔细看一下你的蓝图",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_tuning",
+    "original": "Part for tuning",
+    "translation": "用于改装的备件",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Woodwork",
+    "original": "Woodwork",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Autotsar.ATADodgeBullbar1Item",
+    "original": "======Original Text Missing====",
+    "translation": "道奇 RT - 警用保险杠",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATADodgeBullbar2Item",
+    "original": "======Original Text Missing====",
+    "translation": "道奇 RT - 自制保险杠",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATADodgeBullbar3Item",
+    "original": "======Original Text Missing====",
+    "translation": "道奇 RT - 致命保险杠",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATADodgeProtectionWindowFrontItem",
+    "original": "======Original Text Missing====",
+    "translation": "道奇 RT - 挡风玻璃保护",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATADodgeProtectionWindowSideItem",
+    "original": "======Original Text Missing====",
+    "translation": "道奇 RT - 侧窗保护",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATADodgeRoofRackItem",
+    "original": "======Original Text Missing====",
+    "translation": "道奇 RT - 车顶架",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATADodgeWindowRackItem",
+    "original": "======Original Text Missing====",
+    "translation": "道奇 RT - 后窗架",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATAJeepBumper4Item",
+    "original": "======Original Text Missing====",
+    "translation": "吉普牧马人-致命保险杠",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATAJeepInteractiveTrunkRoofRackItem",
+    "original": "======Original Text Missing====",
+    "translation": "吉普牧马人-车顶行李架",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATAJeepInteractiveTrunkWheelRackItem",
+    "original": "======Original Text Missing====",
+    "translation": "吉普牧马人-备胎上的后备箱",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATAJeepProtectionWindowFrontItem",
+    "original": "======Original Text Missing====",
+    "translation": "吉普牧马人-挡风玻璃保护",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATAJeepProtectionWindowItem",
+    "original": "======Original Text Missing====",
+    "translation": "吉普牧马人-侧窗保护",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATAJeepProtectionWindowRearItem",
+    "original": "======Original Text Missing====",
+    "translation": "吉普牧马人-后窗保护",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATAJeepRoofBaseItem",
+    "original": "======Original Text Missing====",
+    "translation": "吉普牧马人-车顶栏杆",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATALutonInteractiveTrunkRoofRackItem",
+    "original": "======Original Text Missing====",
+    "translation": "MolksAgen Luton Van - 车顶架",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATALutonLadderItem",
+    "original": "======Original Text Missing====",
+    "translation": "MolksAgen Luton Van - 梯子",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATALutonProtectionHoodItem",
+    "original": "======Original Text Missing====",
+    "translation": "MolksAgen Luton Van - 引擎盖保护",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATALutonProtectionSideFrontItem",
+    "original": "======Original Text Missing====",
+    "translation": "MolksAgen Luton Van - 正面保护",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATALutonProtectionWindowFrontItem",
+    "original": "======Original Text Missing====",
+    "translation": "MolksAgen Luton Van - 挡风玻璃保护",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATALutonProtectionWindowFrontSideItem",
+    "original": "======Original Text Missing====",
+    "translation": "MolksAgen Luton Van - 侧窗保护",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMustangBullbar3Item",
+    "original": "======Original Text Missing====",
+    "translation": "福特野马-致命保险杠",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMustangProtectionWindowFrontItem",
+    "original": "======Original Text Missing====",
+    "translation": "福特野马-挡风玻璃保护",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMustangProtectionWindowLeftItem",
+    "original": "======Original Text Missing====",
+    "translation": "福特野马-左窗保护",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMustangProtectionWindowRearItem",
+    "original": "======Original Text Missing====",
+    "translation": "福特野马-后窗保护",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMustangProtectionWindowRightItem",
+    "original": "======Original Text Missing====",
+    "translation": "福特野马-右窗保护",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATAMustangRoofRackItem",
+    "original": "======Original Text Missing====",
+    "translation": "福特野马-车顶架",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATAPetyarbuiltProtectionGasTankItem",
+    "original": "======Original Text Missing====",
+    "translation": "Petyarbuilt 379 - 油箱保护",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATAPetyarbuiltProtectionRearWheelsItem",
+    "original": "======Original Text Missing====",
+    "translation": "Petyarbuilt 379 - 后轮胎保护",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATAPetyarbuiltProtectionSideFrontItem",
+    "original": "======Original Text Missing====",
+    "translation": "Petyarbuilt 379 - 正面保护",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATAPetyarbuiltProtectionSideItem",
+    "original": "======Original Text Missing====",
+    "translation": "Petyarbuilt 379 - 侧面保护",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATAPetyarbuiltProtectionSideTopItem",
+    "original": "======Original Text Missing====",
+    "translation": "Petyarbuilt 379 - 顶部保护",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATAPetyarbuiltProtectionSleeperItem",
+    "original": "======Original Text Missing====",
+    "translation": "Petyarbuilt 379 - 卧铺保护",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATA_Bus_Kengur_1_Item",
+    "original": "======Original Text Missing====",
+    "translation": "熊熊巴士-车前杠",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATA_Bus_Kengur_2_Item",
+    "original": "======Original Text Missing====",
+    "translation": "熊熊巴士-改进车前杠",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATA_Bus_Kengur_3_Item",
+    "original": "======Original Text Missing====",
+    "translation": "熊熊巴士-尖刺犁",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATA_Bus_Protection_door_Item",
+    "original": "======Original Text Missing====",
+    "translation": "熊熊巴士-门保护",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATA_Bus_Protection_door_rear_Item",
+    "original": "======Original Text Missing====",
+    "translation": "熊熊巴士-后门保护",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATA_Bus_Protection_wheels_Item",
+    "original": "======Original Text Missing====",
+    "translation": "熊熊巴士-车轮保护",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATA_Bus_Protection_windows_front_Item",
+    "original": "======Original Text Missing====",
+    "translation": "熊熊巴士-前挡风保护",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATA_Bus_Protection_windows_left_Item",
+    "original": "======Original Text Missing====",
+    "translation": "熊熊巴士-左侧窗保护",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATA_Bus_Protection_windows_right_Item",
+    "original": "======Original Text Missing====",
+    "translation": "熊熊巴士-右侧窗保护",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATA_Bus_Roof_Box_Item",
+    "original": "======Original Text Missing====",
+    "translation": "熊熊巴士-工具箱",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.ATA_Bus_Roof_Rack",
+    "original": "======Original Text Missing====",
+    "translation": "熊熊巴士-车顶架",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.Bullbar2Blueprint",
+    "original": "======Original Text Missing====",
+    "translation": "改进型车前杠蓝图",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Autotsar.Bullbar3Blueprint",
+    "original": "======Original Text Missing====",
+    "translation": "尖刺犁蓝图",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATADodgeBullbar1Item",
+    "original": "======Original Text Missing====",
+    "translation": "道奇RT - 切割保险杠",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATADodgeBullbar2Item",
+    "original": "======Original Text Missing====",
+    "translation": "道奇RT - 切割保险杠",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATADodgeBullbar3Item",
+    "original": "======Original Text Missing====",
+    "translation": "道奇RT - 切割保险杠",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATADodgeProtectionWindowFrontItem",
+    "original": "======Original Text Missing====",
+    "translation": "道奇RT - 切割挡风玻璃保护",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATADodgeProtectionWindowSideItem",
+    "original": "======Original Text Missing====",
+    "translation": "道奇RT - 切割侧窗保护",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATADodgeRoofRackItem",
+    "original": "======Original Text Missing====",
+    "translation": "道奇RT - 切割车顶架",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATADodgeWindowRackItem",
+    "original": "======Original Text Missing====",
+    "translation": "道奇RT - 切割后窗架",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATAJeepBumper4Item",
+    "original": "======Original Text Missing====",
+    "translation": "切割保险杠 (Jeep)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATAJeepInteractiveTrunkRoofRackItem",
+    "original": "======Original Text Missing====",
+    "translation": "切割车顶架 (Jeep)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATAJeepInteractiveTrunkWheelRackItem",
+    "original": "======Original Text Missing====",
+    "translation": "切割备胎上行李箱 (Jeep)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATAJeepProtectionWindowFrontItem",
+    "original": "======Original Text Missing====",
+    "translation": "切割挡风玻璃保护 (Jeep)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATAJeepProtectionWindowItem",
+    "original": "======Original Text Missing====",
+    "translation": "切割窗口保护 (Jeep)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATAJeepProtectionWindowRearItem",
+    "original": "======Original Text Missing====",
+    "translation": "切割后车窗保护 (Jeep)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATAJeepRoofBaseItem",
+    "original": "======Original Text Missing====",
+    "translation": "切割车顶栏杆 (Jeep)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATALutonInteractiveTrunkRoofRackItem",
+    "original": "======Original Text Missing====",
+    "translation": "MolksAgen Luton Van - 切割车顶架",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATALutonLadderItem",
+    "original": "======Original Text Missing====",
+    "translation": "MolksAgen Luton Van - 切割梯子",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATALutonProtectionHoodItem",
+    "original": "======Original Text Missing====",
+    "translation": "MolksAgen Luton Van - 切割引擎盖保护",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATALutonProtectionSideFrontItem",
+    "original": "======Original Text Missing====",
+    "translation": "MolksAgen Luton Van - 切割正面保护",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATALutonProtectionWindowFrontItem",
+    "original": "======Original Text Missing====",
+    "translation": "MolksAgen Luton Van - 切割挡风玻璃保护",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATALutonProtectionWindowFrontSideItem",
+    "original": "======Original Text Missing====",
+    "translation": "MolksAgen Luton Van - 切割侧窗保护",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATAMustangBullbar3Item",
+    "original": "======Original Text Missing====",
+    "translation": "切割保险杠 (野马)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATAMustangHood2Item3",
+    "original": "======Original Text Missing====",
+    "translation": "切割引擎盖 (野马)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATAMustangHood3Item3",
+    "original": "======Original Text Missing====",
+    "translation": "切割引擎盖 (野马)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATAMustangHood4Item3",
+    "original": "======Original Text Missing====",
+    "translation": "切割引擎盖 (野马)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATAMustangProtectionWindowFrontItem",
+    "original": "======Original Text Missing====",
+    "translation": "切割挡风玻璃保护 (野马)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATAMustangProtectionWindowLeftItem",
+    "original": "======Original Text Missing====",
+    "translation": "切割左车窗保护 (野马)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATAMustangProtectionWindowRearItem",
+    "original": "======Original Text Missing====",
+    "translation": "切割后车窗保护 (野马)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATAMustangProtectionWindowRightItem",
+    "original": "======Original Text Missing====",
+    "translation": "切割右车窗保护 (野马)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATAMustangRoofRackItem",
+    "original": "======Original Text Missing====",
+    "translation": "切割车顶架 (野马)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATAPetyarbuiltProtectionGasTankItem",
+    "original": "======Original Text Missing====",
+    "translation": "Petyarbuilt 379 - 切割油箱保护",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATAPetyarbuiltProtectionRearWheelsItem",
+    "original": "======Original Text Missing====",
+    "translation": "Petyarbuilt 379 - 切割后轮胎保护",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATAPetyarbuiltProtectionSideFrontItem",
+    "original": "======Original Text Missing====",
+    "translation": "Petyarbuilt 379 - 切割正面保护",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATAPetyarbuiltProtectionSideItem",
+    "original": "======Original Text Missing====",
+    "translation": "Petyarbuilt 379 - 切割侧面保护",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATAPetyarbuiltProtectionSideTopItem",
+    "original": "======Original Text Missing====",
+    "translation": "Petyarbuilt 379 - 制作顶部保护",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Cut_ATAPetyarbuiltProtectionSleeperItem",
+    "original": "======Original Text Missing====",
+    "translation": "Petyarbuilt 379 - 切割卧铺保护",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATABusKengur2Item",
+    "original": "======Original Text Missing====",
+    "translation": "制作改进型车前杠 (熊熊巴士)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATABusKengur3Item",
+    "original": "======Original Text Missing====",
+    "translation": "制作尖刺犁 (熊熊巴士)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATABusProtectionDoorItem",
+    "original": "======Original Text Missing====",
+    "translation": "制作门保护 (熊熊巴士)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATABusProtectionDoorRearItem",
+    "original": "======Original Text Missing====",
+    "translation": "制作后门保护 (熊熊巴士)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATABusProtectionWheelsItem",
+    "original": "======Original Text Missing====",
+    "translation": "制作车轮保护 (熊熊巴士)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATABusProtectionWindowsFrontItem",
+    "original": "======Original Text Missing====",
+    "translation": "制作挡风玻璃保护 (熊熊巴士)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATABusProtectionWindowsLeftItem",
+    "original": "======Original Text Missing====",
+    "translation": "制作左侧窗口保护 (熊熊巴士)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATABusProtectionWindowsRightItem",
+    "original": "======Original Text Missing====",
+    "translation": "制作右侧窗口保护 (熊熊巴士)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATABusRoofBoxItem",
+    "original": "======Original Text Missing====",
+    "translation": "制作工具箱 (熊熊巴士)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATABusRoofRack",
+    "original": "======Original Text Missing====",
+    "translation": "制作车顶架 (熊熊巴士)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATADodgeBullbar2Item",
+    "original": "======Original Text Missing====",
+    "translation": "道奇RT - 制作保险杠",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATADodgeBullbar3Item",
+    "original": "======Original Text Missing====",
+    "translation": "道奇RT - 制作保险杠",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATADodgeProtectionWindowFrontItem",
+    "original": "======Original Text Missing====",
+    "translation": "道奇RT - 制作挡风玻璃保护",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATADodgeProtectionWindowSideItem",
+    "original": "======Original Text Missing====",
+    "translation": "道奇RT - 制作侧窗保护 ",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATADodgeRoofRackItem",
+    "original": "======Original Text Missing====",
+    "translation": "道奇RT - 制作车顶架",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATADodgeWindowRackItem",
+    "original": "======Original Text Missing====",
+    "translation": "道奇RT - 制作后窗架",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATAJeepBumper4Item",
+    "original": "======Original Text Missing====",
+    "translation": "制作致命保险杠 (Jeep)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATAJeepInteractiveTrunkRoofRackItem",
+    "original": "======Original Text Missing====",
+    "translation": "制作车顶架 (Jeep)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATAJeepInteractiveTrunkWheelRackItem",
+    "original": "======Original Text Missing====",
+    "translation": "制作备胎上行李箱 (Jeep)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATAJeepProtectionWindowFrontItem",
+    "original": "======Original Text Missing====",
+    "translation": "制作挡风玻璃保护 (Jeep)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATAJeepProtectionWindowItem",
+    "original": "======Original Text Missing====",
+    "translation": "制作窗户保护 (Jeep)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATAJeepProtectionWindowRearItem",
+    "original": "======Original Text Missing====",
+    "translation": "制作后车窗保护 (Jeep)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATAJeepRoofBaseItem",
+    "original": "======Original Text Missing====",
+    "translation": "制作车顶栏杆 (Jeep)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATALutonInteractiveTrunkRoofRackItem",
+    "original": "======Original Text Missing====",
+    "translation": "MolksAgen Luton Van - 制作车顶架",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATALutonLadderItem",
+    "original": "======Original Text Missing====",
+    "translation": "MolksAgen Luton Van - 制作梯子",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATALutonProtectionHoodItem",
+    "original": "======Original Text Missing====",
+    "translation": "MolksAgen Luton Van - 制作引擎盖保护",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATALutonProtectionSideFrontItem",
+    "original": "======Original Text Missing====",
+    "translation": "MolksAgen Luton Van - 制作正面保护",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATALutonProtectionWindowFrontItem",
+    "original": "======Original Text Missing====",
+    "translation": "MolksAgen Luton Van - 制作挡风玻璃保护",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATALutonProtectionWindowFrontSideItem",
+    "original": "======Original Text Missing====",
+    "translation": "MolksAgen Luton Van - 制作侧窗保护",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATAMustangBullbar3Item",
+    "original": "======Original Text Missing====",
+    "translation": "制作保险杠 (野马)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATAMustangProtectionWindowFrontItem",
+    "original": "======Original Text Missing====",
+    "translation": "制作挡风玻璃保护 (野马)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATAMustangProtectionWindowLeftItem",
+    "original": "======Original Text Missing====",
+    "translation": "制作左车窗保护 (野马)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATAMustangProtectionWindowRearItem",
+    "original": "======Original Text Missing====",
+    "translation": "制作后车窗保护 (野马)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATAMustangProtectionWindowRightItem",
+    "original": "======Original Text Missing====",
+    "translation": "制作右车窗保护 (野马)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATAMustangRoofRackItem",
+    "original": "======Original Text Missing====",
+    "translation": "制作车顶架 (野马)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATAPetyarbuiltProtectionGasTankItem",
+    "original": "======Original Text Missing====",
+    "translation": "Petyarbuilt 379 - 制作油箱保护",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATAPetyarbuiltProtectionRearWheelsItem",
+    "original": "======Original Text Missing====",
+    "translation": "Petyarbuilt 379 - 制造后轮胎保护",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATAPetyarbuiltProtectionSideFrontItem",
+    "original": "======Original Text Missing====",
+    "translation": "Petyarbuilt 379 - 制作正面保护",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATAPetyarbuiltProtectionSideItem",
+    "original": "======Original Text Missing====",
+    "translation": "Petyarbuilt 379 - 制作侧面保护",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATAPetyarbuiltProtectionSideTopItem",
+    "original": "======Original Text Missing====",
+    "translation": "Petyarbuilt 379 - 制作顶部保护",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_ATAPetyarbuiltProtectionSleeperItem",
+    "original": "======Original Text Missing====",
+    "translation": "Petyarbuilt 379 - 制作卧铺保护",
+    "stage": 2
+  },
+  {
+    "key": "RM_6b313cde-29af-45f5-92fc-0e33747d2b5d",
+    "original": "======Original Text Missing====",
+    "translation": "这些可能就是你能为你的德罗宁组装的时间机器的所有基本部件了。",
+    "stage": 2
+  }
+]

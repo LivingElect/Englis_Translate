@@ -1,0 +1,260 @@
+[
+  {
+    "key": "IGUI_VehicleNameU1550L",
+    "original": "Mercedes-Benz U1550L Unimog",
+    "translation": "梅赛德斯-奔驰U1550L乌尼莫克",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameUnimogTrailer",
+    "original": "Unimog RV Trailer",
+    "translation": "乌尼莫克房车拖架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartU1500LArmoring",
+    "original": "Unimog Chassis, Body Armor",
+    "translation": "乌尼莫克底盘/车身防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartU1500LBullbar",
+    "original": "Unimog Bullbar",
+    "translation": "乌尼莫克保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartU1500LFrontLeftWindowArmor",
+    "original": "Unimog Window Armor",
+    "translation": "乌尼莫克车窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartU1500LFrontRightWindowArmor",
+    "original": "Unimog Window Armor",
+    "translation": "乌尼莫克车窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartU1500LRearLeftWindowArmor",
+    "original": "Unimog Window Armor",
+    "translation": "乌尼莫克车窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartU1500LRearRightWindowArmor",
+    "original": "Unimog Window Armor",
+    "translation": "乌尼莫克车窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartU1500LWindshieldBars",
+    "original": "Unimog Windshield Cage",
+    "translation": "乌尼莫克挡风玻璃护栏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartU1550LTarp",
+    "original": "Unimog Tarp",
+    "translation": "乌尼莫克篷布",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.U1550LBull2",
+    "original": "Unimog U1550L Bullbar",
+    "translation": "乌尼莫克U1550L保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.U1550LDoor2",
+    "original": "Unimog U1550L Door",
+    "translation": "乌尼莫克U1550L车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.U1550LGasTank2",
+    "original": "Unimog U1550L Gas Tank",
+    "translation": "乌尼莫克U1550L油箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.U1550LHood2",
+    "original": "Unimog U1550L Hood",
+    "translation": "乌尼莫克U1550L引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.U1550LInteriorArmoring2",
+    "original": "Unimog U1550L Chassis and Body Armoring",
+    "translation": "乌尼莫克U1550L底盘/车身防护",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.U1550LMuffler2",
+    "original": "Unimog U1550L Muffler",
+    "translation": "乌尼莫克U1550L消声器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.U1550LRearWindow2",
+    "original": "Unimog U1550L Rear Windshield",
+    "translation": "乌尼莫克U1550L后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.U1550LSeat2",
+    "original": "Unimog U1550L Seat",
+    "translation": "乌尼莫克U1550L座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.U1550LTarp2",
+    "original": "Unimog U1550L Tarp Cover",
+    "translation": "乌尼莫克U1550L篷布罩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.U1550LTrailerDoor2",
+    "original": "Unimog Trailer Door",
+    "translation": "乌尼莫克U1550L拖车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.U1550LTrailerStorage",
+    "original": "Interior",
+    "translation": "U1550L内部",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.U1550LTrunkDoor2",
+    "original": "Unimog U1550L Trunk Hatch",
+    "translation": "乌尼莫克U1550L行李箱门板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.U1550LWheel2",
+    "original": "Unimog U1550L Wheel",
+    "translation": "乌尼莫克U1550L轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.U1550LWindow2",
+    "original": "Unimog U1550L Window",
+    "translation": "乌尼莫克U1550L车窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.U1550LWindowArmor2",
+    "original": "Unimog U1550L Window Armor",
+    "translation": "乌尼莫克U1550L车窗防护",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.U1550LWindshield2",
+    "original": "Unimog U1550L Windshield",
+    "translation": "乌尼莫克U1550L挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.U1550LWindshieldBars2",
+    "original": "Unimog U1550L Windshield Cage",
+    "translation": "乌尼莫克U1550L挡风玻璃护栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeUnimogTarp",
+    "original": "Make Unimog Tarp",
+    "translation": "制作U1550L篷布罩",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnimogBullbar",
+    "original": "Unimog Bullbar",
+    "translation": "制作U1550L保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnimogFortifiedChassisandBody",
+    "original": "Unimog Fortified Chassisand Body",
+    "translation": "制作U1550L底盘/车身防护",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnimogRearWindshield",
+    "original": "Unimog Rear Windshield",
+    "translation": "制作U1550L后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnimogWindow",
+    "original": "Unimog Window",
+    "translation": "制作U1550L车窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnimogWindowArmor",
+    "original": "Unimog Window Armor",
+    "translation": "制作U1550L车窗防护",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnimogWindshield",
+    "original": "Unimog Windshield",
+    "translation": "制作U1550L挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnimogWindshieldCage",
+    "original": "Unimog Windshield Cage",
+    "translation": "制作U1550L挡风玻璃护栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_U1550L_Windshield",
+    "original": "======Original Text Missing====",
+    "translation": "制作U1550L挡风玻璃",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Craft_U1550L_Window",
+    "original": "======Original Text Missing====",
+    "translation": "制作U1550L车窗",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Craft_U1550L_Rear_Windshield",
+    "original": "======Original Text Missing====",
+    "translation": "制作U1550L后挡风玻璃",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Craft_U1550L_Bullbar",
+    "original": "======Original Text Missing====",
+    "translation": "制作U1550L保险杠",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Craft_U1550L_Windshield_Cage",
+    "original": "======Original Text Missing====",
+    "translation": "制作U1550L挡风玻璃护栏",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Craft_U1550L_Window_Armor",
+    "original": "======Original Text Missing====",
+    "translation": "制作U1550L车窗防护",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Craft_U1550L_Fortified_Chassis_and_Body",
+    "original": "======Original Text Missing====",
+    "translation": "制作U1550L底盘/车身防护",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Craft_U1550L_Tarp",
+    "original": "======Original Text Missing====",
+    "translation": "制作U1550L篷布罩",
+    "stage": 2
+  }
+]

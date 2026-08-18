@@ -1,0 +1,806 @@
+[
+  {
+    "key": "ContextMenu_DecoGarland",
+    "original": "Add garland",
+    "translation": "装饰花环",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_DecoGarlandBig",
+    "original": "Add garland",
+    "translation": "装饰花环",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_DecoGarlandBigCH",
+    "original": "Add garland",
+    "translation": "装饰花环",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_DecoGarlandCH",
+    "original": "Add garland",
+    "translation": "装饰花环",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_DecoTop",
+    "original": "Add top",
+    "translation": "装饰树顶",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_DecoTopBig",
+    "original": "Add top",
+    "translation": "装饰树顶",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_DecoTopBigCH",
+    "original": "Add top",
+    "translation": "装饰树顶",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_DecoTopCH",
+    "original": "Add top",
+    "translation": "装饰树顶",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_DecoToys",
+    "original": "Add toys",
+    "translation": "装饰玩具",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_DecoToysBig",
+    "original": "Add toys",
+    "translation": "装饰玩具",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_DecoToysBigCH",
+    "original": "Add toys",
+    "translation": "装饰玩具",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_DecoToysCH",
+    "original": "Add toys",
+    "translation": "装饰玩具",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_DigChristmasTreeAH",
+    "original": "Dig out American Holly",
+    "translation": "挖掘圣诞树",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_DigChristmasTreeBigAH",
+    "original": "Dig out Big American Holly",
+    "translation": "挖掘圣诞树",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_DigChristmasTreeBigCH",
+    "original": "Dig out Big Canadian Hemlock",
+    "translation": "挖掘圣诞树",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_DigChristmasTreeCH",
+    "original": "Dig out Canadian Hemlock",
+    "translation": "挖掘圣诞树",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RemoveDecoBig",
+    "original": "Remove all decorations",
+    "translation": "移除装饰",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RemoveDecoCH",
+    "original": "Remove all decorations",
+    "translation": "移除装饰",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RemoveGarland",
+    "original": "Remove garland",
+    "translation": "移除花环",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RemoveGarlandBig",
+    "original": "Remove garland",
+    "translation": "移除花环",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RemoveTop",
+    "original": "Remove top",
+    "translation": "移除树顶",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RemoveTopBig",
+    "original": "Remove top",
+    "translation": "移除树顶",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RemoveToys",
+    "original": "Remove toys",
+    "translation": "移除玩具",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RemoveToysBig",
+    "original": "Remove toys",
+    "translation": "移除玩具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasAHBare",
+    "original": "American Holly",
+    "translation": "盆栽冬青树",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasAHFull",
+    "original": "Decorated American Holly",
+    "translation": "装饰完成的冬青树",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasAHFullLight",
+    "original": "(L) Decorated American Holly",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasAHGarland",
+    "original": "American Holly with Garland",
+    "translation": "带花环的冬青树",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasAHGarlandLight",
+    "original": "(L) American Holly with Garland",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasAHTop",
+    "original": "American Holly with Top",
+    "translation": "带树顶的冬青树",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasAHTopGarland",
+    "original": "American Holly with Top and Garland",
+    "translation": "带树顶和花环的冬青树",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasAHTopGarlandLight",
+    "original": "(L) American Holly with Top and Garland",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasAHTopToys",
+    "original": "American Holly with Top and Toys",
+    "translation": "带树顶和玩具的冬青树",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasAHToys",
+    "original": "American Holly with Toys",
+    "translation": "带玩具的冬青树",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasAHToysGarland",
+    "original": "American Holly with Toys and Garland",
+    "translation": "带玩具和花环的冬青树",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasAHToysGarlandLight",
+    "original": "(L) American Holly with Toys and Garland",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasBigAHBare",
+    "original": "Big American Holly",
+    "translation": "大型盆栽冬青树",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasBigAHFull",
+    "original": "Decorated Big American Holly",
+    "translation": "大型装饰完成的冬青树",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasBigAHFullLight",
+    "original": "(L) Decorated Big American Holly",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasBigAHGarland",
+    "original": "Big American Holly with Garland",
+    "translation": "大型带花环的冬青树",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasBigAHGarlandLight",
+    "original": "(L) Big American Holly with Garland",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasBigAHTop",
+    "original": "Big American Holly with Top",
+    "translation": "大型带树顶的冬青树",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasBigAHTopGarland",
+    "original": "Big American Holly with Top and Garland",
+    "translation": "大型带树顶和花环的冬青树",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasBigAHTopGarlandLight",
+    "original": "(L) Big American Holly with Top and Garland",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasBigAHTopToys",
+    "original": "Big American Holly with Top and Toys",
+    "translation": "大型带树顶和玩具的冬青树",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasBigAHToys",
+    "original": "Big American Holly with Toys",
+    "translation": "大型带玩具的冬青树",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasBigAHToysGarland",
+    "original": "Big American Holly with Toys and Garland",
+    "translation": "大型带玩具和花环的冬青树",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasBigAHToysGarlandLight",
+    "original": "(L) Big American Holly with Toys and Garland",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasBigCHBare",
+    "original": "Big Canadian Hemlock",
+    "translation": "大型盆栽云杉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasBigCHFull",
+    "original": "Decorated Big Canadian Hemlock",
+    "translation": "大型装饰完成的云杉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasBigCHFullLight",
+    "original": "(L) Decorated Big Canadian Hemlock",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasBigCHGarland",
+    "original": "Big Canadian Hemlock with Garland",
+    "translation": "大型带花环的云杉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasBigCHGarlandLight",
+    "original": "(L) Big Canadian Hemlock with Garland",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasBigCHTop",
+    "original": "Big Canadian Hemlock with Top",
+    "translation": "大型带树顶的云杉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasBigCHTopGarland",
+    "original": "Big Canadian Hemlock with Top and Garland",
+    "translation": "大型带树顶和花环的云杉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasBigCHTopGarlandLight",
+    "original": "(L) Big Canadian Hemlock with Top and Garland",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasBigCHTopToys",
+    "original": "Big Canadian Hemlock with Top and Toys",
+    "translation": "大型带树顶和玩具的云杉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasBigCHToys",
+    "original": "Big Canadian Hemlock with Toys",
+    "translation": "大型带玩具的云杉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasBigCHToysGarland",
+    "original": "Big Canadian Hemlock with Toys and Garland",
+    "translation": "大型带玩具和花环的云杉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasBigCHToysGarlandLight",
+    "original": "(L) Big Canadian Hemlock with Toys and Garland",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasCHBare",
+    "original": "Canadian Hemlock",
+    "translation": "盆栽云杉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasCHFull",
+    "original": "Decorated Canadian Hemlock",
+    "translation": "装饰完成的云杉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasCHFullLight",
+    "original": "(L) Decorated Canadian Hemlock",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasCHGarland",
+    "original": "Canadian Hemlock with Garland",
+    "translation": "带花环的云杉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasCHGarlandLight",
+    "original": "(L) Canadian Hemlock with Garland",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasCHTop",
+    "original": "Canadian Hemlock with Top",
+    "translation": "带树顶的云杉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasCHTopGarland",
+    "original": "Canadian Hemlock with Top and Garland",
+    "translation": "带树顶和花环的云杉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasCHTopGarlandLight",
+    "original": "(L) Canadian Hemlock with Top and Garland",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasCHTopToys",
+    "original": "Canadian Hemlock with Top and Toys",
+    "translation": "带树顶和玩具的云杉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasCHToys",
+    "original": "Canadian Hemlock with Toys",
+    "translation": "带玩具的云杉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasCHToysGarland",
+    "original": "Canadian Hemlock with Toys and Garland",
+    "translation": "带玩具和花环的云杉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.ChristmasCHToysGarlandLight",
+    "original": "(L) Canadian Hemlock with Toys and Garland",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Christmas.Garland",
+    "original": "Holiday Garland",
+    "translation": "花环",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.PresentBoxBeige",
+    "original": "Present Box",
+    "translation": "礼物盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.PresentBoxBlue",
+    "original": "Present Box",
+    "translation": "礼物盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Christmas.PresentBoxGreen",
+    "original": "Present Box",
+    "translation": "礼物盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBeigePresentBox",
+    "original": "Make Beige Present Box",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_MakeBluePresentBox",
+    "original": "Make Blue Present Box",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_MakeGarland",
+    "original": "Make Garland",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_MakeGreenPresentBox",
+    "original": "Make Green Present Box",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_MakeSantaHat",
+    "original": "Make Santa Hat",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_ChristmasLights.ChristmasAHFullLight",
+    "original": "======Original Text Missing====",
+    "translation": "装饰完成的冬青树 (发光)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ChristmasLights.ChristmasAHGarlandLight",
+    "original": "======Original Text Missing====",
+    "translation": "带花环的冬青树 (发光)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ChristmasLights.ChristmasAHTopGarlandLight",
+    "original": "======Original Text Missing====",
+    "translation": "带树顶和花环的冬青树 (发光)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ChristmasLights.ChristmasAHToysGarlandLight",
+    "original": "======Original Text Missing====",
+    "translation": "带玩具和花环的冬青树 (发光)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ChristmasLights.ChristmasBigAHFullLight",
+    "original": "======Original Text Missing====",
+    "translation": "大型装饰完成的冬青树 (发光)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ChristmasLights.ChristmasBigAHGarlandLight",
+    "original": "======Original Text Missing====",
+    "translation": "大型带花环的冬青树 (发光)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ChristmasLights.ChristmasBigAHTopGarlandLight",
+    "original": "======Original Text Missing====",
+    "translation": "大型带树顶和花环的冬青树 (发光)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ChristmasLights.ChristmasBigAHToysGarlandLight",
+    "original": "======Original Text Missing====",
+    "translation": "大型带玩具和花环的冬青树 (发光)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ChristmasLights.ChristmasBigCHFullLight",
+    "original": "======Original Text Missing====",
+    "translation": "大型装饰完成的云杉 (发光)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ChristmasLights.ChristmasBigCHGarlandLight",
+    "original": "======Original Text Missing====",
+    "translation": "大型带花环的云杉 (发光)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ChristmasLights.ChristmasBigCHTopGarlandLight",
+    "original": "======Original Text Missing====",
+    "translation": "大型带树顶和花环的云杉 (发光)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ChristmasLights.ChristmasBigCHToysGarlandLight",
+    "original": "======Original Text Missing====",
+    "translation": "大型带玩具和花环的云杉 (发光)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ChristmasLights.ChristmasCHFullLight",
+    "original": "======Original Text Missing====",
+    "translation": "装饰完成的云杉 (发光)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ChristmasLights.ChristmasCHGarlandLight",
+    "original": "======Original Text Missing====",
+    "translation": "带花环的云杉 (发光)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ChristmasLights.ChristmasCHTopGarlandLight",
+    "original": "======Original Text Missing====",
+    "translation": "带树顶和花环的云杉 (发光)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_ChristmasLights.ChristmasCHToysGarlandLight",
+    "original": "======Original Text Missing====",
+    "translation": "带玩具和花环的云杉 (发光)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Beige_Present Box",
+    "original": "======Original Text Missing====",
+    "translation": "制作礼物盒",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Blue_Present Box",
+    "original": "======Original Text Missing====",
+    "translation": "制作礼物盒",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Garland",
+    "original": "======Original Text Missing====",
+    "translation": "制作花环",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Green_Present Box",
+    "original": "======Original Text Missing====",
+    "translation": "制作礼物盒",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Santa_Hat",
+    "original": "======Original Text Missing====",
+    "translation": "制作圣诞老人帽",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Lightable_AH1",
+    "original": "======Original Text Missing====",
+    "translation": "制作光源",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Lightable_AH2",
+    "original": "======Original Text Missing====",
+    "translation": "制作光源",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Lightable_AH3",
+    "original": "======Original Text Missing====",
+    "translation": "制作光源",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Lightable_AH4",
+    "original": "======Original Text Missing====",
+    "translation": "制作光源",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Lightable_AH5",
+    "original": "======Original Text Missing====",
+    "translation": "制作光源",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Lightable_AH6",
+    "original": "======Original Text Missing====",
+    "translation": "制作光源",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Lightable_AH7",
+    "original": "======Original Text Missing====",
+    "translation": "制作光源",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Lightable_AH8",
+    "original": "======Original Text Missing====",
+    "translation": "制作光源",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Lightable_CH1",
+    "original": "======Original Text Missing====",
+    "translation": "制作光源",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Lightable_CH2",
+    "original": "======Original Text Missing====",
+    "translation": "制作光源",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Lightable_CH3",
+    "original": "======Original Text Missing====",
+    "translation": "制作光源",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Lightable_CH4",
+    "original": "======Original Text Missing====",
+    "translation": "制作光源",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Lightable_CH5",
+    "original": "======Original Text Missing====",
+    "translation": "制作光源",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Lightable_CH6",
+    "original": "======Original Text Missing====",
+    "translation": "制作光源",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Lightable_CH7",
+    "original": "======Original Text Missing====",
+    "translation": "制作光源",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Lightable_CH8",
+    "original": "======Original Text Missing====",
+    "translation": "制作光源",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Nonlightable_AH1",
+    "original": "======Original Text Missing====",
+    "translation": "制作装饰物",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Nonlightable_AH2",
+    "original": "======Original Text Missing====",
+    "translation": "制作装饰物",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Nonlightable_AH3",
+    "original": "======Original Text Missing====",
+    "translation": "制作装饰物",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Nonlightable_AH4",
+    "original": "======Original Text Missing====",
+    "translation": "制作装饰物",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Nonlightable_AH5",
+    "original": "======Original Text Missing====",
+    "translation": "制作装饰物",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Nonlightable_AH6",
+    "original": "======Original Text Missing====",
+    "translation": "制作装饰物",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Nonlightable_AH7",
+    "original": "======Original Text Missing====",
+    "translation": "制作装饰物",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Nonlightable_AH8",
+    "original": "======Original Text Missing====",
+    "translation": "制作装饰物",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Nonlightable_CH1",
+    "original": "======Original Text Missing====",
+    "translation": "制作装饰物",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Nonlightable_CH2",
+    "original": "======Original Text Missing====",
+    "translation": "制作装饰物",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Nonlightable_CH3",
+    "original": "======Original Text Missing====",
+    "translation": "制作装饰物",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Nonlightable_CH4",
+    "original": "======Original Text Missing====",
+    "translation": "制作装饰物",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Nonlightable_CH5",
+    "original": "======Original Text Missing====",
+    "translation": "制作装饰物",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Nonlightable_CH6",
+    "original": "======Original Text Missing====",
+    "translation": "制作装饰物",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Nonlightable_CH7",
+    "original": "======Original Text Missing====",
+    "translation": "制作装饰物",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Tree_Nonlightable_CH8",
+    "original": "======Original Text Missing====",
+    "translation": "制作装饰物",
+    "stage": 2
+  }
+]

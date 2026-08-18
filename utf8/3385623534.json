@@ -1,0 +1,158 @@
+[
+  {
+    "key": "ItemName_RechargeableBatteries.BatteryRecharger",
+    "original": "Portable Battery Recharger",
+    "translation": "便携式电池充电器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Portable_Battery_Recharger",
+    "original": "Craft Portable Battery Recharger",
+    "translation": "制作便携式电池充电器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RechargeableBatteries",
+    "original": "Rechargeable Batteries",
+    "translation": "可充电电池",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RechargeableBatteries.AllowOvercharge",
+    "original": "Allow Overcharge?",
+    "translation": "允许过充？",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RechargeableBatteries.AllowOvercharge_tooltip",
+    "original": "DOES NOT WORK    This will allow players to charge Batteries over 100% charge, by recharging a full Battery.",
+    "translation": "不起作用   这将允许玩家通过为满电电池充电来使电池电量超过100%。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RechargeableBatteries.CraftTimeBase",
+    "original": "Base Time (seconds)",
+    "translation": "基础时间 (秒)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RechargeableBatteries.CraftTimeBase_tooltip",
+    "original": "How much time is needed to recharge a 100% empty Battery.  (Time scales with Battery % Level)",
+    "translation": "为100%空电池充电所需的时间。 (时间随电池电量百分比变化)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RechargeableBatteries.CraftTimeSlowdown",
+    "original": "Negative Strength Multiplier (seconds per level)",
+    "translation": "负力量乘数 (每级秒数)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RechargeableBatteries.CraftTimeSlowdown_tooltip",
+    "original": "This will add X seconds for every level of Strength below 5.",
+    "translation": "每低于5级的力量等级将增加X秒的充电时间。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RechargeableBatteries.CraftTimeSpeedup",
+    "original": "Positive Strength Multiplier (seconds per level)",
+    "translation": "正力量乘数 (每级秒数)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RechargeableBatteries.CraftTimeSpeedup_tooltip",
+    "original": "This will cut of X seconds for every level of Strength above 5.",
+    "translation": "每高于5级的力量等级将减少X秒的充电时间。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RechargeableBatteries.DoContinuousCharging",
+    "original": "Do Continuous Charging?",
+    "translation": "启用连续充电？",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RechargeableBatteries.DoContinuousCharging_tooltip",
+    "original": "If enabled: Batteries will slowly charge during the recharge action, letting you cancel it midway.   If disabled: the recharge action has to be completed for the battery to be recharged at all.",
+    "translation": "如果启用：电池在充电过程中会缓慢充电，允许中途取消。如果禁用：必须完成充电动作才能为电池充电。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RechargeableBatteries.FillerBlock",
+    "original": " ",
+    "translation": " ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RechargeableBatteries.FillerBlock_tooltip",
+    "original": "This option does nothing, and is just here to make the format better.",
+    "translation": "此选项无任何作用，仅用于美化格式。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RechargeableBatteries.FillerLine",
+    "original": "  ==============================  ",
+    "translation": "  ==============================  ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RechargeableBatteries.FillerLine_tooltip",
+    "original": "This option does nothing, and is just here to make the format better.",
+    "translation": "此选项无任何作用，仅用于美化格式。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RechargeableBatteries.MinimumStrength",
+    "original": "Minimum Strength",
+    "translation": "最低力量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RechargeableBatteries.MinimumStrength_tooltip",
+    "original": "If the player is below this Strength level, they cannot recharge Batteries.",
+    "translation": "如果玩家的力量等级低于此值，则无法为电池充电。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RechargeableBatteries.OverchargeLimit",
+    "original": "Overcharge Limit",
+    "translation": "过充限制",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RechargeableBatteries.OverchargeLimit_tooltip",
+    "original": "DOES NOT WORK    Sets the new Battery% limit (vanilla is 1.0).",
+    "translation": "不起作用   设置新的电池电量百分比限制 (原版为1.0) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RechargeableBatteries.StrengthBasedTime",
+    "original": "Strength Based Modifier?",
+    "translation": "基于力量的调整？",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RechargeableBatteries.StrengthBasedTime_tooltip",
+    "original": "This will cause a Speedup/Slowdown of time, based on the players Strength Lv difference to 5.",
+    "translation": "这将根据玩家力量等级与5级的差异，加快或减慢充电时间。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RechargeableBatteries.TranslationCreator",
+    "original": "English Translation by Finalboss Tom",
+    "translation": "简体繁体翻译：凌社千白",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RechargeableBatteries.Unfinished",
+    "original": "Unfinished Features:",
+    "translation": "未完成功能：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RechargeableBatteries.Unfinished_tooltip",
+    "original": "Below are features that haven't been completed yet.  ACTIVATE THEM AT YOUR OWN RISK!!",
+    "translation": "以下是尚未完成的功能。启用它们需自担风险！！",
+    "stage": 1
+  }
+]

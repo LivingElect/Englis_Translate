@@ -1,0 +1,332 @@
+[
+  {
+    "key": "ItemName_Base.WeaponParts",
+    "original": "Weapon Parts",
+    "translation": "武器零件",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ActionTimeMultiplier",
+    "original": "Action Time Multiplier",
+    "translation": "操作耗时倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ActionTimeMultiplier_tooltip",
+    "original": "Scales how long disassemble/repair/upgrade actions take.",
+    "translation": "调整拆解/维修/改装操作的耗时",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AmingEffectMultiplier",
+    "original": "Aiming Effect Multiplier",
+    "translation": "瞄准效果倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AmingEffectMultiplier_tooltip",
+    "original": "Scales how strongly the Aiming skill impacts upgrade success and accuracy bonuses.",
+    "translation": "调整瞄准技能对改装成功率和精准度加成的效果强度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BaseChangeToDamageTool",
+    "original": "Base Chance to Damage Tools (%)",
+    "translation": "工具损坏基础概率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BaseChangeToDamageTool_tooltip",
+    "original": "Base percentage chance to damage your tools during disassembly/repair before modifiers.",
+    "translation": "拆解/维修时工具损坏的基础百分比概率 (计算修正前)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BaseChangeToGetParts",
+    "original": "Base Chance to Get Parts (%)",
+    "translation": "零件获取基础概率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BaseChangeToGetParts_tooltip",
+    "original": "Base percentage chance to recover parts when disassembling firearms before modifiers.",
+    "translation": "拆解枪械时获取零件的基础百分比概率 (计算修正前)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MaintenanceEffectMultiplier",
+    "original": "Maintenance Effect Multiplier",
+    "translation": "保养效果倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MaintenanceEffectMultiplier_tooltip",
+    "original": "Scales how strongly the Maintenance skill reduces tool wear and failure chance.",
+    "translation": "调整保养技能降低工具损耗和故障概率的效果强度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MaintenanceXpMultiplier",
+    "original": "Maintenance XP Multiplier",
+    "translation": "保养经验倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MaintenanceXpMultiplier_tooltip",
+    "original": "Scales Maintenance XP gained from disassembly/repair/upgrade actions.",
+    "translation": "调整拆解/维修/改装操作获得的保养技能经验值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MaxUpgradesMultiplier",
+    "original": "Max Upgrades Multiplier",
+    "translation": "最大改装倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MaxUpgradesMultiplier_tooltip",
+    "original": "Scales the maximum number of upgrade slots available per firearm.",
+    "translation": "调整每支枪械可用的最大改装槽位数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MyCustomFirearm",
+    "original": "Universal Custom Firearm",
+    "translation": "通用定制枪械",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolDamageMultiplier",
+    "original": "Tool Damage Multiplier",
+    "translation": "工具损耗倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ToolDamageMultiplier_tooltip",
+    "original": "Scales durability loss when tools are used by this mod.",
+    "translation": "调整本模组使用工具时的耐久损耗速度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UpgradeCostMultiplier",
+    "original": "Upgrade Cost Multiplier",
+    "translation": "改装成本倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UpgradeCostMultiplier_tooltip",
+    "original": "Scales the number of parts/cost required per upgrade.",
+    "translation": "调整每次改装所需的零件数量/成本",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_MENU_Assemble_NoParts",
+    "original": "Not enough parts to assemble %s (%s) [Had %d of %d Parts Needed]",
+    "translation": "零件不足无法组装%s (%s) [拥有%d/%d零件]",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_MENU_Assemble_Ok",
+    "original": "Assemble %s (%s) [%d Parts Needed]",
+    "translation": "组装%s (%s) [需%d零件]",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_MENU_Dismantle",
+    "original": "Dismantle (%.2f%%)",
+    "translation": "拆解 (%.2f%%)",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_MENU_FixUpgrades",
+    "original": "Fix Upgrades",
+    "translation": "修正改装数据",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_MENU_NeedInventory",
+    "original": "Need to be in player main inventory!",
+    "translation": "需置于玩家主物品栏！",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_MENU_NeedTool",
+    "original": "Need a Good Screwdriver (At Least 20% Condition)",
+    "translation": "需要完好的螺丝刀 (耐久≥20%)",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_MENU_Repair_NoParts",
+    "original": "Not enough parts to repair %s (%s) [Had %d of %d Parts Needed]",
+    "translation": "零件不足无法维修%s (%s) [拥有%d/%d零件]",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_MENU_Repair_Ok",
+    "original": "Repair %s (%s) [%d Parts Needed]",
+    "translation": "维修%s (%s) [需%d零件]",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_MENU_Root",
+    "original": "Custom Firearm",
+    "translation": "定制枪械",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_MENU_UnknownWeapon",
+    "original": "Unknown weapon or ammo type! (%s - %s)",
+    "translation": "未知武器或弹药类型！ (%s - %s)",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_MENU_Upgrade_MaxReach",
+    "original": "Upgrade %s: Max Upgrade Reached [%d of %d]",
+    "translation": "改装%s：已达上限[%d/%d]",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_MENU_Upgrade_NoParts",
+    "original": "Upgrade %s: %d [+1] of %d [Not enough parts to upgrade - Had %d of %d Parts Needed]",
+    "translation": "改装%s：%d[+1]→%d级[零件不足 - 拥有%d/%d零件]",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_MENU_Upgrade_Ok",
+    "original": "Upgrade %s: %d [+1] of %d [%d Parts Needed]",
+    "translation": "改装%s：%d[+1]→%d级[需%d零件]",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_MSG_Assembly_Success",
+    "original": "Assembly %s complete! Gain %.2f Maintenance XP.",
+    "translation": "完成组装%s！保养经验+%.2f",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_MSG_Disassembly_Fail",
+    "original": "Disassembly %s failed! Gain %.2f Maintenance XP.",
+    "translation": "%s拆解失败！保养经验+%.2f",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_MSG_Disassembly_Success",
+    "original": "Disassembly %s complete! Recover %d weapon parts. Gain %.2f Maintenance XP.",
+    "translation": "完成拆解%s！获得%d个武器零件，保养经验+%.2f",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_MSG_Repair_Success",
+    "original": "Repair %s complete! Gain %.2f Maintenance XP.",
+    "translation": "完成维修%s！保养经验+%.2f",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_MSG_ToolDamaged",
+    "original": "%s damaged!",
+    "translation": "%s损坏！",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_MSG_Upgrade_Success",
+    "original": "Upgrade %s complete! Gain %.2f Maintenance XP.",
+    "translation": "完成%s改装！保养经验+%.2f",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_UPGRADE_INFO_Accuracy",
+    "original": "Accuracy",
+    "translation": "精准度",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_UPGRADE_INFO_AimSpeed",
+    "original": "Aim Speed",
+    "translation": "瞄准速度",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_UPGRADE_INFO_CriticalChance",
+    "original": "Critical Chance",
+    "translation": "暴击率",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_UPGRADE_INFO_CriticalDamage",
+    "original": "Critical Damage",
+    "translation": "暴击伤害",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_UPGRADE_INFO_Damage",
+    "original": "Damage",
+    "translation": "伤害",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_UPGRADE_INFO_MaxCondition",
+    "original": "Max Condition",
+    "translation": "最大耐久",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_UPGRADE_INFO_MaxHitCount",
+    "original": "Max Hit Count",
+    "translation": "最大穿透数",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_UPGRADE_INFO_NoiseRadius",
+    "original": "Noise Radius",
+    "translation": "噪音范围",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_UPGRADE_INFO_NoiseVolume",
+    "original": "Noise Volume",
+    "translation": "噪音强度",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_UPGRADE_INFO_Range",
+    "original": "Range",
+    "translation": "射程",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_UPGRADE_INFO_RecoilTime",
+    "original": "Recoil Time",
+    "translation": "后坐恢复",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_UPGRADE_INFO_ReloadSpeed",
+    "original": "Reload Speed",
+    "translation": "换弹速度",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_UnknownAmmo",
+    "original": "Unknown Ammo",
+    "translation": "未知弹药",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_UnknownItem",
+    "original": "Unknown Item",
+    "translation": "未知物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_UnknownPart",
+    "original": "Unknown Part",
+    "translation": "未知部件",
+    "stage": 1
+  },
+  {
+    "key": "UI_MyCustomFirearm_UpgradedWeapon_Sulfix",
+    "original": " (Upgraded + %d)",
+    "translation": " (已改装+%d级)",
+    "stage": 1
+  }
+]

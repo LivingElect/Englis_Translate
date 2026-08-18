@@ -1,0 +1,110 @@
+[
+  {
+    "key": "ItemName_CTorch.CrankTorch",
+    "original": "Hand Crank Flashlight",
+    "translation": "手摇式手电筒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CTorch.CrankTorch1",
+    "original": "Hand Crank Flashlight",
+    "translation": "绿色手摇手电筒",
+    "stage": 1
+  },
+  {
+    "key": "OpenTorchBox",
+    "original": "Open Packaged Flashlight",
+    "translation": "打开盒装手电筒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RepairCrankTorch",
+    "original": "Repair Crank Torch",
+    "translation": "修理手摇式手电筒",
+    "stage": 1
+  },
+  {
+    "key": "RepairCrankTorch",
+    "original": "Repair Hand Crank Flashlight",
+    "translation": "修理手摇手电筒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_CrankTorchARG",
+    "original": "Limited edition flashlight from Argentina",
+    "translation": "来自阿根廷的限量版手电筒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_CrankTorchBox",
+    "original": "Contains a Hand Crank Flashlight",
+    "translation": "内含一个手摇手电筒",
+    "stage": 1
+  },
+  {
+    "key": "UI_CTNeedsRepair",
+    "original": "It needs to be repaired.",
+    "translation": "需要修理。",
+    "stage": 1
+  },
+  {
+    "key": "UI_CTOpenBox",
+    "original": "Open",
+    "translation": "打开",
+    "stage": 1
+  },
+  {
+    "key": "UI_CTTurnCrank",
+    "original": "Recharge",
+    "translation": "手摇发电",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_CRANK_HOTKEY",
+    "original": "Recharge Hand Crank Flashlight",
+    "translation": "手摇发电手电筒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CTorch.CrankTorch2",
+    "original": "======Original Text Missing====",
+    "translation": "蓝色手摇手电筒",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_CTorch.CrankTorch3",
+    "original": "======Original Text Missing====",
+    "translation": "黄色手摇手电筒",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_CTorch.CrankTorch4",
+    "original": "======Original Text Missing====",
+    "translation": "紫色手摇手电筒",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_CTorch.CrankTorch5",
+    "original": "======Original Text Missing====",
+    "translation": "红色手摇手电筒",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_CTorch.CrankTorch6",
+    "original": "======Original Text Missing====",
+    "translation": "白色手摇手电筒",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_CTorch.CrankTorchARG",
+    "original": "======Original Text Missing====",
+    "translation": "ARG手摇手电筒",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_CTorch.FlashlightBox",
+    "original": "======Original Text Missing====",
+    "translation": "手电筒 (盒装)",
+    "stage": 2
+  }
+]

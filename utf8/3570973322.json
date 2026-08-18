@@ -1,0 +1,452 @@
+[
+  {
+    "key": "IGUI_VehicleName89defender110",
+    "original": "'89 LAND ROVER Defender 110",
+    "translation": "89款路虎卫士110",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89defender110utility",
+    "original": "'89 LAND ROVER Defender 110 Utility",
+    "translation": "89款路虎卫士110多功能版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89defender130",
+    "original": "'89 LAND ROVER Defender 130",
+    "translation": "89款路虎卫士130",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89defender90",
+    "original": "'89 LAND ROVER Defender 90",
+    "translation": "89款路虎卫士90",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89defender90utility",
+    "original": "'89 LAND ROVER Defender 90 Utility",
+    "translation": "89款路虎卫士90多功能版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailer89defender",
+    "original": "'89 LAND ROVER Trailer",
+    "translation": "89款路虎拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDEF89CenterConsole",
+    "original": "Center Console",
+    "translation": "中控台",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDEF89Roofrack",
+    "original": "Roofrack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDEF89TruckBedAddon",
+    "original": "TruckBed Addon",
+    "translation": "货斗插件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDEF89Trunk",
+    "original": "Trunk Storage",
+    "translation": "后备箱储物区",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDEF89Trunk130",
+    "original": "Trunk Storage",
+    "translation": "货斗储物区",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defender130Bumperettes0",
+    "original": "89 LR Defender 130 Rear Bumperettes",
+    "translation": "89款路虎卫士130后保险杠端盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defender130WindshieldRear2",
+    "original": "89 LR Defender 130 Rear Windshield",
+    "translation": "89款路虎卫士130后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderBackSideWindow2",
+    "original": "89 LR Defender Back Side Window",
+    "translation": "89款路虎卫士后侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderBackWindowArmor",
+    "original": "89 LR Defender Back Side Window Armor",
+    "translation": "89款路虎卫士后侧车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderBullbarFrontA",
+    "original": "89 LR Defender Front Bullbar",
+    "translation": "89款路虎卫士前防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderBumperFront0",
+    "original": "89 LR Defender Front Bumper",
+    "translation": "89款路虎卫士前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderBumperRear0",
+    "original": "89 LR Defender Rear Bumper",
+    "translation": "89款路虎卫士后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderDakarTire2",
+    "original": "89 LR Defender Dakar Tire",
+    "translation": "89款路虎卫士达喀尔轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderEngineDoor2",
+    "original": "89 LR Defender Hood",
+    "translation": "89款路虎卫士引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderFrontDoor2",
+    "original": "89 LR Defender Front Door",
+    "translation": "89款路虎卫士前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderFrontSideWindow2",
+    "original": "89 LR Defender Front Side Window",
+    "translation": "89款路虎卫士前侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderFrontWindowArmor",
+    "original": "89 LR Defender Front Side Window Armor",
+    "translation": "89款路虎卫士前侧车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderHardCover2",
+    "original": "89 LR Defender Hard Bed Cover",
+    "translation": "89款路虎卫士硬质货斗盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderMagazine",
+    "original": "89 LR Defender Auto Manual",
+    "translation": "89款路虎卫士汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderMudflaps2",
+    "original": "89 LR Defender Mudflaps",
+    "translation": "89款路虎卫士挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderRearDoor2",
+    "original": "89 LR Defender Rear Door",
+    "translation": "89款路虎卫士后车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderRearSideWindow2",
+    "original": "89 LR Defender Rear Side Window",
+    "translation": "89款路虎卫士后侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderRearWindowArmor",
+    "original": "89 LR Defender Rear Side Window Armor",
+    "translation": "89款路虎卫士后侧车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderRollbarWithToolbox2",
+    "original": "89 LR Defender Rollbar with Toolbox",
+    "translation": "89款路虎卫士带工具箱防滚架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderRoofrackM2",
+    "original": "89 LR Defender Medium Roofrack",
+    "translation": "89款路虎卫士中型车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderSeatFront2",
+    "original": "89 LR Defender Front Seat",
+    "translation": "89款路虎卫士前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderSeatRear2",
+    "original": "89 LR Defender Rear Seat",
+    "translation": "89款路虎卫士后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderSidestepsLong2",
+    "original": "89 LR Defender Long Sidesteps",
+    "translation": "89款路虎卫士长侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderSidestepsShort2",
+    "original": "89 LR Defender Short Sidesteps",
+    "translation": "89款路虎卫士短侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderSnorkel2",
+    "original": "89 LR Defender Snorkel",
+    "translation": "89款路虎卫士涉水喉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderTarpCover2",
+    "original": "89 LR Defender Tarp Bed Cover",
+    "translation": "89款路虎卫士防水篷布货斗盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderTire2",
+    "original": "89 LR Defender Tire",
+    "translation": "89款路虎卫士轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderTrunkDoor2",
+    "original": "89 LR Defender Trunk Door",
+    "translation": "89款路虎卫士尾门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderTrunkLid2",
+    "original": "89 LR Defender Trunk Lid",
+    "translation": "89款路虎卫士货斗盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderWindshield2",
+    "original": "89 LR Defender Windshield",
+    "translation": "89款路虎卫士前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderWindshieldArmor",
+    "original": "89 LR Defender Windshield Armor",
+    "translation": "89款路虎卫士前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderWindshieldRear2",
+    "original": "89 LR Defender 90/110 Rear Windshield",
+    "translation": "89款路虎卫士90/110后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89defenderWindshieldRearArmor",
+    "original": "89 LR Defender Rear Windshield Armor",
+    "translation": "89款路虎卫士后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeBackSideWindow",
+    "original": "Make 89 LR Defender Back Side Window",
+    "translation": "制造89款路虎卫士后侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeBackWindowArmor",
+    "original": "Make 89 LR Defender Back Window Armor",
+    "translation": "制造89款路虎卫士后侧车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeBedCap",
+    "original": "Make 89 LR Defender Bed Cap",
+    "translation": "制造89款路虎卫士货斗盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeBedTarp",
+    "original": "Make 89 LR Defender Bed Tarp",
+    "translation": "制造89款路虎卫士货斗防水篷布",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeDakarTire",
+    "original": "Make 89 LR Defender Dakar Tire",
+    "translation": "制造89款路虎卫士达喀尔轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeFrontBullbar",
+    "original": "Make 89 LR Defender Front Bullbar",
+    "translation": "制造89款路虎卫士前防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeFrontBumper",
+    "original": "Make 89 LR Defender Front Bumper",
+    "translation": "制造89款路虎卫士前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeFrontDoor",
+    "original": "Make 89 LR Defender Front Door",
+    "translation": "制造89款路虎卫士前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeFrontSeat",
+    "original": "Make 89 LR Defender Front Seat",
+    "translation": "制造89款路虎卫士前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeFrontSideWindow",
+    "original": "Make 89 LR Defender Front Side Window",
+    "translation": "制造89款路虎卫士前侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeFrontWindowArmor",
+    "original": "Make 89 LR Defender Front Window Armor",
+    "translation": "制造89款路虎卫士前侧车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeFrontWindshield",
+    "original": "Make 89 LR Defender Front Windshield",
+    "translation": "制造89款路虎卫士前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeFrontWindshieldArmor",
+    "original": "Make 89 LR Defender Front Windshield Armor",
+    "translation": "制造89款路虎卫士前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeHood",
+    "original": "Make 89 LR Defender Hood",
+    "translation": "制造89款路虎卫士引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeMudflaps",
+    "original": "Make 89 LR Defender Mudflaps",
+    "translation": "制造89款路虎卫士挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeRearBumper",
+    "original": "Make 89 LR Defender Rear Bumper",
+    "translation": "制造89款路虎卫士后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeRearBumperettes",
+    "original": "Make 89 LR Defender Rear Bumperettes",
+    "translation": "制造89款路虎卫士后保险杠端盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeRearDoor",
+    "original": "Make 89 LR Defender Rear Door",
+    "translation": "制造89款路虎卫士后车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeRearSeat",
+    "original": "Make 89 LR Defender Rear Seat",
+    "translation": "制造89款路虎卫士后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeRearSideWindow",
+    "original": "Make 89 LR Defender Rear Side Window",
+    "translation": "制造89款路虎卫士后侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeRearWindowArmor",
+    "original": "Make 89 LR Defender Rear Window Armor",
+    "translation": "制造89款路虎卫士后侧车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeRearWindshield",
+    "original": "Make 89 LR Defender 90/110 Rear Windshield",
+    "translation": "制造89款路虎卫士90/110后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeRearWindshield130",
+    "original": "Make 89 LR Defender 130 Rear Windshield",
+    "translation": "制造89款路虎卫士130后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeRearWindshieldArmor",
+    "original": "Make 89 LR Defender Rear Windshield Armor",
+    "translation": "制造89款路虎卫士后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeRollbar",
+    "original": "Make 89 LR Defender Rollbar",
+    "translation": "制造89款路虎卫士防滚架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeRoofrack",
+    "original": "Make 89 LR Defender Roofrack",
+    "translation": "制造89款路虎卫士车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeSideStepsLong",
+    "original": "Make 89 LR Defender Side Steps Long",
+    "translation": "制造89款路虎卫士长侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeSideStepsShort",
+    "original": "Make 89 LR Defender Side Steps Short",
+    "translation": "制造89款路虎卫士短侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeTire",
+    "original": "Make 89 LR Defender Tire",
+    "translation": "制造89款路虎卫士轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeTrunkDoor",
+    "original": "Make 89 LR Defender 90/110 Trunk Door",
+    "translation": "制造89款路虎卫士90/110尾门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89defender.MakeTrunkLid",
+    "original": "Make 89 LR Defender 130 Trunk Lid",
+    "translation": "制造89款路虎卫士130货斗盖",
+    "stage": 1
+  }
+]

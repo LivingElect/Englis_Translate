@@ -1,0 +1,44 @@
+[
+  {
+    "key": "ContextMenu_DrinkFromFilterStraw",
+    "original": "Drink With Water Filter Straw",
+    "translation": "使用滤水吸管饮用",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UseFilterStraw",
+    "original": "Use to drink",
+    "translation": "使用滤水吸管",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.waterStrawEmpty",
+    "original": "Depleted Water Filter Straw",
+    "translation": "滤水吸管 (耗尽)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.waterStrawFull",
+    "original": "Water Filter Straw",
+    "translation": "滤水吸管",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Water_Filter_Straw",
+    "original": "Craft Water Filter Straw",
+    "translation": "制作滤水吸管",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_DrinkFromFilterStrawSafe",
+    "original": "Safe for consumption. <br> Water Filter Straw Protection.",
+    "translation": "可安全饮用.<br>滤水吸管防护.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_WaterFilterStrawTaintedWarning",
+    "original": "Tainted water source. <br>",
+    "translation": "污染的水源.<br>",
+    "stage": 1
+  }
+]

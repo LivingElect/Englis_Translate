@@ -1,0 +1,332 @@
+[
+  {
+    "key": "IGUI_VehicleName78amgeneralM35A2",
+    "original": "'78 AM General M35A2",
+    "translation": "78款AM通用M35A2军用卡车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName78amgeneralM35A2Burnt",
+    "original": "'78 AM General M35A2 Burnt",
+    "translation": "78款AM通用M35A2焚毁版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName78amgeneralM49A2C",
+    "original": "'78 AM General M49A2C Fuel Tanker",
+    "translation": "78款AM通用M49A2C油罐车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName78amgeneralM50A3",
+    "original": "'78 AM General M50A3 Water Tanker",
+    "translation": "78款AM通用M50A3水罐车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName78amgeneralM62",
+    "original": "'78 AM General M62 Wrecker",
+    "translation": "78款AM通用M62清障车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM35A2Bumper",
+    "original": "Bumper",
+    "translation": "保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM35A2BumperRear",
+    "original": "Rear Bumperettes",
+    "translation": "后保险杠组",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM35A2CabCovers",
+    "original": "Cab Cover",
+    "translation": "驾驶室护罩",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM35A2DoorLeftArmor",
+    "original": "Front Left Door Armor",
+    "translation": "左前门装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM35A2DoorRightArmor",
+    "original": "Front Right Door Armor",
+    "translation": "右前门装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM35A2Grille",
+    "original": "Front Grille",
+    "translation": "前格栅",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM35A2Mudflaps",
+    "original": "Mudflaps",
+    "translation": "挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM35A2Muffler",
+    "original": "Muffler",
+    "translation": "消音器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM35A2SpareTire",
+    "original": "Spare Tire",
+    "translation": "备胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM35A2Tarp",
+    "original": "Flatbed Cover",
+    "translation": "货斗篷布",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM35A2Trunk",
+    "original": "Flatbed Storage",
+    "translation": "货斗储物箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM35A2WindshieldArmor",
+    "original": "Windshield Armor",
+    "translation": "挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM49A2CTrunk",
+    "original": "Pump Compartment Storage",
+    "translation": "泵舱储物箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM62SpareTire",
+    "original": "Spare Tire",
+    "translation": "备胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M35A2Bumper1",
+    "original": "78 AM General M35A2 Bumper",
+    "translation": "78款AM通用M35A2保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M35A2BumperRear1",
+    "original": "no",
+    "translation": "暂时无用",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M35A2Door2",
+    "original": "78 AM General M35A2 Door",
+    "translation": "78款AM通用M35A2车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M35A2DoorArmor1",
+    "original": "78 AM General M35A2 Door Armor",
+    "translation": "78款AM通用M35A2车门装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M35A2EngineDoor2",
+    "original": "78 AM General M35A2 Hood",
+    "translation": "78款AM通用M35A2引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M35A2Grille1",
+    "original": "78 AM General M35A2 Grille",
+    "translation": "78款AM通用M35A2格栅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M35A2HardCover1",
+    "original": "78 AM General M35A2 Cab Hard Cover",
+    "translation": "78款AM通用M35A2硬质驾驶室护罩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M35A2Magazine",
+    "original": "78 AM General M35A2 Auto Manual",
+    "translation": "78款AM通用M35A2汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M35A2Mudflaps1",
+    "original": "78 AM General M35A2 Mudflaps",
+    "translation": "78款AM通用M35A2挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M35A2Muffler1",
+    "original": "78 AM General M35A2 Muffler",
+    "translation": "78款AM通用M35A2消音器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M35A2SideWindow2",
+    "original": "78 AM General M35A2 Side Window",
+    "translation": "78款AM通用M35A2侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M35A2SoftCover2",
+    "original": "78 AM General M35A2 Cab Soft Cover",
+    "translation": "78款AM通用M35A2软质驾驶室护罩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M35A2Stakes1",
+    "original": "78 AM General M35A2 Stake Construction",
+    "translation": "78款AM通用M35A2栏板框架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M35A2Stakes3",
+    "original": "78 AM General M35A2 Stake Sidewalls",
+    "translation": "78款AM通用M35A2栏板侧壁",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M35A2Tarp2",
+    "original": "78 AM General M35A2 Tarp Cover",
+    "translation": "78款AM通用M35A2篷布盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M35A2Windshield2",
+    "original": "78 AM General M35A2 Windshield",
+    "translation": "78款AM通用M35A2挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M35A2WindshieldArmor1",
+    "original": "78 AM General M35A2 Windshield Armor",
+    "translation": "78款AM通用M35A2挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M35A2tailgate2",
+    "original": "78 AM General M35A2 Tailgate",
+    "translation": "78款AM通用M35A2尾门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M49PumpDoor2",
+    "original": "78 AM General M49/M50 Pump Doors",
+    "translation": "78款AM通用M49/M50泵门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_78amgeneralM35A2.MakeBedStakes",
+    "original": "Make 78 AM General M35A2 Bed Stakes",
+    "translation": "制造78款AM通用M35A2货斗栏板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_78amgeneralM35A2.MakeBedStakesConstruction",
+    "original": "Make 78 AM General M35A2 Bed Stakes Construction",
+    "translation": "制造78款AM通用M35A2货斗栏板框架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_78amgeneralM35A2.MakeFrontBumper",
+    "original": "Make 78 AM General M35A2 Front Bumper",
+    "translation": "制造78款AM通用M35A2前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_78amgeneralM35A2.MakeFrontDoor",
+    "original": "Make 78 AM General M35A2 Front Door",
+    "translation": "制造78款AM通用M35A2前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_78amgeneralM35A2.MakeFrontGrille",
+    "original": "Make 78 AM General M35A2 Front Grille",
+    "translation": "制造78款AM通用M35A2前格栅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_78amgeneralM35A2.MakeFrontSideWindow",
+    "original": "Make 78 AM General M35A2 Front Side Window",
+    "translation": "制造78款AM通用M35A2前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_78amgeneralM35A2.MakeFrontWindowArmor",
+    "original": "Make 78 AM General M35A2 Front Window Armor",
+    "translation": "制造78款AM通用M35A2前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_78amgeneralM35A2.MakeFrontWindshield",
+    "original": "Make 78 AM General M35A2 Front Windshield",
+    "translation": "制造78款AM通用M35A2前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_78amgeneralM35A2.MakeFrontWindshieldArmor",
+    "original": "Make 78 AM General M35A2 Front Windshield Armor",
+    "translation": "制造78款AM通用M35A2前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_78amgeneralM35A2.MakeHardCabCover",
+    "original": "Make 78 AM General M35A2 Hard Cab Cover",
+    "translation": "制造78款AM通用M35A2硬质驾驶室护罩",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_78amgeneralM35A2.MakeHood",
+    "original": "Make 78 AM General M35A2 Hood",
+    "translation": "制造78款AM通用M35A2引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_78amgeneralM35A2.MakeMudflaps",
+    "original": "Make 78 AM General M35A2 Mudflaps",
+    "translation": "制造78款AM通用M35A2挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_78amgeneralM35A2.MakeMuffler",
+    "original": "Make 78 AM General M35A2 Muffler",
+    "translation": "制造78款AM通用M35A2消音器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_78amgeneralM35A2.MakeSoftBedCover",
+    "original": "Soft 78 AM General M35A2 Bed Cover",
+    "translation": "制造78款AM通用M35A2软质货斗盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_78amgeneralM35A2.MakeSoftCabCover",
+    "original": "Make 78 AM General M35A2 Soft Cab Cover",
+    "translation": "制造78款AM通用M35A2软质驾驶室护罩",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_78amgeneralM35A2.MakeTailgate",
+    "original": "Make 78 AM General M35A2 Tailgate",
+    "translation": "制造78款AM通用M35A2尾门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_78amgeneralM35A2.MakeTrunkLid",
+    "original": "Make 78 AM General M49/M50 Pump Doors",
+    "translation": "制造78款AM通用M49/M50泵门",
+    "stage": 1
+  }
+]

@@ -1,0 +1,4562 @@
+[
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionLower_Defender_Medium-Black",
+    "original": "Military Elbow Pads Defender (Black)",
+    "translation": "军用“守护者”护臂 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionLower_Defender_Medium-Desert",
+    "original": "Military Elbow Pads Defender (Desert)",
+    "translation": "军用“守护者”护臂 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionLower_Defender_Medium-Green",
+    "original": "Military Elbow Pads Defender (Green)",
+    "translation": "军用“守护者”护臂 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionLower_Defender_Medium-White",
+    "original": "Military Elbow Pads Defender (White)",
+    "translation": "军用“守护者”护臂 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionLower_Patriot_Light-Black",
+    "original": "Military Elbow Pads Patriot (Black)",
+    "translation": "军用“爱国者”护臂 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionLower_Patriot_Light-Desert",
+    "original": "Military Elbow Pads Patriot (Desert)",
+    "translation": "军用“爱国者”护臂 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionLower_Patriot_Light-Green",
+    "original": "Military Elbow Pads Patriot (Green)",
+    "translation": "军用“爱国者”护臂 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionLower_Patriot_Light-White",
+    "original": "Military Elbow Pads Patriot (White)",
+    "translation": "军用“爱国者”护臂 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionLower_Vanguard_Heavy-Black",
+    "original": "Military Elbow Pads Vanguard (Black)",
+    "translation": "军用“先锋”护臂 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionLower_Vanguard_Heavy-Desert",
+    "original": "Military Elbow Pads Vanguard (Desert)",
+    "translation": "军用“先锋”护臂 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionLower_Vanguard_Heavy-Green",
+    "original": "Military Elbow Pads Vanguard (Green)",
+    "translation": "军用“先锋”护臂 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionLower_Vanguard_Heavy-White",
+    "original": "Military Elbow Pads Vanguard (White)",
+    "translation": "军用“先锋”护臂 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionUpper_Defender_Medium-Black",
+    "original": "Military Pauldrons Defender (Black)",
+    "translation": "军用“守护者”护肩 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionUpper_Defender_Medium-Desert",
+    "original": "Military Pauldrons Defender (Desert)",
+    "translation": "军用“守护者”护肩 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionUpper_Defender_Medium-Green",
+    "original": "Military Pauldrons Defender (Green)",
+    "translation": "军用“守护者”护肩 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionUpper_Defender_Medium-Press",
+    "original": "Press Pauldrons Defender",
+    "translation": "战地记者“守护者”护肩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionUpper_Defender_Medium-White",
+    "original": "Military Pauldrons Defender (White)",
+    "translation": "军用“守护者”护肩 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionUpper_Patriot_Light-Black",
+    "original": "Military Pauldrons Patriot (Black)",
+    "translation": "军用“爱国者”护肩 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionUpper_Patriot_Light-Desert",
+    "original": "Military Pauldrons Patriot (Desert)",
+    "translation": "军用“爱国者”护肩 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionUpper_Patriot_Light-Green",
+    "original": "Military Pauldrons Patriot (Green)",
+    "translation": "军用“爱国者”护肩 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionUpper_Patriot_Light-White",
+    "original": "Military Pauldrons Patriot (White)",
+    "translation": "军用“爱国者”护肩 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionUpper_Vanguard_Heavy-Black",
+    "original": "Military Pauldrons Vanguard (Black)",
+    "translation": "军用“先锋”护肩 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionUpper_Vanguard_Heavy-Desert",
+    "original": "Military Pauldrons Vanguard (Desert)",
+    "translation": "军用“先锋”护肩 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionUpper_Vanguard_Heavy-Green",
+    "original": "Military Pauldrons Vanguard (Green)",
+    "translation": "军用“先锋”护肩 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionUpper_Vanguard_Heavy-White",
+    "original": "Military Pauldrons Vanguard (White)",
+    "translation": "军用“先锋”护肩 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Colossus_VeryLarge-Black",
+    "original": "Military Backpack Colossus (Black)",
+    "translation": "军用“巨像”背包 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Colossus_VeryLarge-Black_Tight",
+    "original": "Military Backpack Colossus (Black)",
+    "translation": "军用“巨像”背包 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Colossus_VeryLarge-Desert",
+    "original": "Military Backpack Colossus (Desert)",
+    "translation": "军用“巨像”背包 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Colossus_VeryLarge-Desert_Tight",
+    "original": "Military Backpack Colossus (Desert)",
+    "translation": "军用“巨像”背包 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Colossus_VeryLarge-Green",
+    "original": "Military Backpack Colossus (Green)",
+    "translation": "军用“巨像”背包 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Colossus_VeryLarge-Green_Tight",
+    "original": "Military Backpack Colossus (Green)",
+    "translation": "军用“巨像”背包 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Colossus_VeryLarge-White",
+    "original": "Military Backpack Colossus (White)",
+    "translation": "军用“巨像”背包 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Colossus_VeryLarge-White_Tight",
+    "original": "Military Backpack Colossus (White)",
+    "translation": "军用“巨像”背包 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Echo_Radio-Black",
+    "original": "Military Backpack Echo (Black)",
+    "translation": "军用“回声电台”背包 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Echo_Radio-Black_Tight",
+    "original": "Military Backpack Echo (Black)",
+    "translation": "军用“回声电台”背包 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Echo_Radio-Desert",
+    "original": "Military Backpack Echo (Desert)",
+    "translation": "军用“回声电台”背包 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Echo_Radio-Desert_Tight",
+    "original": "Military Backpack Echo (Desert)",
+    "translation": "军用“回声电台”背包 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Echo_Radio-Green",
+    "original": "Military Backpack Echo (Green)",
+    "translation": "军用“回声电台”背包 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Echo_Radio-Green_Tight",
+    "original": "Military Backpack Echo (Green)",
+    "translation": "军用“回声电台”背包 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Echo_Radio-White",
+    "original": "Military Backpack Echo (White)",
+    "translation": "军用“回声电台”背包 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Echo_Radio-White_Tight",
+    "original": "Military Backpack Echo (White)",
+    "translation": "军用“回声电台”背包 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Pocket_Small-Black",
+    "original": "Military Backpack Pocket (Black)",
+    "translation": "军用“口袋”背包 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Pocket_Small-Black_Tight",
+    "original": "Military Backpack Pocket (Black)",
+    "translation": "军用“口袋”背包 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Pocket_Small-Desert",
+    "original": "Military Backpack Pocket (Desert)",
+    "translation": "军用“口袋”背包 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Pocket_Small-Desert_Tight",
+    "original": "Military Backpack Pocket (Desert)",
+    "translation": "军用“口袋”背包 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Pocket_Small-Green",
+    "original": "Military Backpack Pocket (Green)",
+    "translation": "军用“口袋”背包 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Pocket_Small-Green_Tight",
+    "original": "Military Backpack Pocket (Green)",
+    "translation": "军用“口袋”背包 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Pocket_Small-White",
+    "original": "Military Backpack Pocket (White)",
+    "translation": "军用“口袋”背包 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Pocket_Small-White_Tight",
+    "original": "Military Backpack Pocket (White)",
+    "translation": "军用“口袋”背包 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Ranger_Large-Black",
+    "original": "Military Backpack Ranger (Black)",
+    "translation": "军用“游侠”背包 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Ranger_Large-Black_Tight",
+    "original": "Military Backpack Ranger (Black)",
+    "translation": "军用“游侠”背包 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Ranger_Large-Desert",
+    "original": "Military Backpack Ranger (Desert)",
+    "translation": "军用“游侠”背包 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Ranger_Large-Desert_Tight",
+    "original": "Military Backpack Ranger (Desert)",
+    "translation": "军用“游侠”背包 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Ranger_Large-Green",
+    "original": "Military Backpack Ranger (Green)",
+    "translation": "军用“游侠”背包 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Ranger_Large-Green_Tight",
+    "original": "Military Backpack Ranger (Green)",
+    "translation": "军用“游侠”背包 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Ranger_Large-White",
+    "original": "Military Backpack Ranger (White)",
+    "translation": "军用“游侠”背包 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Ranger_Large-White_Tight",
+    "original": "Military Backpack Ranger (White)",
+    "translation": "军用“游侠”背包 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Strategist_Medium-Black",
+    "original": "Military Backpack Strategist (Black)",
+    "translation": "军用“战略家”背包 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Strategist_Medium-Black_Tight",
+    "original": "Military Backpack Strategist (Black)",
+    "translation": "军用“战略家”背包 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Strategist_Medium-Desert",
+    "original": "Military Backpack Strategist (Desert)",
+    "translation": "军用“战略家”背包 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Strategist_Medium-Desert_Tight",
+    "original": "Military Backpack Strategist (Desert)",
+    "translation": "军用“战略家”背包 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Strategist_Medium-Green",
+    "original": "Military Backpack Strategist (Green)",
+    "translation": "军用“战略家”背包 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Strategist_Medium-Green_Tight",
+    "original": "Military Backpack Strategist (Green)",
+    "translation": "军用“战略家”背包 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Strategist_Medium-White",
+    "original": "Military Backpack Strategist (White)",
+    "translation": "军用“战略家”背包 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Strategist_Medium-White_Tight",
+    "original": "Military Backpack Strategist (White)",
+    "translation": "军用“战略家”背包 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagBack_StormPack_Large-Black",
+    "original": "Military Storm Pack Large (Black)",
+    "translation": "军用大型突击背包 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagBack_StormPack_Large-Desert",
+    "original": "Military Storm Pack Large (Desert)",
+    "translation": "军用大型突击背包 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagBack_StormPack_Large-Green",
+    "original": "Military Storm Pack Large (Green)",
+    "translation": "军用大型突击背包 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagBack_StormPack_Large-Medic",
+    "original": "Military Storm Pack Large (Medic)",
+    "translation": "军用大型突击医疗背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagBack_StormPack_Large-White",
+    "original": "Military Storm Pack Large (White)",
+    "translation": "军用大型突击背包 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagBack_StormPack_Medium-Black",
+    "original": "Military Storm Pack Medium (Black)",
+    "translation": "军用中型突击背包 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagBack_StormPack_Medium-Desert",
+    "original": "Military Storm Pack Medium (Desert)",
+    "translation": "军用中型突击背包 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagBack_StormPack_Medium-Green",
+    "original": "Military Storm Pack Medium (Green)",
+    "translation": "军用中型突击背包 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagBack_StormPack_Medium-Medic",
+    "original": "Military Storm Pack Medium (Medic)",
+    "translation": "军用中型突击医疗背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagBack_StormPack_Medium-White",
+    "original": "Military Storm Pack Medium (White)",
+    "translation": "军用中型突击背包 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagBack_StormPack_Small-Black",
+    "original": "Military Storm Pack Small (Black)",
+    "translation": "军用小型突击背包 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagBack_StormPack_Small-Desert",
+    "original": "Military Storm Pack Small (Desert)",
+    "translation": "军用小型突击背包 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagBack_StormPack_Small-Green",
+    "original": "Military Storm Pack Small (Green)",
+    "translation": "军用小型突击背包 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagBack_StormPack_Small-Medic",
+    "original": "Military Storm Pack Small (Medic)",
+    "translation": "军用小型突击医疗背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagBack_StormPack_Small-White",
+    "original": "Military Storm Pack Small (White)",
+    "translation": "军用小型突击背包 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagFront_ChestPouches_Large-Black",
+    "original": "Military Chest Pouches Large (Black)",
+    "translation": "军用大型前胸包 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagFront_ChestPouches_Large-Desert",
+    "original": "Military Chest Pouches Large (Desert)",
+    "translation": "军用大型前胸包 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagFront_ChestPouches_Large-Green",
+    "original": "Military Chest Pouches Large (Green)",
+    "translation": "军用大型前胸包 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagFront_ChestPouches_Large-White",
+    "original": "Military Chest Pouches Large (White)",
+    "translation": "军用大型前胸包 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagFront_ChestPouches_Medium-Black",
+    "original": "Military Chest Pouches Medium (Black)",
+    "translation": "军用中型前胸包 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagFront_ChestPouches_Medium-Desert",
+    "original": "Military Chest Pouches Medium (Desert)",
+    "translation": "军用中型前胸包 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagFront_ChestPouches_Medium-Green",
+    "original": "Military Chest Pouches Medium (Green)",
+    "translation": "军用中型前胸包 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagFront_ChestPouches_Medium-White",
+    "original": "Military Chest Pouches Medium (White)",
+    "translation": "军用中型前胸包 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagFront_ChestPouches_Small-Black",
+    "original": "Military Chest Pouches Small (Black)",
+    "translation": "军用小型前胸包 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagFront_ChestPouches_Small-Desert",
+    "original": "Military Chest Pouches Small (Desert)",
+    "translation": "军用小型前胸包 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagFront_ChestPouches_Small-Green",
+    "original": "Military Chest Pouches Small (Green)",
+    "translation": "军用小型前胸包 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagFront_ChestPouches_Small-White",
+    "original": "Military Chest Pouches Small (White)",
+    "translation": "军用小型前胸包 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Small-Black_ArmorLeft",
+    "original": "Military MagSecure Hip Pouch (Black)",
+    "translation": "军用弹匣固定腿包 (黑-左腿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Small-Black_ArmorRight",
+    "original": "Military MagSecure Hip Pouch (Black)",
+    "translation": "军用弹匣固定腿包 (黑-右腿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Small-Black_Left",
+    "original": "Military MagSecure Hip Pouch (Black)",
+    "translation": "军用弹匣固定腿包 (黑-左)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Small-Black_Right",
+    "original": "Military MagSecure Hip Pouch (Black)",
+    "translation": "军用弹匣固定腿包 (黑-右)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Small-Desert_ArmorLeft",
+    "original": "Military MagSecure Hip Pouch (Desert)",
+    "translation": "军用弹匣固定腿包 (黄-左腿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Small-Desert_ArmorRight",
+    "original": "Military MagSecure Hip Pouch (Desert)",
+    "translation": "军用弹匣固定腿包 (黄-右腿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Small-Desert_Left",
+    "original": "Military MagSecure Hip Pouch (Desert)",
+    "translation": "军用弹匣固定腿包 (黄-左)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Small-Desert_Right",
+    "original": "Military MagSecure Hip Pouch (Desert)",
+    "translation": "军用弹匣固定腿包 (黄-右)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Small-Green_ArmorLeft",
+    "original": "Military MagSecure Hip Pouch (Green)",
+    "translation": "军用弹匣固定腿包 (绿-左腿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Small-Green_ArmorRight",
+    "original": "Military MagSecure Hip Pouch (Green)",
+    "translation": "军用弹匣固定腿包 (绿-右腿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Small-Green_Left",
+    "original": "Military MagSecure Hip Pouch (Green)",
+    "translation": "军用弹匣固定腿包 (绿-左)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Small-Green_Right",
+    "original": "Military MagSecure Hip Pouch (Green)",
+    "translation": "军用弹匣固定腿包 (绿-右)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Small-White_ArmorLeft",
+    "original": "Military MagSecure Hip Pouch (White)",
+    "translation": "军用弹匣固定腿包 (白-左腿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Small-White_ArmorRight",
+    "original": "Military MagSecure Hip Pouch (White)",
+    "translation": "军用弹匣固定腿包 (白-右腿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Small-White_Left",
+    "original": "Military MagSecure Hip Pouch (White)",
+    "translation": "军用弹匣固定腿包 (白-左)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Small-White_Right",
+    "original": "Military MagSecure Hip Pouch (White)",
+    "translation": "军用弹匣固定腿包 (白-右)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-Black_ArmorLeft",
+    "original": "Military Utility Hip Pouch (Black)",
+    "translation": "军用多功能腿包 (黑-左腿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-Black_ArmorRight",
+    "original": "Military Utility Hip Pouch (Black)",
+    "translation": "军用多功能腿包 (黑-右腿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-Black_Left",
+    "original": "Military Utility Hip Pouch (Black)",
+    "translation": "军用多功能腿包 (黑-左)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-Black_Right",
+    "original": "Military Utility Hip Pouch (Black)",
+    "translation": "军用多功能腿包 (黑-右)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-Desert_ArmorLeft",
+    "original": "Military Utility Hip Pouch (Desert)",
+    "translation": "军用多功能腿包 (黄-左腿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-Desert_ArmorRight",
+    "original": "Military Utility Hip Pouch (Desert)",
+    "translation": "军用多功能腿包 (黄-右腿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-Desert_Left",
+    "original": "Military Utility Hip Pouch (Desert)",
+    "translation": "军用多功能腿包 (黄-左)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-Desert_Right",
+    "original": "Military Utility Hip Pouch (Desert)",
+    "translation": "军用多功能腿包 (黄-右)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-Green_ArmorLeft",
+    "original": "Military Utility Hip Pouch (Green)",
+    "translation": "军用多功能腿包 (绿-左腿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-Green_ArmorRight",
+    "original": "Military Utility Hip Pouch (Green)",
+    "translation": "军用多功能腿包 (绿-右腿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-Green_Left",
+    "original": "Military Utility Hip Pouch (Green)",
+    "translation": "军用多功能腿包 (绿-左)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-Green_Right",
+    "original": "Military Utility Hip Pouch (Green)",
+    "translation": "军用多功能腿包 (绿-右)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-Medic_ArmorLeft",
+    "original": "Military Utility Hip Pouch (Medic)",
+    "translation": "军用医疗多功能腿包 (医疗款-左腿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-Medic_ArmorRight",
+    "original": "Military Utility Hip Pouch (Medic)",
+    "translation": "军用医疗多功能腿包 (医疗款-右腿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-Medic_Left",
+    "original": "Military Utility Hip Pouch (Medic)",
+    "translation": "军用医疗多功能腿包 (医疗款-左)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-Medic_Right",
+    "original": "Military Utility Hip Pouch (Medic)",
+    "translation": "军用医疗多功能腿包 (医疗款-右)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-White_ArmorLeft",
+    "original": "Military Utility Hip Pouch (White)",
+    "translation": "军用多功能腿包 (白-左腿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-White_ArmorRight",
+    "original": "Military Utility Hip Pouch (White)",
+    "translation": "军用多功能腿包 (白-右腿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-White_Left",
+    "original": "Military Utility Hip Pouch (White)",
+    "translation": "军用多功能腿包 (白-左)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-White_Right",
+    "original": "Military Utility Hip Pouch (White)",
+    "translation": "军用多功能腿包 (白-右)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BulletproofVest_Defender_Medium-Black",
+    "original": "Military BulletproofVest Defender (Black)",
+    "translation": "军用“守护者”防弹背心 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BulletproofVest_Defender_Medium-Desert",
+    "original": "Military BulletproofVest Defender (Desert)",
+    "translation": "军用“守护者”防弹背心 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BulletproofVest_Defender_Medium-Green",
+    "original": "Military BulletproofVest Defender (Green)",
+    "translation": "军用“守护者”防弹背心 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BulletproofVest_Defender_Medium-White",
+    "original": "Military BulletproofVest Defender (White)",
+    "translation": "军用“守护者”防弹背心 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BulletproofVest_Patriot_Light-Black",
+    "original": "Military BulletproofVest Patriot (Black)",
+    "translation": "军用“爱国者”防弹背心 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BulletproofVest_Patriot_Light-Desert",
+    "original": "Military BulletproofVest Patriot (Desert)",
+    "translation": "军用“爱国者”防弹背心 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BulletproofVest_Patriot_Light-Green",
+    "original": "Military BulletproofVest Patriot (Green)",
+    "translation": "军用“爱国者”防弹背心 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BulletproofVest_Patriot_Light-Press",
+    "original": "Press BulletproofVest Patriot",
+    "translation": "战地记者“爱国者”防弹背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BulletproofVest_Patriot_Light-White",
+    "original": "Military BulletproofVest Patriot (White)",
+    "translation": "军用“爱国者”防弹背心 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BulletproofVest_Vanguard_Heavy-Black",
+    "original": "Military BulletproofVest Vanguard (Black)",
+    "translation": "军用“先锋”防弹背心 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BulletproofVest_Vanguard_Heavy-Desert",
+    "original": "Military BulletproofVest Vanguard (Desert)",
+    "translation": "军用“先锋”防弹背心 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BulletproofVest_Vanguard_Heavy-Green",
+    "original": "Military BulletproofVest Vanguard (Green)",
+    "translation": "军用“先锋”防弹背心 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BulletproofVest_Vanguard_Heavy-White",
+    "original": "Military BulletproofVest Vanguard (White)",
+    "translation": "军用“先锋”防弹背心 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_FullHelmet_Vanguard-Black",
+    "original": "Military Helmet Vanguard (Black)",
+    "translation": "军用“先锋”全盔 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_FullHelmet_Vanguard-Desert",
+    "original": "Military Helmet Vanguard (Desert)",
+    "translation": "军用“先锋”全盔 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_FullHelmet_Vanguard-Green",
+    "original": "Military Helmet Vanguard (Green)",
+    "translation": "军用“先锋”全盔 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_FullHelmet_Vanguard-White",
+    "original": "Military Helmet Vanguard (White)",
+    "translation": "军用“先锋”全盔 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Glasses_ShatterShield",
+    "original": "Military ShatterShield Goggles",
+    "translation": "军用防碎护目镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Gloves_GripFingerless-Black",
+    "original": "Military Grip Fingerless Gloves (Black)",
+    "translation": "军用防滑无指手套 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Gloves_GripFingerless-Desert",
+    "original": "Military Grip Fingerless Gloves (Desert)",
+    "translation": "军用防滑无指手套 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Gloves_GripFingerless-Green",
+    "original": "Military Grip Fingerless Gloves (Green)",
+    "translation": "军用防滑无指手套 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Gloves_GripFingerless-White",
+    "original": "Military Grip Fingerless Gloves (White)",
+    "translation": "军用防滑无指手套 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Gloves_Grips-Black",
+    "original": "Military Grips Gloves (Black)",
+    "translation": "军用防滑手套 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Gloves_Grips-Desert",
+    "original": "Military Grips Gloves (Desert)",
+    "translation": "军用防滑手套 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Gloves_Grips-Green",
+    "original": "Military Grips Gloves (Green)",
+    "translation": "军用防滑手套 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Gloves_Grips-White",
+    "original": "Military Grips Gloves (White)",
+    "translation": "军用防滑手套 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Hat_BaseballCapM-Black",
+    "original": "Military Baseball Cap (Black)",
+    "translation": "军用棒球帽 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Hat_BaseballCapM-Desert",
+    "original": "Military Baseball Cap (Desert)",
+    "translation": "军用棒球帽 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Hat_BaseballCapM-Green",
+    "original": "Military Baseball Cap (Green)",
+    "translation": "军用棒球帽 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Hat_BaseballCapM-White",
+    "original": "Military Baseball Cap (White)",
+    "translation": "军用棒球帽 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Hat_Beret-Black",
+    "original": "Military Beret (Black)",
+    "translation": "军用贝雷帽 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Hat_Beret-Desert",
+    "original": "Military Beret (Desert)",
+    "translation": "军用贝雷帽 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Hat_Beret-Green",
+    "original": "Military Beret (Green)",
+    "translation": "军用贝雷帽 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Hat_Beret-Red",
+    "original": "Military Beret (Red)",
+    "translation": "军用贝雷帽 (红)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Hat_Beret-White",
+    "original": "Military Beret (White)",
+    "translation": "军用贝雷帽 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Hat_WarComms-Black",
+    "original": "Military Active Headphones WarComms (Black)",
+    "translation": "军用有源通讯耳机 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Hat_WarComms-Desert",
+    "original": "Military Active Headphones WarComms (Desert)",
+    "translation": "军用有源通讯耳机 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Hat_WarComms-Green",
+    "original": "Military Active Headphones WarComms (Green)",
+    "translation": "军用有源通讯耳机 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Hat_WarComms-White",
+    "original": "Military Active Headphones WarComms (White)",
+    "translation": "军用有源通讯耳机 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Helmet_Defender-Black",
+    "original": "Military Helmet Defender (Black)",
+    "translation": "军用“守护者”头盔 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Helmet_Defender-Black_NoBelts",
+    "original": "Military Helmet Defender (Black)",
+    "translation": "军用“守护者”头盔 (黑-无绑带)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Helmet_Defender-Desert",
+    "original": "Military Helmet Defender (Desert)",
+    "translation": "军用“守护者”头盔 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Helmet_Defender-Desert_NoBelts",
+    "original": "Military Helmet Defender (Desert)",
+    "translation": "军用“守护者”头盔 (黄-无绑带)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Helmet_Defender-Green",
+    "original": "Military Helmet Defender (Green)",
+    "translation": "军用“守护者”头盔 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Helmet_Defender-Green_NoBelts",
+    "original": "Military Helmet Defender (Green)",
+    "translation": "军用“守护者”头盔 (绿-无绑带)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Helmet_Defender-White",
+    "original": "Military Helmet Defender (White)",
+    "translation": "军用“守护者”头盔 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Helmet_Defender-White_NoBelts",
+    "original": "Military Helmet Defender (White)",
+    "translation": "军用“守护者”头盔 (白-无绑带)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Helmet_Patriot-Black",
+    "original": "Military Helmet Patriot (Black)",
+    "translation": "军用“爱国者”头盔 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Helmet_Patriot-Black_NoBelts",
+    "original": "Military Helmet Patriot (Black)",
+    "translation": "军用“爱国者”头盔 (黑-无绑带)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Helmet_Patriot-Desert",
+    "original": "Military Helmet Patriot (Desert)",
+    "translation": "军用“爱国者”头盔 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Helmet_Patriot-Desert_NoBelts",
+    "original": "Military Helmet Patriot (Desert)",
+    "translation": "军用“爱国者”头盔 (黄-无绑带)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Helmet_Patriot-Green",
+    "original": "Military Helmet Patriot (Green)",
+    "translation": "军用“爱国者”头盔 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Helmet_Patriot-Green_NoBelts",
+    "original": "Military Helmet Patriot (Green)",
+    "translation": "军用“爱国者”头盔 (绿-无绑带)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Helmet_Patriot-Press",
+    "original": "Press Helmet",
+    "translation": "战地记者头盔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Helmet_Patriot-Press_NoBelts",
+    "original": "Press Helmet",
+    "translation": "战地记者头盔 (无绑带)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Helmet_Patriot-White",
+    "original": "Military Helmet Patriot (White)",
+    "translation": "军用“爱国者”头盔 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Helmet_Patriot-White_NoBelts",
+    "original": "Military Helmet Patriot (White)",
+    "translation": "军用“爱国者”头盔 (白-无绑带)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-Black_BeltLeft",
+    "original": "Military Holster Defender (Black)",
+    "translation": "军用“守护者”枪套 (黑-左腰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-Black_BeltRight",
+    "original": "Military Holster Defender (Black)",
+    "translation": "军用“守护者”枪套 (黑-右腰带)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-Black_HipArmorLeft",
+    "original": "Military Holster Defender (Black)",
+    "translation": "军用“守护者”枪套 (黑-左髋)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-Black_HipArmorRight",
+    "original": "Military Holster Defender (Black)",
+    "translation": "军用“守护者”枪套 (黑-右髋)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-Black_HipLeft",
+    "original": "Military Holster Defender (Black)",
+    "translation": "军用“守护者”枪套 (黑-左髋部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-Black_HipRight",
+    "original": "Military Holster Defender (Black)",
+    "translation": "军用“守护者”枪套 (黑-右髋部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-Desert_BeltLeft",
+    "original": "Military Holster Defender (Desert)",
+    "translation": "军用“守护者”枪套 (黄-左腰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-Desert_BeltRight",
+    "original": "Military Holster Defender (Desert)",
+    "translation": "军用“守护者”枪套 (黄-右腰带)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-Desert_HipArmorLeft",
+    "original": "Military Holster Defender (Desert)",
+    "translation": "军用“守护者”枪套 (黄-左髋)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-Desert_HipArmorRight",
+    "original": "Military Holster Defender (Desert)",
+    "translation": "军用“守护者”枪套 (黄-右髋)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-Desert_HipLeft",
+    "original": "Military Holster Defender (Desert)",
+    "translation": "军用“守护者”枪套 (黄-左髋部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-Desert_HipRight",
+    "original": "Military Holster Defender (Desert)",
+    "translation": "军用“守护者”枪套 (黄-右髋部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-Green_BeltLeft",
+    "original": "Military Holster Defender (Green)",
+    "translation": "军用“守护者”枪套 (绿-左腰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-Green_BeltRight",
+    "original": "Military Holster Defender (Green)",
+    "translation": "军用“守护者”枪套 (绿-右腰带)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-Green_HipArmorLeft",
+    "original": "Military Holster Defender (Green)",
+    "translation": "军用“守护者”枪套 (绿-左髋)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-Green_HipArmorRight",
+    "original": "Military Holster Defender (Green)",
+    "translation": "军用“守护者”枪套 (绿-右髋)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-Green_HipLeft",
+    "original": "Military Holster Defender (Green)",
+    "translation": "军用“守护者”枪套 (绿-左髋部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-Green_HipRight",
+    "original": "Military Holster Defender (Green)",
+    "translation": "军用“守护者”枪套 (绿-右髋部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-White_BeltLeft",
+    "original": "Military Holster Defender (White)",
+    "translation": "军用“守护者”枪套 (白-左腰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-White_BeltRight",
+    "original": "Military Holster Defender (White)",
+    "translation": "军用“守护者”枪套 (白-右腰带)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-White_HipArmorLeft",
+    "original": "Military Holster Defender (White)",
+    "translation": "军用“守护者”枪套 (白-左髋)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-White_HipArmorRight",
+    "original": "Military Holster Defender (White)",
+    "translation": "军用“守护者”枪套 (白-右髋)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-White_HipLeft",
+    "original": "Military Holster Defender (White)",
+    "translation": "军用“守护者”枪套 (白-左髋部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-White_HipRight",
+    "original": "Military Holster Defender (White)",
+    "translation": "军用“守护者”枪套 (白-右髋部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Classic-Black",
+    "original": "Military Jacket (Black)",
+    "translation": "军用经典夹克 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Classic-Black_Open",
+    "original": "Military Jacket (Black)",
+    "translation": "军用经典夹克 (黑-敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Classic-Black_OpenRolledUpSleeves",
+    "original": "Military Jacket (Black)",
+    "translation": "军用经典夹克 (黑-敞开且挽起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Classic-Black_RolledUpSleeves",
+    "original": "Military Jacket (Black)",
+    "translation": "军用经典夹克 (黑-挽起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Classic-Desert",
+    "original": "Military Jacket (Desert)",
+    "translation": "军用经典夹克 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Classic-Desert_Open",
+    "original": "Military Jacket (Desert)",
+    "translation": "军用经典夹克 (黄-敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Classic-Desert_OpenRolledUpSleeves",
+    "original": "Military Jacket (Desert)",
+    "translation": "军用经典款夹克 (黄-敞开且挽起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Classic-Desert_RolledUpSleeves",
+    "original": "Military Jacket (Desert)",
+    "translation": "军用经典款夹克 (黄-挽起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Classic-Green",
+    "original": "Military Jacket (Green)",
+    "translation": "军用经典夹克 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Classic-Green_Open",
+    "original": "Military Jacket (Green)",
+    "translation": "军用经典夹克 (绿-敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Classic-Green_OpenRolledUpSleeves",
+    "original": "Military Jacket (Green)",
+    "translation": "军用经典款夹克 (绿-敞开且挽起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Classic-Green_RolledUpSleeves",
+    "original": "Military Jacket (Green)",
+    "translation": "军用经典款夹克 (绿-挽起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Classic-White",
+    "original": "Military Jacket (White)",
+    "translation": "军用经典夹克 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Classic-White_Open",
+    "original": "Military Jacket (White)",
+    "translation": "军用经典夹克 (白-敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Classic-White_OpenRolledUpSleeves",
+    "original": "Military Jacket (White)",
+    "translation": "军用经典夹克 (白-敞开且挽起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Classic-White_RolledUpSleeves",
+    "original": "Military Jacket (White)",
+    "translation": "军用经典夹克 (白-挽起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Lightweight-Black",
+    "original": "Military Lightweight Jacket (Black)",
+    "translation": "军用轻便夹克 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Lightweight-Black_Open",
+    "original": "Military Lightweight Jacket (Black)",
+    "translation": "军用轻便夹克 (黑-敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Lightweight-Black_OpenRolledUpSleeves",
+    "original": "Military Lightweight Jacket (Black)",
+    "translation": "军用轻便夹克 (黑-敞开且挽起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Lightweight-Black_RolledUpSleeves",
+    "original": "Military Lightweight Jacket (Black)",
+    "translation": "军用轻便夹克 (黑-挽起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Lightweight-Desert",
+    "original": "Military Lightweight Jacket (Desert)",
+    "translation": "军用轻便夹克 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Lightweight-Desert_Open",
+    "original": "Military Lightweight Jacket (Desert)",
+    "translation": "军用轻便夹克 (黄-敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Lightweight-Desert_OpenRolledUpSleeves",
+    "original": "Military Lightweight Jacket (Desert)",
+    "translation": "军用轻便款夹克 (黄-敞开且挽起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Lightweight-Desert_RolledUpSleeves",
+    "original": "Military Lightweight Jacket (Desert)",
+    "translation": "军用轻便款夹克 (黄-挽起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Lightweight-Green",
+    "original": "Military Lightweight Jacket (Green)",
+    "translation": "军用轻便夹克 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Lightweight-Green_Open",
+    "original": "Military Lightweight Jacket (Green)",
+    "translation": "军用轻便夹克 (绿-敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Lightweight-Green_OpenRolledUpSleeves",
+    "original": "Military Lightweight Jacket (Green)",
+    "translation": "军用轻便款夹克 (绿-敞开且挽起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Lightweight-Green_RolledUpSleeves",
+    "original": "Military Lightweight Jacket (Green)",
+    "translation": "军用轻便款夹克 (绿-挽起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Lightweight-White",
+    "original": "Military Lightweight Jacket (White)",
+    "translation": "军用轻便夹克 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Lightweight-White_Open",
+    "original": "Military Lightweight Jacket (White)",
+    "translation": "军用轻便夹克 (白-敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Lightweight-White_OpenRolledUpSleeves",
+    "original": "Military Lightweight Jacket (White)",
+    "translation": "军用轻便夹克 (白-敞开且挽起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Lightweight-White_RolledUpSleeves",
+    "original": "Military Lightweight Jacket (White)",
+    "translation": "军用轻便夹克 (白-挽起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_WinterHood-Black_DOWN",
+    "original": "Military Winter Jacket (Black)",
+    "translation": "军用冬季夹克 (黑-兜帽放下)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_WinterHood-Black_DOWN_Open",
+    "original": "Military Winter Jacket (Black)",
+    "translation": "军用冬季夹克 (黑-兜帽放下且敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_WinterHood-Black_Up",
+    "original": "Military Winter Jacket (Black)",
+    "translation": "军用冬季夹克 (黑-兜帽竖起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_WinterHood-Black_Up_Open",
+    "original": "Military Winter Jacket (Black)",
+    "translation": "军用冬季夹克 (黑-兜帽竖起且敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_WinterHood-Desert_DOWN",
+    "original": "Military Winter Jacket (Desert)",
+    "translation": "军用冬季夹克 (黄-兜帽放下)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_WinterHood-Desert_DOWN_Open",
+    "original": "Military Winter Jacket (Desert)",
+    "translation": "军用冬季夹克 (黄-兜帽放下且敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_WinterHood-Desert_Up",
+    "original": "Military Winter Jacket (Desert)",
+    "translation": "军用冬季夹克 (黄-兜帽竖起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_WinterHood-Desert_Up_Open",
+    "original": "Military Winter Jacket (Desert)",
+    "translation": "军用冬季夹克 (黄-兜帽竖起且敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_WinterHood-Green_DOWN",
+    "original": "Military Winter Jacket (Green)",
+    "translation": "军用冬季夹克 (绿-兜帽放下)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_WinterHood-Green_DOWN_Open",
+    "original": "Military Winter Jacket (Green)",
+    "translation": "军用冬季夹克 (绿-兜帽放下且敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_WinterHood-Green_Up",
+    "original": "Military Winter Jacket (Green)",
+    "translation": "军用冬季带夹克 (绿-兜帽竖起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_WinterHood-Green_Up_Open",
+    "original": "Military Winter Jacket (Green)",
+    "translation": "军用冬季夹克 (绿-兜帽竖起且敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_WinterHood-White_DOWN",
+    "original": "Military Winter Jacket (White)",
+    "translation": "军用冬季夹克 (白-兜帽放下)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_WinterHood-White_DOWN_Open",
+    "original": "Military Winter Jacket (White)",
+    "translation": "军用冬季夹克 (白-兜帽放下且敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_WinterHood-White_Up",
+    "original": "Military Winter Jacket (White)",
+    "translation": "军用冬季夹克 (白-兜帽竖起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_WinterHood-White_Up_Open",
+    "original": "Military Winter Jacket (White)",
+    "translation": "军用冬季夹克 (白-兜帽竖起且敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionLower_Defender_Medium-Black",
+    "original": "Military Shin Guards Defender (Black)",
+    "translation": "军用“守护者”中型护胫 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionLower_Defender_Medium-Desert",
+    "original": "Military Shin Guards Defender (Desert)",
+    "translation": "军用“守护者”中型护胫 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionLower_Defender_Medium-Green",
+    "original": "Military Shin Guards Defender (Green)",
+    "translation": "军用“守护者”中型护胫 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionLower_Defender_Medium-White",
+    "original": "Military Shin Guards Defender (White)",
+    "translation": "军用“守护者”中型护胫 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionLower_Patriot_Light-Black",
+    "original": "Military Shin Guards Patriot (Black)",
+    "translation": "军用“爱国者”轻型护胫 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionLower_Patriot_Light-Desert",
+    "original": "Military Shin Guards Patriot (Desert)",
+    "translation": "军用“爱国者”轻型护胫 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionLower_Patriot_Light-Green",
+    "original": "Military Shin Guards Patriot (Green)",
+    "translation": "军用“爱国者”轻型护胫 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionLower_Patriot_Light-White",
+    "original": "Military Shin Guards Patriot (White)",
+    "translation": "军用“爱国者”轻型护胫 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionLower_Vanguard_Heavy-Black",
+    "original": "Military Shin Guards Vanguard (Black)",
+    "translation": "军用“先锋”重型护胫 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionLower_Vanguard_Heavy-Desert",
+    "original": "Military Shin Guards Vanguard (Desert)",
+    "translation": "军用“先锋”重型护胫 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionLower_Vanguard_Heavy-Green",
+    "original": "Military Shin Guards Vanguard (Green)",
+    "translation": "军用“先锋”重型护胫 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionLower_Vanguard_Heavy-White",
+    "original": "Military Shin Guards Vanguard (White)",
+    "translation": "军用“先锋”重型护胫 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionUpper_Defender_Medium-Black",
+    "original": "Military Thigh Guards Defender (Black)",
+    "translation": "军用“守护者”中型大腿护具 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionUpper_Defender_Medium-Desert",
+    "original": "Military Thigh Guards Defender (Desert)",
+    "translation": "军用“守护者”中型大腿护具 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionUpper_Defender_Medium-Green",
+    "original": "Military Thigh Guards Defender (Green)",
+    "translation": "军用“守护者”中型大腿护具 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionUpper_Defender_Medium-Press",
+    "original": "Press Thigh Guards Defender",
+    "translation": "战地记者“守护者”大腿护具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionUpper_Defender_Medium-White",
+    "original": "Military Thigh Guards Defender (White)",
+    "translation": "军用“守护者”中型大腿护具 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionUpper_Patriot_Light-Black",
+    "original": "Military Thigh Guards Patriot (Black)",
+    "translation": "军用“爱国者”轻型大腿护具 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionUpper_Patriot_Light-Desert",
+    "original": "Military Thigh Guards Patriot (Desert)",
+    "translation": "军用“爱国者”轻型大腿护具 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionUpper_Patriot_Light-Green",
+    "original": "Military Thigh Guards Patriot (Green)",
+    "translation": "军用“爱国者”轻型大腿护具 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionUpper_Patriot_Light-White",
+    "original": "Military Thigh Guards Patriot (White)",
+    "translation": "军用“爱国者”轻型大腿护具 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionUpper_Vanguard_Heavy-Black",
+    "original": "Military Thigh Guards Vanguard (Black)",
+    "translation": "军用“先锋”重型大腿护具 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionUpper_Vanguard_Heavy-Desert",
+    "original": "Military Thigh Guards Vanguard (Desert)",
+    "translation": "军用“先锋”重型大腿护具 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionUpper_Vanguard_Heavy-Green",
+    "original": "Military Thigh Guards Vanguard (Green)",
+    "translation": "军用“先锋”重型大腿护具 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionUpper_Vanguard_Heavy-White",
+    "original": "Military Thigh Guards Vanguard (White)",
+    "translation": "军用“先锋”重型大腿护具 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_MaskHelmet_GasMask-M80",
+    "original": "Military Gas Mask M80",
+    "translation": "M80 防毒面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Mask_Balaclava1-Black",
+    "original": "Military Balaclava 1 Hole (Black)",
+    "translation": "军用单孔巴拉克拉瓦面罩 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Mask_Balaclava1-Desert",
+    "original": "Military Balaclava 1 Hole (Desert)",
+    "translation": "军用单孔巴拉克拉瓦面罩 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Mask_Balaclava1-Green",
+    "original": "Military Balaclava 1 Hole (Green)",
+    "translation": "军用单孔巴拉克拉瓦面罩 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Mask_Balaclava1-White",
+    "original": "Military Balaclava 1 Hole (White)",
+    "translation": "军用单孔巴拉克拉瓦面罩 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Mask_Balaclava2-Black",
+    "original": "Military Balaclava 2 Hole (Black)",
+    "translation": "军用双孔巴拉克拉瓦面罩 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Mask_Balaclava2-Desert",
+    "original": "Military Balaclava 2 Hole (Desert)",
+    "translation": "军用双孔巴拉克拉瓦面罩 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Mask_Balaclava2-Green",
+    "original": "Military Balaclava 2 Hole (Green)",
+    "translation": "军用双孔巴拉克拉瓦面罩 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Mask_Balaclava2-White",
+    "original": "Military Balaclava 2 Hole (White)",
+    "translation": "军用双孔巴拉克拉瓦面罩 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Mask_Balaclava3-Black",
+    "original": "Military Balaclava 3 Hole (Black)",
+    "translation": "军用三孔巴拉克拉瓦面罩 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Mask_Balaclava3-Desert",
+    "original": "Military Balaclava 3 Hole (Desert)",
+    "translation": "军用三孔巴拉克拉瓦面罩 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Mask_Balaclava3-Green",
+    "original": "Military Balaclava 3 Hole (Green)",
+    "translation": "军用三孔巴拉克拉瓦面罩 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Mask_Balaclava3-White",
+    "original": "Military Balaclava 3 Hole (White)",
+    "translation": "军用三孔巴拉克拉瓦面罩 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Mask_BandanaMask-Black",
+    "original": "Military Bandana Mask (Black)",
+    "translation": "军用头巾式面罩 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Mask_BandanaMask-Desert",
+    "original": "Military Bandana Mask (Desert)",
+    "translation": "军用头巾式面罩 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Mask_BandanaMask-Green",
+    "original": "Military Bandana Mask (Green)",
+    "translation": "军用头巾式面罩 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Mask_BandanaMask-White",
+    "original": "Military Bandana Mask (White)",
+    "translation": "军用头巾式面罩 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Capri-Black",
+    "original": "Military Capri Pants (Black)",
+    "translation": "军用七分裤 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Capri-Desert",
+    "original": "Military Capri Pants (Desert)",
+    "translation": "军用七分裤 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Capri-Green",
+    "original": "Military Capri Pants (Green)",
+    "translation": "军用七分裤 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Capri-White",
+    "original": "Military Capri Pants (White)",
+    "translation": "军用七分裤 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_CapriSkinny-Black",
+    "original": "Military Capri Skinny Pants (Black)",
+    "translation": "军用修身七分裤 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_CapriSkinny-Desert",
+    "original": "Military Capri Skinny Pants (Desert)",
+    "translation": "军用修身七分裤 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_CapriSkinny-Green",
+    "original": "Military Capri Skinny Pants (Green)",
+    "translation": "军用修身七分裤 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_CapriSkinny-White",
+    "original": "Military Capri Skinny Pants (White)",
+    "translation": "军用修身七分裤 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Cargo-Black",
+    "original": "Military Cargo Pants (Black)",
+    "translation": "军用工装裤 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Cargo-Black_RollUp",
+    "original": "Military Cargo Pants (Black)",
+    "translation": "军用工装裤 (黑-卷起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Cargo-Black_Tuck",
+    "original": "Military Cargo Pants (Black)",
+    "translation": "军用工装裤 (黑-塞入)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Cargo-Desert",
+    "original": "Military Cargo Pants (Desert)",
+    "translation": "军用工装裤 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Cargo-Desert_RollUp",
+    "original": "Military Cargo Pants (Desert)",
+    "translation": "军用工装裤 (黄-卷起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Cargo-Desert_Tuck",
+    "original": "Military Cargo Pants (Desert)",
+    "translation": "军用工装裤 (黄-塞入)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Cargo-Green",
+    "original": "Military Cargo Pants (Green)",
+    "translation": "军用工装裤 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Cargo-Green_RollUp",
+    "original": "Military Cargo Pants (Green)",
+    "translation": "军用工装裤 (绿-卷起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Cargo-Green_Tuck",
+    "original": "Military Cargo Pants (Green)",
+    "translation": "军用工装裤 (绿-塞入)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Cargo-White",
+    "original": "Military Cargo Pants (White)",
+    "translation": "军用工装裤 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Cargo-White_RollUp",
+    "original": "Military Cargo Pants (White)",
+    "translation": "军用工装裤 (白-卷起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Cargo-White_Tuck",
+    "original": "Military Cargo Pants (White)",
+    "translation": "军用工装裤 (白-塞入)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Classic-Black",
+    "original": "Military Pants (Black)",
+    "translation": "军用经典长裤 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Classic-Black_RollUp",
+    "original": "Military Pants (Black)",
+    "translation": "军用经典长裤 (黑-卷起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Classic-Black_Tuck",
+    "original": "Military Pants (Black)",
+    "translation": "军用经典长裤 (黑-塞入)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Classic-Desert",
+    "original": "Military Pants (Desert)",
+    "translation": "军用经典长裤 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Classic-Desert_RollUp",
+    "original": "Military Pants (Desert)",
+    "translation": "军用经典长裤 (黄-卷起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Classic-Desert_Tuck",
+    "original": "Military Pants (Desert)",
+    "translation": "军用经典长裤 (黄-塞入)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Classic-Green",
+    "original": "Military Pants (Green)",
+    "translation": "军用经典长裤 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Classic-Green_RollUp",
+    "original": "Military Pants (Green)",
+    "translation": "军用经典长裤 (绿-卷起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Classic-Green_Tuck",
+    "original": "Military Pants (Green)",
+    "translation": "军用经典长裤 (绿-塞入)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Classic-White",
+    "original": "Military Pants (White)",
+    "translation": "军用经典长裤 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Classic-White_RollUp",
+    "original": "Military Pants (White)",
+    "translation": "军用经典长裤 (白-卷起)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Classic-White_Tuck",
+    "original": "Military Pants (White)",
+    "translation": "军用经典长裤 (白-塞入)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_KneeLengthShorts-Black",
+    "original": "Military Knee-Length Shorts (Black)",
+    "translation": "军用及膝短裤 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_KneeLengthShorts-Desert",
+    "original": "Military Knee-Length Shorts (Desert)",
+    "translation": "军用齐膝短裤 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_KneeLengthShorts-Green",
+    "original": "Military Knee-Length Shorts (Green)",
+    "translation": "军用齐膝短裤 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_KneeLengthShorts-White",
+    "original": "Military Knee-Length Shorts (White)",
+    "translation": "军用齐膝短裤 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_KneeLengthShortsSkinny-Black",
+    "original": "Military Knee-Length Shorts Skinny (Black)",
+    "translation": "军用修身齐膝短裤 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_KneeLengthShortsSkinny-Desert",
+    "original": "Military Knee-Length Shorts Skinny (Desert)",
+    "translation": "军用修身齐膝短裤 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_KneeLengthShortsSkinny-Green",
+    "original": "Military Knee-Length Shorts Skinny (Green)",
+    "translation": "军用修身齐膝短裤 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_KneeLengthShortsSkinny-White",
+    "original": "Military Knee-Length Shorts Skinny (White)",
+    "translation": "军用修身齐膝短裤 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Shorts-Black",
+    "original": "Military Shorts (Black)",
+    "translation": "军用短裤 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Shorts-Desert",
+    "original": "Military Shorts (Desert)",
+    "translation": "军用短裤 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Shorts-Green",
+    "original": "Military Shorts (Green)",
+    "translation": "军用短裤 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Shorts-White",
+    "original": "Military Shorts (White)",
+    "translation": "军用短裤 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_ShortsCargo-Black",
+    "original": "Military Shorts Cargo (Black)",
+    "translation": "军用工装短裤 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_ShortsCargo-Desert",
+    "original": "Military Shorts Cargo (Desert)",
+    "translation": "军用工装短裤 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_ShortsCargo-Green",
+    "original": "Military Shorts Cargo (Green)",
+    "translation": "军用工装短裤 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_ShortsCargo-White",
+    "original": "Military Shorts Cargo (White)",
+    "translation": "军用工装短裤 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_ShortsMini-Black",
+    "original": "Military Mini Shorts (Black)",
+    "translation": "军用迷你短裤 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_ShortsMini-Desert",
+    "original": "Military Mini Shorts (Desert)",
+    "translation": "军用迷你短裤 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_ShortsMini-Green",
+    "original": "Military Mini Shorts (Green)",
+    "translation": "军用迷你短裤 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_ShortsMini-White",
+    "original": "Military Mini Shorts (White)",
+    "translation": "军用迷你短裤 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Skinny-Black",
+    "original": "Military Skinny Pants (Black)",
+    "translation": "军用修身长裤 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Skinny-Desert",
+    "original": "Military Skinny Pants (Desert)",
+    "translation": "军用修身长裤 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Skinny-Green",
+    "original": "Military Skinny Pants (Green)",
+    "translation": "军用修身长裤 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Skinny-White",
+    "original": "Military Skinny Pants (White)",
+    "translation": "军用修身长裤 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-Black_Back",
+    "original": "Military Sheath Defender (Black)",
+    "translation": "军用“守护者”刀鞘 (黑-背部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-Black_BeltLeft",
+    "original": "Military Sheath Defender (Black)",
+    "translation": "军用“守护者”刀鞘 (黑-左腰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-Black_BeltRight",
+    "original": "Military Sheath Defender (Black)",
+    "translation": "军用“守护者”刀鞘 (黑-右腰带)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-Black_HipArmorLeft",
+    "original": "Military Sheath Defender (Black)",
+    "translation": "军用“守护者”刀鞘 (黑-左腿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-Black_HipArmorRight",
+    "original": "Military Sheath Defender (Black)",
+    "translation": "军用“守护者”刀鞘 (黑-右腿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-Black_HipLeft",
+    "original": "Military Sheath Defender (Black)",
+    "translation": "军用“守护者”刀鞘 (黑-左髋)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-Black_HipRight",
+    "original": "Military Sheath Defender (Black)",
+    "translation": "军用“守护者”刀鞘 (黑-右髋)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-Desert_Back",
+    "original": "Military Sheath Defender (Desert)",
+    "translation": "军用“守护者”刀鞘 (黄-背部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-Desert_BeltLeft",
+    "original": "Military Sheath Defender (Desert)",
+    "translation": "军用“守护者”刀鞘 (黄-左腰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-Desert_BeltRight",
+    "original": "Military Sheath Defender (Desert)",
+    "translation": "军用“守护者”刀鞘 (黄-右腰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-Desert_HipArmorLeft",
+    "original": "Military Sheath Defender (Desert)",
+    "translation": "军用“守护者”刀鞘 (黄-左腿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-Desert_HipArmorRight",
+    "original": "Military Sheath Defender (Desert)",
+    "translation": "军用“守护者”刀鞘 (黄-右腿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-Desert_HipLeft",
+    "original": "Military Sheath Defender (Desert)",
+    "translation": "军用“守护者”刀鞘 (黄-左髋)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-Desert_HipRight",
+    "original": "Military Sheath Defender (Desert)",
+    "translation": "军用“守护者”刀鞘 (黄-右髋)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-Green_Back",
+    "original": "Military Sheath Defender (Green)",
+    "translation": "军用“守护者”刀鞘 (绿-背部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-Green_BeltLeft",
+    "original": "Military Sheath Defender (Green)",
+    "translation": "军用“守护者”刀鞘 (绿-左腰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-Green_BeltRight",
+    "original": "Military Sheath Defender (Green)",
+    "translation": "军用“守护者”刀鞘 (绿-右腰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-Green_HipArmorLeft",
+    "original": "Military Sheath Defender (Green)",
+    "translation": "军用“守护者”刀鞘 (绿-左腿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-Green_HipArmorRight",
+    "original": "Military Sheath Defender (Green)",
+    "translation": "军用“守护者”刀鞘 (绿-右腿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-Green_HipLeft",
+    "original": "Military Sheath Defender (Green)",
+    "translation": "军用“守护者”刀鞘 (绿-左髋)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-Green_HipRight",
+    "original": "Military Sheath Defender (Green)",
+    "translation": "军用“守护者”刀鞘 (绿-右髋)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-White_Back",
+    "original": "Military Sheath Defender (White)",
+    "translation": "军用“守护者”刀鞘 (白-背部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-White_BeltLeft",
+    "original": "Military Sheath Defender (White)",
+    "translation": "军用“守护者”刀鞘 (白-左腰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-White_BeltRight",
+    "original": "Military Sheath Defender (White)",
+    "translation": "军用“守护者”刀鞘 (白-右腰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-White_HipArmorLeft",
+    "original": "Military Sheath Defender (White)",
+    "translation": "军用“守护者”刀鞘 (白-左腿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-White_HipArmorRight",
+    "original": "Military Sheath Defender (White)",
+    "translation": "军用“守护者”刀鞘 (白-右腿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-White_HipLeft",
+    "original": "Military Sheath Defender (White)",
+    "translation": "军用“守护者”刀鞘 (白-左髋)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Sheath_Defender-White_HipRight",
+    "original": "Military Sheath Defender (White)",
+    "translation": "军用“守护者”刀鞘 (白-右髋)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Shirt_Classic-Black",
+    "original": "Military Shirt (Black)",
+    "translation": "军用经典衬衫 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Shirt_Classic-Desert",
+    "original": "Military Shirt (Desert)",
+    "translation": "军用经典衬衫 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Shirt_Classic-Green",
+    "original": "Military Shirt (Green)",
+    "translation": "军用经典衬衫 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Shirt_Classic-White",
+    "original": "Military Shirt (White)",
+    "translation": "军用经典衬衫 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Shirt_ShortSleeveShirt-Black",
+    "original": "Military Short Sleeve Shirt (Black)",
+    "translation": "军用短袖衬衫 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Shirt_ShortSleeveShirt-Desert",
+    "original": "Military Short Sleeve Shirt (Desert)",
+    "translation": "军用短袖衬衫 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Shirt_ShortSleeveShirt-Green",
+    "original": "Military Short Sleeve Shirt (Green)",
+    "translation": "军用短袖衬衫 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Shirt_ShortSleeveShirt-White",
+    "original": "Military Short Sleeve Shirt (White)",
+    "translation": "军用短袖衬衫 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Shoes_Boots-Black",
+    "original": "Military Boots (Black)",
+    "translation": "军用靴子 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Shoes_Boots-Desert",
+    "original": "Military Boots (Desert)",
+    "translation": "军用靴子 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Shoes_Boots-Green",
+    "original": "Military Boots (Green)",
+    "translation": "军用靴子 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Shoes_Boots-White",
+    "original": "Military Boots (White)",
+    "translation": "军用靴子 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Shoes_TacticalBoots-Black",
+    "original": "Military Tactical Boots (Black)",
+    "translation": "军用战术靴子 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Shoes_TacticalBoots-Desert",
+    "original": "Military Tactical Boots (Desert)",
+    "translation": "军用战术靴子 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Shoes_TacticalBoots-Green",
+    "original": "Military Tactical Boots (Green)",
+    "translation": "军用战术靴子 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Shoes_TacticalBoots-White",
+    "original": "Military Tactical Boots (White)",
+    "translation": "军用战术靴子 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Skirt_KnifePleated-Black",
+    "original": "Military Knife Pleated Skirt (Black)",
+    "translation": "军用刀褶裙 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Skirt_KnifePleated-Desert",
+    "original": "Military Knife Pleated Skirt (Desert)",
+    "translation": "军用刀褶裙 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Skirt_KnifePleated-Green",
+    "original": "Military Knife Pleated Skirt (Green)",
+    "translation": "军用刀褶裙 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Skirt_KnifePleated-Press",
+    "original": "Press Knife Pleated Skirt",
+    "translation": "战地记者刀褶裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Skirt_KnifePleated-White",
+    "original": "Military Knife Pleated Skirt (White)",
+    "translation": "军用刀褶裙 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Skirt_KnifePleatedMini-Black",
+    "original": "Military Knife Pleated Mini Skirt (Black)",
+    "translation": "军用迷你刀褶裙 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Skirt_KnifePleatedMini-Desert",
+    "original": "Military Knife Pleated Mini Skirt (Desert)",
+    "translation": "军用迷你刀褶裙 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Skirt_KnifePleatedMini-Green",
+    "original": "Military Knife Pleated Mini Skirt (Green)",
+    "translation": "军用迷你刀褶裙 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Skirt_KnifePleatedMini-Press",
+    "original": "Press Knife Pleated Mini Skirt",
+    "translation": "战地记者迷你刀褶裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Skirt_KnifePleatedMini-White",
+    "original": "Military Knife Pleated Mini Skirt (White)",
+    "translation": "军用迷你刀褶裙 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Skirt_KnifePleatedShort-Black",
+    "original": "Military Knife Pleated Short Skirt (Black)",
+    "translation": "军用短刀褶裙 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Skirt_KnifePleatedShort-Desert",
+    "original": "Military Knife Pleated Short Skirt (Desert)",
+    "translation": "军用短刀褶裙 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Skirt_KnifePleatedShort-Green",
+    "original": "Military Knife Pleated Short Skirt (Green)",
+    "translation": "军用短刀褶裙 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Skirt_KnifePleatedShort-Press",
+    "original": "Press Knife Pleated Short Skirt",
+    "translation": "战地记者短刀褶裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Skirt_KnifePleatedShort-White",
+    "original": "Military Knife Pleated Short Skirt (White)",
+    "translation": "军用短刀褶裙 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Stockings-Black",
+    "original": "Military Stockings (Black)",
+    "translation": "军用长袜 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Stockings-Desert",
+    "original": "Military Stockings (Desert)",
+    "translation": "军用长袜 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Stockings-Green",
+    "original": "Military Stockings (Green)",
+    "translation": "军用长袜 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Stockings-Press",
+    "original": "Press Stockings",
+    "translation": "战地记者长袜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Stockings-White",
+    "original": "Military Stockings (White)",
+    "translation": "军用长袜 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_LongSleeve-Black",
+    "original": "Military Long Sleeve T-Shirt (Black)",
+    "translation": "军用长袖 T 恤 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_LongSleeve-Black_Man",
+    "original": "Military Long Sleeve T-Shirt (Black)",
+    "translation": "军用男士长袖 T 恤 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_LongSleeve-Desert",
+    "original": "Military Long Sleeve T-Shirt (Desert)",
+    "translation": "军用长袖 T 恤 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_LongSleeve-Desert_Man",
+    "original": "Military Long Sleeve T-Shirt (Desert)",
+    "translation": "军用男士长袖 T 恤 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_LongSleeve-Green",
+    "original": "Military Long Sleeve T-Shirt (Green)",
+    "translation": "军用长袖 T 恤 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_LongSleeve-Green_Man",
+    "original": "Military Long Sleeve T-Shirt (Green)",
+    "translation": "军用男士长袖 T 恤 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_LongSleeve-White",
+    "original": "Military Long Sleeve T-Shirt (White)",
+    "translation": "军用长袖 T 恤 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_LongSleeve-White_Man",
+    "original": "Military Long Sleeve T-Shirt (White)",
+    "translation": "军用男士长袖 T 恤 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_LongSleeveShort-Black",
+    "original": "Military Short Long Sleeve T-Shirt (Black)",
+    "translation": "军用长袖短 T 恤 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_LongSleeveShort-Desert",
+    "original": "Military Short Long Sleeve T-Shirt (Desert)",
+    "translation": "军用长袖短 T 恤 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_LongSleeveShort-Green",
+    "original": "Military Short Long Sleeve T-Shirt (Green)",
+    "translation": "军用长袖短 T 恤 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_LongSleeveShort-White",
+    "original": "Military Short Long Sleeve T-Shirt (White)",
+    "translation": "军用长袖短 T 恤 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_Neckholder-Black",
+    "original": "Military Neckholder Shirt (Black)",
+    "translation": "军用护颈衬衫 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_Neckholder-Desert",
+    "original": "Military Neckholder Shirt (Desert)",
+    "translation": "军用护颈衬衫 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_Neckholder-Green",
+    "original": "Military Neckholder Shirt (Green)",
+    "translation": "军用护颈衬衫 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_Neckholder-White",
+    "original": "Military Neckholder Shirt (White)",
+    "translation": "军用护颈衬衫 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_NeckholderShort-Black",
+    "original": "Military Short Neckholder Shirt (Black)",
+    "translation": "军用短款护颈衬衫 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_NeckholderShort-Desert",
+    "original": "Military Short Neckholder Shirt (Desert)",
+    "translation": "军用短款护颈衬衫 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_NeckholderShort-Green",
+    "original": "Military Short Neckholder Shirt (Green)",
+    "translation": "军用短款护颈衬衫 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_NeckholderShort-White",
+    "original": "Military Short Neckholder Shirt (White)",
+    "translation": "军用短款护颈衬衫 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_OneShoulder-Black",
+    "original": "Military One Shoulder Shirt (Black)",
+    "translation": "军用单肩衬衫 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_OneShoulder-Black_Man",
+    "original": "Military One Shoulder Shirt (Black)",
+    "translation": "军用男士单肩衬衫 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_OneShoulder-Desert",
+    "original": "Military One Shoulder Shirt (Desert)",
+    "translation": "军用单肩衬衫 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_OneShoulder-Desert_Man",
+    "original": "Military One Shoulder Shirt (Desert)",
+    "translation": "军用男士单肩衬衫 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_OneShoulder-Green",
+    "original": "Military One Shoulder Shirt (Green)",
+    "translation": "军用单肩衬衫 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_OneShoulder-Green_Man",
+    "original": "Military One Shoulder Shirt (Green)",
+    "translation": "军用男士单肩衬衫 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_OneShoulder-White",
+    "original": "Military One Shoulder Shirt (White)",
+    "translation": "军用单肩衬衫 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_OneShoulder-White_Man",
+    "original": "Military One Shoulder Shirt (White)",
+    "translation": "军用男士单肩衬衫 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_OneShoulderShort-Black",
+    "original": "Military Short One Shoulder Shirt (Black)",
+    "translation": "军用单肩短衬衫 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_OneShoulderShort-Desert",
+    "original": "Military Short One Shoulder Shirt (Desert)",
+    "translation": "军用单肩短衬衫 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_OneShoulderShort-Green",
+    "original": "Military Short One Shoulder Shirt (Green)",
+    "translation": "军用单肩短衬衫 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_OneShoulderShort-White",
+    "original": "Military Short One Shoulder Shirt (White)",
+    "translation": "军用单肩短衬衫 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_Sleeveless-Black",
+    "original": "Military Sleeveless Shirt (Black)",
+    "translation": "军用无袖 T 恤 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_Sleeveless-Black_Man",
+    "original": "Military Sleeveless Shirt (Black)",
+    "translation": "军用男士无袖 T 恤 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_Sleeveless-Desert",
+    "original": "Military Sleeveless Shirt (Desert)",
+    "translation": "军用无袖 T 恤 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_Sleeveless-Desert_Man",
+    "original": "Military Sleeveless Shirt (Desert)",
+    "translation": "军用男士无袖 T 恤 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_Sleeveless-Green",
+    "original": "Military Sleeveless Shirt (Green)",
+    "translation": "军用无袖 T 恤 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_Sleeveless-Green_Man",
+    "original": "Military Sleeveless Shirt (Green)",
+    "translation": "军用男士无袖 T 恤 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_Sleeveless-White",
+    "original": "Military Sleeveless Shirt (White)",
+    "translation": "军用无袖 T 恤 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_Sleeveless-White_Man",
+    "original": "Military Sleeveless Shirt (White)",
+    "translation": "军用男士无袖 T 恤 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_SleevelessShort-Black",
+    "original": "Military Short Sleeveless Shirt (Black)",
+    "translation": "军用无袖短 T 恤 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_SleevelessShort-Desert",
+    "original": "Military Short Sleeveless Shirt (Desert)",
+    "translation": "军用无袖短 T 恤 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_SleevelessShort-Green",
+    "original": "Military Short Sleeveless Shirt (Green)",
+    "translation": "军用无袖短 T 恤 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_SleevelessShort-White",
+    "original": "Military Short Sleeveless Shirt (White)",
+    "translation": "军用无袖短 T 恤 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_TShirt-Black",
+    "original": "Military T-Shirt (Black)",
+    "translation": "军用 T 恤 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_TShirt-Black_Man",
+    "original": "Military T-Shirt (Black)",
+    "translation": "军用男士 T 恤 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_TShirt-Desert",
+    "original": "Military T-Shirt (Desert)",
+    "translation": "军用 T 恤 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_TShirt-Desert_Man",
+    "original": "Military T-Shirt (Desert)",
+    "translation": "军用男士 T 恤 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_TShirt-Green",
+    "original": "Military T-Shirt (Green)",
+    "translation": "军用 T 恤 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_TShirt-Green_Man",
+    "original": "Military T-Shirt (Green)",
+    "translation": "军用男士 T 恤 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_TShirt-White",
+    "original": "Military T-Shirt (White)",
+    "translation": "军用 T 恤 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_TShirt-White_Man",
+    "original": "Military T-Shirt (White)",
+    "translation": "军用男士 T 恤 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_TShirtShort-Black",
+    "original": "Military Short T-Shirt (Black)",
+    "translation": "军用短 T 恤 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_TShirtShort-Desert",
+    "original": "Military Short T-Shirt (Desert)",
+    "translation": "军用短 T 恤 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_TShirtShort-Green",
+    "original": "Military Short T-Shirt (Green)",
+    "translation": "军用短 T 恤 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_TShirtShort-White",
+    "original": "Military Short T-Shirt (White)",
+    "translation": "军用短 T 恤 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_TankTop-Black",
+    "original": "Military Tank Top (Black)",
+    "translation": "军用背心 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_TankTop-Desert",
+    "original": "Military Tank Top (Desert)",
+    "translation": "军用背心 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_TankTop-Green",
+    "original": "Military Tank Top (Green)",
+    "translation": "军用背心 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_TankTop-White",
+    "original": "Military Tank Top (White)",
+    "translation": "军用背心 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_TankTopShort-Black",
+    "original": "Military Short Tank Top (Black)",
+    "translation": "军用短背心 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_TankTopShort-Desert",
+    "original": "Military Short Tank Top (Desert)",
+    "translation": "军用短背心 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_TankTopShort-Green",
+    "original": "Military Short Tank Top (Green)",
+    "translation": "军用短背心 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_TShirt_TankTopShort-White",
+    "original": "Military Short Tank Top (White)",
+    "translation": "军用短背心 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ThermalUnderwear-Black",
+    "original": "Military Thermal Underwear (Black)",
+    "translation": "军用保暖内衣 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ThermalUnderwear-Desert",
+    "original": "Military Thermal Underwear (Desert)",
+    "translation": "军用保暖内衣 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ThermalUnderwear-Green",
+    "original": "Military Thermal Underwear (Green)",
+    "translation": "军用保暖内衣 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ThermalUnderwear-White",
+    "original": "Military Thermal Underwear (White)",
+    "translation": "军用保暖内衣 (白)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1",
+    "original": "KATTAJ1 Military Pack",
+    "translation": "KATTAJ1军事装备包",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_Balaclava",
+    "original": "Balaclava Spawn Chances",
+    "translation": "面罩生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_Balaclava_tooltip",
+    "original": "Defines spawn chances for balaclavas and bandana in containers",
+    "translation": "设置容器中生成巴拉克拉瓦头套和围巾的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_BlackGearedZombiesDefenderArmy",
+    "original": "Black Defender Geared Zombies Spawn Chances - Mlitary Zones",
+    "translation": "黑色防御者装备僵尸生成几率 - 军事区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_BlackGearedZombiesDefenderArmy_tooltip",
+    "original": "Specifies the probability of encountering Zombies in Black Defender Gear at Military Bases",
+    "translation": "设置在军事基地遇到黑色防御者装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_BlackGearedZombiesDefenderDefault",
+    "original": "Black Defender Geared Zombies Spawn Chances - Default  Zones",
+    "translation": "黑色防御者装备僵尸生成几率 - 普通区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_BlackGearedZombiesDefenderDefault_tooltip",
+    "original": "Defines spawn chances for Zombies in Black Defender Gear at Default Zones. This setting determines whether KATTAJ1 Zeds can be encountered in cities, forests, or essentially any location where regular zombies can be found.",
+    "translation": "设置在普通区域 (城市、森林等)遇到黑色防御者装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_BlackGearedZombiesDefenderSecretBase",
+    "original": "Black Defender Geared Zombies Spawn Chances - Secret Base",
+    "translation": "黑色防御者装备僵尸生成几率 - 秘密基地",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_BlackGearedZombiesDefenderSecretBase_tooltip",
+    "original": "Defines spawn chances for Zombies in Black Defender Gear at Secret Base",
+    "translation": "设置在秘密基地遇到黑色防御者装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_BlackGearedZombiesPatriotArmy",
+    "original": "Black Patriot Geared Zombies Spawn Chances - Mlitary Zones",
+    "translation": "黑色爱国者装备僵尸生成几率 - 军事区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_BlackGearedZombiesPatriotArmy_tooltip",
+    "original": "Specifies the probability of encountering Zombies in Black Patriot Gear at Military Bases",
+    "translation": "设置在军事基地遇到黑色爱国者装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_BlackGearedZombiesPatriotDefault",
+    "original": "Black Patriot Geared Zombies Spawn Chances - Default  Zones",
+    "translation": "黑色爱国者装备僵尸生成几率 - 普通区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_BlackGearedZombiesPatriotDefault_tooltip",
+    "original": "Defines spawn chances for Zombies in Black Patriot Gear at Default Zones. This setting determines whether KATTAJ1 Zeds can be encountered in cities, forests, or essentially any location where regular zombies can be found.",
+    "translation": "设置在普通区域 (城市、森林等)遇到黑色爱国者装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_BlackGearedZombiesPatriotSecretBase",
+    "original": "Black Patriot Geared Zombies Spawn Chances - Secret Base",
+    "translation": "黑色爱国者装备僵尸生成几率 - 秘密基地",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_BlackGearedZombiesPatriotSecretBase_tooltip",
+    "original": "Defines spawn chances for Zombies in Black Patriot Gear at Secret Base",
+    "translation": "设置在秘密基地遇到黑色爱国者装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_BlackGearedZombiesVanguardArmy",
+    "original": "Black Vanguard Geared Zombies Spawn Chances - Mlitary Zones",
+    "translation": "黑色先锋装备僵尸生成几率 - 军事区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_BlackGearedZombiesVanguardArmy_tooltip",
+    "original": "Specifies the probability of encountering Zombies in Black Vanguard Gear at Military Bases",
+    "translation": "设置在军事基地遇到黑色先锋装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_BlackGearedZombiesVanguardDefault",
+    "original": "Black Vanguard Geared Zombies Spawn Chances - Default  Zones",
+    "translation": "黑色先锋装备僵尸生成几率 - 普通区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_BlackGearedZombiesVanguardDefault_tooltip",
+    "original": "Defines spawn chances for Zombies in Black Vanguard Gear at Default Zones. This setting determines whether KATTAJ1 Zeds can be encountered in cities, forests, or essentially any location where regular zombies can be found.",
+    "translation": "设置在普通区域 (城市、森林等)遇到黑色先锋装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_BlackGearedZombiesVanguardSecretBase",
+    "original": "Black Vanguard Geared Zombies Spawn Chances - Secret Base",
+    "translation": "黑色先锋装备僵尸生成几率 - 秘密基地",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_BlackGearedZombiesVanguardSecretBase_tooltip",
+    "original": "Defines spawn chances for Zombies in Black Vanguard Gear at Secret Base",
+    "translation": "设置在秘密基地遇到黑色先锋装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_BootsShoes",
+    "original": "Boots Spawn Chances",
+    "translation": "军靴生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_BootsShoes_tooltip",
+    "original": "Defines spawn chances for boots, tactical boots in containers",
+    "translation": "设置容器中生成各种军靴和战术鞋的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_Category1",
+    "original": "... Category: Zombie Spawn Chances - Military Zones ...",
+    "translation": "...分类: 军事区域僵尸生成几率...",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_Category10",
+    "original": "... Category: Zombie Spawn Chances - Secret Base ...",
+    "translation": "...分类: 秘密基地僵尸生成几率...",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_Category10_tooltip",
+    "original": "Does Nothing. Just name of category that separates categories",
+    "translation": "无实际功能。仅用于分隔不同分类的类别名称",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_Category1_tooltip",
+    "original": "Does Nothing. Just name of category that separates categories",
+    "translation": "无实际功能。仅用于分隔不同分类的类别名称",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_Category2",
+    "original": "... Category: Enable/Disable Specific Gear Color Spawns for Containers ...",
+    "translation": "...分类: 装备生成控制...",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_Category2_tooltip",
+    "original": "Does Nothing. Just name of category that separates categories",
+    "translation": "无实际功能。仅用于分隔不同分类的类别名称",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_Category3",
+    "original": "... Category: Sets Spawn Chances for items in Containers ...",
+    "translation": "...分类: 装备生成几率...",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_Category3_tooltip",
+    "original": "Does Nothing. Just name of category that separates categories",
+    "translation": "无实际功能。仅用于分隔不同分类的类别名称",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_Category4",
+    "original": "... Category: Backpacks Spawn Chances for items in Containers ...",
+    "translation": "...分类: 背包生成几率...",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_Category4_tooltip",
+    "original": "Does Nothing. Just name of category that separates categories",
+    "translation": "无实际功能。仅用于分隔不同分类的类别名称",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_Category5",
+    "original": "... Category: Stormpacks Spawn Chances for items in Containers ...",
+    "translation": "...分类: 战术包生成几率...",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_Category5_tooltip",
+    "original": "Does Nothing. Just name of category that separates categories",
+    "translation": "无实际功能。仅用于分隔不同分类的类别名称",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_Category6",
+    "original": "... Category: Chest Pouches Spawn Chances for items in Containers ...",
+    "translation": "...分类: 战术胸挂生成几率...",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_Category6_tooltip",
+    "original": "Does Nothing. Just name of category that separates categories",
+    "translation": "无实际功能。仅用于分隔不同分类的类别名称",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_Category7",
+    "original": "... Category: Hip Pouches Spawn Chances for items in Containers ...",
+    "translation": "...分类: 战术腰包生成几率...",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_Category7_tooltip",
+    "original": "Does Nothing. Just name of category that separates categories",
+    "translation": "无实际功能。仅用于分隔不同分类的类别名称",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_Category8",
+    "original": "... Category: Other Items and Clothing Spawn Chances for items in Containers100 ...",
+    "translation": "...分类: 其他装备生成几率...",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_Category8_tooltip",
+    "original": "Does Nothing. Just name of category that separates categories",
+    "translation": "无实际功能。仅用于分隔不同分类的类别名称",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_Category9",
+    "original": "... Category: Zombie Spawn Chances - Default Zones ...",
+    "translation": "...分类: 普通区域僵尸生成几率...",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_Category9_tooltip",
+    "original": "Does Nothing. Just name of category that separates categories",
+    "translation": "无实际功能。仅用于分隔不同分类的类别名称",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_ColossusBackpack",
+    "original": "Colossus Backpack Spawn Chances",
+    "translation": "巨型战术背包生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_ColossusBackpack_tooltip",
+    "original": "<IMAGE:media/textures/Item_Military_Backpack_Colossus_VeryLarge-WhitePlain.png> <LINE> Defines spawn chances for Colossus backpack in containers. 2.5E-4 = 0.00025. Feel free to put here number bigger or lower without using E",
+    "translation": "设置容器中生成巨型战术背包的几率 (2.5E-4=0.00025，可自由调整数值)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_DefenderGear",
+    "original": "Defender Gear Spawn Chances",
+    "translation": "防御者装备生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_DefenderGear_tooltip",
+    "original": "<IMAGE:media/textures/Item_Military_Helmet_Defender-WhitePlain.png> <LINE> Defines spawn chances for Defender gear: helmet, arms upper protection, arms, lower protection, bulletproof vest, legs upper protection, legs lower potection in containers",
+    "translation": "设置容器中生成防御者装备 (头盔、护臂、防弹衣等)的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_DesertGearedZombiesDefenderArmy",
+    "original": "Desert Defender Geared Zombies Spawn Chances - Mlitary Zones",
+    "translation": "沙漠防御者装备僵尸生成几率 - 军事区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_DesertGearedZombiesDefenderArmy_tooltip",
+    "original": "Specifies the probability of encountering Zombies in Desert Defender Gear at Military Bases",
+    "translation": "设置在军事基地遇到沙漠防御者装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_DesertGearedZombiesDefenderDefault",
+    "original": "Desert Defender Geared Zombies Spawn Chances - Default  Zones",
+    "translation": "沙漠防御者装备僵尸生成几率 - 普通区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_DesertGearedZombiesDefenderDefault_tooltip",
+    "original": "Defines spawn chances for Zombies in Desert Defender Gear at Default Zones. This setting determines whether KATTAJ1 Zeds can be encountered in cities, forests, or essentially any location where regular zombies can be found.",
+    "translation": "设置在普通区域遇到沙漠防御者装备僵尸的概率。此设置决定了是否可以在城市、森林或任何常规僵尸可能出现的地点遇到KATTAJ1模组的僵尸。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_DesertGearedZombiesDefenderSecretBase",
+    "original": "Desert Defender Geared Zombies Spawn Chances - Secret Base",
+    "translation": "沙漠防御者装备僵尸生成几率 - 秘密基地",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_DesertGearedZombiesDefenderSecretBase_tooltip",
+    "original": "Defines spawn chances for Zombies in Desert Defender Gear at Secret Base",
+    "translation": "设置在秘密基地遇到沙漠防御者装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_DesertGearedZombiesPatriotArmy",
+    "original": "Desert Patriot Geared Zombies Spawn Chances - Mlitary Zones",
+    "translation": "沙漠爱国者装备僵尸生成几率 - 军事区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_DesertGearedZombiesPatriotArmy_tooltip",
+    "original": "Specifies the probability of encountering Zombies in Desert Patriot Gear at Military Bases",
+    "translation": "设置在军事基地遇到沙漠爱国者装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_DesertGearedZombiesPatriotDefault",
+    "original": "Desert Patriot Geared Zombies Spawn Chances - Default  Zones",
+    "translation": "沙漠爱国者装备僵尸生成几率 - 普通区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_DesertGearedZombiesPatriotDefault_tooltip",
+    "original": "Defines spawn chances for Zombies in Desert Patriot Gear at Default Zones. This setting determines whether KATTAJ1 Zeds can be encountered in cities, forests, or essentially any location where regular zombies can be found.",
+    "translation": "设置在普通区域遇到沙漠爱国者装备僵尸的概率。此设置决定了是否可以在城市、森林或任何常规僵尸可能出现的地点遇到KATTAJ1模组的僵尸。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_DesertGearedZombiesPatriotSecretBase",
+    "original": "Desert Patriot Geared Zombies Spawn Chances - Secret Base",
+    "translation": "沙漠爱国者装备僵尸生成几率 - 秘密基地",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_DesertGearedZombiesPatriotSecretBase_tooltip",
+    "original": "Defines spawn chances for Zombies in Desert Patriot Gear at Secret Base",
+    "translation": "设置在秘密基地遇到沙漠爱国者装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_DesertGearedZombiesVanguardArmy",
+    "original": "Desert Vanguard Geared Zombies Spawn Chances - Mlitary Zones",
+    "translation": "沙漠先锋装备僵尸生成几率 - 军事区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_DesertGearedZombiesVanguardArmy_tooltip",
+    "original": "Specifies the probability of encountering Zombies in Desert Vanguard Gear at Military Bases",
+    "translation": "设置在军事基地遇到沙漠先锋装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_DesertGearedZombiesVanguardDefault",
+    "original": "Desert Vanguard Geared Zombies Spawn Chances - Default  Zones",
+    "translation": "沙漠先锋装备僵尸生成几率 - 普通区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_DesertGearedZombiesVanguardDefault_tooltip",
+    "original": "Defines spawn chances for Zombies in Desert Vanguard Gear at Default Zones. This setting determines whether KATTAJ1 Zeds can be encountered in cities, forests, or essentially any location where regular zombies can be found.",
+    "translation": "设置在普通区域遇到沙漠先锋装备僵尸的概率。此设置决定了是否可以在城市、森林或任何常规僵尸可能出现的地点遇到KATTAJ1模组的僵尸。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_DesertGearedZombiesVanguardSecretBase",
+    "original": "Desert Vanguard Geared Zombies Spawn Chances - Secret Base",
+    "translation": "沙漠先锋装备僵尸生成几率 - 秘密基地",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_DesertGearedZombiesVanguardSecretBase_tooltip",
+    "original": "Defines spawn chances for Zombies in Desert Vanguard Gear at Secret Base",
+    "translation": "设置在秘密基地遇到沙漠先锋装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_EchoBackpack",
+    "original": "Echo Backpack Spawn Chances",
+    "translation": "通讯背包生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_EchoBackpack_tooltip",
+    "original": "<IMAGE:media/textures/Item_Military_Backpack_Echo_Radio-WhitePlain.png> <LINE> Defines spawn chances for Echo backpack in containers",
+    "translation": "设置容器中生成通讯背包的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_EmptyLine_tooltip",
+    "original": "Does Nothing. Just separates categories",
+    "translation": "空白分隔行，无实际功能",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_EnableBlackGearLoot",
+    "original": "Enable / Disable Black gear spawning in containers",
+    "translation": "启用/禁用黑色装备在容器中生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_EnableBlackGearLoot_tooltip",
+    "original": "<IMAGE:media/textures/Item_Military_Helmet_Patriot-BlackPlain.png><IMAGE:media/textures/Item_Military_Helmet_Patriot-Black.png><LINE>",
+    "translation": "IMAGE:media/textures/Item_Military_Helmet_Patriot-BlackPlain.pngIMAGE:media/textures/Item_Military_Helmet_Patriot-Black.png<LINE>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_EnableDesertGearLoot",
+    "original": "Enable / Disable Desert gear spawning in containers",
+    "translation": "启用/禁用沙漠装备在容器中生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_EnableDesertGearLoot_tooltip",
+    "original": "<IMAGE:media/textures/Item_Military_Helmet_Patriot-DesertPlain.png><IMAGE:media/textures/Item_Military_Helmet_Patriot-Desert.png><LINE>",
+    "translation": "IMAGE:media/textures/Item_Military_Helmet_Patriot-DesertPlain.pngIMAGE:media/textures/Item_Military_Helmet_Patriot-Desert.png<LINE>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_EnableGreenGearLoot",
+    "original": "Enable / Disable Green gear spawning in containers",
+    "translation": "启用/禁用绿色装备在容器中生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_EnableGreenGearLoot_tooltip",
+    "original": "<IMAGE:media/textures/Item_Military_Helmet_Patriot-GreenPlain.png><IMAGE:media/textures/Item_Military_Helmet_Patriot-Green.png><LINE>",
+    "translation": "IMAGE:media/textures/Item_Military_Helmet_Patriot-GreenPlain.pngIMAGE:media/textures/Item_Military_Helmet_Patriot-Green.png<LINE>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_EnablePressGearLoot",
+    "original": "Enable / Disable Press gear spawning in containers",
+    "translation": "启用/禁用记者装备在容器中生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_EnablePressGearLoot_tooltip",
+    "original": "<IMAGE:media/textures/Item_Military_Helmet_Patriot-Press.png><LINE>",
+    "translation": "IMAGE:media/textures/Item_Military_Helmet_Patriot-Press.png<LINE>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_EnableWhiteGearLoot",
+    "original": "Enable / Disable White gear spawning in containers",
+    "translation": "启用/禁用白色装备在容器中生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_EnableWhiteGearLoot_tooltip",
+    "original": "<IMAGE:media/textures/Item_Military_Helmet_Patriot-WhitePlain.png><IMAGE:media/textures/Item_Military_Helmet_Patriot-White.png><LINE>",
+    "translation": "IMAGE:media/textures/Item_Military_Helmet_Patriot-WhitePlain.pngIMAGE:media/textures/Item_Military_Helmet_Patriot-White.png<LINE>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_Gloves",
+    "original": "Gloves Spawn Chances",
+    "translation": "手套生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_Gloves_tooltip",
+    "original": "Defines spawn chances for gloves, fingerless gloves in containers",
+    "translation": "设置容器中生成各种手套的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_GreenGearedZombiesDefenderArmy",
+    "original": "Green Defender Geared Zombies Spawn Chances - Mlitary Zones",
+    "translation": "绿色防御者装备僵尸生成几率 - 军事区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_GreenGearedZombiesDefenderArmy_tooltip",
+    "original": "Specifies the probability of encountering Zombies in Green Defender Gear at Military Bases",
+    "translation": "设置在军事基地遇到绿色防御者装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_GreenGearedZombiesDefenderDefault",
+    "original": "Green Defender Geared Zombies Spawn Chances - Default  Zones",
+    "translation": "绿色防御者装备僵尸生成几率 - 普通区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_GreenGearedZombiesDefenderDefault_tooltip",
+    "original": "Defines spawn chances for Zombies in Green Defender Gear at Default Zones. This setting determines whether KATTAJ1 Zeds can be encountered in cities, forests, or essentially any location where regular zombies can be found.",
+    "translation": "设置在普通区域遇到绿色防御者装备僵尸的概率。此设置决定了是否可以在城市、森林或任何常规僵尸可能出现的地点遇到KATTAJ1模组的僵尸。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_GreenGearedZombiesDefenderSecretBase",
+    "original": "Green Defender Geared Zombies Spawn Chances - Secret Base",
+    "translation": "绿色防御者装备僵尸生成几率 - 秘密基地",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_GreenGearedZombiesDefenderSecretBase_tooltip",
+    "original": "Defines spawn chances for Zombies in Green Defender Gear at Secret Base",
+    "translation": "设置在秘密基地遇到绿色防御者装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_GreenGearedZombiesPatriotArmy",
+    "original": "Green Patriot Geared Zombies Spawn Chances - Mlitary Zones",
+    "translation": "绿色爱国者装备僵尸生成几率 - 军事区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_GreenGearedZombiesPatriotArmy_tooltip",
+    "original": "Specifies the probability of encountering Zombies in Green Patriot Gear at Military Bases",
+    "translation": "设置在军事基地遇到绿色爱国者装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_GreenGearedZombiesPatriotDefault",
+    "original": "Green Patriot Geared Zombies Spawn Chances - Default  Zones",
+    "translation": "绿色爱国者装备僵尸生成几率 - 普通区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_GreenGearedZombiesPatriotDefault_tooltip",
+    "original": "Defines spawn chances for Zombies in Green Patriot Gear at Default Zones. This setting determines whether KATTAJ1 Zeds can be encountered in cities, forests, or essentially any location where regular zombies can be found.",
+    "translation": "设置在普通区域遇到绿色爱国者装备僵尸的概率。此设置决定了是否可以在城市、森林或任何常规僵尸可能出现的地点遇到KATTAJ1模组的僵尸。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_GreenGearedZombiesPatriotSecretBase",
+    "original": "Green Patriot Geared Zombies Spawn Chances - Secret Base",
+    "translation": "绿色爱国者装备僵尸生成几率 - 秘密基地",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_GreenGearedZombiesPatriotSecretBase_tooltip",
+    "original": "Defines spawn chances for Zombies in Green Patriot Gear at Secret Base",
+    "translation": "设置在秘密基地遇到绿色爱国者装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_GreenGearedZombiesVanguardArmy",
+    "original": "Green Vanguard Geared Zombies Spawn Chances - Mlitary Zones",
+    "translation": "绿色先锋装备僵尸生成几率 - 军事区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_GreenGearedZombiesVanguardArmy_tooltip",
+    "original": "Specifies the probability of encountering Zombies in Green Vanguard Gear at Military Bases",
+    "translation": "设置在军事基地遇到绿色先锋装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_GreenGearedZombiesVanguardDefault",
+    "original": "Green Vanguard Geared Zombies Spawn Chances - Default  Zones",
+    "translation": "绿色先锋装备僵尸生成几率 - 普通区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_GreenGearedZombiesVanguardDefault_tooltip",
+    "original": "Defines spawn chances for Zombies in Green Vanguard Gear at Default Zones. This setting determines whether KATTAJ1 Zeds can be encountered in cities, forests, or essentially any location where regular zombies can be found.",
+    "translation": "设置在普通区域遇到绿色先锋装备僵尸的概率。此设置决定了是否可以在城市、森林或任何常规僵尸可能出现的地点遇到KATTAJ1模组的僵尸。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_GreenGearedZombiesVanguardSecretBase",
+    "original": "Green Vanguard Geared Zombies Spawn Chances - Secret Base",
+    "translation": "绿色先锋装备僵尸生成几率 - 秘密基地",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_GreenGearedZombiesVanguardSecretBase_tooltip",
+    "original": "Defines spawn chances for Zombies in Green Vanguard Gear at Secret Base",
+    "translation": "设置在秘密基地遇到绿色先锋装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_HeadApparel",
+    "original": "Head Apparel Spawn Chances",
+    "translation": "头部装备生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_HeadApparel_tooltip",
+    "original": "Defines spawn chances for glasses, gas masks, headsets, berets, caps in containers",
+    "translation": "设置容器中生成眼镜、防毒面具、耳机、贝雷帽等头部装备的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_HipBagMedium",
+    "original": "Medium Utility Hip Pouch Spawn Chances",
+    "translation": "中型战术腰包生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_HipBagMedium_tooltip",
+    "original": "Defines spawn chances for medium utility hip pouch in containers",
+    "translation": "设置容器中生成中型战术腰包的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_HipBagSmall",
+    "original": "Small MagSecure Hip Pouch Spawn Chances",
+    "translation": "小型战术腰包生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_HipBagSmall_tooltip",
+    "original": "Defines spawn chances for small magsecure hip pouch in containers",
+    "translation": "设置容器中生成小型战术腰包的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_HolsterSheath",
+    "original": "Holster / Sheath Spawn Chances",
+    "translation": "枪套/刀鞘生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_HolsterSheath_tooltip",
+    "original": "Defines spawn chances for holsters / sheaths in containers",
+    "translation": "设置容器中生成枪套和刀鞘的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_Jacket",
+    "original": "Jacket Spawn Chances",
+    "translation": "夹克生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_Jacket_tooltip",
+    "original": "Defines spawn chances for jacket, lightweight jacket, winter jacket in containers",
+    "translation": "设置容器中生成各种夹克的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_MilitaryTShirts",
+    "original": "Shirts Spawn Chances",
+    "translation": "军用T恤生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_MilitaryTShirts_tooltip",
+    "original": "Defines spawn chances for classic / short sleeve / tank top / tank top short / long sleeve / long sleeve short / long sleeve short / sleeveless / sleeveless shirt and T-shirt in containers",
+    "translation": "设置容器中生成各种军用T恤的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_NonMilitary",
+    "original": "Non Military Apparel Spawn Chances",
+    "translation": "非军用服装生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_NonMilitary_tooltip",
+    "original": "Defines spawn chances for non military apparel in store containers. Includes one shoulder, one shoulder short, neckholder, neckholder short shirts; stockings, skirts, short and skinny shorts. Does not spawn at military bases",
+    "translation": "设置商店容器中生成非军用服装的几率 (不包含军事基地)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_PantsShorts",
+    "original": "Pants and Shorts Spawn Chances",
+    "translation": "军裤/短裤生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_PantsShorts_tooltip",
+    "original": "Defines spawn chances classic, cargo, capri pants and cargo / knee length shorts in containers",
+    "translation": "设置容器中生成各种军裤和战术短裤的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_PatriotGear",
+    "original": "Patriot Gear Spawn Chances",
+    "translation": "爱国者装备生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_PatriotGear_tooltip",
+    "original": "<IMAGE:media/textures/Item_Military_Helmet_Patriot-WhitePlain.png> <LINE> Defines spawn chances for Patriot gear: helmet, arms upper protection, arms, lower protection, bulletproof vest, legs upper protection, legs lower potection in containers",
+    "translation": "设置容器中生成爱国者装备 (头盔、护臂、防弹衣等)的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_PocketBackpack",
+    "original": "Pocket Backpack Spawn Chances",
+    "translation": "小型战术背包生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_PocketBackpack_tooltip",
+    "original": "<IMAGE:media/textures/Item_Military_Backpack_Pocket_Small-WhitePlain.png> <LINE> Defines spawn chances for Pocket backpack in containers",
+    "translation": "设置容器中生成小型战术背包的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_PouchesLarge",
+    "original": "Large Chest Pouches Spawn Chances",
+    "translation": "大型战术胸挂生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_PouchesLarge_tooltip",
+    "original": "Defines spawn chances for large military chest pouches in containers",
+    "translation": "设置容器中生成大型战术胸挂的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_PouchesMedium",
+    "original": "Medium Chest Pouches Spawn Chances",
+    "translation": "中型战术胸挂生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_PouchesMedium_tooltip",
+    "original": "<LINE> Defines spawn chances for medium military chest pouches in containers",
+    "translation": "设置容器中生成中型战术胸挂的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_PouchesSmall",
+    "original": "Small Chest Pouches Spawn Chances",
+    "translation": "小型战术胸挂生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_PouchesSmall_tooltip",
+    "original": "<LINE> Defines spawn chances for small military chest pouches in containers",
+    "translation": "设置容器中生成小型战术胸挂的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_RangerBackpack",
+    "original": "Ranger Backpack Spawn Chances",
+    "translation": "大型战术背包生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_RangerBackpack_tooltip",
+    "original": "<IMAGE:media/textures/Item_Military_Backpack_Ranger_Large-WhitePlain.png> <LINE> Defines spawn chances for Ranger backpack in containers",
+    "translation": "设置容器中生成大型战术背包的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_StormPackLarge",
+    "original": "Large Stormpack Spawn Chances",
+    "translation": "大型战术包生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_StormPackLarge_tooltip",
+    "original": "Defines spawn chances for large stormpack in containers",
+    "translation": "设置容器中生成大型战术包的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_StormPackMedium",
+    "original": "Medium Stormpack Spawn Chances",
+    "translation": "中型战术包生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_StormPackMedium_tooltip",
+    "original": "Defines spawn chances for medium stormpack in containers",
+    "translation": "设置容器中生成中型战术包的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_StormPackSmall",
+    "original": "Small Stormpack Spawn Chances",
+    "translation": "小型战术包生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_StormPackSmall_tooltip",
+    "original": "Defines spawn chances for small stormpack in containers",
+    "translation": "设置容器中生成小型战术包的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_StrategistBackpack",
+    "original": "Strategist Backpack Spawn Chances",
+    "translation": "中型战术背包生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_StrategistBackpack_tooltip",
+    "original": "<IMAGE:media/textures/Item_Military_Backpack_Strategist_Medium-WhitePlain.png> <LINE> Defines spawn chances for Strategist backpack in containers",
+    "translation": "设置容器中生成中型战术背包的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_ThermalUnderwear",
+    "original": "Thermal Underwear Spawn Chances",
+    "translation": "保暖内衣生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_ThermalUnderwear_tooltip",
+    "original": "Defines spawn chances for thermal underwear in containers",
+    "translation": "设置容器中生成保暖内衣的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_VanguardGear",
+    "original": "Vanguard Gear Spawn Chances",
+    "translation": "先锋装备生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_VanguardGear_tooltip",
+    "original": "<IMAGE:media/textures/Item_Military_FullHelmet_Vanguard-WhitePlain.png> <LINE> Defines spawn chances for Vanguard gear: helmet, arms upper protection, arms, lower protection, bulletproof vest, legs upper protection, legs lower potection in containers",
+    "translation": "设置容器中生成先锋装备 (头盔、护臂、防弹衣等)的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_WhiteGearedZombiesDefenderArmy",
+    "original": "White Defender Geared Zombies Spawn Chances - Mlitary Zones",
+    "translation": "白色防御者装备僵尸生成几率 - 军事区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_WhiteGearedZombiesDefenderArmy_tooltip",
+    "original": "Specifies the probability of encountering Zombies in White Defender Gear at Military Bases",
+    "translation": "设置在军事基地遇到白色防御者装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_WhiteGearedZombiesDefenderDefault",
+    "original": "White Defender Geared Zombies Spawn Chances - Default  Zones",
+    "translation": "白色防御者装备僵尸生成几率 - 普通区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_WhiteGearedZombiesDefenderDefault_tooltip",
+    "original": "Defines spawn chances for Zombies in White Defender Gear at Default Zones. This setting determines whether KATTAJ1 Zeds can be encountered in cities, forests, or essentially any location where regular zombies can be found.",
+    "translation": "设置在普通区域遇到白色防御者装备僵尸的概率。此设置决定了是否可以在城市、森林或任何常规僵尸可能出现的地点遇到KATTAJ1模组的僵尸。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_WhiteGearedZombiesDefenderSecretBase",
+    "original": "White Defender Geared Zombies Spawn Chances - Secret Base",
+    "translation": "白色防御者装备僵尸生成几率 - 秘密基地",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_WhiteGearedZombiesDefenderSecretBase_tooltip",
+    "original": "Defines spawn chances for Zombies in White Defender Gear at Secret Base",
+    "translation": "设置在秘密基地遇到白色防御者装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_WhiteGearedZombiesPatriotArmy",
+    "original": "White Patriot Geared Zombies Spawn Chances - Mlitary Zones",
+    "translation": "白色爱国者装备僵尸生成几率 - 军事区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_WhiteGearedZombiesPatriotArmy_tooltip",
+    "original": "Specifies the probability of encountering Zombies in White Patriot Gear at Military Bases",
+    "translation": "设置在军事基地遇到白色爱国者装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_WhiteGearedZombiesPatriotDefault",
+    "original": "White Patriot Geared Zombies Spawn Chances - Default  Zones",
+    "translation": "白色爱国者装备僵尸生成几率 - 普通区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_WhiteGearedZombiesPatriotDefault_tooltip",
+    "original": "Defines spawn chances for Zombies in White Patriot Gear at Default Zones. This setting determines whether KATTAJ1 Zeds can be encountered in cities, forests, or essentially any location where regular zombies can be found.",
+    "translation": "设置在普通区域遇到白色爱国者装备僵尸的概率。此设置决定了是否可以在城市、森林或任何常规僵尸可能出现的地点遇到KATTAJ1模组的僵尸。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_WhiteGearedZombiesPatriotSecretBase",
+    "original": "White Patriot Geared Zombies Spawn Chances - Secret Base",
+    "translation": "白色爱国者装备僵尸生成几率 - 秘密基地",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_WhiteGearedZombiesPatriotSecretBase_tooltip",
+    "original": "Defines spawn chances for Zombies in White Patriot Gear at Secret Base",
+    "translation": "设置在秘密基地遇到白色爱国者装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_WhiteGearedZombiesVanguardArmy",
+    "original": "White Vanguard Geared Zombies Spawn Chances - Mlitary Zones",
+    "translation": "白色先锋装备僵尸生成几率 - 军事区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_WhiteGearedZombiesVanguardArmy_tooltip",
+    "original": "Specifies the probability of encountering Zombies in White Vanguard Gear at Military Bases",
+    "translation": "设置在军事基地遇到白色先锋装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_WhiteGearedZombiesVanguardDefault",
+    "original": "White Vanguard Geared Zombies Spawn Chances - Default  Zones",
+    "translation": "白色先锋装备僵尸生成几率 - 普通区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_WhiteGearedZombiesVanguardDefault_tooltip",
+    "original": "Defines spawn chances for Zombies in White Vanguard Gear at Default Zones. This setting determines whether KATTAJ1 Zeds can be encountered in cities, forests, or essentially any location where regular zombies can be found.",
+    "translation": "设置在普通区域遇到白色先锋装备僵尸的概率。此设置决定了是否可以在城市、森林或任何常规僵尸可能出现的地点遇到KATTAJ1模组的僵尸。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_WhiteGearedZombiesVanguardSecretBase",
+    "original": "White Vanguard Geared Zombies Spawn Chances - Secret Base",
+    "translation": "白色先锋装备僵尸生成几率 - 秘密基地",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KATTAJ1_WhiteGearedZombiesVanguardSecretBase_tooltip",
+    "original": "Defines spawn chances for Zombies in White Vanguard Gear at Secret Base",
+    "translation": "设置在秘密基地遇到白色先锋装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CustomizableBackpacks_Capacity_Static",
+    "original": "======Original Text Missing====",
+    "translation": "背包-容量固定值",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableBackpacks_Capacity_Static_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "需先在主选项选择'自定义-固定值'",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableBackpacks_Capacity_option12",
+    "original": "======Original Text Missing====",
+    "translation": "+400%",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableBackpacks_Capacity_option13",
+    "original": "======Original Text Missing====",
+    "translation": "+650%",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableBackpacks_Capacity_option14",
+    "original": "======Original Text Missing====",
+    "translation": "+900%",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableBackpacks_Capacity_option15",
+    "original": "======Original Text Missing====",
+    "translation": "20",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableBackpacks_Capacity_option16",
+    "original": "======Original Text Missing====",
+    "translation": "25",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableBackpacks_Capacity_option17",
+    "original": "======Original Text Missing====",
+    "translation": "30",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableBackpacks_Capacity_option18",
+    "original": "======Original Text Missing====",
+    "translation": "40",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableBackpacks_Capacity_option19",
+    "original": "======Original Text Missing====",
+    "translation": "50",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableBackpacks_Capacity_option20",
+    "original": "======Original Text Missing====",
+    "translation": "75",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableBackpacks_Capacity_option21",
+    "original": "======Original Text Missing====",
+    "translation": "自定义-固定值",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableBackpacks_Capacity_option22",
+    "original": "======Original Text Missing====",
+    "translation": "自定义-随机值",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableBackpacks_Capacity_option23",
+    "original": "======Original Text Missing====",
+    "translation": "自定义-百分比",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableBackpacks_WeightReduction_option10",
+    "original": "======Original Text Missing====",
+    "translation": "90",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableBackpacks_WeightReduction_option11",
+    "original": "======Original Text Missing====",
+    "translation": "95",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableBackpacks_WeightReduction_option12",
+    "original": "======Original Text Missing====",
+    "translation": "99",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableBackpacks_WeightReduction_option13",
+    "original": "======Original Text Missing====",
+    "translation": "无重量",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableBackpacks_WeightReduction_option14",
+    "original": "======Original Text Missing====",
+    "translation": "自定义-固定值",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableBackpacks_WeightReduction_option15",
+    "original": "======Original Text Missing====",
+    "translation": "自定义-随机值",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableBackpacks_WeightReduction_option16",
+    "original": "======Original Text Missing====",
+    "translation": "自定义-百分比",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableBackpacks_WeightReduction_option9",
+    "original": "======Original Text Missing====",
+    "translation": "85",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableBags_Capacity_Static",
+    "original": "======Original Text Missing====",
+    "translation": "手提包-容量固定值",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableBags_Capacity_Static_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "需先在主选项选择'自定义-固定值'",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableChestRigs_Capacity_Static",
+    "original": "======Original Text Missing====",
+    "translation": "战术背心-容量固定值",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableChestRigs_Capacity_Static_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "需先在主选项选择'自定义-固定值'",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableChestRigs_WeightReduction_option10",
+    "original": "======Original Text Missing====",
+    "translation": "90",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableChestRigs_WeightReduction_option11",
+    "original": "======Original Text Missing====",
+    "translation": "95",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableChestRigs_WeightReduction_option12",
+    "original": "======Original Text Missing====",
+    "translation": "99",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableChestRigs_WeightReduction_option13",
+    "original": "======Original Text Missing====",
+    "translation": "无重量",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableChestRigs_WeightReduction_option14",
+    "original": "======Original Text Missing====",
+    "translation": "自定义-固定值",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableChestRigs_WeightReduction_option15",
+    "original": "======Original Text Missing====",
+    "translation": "自定义-随机值",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableChestRigs_WeightReduction_option16",
+    "original": "======Original Text Missing====",
+    "translation": "自定义-百分比",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableChestRigs_WeightReduction_option9",
+    "original": "======Original Text Missing====",
+    "translation": "85",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableContainers_Capacity_Static_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "需先在主选项选择'自定义-固定值'",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableFannyPacks_Capacity_Static",
+    "original": "======Original Text Missing====",
+    "translation": "腰包-容量固定值",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableFannyPacks_Capacity_Static_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "需先在主选项选择'自定义-固定值'",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableSatchels_Capacity_Static",
+    "original": "======Original Text Missing====",
+    "translation": "挎包-容量固定值",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableSatchels_Capacity_Static_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "需先在主选项选择'自定义-固定值'",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Black_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "板条箱 (黑)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Black_Half_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "半截箱 (黑)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Black_Military_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "军用箱 (黑)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Blue_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "板条箱 (蓝)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Blue_Half_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "半截箱 (蓝)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Blue_Military_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "军用箱 (蓝)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Blue_Refrigerator",
+    "original": "======Original Text Missing====",
+    "translation": "冰箱 (蓝)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Brown_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "板条箱 (棕褐)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Brown_Half_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "半截箱 (棕褐)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Brown_Military_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "军用箱 (棕褐)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cardboard_Box",
+    "original": "======Original Text Missing====",
+    "translation": "硬纸板箱",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Crate",
+    "original": "======Original Text Missing====",
+    "translation": "板条箱",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cyan_Half_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "半截箱 (青)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cyan_Military_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "军用箱 (青)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Green_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "板条箱 (绿)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Green_Half_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "半截箱 (绿)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Green_Military_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "军用箱 (绿)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Green_Refrigerator",
+    "original": "======Original Text Missing====",
+    "translation": "冰箱 (绿)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Grey_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "板条箱 (灰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Grey_Half_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "半截箱 (灰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Grey_Military_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "军用箱 (灰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Half_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "半截箱",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Ice_Freezer",
+    "original": "======Original Text Missing====",
+    "translation": "冰柜",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Light_Blue_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "板条箱 (浅蓝)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Light_Blue_Half_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "半截箱 (浅蓝)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Light_Brown_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "板条箱 (浅棕)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Light_Brown_Half_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "半截箱 (浅棕)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Light_Brown_Military_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "军用箱 (浅棕)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Metal_Cabinet",
+    "original": "======Original Text Missing====",
+    "translation": "金属柜",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Metal_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "金属板条箱",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Black_ArmorLeft",
+    "original": "======Original Text Missing====",
+    "translation": "军用弹匣固定腿包 (黑-左)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Black_ArmorRight",
+    "original": "======Original Text Missing====",
+    "translation": "军用弹匣固定腿包 (黑-右)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Black_Left",
+    "original": "======Original Text Missing====",
+    "translation": "军用弹匣固定腿包 (黑-左)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Black_Right",
+    "original": "======Original Text Missing====",
+    "translation": "军用弹匣固定腿包 (黑-右)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Desert_ArmorLeft",
+    "original": "======Original Text Missing====",
+    "translation": "军用弹匣固定腿包 (黄-左)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Desert_ArmorRight",
+    "original": "======Original Text Missing====",
+    "translation": "军用弹匣固定腿包 (黄-右)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Desert_Left",
+    "original": "======Original Text Missing====",
+    "translation": "军用弹匣固定腿包 (黄-左)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Desert_Right",
+    "original": "======Original Text Missing====",
+    "translation": "军用弹匣固定腿包 (黄-右)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Green_ArmorLeft",
+    "original": "======Original Text Missing====",
+    "translation": "军用弹匣固定腿包 (绿-左)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Green_ArmorRight",
+    "original": "======Original Text Missing====",
+    "translation": "军用弹匣固定腿包 (绿-右)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Green_Left",
+    "original": "======Original Text Missing====",
+    "translation": "军用弹匣固定腿包 (绿-左)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_Green_Right",
+    "original": "======Original Text Missing====",
+    "translation": "军用弹匣固定腿包 (绿-右)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_White_ArmorLeft",
+    "original": "======Original Text Missing====",
+    "translation": "军用弹匣固定腿包 (白-左)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_White_ArmorRight",
+    "original": "======Original Text Missing====",
+    "translation": "军用弹匣固定腿包 (白-右)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_White_Left",
+    "original": "======Original Text Missing====",
+    "translation": "军用弹匣固定腿包 (白-左)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_MagSecure_White_Right",
+    "original": "======Original Text Missing====",
+    "translation": "军用弹匣固定腿包 (白-右)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Military_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "军用板条箱",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Military_Locker",
+    "original": "======Original Text Missing====",
+    "translation": "军用储物柜",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Orange_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "板条箱 (橙黄)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Orange_Half_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "半截箱 (橙黄)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Orange_Military_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "军用箱 (橙黄)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Pink_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "板条箱 (粉红)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Pink_Half_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "半截箱 (粉红)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Pink_Military_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "军用箱 (粉红)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Plain_Refrigerator",
+    "original": "======Original Text Missing====",
+    "translation": "冰箱 (素)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Purple_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "板条箱 (紫)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Purple_Half_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "半截箱 (紫)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Purple_Military_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "军用箱 (紫)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Red_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "板条箱 (红)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Red_Military_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "军用箱 (红)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Red_Refrigerator",
+    "original": "======Original Text Missing====",
+    "translation": "冰箱 (红)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Small_Chest",
+    "original": "======Original Text Missing====",
+    "translation": "小型储物箱",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Small_Military_Locker",
+    "original": "======Original Text Missing====",
+    "translation": "小型军用柜",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Steel_Refrigerator",
+    "original": "======Original Text Missing====",
+    "translation": "钢制冰箱",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Turquoise_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "板条箱 (绿松石)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Turquoise_Half_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "半截箱 (绿松石)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Turquoise_Military_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "军用箱 (绿松石)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.White_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "板条箱 (白)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.White_Half_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "半截箱 (白)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.White_Military_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "军用箱 (白)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.White_Refrigerator",
+    "original": "======Original Text Missing====",
+    "translation": "冰箱 (白)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Yellow_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "板条箱 (黄)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Yellow_Half_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "半截箱 (黄)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Yellow_Military_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "军用箱 (黄)",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_CustomizableContainers_Capacity_Static",
+    "original": "======Original Text Missing====",
+    "translation": "杂物容器-容量固定值",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cyan_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "板条箱 (青)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Light_Blue_Military_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "军用箱 (浅蓝)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Red_Half_Crate",
+    "original": "======Original Text Missing====",
+    "translation": "半截箱 (红)",
+    "stage": 2
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "key": "Recipe_MakeDuctTapeAnkleHolster",
+    "original": "Make Duct Tape Ankle Holster",
+    "translation": "制作胶带脚踝枪套",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MuleBags_DuffelBags",
+    "original": "Duffel Bag Slot",
+    "translation": "行李袋槽位",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MuleBags_DuffelBags_tooltip",
+    "original": "Can be worn with Backpacks (Mutually exclusive with Golf Bags if both activated).",
+    "translation": "可搭配背包使用 (与高尔夫球包槽位同时启用时互斥)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MuleBags_GolfBags",
+    "original": "Golf Bag Slot",
+    "translation": "高尔夫球包槽位",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MuleBags_GolfBags_tooltip",
+    "original": "Can be worn with Backpacks (Mutually exclusive with Duffel Bags if both activated).",
+    "translation": "可搭配背包使用 (与行李袋槽位同时启用时互斥)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MuleBags_HikingWebbing",
+    "original": "Hiking Backpack Webbing",
+    "translation": "登山包织带",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MuleBags_HikingWebbing_tooltip",
+    "original": "Adds Webbing Slots to Hiking Backpacks.",
+    "translation": "为登山背包增加织带槽位",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MuleBags_LargeCraftedWebbing",
+    "original": "Large Crafted Backpack Webbing",
+    "translation": "手工大包织带",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MuleBags_LargeCraftedWebbing_tooltip",
+    "original": "Adds Webbing Slots to Large Crafted Backpacks such as Framepacks.",
+    "translation": "为框架包等手工大背包增加织带槽位",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MuleBags_MilitaryWebbing",
+    "original": "Military Backpack Webbing",
+    "translation": "军用背包织带",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MuleBags_MilitaryWebbing_tooltip",
+    "original": "Adds Webbing Slots to Military Backpacks.",
+    "translation": "为军用背包增加织带槽位",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MuleBags_RifleCases",
+    "original": "Rifle Case Slot",
+    "translation": "枪械箱槽位",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MuleBags_RifleCases_tooltip",
+    "original": "Can be worn with Backpacks.",
+    "translation": "可搭配背包使用",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MuleBags_SchoolWebbing",
+    "original": "Small Backpack Webbing",
+    "translation": "小型背包织带",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MuleBags_SchoolWebbing_tooltip",
+    "original": "Adds Webbing Slots to Small Backpacks such as Schoolbags.",
+    "translation": "为书包等小型背包增加织带槽位",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MuleBags_SmallCraftedWebbing",
+    "original": "Small Crafted Backpack Webbing",
+    "translation": "手工小包织带",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MuleBags_SmallCraftedWebbing_tooltip",
+    "original": "Adds Webbing Slots to Small Crafted Backpacks such as Small Leather Backpacks.",
+    "translation": "为小皮包等手工小背包增加织带槽位",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MuleVests_HuntingVests",
+    "original": "Hunting Vest Capacity",
+    "translation": "狩猎马甲容量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MuleVests_HuntingVests_tooltip",
+    "original": "Gives Hunting and Foreman Vests usable pockets, this changes them from protective clothing to wearable containers and thus can no longer be repaired.",
+    "translation": "赋予猎装马甲和工头马甲实用口袋，将其转变为可穿戴容器 (同时失去修复功能)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MuleVests_VestAttachments",
+    "original": "Vest Attachments",
+    "translation": "马甲扩展挂点",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MuleVests_VestAttachments_tooltip",
+    "original": "Adds 2 new attachments slots to all Vests that can hold Radios, Knives, Scissors, Screwdrivers, Firearm Magazines, and CD players.",
+    "translation": "为所有马甲新增2个扩展槽位，可悬挂无线电、刀具、剪刀、螺丝刀、枪械弹匣及CD播放器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MuleVests_VestProtection",
+    "original": "Hunting Vest Protection",
+    "translation": "马甲防护强化",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MuleVests_VestProtection_tooltip",
+    "original": "Makes Hunting and Foreman Vests unable to acquire holes, best used with 'Hunting Vest Capacity' option toggled ON.",
+    "translation": "使猎装马甲和工头马甲不会破损 (建议与「猎装马甲容量」选项同时启用)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Mule_Bags",
+    "original": "[B42] Pack Mule: Bags",
+    "translation": "驮运大师：包具",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Mule_Vests",
+    "original": "[B42] Pack Mule: Vests",
+    "translation": "驮运大师：马甲",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PackMule_BlowTorch",
+    "original": "Welding Torch on Back",
+    "translation": "焊枪背载",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PackMule_BlowTorch_tooltip",
+    "original": "Can be worn on Back Slot.",
+    "translation": "可装备于背部槽位",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PackMule_BoilerSuits",
+    "original": "Coveralls with Jackets",
+    "translation": "外套内穿工装",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PackMule_BoilerSuits_tooltip",
+    "original": "Coveralls and Boiler Suits can be worn with Jackets.",
+    "translation": "工装裤与连体工作服可搭配外套穿着",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PackMule_Bracelet",
+    "original": "Bracelet Slot",
+    "translation": "手镯槽位",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PackMule_Bracelet_tooltip",
+    "original": "Can be worn with Watches (if Watch Slot is activated) and Forearm Armor.",
+    "translation": "可搭配腕表 (启用腕表槽位时) 及前臂护甲使用",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PackMule_Canteen",
+    "original": "Canteen Slot",
+    "translation": "水壶槽位",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PackMule_Canteen_tooltip",
+    "original": "Can be worn with Bandoliers.",
+    "translation": "可搭配弹药带使用",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PackMule_EarProtectors",
+    "original": "Ear Protector Slot",
+    "translation": "护耳器槽位",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PackMule_EarProtectors_tooltip",
+    "original": "Can be worn with Hats.",
+    "translation": "可搭配帽子使用",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PackMule_Lantern",
+    "original": "Lanterns on Belt",
+    "translation": "提灯挂腰带",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PackMule_Lantern_tooltip",
+    "original": "Can be attached to Belt Slots.",
+    "translation": "可悬挂于腰带槽位",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PackMule_MagazineArmor",
+    "original": "Magazine Limb Armor Researchable",
+    "translation": "杂志护甲可研发",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PackMule_MagazineArmor_tooltip",
+    "original": "Can be researched from Crossword and Wordsearch Magazines.",
+    "translation": "可通过填字游戏和找词杂志研发",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PackMule_Penlight",
+    "original": "Penlight on Webbing",
+    "translation": "笔灯挂织带",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PackMule_Penlight_tooltip",
+    "original": "Can be attached to Webbing Slots.",
+    "translation": "可悬挂于织带槽位",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PackMule_RepairVest",
+    "original": "Repairable Hunting Vests",
+    "translation": "可修复狩猎马甲",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PackMule_RepairVest_tooltip",
+    "original": "Can repair holes on Foreman and Hunting Vests.",
+    "translation": "可修复工头马甲和狩猎马甲的破损",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PackMule_SlingsAndSatchels",
+    "original": "Sling and Satchel Slot",
+    "translation": "挎包槽位",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PackMule_SlingsAndSatchels_tooltip",
+    "original": "Can be worn with Backpacks.",
+    "translation": "可搭配背包使用",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PackMule_WalletsAndPouches",
+    "original": "Wallet and Pouch Slot",
+    "translation": "腰包槽位",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PackMule_WalletsAndPouches_tooltip",
+    "original": "Can be worn, also gives Wallets 50 weight reduction.",
+    "translation": "可装备使用，并提供50%重量减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PackMule_Watch",
+    "original": "Watch Slot",
+    "translation": "腕表槽位",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PackMule_Watch_tooltip",
+    "original": "Can be worn with Bracelets (if Bracelet Slot is activated) and Forearm Armor.",
+    "translation": "可搭配手镯 (启用手镯槽位时) 及前臂护甲使用",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Pack_Mule",
+    "original": "[B42] Pack Mule",
+    "translation": "驮运大师",
+    "stage": 1
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "key": "ItemName_Base.1Handed_FireAxe",
+    "original": "1 Handed Fire Axe",
+    "translation": "单手消防斧",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.1Handed_RustyAxe",
+    "original": "1 Handed Rusty Axe",
+    "translation": "单手生锈斧",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Emergency_Axe_HeavySwing",
+    "original": "Emergency Axe [Heavy Swing]",
+    "translation": "应急斧 [重挥]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Emergency_Axe_QuickSwing",
+    "original": "Emergency Axe [Quick Swing]",
+    "translation": "应急斧 [快挥]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Firefighter_Boots",
+    "original": "Firefighter Boots",
+    "translation": "消防员靴",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Firefighter_BulletproofVest_Patriot",
+    "original": "Firefighter BulletproofVest",
+    "translation": "消防员防弹背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Firefighter_ElbowPads",
+    "original": "Firefighter Elbow Pads",
+    "translation": "消防员护肘",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Firefighter_GasMask_Filter",
+    "original": "Firefighter Gas Mask",
+    "translation": "消防员防毒面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Firefighter_GasTankBackpack",
+    "original": "Firefighter GasTank Backpack",
+    "translation": "消防员气瓶背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Firefighter_Gloves",
+    "original": "Firefighter Gloves",
+    "translation": "消防员手套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Firefighter_HeavyKneePads",
+    "original": "Firefighter Knee Pads [Heavy]",
+    "translation": "消防员重型护膝",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Firefighter_Helmet",
+    "original": "Firefighter Helmet",
+    "translation": "消防员头盔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Firefighter_Helmet_VisorDown",
+    "original": "Firefighter Helmet [Visor]",
+    "translation": "消防员头盔 [面罩]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Firefighter_Helmet_VisorUp",
+    "original": "Firefighter Helmet [Visor]",
+    "translation": "消防员头盔 [面罩]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Firefighter_Jacket",
+    "original": "Firefighter Jacket",
+    "translation": "消防员夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Firefighter_Jacket_Closed_SleevesUp",
+    "original": "Firefighter Jacket",
+    "translation": "消防员夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Firefighter_Jacket_Open",
+    "original": "Firefighter Jacket",
+    "translation": "消防员夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Firefighter_Jacket_Open_SleevesUp",
+    "original": "Firefighter Jacket",
+    "translation": "消防员夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Firefighter_KneePads",
+    "original": "Firefighter Knee Pads",
+    "translation": "消防员护膝",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Firefighter_Pants",
+    "original": "Firefighter Pants",
+    "translation": "消防员长裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Firefighter_Pants_Tuck",
+    "original": "Firefighter Pants",
+    "translation": "消防员长裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Firefighter_ShoulderPads_Patriot",
+    "original": "Firefighter Shoulder Pads",
+    "translation": "消防员护肩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Firefighter_ShoulderPads_Vanguard",
+    "original": "Firefighter Shoulder Pads [Heavy]",
+    "translation": "消防员重型护肩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Firefighter_Strap",
+    "original": "Firefighter Strap",
+    "translation": "消防员背带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HeavyDuty_FireAxe",
+    "original": "Heavy Duty Fire Axe",
+    "translation": "重型消防斧",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Modern_Axe",
+    "original": "Modern Axe",
+    "translation": "现代斧",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Viking_Axe",
+    "original": "Viking Axe",
+    "translation": "维京斧",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_1Handed_Fire_Axe",
+    "original": "Craft 1 Handed Fire Axe",
+    "translation": "制作 1 把单手消防斧头",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_1Handed_Rusty_Axe",
+    "original": "Craft 1 Handed Rusty Axe",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Craft_Emergency_Axe",
+    "original": "Craft Emergency Axe",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Craft_Firefighter_Boots",
+    "original": "Craft Firefighter Boots",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Craft_Firefighter_Elbow_Pads",
+    "original": "Craft Firefighter Elbow Pads",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Craft_Firefighter_Gas_Mask",
+    "original": "Craft Firefighter Gas Mask",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Craft_Firefighter_Gastank_Backpack",
+    "original": "Craft Firefighter Gastank Backpack",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Craft_Firefighter_Gloves",
+    "original": "Craft Firefighter Gloves",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Craft_Firefighter_Jacket",
+    "original": "Craft Firefighter Jacket",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Craft_Firefighter_Knee_Pads",
+    "original": "Craft Firefighter Knee Pads",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Craft_Firefighter_Pants",
+    "original": "Craft Firefighter Pants",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Craft_Firefighter_Shoulder_Pads",
+    "original": "Craft Firefighter Shoulder Pads",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Craft_Firefighter_Strap",
+    "original": "Craft Firefighter Strap",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Craft_Heavy_Duty_FireAxe",
+    "original": "Craft Heavy Duty Fire Axe",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Craft_Modern_Axe",
+    "original": "Craft Modern Axe",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Craft_Viking_Axe",
+    "original": "Craft Viking Axe",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Firefighter_Vest",
+    "original": "Firefighter Vest",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Heavy_Swing_Mode",
+    "original": "Heavy Swing Mode",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Quick_Swing_Mode",
+    "original": "Quick Swing Mode",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ContextMenu_Visor_Down",
+    "original": "======Original Text Missing====",
+    "translation": "放下面罩",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_Visor_Up",
+    "original": "======Original Text Missing====",
+    "translation": "抬起面罩",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_JordanalSpawns.FirFighter_UnitChance_FireDept_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "此为百分比数值, 但此几率会与其他服装类型的生成共享, 因此即使设为 100, 您也不会只遇到穿着此服装的僵尸",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_JordanalSpawns.FireFighter_UnitChance_FireDept",
+    "original": "======Original Text Missing====",
+    "translation": "消防员单位在消防局区域内的单位生成几率 (百分比)",
+    "stage": 2
+  }
+]

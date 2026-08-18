@@ -1,0 +1,14 @@
+[
+  {
+    "key": "ContextMenu_ReloadAllMagazines_LoadAllMagazines",
+    "original": "Insert Bullets in all %1s",
+    "translation": "装填子弹到所有%1",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ReloadAllMagazines_UnloadAllMagazines",
+    "original": "Unload all %1s",
+    "translation": "卸下所有%1中的弹药",
+    "stage": 1
+  }
+]

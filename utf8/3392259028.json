@@ -1,0 +1,140 @@
+[
+  {
+    "key": "UI_eris_food_expiry",
+    "original": "eris food expiry",
+    "translation": "厄里斯食物保质期",
+    "stage": 1
+  },
+  {
+    "key": "UI_mod_eris_food_expiry_days",
+    "original": "d",
+    "translation": "日",
+    "stage": 1
+  },
+  {
+    "key": "UI_mod_eris_food_expiry_freshbar_label",
+    "original": "Freshness: ",
+    "translation": "新鲜度: ",
+    "stage": 1
+  },
+  {
+    "key": "UI_mod_eris_food_expiry_hours",
+    "original": "h",
+    "translation": "时",
+    "stage": 1
+  },
+  {
+    "key": "UI_mod_eris_food_expiry_label_almost_rotten",
+    "original": "Almost rotten",
+    "translation": "几乎变质",
+    "stage": 1
+  },
+  {
+    "key": "UI_mod_eris_food_expiry_label_completely_rotten",
+    "original": "Rotten",
+    "translation": "完全变质",
+    "stage": 1
+  },
+  {
+    "key": "UI_mod_eris_food_expiry_label_fresh",
+    "original": "Fresh",
+    "translation": "新鲜",
+    "stage": 1
+  },
+  {
+    "key": "UI_mod_eris_food_expiry_label_neverperish",
+    "original": "Does not expire",
+    "translation": "永不变质",
+    "stage": 1
+  },
+  {
+    "key": "UI_mod_eris_food_expiry_label_ok",
+    "original": "Looks okay",
+    "translation": "还能吃",
+    "stage": 1
+  },
+  {
+    "key": "UI_mod_eris_food_expiry_label_rotting",
+    "original": "Starting to rot",
+    "translation": "开始变质",
+    "stage": 1
+  },
+  {
+    "key": "UI_mod_eris_food_expiry_label_veryfresh",
+    "original": "Very Fresh",
+    "translation": "非常新鲜",
+    "stage": 1
+  },
+  {
+    "key": "UI_mod_eris_food_expiry_mins",
+    "original": "m",
+    "translation": "分",
+    "stage": 1
+  },
+  {
+    "key": "UI_mod_eris_food_expiry_months",
+    "original": "mth",
+    "translation": "月",
+    "stage": 1
+  },
+  {
+    "key": "UI_mod_eris_food_expiry_require_trait",
+    "original": "Requires Nutritionist Trait",
+    "translation": "需要营养师特质",
+    "stage": 1
+  },
+  {
+    "key": "UI_mod_eris_food_expiry_require_trait_tooltip",
+    "original": "When enabled, the Nutritionist trait is required to check freshness.",
+    "translation": "启用后,需要营养师特质才能检查新鲜度.",
+    "stage": 1
+  },
+  {
+    "key": "UI_mod_eris_food_expiry_resolution",
+    "original": "Resolution",
+    "translation": "分辨率",
+    "stage": 1
+  },
+  {
+    "key": "UI_mod_eris_food_expiry_resolution_comboBox_1",
+    "original": "Vanilla",
+    "translation": "原版",
+    "stage": 1
+  },
+  {
+    "key": "UI_mod_eris_food_expiry_resolution_comboBox_2",
+    "original": "New",
+    "translation": "新",
+    "stage": 1
+  },
+  {
+    "key": "UI_mod_eris_food_expiry_rotten_label",
+    "original": "Rotten in: ",
+    "translation": "变质于: ",
+    "stage": 1
+  },
+  {
+    "key": "UI_mod_eris_food_expiry_secs",
+    "original": "s",
+    "translation": "秒",
+    "stage": 1
+  },
+  {
+    "key": "UI_mod_eris_food_expiry_stale_label",
+    "original": "Stale in: ",
+    "translation": "失鲜于: ",
+    "stage": 1
+  },
+  {
+    "key": "UI_mod_eris_food_expiry_weeks",
+    "original": "w",
+    "translation": "周",
+    "stage": 1
+  },
+  {
+    "key": "UI_mod_eris_food_expiry_years",
+    "original": "yr",
+    "translation": "年",
+    "stage": 1
+  }
+]

@@ -1,0 +1,254 @@
+[
+  {
+    "key": "ItemName_EFTBP.Bag_3DayPack",
+    "original": "LBT-1476A 3Day Pack",
+    "translation": "「三日LBT-1476A」背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_EFTBP.Bag_Berkut",
+    "original": "Berkut Backpack",
+    "translation": "「金雕」背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_EFTBP.Bag_Beta2",
+    "original": "Beta 2 Backpack",
+    "translation": "「战术Beta2」背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_EFTBP.Bag_Camelbak",
+    "original": "Camelbak Tri-Zip Backpack",
+    "translation": "「三开驼峰」背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_EFTBP.Bag_MBSS",
+    "original": "MBSS Backpack",
+    "translation": "「MBSS」背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_EFTBP.Bag_Mechanism",
+    "original": "Oakley Mechanism Backpack",
+    "translation": "「奥克利机械」背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_EFTBP.Bag_Paratus",
+    "original": "3V Gear Paratus Backpack",
+    "translation": "「帕拉图斯3V」背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_EFTBP.Bag_Patrolpack",
+    "original": "RK-PT-25 Backpack",
+    "translation": "「巡逻RK-PT-25」背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_EFTBP.Bag_Pillbox",
+    "original": "Pillbox Backpack",
+    "translation": "「药盒」背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_EFTBP.Bag_Raid",
+    "original": "6sh118 raid Backpack",
+    "translation": "「战术突袭6sh118」背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_EFTBP.Bag_Rush100",
+    "original": "RUSH100 Backpack",
+    "translation": "「战术RUSH100」背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_EFTBP.Bag_SlingbagBack",
+    "original": "Tactical Sling Bag (Back)",
+    "translation": "小型战术单肩包 (背部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_EFTBP.Bag_SlingbagFront",
+    "original": "Tactical Sling Bag (Front)",
+    "translation": "小型战术单肩包 (前部)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_EFTBP.Bag_SwitchBlade",
+    "original": "F5 Switchblade Backpack",
+    "translation": "「弹簧刀」背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_EFTBP.DIYBackpackMag1",
+    "original": "DIY Backpack Edition",
+    "translation": "《DIY自制背包》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_EFTBP.DIYBackpackMag2",
+    "original": "DIY \\\"Big\\\" Backpack Edition",
+    "translation": "《DIY自制大型背包》",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Sew3Daypack",
+    "original": "Sew3 Daypack",
+    "translation": "缝制 「三日LBT-1476A」背包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewBerkutBackpack",
+    "original": "Sew Berkut Backpack",
+    "translation": "缝制 「金雕」背包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewBeta2",
+    "original": "Sew Beta2",
+    "translation": "缝制 「战术Beta2」背包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewCamelbak",
+    "original": "Sew Camelbak",
+    "translation": "缝制 「三开驼峰」背包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewMBSS",
+    "original": "Sew MBSS",
+    "translation": "缝制 「MBSS」背包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewMechanismBag",
+    "original": "Sew Mechanism Bag",
+    "translation": "缝制 「奥克利机械」背包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewParatus",
+    "original": "Sew Paratus",
+    "translation": "缝制 「帕拉图斯3V」背包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewPatrolpack",
+    "original": "Sew Patrolpack",
+    "translation": "缝制 「巡逻RK-PT-25」背包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewPillbox",
+    "original": "Sew Pillbox",
+    "translation": "缝制 「药盒」背包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewRaidbag",
+    "original": "Sew Raidbag",
+    "translation": "缝制 「战术突袭6sh118」背包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewRush100bag",
+    "original": "Sew Rush100bag",
+    "translation": "缝制 「战术RUSH100」背包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewSlingbag",
+    "original": "Sew Slingbag",
+    "translation": "缝制 小型战术单肩包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewSwitchblade",
+    "original": "Sew Switchblade",
+    "translation": "缝制 「弹簧刀」背包",
+    "stage": 1
+  },
+  {
+    "key": "Sew3Daypack",
+    "original": "Sew LBT-1476A 3Day Pack",
+    "translation": "缝制 「三日LBT-1476A」背包",
+    "stage": 1
+  },
+  {
+    "key": "SewBerkutBackpack",
+    "original": "Sew Berkut Backpack",
+    "translation": "缝制 「金雕」背包",
+    "stage": 1
+  },
+  {
+    "key": "SewBeta2",
+    "original": "Sew Beta 2 Backpack",
+    "translation": "缝制 「战术Beta2」背包",
+    "stage": 1
+  },
+  {
+    "key": "SewCamelbak",
+    "original": "Sew Camelbak Tri-Zip Backpack",
+    "translation": "缝制 「三开驼峰」背包",
+    "stage": 1
+  },
+  {
+    "key": "SewMBSS",
+    "original": "Sew MBSS Backpack",
+    "translation": "缝制 「MBSS」背包",
+    "stage": 1
+  },
+  {
+    "key": "SewMechanismBag",
+    "original": "Sew Oakley Mechanism Backpack",
+    "translation": "缝制 「奥克利机械」背包",
+    "stage": 1
+  },
+  {
+    "key": "SewParatus",
+    "original": "Sew 3V Gear Paratus Backpack",
+    "translation": "缝制 「帕拉图斯3V」背包",
+    "stage": 1
+  },
+  {
+    "key": "SewPatrolpack",
+    "original": "Sew RK-PT-25 Backpack",
+    "translation": "缝制 「巡逻RK-PT-25」背包",
+    "stage": 1
+  },
+  {
+    "key": "SewPillbox",
+    "original": "Sew Pillbox Backpack",
+    "translation": "缝制 「药盒」背包",
+    "stage": 1
+  },
+  {
+    "key": "SewRaidbag",
+    "original": "Sew 6sh118 raid Backpack",
+    "translation": "缝制 「战术突袭6sh118」背包",
+    "stage": 1
+  },
+  {
+    "key": "SewRush100bag",
+    "original": "Sew RUSH100 Backpack",
+    "translation": "缝制 「战术RUSH100」背包",
+    "stage": 1
+  },
+  {
+    "key": "SewSlingbag",
+    "original": "Sew Small Tactical Sling Bag",
+    "translation": "缝制 小型战术单肩包",
+    "stage": 1
+  },
+  {
+    "key": "SewSwitchblade",
+    "original": "Sew F5 Switchblade Backpack",
+    "translation": "缝制 「弹簧刀」背包",
+    "stage": 1
+  }
+]

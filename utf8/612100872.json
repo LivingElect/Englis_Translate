@@ -1,0 +1,638 @@
+[
+  {
+    "key": "ItemName_Base.USMP_Backpack_Colossus_VeryLarge_OCP",
+    "original": "Military Backpack Colossus (OCP)",
+    "translation": "军用巨神背包 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Backpack_Colossus_VeryLarge_OCP_Tight",
+    "original": "Military Backpack Colossus (OCP)",
+    "translation": "军用巨神背包 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Backpack_Colossus_VeryLarge_UCP",
+    "original": "Military Backpack Colossus (UCP)",
+    "translation": "军用巨神背包 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Backpack_Colossus_VeryLarge_UCP_Tight",
+    "original": "Military Backpack Colossus (UCP)",
+    "translation": "军用巨神背包 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Backpack_Echo_Radio_OCP",
+    "original": "Military Backpack Echo (OCP)",
+    "translation": "军用无线电背包 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Backpack_Echo_Radio_OCP_Tight",
+    "original": "Military Backpack Echo (OCP)",
+    "translation": "军用无线电背包 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Backpack_Echo_Radio_UCP",
+    "original": "Military Backpack Echo (UCP)",
+    "translation": "军用无线电背包 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Backpack_Echo_Radio_UCP_Tight",
+    "original": "Military Backpack Echo (UCP)",
+    "translation": "军用无线电背包 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Backpack_Ranger_Large_OCP",
+    "original": "Military Backpack Ranger (OCP)",
+    "translation": "军用游骑兵背包 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Backpack_Ranger_Large_OCP_Tight",
+    "original": "Military Backpack Ranger (OCP)",
+    "translation": "军用游骑兵背包 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Backpack_Ranger_Large_UCP",
+    "original": "Military Backpack Ranger (UCP)",
+    "translation": "军用游骑兵背包 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Backpack_Ranger_Large_UCP_Tight",
+    "original": "Military Backpack Ranger (UCP)",
+    "translation": "军用游骑兵背包 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Backpack_Strategist_Medium_OCP",
+    "original": "Military Backpack Strategist (OCP)",
+    "translation": "军用战略背包 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Backpack_Strategist_Medium_OCP_Tight",
+    "original": "Military Backpack Strategist (OCP)",
+    "translation": "军用战略背包 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Backpack_Strategist_Medium_UCP",
+    "original": "Military Backpack Strategist (UCP)",
+    "translation": "军用战略背包 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Backpack_Strategist_Medium_UCP_Tight",
+    "original": "Military Backpack Strategist (UCP)",
+    "translation": "军用战略背包 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BagBack_StormPack_Medium_OCP",
+    "original": "Military Storm Pack Medium (OCP)",
+    "translation": "军用风暴背包中号 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BagBack_StormPack_Medium_UCP",
+    "original": "Military Storm Pack Medium (UCP)",
+    "translation": "军用风暴背包中号 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BagBack_StormPack_Small_OCP",
+    "original": "Military Storm Pack Small (OCP)",
+    "translation": "军用风暴背包小号 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BagBack_StormPack_Small_UCP",
+    "original": "Military Storm Pack Small (UCP)",
+    "translation": "军用风暴背包小号 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BagFront_ChestPouches_Large_OCP",
+    "original": "Military Chest Pouches Large (OCP)",
+    "translation": "军用胸前包大号 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BagFront_ChestPouches_Large_UCP",
+    "original": "Military Chest Pouches Large (UCP)",
+    "translation": "军用胸前包大号 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BagFront_ChestPouches_Medium_OCP",
+    "original": "Military Chest Pouches Medium (OCP)",
+    "translation": "军用胸前包中号 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BagFront_ChestPouches_Medium_UCP",
+    "original": "Military Chest Pouches Medium (UCP)",
+    "translation": "军用胸前包中号 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BagLeg_MagSecure_Small_OCP_ArmorLeft",
+    "original": "Military MagSecure Hip Pouch (OCP)",
+    "translation": "军用腿部弹匣包左 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BagLeg_MagSecure_Small_OCP_ArmorRight",
+    "original": "Military MagSecure Hip Pouch (OCP)",
+    "translation": "军用腿部弹匣包右 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BagLeg_MagSecure_Small_OCP_Left",
+    "original": "Military MagSecure Hip Pouch (OCP)",
+    "translation": "军用腿部弹匣包左 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BagLeg_MagSecure_Small_OCP_Right",
+    "original": "Military MagSecure Hip Pouch (OCP)",
+    "translation": "军用腿部弹匣包右 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BagLeg_MagSecure_Small_UCP_ArmorLeft",
+    "original": "Military MagSecure Hip Pouch (UCP)",
+    "translation": "军用腿部弹匣包左 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BagLeg_MagSecure_Small_UCP_ArmorRight",
+    "original": "Military MagSecure Hip Pouch (UCP)",
+    "translation": "军用腿部弹匣包右 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BagLeg_MagSecure_Small_UCP_Left",
+    "original": "Military MagSecure Hip Pouch (UCP)",
+    "translation": "军用腿部弹匣包左 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BagLeg_MagSecure_Small_UCP_Right",
+    "original": "Military MagSecure Hip Pouch (UCP)",
+    "translation": "军用腿部弹匣包右 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BagLeg_Utility_Medium_OCP_ArmorLeft",
+    "original": "Military Utility Hip Pouch (OCP)",
+    "translation": "军用腿部工具包左 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BagLeg_Utility_Medium_OCP_ArmorRight",
+    "original": "Military Utility Hip Pouch (OCP)",
+    "translation": "军用腿部工具包右 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BagLeg_Utility_Medium_OCP_Left",
+    "original": "Military Utility Hip Pouch (OCP)",
+    "translation": "军用腿部工具包左 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BagLeg_Utility_Medium_OCP_Right",
+    "original": "Military Utility Hip Pouch (OCP)",
+    "translation": "军用腿部工具包右 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BagLeg_Utility_Medium_UCP_ArmorLeft",
+    "original": "Military Utility Hip Pouch (UCP)",
+    "translation": "军用腿部工具包左 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BagLeg_Utility_Medium_UCP_ArmorRight",
+    "original": "Military Utility Hip Pouch (UCP)",
+    "translation": "军用腿部工具包右 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BagLeg_Utility_Medium_UCP_Left",
+    "original": "Military Utility Hip Pouch (UCP)",
+    "translation": "军用腿部工具包左 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BagLeg_Utility_Medium_UCP_Right",
+    "original": "Military Utility Hip Pouch (UCP)",
+    "translation": "军用腿部工具包右 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BulletproofVest_Medium_UCP",
+    "original": "Improved Outer Tactical Vest (UCP)",
+    "translation": "军用中型防弹背心 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BulletproofVest_Patriot_Light_OCP",
+    "original": "Military Plate Carrier (OCP)",
+    "translation": "军用轻型防弹背心 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_BulletproofVest_Patriot_Light_UCP",
+    "original": "Military Plate Carrier (UCP)",
+    "translation": "军用轻型防弹背心 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Gloves_GripFingerless_TAN",
+    "original": "Military Grip Fingerless Gloves (TAN)",
+    "translation": "军用半指战术手套 (沙)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Gloves_Grips_TAN",
+    "original": "Military Grips Gloves (TAN)",
+    "translation": "军用战术手套 (沙)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Hat_BaseballCapM_OCP",
+    "original": "Military Baseball Cap (OCP)",
+    "translation": "军用棒球帽 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Hat_BaseballCapM_UCP",
+    "original": "Military Baseball Cap (UCP)",
+    "translation": "军用棒球帽 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Helmet_Defender_OCP",
+    "original": "Military Helmet Ops-Core (OCP)",
+    "translation": "军用防御者头盔 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Helmet_Defender_OCP_NoBelts",
+    "original": "Military Helmet Ops-Core (OCP)",
+    "translation": "军用防御者头盔 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Helmet_PASGT_UCP",
+    "original": "Military Helmet PASGT (UCP)",
+    "translation": "军用PASGT头盔 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Helmet_PASGT_UCP_NoBelts",
+    "original": "Military Helmet PASGT (UCP)",
+    "translation": "军用PASGT头盔 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Holster_Defender_OCP_BeltLeft",
+    "original": "Military Holster Defender (OCP)",
+    "translation": "军用枪套左胯 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Holster_Defender_OCP_BeltRight",
+    "original": "Military Holster Defender (OCP)",
+    "translation": "军用枪套右胯 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Holster_Defender_OCP_HipArmorLeft",
+    "original": "Military Holster Defender (OCP)",
+    "translation": "军用枪套左胯 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Holster_Defender_OCP_HipArmorRight",
+    "original": "Military Holster Defender (OCP)",
+    "translation": "军用枪套右胯 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Holster_Defender_OCP_HipLeft",
+    "original": "Military Holster Defender (OCP)",
+    "translation": "军用枪套左胯 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Holster_Defender_OCP_HipRight",
+    "original": "Military Holster Defender (OCP)",
+    "translation": "军用枪套右胯 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Holster_Defender_UCP_BeltLeft",
+    "original": "Military Holster Defender (UCP)",
+    "translation": "军用枪套左胯 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Holster_Defender_UCP_BeltRight",
+    "original": "Military Holster Defender (UCP)",
+    "translation": "军用枪套右胯 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Holster_Defender_UCP_HipArmorLeft",
+    "original": "Military Holster Defender (UCP)",
+    "translation": "军用枪套左胯 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Holster_Defender_UCP_HipArmorRight",
+    "original": "Military Holster Defender (UCP)",
+    "translation": "军用枪套右胯 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Holster_Defender_UCP_HipLeft",
+    "original": "Military Holster Defender (UCP)",
+    "translation": "军用枪套左胯 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Holster_Defender_UCP_HipRight",
+    "original": "Military Holster Defender (UCP)",
+    "translation": "军用枪套右胯 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Jacket_Classic_OCP",
+    "original": "Military Jacket (OCP)",
+    "translation": "军用标准夹克 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Jacket_Classic_OCP_Open",
+    "original": "Military Jacket (OCP)",
+    "translation": "军用标准夹克 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Jacket_Classic_OCP_OpenRolledUpSleeves",
+    "original": "Military Jacket (OCP)",
+    "translation": "军用标准夹克 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Jacket_Classic_OCP_RolledUpSleeves",
+    "original": "Military Jacket (OCP)",
+    "translation": "军用标准夹克 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Jacket_Classic_UCP",
+    "original": "Military Jacket (UCP)",
+    "translation": "军用标准夹克 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Jacket_Classic_UCP_Open",
+    "original": "Military Jacket (UCP)",
+    "translation": "军用标准开襟夹克 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Jacket_Classic_UCP_OpenRolledUpSleeves",
+    "original": "Military Jacket (UCP)",
+    "translation": "军用标准开襟夹克 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Jacket_Classic_UCP_RolledUpSleeves",
+    "original": "Military Jacket (UCP)",
+    "translation": "军用标准卷袖夹克 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Jacket_Lightweight_OCP",
+    "original": "Military Lightweight Jacket (OCP)",
+    "translation": "军用轻量夹克 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Jacket_Lightweight_OCP_Open",
+    "original": "Military Lightweight Jacket (OCP)",
+    "translation": "军用轻量夹克 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Jacket_Lightweight_OCP_OpenRolledUpSleeves",
+    "original": "Military Lightweight Jacket (OCP)",
+    "translation": "军用轻量夹克 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Jacket_Lightweight_OCP_RolledUpSleeves",
+    "original": "Military Lightweight Jacket (OCP)",
+    "translation": "军用轻量夹克 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Jacket_Lightweight_UCP",
+    "original": "Military Lightweight Jacket (UCP)",
+    "translation": "军用轻量化夹克 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Jacket_Lightweight_UCP_Open",
+    "original": "Military Lightweight Jacket (UCP)",
+    "translation": "军用轻量化开襟夹克 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Jacket_Lightweight_UCP_OpenRolledUpSleeves",
+    "original": "Military Lightweight Jacket (UCP)",
+    "translation": "军用轻量化开襟卷袖夹克 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Jacket_Lightweight_UCP_RolledUpSleeves",
+    "original": "Military Lightweight Jacket (UCP)",
+    "translation": "军用轻量化卷袖夹克 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Jacket_WinterHood_OCP_DOWN",
+    "original": "Military Winter Jacket (OCP)",
+    "translation": "军用冬季夹克 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Jacket_WinterHood_OCP_DOWN_Open",
+    "original": "Military Winter Jacket (OCP)",
+    "translation": "军用冬季夹克 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Jacket_WinterHood_OCP_Up",
+    "original": "Military Winter Jacket (OCP)",
+    "translation": "军用冬季夹克 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Jacket_WinterHood_OCP_Up_Open",
+    "original": "Military Winter Jacket (OCP)",
+    "translation": "军用冬季夹克 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Jacket_WinterHood_UCP_DOWN",
+    "original": "Military Winter Jacket (UCP)",
+    "translation": "军用冬季风雪夹克 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Jacket_WinterHood_UCP_DOWN_Open",
+    "original": "Military Winter Jacket (UCP)",
+    "translation": "军用冬季开襟风雪夹克 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Jacket_WinterHood_UCP_Up",
+    "original": "Military Winter Jacket (UCP)",
+    "translation": "军用冬季立领风雪夹克 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Jacket_WinterHood_UCP_Up_Open",
+    "original": "Military Winter Jacket (UCP)",
+    "translation": "军用冬季立领开襟风雪夹克 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_LegsProtectionLower_Patriot_Light_OCP",
+    "original": "Military Knee Guards Patriot (OCP)",
+    "translation": "军用轻型护膝 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_LegsProtectionLower_Patriot_Light_UCP",
+    "original": "Military Knee Guards Patriot (UCP)",
+    "translation": "军用轻型护膝 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Pants_Cargo_OCP",
+    "original": "Military Cargo Pants (OCP)",
+    "translation": "军用战术长裤 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Pants_Cargo_OCP_RollUp",
+    "original": "Military Cargo Pants (OCP)",
+    "translation": "军用战术长裤 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Pants_Cargo_OCP_Tuck",
+    "original": "Military Cargo Pants (OCP)",
+    "translation": "军用战术长裤 (OCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Pants_Cargo_UCP",
+    "original": "Military Cargo Pants (UCP)",
+    "translation": "军用战术长裤 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Pants_Cargo_UCP_RollUp",
+    "original": "Military Cargo Pants (UCP)",
+    "translation": "军用战术长裤 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Pants_Cargo_UCP_Tuck",
+    "original": "Military Cargo Pants (UCP)",
+    "translation": "军用战术长裤 (UCP迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Shoes_CombatBoots_TAN",
+    "original": "Military Combat Boots (TAN)",
+    "translation": "军用作战靴 (沙)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.USMP_Shoes_TacticalBoots_TAN",
+    "original": "Military Tactical Boots (TAN)",
+    "translation": "军用战术靴 (沙)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_USMP",
+    "original": "US Military Pack",
+    "translation": "美军装备包",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_USMP_OCP_Zombies",
+    "original": "Spawn Chances of Zombies with OCP uniform - Military Zones / Secret Base / Default",
+    "translation": "OCP制服丧尸生成概率-军事区/秘密基地/默认区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_USMP_OCP_Zombies_default",
+    "original": "Spawn Chances of Zombies with OCP uniform - Default",
+    "translation": "OCP制服丧尸生成概率-默认区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_USMP_OCP_Zombies_default_tooltip",
+    "original": "Specifies the probability of encountering Zombies in OCP Gear across the map, no defined zone",
+    "translation": "设定在全地图随机区域遇到穿着OCP制式装备丧尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_USMP_OCP_Zombies_tooltip",
+    "original": "Specifies the probability of encountering Zombies in OCP Gear at Military Bases and at the secret base",
+    "translation": "设定在军事基地和秘密基地遇到穿着OCP制式装备丧尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_USMP_UCP_Zombies",
+    "original": "Spawn Chances of Zombies with UCP uniform - Military Zones / Secret Base",
+    "translation": "UCP制服丧尸生成概率-军事区/秘密基地",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_USMP_UCP_Zombies_default",
+    "original": "Spawn Chances of Zombies with UCP uniform - Default",
+    "translation": "UCP制服丧尸生成概率-默认区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_USMP_UCP_Zombies_default_tooltip",
+    "original": "Specifies the probability of encountering Zombies in UCP Gear across the map, no defined zone",
+    "translation": "设定在全地图随机区域遇到穿着UCP制式装备丧尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_USMP_UCP_Zombies_tooltip",
+    "original": "Specifies the probability of encountering Zombies in UCP Gear at Military Bases and at the secret base",
+    "translation": "设定在军事基地和秘密基地遇到穿着UCP制式装备丧尸的概率",
+    "stage": 1
+  }
+]

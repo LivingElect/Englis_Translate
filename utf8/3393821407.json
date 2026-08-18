@@ -1,0 +1,20 @@
+[
+  {
+    "key": "Sandbox_dragBodiesEndurance",
+    "original": "\\\\Drag Bodies Endurance//",
+    "translation": "拖拽尸体耐力消耗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_dragBodiesEndurance_EnduranceDrainPerTile",
+    "original": "Endurance Drain per Tile Moved (Mod Default: 0.005 = 0.5% | Vanilla: 0.02 = 2%)",
+    "translation": "每格移动耐力消耗 (模组默认值：0.005=0.5% | 原版值：0.02=2%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_dragBodiesEndurance_EnduranceDrainPerTile_tooltip",
+    "original": "Controls endurance drained each tile while dragging.",
+    "translation": "控制拖拽尸体时每移动一格消耗的耐力值。",
+    "stage": 1
+  }
+]

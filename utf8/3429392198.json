@@ -1,0 +1,44 @@
+[
+  {
+    "key": "ConvertPropaneBottle",
+    "original": "Convert Propane Bottle",
+    "translation": "转换丙烷气瓶",
+    "stage": 1
+  },
+  {
+    "key": "ConvertPropaneBottle_backwards",
+    "original": "Convert Propane Bottle",
+    "translation": "转换丙烷罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Propane_Refill",
+    "original": "Propane Lantern Bottle",
+    "translation": "丙烷气罐",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RefillBlowTorch_Custom",
+    "original": "Refill Blow Torch_Custom",
+    "translation": "填充喷灯",
+    "stage": 1
+  },
+  {
+    "key": "RefillBlowTorch_Custom",
+    "original": "Refill Blow Torch",
+    "translation": "充气喷灯",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Combine_Small_Tools",
+    "original": "======Original Text Missing====",
+    "translation": "组合小型工具",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Upgrade_Multitool",
+    "original": "======Original Text Missing====",
+    "translation": "升级多功能工具",
+    "stage": 2
+  }
+]

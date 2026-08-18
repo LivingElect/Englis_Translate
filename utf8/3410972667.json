@@ -1,0 +1,308 @@
+[
+  {
+    "key": "ContextMenu_Mount_Instrument",
+    "original": "Mount Instrument",
+    "translation": "安装乐器",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Remove_Instrument",
+    "original": "Remove Instrument",
+    "translation": "移除乐器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GuitarAcoustic",
+    "original": "Acoustic Guitar",
+    "translation": "木吉他",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GuitarElectric",
+    "original": "Black Electric Guitar",
+    "translation": "黑色电吉他",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GuitarElectricBass",
+    "original": "GuitarElectricBass",
+    "translation": "电贝斯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Keytar",
+    "original": "Keytar",
+    "translation": "键盘吉他",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GWH.Banjo_Hanger",
+    "original": "Banjo - Mounted",
+    "translation": "班卓琴 - 带墙挂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GWH.GuitarAcousticEmpty",
+    "original": "Empty Guitar",
+    "translation": "空吉他",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GWH.GuitarAcousticEmpty_Hanger",
+    "original": "empty guitar",
+    "translation": "空吉他",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GWH.GuitarAcoustic_Hanger",
+    "original": "Acoustic Guitar - Mounted",
+    "translation": "木吉他 - 带墙挂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GWH.GuitarElectricBassBlue",
+    "original": "Blue Bass Guitar",
+    "translation": "蓝色电贝司",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GWH.GuitarElectricBassBlue_Hanger",
+    "original": "Blue Bass Guitar - Mounted",
+    "translation": "蓝色电贝司 - 带墙挂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GWH.GuitarElectricBassRed",
+    "original": "Red Bass Guitar",
+    "translation": "红色电贝司",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GWH.GuitarElectricBassRed_Hanger",
+    "original": "Red Bass Guitar - Mounted",
+    "translation": "红色电贝司 - 带墙挂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GWH.GuitarElectricBass_Hanger",
+    "original": "Black Bass Guitar - Mounted",
+    "translation": "黑色电贝司 - 带墙挂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GWH.GuitarElectricBlue",
+    "original": "Blue Electric Guitar",
+    "translation": "蓝色电吉他",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GWH.GuitarElectricBlue_Hanger",
+    "original": "Blue Electric Guitar - Mounted",
+    "translation": "蓝色电吉他 - 带墙挂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GWH.GuitarElectricRed",
+    "original": "Red Electric Guitar",
+    "translation": "红色电吉他",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GWH.GuitarElectricRed_Hanger",
+    "original": "Red Electric Guitar - Mounted",
+    "translation": "红色电吉他 - 带墙挂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GWH.GuitarElectric_Hanger",
+    "original": "Black Electric Guitar - Mounted",
+    "translation": "黑色电吉他 - 带墙挂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GWH.HanksiesGuitarWallHanger",
+    "original": "Hanksie's Guitar Wall Hanger",
+    "translation": "汉克斯的吉他壁挂架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GWH.Keytar",
+    "original": "Keytar",
+    "translation": "键盘吉他",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GWH.Keytar_Hanger",
+    "original": "Keytar - Mounted",
+    "translation": "键盘吉他 - 带墙挂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GWH.Violin_Hanger",
+    "original": "Violin - Mounted",
+    "translation": "小提琴 - 带墙挂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AttachAcousticGuitartoHanger",
+    "original": "Attach Acoustic Guitar to Hanger",
+    "translation": "将木吉他安装到墙挂上",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AttachBanjotoHanger",
+    "original": "Attach Banjo to Hanger",
+    "translation": "将班卓琴安装到墙挂上",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AttachBassGuitartoHanger",
+    "original": "Attach Bass Guitar to Hanger",
+    "translation": "将贝司吉他安装到墙挂上",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AttachCustomAcoustictoHanger",
+    "original": "Attach Acoustic Guitar to Hanger",
+    "translation": "将木吉他安装到墙挂上",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AttachCustomBasstoHanger",
+    "original": "Attach Bass Guitar to Hanger",
+    "translation": "将贝司吉他安装到墙挂上",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AttachCustomGuitartoHanger",
+    "original": "Attach Electric Guitar to Hanger",
+    "translation": "将电吉他安装到墙挂上",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AttachElectricGuitartoHanger",
+    "original": "Attach Electric Guitar to Hanger",
+    "translation": "将电吉他安装到墙挂上",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AttachKeytartoHanger",
+    "original": "Attach Keytar to Hanger",
+    "translation": "将键盘吉他安装到墙挂上",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AttachViolintoHanger",
+    "original": "Attach Violin to Hanger",
+    "translation": "将小提琴安装到墙挂上",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CraftGuitarWallHanger",
+    "original": "Craft Hanksie's Guitar Wall Hanger",
+    "translation": "制作汉克斯的吉他墙挂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DetachAcousticGuitarfromHanger",
+    "original": "Detach Acoustic Guitar from Hanger",
+    "translation": "从墙挂上取下木吉他",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DetachBanjofromHanger",
+    "original": "Detach Banjo from Hanger",
+    "translation": "从墙挂上取下班卓琴",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DetachBassGuitarfromHanger",
+    "original": "Detach Bass Guitar from Hanger",
+    "translation": "从墙挂上取下贝司吉他",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DetachCustomAcousticfromHanger",
+    "original": "Detach Acoustic Guitar from Hanger",
+    "translation": "从墙挂上取下木吉他",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DetachCustomBassfromHanger",
+    "original": "Detach Bass Guitar from Hanger",
+    "translation": "从墙挂上取下贝司吉他",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DetachCustomGuitarfromHanger",
+    "original": "Detach Guitar from Hanger",
+    "translation": "从墙挂上取下吉他",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DetachElectricGuitarfromHanger",
+    "original": "Detach Electric Guitar from Hanger",
+    "translation": "从墙挂上取下电吉他",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DetachKeytarfromHanger",
+    "original": "Detach Keytar from Hanger",
+    "translation": "从墙挂上取下键盘吉他",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DetachViolinfromHanger",
+    "original": "Detach Violin from Hanger",
+    "translation": "从墙挂上取下小提琴",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GWH_EnableSpawns",
+    "original": "Enable Guitar Spawns",
+    "translation": "启用吉他生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GWH_EnableSpawns_tooltip",
+    "original": "If enabled, guitars will spawn mounted on walls throughout the world.",
+    "translation": "如果启用,吉他将生成在墙挂上遍布世界.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GWH_SpawnRate",
+    "original": "Guitar Spawn Rate",
+    "translation": "吉他生成率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GWH_SpawnRate_tooltip",
+    "original": "Base percentage chance of a guitar spawning in valid locations. Default: 10%",
+    "translation": "吉他在有效位置生成的基础百分比概率.默认：10%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GuitarWallHanger",
+    "original": "Guitar Wall Hanger",
+    "translation": "吉他墙挂",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Furniture",
+    "original": "Furniture",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_GWH.AcousticGuitar_Hanger",
+    "original": "======Original Text Missing====",
+    "translation": "木吉他 (挂式)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_AttchCustomAcoustictoHanger",
+    "original": "======Original Text Missing====",
+    "translation": "将木吉他挂到挂架上",
+    "stage": 2
+  }
+]

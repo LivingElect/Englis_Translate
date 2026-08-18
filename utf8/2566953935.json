@@ -1,0 +1,410 @@
+[
+  {
+    "key": "IGUI_VehicleName86oshkoshFRTR55",
+    "original": "P19A FRTR55",
+    "translation": "P19A FRTR55型消防车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86oshkoshKYFD",
+    "original": "'86 Oshkosh P19A KYFD",
+    "translation": "'86款奥什科什P19A肯塔基消防车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86oshkoshP19ABurnt",
+    "original": "Burnt Oshkosh P19A",
+    "translation": "焚毁的奥什科什P19A",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName86oshkoshUSMC",
+    "original": "'86 Oshkosh P19A USMC",
+    "translation": "'86款奥什科什P19A军用消防车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailerM1082",
+    "original": "M1082 Trailer",
+    "translation": "M1082军用拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailerM1095",
+    "original": "M1095 Trailer",
+    "translation": "M1095军用拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCatP19Alefttrunk",
+    "original": "Left Storage",
+    "translation": "左侧储物舱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCatP19Arighttrunk",
+    "original": "Right Storage",
+    "translation": "右侧储物舱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM10XXTarp",
+    "original": "Bed Tarp",
+    "translation": "货斗防雨布",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM10XXToolboxLeft",
+    "original": "Left Toolbox",
+    "translation": "左侧工具箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM10XXToolboxRight",
+    "original": "Right Toolbox",
+    "translation": "右侧工具箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartP19ABigTrunkCompartment0",
+    "original": "Large Top Compartment",
+    "translation": "顶部大型储物舱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartP19ABigTrunkCompartment0b",
+    "original": "Large Top Compartment",
+    "translation": "顶部大型储物舱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartP19AFenderLeft",
+    "original": "Rear Left Fender",
+    "translation": "左后轮挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartP19AFenderRight",
+    "original": "Rear Right Fender",
+    "translation": "右后轮挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartP19ARoofrack",
+    "original": "Roofrack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartP19ASmallTrunkCompartment1",
+    "original": "Small Left Compartment",
+    "translation": "左侧小型储物舱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartP19ASmallTrunkCompartment1b",
+    "original": "Small Left Compartment",
+    "translation": "左侧小型储物舱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartP19ASmallTrunkCompartment2",
+    "original": "Small Middle Compartment",
+    "translation": "中部小型储物舱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartP19ASmallTrunkCompartment3",
+    "original": "Small Right Compartment",
+    "translation": "右侧小型储物舱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartP19ASmallTrunkCompartment3b",
+    "original": "Small Right Compartment",
+    "translation": "右侧小型储物舱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartP19ASpareMountLeft",
+    "original": "Rear Spare Mount",
+    "translation": "车尾备胎架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartP19ASpareMountRear",
+    "original": "Roof Spare Mount",
+    "translation": "车顶备胎架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartP19ASpareTireLeft",
+    "original": "Rear Spare Tire",
+    "translation": "车尾备胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartP19ASpareTireRear",
+    "original": "Roof Spare Tire",
+    "translation": "车顶备胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartP19Ahatch",
+    "original": "Roof Hatch",
+    "translation": "车顶检修舱口",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartTrunkDoor1",
+    "original": "Right Storage Lid",
+    "translation": "右侧储物舱盖",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartTrunkDoor2",
+    "original": "Left Storage Lid",
+    "translation": "左侧储物舱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M1082Mudflaps2",
+    "original": "M1082/M1095 Mudflaps",
+    "translation": "M1082/M1095挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M1082Tarp2",
+    "original": "M1082/M1095 Tarp",
+    "translation": "M1082/M1095货斗防雨布",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M1082TrunkDoor2",
+    "original": "M1082/M1095 Tailgate",
+    "translation": "M1082/M1095尾门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.P19ABumperFront0",
+    "original": "86 Oshkosh P19A Front Bumper",
+    "translation": "86款奥什科什P19A前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.P19ABumperRear0",
+    "original": "86 Oshkosh P19A Rear Bumper",
+    "translation": "86款奥什科什P19A后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.P19ACarFrontDoor2",
+    "original": "86 Oshkosh P19A Door",
+    "translation": "86款奥什科什P19A车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.P19ACarFrontDoorArmor",
+    "original": "86 Oshkosh P19A Front Window Armor",
+    "translation": "86款奥什科什P19A前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.P19AEngineDoor2",
+    "original": "86 Oshkosh P19A Hood",
+    "translation": "86款奥什科什P19A引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.P19AFenderLeft1",
+    "original": "86 Oshkosh P19A Rear Left Fender",
+    "translation": "86款奥什科什P19A左后轮挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.P19AFenderLeft2",
+    "original": "86 Oshkosh P19A Makeshift Rear Left Fender",
+    "translation": "86款奥什科什P19A左后轮临时挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.P19AFenderRight1",
+    "original": "86 Oshkosh P19A Rear Right Fender",
+    "translation": "86款奥什科什P19A右后轮挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.P19AFenderRight2",
+    "original": "86 Oshkosh P19A Makeshift Rear Right Fender",
+    "translation": "86款奥什科什P19A右后轮临时挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.P19AFenderRight3",
+    "original": "86 Oshkosh P19A Damaged Rear Right Fender",
+    "translation": "86款奥什科什P19A右后轮破损挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.P19AMagazine",
+    "original": "86 Oshkosh P19A Auto Manual",
+    "translation": "86款奥什科什P19A汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.P19ARoofHatch2",
+    "original": "86 Oshkosh P19A Hatch",
+    "translation": "86款奥什科什P19A车顶检修舱口",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.P19ARoofrack",
+    "original": "86 Oshkosh P19A Roofrack",
+    "translation": "86款奥什科什P19A车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.P19ASideWindow2",
+    "original": "86 Oshkosh P19A Side Window",
+    "translation": "86款奥什科什P19A侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.P19ASpareMount1",
+    "original": "86 Oshkosh P19A Side Spare Tire Mount",
+    "translation": "86款奥什科什P19A车尾备胎架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.P19ASpareMount2",
+    "original": "86 Oshkosh P19A Roof Spare Tire Mount",
+    "translation": "86款奥什科什P19A车顶备胎架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.P19ATrunkDoor2",
+    "original": "86 Oshkosh P19A Trunk Lid",
+    "translation": "86款奥什科什P19A储物舱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.P19AWindshield2",
+    "original": "86 Oshkosh P19A Windshield",
+    "translation": "86款奥什科什P19A挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.P19AWindshieldArmor",
+    "original": "86 Oshkosh P19A Windshield Armor",
+    "translation": "86款奥什科什P19A挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86oshkoshP19A.MakeFrontDoor",
+    "original": "Make 86 Oshkosh P19A Front Door",
+    "translation": "制造86款奥什科什P19A前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86oshkoshP19A.MakeFrontSideWindow",
+    "original": "Make 86 Oshkosh P19A Front Side Window",
+    "translation": "制造86款奥什科什P19A前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86oshkoshP19A.MakeFrontWindowArmor",
+    "original": "Make 86 Oshkosh P19A Front Window Armor",
+    "translation": "制造86款奥什科什P19A前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86oshkoshP19A.MakeFrontWindshield",
+    "original": "Make 86 Oshkosh P19A Front Windshield",
+    "translation": "制造86款奥什科什P19A前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86oshkoshP19A.MakeFrontWindshieldArmor",
+    "original": "Make 86 Oshkosh P19A Front Windshield Armor",
+    "translation": "制造86款奥什科什P19A前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86oshkoshP19A.MakeHood",
+    "original": "Make 86 Oshkosh P19A Hood",
+    "translation": "制造86款奥什科什P19A引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86oshkoshP19A.MakeRearLeftFender",
+    "original": "Make 86 Oshkosh P19A Rear Left Fender",
+    "translation": "制造86款奥什科什P19A左后轮挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86oshkoshP19A.MakeRearLeftMakeshiftFender",
+    "original": "Make 86 Oshkosh P19A Rear Left Makeshift Fender",
+    "translation": "制造86款奥什科什P19A左后轮临时挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86oshkoshP19A.MakeRearRightFender",
+    "original": "Make 86 Oshkosh P19A Rear Right Fender",
+    "translation": "制造86款奥什科什P19A右后轮挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86oshkoshP19A.MakeRearRightMakeshiftFender",
+    "original": "Make 86 Oshkosh P19A Rear Right Makeshift Fender",
+    "translation": "制造86款奥什科什P19A右后轮临时挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86oshkoshP19A.MakeRoofHatch",
+    "original": "Make 86 Oshkosh P19A Roof Hatch",
+    "translation": "制造86款奥什科什P19A车顶检修舱口",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86oshkoshP19A.MakeRoofTireMount",
+    "original": "Make 86 Oshkosh P19A Roof Spare Tire Mount",
+    "translation": "制造86款奥什科什P19A车顶备胎架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86oshkoshP19A.MakeRoofrack",
+    "original": "Make 86 Oshkosh P19A Roofrack",
+    "translation": "制造86款奥什科什P19A车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86oshkoshP19A.MakeSideTireMount",
+    "original": "Make 86 Oshkosh P19A Side Spare Tire Mount",
+    "translation": "制造86款奥什科什P19A车尾备胎架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_86oshkoshP19A.MakeTrunkLid",
+    "original": "Make 86 Oshkosh P19A Trunk Lid",
+    "translation": "制造86款奥什科什P19A储物舱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_M1082.MakeBedTarp",
+    "original": "Make M1082/M1095 Bed Tarp",
+    "translation": "制造M1082/M1095货斗防雨布",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_M1082.MakeMudflaps",
+    "original": "Make M1082/M1095 Mudflaps",
+    "translation": "制造M1082/M1095挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_M1082.MakeTrunkLid",
+    "original": "Make M1082/M1095 Trunk Lid",
+    "translation": "制造M1082/M1095储物舱盖",
+    "stage": 1
+  }
+]

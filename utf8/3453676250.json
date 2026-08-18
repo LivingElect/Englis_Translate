@@ -1,0 +1,176 @@
+[
+  {
+    "key": "ContextMenu_AboveCollar",
+    "original": "Wear Above Collar",
+    "translation": "拉上衣领",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_BelowCollar",
+    "original": "Wear Below Collar",
+    "translation": "拉下衣领",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LessSkin",
+    "original": "Less Skin",
+    "translation": "露出更少皮肤",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MoreSkin",
+    "original": "More Skin",
+    "translation": "露出更多皮肤",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RollDown",
+    "original": "Roll Down Sleeves",
+    "translation": "放下袖子",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RollUp",
+    "original": "Roll Up Sleeves",
+    "translation": "卷起袖子",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_FrockinShirts",
+    "original": "Frockin Shirts",
+    "translation": "Frockin衬衫",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClothingType_FSShirt",
+    "original": "Shirts*",
+    "translation": "衬衫*",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bag_FrockinShirts_BoxofShirts",
+    "original": "======Original Text Missing====",
+    "translation": "奢华衬衫礼盒",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_FrockinShirts_BoxofTies",
+    "original": "======Original Text Missing====",
+    "translation": "奢华领带礼盒",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Tie_BoloTieFull",
+    "original": "======Original Text Missing====",
+    "translation": "波洛领带",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Tie_BoloTie_NoCollar",
+    "original": "======Original Text Missing====",
+    "translation": "波洛领带",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Tie_BowTieFull",
+    "original": "======Original Text Missing====",
+    "translation": "蝴蝶领结",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Tie_BowTie_NoCollar",
+    "original": "======Original Text Missing====",
+    "translation": "蝴蝶领结",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.T_Tie_BowTieFull",
+    "original": "======Original Text Missing====",
+    "translation": "蝴蝶领结",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.T_Tie_BowTie_NoCollar",
+    "original": "======Original Text Missing====",
+    "translation": "蝴蝶领结",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Tie_Full",
+    "original": "======Original Text Missing====",
+    "translation": "领带",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Tie_Full_NoCollar",
+    "original": "======Original Text Missing====",
+    "translation": "领带",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Tie_Stripe_Full",
+    "original": "======Original Text Missing====",
+    "translation": "领带 (条纹)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Tie_Stripe_Full_NoCollar",
+    "original": "======Original Text Missing====",
+    "translation": "领带 (条纹)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Tie_Dots_Full",
+    "original": "======Original Text Missing====",
+    "translation": "领带 (圆点)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Tie_Dots_Full_NoCollar",
+    "original": "======Original Text Missing====",
+    "translation": "领带 (圆点)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Tie_Sq_Full",
+    "original": "======Original Text Missing====",
+    "translation": "领带 (方格)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Tie_Sq_Full_NoCollar",
+    "original": "======Original Text Missing====",
+    "translation": "领带 (方格)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Tie_Grd_Full",
+    "original": "======Original Text Missing====",
+    "translation": "领带 (渐变)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Tie_Grd_Full_NoCollar",
+    "original": "======Original Text Missing====",
+    "translation": "领带 (渐变)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Tie_BowTieWorn",
+    "original": "======Original Text Missing====",
+    "translation": "蝴蝶领结 夹式",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Tie_Worn",
+    "original": "======Original Text Missing====",
+    "translation": "领带 夹式",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Tie_Worn_Spiffo",
+    "original": "======Original Text Missing====",
+    "translation": "领带 Spiffo夹式",
+    "stage": 2
+  }
+]

@@ -1,0 +1,278 @@
+[
+  {
+    "key": "ItemName_Base.Alpine_Camo_Backpack_Ranger_Tight",
+    "original": "Alpine Camo Backpack",
+    "translation": "高山迷彩背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Alpine_Camo_Balaclava",
+    "original": "Alpine Camo Balaclava",
+    "translation": "高山迷彩头套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Alpine_Camo_Boots",
+    "original": "Alpine Camo Boots",
+    "translation": "高山迷彩靴子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Alpine_Camo_Elbow_Pads",
+    "original": "Alpine Camo Elbow Pads",
+    "translation": "高山迷彩护肘",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Alpine_Camo_GasMask-M80",
+    "original": "Alpine Camo Gas Mask",
+    "translation": "高山迷彩防毒面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Alpine_Camo_Gloves",
+    "original": "Alpine Camo Gloves",
+    "translation": "高山迷彩手套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Alpine_Camo_Hat",
+    "original": "Alpine Camo Cap",
+    "translation": "高山迷彩帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Alpine_Camo_Hat_Reverse",
+    "original": "Alpine Camo Cap",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Alpine_Camo_Helmet",
+    "original": "Alpine Camo Helmet [Defender]",
+    "translation": "高山迷彩头盔 [防御型]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Alpine_Camo_Helmet_NoBelts",
+    "original": "Alpine Camo Helmet [Defender]",
+    "translation": "高山迷彩头盔 [防御型，无绑带]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Alpine_Camo_Helmet_Patriot",
+    "original": "Alpine Camo Helmet [Patriot]",
+    "translation": "高山迷彩头盔 [爱国者]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Alpine_Camo_Helmet_Patriot_NoBelts",
+    "original": "Alpine Camo Helmet [Patriot]",
+    "translation": "高山迷彩头盔 [爱国者，无绑带]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Alpine_Camo_Jacket",
+    "original": "Alpine Camo Jacket",
+    "translation": "高山迷彩夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Alpine_Camo_Jacket_Closed_SleevesUp",
+    "original": "Alpine Camo Jacket",
+    "translation": "高山迷彩夹克 (闭合+卷袖)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Alpine_Camo_Jacket_Open",
+    "original": "Alpine Camo Jacket",
+    "translation": "高山迷彩夹克 (打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Alpine_Camo_Jacket_Open_SleevesUp",
+    "original": "Alpine Camo Jacket",
+    "translation": "高山迷彩夹克 (打开+卷袖)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Alpine_Camo_KneePads_Defender",
+    "original": "Alpine Camo Knee Pads [Heavy]",
+    "translation": "高山迷彩护膝 [重型]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Alpine_Camo_Knee_Pads",
+    "original": "Alpine Camo Knee Pads",
+    "translation": "高山迷彩护膝",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Alpine_Camo_LightVest",
+    "original": "Alpine Camo Plate Carrier (Light)",
+    "translation": "高山迷彩轻型防弹背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Alpine_Camo_Pants",
+    "original": "Alpine Camo Pants",
+    "translation": "高山迷彩裤子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Alpine_Camo_Pants_Tuck",
+    "original": "Alpine Camo Pants",
+    "translation": "高山迷彩裤子 (塞入靴子)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Alpine_Camo_ShoulderPads_Patriot",
+    "original": "Alpine Camo Shoulder Pads",
+    "translation": "高山迷彩护肩 [爱国者]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Alpine_Camo_TacBoots",
+    "original": "Alpine Camo Tactical Shoes",
+    "translation": "高山迷彩战术靴",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Alpine_Camo_Vest",
+    "original": "Alpine Camo Plate Carrier",
+    "translation": "高山迷彩防弹背心",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Alpine_Camo_Backpack",
+    "original": "Craft Alpine Camo Backpack",
+    "translation": "制作高山迷彩背包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Alpine_Camo_Balaclava",
+    "original": "Craft Alpine Camo Balaclava",
+    "translation": "制作高山迷彩头套",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Alpine_Camo_Boots",
+    "original": "Craft Alpine Camo Boots",
+    "translation": "制作高山迷彩靴子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Alpine_Camo_Cap",
+    "original": "Craft Alpine Camo Cap",
+    "translation": "制作高山迷彩帽",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Alpine_Camo_Elbow_Pads",
+    "original": "Craft Alpine Camo Elbow Pads",
+    "translation": "制作高山迷彩护肘",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Alpine_Camo_Gas_Mask",
+    "original": "Craft Alpine Camo Gas Mask",
+    "translation": "制作高山迷彩防毒面具",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Alpine_Camo_Gloves",
+    "original": "Craft Alpine Camo Gloves",
+    "translation": "制作高山迷彩手套",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Alpine_Camo_Heavy_Vest",
+    "original": "Craft Alpine Camo Heavy Vest",
+    "translation": "制作高山迷彩重型防弹背心",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Alpine_Camo_Jacket",
+    "original": "Craft Alpine Camo Jacket",
+    "translation": "制作高山迷彩夹克",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Alpine_Camo_Knee_Pads",
+    "original": "Craft Alpine Camo Knee Pads",
+    "translation": "制作高山迷彩护膝",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Alpine_Camo_Light_Vest",
+    "original": "Craft Alpine Camo Light Vest",
+    "translation": "制作高山迷彩轻型防弹背心",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Alpine_Camo_Pants",
+    "original": "Craft Alpine Camo Pants",
+    "translation": "制作高山迷彩裤子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Alpine_Camo_Shoulder_Pads",
+    "original": "Craft Alpine Camo Shoulder Pads",
+    "translation": "制作高山迷彩护肩",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Alpine_Camo_TacBoots",
+    "original": "Craft Alpine Camo Tac Boots",
+    "translation": "制作高山迷彩战术靴",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_JordanalSpawns",
+    "original": "Jordanal's Spawn",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_JordanalSpawns.Alpine_Camo_UnitChance",
+    "original": "Alpine Camo Unit spawn chance in percentage for military areas",
+    "translation": "高山迷彩部队生成几率 (军事区域)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_JordanalSpawns.Alpine_Camo_UnitChance_General",
+    "original": "Alpine Camo Unit spawn chance in percentage for general areas",
+    "translation": "高山迷彩部队生成几率 (常规区域)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_JordanalSpawns.Alpine_Camo_UnitChance_General_tooltip",
+    "original": "Its percentual, but it does share its chance with other outfits, so at 100 you will never get only zombies with this outfits",
+    "translation": "采用百分比计算，此几率会与其他服装共享，设为100%时不会出现全高山迷彩丧尸",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_JordanalSpawns.Alpine_Camo_UnitChance_tooltip",
+    "original": "Its percentual, but it does share its chance with other outfits, so at 100 you will never get only zombies with this outfits",
+    "translation": "采用百分比计算，此几率会与其他服装共享，设为100%时不会出现全高山迷彩丧尸",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Alpine_Camo_Helmet_[Defender]",
+    "original": "======Original Text Missing====",
+    "translation": "制作高山迷彩头盔 [防御型]",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Alpine_Camo_Helmet_[Patriot]",
+    "original": "======Original Text Missing====",
+    "translation": "制作高山迷彩头盔 [爱国者]",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Craft_Alpine_Camo_Knee_Pads_[Heavy]",
+    "original": "======Original Text Missing====",
+    "translation": "制作高山迷彩护膝 [重型]",
+    "stage": 2
+  }
+]

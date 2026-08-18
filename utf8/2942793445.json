@@ -1,0 +1,338 @@
+[
+  {
+    "key": "IGUI_VehicleName90pierceArrow",
+    "original": "'90 Pierce Arrow Pumper",
+    "translation": "'90款皮尔斯·箭头泵浦消防车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePart1500WaterTruckTank",
+    "original": "Water Tank",
+    "translation": "消防水罐",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartARRWHoses",
+    "original": "Hoses",
+    "translation": "消防水带",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartARRWLadders",
+    "original": "Ladders",
+    "translation": "消防云梯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartARRWTrunk",
+    "original": "Trunk Storage",
+    "translation": "后部设备舱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartARRWTrunkLBL",
+    "original": "Left Bottom Compartment",
+    "translation": "左下设备舱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartARRWTrunkLBR",
+    "original": "Right Bottom Compartment",
+    "translation": "右下设备舱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartARRWTrunkLTL",
+    "original": "Left Top Compartment",
+    "translation": "左上设备舱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartARRWTrunkLTR",
+    "original": "Right Top Compartment",
+    "translation": "右上设备舱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartARRWTrunkRL",
+    "original": "Left Compartment",
+    "translation": "左设备舱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartARRWTrunkRR",
+    "original": "Right Compartment",
+    "translation": "右设备舱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCatARRWlefttrunk",
+    "original": "Left Storage",
+    "translation": "左侧设备舱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCatARRWrighttrunk",
+    "original": "Right Storage",
+    "translation": "右侧设备舱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartTrunkDoorRear",
+    "original": "Trunk Lid",
+    "translation": "后设备舱门",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartTrunkDoorRight",
+    "original": "Right Storage Lids",
+    "translation": "右侧舱门盖板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90pierceArrowBumper0",
+    "original": "90 Pierce Arrow Bumper",
+    "translation": "90款皮尔斯·箭头保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90pierceArrowDoubleTires2",
+    "original": "90 Pierce Double Tires",
+    "translation": "90款皮尔斯·箭头双联轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90pierceArrowEngineDoor2",
+    "original": "90 Pierce Arrow Hood",
+    "translation": "90款皮尔斯·箭头引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90pierceArrowFrontDoor2",
+    "original": "90 Pierce Arrow Front Door",
+    "translation": "90款皮尔斯·箭头前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90pierceArrowHoses",
+    "original": "Fire Department Hoses",
+    "translation": "消防水带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90pierceArrowLadders",
+    "original": "Fire Department Ladders",
+    "translation": "消防云梯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90pierceArrowMagazine",
+    "original": "90 Pierce Arrow Auto Manual",
+    "translation": "90款皮尔斯·箭头汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90pierceArrowMudflaps2",
+    "original": "90 Pierce Arrow Mudflaps",
+    "translation": "90款皮尔斯·箭头挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90pierceArrowRearDoor2",
+    "original": "90 Pierce Arrow Rear Door",
+    "translation": "90款皮尔斯·箭头后车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90pierceArrowRearWindshield2",
+    "original": "90 Pierce Arrow Rear Windshield",
+    "translation": "90款皮尔斯·箭头后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90pierceArrowReinforcedBumper1",
+    "original": "90 Pierce Arrow Reinforced Bumper",
+    "translation": "90款皮尔斯·箭头加强型保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90pierceArrowSeat2",
+    "original": "90 Pierce Arrow Seat",
+    "translation": "90款皮尔斯·箭头座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90pierceArrowSideWindow2",
+    "original": "90 Pierce Arrow Side Window",
+    "translation": "90款皮尔斯·箭头侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90pierceArrowSideWindowArmor",
+    "original": "90 Pierce Arrow Side Window Armor",
+    "translation": "90款皮尔斯·箭头侧窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90pierceArrowTire2",
+    "original": "90 Pierce Tire",
+    "translation": "90款皮尔斯·箭头轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90pierceArrowTrunkDoor2",
+    "original": "90 Pierce Arrow Trunk Lid",
+    "translation": "90款皮尔斯·箭头后设备舱门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90pierceArrowTrunkDoorsLeft2",
+    "original": "90 Pierce Arrow Left Trunk Lids",
+    "translation": "90款皮尔斯·箭头左侧设备舱盖板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90pierceArrowTrunkDoorsRight2",
+    "original": "90 Pierce Arrow Right Trunk Lids",
+    "translation": "90款皮尔斯·箭头右侧设备舱盖板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90pierceArrowWaterTank2",
+    "original": "Water Storage Tank",
+    "translation": "消防水罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90pierceArrowWindshield2",
+    "original": "90 Pierce Arrow Windshield",
+    "translation": "90款皮尔斯·箭头挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90pierceArrowWindshieldArmor",
+    "original": "90 Pierce Arrow Windshield Armor",
+    "translation": "90款皮尔斯·箭头挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90pierceArrowWindshieldRearArmor",
+    "original": "90 Pierce Arrow Rear Windshield Armor",
+    "translation": "90款皮尔斯·箭头后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90pierceArrow.DismantleDoubleTires",
+    "original": "Dismantle 90 Pierce Arrow Double Tires",
+    "translation": "拆卸90款皮尔斯·箭头双联轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90pierceArrow.MakeDoubleTires",
+    "original": "Make 90 Pierce Arrow Double Tires",
+    "translation": "制造90款皮尔斯·箭头双联轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90pierceArrow.MakeFrontBumper",
+    "original": "Make 90 Pierce Arrow Front Bumper",
+    "translation": "制造90款皮尔斯·箭头前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90pierceArrow.MakeFrontDoor",
+    "original": "Make 90 Pierce Arrow Front Door",
+    "translation": "制造90款皮尔斯·箭头前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90pierceArrow.MakeFrontSeat",
+    "original": "Make 90 Pierce Arrow Front Seat",
+    "translation": "制造90款皮尔斯·箭头前座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90pierceArrow.MakeFrontWindshield",
+    "original": "Make 90 Pierce Arrow Front Windshield",
+    "translation": "制造90款皮尔斯·箭头前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90pierceArrow.MakeFrontWindshieldArmor",
+    "original": "Make 90 Pierce Arrow Front Windshield Armor",
+    "translation": "制造90款皮尔斯·箭头前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90pierceArrow.MakeHood",
+    "original": "Make 90 Pierce Arrow Hood",
+    "translation": "制造90款皮尔斯·箭头引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90pierceArrow.MakeMudflaps",
+    "original": "Make 90 Pierce Arrow Mudflaps",
+    "translation": "制造90款皮尔斯·箭头挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90pierceArrow.MakeRearDoor",
+    "original": "Make 90 Pierce Arrow Rear Door",
+    "translation": "制造90款皮尔斯·箭头后车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90pierceArrow.MakeRearWindshield",
+    "original": "Make 90 Pierce Arrow Rear Windshield",
+    "translation": "制造90款皮尔斯·箭头后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90pierceArrow.MakeRearWindshieldArmor",
+    "original": "Make 90 Pierce Arrow Rear Windshield Armor",
+    "translation": "制造90款皮尔斯·箭头后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90pierceArrow.MakeReinforcedFrontBumper",
+    "original": "Make 90 Pierce Arrow Reinforced Front Bumper",
+    "translation": "制造90款皮尔斯·箭头加强型前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90pierceArrow.MakeSideWindow",
+    "original": "Make 90 Pierce Arrow Side Window",
+    "translation": "制造90款皮尔斯·箭头侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90pierceArrow.MakeSideWindowArmor",
+    "original": "Make 90 Pierce Arrow Side Window Armor",
+    "translation": "制造90款皮尔斯·箭头侧窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90pierceArrow.MakeTire",
+    "original": "Make 90 Pierce Arrow Tire",
+    "translation": "制造90款皮尔斯·箭头轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90pierceArrow.MakeTrunkLid",
+    "original": "Make 90 Pierce Arrow Trunk Lid",
+    "translation": "制造90款皮尔斯·箭头后设备舱门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90pierceArrow.MakeTrunkLidsLeft",
+    "original": "Make 90 Pierce Arrow Trunk Lids Left",
+    "translation": "制造90款皮尔斯·箭头左侧设备舱盖板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90pierceArrow.MakeTrunkLidsRight",
+    "original": "Make 90 Pierce Arrow Trunk Lids Right",
+    "translation": "制造90款皮尔斯·箭头右侧设备舱盖板",
+    "stage": 1
+  }
+]

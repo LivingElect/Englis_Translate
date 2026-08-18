@@ -1,0 +1,266 @@
+[
+  {
+    "key": "ItemName_Base.Forest_Camo_Backpack_Ranger_Tight",
+    "original": "Forest Camo Backpack",
+    "translation": "森林迷彩背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Forest_Camo_Balaclava",
+    "original": "Forest Camo Balaclava",
+    "translation": "森林迷彩头套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Forest_Camo_Boots",
+    "original": "Forest Camo Boots",
+    "translation": "森林迷彩靴子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Forest_Camo_Elbow_Pads",
+    "original": "Forest Camo Elbow Pads",
+    "translation": "森林迷彩护肘",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Forest_Camo_GasMask-M80",
+    "original": "Forest Camo Gas Mask",
+    "translation": "森林迷彩防毒面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Forest_Camo_Gloves",
+    "original": "Forest Camo Gloves",
+    "translation": "森林迷彩手套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Forest_Camo_Hat",
+    "original": "Forest Camo Cap",
+    "translation": "森林迷彩帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Forest_Camo_Helmet",
+    "original": "Forest Camo Helmet [Defender]",
+    "translation": "森林迷彩头盔 [防御型]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Forest_Camo_Helmet_NoBelts",
+    "original": "Forest Camo Helmet [Defender]",
+    "translation": "森林迷彩头盔 [防御型，无绑带]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Forest_Camo_Helmet_Patriot",
+    "original": "Forest Camo Helmet [Patriot]",
+    "translation": "森林迷彩头盔 [爱国者]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Forest_Camo_Helmet_Patriot_NoBelts",
+    "original": "Forest Camo Helmet [Patriot]",
+    "translation": "森林迷彩头盔 [爱国者，无绑带]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Forest_Camo_Jacket",
+    "original": "Forest Camo Jacket",
+    "translation": "森林迷彩夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Forest_Camo_Jacket_Closed_SleevesUp",
+    "original": "Forest Camo Jacket",
+    "translation": "森林迷彩夹克 (闭合+卷袖)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Forest_Camo_Jacket_Open",
+    "original": "Forest Camo Jacket",
+    "translation": "森林迷彩夹克 (打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Forest_Camo_Jacket_Open_SleevesUp",
+    "original": "Forest Camo Jacket",
+    "translation": "森林迷彩夹克 (打开+卷袖)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Forest_Camo_KneePads_Defender",
+    "original": "Forest Camo Knee Pads [Heavy]",
+    "translation": "森林迷彩护膝 [重型]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Forest_Camo_Knee_Pads",
+    "original": "Forest Camo Knee Pads",
+    "translation": "森林迷彩护膝",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Forest_Camo_LightVest",
+    "original": "Forest Camo Plate Carrier (Light)",
+    "translation": "森林迷彩轻型防弹背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Forest_Camo_Pants",
+    "original": "Forest Camo Pants",
+    "translation": "森林迷彩裤子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Forest_Camo_Pants_Tuck",
+    "original": "Forest Camo Pants",
+    "translation": "森林迷彩裤子 (塞入靴子)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Forest_Camo_ShoulderPads_Patriot",
+    "original": "Forest Camo Shoulder Pads",
+    "translation": "森林迷彩护肩 [爱国者]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Forest_Camo_TacBoots",
+    "original": "Forest Camo Tactical Shoes",
+    "translation": "森林迷彩战术靴",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Forest_Camo_Vest",
+    "original": "Forest Camo Plate Carrier",
+    "translation": "森林迷彩防弹背心",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Forest_Camo_Backpack",
+    "original": "Craft Forest Camo Backpack",
+    "translation": "制作森林迷彩背包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Forest_Camo_Balaclava",
+    "original": "Craft Forest Camo Balaclava",
+    "translation": "制作森林迷彩头套",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Forest_Camo_Boots",
+    "original": "Craft Forest Camo Boots",
+    "translation": "制作森林迷彩靴子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Forest_Camo_Cap",
+    "original": "Craft Forest Camo Cap",
+    "translation": "制作森林迷彩帽",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Forest_Camo_Elbow_Pads",
+    "original": "Craft Forest Camo Elbow Pads",
+    "translation": "制作森林迷彩护肘",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Forest_Camo_Gas_Mask",
+    "original": "Craft Forest Camo Gas Mask",
+    "translation": "制作森林迷彩防毒面具",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Forest_Camo_Gloves",
+    "original": "Craft Forest Camo Gloves",
+    "translation": "制作森林迷彩手套",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Forest_Camo_Heavy_Vest",
+    "original": "Craft Forest Camo Heavy Vest",
+    "translation": "制作森林迷彩重型防弹背心",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Forest_Camo_Jacket",
+    "original": "Craft Forest Camo Jacket",
+    "translation": "制作森林迷彩夹克",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Forest_Camo_Knee_Pads",
+    "original": "Craft Forest Camo Knee Pads",
+    "translation": "制作森林迷彩护膝",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Forest_Camo_Light_Vest",
+    "original": "Craft Forest Camo Light Vest",
+    "translation": "制作森林迷彩轻型防弹背心",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Forest_Camo_Pants",
+    "original": "Craft Forest Camo Pants",
+    "translation": "制作森林迷彩裤子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Forest_Camo_Shoulder_Pads",
+    "original": "Craft Forest Camo Shoulder Pads",
+    "translation": "制作森林迷彩护肩",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Forest_Camo_TacBoots",
+    "original": "Craft Forest Camo Tac Boots",
+    "translation": "制作森林迷彩战术靴",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_JordanalSpawns.Forest_Camo_UnitChance",
+    "original": "======Original Text Missing====",
+    "translation": "森林迷彩部队生成几率 (军事区域)",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_JordanalSpawns.Forest_Camo_UnitChance_General",
+    "original": "======Original Text Missing====",
+    "translation": "森林迷彩部队生成几率 (常规区域)",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_JordanalSpawns.Forest_Camo_UnitChance_General_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "采用百分比计算，此几率会与其他服装共享，设为100%时不会出现全森林迷彩丧尸",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_JordanalSpawns.Forest_Camo_UnitChance_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "采用百分比计算，此几率会与其他服装共享，设为100%时不会出现全森林迷彩丧尸",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Craft_Forest_Camo_Knee_Pads_[Heavy]",
+    "original": "======Original Text Missing====",
+    "translation": "制作森林迷彩护膝 [重型]",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Forest_Camo_Helmet_[Defender]",
+    "original": "======Original Text Missing====",
+    "translation": "制作森林迷彩头盔 [防御型]",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Forest_Camo_Helmet_[Patriot]",
+    "original": "======Original Text Missing====",
+    "translation": "制作森林迷彩头盔 [爱国者]",
+    "stage": 2
+  }
+]

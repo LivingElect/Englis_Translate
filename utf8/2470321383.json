@@ -1,0 +1,32 @@
+[
+  {
+    "key": "ItemName_MATILDA.Matilda",
+    "original": "VP70 Pistol",
+    "translation": "VP70手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MATILDA.MatildaCase",
+    "original": "Gun Case",
+    "translation": "枪械盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MATILDA.MatildaClip",
+    "original": "VP70 Magazine",
+    "translation": "VP70弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MATILDA.MatildaStock",
+    "original": "VP70 Stock",
+    "translation": "VP70枪托",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_matildastock",
+    "original": "Weapon attachment. Greatly reduces recoil, increases accuracy and firerate.",
+    "translation": "大大减少后坐力,提高精确度和射速",
+    "stage": 1
+  }
+]

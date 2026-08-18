@@ -1,0 +1,548 @@
+[
+  {
+    "key": "IGUI_VehicleName93fordF150",
+    "original": "'93 Ford F-150 Single Cab",
+    "translation": "93款福特F-150单排座",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93fordF250",
+    "original": "'93 Ford F-250 Single Cab",
+    "translation": "93款福特F-250单排座",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93fordF350",
+    "original": "'93 Ford F-350 Crew Cab",
+    "translation": "93款福特F-350双排座",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93fordF350dually",
+    "original": "'93 Ford F-350 Crew Cab Dually",
+    "translation": "93款福特F-350双排座双胎版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93fordF350fd",
+    "original": "'93 Ford F-350 Crew Cab FD",
+    "translation": "93款福特F-350双排座消防版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93fordF350pd",
+    "original": "'93 Ford F-350 Crew Cab PD",
+    "translation": "93款福特F-350双排座警用版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93fordF350so",
+    "original": "'93 Ford F-350 Crew Cab SO",
+    "translation": "93款福特F-350双排座治安版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93fordF350utility",
+    "original": "'93 Ford F-350 Utility Truck",
+    "translation": "93款福特F-350工具车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93fordF350utilityDpw",
+    "original": "'93 Ford F-350 DPW Utility Truck",
+    "translation": "93款福特F-350公共工程工具车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93fordF350utilityFd",
+    "original": "'93 Ford F-350 FD Utility Truck",
+    "translation": "93款福特F-350消防工具车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF3502HeadacheRack",
+    "original": "Headache Rack with Toolbox",
+    "translation": "防护架带工具箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF3502Roofrack",
+    "original": "Roofrack Storage",
+    "translation": "车顶储物架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF3502SideStorageLF",
+    "original": "Left Front Utility Storage",
+    "translation": "左前工具仓",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF3502SideStorageLM",
+    "original": "Left Middle Utility Storage",
+    "translation": "左侧中部工具仓",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF3502SideStorageLR",
+    "original": "Left Rear Utility Storage",
+    "translation": "左后工具仓",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF3502SideStorageLT",
+    "original": "Left Top Utility Storage",
+    "translation": "左侧顶部工具仓",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF3502SideStorageRF",
+    "original": "Right Front Utility Storage",
+    "translation": "右前工具仓",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF3502SideStorageRM",
+    "original": "Right Middle Utility Storage",
+    "translation": "右侧中部工具仓",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF3502SideStorageRR",
+    "original": "Right Rear Utility Storage",
+    "translation": "右后工具仓",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF3502SideStorageRT",
+    "original": "Right Top Utility Storage",
+    "translation": "右侧顶部工具仓",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF3502TruckbedCover",
+    "original": "Bed Cover",
+    "translation": "货斗盖板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF3502Trunk",
+    "original": "Trunk Storage",
+    "translation": "后斗储物箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF3502TrunkDoorLeft",
+    "original": "Left Storage Lids",
+    "translation": "左侧储物箱盖",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF3502TrunkDoorRight",
+    "original": "Right Storage Lids",
+    "translation": "右侧储物箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF150SideSteps2",
+    "original": "93 Ford F-150 Side Steps",
+    "translation": "93款福特F-150侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF150SideStepsLong2",
+    "original": "93 Ford F-150 Long Side Steps",
+    "translation": "93款福特F-150长款侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350BedCover2",
+    "original": "93 Ford F-Series Bed Cover",
+    "translation": "93款福特F系列货斗盖板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350BullbarFrontA",
+    "original": "93 Ford F-Series Front Bullbar",
+    "translation": "93款福特F系列前防撞杆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350BumperFront0",
+    "original": "93 Ford F-Series Front Bumper",
+    "translation": "93款福特F系列前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350BumperFrontB",
+    "original": "93 Ford F-Series Reinforced Bumper",
+    "translation": "93款福特F系列加强保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350BumperFrontC",
+    "original": "93 Ford F-Series Push Bumper",
+    "translation": "93款福特F系列推撞保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350BumperRear0",
+    "original": "93 Ford F-Series Rear Bumper",
+    "translation": "93款福特F系列后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350DoubleTires2",
+    "original": "93 Ford F-Series Double Tires",
+    "translation": "93款福特F系列双胎系统",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350EngineDoor2",
+    "original": "93 Ford F-Series Hood",
+    "translation": "93款福特F系列引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350FrontDoor2",
+    "original": "93 Ford F-Series Front Door",
+    "translation": "93款福特F系列前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350FrontSideWindow2",
+    "original": "93 Ford F-Series Front Side Window",
+    "translation": "93款福特F系列前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350FrontWindowArmor",
+    "original": "93 Ford F-Series Front Window Armor",
+    "translation": "93款福特F系列前车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350Magazine",
+    "original": "93 F-Series Auto Manual",
+    "translation": "93款福特F系列汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350Mudflaps2",
+    "original": "93 Ford F-Series Mudflaps",
+    "translation": "93款福特F系列挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350RearDoor2",
+    "original": "93 Ford F-Series Rear Door",
+    "translation": "93款福特F系列后车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350RearSideWindow2",
+    "original": "93 Ford F-Series Rear Side Window",
+    "translation": "93款福特F系列后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350RearWindowArmor",
+    "original": "93 Ford F-Series Rear Window Armor",
+    "translation": "93款福特F系列后车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350RearWindshield2",
+    "original": "93 Ford F-Series Rear Windshield",
+    "translation": "93款福特F系列后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350RoofLights2",
+    "original": "93 Ford F-Series Roof Lights",
+    "translation": "93款福特F系列车顶灯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350SeatFront2",
+    "original": "93 Ford F-Series Front Seat",
+    "translation": "93款福特F系列前座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350SeatRear2",
+    "original": "93 Ford F-Series Rear Seat",
+    "translation": "93款福特F系列后座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350SideSteps2",
+    "original": "93 Ford F-350 Side Steps",
+    "translation": "93款福特F-350侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350SideStepsLong2",
+    "original": "93 Ford F-350 Long Side Steps",
+    "translation": "93款福特F-350长款侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350Tire2",
+    "original": "93 Ford F-Series Tire",
+    "translation": "93款福特F系列轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350Toolbox2",
+    "original": "93 Ford F-Series Headache Rack with Toolbox",
+    "translation": "93款福特F系列防护架带工具箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350TrunkDoor2",
+    "original": "93 Ford F-Series Trunk Lid",
+    "translation": "93款福特F系列后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350Windshield2",
+    "original": "93 Ford F-Series Windshield",
+    "translation": "93款福特F系列挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350WindshieldArmor",
+    "original": "93 Ford F-Series Windshield Armor",
+    "translation": "93款福特F系列挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350utilityBumperRear1",
+    "original": "93 Ford F-Series Utility Rear Bumper",
+    "translation": "93款福特F系列工具车后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350utilityStorageLids2",
+    "original": "93 Ford F-Series Utility Storage Lids",
+    "translation": "93款福特F系列工具车储物箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350utilityTrunkDoor2",
+    "original": "93 Ford F-Series Utility Trunk Lid",
+    "translation": "93款福特F系列工具车后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordF350utilityWindshieldRearArmor",
+    "original": "93 Ford F-Series Utility Windshield Rear Armor",
+    "translation": "93款福特F系列工具车后挡风装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF150.MakeSidesteps",
+    "original": "Make 93 Ford F-150 Side Steps",
+    "translation": "制造93款福特F-150侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF150.MakeSidestepsLong",
+    "original": "Make 93 Ford F-150 Long Side Steps",
+    "translation": "制造93款福特F-150加长侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.CombineSidesteps",
+    "original": "Make 93 Ford F-350 Side Steps",
+    "translation": "制造93款福特F-350侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.DismantleDoubleTires",
+    "original": "Dismantle Tires",
+    "translation": "拆卸双轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeBedCover",
+    "original": "Make 93 Ford F-Series Bed Cover",
+    "translation": "制造93款福特F系列货箱盖板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeDoubleTires",
+    "original": "Make 93 Ford F-Series Double Tires",
+    "translation": "制造93款福特F系列双轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeFrontBullbar",
+    "original": "Make 93 Ford F-Series Front Bullbar",
+    "translation": "制造93款福特F系列前牛栏杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeFrontBumper",
+    "original": "Make 93 Ford F-Series Front Bumper",
+    "translation": "制造93款福特F系列前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeFrontDoor",
+    "original": "Make 93 Ford F-Series Front Door",
+    "translation": "制造93款福特F系列前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeFrontSeat",
+    "original": "Make 93 Ford F-Series Front Seat",
+    "translation": "制造93款福特F系列前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeFrontSideWindow",
+    "original": "Make 93 Ford F-Series Front Side Window",
+    "translation": "制造93款福特F系列前侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeFrontWindowArmor",
+    "original": "Make 93 Ford F-Series Front Window Armor",
+    "translation": "制造93款福特F系列前车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeFrontWindshield",
+    "original": "Make 93 Ford F-Series Front Windshield",
+    "translation": "制造93款福特F系列前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeFrontWindshieldArmor",
+    "original": "Make 93 Ford F-Series Front Windshield Armor",
+    "translation": "制造93款福特F系列前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeHeadacheRackWithToolbox",
+    "original": "Make 93 Ford F-Series Headache Rack",
+    "translation": "制造93款福特F系列防护架 (带工具箱)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeHood",
+    "original": "Make 93 Ford F-Series Hood",
+    "translation": "制造93款福特F系列发动机盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeMudflaps",
+    "original": "Make 93 Ford F-Series Mudflaps",
+    "translation": "制造93款福特F系列挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeRearBumper",
+    "original": "Make 93 Ford F-Series Rear Bumper",
+    "translation": "制造93款福特F系列后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeRearDoor",
+    "original": "Make 93 Ford F-Series Rear Door",
+    "translation": "制造93款福特F系列后车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeRearSeat",
+    "original": "Make 93 Ford F-Series Rear Seat",
+    "translation": "制造93款福特F系列后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeRearSideWindow",
+    "original": "Make 93 Ford F-Series Rear Side Window",
+    "translation": "制造93款福特F系列后侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeRearWindowArmor",
+    "original": "Make 93 Ford F-Series Rear Window Armor",
+    "translation": "制造93款福特F系列后车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeRearWindshield",
+    "original": "Make 93 Ford F-Series Rear Windshield",
+    "translation": "制造93款福特F系列后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeReinforcedFrontBumperB",
+    "original": "Make 93 Ford F-Series Reinforced Front Bumper",
+    "translation": "制造93款福特F系列加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeReinforcedFrontBumperC",
+    "original": "Make 93 Ford F-Series Front Push Bumper",
+    "translation": "制造93款福特F系列前推式保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeRoofrack",
+    "original": "Make Large Pickup Roofrack",
+    "translation": "制造93款福特F系列大型皮卡顶置行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeSidesteps",
+    "original": "Make 93 Ford F-350 Side Steps",
+    "translation": "制造93款福特F-350侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeSidestepsLong",
+    "original": "Make 93 Ford F-350 Long Side Steps",
+    "translation": "制造93款福特F-350加长侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeTire",
+    "original": "Make 93 Ford F-Series Tire",
+    "translation": "制造93款福特F系列轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350.MakeTrunkLid",
+    "original": "Make 93 Ford F-Series Trunk Lid",
+    "translation": "制造93款福特F系列货箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350utility.MakeRearBumper",
+    "original": "Make 93 Ford F-Series Utility Rear Bumper",
+    "translation": "制造93款福特F系列厢式版后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350utility.MakeRearWindshieldArmor",
+    "original": "Make 93 Ford F-Series Rear Windshield Armor",
+    "translation": "制造93款福特F系列厢式版后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350utility.MakeTrunkLid",
+    "original": "Make 93 Ford F-Series Utility Trunk Lid",
+    "translation": "制造93款福特F系列厢式版货箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordF350utility.StorageLids",
+    "original": "Make 93 Ford F-Series Utility Storage Lids",
+    "translation": "制造93款福特F系列厢式版储物盖",
+    "stage": 1
+  }
+]

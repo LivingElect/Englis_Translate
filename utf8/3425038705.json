@@ -1,0 +1,80 @@
+[
+  {
+    "key": "Sandbox_TopplingZombies",
+    "original": "Toppling Zombies",
+    "translation": "翻越僵尸",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TopplingZombies_Chance",
+    "original": "Chance",
+    "translation": "触发几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TopplingZombies_Chance_tooltip",
+    "original": "Chance that damage will be caused to the fence.",
+    "translation": "对栅栏造成伤害的触发概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TopplingZombies_Damage",
+    "original": "Damage",
+    "translation": "基础伤害值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TopplingZombies_Damage_tooltip",
+    "original": "Amount of damaged caused when a zombie climbs over a low fence.<br>Map/World fences start with 100 health.",
+    "translation": "僵尸翻越矮栅栏时造成的伤害量<br>地图/世界栅栏初始生命值为100点",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TopplingZombies_RandomDamage",
+    "original": "Random Damage",
+    "translation": "随机附加伤害",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TopplingZombies_RandomDamage_tooltip",
+    "original": "The maxmium amount of additional random damage to be applied.",
+    "translation": "可额外施加的最大随机伤害值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TopplingZombies_SprinterTripChance",
+    "original": "Sprinter Trip Chance",
+    "translation": "疾跑僵尸绊倒率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TopplingZombies_SprinterTripChance_tooltip",
+    "original": "Chance sprinter zombies will use a different animation that causes them to trip over the fence.",
+    "translation": "疾跑僵尸使用特殊动画导致被栅栏绊倒的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TopplingZombies_TripAlwaysDamage",
+    "original": "Always Damage On Trip",
+    "translation": "绊倒必造成伤害",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TopplingZombies_TripAlwaysDamage_tooltip",
+    "original": "When enabled (checked), damage will always be applied whenever a sprinting player or zombie trips over a low fence.",
+    "translation": "启用后 (勾选)，当玩家冲刺或僵尸翻越矮栅栏绊倒时必定造成伤害",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TopplingZombies_TripDamage",
+    "original": "Trip Damage",
+    "translation": "翻越伤害",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TopplingZombies_TripDamage_tooltip",
+    "original": "Amount of damage caused to low fences when:<br>- Player fails a sprinting (not running) vault.<br>- Sprinter zombies trip and roll.",
+    "translation": "以下情况对矮栅栏造成的伤害量：<br>- 玩家冲刺翻越 (非奔跑)失败时<br>- 疾跑僵尸被绊倒翻滚时",
+    "stage": 1
+  }
+]

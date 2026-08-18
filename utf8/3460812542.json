@@ -1,0 +1,26 @@
+[
+  {
+    "key": "ContextMenu_BagsEquipped",
+    "original": "Equipped Bags",
+    "translation": "已装备的背包",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WashSmart",
+    "original": "Washing Menus Improved",
+    "translation": "洗涤菜单改进版",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WashSmart_AllowTaintedWater",
+    "original": "Allow Tainted Water to Clean Rags",
+    "translation": "允许使用污水清洁布料",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WashSmart_AllowTaintedWater_tooltip",
+    "original": "When enabled, tainted water can be used to clean rags, bandages and strips.",
+    "translation": "启用后，可使用污水清洁布块、绷带和布条。",
+    "stage": 1
+  }
+]

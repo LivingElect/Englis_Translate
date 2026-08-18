@@ -1,0 +1,50 @@
+[
+  {
+    "key": "Sandbox_SafeLogin",
+    "original": "Safe Login",
+    "translation": "安全登录",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SafeLogin.InvisibilityDuration",
+    "original": "After moving timer",
+    "translation": "移动后计时器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SafeLogin.InvisibilityDuration_tooltip",
+    "original": "After making the first step after how many seconds the invisibility will be removed?",
+    "translation": "首次移动后，多少秒后隐身效果会被移除？",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SafeLogin.MaxStillTime",
+    "original": "Still invisibility timer",
+    "translation": "静止隐身计时器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SafeLogin.MaxStillTime_tooltip",
+    "original": "Upon entering the game, how many seconds the player can stay still before it will be made visible?",
+    "translation": "进入游戏后，玩家保持静止多少秒后会被强制显形？",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_safelogin_countdown",
+    "original": "Visibile in %1 seconds",
+    "translation": "%1秒后显形",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_safelogin_isVisible",
+    "original": "I'm visible now",
+    "translation": "我现在已显形",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_safelogin_still_countdown",
+    "original": "You have %1 seconds to move otherwise you'll become visibile",
+    "translation": "在移动后或在 %1 秒后解除隐身.",
+    "stage": 1
+  }
+]

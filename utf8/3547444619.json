@@ -1,0 +1,122 @@
+[
+  {
+    "key": "Sandbox_PurgeDistance",
+    "original": "Purge Distance",
+    "translation": "清理范围",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PurgeDistance_tooltip",
+    "original": "This is how far the decimator will, well, decimate zombies, only runs once at spawn",
+    "translation": "设定初始清理僵尸的半径范围 (仅生效于出生时)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PurgeOnSpawn",
+    "original": "Purge On Spawn",
+    "translation": "出生点清理",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PurgeOnSpawn_tooltip",
+    "original": "Enable this so you don't immediately die because you spawned next to a zombie hidden next to the trees",
+    "translation": "启用后可避免因生成在树林隐蔽僵尸旁而暴毙",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrailerSpawnChance",
+    "original": "Trailer Spawn Chance",
+    "translation": "拖车生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrailerSpawnChance_tooltip",
+    "original": "Change this to affect the Trailer's spawning chance",
+    "translation": "修改此项可调整拖车的生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrailerSpawnToggle",
+    "original": "Starting Trailer",
+    "translation": "初始拖车",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrailerSpawnToggle_tooltip",
+    "original": "Disable this to not have starting trailers spawn at all",
+    "translation": "禁用后将完全不会生成初始拖车",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Vanvival",
+    "original": "Vanvival",
+    "translation": "房车生存开局",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleSpawnToggle",
+    "original": "Starting Vehicle & Trailer",
+    "translation": "初始车辆&拖车",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VehicleSpawnToggle_tooltip",
+    "original": "Disable this to not have starting vehicles & trailers spawn at all, essentially disabling the mod",
+    "translation": "禁用后将完全不会生成初始车辆和拖车 <LINE> (相当于禁用模组)",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_Nomad",
+    "original": "Nomad",
+    "translation": "流浪者",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_Trucker",
+    "original": "Trucker",
+    "translation": "卡车司机",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BikeOwner",
+    "original": "Bicycle Owner",
+    "translation": "单车族",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BikeOwnerDesc",
+    "original": "Start out with your own bicycle!",
+    "translation": "开局就拥有一辆属于你自己的自行车！",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_RVOwner",
+    "original": "RV Owner",
+    "translation": "房车车主",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_RVOwnerDesc",
+    "original": "Turns out you already own an RV and you're using it to get away!",
+    "translation": "你早已备好房车作为逃亡工具！",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_VanSurvivor",
+    "original": "Van Survivor",
+    "translation": "厢型车生还者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_VanSurvivorDesc",
+    "original": "Start out with a stocked vehicle of survival gear, you grabbed everything you could before leaving!",
+    "translation": "开局配备载满生存物资的车辆，离城前尽可能搜刮了所有物资！",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SPNCharCustom_StubbleBeardGrowth",
+    "original": "======Original Text Missing====",
+    "translation": "胡茬生长 (天数)",
+    "stage": 2
+  }
+]

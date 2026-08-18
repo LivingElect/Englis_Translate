@@ -1,0 +1,74 @@
+[
+  {
+    "key": "ContextMenu_ImmersiveSuicide_Suicide",
+    "original": "Suicide",
+    "translation": "自杀",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveSuicide",
+    "original": "Immersive Suicide",
+    "translation": "沉浸式自杀",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveSuicide_ForceZombification",
+    "original": "Force Zombification?",
+    "translation": "强制僵尸化？",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveSuicide_ForceZombification_tooltip",
+    "original": "When checked, player will always become a zombie after suicide, even if not infected.",
+    "translation": "选中后，玩家自杀后将始终变成僵尸，即使没有被感染。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveSuicide_ShowConfirmationModal",
+    "original": "Show Confirmation Modal?",
+    "translation": "显示确认窗口？",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveSuicide_ShowConfirmationModal_tooltip",
+    "original": "Do you want a suicide confirmation popup to appear before performing a suicide?",
+    "translation": "在执行自杀前，是否需要弹出确认窗口？",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveSuicide_ConfirmSuicide",
+    "original": "Are you sure you want to end your suffering? There is no going back after this.",
+    "translation": "你确定要结束痛苦吗？这之后就再也回不去了。",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveSuicide_EquipRequired_OneHand_Description",
+    "original": "Must be equipped in primary hand",
+    "translation": "必须装备在主手上",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveSuicide_EquipRequired_Tooltip",
+    "original": "Must Equip",
+    "translation": "必须装备",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveSuicide_EquipRequired_TwoHands_Tooltip_Description",
+    "original": "Must be equipped in both hands",
+    "translation": "双手必须配备",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveSuicide_NoShoot_Tooltip",
+    "original": "Ammo Required",
+    "translation": "所需弹药",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveSuicide_NoShoot_Tooltip_Description",
+    "original": "At least one bullet must be chambered.",
+    "translation": "必须至少有一颗子弹上膛。",
+    "stage": 1
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "key": "ContextMenu_P4TidyUpMeister_ToDoNotReequip",
+    "original": "Disable re-equipment",
+    "translation": "禁用重新装备",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4TidyUpMeister_ToDoReequip",
+    "original": "Enable re-equipment",
+    "translation": "启用重新装备",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Messages_ToDoNotReequip",
+    "original": "Disabled re-equipment when the operation completed.",
+    "translation": "操作完成后禁用了重新装备功能.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Messages_ToDoReequip",
+    "original": "Enabled re-equipment when the operation completed.",
+    "translation": "操作完成后启用了重新装备功能.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Options_EnableBuild_Name",
+    "original": "Enable on Metalwork/Carpentry actions",
+    "translation": "在金属加工/建造操作中启用",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Options_EnableBuild_Tooltip",
+    "original": "Enable re-equipment on Metalwork/Carpentry actions.",
+    "translation": "在金属加工/建造操作中启用重新装备功能.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Options_EnableEatFood_Name",
+    "original": "Enable on eat food actions",
+    "translation": "在进食操作中启用",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Options_EnableEatFood_Tooltip",
+    "original": "Enable re-equipment on eat food actions.",
+    "translation": "在进食操作中启用重新装备功能.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Options_EnableFirearms_Name",
+    "original": "Enable on firearms actions",
+    "translation": "在枪支操作中启用",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Options_EnableFirearms_Tooltip",
+    "original": "Enable re-equipment on firearms actions.",
+    "translation": "在枪支操作中启用重新装备功能.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Options_EnableFitness_Name",
+    "original": "Enable on fitness actions",
+    "translation": "在健身操作中启用",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Options_EnableFitness_Tooltip",
+    "original": "Enable re-equipment on fitness actions.",
+    "translation": "在健身操作中启用重新装备功能.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Options_EnableLightFire_Name",
+    "original": "Enable on light fire actions",
+    "translation": "在点火操作中启用",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Options_EnableLightFire_Tooltip",
+    "original": "Enable re-equipment on light fire actions.",
+    "translation": "在点火操作中启用重新装备功能.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Options_EnableMedical_Name",
+    "original": "Enable on medical actions",
+    "translation": "在医疗操作中启用",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Options_EnableMedical_Tooltip",
+    "original": "Enable re-equipment on medical actions.",
+    "translation": "在医疗操作中启用重新装备功能.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Options_EnableReading_Name",
+    "original": "Enable on reading actions",
+    "translation": "在阅读操作中启用",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Options_EnableReading_Tooltip",
+    "original": "Enable re-equipment on reading actions.",
+    "translation": "在阅读操作中启用重新装备功能.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Options_EnableRefueling_Name",
+    "original": "Enable on refueling actions",
+    "translation": "在加油操作中启用",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Options_EnableRefueling_Tooltip",
+    "original": "Enable re-equipment on refueling actions.",
+    "translation": "在加油操作中启用重新装备功能.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Options_EnableTailoring_Name",
+    "original": "Enable on tailoring actions",
+    "translation": "在裁缝操作中启用",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Options_EnableTailoring_Tooltip",
+    "original": "Enable re-equipment on tailoring actions.",
+    "translation": "在裁缝操作中启用重新装备功能.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Options_EnableTakePills_Name",
+    "original": "Enable on take pills actions",
+    "translation": "在服药操作中启用",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Options_EnableTakePills_Tooltip",
+    "original": "Enable re-equipment on take pills actions.",
+    "translation": "在服药操作中启用重新装备功能.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Options_ForceReequip_Name",
+    "original": "Force Re-Equip",
+    "translation": "强制重新装备",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Options_ForceReequip_Tooltip",
+    "original": "Normally, it will not be re-equipped when the operation is interrupted, but turning it on will force to be re-equipped only hand-held items.",
+    "translation": "通常,操作中断时不会重新装备物品,但开启此项后,将强制重新装备手持物品.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Options_RestoreLocation_Name",
+    "original": "Restore Original Location",
+    "translation": "恢复原始位置",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Options_RestoreLocation_Tooltip",
+    "original": "When returning used items to the ground, they will be restored to their original placement location.",
+    "translation": "将使用过的物品放回地面时,将恢复其原始放置位置.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Options_UseContextMenu_Name",
+    "original": "Use Context Menu",
+    "translation": "使用上下文菜单",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4TidyUpMeister_Options_UseContextMenu_Tooltip",
+    "original": "Allow the context menu to toggle between re-equipping and not.",
+    "translation": "允许通过上下文菜单切换是否重新装备.",
+    "stage": 1
+  }
+]

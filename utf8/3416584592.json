@@ -1,0 +1,386 @@
+[
+  {
+    "key": "ItemName_Base.Vinegar",
+    "original": "Vinegar",
+    "translation": "醋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Vinegar2",
+    "original": "Vinegar",
+    "translation": "醋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedBass",
+    "original": "Canned Bass",
+    "translation": "巴司鱼 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedBassOpen",
+    "original": "Canned Bass Open",
+    "translation": "巴司鱼 (已打开) (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedBluegill",
+    "original": "Canned Bluegill",
+    "translation": "蓝鳃太阳鱼 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedBluegillOpen",
+    "original": "Canned Bluegill Open",
+    "translation": "蓝鳃太阳鱼 (已打开) (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedCarrots",
+    "original": "Canned Carrots",
+    "translation": "胡萝卜 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedCarrotsOpen",
+    "original": "Canned Carrots Open",
+    "translation": "胡萝卜 (已打开) (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedCatfish",
+    "original": "Canned Catfish",
+    "translation": "鲶鱼 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedCatfishOpen",
+    "original": "Canned Catfish Open",
+    "translation": "鲶鱼 (已打开) (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedCrappie",
+    "original": "Canned Crappie",
+    "translation": "刺盖太阳鱼 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedCrappieOpen",
+    "original": "Canned Crappie Open",
+    "translation": "刺盖太阳鱼 (已打开) (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedFishFillet",
+    "original": "Canned FishFillet",
+    "translation": "鱼片 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedFishFilletOpen",
+    "original": "Canned FishFillet Open",
+    "translation": "鱼片 (已打开) (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedPeaches",
+    "original": "Canned Peaches",
+    "translation": "桃子 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedPeachesOpen",
+    "original": "Canned Peaches Open",
+    "translation": "桃子 (已打开) (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedPerch",
+    "original": "Canned Perch",
+    "translation": "鲈鱼 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedPerchOpen",
+    "original": "Canned Perch Open",
+    "translation": "鲈鱼 (已打开) (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedPineapples",
+    "original": "Canned Pineapples",
+    "translation": "菠萝 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedPineapplesOpen",
+    "original": "Canned Pineapples Open",
+    "translation": "菠萝 (已打开) (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedPotatos",
+    "original": "Canned Potatos",
+    "translation": "土豆 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedPotatosOpen",
+    "original": "Canned Potatos Open",
+    "translation": "土豆 (已打开) (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedSauger",
+    "original": "Canned Sauger",
+    "translation": "加拿大梭鲈 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedSaugerOpen",
+    "original": "Canned Sauger Open",
+    "translation": "加拿大梭鲈 (已打开) (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedSunfish",
+    "original": "Canned Sunfish",
+    "translation": "太阳鱼 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedSunfishOpen",
+    "original": "Canned Sunfish Open",
+    "translation": "太阳鱼 (已打开) (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedTomatos",
+    "original": "Canned Tomatos",
+    "translation": "番茄 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedTomatosOpen",
+    "original": "Canned Tomatos Open",
+    "translation": "番茄 (已打开) (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedWalleye",
+    "original": "Canned Walleye",
+    "translation": "碧古鱼 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.CannedWalleyeOpen",
+    "original": "Canned Walleye Open",
+    "translation": "碧古鱼 (已打开) (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ExtraCraft.TinSealer",
+    "original": "Can Sealer",
+    "translation": "罐头封口器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-BuyCannedBass",
+    "original": "Buy Canned Bass",
+    "translation": "购买 罐装巴司鱼",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-BuyCannedBluegill",
+    "original": "Buy Canned Bluegill",
+    "translation": "购买 罐装蓝鳃太阳鱼",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-BuyCannedCarrots",
+    "original": "Buy Canned Carrots",
+    "translation": "购买 罐装胡萝卜",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-BuyCannedCatfish",
+    "original": "Buy Canned Catfish",
+    "translation": "购买 罐装鲶鱼",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-BuyCannedCrappie",
+    "original": "Buy Canned Crappie",
+    "translation": "购买 罐装刺盖太阳鱼",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-BuyCannedFishFillet",
+    "original": "Buy Canned FishFillet",
+    "translation": "购买 罐装鱼片",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-BuyCannedPeaches",
+    "original": "Buy Canned Peaches",
+    "translation": "购买 罐装桃子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-BuyCannedPerch",
+    "original": "Buy Canned Perch",
+    "translation": "购买 罐装鲈鱼",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-BuyCannedPineapples",
+    "original": "Buy Canned Pineapples",
+    "translation": "购买 罐装菠萝",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-BuyCannedPotatos",
+    "original": "Buy Canned Potatos",
+    "translation": "购买 罐装土豆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-BuyCannedSauger",
+    "original": "Buy Canned Sauger",
+    "translation": "购买 罐装加拿大梭鲈",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-BuyCannedSunfish",
+    "original": "Buy Canned Sunfish",
+    "translation": "购买 罐装太阳鱼",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-BuyCannedTomatos",
+    "original": "Buy Canned Tomatos",
+    "translation": "购买 罐装番茄",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-BuyCannedWalleye",
+    "original": "Buy Canned Walleye",
+    "translation": "购买 罐装碧古鱼",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-BuyTinSealer",
+    "original": "Buy Can Sealer",
+    "translation": "购买 罐头封口器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-OpenCannedFood",
+    "original": "Open Canned Food",
+    "translation": "打开 罐头食品",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-OpenCannedFoodWithKnifeOrSharpStoneFlake",
+    "original": "Open Canned Food With Knife Or Sharp Item",
+    "translation": "用刀或者锋利物品打开罐头食品",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-PreserveBass",
+    "original": "Preserve Bass",
+    "translation": "保存 巴司鱼",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-PreserveBluegill",
+    "original": "Preserve Bluegill",
+    "translation": "保存 蓝鳃太阳鱼",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-PreserveCarrots",
+    "original": "Preserve Carrots",
+    "translation": "保存 胡萝卜",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-PreserveCatfish",
+    "original": "Preserve Catfish",
+    "translation": "保存 鲶鱼",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-PreserveCrappie",
+    "original": "Preserve Crappie",
+    "translation": "保存 刺盖太阳鱼",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-PreserveFishFillet",
+    "original": "Preserve FishFillet",
+    "translation": "保存 鱼片",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-PreservePeaches",
+    "original": "Preserve Peaches",
+    "translation": "保存 桃子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-PreservePerch",
+    "original": "Preserve Perch",
+    "translation": "保存 鲈鱼",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-PreservePineapples",
+    "original": "Preserve Pineapples",
+    "translation": "保存 菠萝",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-PreservePotatos",
+    "original": "Preserve Potatos",
+    "translation": "保存 土豆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-PreserveSauger",
+    "original": "Preserve Sauger",
+    "translation": "保存 加拿大梭鲈",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-PreserveSunfish",
+    "original": "Preserve Sunfish",
+    "translation": "保存 太阳鱼",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-PreserveTomatos",
+    "original": "Preserve Tomatos",
+    "translation": "保存 番茄",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-PreserveWalleye",
+    "original": "Preserve Walleye",
+    "translation": "保存 碧古鱼",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PP-SealCannedFood",
+    "original": "Seal Tin Can",
+    "translation": "密封 罐头",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Canning",
+    "original": "Canning",
+    "translation": "",
+    "stage": 0
+  }
+]

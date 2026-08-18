@@ -1,0 +1,1418 @@
+[
+  {
+    "key": "ItemName_Base.DBG_Custom_CandyCrowbar",
+    "original": "Candy Crowbar",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.DBG_Custom_DefilerCrowbar",
+    "original": "Defiler Crowbar",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.DBG_Custom_ERDLCrowbar",
+    "original": "ERDL Crowbar",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.DBG_Custom_JollyRogerCrowbar",
+    "original": "Jolly Roger Crowbar",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.DBG_Custom_LollipopCrowbar",
+    "original": "Lollipop Crowbar",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.DBG_Custom_MarpatCrowbar",
+    "original": "Marpat Crowbar",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.DBG_Custom_PsychedelicCrowbar",
+    "original": "Psychedelic Crowbar",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.DBG_Custom_PurpleCrowbar",
+    "original": "Purple Crowbar",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.DBG_Custom_RustyCrowbar",
+    "original": "Rusty Crowbar",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.DBG_Custom_SmileyCrowbar",
+    "original": "Smiley Crowbar",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.DBG_Custom_SprayCrowbar",
+    "original": "Spray Crowbar",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock",
+    "original": "Crowbar Unlock",
+    "translation": "撬棍开锁",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_AlarmChanceBase",
+    "original": "Base Alarm Chance (%)",
+    "translation": "警报触发基础概率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_AlarmChanceBase_tooltip",
+    "original": "Base chance of triggering vehicle or house alarms. Default: 6%",
+    "translation": "触发车辆或房屋警报的基础概率.默认值=6%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_AlarmExtraOnFail",
+    "original": "Extra Alarm Chance Per Failure (%)",
+    "translation": "每次失败额外警报概率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_AlarmExtraOnFail_tooltip",
+    "original": "Additional alarm chance added for each failed attempt. Default: 6%",
+    "translation": "每次尝试失败后额外增加的警报触发概率.默认值=6%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_BaseCarDoor",
+    "original": "Base Car Door Success (%)",
+    "translation": "基础汽车门成功率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_BaseCarDoor_tooltip",
+    "original": "Base success chance for vehicle doors before skill modifiers. Default: 20%",
+    "translation": "汽车车门在应用技能修正前的基础成功概率.默认值=20%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_BaseCarTrunk",
+    "original": "Base Car Trunk Success (%)",
+    "translation": "基础汽车后备箱成功率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_BaseCarTrunk_tooltip",
+    "original": "Base success chance for vehicle trunks before skill modifiers. Default: 30%",
+    "translation": "技能修正前撬汽车后备箱的基础成功概率.默认值=30%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_BaseDoor",
+    "original": "Base Door Success (%)",
+    "translation": "基础房门成功率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_BaseDoor_tooltip",
+    "original": "Base success chance for exterior doors before skill modifiers. Default: 25%",
+    "translation": "技能修正前撬外门的基础成功概率.默认值=25%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_BaseGarage",
+    "original": "Base Garage Success (%)",
+    "translation": "基础车库门成功率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_BaseGarage_tooltip",
+    "original": "Base success chance for garage doors before skill modifiers. Default: 15%",
+    "translation": "技能修正前撬车库门的基础成功概率.默认值=15%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_BaseInteriorDoor",
+    "original": "Base Interior Door Success (%)",
+    "translation": "基础室内门成功率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_BaseInteriorDoor_tooltip",
+    "original": "Base success chance for interior doors before skill modifiers. Default: 35%",
+    "translation": "技能修正前撬室内门的基础成功概率.默认值=35%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_BaseWindow",
+    "original": "Base Window Success (%)",
+    "translation": "基础窗户成功率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_BaseWindow_tooltip",
+    "original": "Base success chance for windows before skill modifiers. Default: 40%",
+    "translation": "技能修正前撬窗户的基础成功概率.默认值=40%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_BurglarBonus",
+    "original": "Burglar Profession Bonus (%)",
+    "translation": "窃贼职业加成 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_BurglarBonus_tooltip",
+    "original": "Success chance bonus for Burglar profession. Default: 15%",
+    "translation": "窃贼职业专属的成功率加成.默认值=15%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_DurabilityLossMax",
+    "original": "Max Durability Loss",
+    "translation": "最高耐久度损耗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_DurabilityLossMax_tooltip",
+    "original": "Maximum condition loss per crowbar use. Default: 3",
+    "translation": "每次使用撬棍的最高状态损耗.默认值=3",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_DurabilityLossMin",
+    "original": "Min Durability Loss",
+    "translation": "最低耐久度损耗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_DurabilityLossMin_tooltip",
+    "original": "Minimum condition loss per crowbar use. Default: 1",
+    "translation": "每次使用撬棍的最低状态损耗.默认值=1",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_EnableExtraCrowbars",
+    "original": "Enable Extra Crowbar Variants",
+    "translation": "启用额外撬棍变体",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_EnableExtraCrowbars_tooltip",
+    "original": "Add custom crowbar variants (Rusty, Defiler, ERDL, etc.) to the world. Disable if you only want the base unlock functionality without extra items.",
+    "translation": "在游戏世界中添加自定义撬棍变体 (生锈款、破坏者款、ERDL迷彩款等).若仅需基础开锁功能、无需额外物品，可禁用此项.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_Enabled",
+    "original": "Enable Mod",
+    "translation": "启用模组",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_Enabled_tooltip",
+    "original": "Enable or disable the Crowbar Unlock mod entirely.",
+    "translation": "完全启用或禁用“撬棍开锁”模组.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_HandInjuryChance",
+    "original": "Hand Injury Chance (%)",
+    "translation": "手部受伤概率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_HandInjuryChance_tooltip",
+    "original": "Chance of injuring hands while prying. Default: 5%",
+    "translation": "撬锁过程中手部受伤的概率.默认值=5%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_LootSpawnMultiplier",
+    "original": "Loot Spawn Rate Multiplier",
+    "translation": "战利品生成率倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_LootSpawnMultiplier_tooltip",
+    "original": "Adjust how often extra crowbars spawn in loot. 0.0 = Never, 1.0 = Normal, 2.0 = Double rate, 5.0 = Very common.",
+    "translation": "调整额外撬棍在战利品中的生成倍率.0.0 = 永不生成,1.0 = 正常倍率,2.0 = 双倍倍率,5.0 = 极为常见.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_MechanicsPerLevel",
+    "original": "Mechanics Bonus Per Level (%)",
+    "translation": "每级技工加成 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_MechanicsPerLevel_tooltip",
+    "original": "Success chance bonus per Mechanics level (vehicles only). Default: 4%",
+    "translation": "每提升1级技工技能获得的成功率加成 (仅适用于车辆).默认值=4%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_NoiseRadius",
+    "original": "Noise Radius (tiles)",
+    "translation": "噪音范围 (格)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_NoiseRadius_tooltip",
+    "original": "How far crowbar noise travels to attract zombies. Default: 20 tiles",
+    "translation": "撬棍产生的噪音能吸引僵尸的范围.默认值=20格",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_StrengthPerLevel",
+    "original": "Strength Bonus Per Level (%)",
+    "translation": "每级力量加成 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_StrengthPerLevel_tooltip",
+    "original": "Success chance bonus per Strength level. Default: 3%",
+    "translation": "每提升1级力量属性获得的成功率加成.默认值=3%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_TimeDoor",
+    "original": "Door Action Time (seconds)",
+    "translation": "房门操作时间 (秒)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_TimeDoor_tooltip",
+    "original": "Time required to attempt prying open doors. Default: 8 seconds",
+    "translation": "尝试撬开房门所需的时间.默认值=8秒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_TimeGarage",
+    "original": "Garage Action Time (seconds)",
+    "translation": "车库门操作时间 (秒)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_TimeGarage_tooltip",
+    "original": "Time required to attempt prying open garage doors. Default: 12 seconds",
+    "translation": "尝试撬开车库门所需的时间.默认值=12秒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_TimeVehicle",
+    "original": "Vehicle Action Time (seconds)",
+    "translation": "车辆操作时间 (秒)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_TimeVehicle_tooltip",
+    "original": "Time required to attempt prying open vehicle doors/trunks. Default: 10 seconds",
+    "translation": "尝试撬开汽车车门/后备箱所需的时间.默认值=10秒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_TimeWindow",
+    "original": "Window Action Time (seconds)",
+    "translation": "窗户操作时间 (秒)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_TimeWindow_tooltip",
+    "original": "Time required to attempt prying open windows. Default: 6 seconds",
+    "translation": "尝试撬开窗户所需的时间.默认值=6秒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_UseSoundSequence",
+    "original": "Use Sound Sequence",
+    "translation": "启用声音序列",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DBG_CrowbarUnlock_UseSoundSequence_tooltip",
+    "original": "Play 3 distinct sounds in sequence (bathit → chop → breakdoor) instead of repetitive crowbar hits. More immersive but uses different sounds.",
+    "translation": "按序列播放3种不同音效 (重击→劈砍→破门),而非重复的撬棍敲击声.沉浸感更强,但使用的是不同音效.",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_alarmChance",
+    "original": "Alarm Chance",
+    "translation": "警报触发概率",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_alarmChance_1",
+    "original": "0% (No Alarms)",
+    "translation": "0% (无警报)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_alarmChance_2",
+    "original": "3% (Very Low)",
+    "translation": "3% (极低)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_alarmChance_3",
+    "original": "6% (Low)",
+    "translation": "6% (低)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_alarmChance_4",
+    "original": "12% (Moderate)",
+    "translation": "12% (中等)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_alarmChance_5",
+    "original": "25% (High)",
+    "translation": "25% (高)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_alarmChance_tooltip",
+    "original": "Chance of triggering vehicle or house alarms",
+    "translation": "触发车辆或房屋警报的概率",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_alarmExtraOnFail",
+    "original": "Extra Alarm Chance Per Failure",
+    "translation": "每次失败额外警报概率",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_alarmExtraOnFail_1",
+    "original": "0% (No Escalation)",
+    "translation": "0% (无递增)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_alarmExtraOnFail_2",
+    "original": "3% (Low)",
+    "translation": "3% (低递增)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_alarmExtraOnFail_3",
+    "original": "6% (Normal)",
+    "translation": "6% (普通递增)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_alarmExtraOnFail_4",
+    "original": "10% (High)",
+    "translation": "10% (高递增)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_alarmExtraOnFail_5",
+    "original": "15% (Very High)",
+    "translation": "15% (极高递增)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_alarmExtraOnFail_tooltip",
+    "original": "Additional alarm chance added for each failed attempt",
+    "translation": "每次尝试失败后额外增加的警报触发概率",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseCarDoor",
+    "original": "Car Door Success Rate",
+    "translation": "车辆车门成功率",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseCarDoor_1",
+    "original": "10% (Very Hard)",
+    "translation": "10% (极难)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseCarDoor_2",
+    "original": "20% (Hard)",
+    "translation": "20% (困难)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseCarDoor_3",
+    "original": "30% (Normal)",
+    "translation": "30% (普通)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseCarDoor_4",
+    "original": "40% (Easy)",
+    "translation": "40% (简单)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseCarDoor_5",
+    "original": "50% (Very Easy)",
+    "translation": "50% (极易)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseCarDoor_tooltip",
+    "original": "Base chance to successfully pry open vehicle doors",
+    "translation": "成功撬开车辆车门的基础概率",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseCarTrunk",
+    "original": "Car Trunk Success Rate",
+    "translation": "车辆后备箱成功率",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseCarTrunk_1",
+    "original": "20% (Very Hard)",
+    "translation": "20% (极难)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseCarTrunk_2",
+    "original": "30% (Hard)",
+    "translation": "30% (困难)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseCarTrunk_3",
+    "original": "40% (Normal)",
+    "translation": "40% (普通)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseCarTrunk_4",
+    "original": "50% (Easy)",
+    "translation": "50% (简单)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseCarTrunk_5",
+    "original": "60% (Very Easy)",
+    "translation": "60% (极易)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseCarTrunk_tooltip",
+    "original": "Base chance to successfully pry open vehicle trunks",
+    "translation": "成功撬开汽车后备箱的基础概率",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseDoor",
+    "original": "Door Success Rate",
+    "translation": "房门成功率",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseDoor_1",
+    "original": "15% (Very Hard)",
+    "translation": "15% (极难)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseDoor_2",
+    "original": "25% (Hard)",
+    "translation": "25% (困难)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseDoor_3",
+    "original": "35% (Normal)",
+    "translation": "35% (普通)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseDoor_4",
+    "original": "45% (Easy)",
+    "translation": "45% (简单)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseDoor_5",
+    "original": "55% (Very Easy)",
+    "translation": "55% (极易)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseDoor_tooltip",
+    "original": "Base chance to successfully pry open exterior doors",
+    "translation": "成功撬开外部房门的基础概率",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseGarage",
+    "original": "Garage Success Rate",
+    "translation": "车库门成功率",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseGarage_1",
+    "original": "5% (Very Hard)",
+    "translation": "5% (极难)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseGarage_2",
+    "original": "15% (Hard)",
+    "translation": "15% (困难)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseGarage_3",
+    "original": "25% (Normal)",
+    "translation": "25% (普通)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseGarage_4",
+    "original": "35% (Easy)",
+    "translation": "35% (简单)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseGarage_5",
+    "original": "45% (Very Easy)",
+    "translation": "45% (极易)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseGarage_tooltip",
+    "original": "Base chance to successfully pry open garage doors",
+    "translation": "成功撬开车库门的基础概率",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseInteriorDoor",
+    "original": "Interior Door Success Rate",
+    "translation": "室内门成功率",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseInteriorDoor_1",
+    "original": "25% (Very Hard)",
+    "translation": "25% (极难)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseInteriorDoor_2",
+    "original": "35% (Hard)",
+    "translation": "35% (困难)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseInteriorDoor_3",
+    "original": "45% (Normal)",
+    "translation": "45% (普通)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseInteriorDoor_4",
+    "original": "55% (Easy)",
+    "translation": "55% (简单)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseInteriorDoor_5",
+    "original": "65% (Very Easy)",
+    "translation": "65% (极易)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseInteriorDoor_tooltip",
+    "original": "Base chance to successfully pry open interior doors",
+    "translation": "成功撬开室内门的基础概率",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseWindow",
+    "original": "Window Success Rate",
+    "translation": "窗户成功率",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseWindow_1",
+    "original": "30% (Very Hard)",
+    "translation": "30% (极难)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseWindow_2",
+    "original": "40% (Hard)",
+    "translation": "40% (困难)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseWindow_3",
+    "original": "50% (Normal)",
+    "translation": "50% (普通)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseWindow_4",
+    "original": "60% (Easy)",
+    "translation": "60% (简单)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseWindow_5",
+    "original": "70% (Very Easy)",
+    "translation": "70% (极易)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_baseWindow_tooltip",
+    "original": "Base chance to successfully pry open windows",
+    "translation": "成功撬开窗户的基础概率",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_burglarBonus",
+    "original": "Burglar Profession Bonus",
+    "translation": "窃贼职业加成",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_burglarBonus_1",
+    "original": "5% (Low)",
+    "translation": "5% (低)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_burglarBonus_2",
+    "original": "15% (Normal)",
+    "translation": "15% (普通)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_burglarBonus_3",
+    "original": "25% (High)",
+    "translation": "25% (高)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_burglarBonus_4",
+    "original": "35% (Very High)",
+    "translation": "35% (极高)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_burglarBonus_5",
+    "original": "50% (Extreme)",
+    "translation": "50% (极致)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_burglarBonus_tooltip",
+    "original": "Success chance bonus for Burglar profession",
+    "translation": "窃贼职业专属的成功率加成",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_durabilityLoss",
+    "original": "Durability Loss",
+    "translation": "耐久度损耗",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_durabilityLoss_1",
+    "original": "Very Low (1-1)",
+    "translation": "极低 (1-1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_durabilityLoss_2",
+    "original": "Low (1-2)",
+    "translation": "低 (1-2)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_durabilityLoss_3",
+    "original": "Normal (1-3)",
+    "translation": "普通 (1-3)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_durabilityLoss_4",
+    "original": "High (2-4)",
+    "translation": "高 (2-4)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_durabilityLoss_5",
+    "original": "Very High (3-6)",
+    "translation": "极高 (3-6)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_durabilityLoss_tooltip",
+    "original": "How much condition crowbars lose per use",
+    "translation": "撬棍每次使用时损失的状态值",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_enableExtraCrowbars",
+    "original": "Enable Extra Crowbars",
+    "translation": "启用额外撬棍",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_enableExtraCrowbars_tooltip",
+    "original": "Enable the additional crowbar variants (item pack)",
+    "translation": "启用额外的撬棍变体 (物品包)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_enabled",
+    "original": "Enable Mod",
+    "translation": "启用模组",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_enabled_tooltip",
+    "original": "Turn the entire DBG Crowbar Unlock mod on/off",
+    "translation": "开启或关闭整个DBG撬棍开锁模组",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_handInjuryChance",
+    "original": "Hand Injury Chance",
+    "translation": "手部受伤概率",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_handInjuryChance_1",
+    "original": "0% (No Risk)",
+    "translation": "0% (无风险)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_handInjuryChance_2",
+    "original": "5% (Very Low)",
+    "translation": "5% (极低)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_handInjuryChance_3",
+    "original": "10% (Low)",
+    "translation": "10% (低)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_handInjuryChance_4",
+    "original": "20% (Moderate)",
+    "translation": "20% (中等)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_handInjuryChance_5",
+    "original": "50% (High)",
+    "translation": "50% (高)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_handInjuryChance_tooltip",
+    "original": "Chance of injuring hands while prying",
+    "translation": "撬锁过程中手部受伤的概率",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_mechanicsBonus",
+    "original": "Mechanics Bonus Per Level",
+    "translation": "每级技工技能加成",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_mechanicsBonus_1",
+    "original": "2% per level (Low)",
+    "translation": "每级2% (低)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_mechanicsBonus_2",
+    "original": "4% per level (Normal)",
+    "translation": "每级4% (普通)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_mechanicsBonus_3",
+    "original": "6% per level (High)",
+    "translation": "每级6% (高)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_mechanicsBonus_4",
+    "original": "8% per level (Very High)",
+    "translation": "每级8% (极高)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_mechanicsBonus_5",
+    "original": "12% per level (Extreme)",
+    "translation": "每级12% (极致)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_mechanicsBonus_tooltip",
+    "original": "Success chance bonus per Mechanics level (vehicles only)",
+    "translation": "每提升1级技工技能获得的成功率加成 (仅适用于车辆)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_noiseRadius",
+    "original": "Noise Radius",
+    "translation": "噪音范围",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_noiseRadius_1",
+    "original": "10 tiles (Quiet)",
+    "translation": "10格 (安静)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_noiseRadius_2",
+    "original": "15 tiles (Low)",
+    "translation": "15格 (低噪音)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_noiseRadius_3",
+    "original": "20 tiles (Normal)",
+    "translation": "20格 (普通)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_noiseRadius_4",
+    "original": "30 tiles (Loud)",
+    "translation": "30格 (高噪音)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_noiseRadius_5",
+    "original": "40 tiles (Very Loud)",
+    "translation": "40格 (极高噪音)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_noiseRadius_tooltip",
+    "original": "How far crowbar noise travels to attract zombies",
+    "translation": "撬棍产生的噪音吸引僵尸的范围",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_strengthBonus",
+    "original": "Strength Bonus Per Level",
+    "translation": "每级力量加成",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_strengthBonus_1",
+    "original": "1% per level (Low)",
+    "translation": "每级1% (低)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_strengthBonus_2",
+    "original": "3% per level (Normal)",
+    "translation": "每级3% (普通)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_strengthBonus_3",
+    "original": "5% per level (High)",
+    "translation": "每级5% (高)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_strengthBonus_4",
+    "original": "7% per level (Very High)",
+    "translation": "每级7% (极高)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_strengthBonus_5",
+    "original": "10% per level (Extreme)",
+    "translation": "每级10% (极致)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_strengthBonus_tooltip",
+    "original": "Success chance bonus per Strength level",
+    "translation": "每提升1级力量属性获得的成功率加成",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeDoor",
+    "original": "Door Action Time",
+    "translation": "房门操作时间",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeDoor_1",
+    "original": "4 seconds (Very Fast)",
+    "translation": "4秒 (极快)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeDoor_2",
+    "original": "6 seconds (Fast)",
+    "translation": "6秒 (快速)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeDoor_3",
+    "original": "8 seconds (Normal)",
+    "translation": "8秒 (普通)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeDoor_4",
+    "original": "10 seconds (Slow)",
+    "translation": "10秒 (缓慢)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeDoor_5",
+    "original": "12 seconds (Very Slow)",
+    "translation": "12秒 (极慢)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeDoor_tooltip",
+    "original": "Time required to attempt prying open doors",
+    "translation": "尝试撬开房门所需的时间",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeGarage",
+    "original": "Garage Action Time",
+    "translation": "车库门操作时间",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeGarage_1",
+    "original": "8 seconds (Very Fast)",
+    "translation": "8秒 (极快)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeGarage_2",
+    "original": "10 seconds (Fast)",
+    "translation": "10秒 (快速)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeGarage_3",
+    "original": "12 seconds (Normal)",
+    "translation": "12秒 (普通)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeGarage_4",
+    "original": "14 seconds (Slow)",
+    "translation": "14秒 (缓慢)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeGarage_5",
+    "original": "16 seconds (Very Slow)",
+    "translation": "16秒 (极慢)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeGarage_tooltip",
+    "original": "Time required to attempt prying open garage doors",
+    "translation": "尝试撬开车库门所需的时间",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeVehicle",
+    "original": "Vehicle Action Time",
+    "translation": "车辆操作时间",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeVehicle_1",
+    "original": "6 seconds (Very Fast)",
+    "translation": "6秒 (极快)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeVehicle_2",
+    "original": "8 seconds (Fast)",
+    "translation": "8秒 (快速)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeVehicle_3",
+    "original": "10 seconds (Normal)",
+    "translation": "10秒 (普通)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeVehicle_4",
+    "original": "12 seconds (Slow)",
+    "translation": "12秒 (缓慢)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeVehicle_5",
+    "original": "14 seconds (Very Slow)",
+    "translation": "14秒 (极慢)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeVehicle_tooltip",
+    "original": "Time required to attempt prying open vehicle doors/trunks",
+    "translation": "尝试撬开车门/后备箱所需的时间",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeWindow",
+    "original": "Window Action Time",
+    "translation": "窗户操作时间",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeWindow_1",
+    "original": "3 seconds (Very Fast)",
+    "translation": "3秒 (极快)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeWindow_2",
+    "original": "5 seconds (Fast)",
+    "translation": "5秒 (快速)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeWindow_3",
+    "original": "7 seconds (Normal)",
+    "translation": "7秒 (普通)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeWindow_4",
+    "original": "9 seconds (Slow)",
+    "translation": "9秒 (缓慢)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeWindow_5",
+    "original": "11 seconds (Very Slow)",
+    "translation": "11秒 (极慢)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_timeWindow_tooltip",
+    "original": "Time required to attempt prying open windows",
+    "translation": "尝试撬开窗户所需的时间",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_useSoundSequence",
+    "original": "Use Sound Sequence",
+    "translation": "启用声音序列",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_DBG_CrowbarUnlock_useSoundSequence_tooltip",
+    "original": "Play sound effects during crowbar prying actions",
+    "translation": "在撬棍撬锁动作期间播放音效",
+    "stage": 1
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_InjuryReaction",
+    "original": "======Original Text Missing====",
+    "translation": "噢!",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_SettingsUpdated",
+    "original": "======Original Text Missing====",
+    "translation": "DBG 撬棍撬锁设置更新!",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_LootSpawnRate",
+    "original": "======Original Text Missing====",
+    "translation": "战利品生成概率",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_BaseDoorSuccess",
+    "original": "======Original Text Missing====",
+    "translation": "外门基础成功率 %",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_BaseInteriorDoorSuccess",
+    "original": "======Original Text Missing====",
+    "translation": "室内门基础成功率 %",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_BaseWindowSuccess",
+    "original": "======Original Text Missing====",
+    "translation": "窗户基础成功率 %",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_BaseGarageSuccess",
+    "original": "======Original Text Missing====",
+    "translation": "车库门基础成功率 %",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_BaseCarDoorSuccess",
+    "original": "======Original Text Missing====",
+    "translation": "车门基础成功率 %",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_BaseCarTrunkSuccess",
+    "original": "======Original Text Missing====",
+    "translation": "车辆后备箱基础成功率 %",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_DoorActionTime",
+    "original": "======Original Text Missing====",
+    "translation": "房门操作时间 (秒)",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_WindowActionTime",
+    "original": "======Original Text Missing====",
+    "translation": "窗户操作时间 (秒)",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_GarageActionTime",
+    "original": "======Original Text Missing====",
+    "translation": "车库门操作时间 (秒)",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_VehicleActionTime",
+    "original": "======Original Text Missing====",
+    "translation": "车辆操作时间 (秒)",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_NoiseRadius",
+    "original": "======Original Text Missing====",
+    "translation": "噪音范围",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_HandInjuryChance",
+    "original": "======Original Text Missing====",
+    "translation": "手部受伤概率 %",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_MinDurabilityLoss",
+    "original": "======Original Text Missing====",
+    "translation": "最低耐久度损耗",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_MaxDurabilityLoss",
+    "original": "======Original Text Missing====",
+    "translation": "最高耐久度损耗",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_StrengthBonusPerLevel",
+    "original": "======Original Text Missing====",
+    "translation": "每级力量加成 %",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_MechanicsBonusPerLevel",
+    "original": "======Original Text Missing====",
+    "translation": "每级技工加成 %",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_BurglarProfessionBonus",
+    "original": "======Original Text Missing====",
+    "translation": "窃贼职业加成 %",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_LuckyTraitBonus",
+    "original": "======Original Text Missing====",
+    "translation": "幸运特质加成 %",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_UnluckyTraitPenalty",
+    "original": "======Original Text Missing====",
+    "translation": "不幸特质惩罚 %",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_AlarmChance",
+    "original": "======Original Text Missing====",
+    "translation": "警报概率 %",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_PoorToolPenalty",
+    "original": "======Original Text Missing====",
+    "translation": "不良工具惩罚 %",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_LootSpawnRate_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "调整额外撬棍在战利品中出现的频率",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_BaseDoorSuccess_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "成功撬开外门的几率",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_BaseInteriorDoorSuccess_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "成功撬开室内门的几率",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_BaseWindowSuccess_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "成功撬开窗户的几率",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_BaseGarageSuccess_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "成功撬开车库门的几率",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_BaseCarDoorSuccess_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "成功撬开车门的几率",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_BaseCarTrunkSuccess_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "成功撬开车辆后备箱的几率",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_DoorActionTime_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "尝试撬开门所需的时间",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_WindowActionTime_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "尝试撬开窗户所需的时间",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_GarageActionTime_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "尝试撬开车库门所需的时间",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_VehicleActionTime_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "尝试撬开车门/后备箱所需的时间",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_NoiseRadius_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "撬棍的噪音能吸引多远的僵尸",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_HandInjuryChance_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "撬锁使你的手部受伤的概率",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_MinDurabilityLoss_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "每次使用撬棍的最小耐久度损失",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_MaxDurabilityLoss_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "每次使用撬棍的最大耐久度损失",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_StrengthBonusPerLevel_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "每级力量等级的成功几率加成",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_MechanicsBonusPerLevel_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "每级技工等级的成功几率加成 (仅限车辆)",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_BurglarProfessionBonus_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "窃贼职业的成功几率加成",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_LuckyTraitBonus_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "幸运特质的成功几率加成",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_UnluckyTraitPenalty_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "不幸特质的成功几率惩罚",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_AlarmChance_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "触发车辆或房屋警报的基础概率",
+    "stage": 2
+  },
+  {
+    "key": "UI_DBG_CrowbarUnlock_PoorToolPenalty_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "当撬棍耐久低于25%时的成功几率惩罚",
+    "stage": 2
+  }
+]

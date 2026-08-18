@@ -1,0 +1,140 @@
+[
+  {
+    "key": "ItemName_Base.MRE",
+    "original": "MRE",
+    "translation": "单兵即食口粮 (MRE)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RationDIY",
+    "original": "MRE Ration",
+    "translation": "自制口粮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RationDIY_Open",
+    "original": "Opened MRE Ration",
+    "translation": "已开封自制口粮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RationMRE",
+    "original": "MRE Ration",
+    "translation": "军用即食口粮 (MRE)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RationMRE_Box",
+    "original": "Box of MRE Rations",
+    "translation": "军用即食口粮箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RationMRE_Open",
+    "original": "Opened MRE Ration",
+    "translation": "已开封军用即食口粮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RationOld",
+    "original": "MRE Ration",
+    "translation": "旧式军用口粮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RationOldDIY",
+    "original": "MRE Ration",
+    "translation": "旧式自制口粮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RationOldDIY_Open",
+    "original": "Opened MRE Ration",
+    "translation": "已开封旧式自制口粮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RationOldPackage",
+    "original": "Ration Package",
+    "translation": "旧式口粮包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RationOld_Box",
+    "original": "Box of Unlabeled Rations",
+    "translation": "未标记口粮箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RationOld_Open",
+    "original": "Opened MRE Ration",
+    "translation": "已开封旧式口粮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RationPackage",
+    "original": "Ration Package",
+    "translation": "口粮包装袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeRation",
+    "original": "Make Ration",
+    "translation": "制作单兵口粮",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeRationPackage",
+    "original": "Make Ration Packages",
+    "translation": "制作口粮包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_MRE",
+    "original": "Make a MRE",
+    "translation": "制作单兵即食口粮 (MRE)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MRE.AutoLearn_Level_Requirement",
+    "original": "Auto Learn Level",
+    "translation": "自动学习等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MRE.Cooking_Level_Requirement",
+    "original": "Cooking Level Requirement",
+    "translation": "烹饪技能等级要求",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MRE.Cooking_Level_Requirement_tooltip",
+    "original": "Level Requirement for Ration Crafting",
+    "translation": "制作口粮所需的烹饪技能等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MRE.Unlabeled_Ration_Spawns",
+    "original": "Unlabeled Ration Spawns",
+    "translation": "未标记口粮生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MRE_Cooking_Level_Requirement",
+    "original": "Cooking Level Requirement",
+    "translation": "烹饪技能等级要求",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MRE_UnhappyChange",
+    "original": "UnhappyChange",
+    "translation": "心情影响值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VanillaMRE",
+    "original": "Vanilla MRE",
+    "translation": "标准版单兵口粮 (MRE)",
+    "stage": 1
+  }
+]

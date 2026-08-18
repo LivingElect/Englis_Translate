@@ -1,0 +1,110 @@
+[
+  {
+    "key": "Sandbox_KillCount",
+    "original": "Mod Kill Count",
+    "translation": "击杀数统计",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KillCount_MaxUpdateDelay",
+    "original": "Update Delay",
+    "translation": "更新延迟",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KillCount_MaxUpdateDelay_tooltip",
+    "original": "Target time (in milliseconds) between two updates in multiplayer. Small value gives reactivity. High value reduces network use and server workload.",
+    "translation": "多人游戏中两次更新之间的目标时间 (以毫秒为单位) .较小的值提供响应性,较大的值减少网络使用和服务器负载.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KillCount_doExport",
+    "original": "Export Kills",
+    "translation": "导出击杀数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KillCount_doExport_tooltip",
+    "original": "May provoke stutters.",
+    "translation": "可能会引发卡顿.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KillCount_includePostDeathUI",
+    "original": "Post Death UI",
+    "translation": "死亡后UI",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KillCount_includePostDeathUI_tooltip",
+    "original": "Includes all kills into the final value in Post Death floating text.",
+    "translation": "将死亡后的所有击杀计入最终值的死亡漂浮文字中.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KillCount_keepTrackOfDead",
+    "original": "Track Dead Scores",
+    "translation": "跟踪死亡得分",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KillCount_keepTrackOfDead_tooltip",
+    "original": "Dead characters are kept and count toward server kills. Deactivate for server that never wipe.",
+    "translation": "死亡角色会被保留并计入服务器击杀数.适用于从不重置的服务器.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KillCount_shareOnServer",
+    "original": "Share Kills",
+    "translation": "共享击杀数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KillCount_shareOnServer_tooltip",
+    "original": "Each client can see every character score. Deactivate on (very large) servers to reduce Global Mod Data transfer load.",
+    "translation": "每个客户端都可以看到每个角色的得分.在 (非常大的) 服务器上停用以减少全局MOD数据传输负载.",
+    "stage": 1
+  },
+  {
+    "key": "UI_KCComboTitle",
+    "original": "Selected Player: ",
+    "translation": "选择玩家：",
+    "stage": 1
+  },
+  {
+    "key": "UI_KCIncludeDead",
+    "original": "Include dead characters",
+    "translation": "包含死亡角色",
+    "stage": 1
+  },
+  {
+    "key": "UI_KillCount_car",
+    "original": "car",
+    "translation": "车辆击杀",
+    "stage": 1
+  },
+  {
+    "key": "UI_KillCount_fire",
+    "original": "fire",
+    "translation": "火焰击杀",
+    "stage": 1
+  },
+  {
+    "key": "UI_KillCount_weapon",
+    "original": "wpn",
+    "translation": "武器击杀",
+    "stage": 1
+  },
+  {
+    "key": "UI_Kills",
+    "original": "Kills",
+    "translation": "击杀数",
+    "stage": 1
+  },
+  {
+    "key": "UI_KillsPanel",
+    "original": "KillCount panel with all detailed values available.",
+    "translation": "击杀数面板,显示所有详细数值.",
+    "stage": 1
+  }
+]

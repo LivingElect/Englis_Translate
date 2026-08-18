@@ -1,0 +1,332 @@
+[
+  {
+    "key": "IGUI_VehicleName77firebird",
+    "original": "'77 Pontiac Firebird",
+    "translation": "'77款庞蒂亚克火鸟",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName77firebirdES",
+    "original": "'77 Pontiac Firebird Esprit",
+    "translation": "'77款庞蒂亚克火鸟Esprit版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName77firebirdFR",
+    "original": "'77 Pontiac Firebird Formula",
+    "translation": "'77款庞蒂亚克火鸟Formula版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName77firebirdTA",
+    "original": "'77 Pontiac Firebird Trans Am",
+    "translation": "'77款庞蒂亚克火鸟Trans Am版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB77BumperFront",
+    "original": "Front Bumper",
+    "translation": "前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB77BumperRear",
+    "original": "Rear Bumper",
+    "translation": "后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB77FrontLeftArmor",
+    "original": "Front Left Window Armor",
+    "translation": "前左窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB77FrontRightArmor",
+    "original": "Front Right Window Armor",
+    "translation": "前右窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB77RoofPanels",
+    "original": "Roof Panels",
+    "translation": "车顶面板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB77Roofrack",
+    "original": "Roofrack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB77SpareTire",
+    "original": "Spare Tire",
+    "translation": "备胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB77Spoiler",
+    "original": "Spoiler",
+    "translation": "扰流板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB77Trunk",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB77WindshieldArmor",
+    "original": "Windshield Armor",
+    "translation": "前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB77WindshieldRearArmor",
+    "original": "Rear Windshield Armor",
+    "translation": "后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.77firebirdBullbarFrontA",
+    "original": "77 Pontiac Firebird Bullbar",
+    "translation": "77款庞蒂亚克火鸟前防撞杆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.77firebirdBumperFront0",
+    "original": "77 Pontiac Firebird Front Bumper",
+    "translation": "77款庞蒂亚克火鸟前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.77firebirdBumperFrontA",
+    "original": "77 Pontiac Firebird Reinforced Bumper",
+    "translation": "77款庞蒂亚克火鸟加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.77firebirdBumperRear",
+    "original": "77 Pontiac Firebird Rear Bumper",
+    "translation": "77款庞蒂亚克火鸟后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.77firebirdEngineDoor3",
+    "original": "77 Pontiac Firebird Hood",
+    "translation": "77款庞蒂亚克火鸟引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.77firebirdEngineDoorFR3",
+    "original": "77 Pontiac Firebird Formula Hood",
+    "translation": "77款庞蒂亚克火鸟Formula引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.77firebirdEngineDoorTA3",
+    "original": "77 Pontiac Firebird Trans Am Hood",
+    "translation": "77款庞蒂亚克火鸟Trans Am引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.77firebirdFrontDoor3",
+    "original": "77 Pontiac Firebird Front Door",
+    "translation": "77款庞蒂亚克火鸟前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.77firebirdFrontSideWindow3",
+    "original": "77 Pontiac Firebird Front Side Window",
+    "translation": "77款庞蒂亚克火鸟前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.77firebirdFrontWindowArmor",
+    "original": "77 Pontiac Firebird Front Window Armor",
+    "translation": "77款庞蒂亚克火鸟前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.77firebirdMagazine",
+    "original": "77 Pontiac Firebird Auto Manual",
+    "translation": "77款庞蒂亚克火鸟汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.77firebirdRearWindshield3",
+    "original": "77 Pontiac Firebird Rear Windshield",
+    "translation": "77款庞蒂亚克火鸟后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.77firebirdRoofPanels3",
+    "original": "77 Pontiac Firebird Roof Panels",
+    "translation": "77款庞蒂亚克火鸟车顶面板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.77firebirdSeatFront3",
+    "original": "77 Pontiac Firebird Front Seat",
+    "translation": "77款庞蒂亚克火鸟前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.77firebirdSeatRear3",
+    "original": "77 Pontiac Firebird Rear Seat",
+    "translation": "77款庞蒂亚克火鸟后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.77firebirdSpoiler",
+    "original": "77 Pontiac Firebird Spoiler",
+    "translation": "77款庞蒂亚克火鸟扰流板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.77firebirdTATire3",
+    "original": "77 Pontiac Firebird Trans Am Tire",
+    "translation": "77款庞蒂亚克火鸟Trans Am轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.77firebirdTire3",
+    "original": "77 Pontiac Firebird Tire",
+    "translation": "77款庞蒂亚克火鸟轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.77firebirdTrunkDoor3",
+    "original": "77 Pontiac Firebird Trunk Lid",
+    "translation": "77款庞蒂亚克火鸟后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.77firebirdWindshield3",
+    "original": "77 Pontiac Firebird Windshield",
+    "translation": "77款庞蒂亚克火鸟前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.77firebirdWindshieldArmor",
+    "original": "77 Pontiac Firebird Windshield Armor",
+    "translation": "77款庞蒂亚克火鸟前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.77firebirdWindshieldRearArmor",
+    "original": "77 Pontiac Firebird Rear Windshield Armor",
+    "translation": "77款庞蒂亚克火鸟后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_77firebird.MakeFrontBullbar",
+    "original": "Make 77 Pontiac Firebird Front Bullbar",
+    "translation": "制造77款庞蒂亚克火鸟前防撞杆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_77firebird.MakeFrontDoor",
+    "original": "Make 77 Pontiac Firebird Front Door",
+    "translation": "制造77款庞蒂亚克火鸟前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_77firebird.MakeFrontSeat",
+    "original": "Make 77 Pontiac Firebird Front Seat",
+    "translation": "制造77款庞蒂亚克火鸟前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_77firebird.MakeFrontSideWindow",
+    "original": "Make 77 Pontiac Firebird Front Side Window",
+    "translation": "制造77款庞蒂亚克火鸟前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_77firebird.MakeFrontWindowArmor",
+    "original": "Make 77 Pontiac Firebird Front Window Armor",
+    "translation": "制造77款庞蒂亚克火鸟前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_77firebird.MakeFrontWindshield",
+    "original": "Make 77 Pontiac Firebird Front Windshield",
+    "translation": "制造77款庞蒂亚克火鸟前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_77firebird.MakeFrontWindshieldArmor",
+    "original": "Make 77 Pontiac Firebird Front Windshield Armor",
+    "translation": "制造77款庞蒂亚克火鸟前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_77firebird.MakeHood1",
+    "original": "Make 77 Pontiac Firebird Hood",
+    "translation": "制造77款庞蒂亚克火鸟引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_77firebird.MakeHood2",
+    "original": "Make 77 Pontiac Firebird Formula Hood",
+    "translation": "制造77款庞蒂亚克火鸟Formula引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_77firebird.MakeHood3",
+    "original": "Make 77 Pontiac Firebird Trans Am Hood",
+    "translation": "制造77款庞蒂亚克火鸟Trans Am引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_77firebird.MakeRearSeat",
+    "original": "Make 77 Pontiac Firebird Rear Seat",
+    "translation": "制造77款庞蒂亚克火鸟后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_77firebird.MakeRearWindshield",
+    "original": "Make 77 Pontiac Firebird Rear Windshield",
+    "translation": "制造77款庞蒂亚克火鸟后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_77firebird.MakeRearWindshieldArmor",
+    "original": "Make 77 Pontiac Firebird Rear Windshield Armor",
+    "translation": "制造77款庞蒂亚克火鸟后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_77firebird.MakeReinforcedFrontBumper",
+    "original": "Make 77 Pontiac Firebird Reinforced Front Bumper",
+    "translation": "制造77款庞蒂亚克火鸟加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_77firebird.MakeRoofPanels",
+    "original": "Make 77 Pontiac Firebird Roof Panels",
+    "translation": "制造77款庞蒂亚克火鸟车顶面板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_77firebird.MakeSmallVintageRoofrack",
+    "original": "Make Small Vintage Roofrack",
+    "translation": "制造77款庞蒂亚克火鸟小型复古车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_77firebird.MakeTire",
+    "original": "Make 77 Pontiac Firebird Tire",
+    "translation": "制造77款庞蒂亚克火鸟轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_77firebird.MakeTrunkLid",
+    "original": "Make 77 Pontiac Firebird Trunk Lid",
+    "translation": "制造77款庞蒂亚克火鸟后备箱盖",
+    "stage": 1
+  }
+]

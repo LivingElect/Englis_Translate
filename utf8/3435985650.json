@@ -1,0 +1,170 @@
+[
+  {
+    "key": "IGUI_perks_CombatMastering",
+    "original": "Combat Mastering",
+    "translation": "战斗精通",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CombatMastering.BookCombatMastering1",
+    "original": "Combat Mastering Vol.1",
+    "translation": "战斗精通 第一卷",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CombatMastering.BookCombatMastering2",
+    "original": "Combat Mastering Vol.2",
+    "translation": "战斗精通 第二卷",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CombatMastering.BookCombatMastering3",
+    "original": "Combat Mastering Vol.3",
+    "translation": "战斗精通 第三卷",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CombatMastering.BookCombatMastering4",
+    "original": "Combat Mastering Vol.4",
+    "translation": "战斗精通 第四卷",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CombatMastering.BookCombatMastering5",
+    "original": "Combat Mastering Vol.5",
+    "translation": "战斗精通 第五卷",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CombatMastering",
+    "original": "Combat Mastering Options",
+    "translation": "战斗精通设置选项",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CombatMastering_Level0",
+    "original": "Level 0 Time Multiplier",
+    "translation": "0级时间倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CombatMastering_Level1",
+    "original": "Level 1 Time Multiplier",
+    "translation": "1级时间倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CombatMastering_Level10",
+    "original": "Level 10 Time Multiplier",
+    "translation": "10级时间倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CombatMastering_Level2",
+    "original": "Level 2 Time Multiplier",
+    "translation": "2级时间倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CombatMastering_Level3",
+    "original": "Level 3 Time Multiplier",
+    "translation": "3级时间倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CombatMastering_Level4",
+    "original": "Level 4 Time Multiplier",
+    "translation": "4级时间倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CombatMastering_Level5",
+    "original": "Level 5 Time Multiplier",
+    "translation": "5级时间倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CombatMastering_Level6",
+    "original": "Level 6 Time Multiplier",
+    "translation": "6级时间倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CombatMastering_Level7",
+    "original": "Level 7 Time Multiplier",
+    "translation": "7级时间倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CombatMastering_Level8",
+    "original": "Level 8 Time Multiplier",
+    "translation": "8级时间倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CombatMastering_Level9",
+    "original": "Level 9 Time Multiplier",
+    "translation": "9级时间倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CombatMastering_XPMultiplier",
+    "original": "XP Multiplier",
+    "translation": "经验值倍率",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BookTitle_CombatMastering",
+    "original": "Combat Mastering",
+    "translation": "战斗精通",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_aggressive",
+    "original": "Aggressive",
+    "translation": "激进好斗",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_aggressivedesc",
+    "original": "After all that fighting, you've developed a deep hatred for zombies. You kill them FASTER.<br>+3 Combat Mastery",
+    "translation": "连番战斗让你对丧尸充满仇恨。现在你能更快击杀它们。<br>+3 战斗精通",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_combatMaster",
+    "original": "Combat Master",
+    "translation": "战斗大师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_combatMasterdesc",
+    "original": "Everyone fears you, as you are a killing machine.<br>+5 Combat Mastery",
+    "translation": "所有人都畏惧你，因为你是一台杀戮机器。<br>+5 战斗精通",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_defenseless",
+    "original": "Defenseless",
+    "translation": "毫无防备",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_defenselessdesc",
+    "original": "You've never learned how to defend yourself, making you slow in combat.<br>-5 Combat Mastery",
+    "translation": "你从未学过如何自卫，导致战斗动作迟缓。<br>-5 战斗精通",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_vulnerable",
+    "original": "Vulnerable",
+    "translation": "弱不禁风",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_vulnerabledesc",
+    "original": "You're not very skilled at fighting with weapons.<br>-2 Combat Mastery",
+    "translation": "你对武器战斗并不在行。<br>-2 战斗精通",
+    "stage": 1
+  }
+]

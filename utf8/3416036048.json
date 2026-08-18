@@ -1,0 +1,128 @@
+[
+  {
+    "key": "IGUI_PlayerText_autoon",
+    "original": "Switch to Self-Driving Mode",
+    "translation": "切换到自动驾驶模式",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_auttooff",
+    "original": "Exits Self-Driving Mode",
+    "translation": "退出自动驾驶模式",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_end",
+    "original": "We've arrived at our destination.",
+    "translation": "我们已到达目的地.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_in",
+    "original": "The destination is nearby.",
+    "translation": "目的地就在附近.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_left",
+    "original": "Turn left in a minute.",
+    "translation": "一分钟后左转.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_right",
+    "original": "Turn right in a minute.",
+    "translation": "一分钟后右转.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_st",
+    "original": "Set the destination.",
+    "translation": "设置目的地.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_stop",
+    "original": "You are stopped by a vehicle in front of you.",
+    "translation": "你被前方的车辆挡住了.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Navigation",
+    "original": "NAVIGATION",
+    "translation": "导航",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Navigation_GTA4_Voice",
+    "original": "Change to GTA4 Voice",
+    "translation": "切换为GTA4语音",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Navigation_Symbol",
+    "original": "Navigation symbol display",
+    "translation": "导航符号显示",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Navigation_Voice",
+    "original": "Whether navigation voice is supported",
+    "translation": "是否支持导航语音",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Navigation_Volume",
+    "original": "Volume Settings",
+    "translation": "音量设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Navigation_X",
+    "original": "Navigation X",
+    "translation": "导航X",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Navigation_Y",
+    "original": "Navigation Y",
+    "translation": "导航Y",
+    "stage": 1
+  },
+  {
+    "key": "UI_Nav_tip",
+    "original": "Navigation TIP.",
+    "translation": "导航提示.",
+    "stage": 1
+  },
+  {
+    "key": "UI_dis",
+    "original": "Distance",
+    "translation": "距离",
+    "stage": 1
+  },
+  {
+    "key": "UI_min",
+    "original": "m",
+    "translation": "米",
+    "stage": 1
+  },
+  {
+    "key": "UI_name",
+    "original": "NAVIGATION",
+    "translation": "导航",
+    "stage": 1
+  },
+  {
+    "key": "UI_sec",
+    "original": "s",
+    "translation": "秒",
+    "stage": 1
+  },
+  {
+    "key": "UI_time",
+    "original": "Time",
+    "translation": "时间",
+    "stage": 1
+  }
+]

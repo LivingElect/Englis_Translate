@@ -1,0 +1,68 @@
+[
+  {
+    "key": "Sandbox_VMZ",
+    "original": "Vehicle Military Zone",
+    "translation": "军事区域车辆",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VMZ_KeySpawn",
+    "original": "Chance to spawn a key",
+    "translation": "钥匙生成率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VMZ_KeySpawn_tooltip",
+    "original": "Set chance to spawn a key in vehicle and near it (zombies, floor, buildings).",
+    "translation": "设置车辆内部或周边环境 (僵尸身上/地面/建筑中) 生成钥匙的概率。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VMZ_PartDamage",
+    "original": "Chance of having a damaged part",
+    "translation": "部件损坏几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VMZ_PartDamage_tooltip",
+    "original": "Set chance of having a \\\"damaged\\\" part for vehicles in military zone (the part's condition applies specifically to \\\"damaged\\\" parts, so if the chance is 100 and the durability is 100, the overall condition indicator of the car will also be ~100%).",
+    "translation": "设置军用区域生成车辆存在损坏部件的概率。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VMZ_SpawnRate",
+    "original": "Spawn Rate",
+    "translation": "生成率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VMZ_SpawnRate_tooltip",
+    "original": "Set spawn rate for vehicles in military zone.",
+    "translation": "设置军用区域车辆的生成率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VMZ_SpecCar",
+    "original": "Can spawn on parking stalls",
+    "translation": "允许在常规停车位生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VMZ_SpecCar_tooltip",
+    "original": "Determines whether a vehicle can spawn in a regular parking stall (near shops, houses) as police and fire department cars occasionally do.",
+    "translation": "决定特殊车辆 (如警车、消防车) 是否会在常规停车位 (商店、房屋附近) 生成。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VMZ_VehiCond",
+    "original": "Vehicles parts condition",
+    "translation": "车辆部件状态",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VMZ_VehiCond_tooltip",
+    "original": "Set condition of vehicle parts (should be \\\"damaged\\\") that spawn in military zone. Recommend use it in pair with \\\"Chance of having a damaged part\\\". So if you want ~100% vehicle set \\\"Vehicles condition\\\" = 100 and \\\"Chance of having a damaged part\\\" = 100.",
+    "translation": "设置军用区域生成车辆部件的损坏程度 (应为'受损')  推荐与「部件损坏几率」配合使用。若希望约100%生成车辆，请将'车辆状态'设为100，同时将'存在受损部件的几率'设为100。",
+    "stage": 1
+  }
+]

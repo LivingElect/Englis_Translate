@@ -1,0 +1,272 @@
+[
+  {
+    "key": "IGUI_VehicleName66pontiacGTO",
+    "original": "'66 Pontiac GTO",
+    "translation": "'66款庞蒂亚克GTO",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName66pontiacGTOconv",
+    "original": "'66 Pontiac GTO Convertible",
+    "translation": "'66款庞蒂亚克GTO敞篷版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName66pontiacLeMans",
+    "original": "'66 Pontiac LeMans",
+    "translation": "'66款庞蒂亚克LeMans",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName66pontiacLeMansConv",
+    "original": "'66 Pontiac LeMans Convertible",
+    "translation": "'66款庞蒂亚克LeMans敞篷版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartGTO66Roof",
+    "original": "Removable Roof",
+    "translation": "可拆卸车顶",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartGTO66RoofStorage",
+    "original": "Removable Roof Storage",
+    "translation": "可拆卸车顶存放处",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartGTO66Roofrack",
+    "original": "Roofrack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartGTO66Trunk",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.66pontiacGTOEngineDoor3",
+    "original": "66 Pontiac GTO Hood",
+    "translation": "66款庞蒂亚克GTO引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.66pontiacLeMansBullbarFrontA",
+    "original": "66 Pontiac LeMans / GTO Bullbar",
+    "translation": "66款庞蒂亚克LeMans/GTO前防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.66pontiacLeMansBumperFront0",
+    "original": "66 Pontiac LeMans / GTO Front Bumper",
+    "translation": "66款庞蒂亚克LeMans/GTO前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.66pontiacLeMansBumperFrontA",
+    "original": "66 Pontiac LeMans / GTO Reinforced Front Bumper",
+    "translation": "66款庞蒂亚克LeMans/GTO强化前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.66pontiacLeMansBumperRear",
+    "original": "66 Pontiac LeMans / GTO Rear Bumper",
+    "translation": "66款庞蒂亚克LeMans/GTO后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.66pontiacLeMansEngineDoor3",
+    "original": "66 Pontiac LeMans Hood",
+    "translation": "66款庞蒂亚克LeMans引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.66pontiacLeMansFrontDoor3",
+    "original": "66 Pontiac LeMans / GTO Front Door",
+    "translation": "66款庞蒂亚克LeMans/GTO前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.66pontiacLeMansFrontSideWindow3",
+    "original": "66 Pontiac LeMans / GTO Front Side Window",
+    "translation": "66款庞蒂亚克LeMans/GTO前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.66pontiacLeMansFrontWindowArmor",
+    "original": "66 Pontiac LeMans / GTO Front Window Armor",
+    "translation": "66款庞蒂亚克LeMans/GTO前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.66pontiacLeMansMagazine",
+    "original": "66 Pontiac LeMans / GTO Auto Manual",
+    "translation": "66款庞蒂亚克LeMans/GTO汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.66pontiacLeMansRearWindshield3",
+    "original": "66 Pontiac LeMans / GTO Rear Windshield",
+    "translation": "66款庞蒂亚克LeMans/GTO后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.66pontiacLeMansRoof0",
+    "original": "66 Pontiac LeMans / GTO Roof",
+    "translation": "66款庞蒂亚克LeMans/GTO车顶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.66pontiacLeMansSeatFront3",
+    "original": "66 Pontiac LeMans / GTO Front Seat",
+    "translation": "66款庞蒂亚克LeMans/GTO前座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.66pontiacLeMansSeatRear3",
+    "original": "66 Pontiac LeMans / GTO Rear Seat",
+    "translation": "66款庞蒂亚克LeMans/GTO后座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.66pontiacLeMansTrunkDoor3",
+    "original": "66 Pontiac LeMans / GTO Trunk Lid",
+    "translation": "66款庞蒂亚克LeMans/GTO后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.66pontiacLeMansWindshield3",
+    "original": "66 Pontiac LeMans / GTO Windshield",
+    "translation": "66款庞蒂亚克LeMans/GTO挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.66pontiacLeMansWindshieldArmor",
+    "original": "66 Pontiac LeMans / GTO Windshield Armor",
+    "translation": "66款庞蒂亚克LeMans/GTO挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.66pontiacLeMansWindshieldRearArmor",
+    "original": "66 Pontiac LeMans / GTO Rear Windshield Armor",
+    "translation": "66款庞蒂亚克LeMans/GTO后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_66pontiacGTO.MakeHood",
+    "original": "Make 66 Pontiac GTO Hood",
+    "translation": "制造66款庞蒂亚克GTO引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_66pontiacLeMans.MakeFrontBullbar",
+    "original": "Make 66 Pontiac LeMans / GTO Front Bullbar",
+    "translation": "制造66款庞蒂亚克LeMans/GTO前防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_66pontiacLeMans.MakeFrontBumper",
+    "original": "Make 66 Pontiac LeMans / GTO Front Bumper",
+    "translation": "制造66款庞蒂亚克LeMans/GTO前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_66pontiacLeMans.MakeFrontDoor",
+    "original": "Make 66 Pontiac LeMans / GTO Front Door",
+    "translation": "制造66款庞蒂亚克LeMans/GTO前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_66pontiacLeMans.MakeFrontSeat",
+    "original": "Make 66 Pontiac LeMans / GTO Front Seat",
+    "translation": "制造66款庞蒂亚克LeMans/GTO前座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_66pontiacLeMans.MakeFrontSideWindow",
+    "original": "Make 66 Pontiac LeMans / GTO Front Side Window",
+    "translation": "制造66款庞蒂亚克LeMans/GTO前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_66pontiacLeMans.MakeFrontWindowArmor",
+    "original": "Make 66 Pontiac LeMans / GTO Front Window Armor",
+    "translation": "制造66款庞蒂亚克LeMans/GTO前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_66pontiacLeMans.MakeFrontWindshield",
+    "original": "Make 66 Pontiac LeMans / GTO Front Windshield",
+    "translation": "制造66款庞蒂亚克LeMans/GTO前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_66pontiacLeMans.MakeFrontWindshieldArmor",
+    "original": "Make 66 Pontiac LeMans / GTO Front Windshield Armor",
+    "translation": "制造66款庞蒂亚克LeMans/GTO前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_66pontiacLeMans.MakeHood",
+    "original": "Make 66 Pontiac LeMans Hood",
+    "translation": "制造66款庞蒂亚克LeMans引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_66pontiacLeMans.MakeRearBumper",
+    "original": "Make 66 Pontiac LeMans / GTO Rear Bumper",
+    "translation": "制造66款庞蒂亚克LeMans/GTO后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_66pontiacLeMans.MakeRearSeat",
+    "original": "Make 66 Pontiac LeMans / GTO Rear Seat",
+    "translation": "制造66款庞蒂亚克LeMans/GTO后座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_66pontiacLeMans.MakeRearWindshield",
+    "original": "Make 66 Pontiac LeMans / GTO Rear Windshield",
+    "translation": "制造66款庞蒂亚克LeMans/GTO后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_66pontiacLeMans.MakeRearWindshieldArmor",
+    "original": "Make 66 Pontiac LeMans / GTO Rear Windshield Armor",
+    "translation": "制造66款庞蒂亚克LeMans/GTO后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_66pontiacLeMans.MakeReinforcedFrontBumper",
+    "original": "Make 66 Pontiac LeMans / GTO Reinforced Front Bumper",
+    "translation": "制造66款庞蒂亚克LeMans/GTO强化前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_66pontiacLeMans.MakeRoofrack",
+    "original": "Make Small Vintage Roofrack",
+    "translation": "制造66款庞蒂亚克小型复古车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_66pontiacLeMans.MakeTrunkLid",
+    "original": "Make 66 Pontiac LeMans / GTO Trunk Lid",
+    "translation": "制造66款庞蒂亚克LeMans/GTO后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_66pontiacLeMans215.MakeTire",
+    "original": "Make Pontiac Rally II R17 Tire",
+    "translation": "制造庞蒂亚克拉力II型R17轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_66pontiacLeMans217.MakeTire",
+    "original": "Make Pontiac Rally II R15 Tire",
+    "translation": "制造庞蒂亚克拉力II型R15轮胎",
+    "stage": 1
+  }
+]

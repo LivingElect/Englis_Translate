@@ -1,0 +1,170 @@
+[
+  {
+    "key": "ContextMenu_I_cant_put_more_than_12_can",
+    "original": "I can't put in more than 12 empty tins",
+    "translation": "我不能放入超过12个空罐头",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_I_cant_put_this",
+    "original": "I can't put this",
+    "translation": "我不能放这个",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Ive_hit_something",
+    "original": "I hit",
+    "translation": "我命中了",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Ive_missed",
+    "original": "Missed !",
+    "translation": "脱靶！",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Target_is_damaged",
+    "original": "The target is damaged, I should replace it.",
+    "translation": "目标已损坏，我应该更换它",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Target_must_be_refilled",
+    "original": "I have to hand over empty cans.",
+    "translation": "我必须交出空罐头。",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_This_is_too_close",
+    "original": "I'm too close from the target",
+    "translation": "我太靠近目标了",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_TrainingCarTarget",
+    "original": "Training Target Can",
+    "translation": "训练目标罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Circular_Target",
+    "original": "Circular Target",
+    "translation": "圆形标靶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Silhouette_Target",
+    "original": "Silhouette Target",
+    "translation": "人形标靶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TrainingCan",
+    "original": "Training target with empty can",
+    "translation": "带空罐头的训练标靶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TrainingDummy",
+    "original": "Training Dummy",
+    "translation": "训练假人",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TrainingMobile",
+    "original": "Mobile target",
+    "translation": "移动目标",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TrainingTarget",
+    "original": "Training target",
+    "translation": "训练目标",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Circular_Target",
+    "original": "Craft Circular Target",
+    "translation": "制作圆形标靶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Silhouette_Target",
+    "original": "Craft Silhouette Target",
+    "translation": "制作人形标靶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Training_Can",
+    "original": "Create a training target with empty can",
+    "translation": "制作带空罐头的训练标靶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Training_Dummy",
+    "original": "Create a training dummy",
+    "translation": "制作训练假人",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Training_Mobile",
+    "original": "Create a mobile target",
+    "translation": "制作移动目标",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Training_Target",
+    "original": "Drawing a shooting target",
+    "translation": "绘制射击目标",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_traingTargetCan",
+    "original": "Build a training target can, fill it with empty cans and<br> shoot them to increase your aiming skills.",
+    "translation": "制作训练目标罐，装入空罐头并<br>射击他们以提高瞄准技能。",
+    "stage": 1
+  },
+  {
+    "key": "UI_I_cant_put_more_than_12_can",
+    "original": "I can't put in more than 12 empty tins",
+    "translation": "我不能放入超过12个空罐头",
+    "stage": 1
+  },
+  {
+    "key": "UI_I_cant_put_this",
+    "original": "I can't put this",
+    "translation": "我不能放这个",
+    "stage": 1
+  },
+  {
+    "key": "UI_Ive_hit_something",
+    "original": "I hit",
+    "translation": "我命中了",
+    "stage": 1
+  },
+  {
+    "key": "UI_Ive_missed",
+    "original": "Missed !",
+    "translation": "脱靶！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Target_is_damaged",
+    "original": "The target is damaged, I should replace it.",
+    "translation": "目标已损坏，我应该更换它",
+    "stage": 1
+  },
+  {
+    "key": "UI_Target_must_be_refilled",
+    "original": "I have to hand over empty cans.",
+    "translation": "我必须交出空罐头。",
+    "stage": 1
+  },
+  {
+    "key": "UI_This_is_too_close",
+    "original": "I'm too close from the target",
+    "translation": "我离目标太近了",
+    "stage": 1
+  }
+]

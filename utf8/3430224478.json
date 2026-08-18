@@ -1,0 +1,2522 @@
+[
+  {
+    "key": "ItemName_HydeCoBees.BallOfBeesWax",
+    "original": "Ball of Beeswax",
+    "translation": "蜂蜡球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.BeeSmoker",
+    "original": "Bee Smoker",
+    "translation": "蜂箱熏烟器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.BeeSmoker_Lit",
+    "original": "Lit Bee Smoker",
+    "translation": "点燃的蜂箱熏烟器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.Beehive",
+    "original": "Wild Beehive",
+    "translation": "野生蜂箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.BeekeepingHat",
+    "original": "Hat - Beekeeping",
+    "translation": "养蜂帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.BeekeepingSuit",
+    "original": "Beekeeping Suit",
+    "translation": "养蜂服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.BeesWaxBlack",
+    "original": "Black Bees Wax",
+    "translation": "黑色蜂蜡",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.BeesWaxBlue",
+    "original": "Blue Bees Wax",
+    "translation": "蓝色蜂蜡",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.BeesWaxCandle",
+    "original": "BeesWax Candle",
+    "translation": "蜂蜡蜡烛",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.BeesWaxCandle_Lit",
+    "original": "Lit BeesWax Candle",
+    "translation": "点燃的蜂蜡蜡烛",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.BeesWaxCrayonBlack",
+    "original": "Beeswax Crayon - Black",
+    "translation": "黑色蜂蜡蜡笔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.BeesWaxCrayonBlue",
+    "original": "Beeswax Crayon - Blue",
+    "translation": "蓝色蜂蜡蜡笔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.BeesWaxCrayonGreen",
+    "original": "Beeswax Crayon - Green",
+    "translation": "绿色蜂蜡蜡笔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.BeesWaxCrayonRed",
+    "original": "Beeswax Crayon - Red",
+    "translation": "红色蜂蜡蜡笔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.BeesWaxGreen",
+    "original": "Green Bees Wax",
+    "translation": "绿色蜂蜡",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.BeesWaxRed",
+    "original": "Red Bees Wax",
+    "translation": "红色蜂蜡",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.BeeswaxStickyResin",
+    "original": "Beeswax Sticky Resin",
+    "translation": "蜂蜡粘性树脂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.CheeseCurds",
+    "original": "Cheese Curds",
+    "translation": "奶酪凝乳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.CheeseWheel",
+    "original": "Cheese Wheel",
+    "translation": "奶酪轮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.CrayonMold",
+    "original": "Crayon Mold",
+    "translation": "蜡笔模具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.CultivatedBeehive",
+    "original": "Cultivated Beehive",
+    "translation": "人工蜂箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.DyeBlack",
+    "original": "Black Dye",
+    "translation": "黑色染料",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.DyeBlue",
+    "original": "Blue Dye",
+    "translation": "蓝色染料",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.DyeGreen",
+    "original": "Green Dye",
+    "translation": "绿色染料",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.DyeRed",
+    "original": "Red Dye",
+    "translation": "红色染料",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.FibrousHiveTape",
+    "original": "Fibrous Hive Tape",
+    "translation": "蜂巢纤维胶带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.HoneyBeeLarvae",
+    "original": "Honeybee Larvae",
+    "translation": "蜜蜂幼虫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.HoneyPoultice",
+    "original": "Honey Poultice",
+    "translation": "蜂蜜药膏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.HoneyWand",
+    "original": "Honey Wand",
+    "translation": "取蜜棒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.Honeybee",
+    "original": "Honeybee",
+    "translation": "蜜蜂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.Honeycomb",
+    "original": "Honeycomb",
+    "translation": "蜂巢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.Mead",
+    "original": "Mead (Fermented)",
+    "translation": "蜂蜜酒 (发酵中)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.MeadMixture",
+    "original": "Mead Mixture",
+    "translation": "蜂蜜酒混合物",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.PaperyHiveScraps",
+    "original": "Papery Hive Scraps",
+    "translation": "纸质蜂巢残渣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.PineNeedlePaintbrush",
+    "original": "Pine Needle Paintbrush",
+    "translation": "松针画笔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.PineNeedles",
+    "original": "Pine Needles",
+    "translation": "松针",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.QueenBee",
+    "original": "Queen Bee",
+    "translation": "蜂后",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.RawMead",
+    "original": "Raw Mead",
+    "translation": "原始蜂蜜酒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.RawResin",
+    "original": "Raw Resin",
+    "translation": "原始树脂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.RefinedResin",
+    "original": "Refined Resin",
+    "translation": "精炼树脂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.StickyTapeRoll",
+    "original": "Sticky Tape Roll",
+    "translation": "粘性胶带卷",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.Wasp",
+    "original": "Wasp",
+    "translation": "黄蜂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaspLarvae",
+    "original": "Wasp Larvae",
+    "translation": "蜜蜂幼虫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaspNest",
+    "original": "Wasp Nest",
+    "translation": "黄蜂巢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxBits",
+    "original": "Bees Wax Bits",
+    "translation": "蜂蜡碎块",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedAvocado",
+    "original": "Wax-Coated Avocado",
+    "translation": "蜡封牛油果",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedBaloney",
+    "original": "Wax-Coated Baloney",
+    "translation": "蜡封香肠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedBeef",
+    "original": "Wax-Coated Beef",
+    "translation": "蜡封牛肉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedBellPepper",
+    "original": "Wax-Coated Bell Pepper",
+    "translation": "蜡封甜椒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedBroccoli",
+    "original": "Wax-Coated Broccoli",
+    "translation": "蜡封西兰花",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedBrusselSprouts",
+    "original": "Wax-Coated Brussels Sprouts",
+    "translation": "蜡封抱子甘蓝",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedCarrots",
+    "original": "Wax-Coated Carrots",
+    "translation": "蜡封胡萝卜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedCauliflower",
+    "original": "Wax-Coated Cauliflower",
+    "translation": "蜡封花椰菜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedCheeseSlice",
+    "original": "Wax-Coated Cheese Slice",
+    "translation": "蜡封奶酪片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedCheeseWheel",
+    "original": "Wax-Coated Cheese Wheel",
+    "translation": "蜡封奶酪轮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedCorn",
+    "original": "Wax-Coated Corn",
+    "translation": "蜡封玉米",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedCucumber",
+    "original": "Wax-Coated Cucumber",
+    "translation": "蜡封黄瓜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedDaikon",
+    "original": "Wax-Coated Daikon",
+    "translation": "蜡封白萝卜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedEggplant",
+    "original": "Wax-Coated Eggplant",
+    "translation": "蜡封茄子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedGarlic",
+    "original": "Wax-Coated Garlic",
+    "translation": "蜡封大蒜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedGreenOnions",
+    "original": "Wax-Coated Green Onions",
+    "translation": "蜡封青葱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedGreenpeas",
+    "original": "Wax-Coated Green Peas",
+    "translation": "蜡封青豆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedHam",
+    "original": "Wax-Coated Ham",
+    "translation": "蜡封火腿",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedLeek",
+    "original": "Wax-Coated Leek",
+    "translation": "蜡封韭葱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedOnion",
+    "original": "Wax-Coated Onion",
+    "translation": "蜡封洋葱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedPepperHabanero",
+    "original": "Wax-Coated Habanero",
+    "translation": "蜡封哈瓦那辣椒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedPepperJalapeno",
+    "original": "Wax-Coated Jalapeno",
+    "translation": "蜡封墨西哥辣椒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedPepperoni",
+    "original": "Wax-Coated Pepperoni",
+    "translation": "蜡封辣香肠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedPork",
+    "original": "Wax-Coated Pork",
+    "translation": "蜡封猪肉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedPumpkin",
+    "original": "Wax-Coated Pumpkin",
+    "translation": "蜡封南瓜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedSalami",
+    "original": "Wax-Coated Salami",
+    "translation": "蜡封萨拉米",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedSausage",
+    "original": "Wax-Coated Sausage",
+    "translation": "蜡封香肠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedSquash",
+    "original": "Wax-Coated Squash",
+    "translation": "蜡封西葫芦",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedSteak",
+    "original": "Wax-Coated Steak",
+    "translation": "蜡封牛排",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedSugarBeet",
+    "original": "Wax-Coated Sugar Beet",
+    "translation": "蜡封甜菜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedSweetPotato",
+    "original": "Wax-Coated Sweet Potato",
+    "translation": "蜡封红薯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedTurnip",
+    "original": "Wax-Coated Turnip",
+    "translation": "蜡封芜菁",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedVenison",
+    "original": "Wax-Coated Venison",
+    "translation": "蜡封鹿肉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxCoatedZucchini",
+    "original": "Wax-Coated Zucchini",
+    "translation": "蜡封绿皮西葫芦",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxedApple",
+    "original": "Waxed Apple",
+    "translation": "蜡封苹果",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxedBanana",
+    "original": "Waxed Banana",
+    "translation": "蜡封香蕉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxedGrapefruit",
+    "original": "Waxed Grapefruit",
+    "translation": "蜡封葡萄柚",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxedGrapes",
+    "original": "Waxed Grapes",
+    "translation": "蜡封葡萄",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxedLemon",
+    "original": "Waxed Lemon",
+    "translation": "蜡封柠檬",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxedLime",
+    "original": "Waxed Lime",
+    "translation": "蜡封青柠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxedMango",
+    "original": "Waxed Mango",
+    "translation": "蜡封芒果",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxedOrange",
+    "original": "Waxed Orange",
+    "translation": "蜡封橙子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxedPeach",
+    "original": "Waxed Peach",
+    "translation": "蜡封桃子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxedPear",
+    "original": "Waxed Pear",
+    "translation": "蜡封梨子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HydeCoBees.WaxedPineapple",
+    "original": "Waxed Pineapple",
+    "translation": "蜡封菠萝",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_BreakBallOfBeesWax",
+    "original": "Break Ball of Beeswax",
+    "translation": "分解蜂蜡球",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_BrewMead",
+    "original": "Brew Mead",
+    "translation": "酿造蜂蜜酒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CarveCrayonMold",
+    "original": "Carve Crayon Mold",
+    "translation": "雕刻蜡笔模具",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CookBeeswaxStickyResin",
+    "original": "Cook Beeswax Sticky Resin",
+    "translation": "烹制蜂蜡粘性树脂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CrackOpenHive",
+    "original": "Crack Open Hive",
+    "translation": "打开蜂巢",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CrackOpenWaspNest",
+    "original": "Crack Open Wasp Nest",
+    "translation": "打开黄蜂巢",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CraftBeesWaxCandle",
+    "original": "Craft Beeswax Candle",
+    "translation": "制作蜂蜡蜡烛",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CraftPaper",
+    "original": "Craft Paper",
+    "translation": "制作纸张",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CreateMeadMixture",
+    "original": "Create Mead Mixture",
+    "translation": "调配蜂蜜酒混合物",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ExtinguishBeeSmoker",
+    "original": "Extinguish Bee Smoker",
+    "translation": "熄灭养蜂熏烟器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ExtinguishBeeswaxCandle",
+    "original": "Extinguish Beeswax Candle",
+    "translation": "熄灭蜂蜡蜡烛",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ExtractHoneyAndWax",
+    "original": "Extract Honey and Wax",
+    "translation": "提取蜂蜜和蜂蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_GrindBlackDye",
+    "original": "Grind Black Dye",
+    "translation": "研磨黑色染料",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_GrindGreenDye",
+    "original": "Grind Green Dye",
+    "translation": "研磨绿色染料",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_LightBeeSmoker",
+    "original": "Light Bee Smoker",
+    "translation": "点燃养蜂熏烟器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_LightBeeswaxCandle",
+    "original": "Light Beeswax Candle",
+    "translation": "点燃蜂蜡蜡烛",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBallOfBeesWax",
+    "original": "Make Ball of Beeswax",
+    "translation": "制作蜂蜡球",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBeeSmoker",
+    "original": "Make Bee Smoker",
+    "translation": "制作养蜂熏烟器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBlackBeesWax",
+    "original": "Make Black Beeswax",
+    "translation": "制作黑色蜂蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBlackBeesWaxCrayon",
+    "original": "Make Black Beeswax Crayon",
+    "translation": "制作黑色蜂蜡蜡笔",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBlueBeesWax",
+    "original": "Make Blue Beeswax",
+    "translation": "制作蓝色蜂蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBlueBeesWaxCrayon",
+    "original": "Make Blue Beeswax Crayon",
+    "translation": "制作蓝色蜂蜡蜡笔",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCheese",
+    "original": "Make Cheese",
+    "translation": "制作奶酪",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCheeseCurds",
+    "original": "Make Cheese Curds",
+    "translation": "制作凝乳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCheeseWheel",
+    "original": "Make Cheese Wheel",
+    "translation": "制作奶酪轮",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCultivatedBeehive",
+    "original": "Make Cultivated Beehive",
+    "translation": "制作人工蜂箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeFibrousHiveTape",
+    "original": "Make Fibrous Hive Tape",
+    "translation": "制作纤维蜂巢胶带",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeGreenBeesWax",
+    "original": "Make Green Beeswax",
+    "translation": "制作绿色蜂蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeGreenBeesWaxCrayon",
+    "original": "Make Green Beeswax Crayon",
+    "translation": "制作绿色蜂蜡蜡笔",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeHoneyPoultice",
+    "original": "Make Honey Poultice",
+    "translation": "制作蜂蜜药膏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePineNeedlePaintbrush",
+    "original": "Make Pine Needle Paintbrush",
+    "translation": "制作松针画笔",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeRawMead",
+    "original": "Make Raw Mead",
+    "translation": "制作原始蜂蜜酒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeRedBeesWax",
+    "original": "Make Red Beeswax",
+    "translation": "制作红色蜂蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeRedBeesWaxCrayon",
+    "original": "Make Red Beeswax Crayon",
+    "translation": "制作红色蜂蜡蜡笔",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeStickyTapeRoll",
+    "original": "Make Sticky Tape Roll",
+    "translation": "制作粘性胶带卷",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MashBlueDye",
+    "original": "Mash Blue Dye",
+    "translation": "捣碎蓝色染料",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MashRedDye",
+    "original": "Mash Red Dye",
+    "translation": "捣碎红色染料",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MixBeeswaxStickyResin",
+    "original": "Mix Beeswax Sticky Resin",
+    "translation": "将蜂蜡与粘性树脂混合",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PressResin",
+    "original": "Press Resin",
+    "translation": "压榨树脂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RefineResin",
+    "original": "Refine Resin",
+    "translation": "精炼树脂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SliceCheeseWheel",
+    "original": "Slice Cheese Wheel",
+    "translation": "将奶酪轮切成奶酪片",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxApple",
+    "original": "Unwax Apple",
+    "translation": "去除苹果蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxAvocado",
+    "original": "Unwax Avocado",
+    "translation": "去除牛油果蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxBaloney",
+    "original": "Unwax Baloney",
+    "translation": "去除香肠蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxBanana",
+    "original": "Unwax Banana",
+    "translation": "去除香蕉蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxBeef",
+    "original": "Unwax Beef",
+    "translation": "去除牛肉蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxBellPepper",
+    "original": "Unwax Bell Pepper",
+    "translation": "去除甜椒蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxBroccoli",
+    "original": "Unwax Broccoli",
+    "translation": "去除西兰花蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxBrusselSprouts",
+    "original": "Unwax Brussel Sprouts",
+    "translation": "去除抱子甘蓝蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxCarrots",
+    "original": "Unwax Carrots",
+    "translation": "去除胡萝卜蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxCauliflower",
+    "original": "Unwax Cauliflower",
+    "translation": "去除花椰菜蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxCheeseSlice",
+    "original": "Unwax Cheese Slice",
+    "translation": "去除奶酪片蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxCheeseWheel",
+    "original": "Unwax Cheese Wheel",
+    "translation": "去除奶酪轮蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxCorn",
+    "original": "Unwax Corn",
+    "translation": "去除玉米蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxCucumber",
+    "original": "Unwax Cucumber",
+    "translation": "去除黄瓜蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxDaikon",
+    "original": "Unwax Daikon",
+    "translation": "去除白萝卜蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxEggplant",
+    "original": "Unwax Eggplant",
+    "translation": "去除茄子蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxGrapefruit",
+    "original": "Unwax Grapefruit",
+    "translation": "去除葡萄柚蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxGrapes",
+    "original": "Unwax Grapes",
+    "translation": "去除葡萄蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxGreenpeas",
+    "original": "Unwax Green Peas",
+    "translation": "去除青豆蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxHam",
+    "original": "Unwax Ham",
+    "translation": "去除火腿蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxLeek",
+    "original": "Unwax Leek",
+    "translation": "去除韭葱蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxLemon",
+    "original": "Unwax Lemon",
+    "translation": "去除柠檬蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxLime",
+    "original": "Unwax Lime",
+    "translation": "去除青柠蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxMango",
+    "original": "Unwax Mango",
+    "translation": "去除芒果蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxOnion",
+    "original": "Unwax Onion",
+    "translation": "去除洋葱蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxOrange",
+    "original": "Unwax Orange",
+    "translation": "去除橙子蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxPeach",
+    "original": "Unwax Peach",
+    "translation": "去除桃子蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxPear",
+    "original": "Unwax Pear",
+    "translation": "去除梨子蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxPepperHabanero",
+    "original": "Unwax Habanero Pepper",
+    "translation": "去除哈瓦那辣椒蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxPepperJalapeno",
+    "original": "Unwax Jalapeno Pepper",
+    "translation": "去除墨西哥辣椒蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxPepperoni",
+    "original": "Unwax Pepperoni",
+    "translation": "去除辣香肠蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxPineapple",
+    "original": "Unwax Pineapple",
+    "translation": "去除菠萝蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxPork",
+    "original": "Unwax Pork",
+    "translation": "去除猪肉蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxPumpkin",
+    "original": "Unwax Pumpkin",
+    "translation": "去除南瓜蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxSalami",
+    "original": "Unwax Salami",
+    "translation": "去除萨拉米蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxSausage",
+    "original": "Unwax Sausage",
+    "translation": "去除香肠蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxSquash",
+    "original": "Unwax Squash",
+    "translation": "去除西葫芦蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxSteak",
+    "original": "Unwax Steak",
+    "translation": "去除牛排蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxSugarBeet",
+    "original": "Unwax Sugar Beet",
+    "translation": "去除甜菜蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxSweetPotato",
+    "original": "Unwax Sweet Potato",
+    "translation": "去除红薯蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxTurnip",
+    "original": "Unwax Turnip",
+    "translation": "去除芜菁蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxVenison",
+    "original": "Unwax Venison",
+    "translation": "去除鹿肉蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwaxZucchini",
+    "original": "Unwax Zucchini",
+    "translation": "去除绿皮西葫芦蜡层",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxApple",
+    "original": "Wax Apple",
+    "translation": "给苹果打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxAvocado",
+    "original": "Wax Avocado",
+    "translation": "给牛油果打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxBaloney",
+    "original": "Wax Baloney",
+    "translation": "给香肠打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxBanana",
+    "original": "Wax Banana",
+    "translation": "给香蕉打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxBeef",
+    "original": "Wax Beef",
+    "translation": "给牛肉打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxBellPepper",
+    "original": "Wax Bell Pepper",
+    "translation": "给甜椒打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxBroccoli",
+    "original": "Wax Broccoli",
+    "translation": "给西兰花打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxBrusselSprouts",
+    "original": "Wax Brussel Sprouts",
+    "translation": "给抱子甘蓝打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxCarrots",
+    "original": "Wax Carrots",
+    "translation": "给胡萝卜打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxCauliflower",
+    "original": "Wax Cauliflower",
+    "translation": "给花椰菜打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxCheeseSlice",
+    "original": "Wax Cheese Slice",
+    "translation": "给奶酪片打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxCheeseWheel",
+    "original": "Wax Cheese Wheel",
+    "translation": "给奶酪轮打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxCorn",
+    "original": "Wax Corn",
+    "translation": "给玉米打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxCucumber",
+    "original": "Wax Cucumber",
+    "translation": "给黄瓜打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxDaikon",
+    "original": "Wax Daikon",
+    "translation": "给白萝卜打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxEggplant",
+    "original": "Wax Eggplant",
+    "translation": "给茄子打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxGrapefruit",
+    "original": "Wax Grapefruit",
+    "translation": "给葡萄柚打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxGrapes",
+    "original": "Wax Grapes",
+    "translation": "给葡萄打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxGreenpeas",
+    "original": "Wax Green Peas",
+    "translation": "给青豆打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxHam",
+    "original": "Wax Ham",
+    "translation": "给火腿打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxLeek",
+    "original": "Wax Leek",
+    "translation": "给韭葱打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxLemon",
+    "original": "Wax Lemon",
+    "translation": "给柠檬打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxLime",
+    "original": "Wax Lime",
+    "translation": "给青柠打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxMango",
+    "original": "Wax Mango",
+    "translation": "给芒果打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxOnion",
+    "original": "Wax Onion",
+    "translation": "给洋葱打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxOrange",
+    "original": "Wax Orange",
+    "translation": "给橙子打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxPeach",
+    "original": "Wax Peach",
+    "translation": "给桃子打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxPear",
+    "original": "Wax Pear",
+    "translation": "给梨子打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxPepperHabanero",
+    "original": "Wax Habanero Pepper",
+    "translation": "给哈瓦那辣椒打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxPepperJalapeno",
+    "original": "Wax Jalapeno Pepper",
+    "translation": "给墨西哥辣椒打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxPepperoni",
+    "original": "Wax Pepperoni",
+    "translation": "给辣香肠打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxPineapple",
+    "original": "Wax Pineapple",
+    "translation": "给菠萝打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxPork",
+    "original": "Wax Pork",
+    "translation": "给猪肉打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxPumpkin",
+    "original": "Wax Pumpkin",
+    "translation": "给南瓜打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxSalami",
+    "original": "Wax Salami",
+    "translation": "给萨拉米打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxSausage",
+    "original": "Wax Sausage",
+    "translation": "给香肠打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxSquash",
+    "original": "Wax Squash",
+    "translation": "给西葫芦打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxSteak",
+    "original": "Wax Steak",
+    "translation": "给牛排打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxSugarBeet",
+    "original": "Wax Sugar Beet",
+    "translation": "给甜菜打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxSweetPotato",
+    "original": "Wax Sweet Potato",
+    "translation": "给红薯打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxTurnip",
+    "original": "Wax Turnip",
+    "translation": "给芜菁打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxVenison",
+    "original": "Wax Venison",
+    "translation": "给鹿肉打蜡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WaxZucchini",
+    "original": "Wax Zucchini",
+    "translation": "给绿皮西葫芦打蜡",
+    "stage": 1
+  },
+  {
+    "key": "ToolTip_HydeCoBees_Beehive",
+    "original": "A wild beehive. Crack it open to harvest honeycombs and bees.",
+    "translation": "一个野生的蜂巢。打开后可收获蜂巢和蜜蜂。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_BallOfBeesWax",
+    "original": "A ball of beeswax. Used in crafting.",
+    "translation": "一团蜂蜡，可用于制作物品。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_BeeSmokerLit",
+    "original": "A lit bee smoker to manipulate hives. Provides some light.",
+    "translation": "一个点燃的养蜂熏烟器，用于控制蜂群，并能提供少量照明。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_BeesWaxBlack",
+    "original": "Black-colored Bees Wax. Used in crafting crayons.",
+    "translation": "黑色蜂蜡，可用于制作蜡笔。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_BeesWaxBlue",
+    "original": "Blue-colored Bees Wax. Used in crafting crayons.",
+    "translation": "蓝色蜂蜡，可用于制作蜡笔。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_BeesWaxCandle",
+    "original": "A candle made from beeswax. Can be lit for light.",
+    "translation": "一根蜂蜡蜡烛，点燃后可提供照明。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_BeesWaxCandleLit",
+    "original": "A lit beeswax candle. Provides light.",
+    "translation": "一根点燃的蜂蜡蜡烛，可提供照明。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_BeesWaxCrayonBlack",
+    "original": "A black beeswax crayon. Used for writing or drawing.",
+    "translation": "一支黑色蜂蜡蜡笔，可用于书写和绘画。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_BeesWaxCrayonBlue",
+    "original": "A blue beeswax crayon. Used for writing or drawing.",
+    "translation": "一支蓝色蜂蜡蜡笔，可用于书写和绘画。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_BeesWaxCrayonGreen",
+    "original": "A green beeswax crayon. Used for writing or drawing.",
+    "translation": "一支绿色蜂蜡蜡笔，可用于书写和绘画。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_BeesWaxCrayonRed",
+    "original": "A red beeswax crayon. Used for writing or drawing.",
+    "translation": "一支红色蜂蜡蜡笔，可用于书写和绘画。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_BeesWaxGreen",
+    "original": "Green-colored Bees Wax. Used in crafting crayons.",
+    "translation": "绿色蜂蜡，可用于制作蜡笔。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_BeesWaxRed",
+    "original": "Red-colored Bees Wax. Used in crafting crayons.",
+    "translation": "红色蜂蜡，可用于制作蜡笔。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_BeeswaxStickyResin",
+    "original": "A sticky material made from beeswax and resin. Can replace a needle for tailoring in the wilderness.",
+    "translation": "一种由蜂蜡和树脂制成的粘性材料，在野外可替代针线用于缝纫。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_BreakBallOfBeesWax",
+    "original": "Break a ball of beeswax into smaller wax bits.",
+    "translation": "将一团蜂蜡掰开，得到小块蜂蜡。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_BrewMead",
+    "original": "Brew honey with water and yeast to create mead.",
+    "translation": "用蜂蜜、水和酵母酿造蜂蜜酒。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_CarveCrayonMold",
+    "original": "Carve a mold for creating crayons from a log.",
+    "translation": "用木头雕刻一个蜡笔模具。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_CheeseCurds",
+    "original": "Fresh cheese curds. Cook to produce Cheese.",
+    "translation": "新鲜凝乳，烹饪后可制成奶酪。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_CheeseWheel",
+    "original": "A large wheel of cheese.",
+    "translation": "一大块奶酪。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_CookBeeswaxStickyResin",
+    "original": "Cook raw resin and beeswax with water to create sticky resin.",
+    "translation": "将生树脂和蜂蜡放入水中加热，制成粘性树脂。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_CrackOpenHive",
+    "original": "Crack open a wild beehive to harvest honeycombs and bees.",
+    "translation": "打开野生蜂巢，收获蜂巢和蜜蜂。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_CrackOpenWaspNest",
+    "original": "Crack open a wasp nest to harvest wasps and hive scraps.",
+    "translation": "打开黄蜂巢，收获黄蜂和蜂巢碎片。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_CraftBeeSmoker",
+    "original": "Craft a bee smoker using scrap items. Useful for calming bees.",
+    "translation": "用废旧物品制作养蜂熏烟器，用于镇静蜜蜂。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_CraftBeesWaxCandle",
+    "original": "Craft a candle using wax bits and twine.",
+    "translation": "用小块蜂蜡和细绳制作蜡烛。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_CraftPaper",
+    "original": "Turn papery hive scraps into usable paper.",
+    "translation": "将纸质蜂巢碎片加工成可用纸张。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_CrayonMold",
+    "original": "A mold used to craft crayons from colored beeswax.",
+    "translation": "用于制作蜡笔的模具。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_CultivatedBeehive",
+    "original": "A cultivated beehive for harvesting honeybees and honeycombs over time.",
+    "translation": "一个人工养殖的蜂巢，可随时间推移收获蜜蜂和蜂巢。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_DyeBlack",
+    "original": "Black dye made from beeswax. Used for coloring materials.",
+    "translation": "由蜂蜡制成的黑色染料，可用于给材料上色。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_DyeBlue",
+    "original": "Blue dye made from beeswax. Used for coloring materials.",
+    "translation": "由蜂蜡制成的蓝色染料，可用于给材料上色。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_DyeGreen",
+    "original": "Green dye made from beeswax. Used for coloring materials.",
+    "translation": "由蜂蜡制成的绿色染料，可用于给材料上色。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_DyeRed",
+    "original": "Red dye made from beeswax. Used for coloring materials.",
+    "translation": "由蜂蜡制成的红色染料，可用于给材料上色。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_ExtinguishBeeSmoker",
+    "original": "Extinguish the lit bee smoker.",
+    "translation": "熄灭点燃的养蜂熏烟器。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_ExtinguishBeeswaxCandle",
+    "original": "Extinguish a lit beeswax candle.",
+    "translation": "熄灭点燃的蜂蜡蜡烛。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_ExtractHoneyAndWax",
+    "original": "Extract honey and wax from honeycomb using a sharp tool.",
+    "translation": "用利器从蜂巢中提取蜂蜜和蜂蜡。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_FibrousHiveTape",
+    "original": "A strong tape made from hive fibers. Can be used as a replacement for fiberglass tape in crafting and repairs.",
+    "translation": "一种由蜂巢纤维制成的强力胶带，在制作和修理中可替代玻璃纤维胶带。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_GrindBlackDye",
+    "original": "Grind charcoal or black berries to create black dye.",
+    "translation": "研磨木炭或黑浆果，制成黑色染料。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_GrindGreenDye",
+    "original": "Grind green plants to create green dye.",
+    "translation": "研磨绿色植物，制成绿色染料。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_HoneyBeeLarvae",
+    "original": "Undeveloped bees. Useful for fishing.",
+    "translation": "蜜蜂幼虫，是不错的鱼饵。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_HoneyPoultice",
+    "original": "A natural remedy made from honey. Helps heal wounds and reduces infection risk.",
+    "translation": "一种由蜂蜜制成的天然药膏，有助于治愈伤口并降低感染风险。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_Honeybee",
+    "original": "A honeybee. Useful for crafting and fishing.",
+    "translation": "一只蜜蜂，可用于制作或作为鱼饵。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_Honeycomb",
+    "original": "A honeycomb. Can be used for crafting or as food.",
+    "translation": "一块蜂巢，既可用于制作，也可食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_LightBeeSmoker",
+    "original": "Ignite the smoker's fuel source to produce smoke.",
+    "translation": "点燃熏烟器的燃料，以产生烟雾。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_LightBeeswaxCandle",
+    "original": "Light a beeswax candle for illumination.",
+    "translation": "点燃蜂蜡蜡烛以提供照明。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_MakeBallOfBeesWax",
+    "original": "Combine wax bits to form a ball of beeswax.",
+    "translation": "将小块蜂蜡组合成一团。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_MakeBeeswaxStickyResin",
+    "original": "Combine raw resin and beeswax to create sticky resin.",
+    "translation": "将生树脂和蜂蜡混合，制成粘性树脂。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_MakeBlackBeesWax",
+    "original": "Combine black dye and beeswax to create black beeswax.",
+    "translation": "将黑色染料与蜂蜡混合，制成黑色蜂蜡。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_MakeBlackBeesWaxCrayon",
+    "original": "Use black beeswax and a mold to create a black crayon.",
+    "translation": "使用黑色蜂蜡和模具制作黑色蜡笔。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_MakeBlueBeesWax",
+    "original": "Combine blue dye and beeswax to create blue beeswax.",
+    "translation": "将蓝色染料与蜂蜡混合，制成蓝色蜂蜡。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_MakeBlueBeesWaxCrayon",
+    "original": "Use blue beeswax and a mold to create a blue crayon.",
+    "translation": "使用蓝色蜂蜡和模具制作蓝色蜡笔。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_MakeCheeseWheel",
+    "original": "Combine cheese slices to create a cheese wheel.",
+    "translation": "将奶酪片合成一块奶酪。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_MakeCultivatedBeehive",
+    "original": "Build a cultivated beehive using beeswax along with planks and nails.",
+    "translation": "使用蜂蜡、木板和钉子建造人工蜂巢。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_MakeFibrousHiveTape",
+    "original": "Combine papery hive scraps and sticky resin to create fibrous hive tape.",
+    "translation": "将纸质蜂巢碎片与粘性树脂混合，制成蜂巢纤维胶带。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_MakeGreenBeesWax",
+    "original": "Combine green dye and beeswax to create green beeswax.",
+    "translation": "将绿色染料与蜂蜡混合，制成绿色蜂蜡。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_MakeGreenBeesWaxCrayon",
+    "original": "Use green beeswax and a mold to create a green crayon.",
+    "translation": "使用绿色蜂蜡和模具制作绿色蜡笔。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_MakeHoneyPoultice",
+    "original": "Create a natural remedy for wounds using honey and scraps.",
+    "translation": "用蜂蜜和蜂巢碎片制作一种天然伤口药膏。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_MakeMeadMixture",
+    "original": "Brew honey with water and yeast to create a mead mixture. Cook to refine it into drinkable mead.",
+    "translation": "用蜂蜜、水和酵母酿造的蜂蜜酒混合物。烹饪后可提炼成可饮用的蜂蜜酒。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_MakePineNeedlePaintbrush",
+    "original": "Craft a paintbrush using pine needles. Useful for creating sticky tapes and painting.",
+    "translation": "用松针制作一支画笔，可用于制作粘性胶带和绘画。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_MakeRedBeesWax",
+    "original": "Combine red dye and beeswax to create red beeswax.",
+    "translation": "将红色染料与蜂蜡混合，制成红色蜂蜡。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_MakeRedBeesWaxCrayon",
+    "original": "Use red beeswax and a mold to create a red crayon.",
+    "translation": "使用红色蜂蜡和模具制作红色蜡笔。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_MakeStickyTapeRoll",
+    "original": "Combine beeswax sticky resin and cloth to create a roll of sticky tape.",
+    "translation": "将蜂蜡粘性树脂和布料组合，制成一卷粘性胶带。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_MashBlueDye",
+    "original": "Mash blue berries to create blue dye.",
+    "translation": "捣碎蓝莓，制成蓝色染料。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_MashRedDye",
+    "original": "Mash red berries or rosehips to create red dye.",
+    "translation": "捣碎红莓或玫瑰果，制成红色染料。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_Mead",
+    "original": "A sweet alcoholic beverage made from honey.",
+    "translation": "一种由蜂蜜制成的甜味酒精饮料。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_PaperyHiveScraps",
+    "original": "Scraps of hive material. Can be processed into paper.",
+    "translation": "蜂巢碎片，可加工成纸张。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_PineNeedles",
+    "original": "A bundle of pine needles. Can be used for crafting or as fire tinder.",
+    "translation": "一捆松针，可用于制作或作为引火物。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_PressResin",
+    "original": "Extract raw resin from pinecones or needles using a press.",
+    "translation": "从松果或松针中压榨提取生树脂。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_QueenBee",
+    "original": "A queen bee. An essential for starting a new hive.",
+    "translation": "一只蜂王，是建立新蜂巢的必需品。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_RawResin",
+    "original": "A sticky raw resin extracted from pine needles or pinecones. Used in crafting.",
+    "translation": "一种从松针或松果中提取的粘性生树脂，可用于制作物品。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_RefinedResin",
+    "original": "A refined resin that is purified by cooking. Use to make Sticky Resin.",
+    "translation": "一种通过烹饪净化的精制树脂，可用于制作粘性树脂。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_StickyTapeRoll",
+    "original": "A roll of sticky tape. Can be used as a replacement for epoxy in crafting and repairs.",
+    "translation": "一卷粘性胶带，在制作和修理中可替代环氧树脂。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxApple",
+    "original": "Remove wax from an apple.",
+    "translation": "去除苹果上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxAvocado",
+    "original": "Remove wax from an avocado.",
+    "translation": "去除鳄梨上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxBaloney",
+    "original": "Remove wax from baloney.",
+    "translation": "去除博洛尼亚香肠上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxBanana",
+    "original": "Remove wax from a banana.",
+    "translation": "去除香蕉上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxBeef",
+    "original": "Remove wax from beef.",
+    "translation": "去除牛肉上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxBellPepper",
+    "original": "Remove wax from a bell pepper.",
+    "translation": "去除甜椒上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxBroccoli",
+    "original": "Remove wax from broccoli.",
+    "translation": "去除西兰花上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxBrusselSprouts",
+    "original": "Remove wax from Brussels sprouts.",
+    "translation": "去除孢子甘蓝上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxCarrots",
+    "original": "Remove wax from carrots.",
+    "translation": "去除胡萝卜上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxCauliflower",
+    "original": "Remove wax from cauliflower.",
+    "translation": "去除花椰菜上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxCheeseSlice",
+    "original": "Remove wax from a cheese slice.",
+    "translation": "去除奶酪片上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxCheeseWheel",
+    "original": "Remove wax from a cheese wheel.",
+    "translation": "去除奶酪轮上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxCorn",
+    "original": "Remove wax from corn.",
+    "translation": "去除玉米上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxCucumber",
+    "original": "Remove wax from a cucumber.",
+    "translation": "去除黄瓜上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxDaikon",
+    "original": "Remove wax from a daikon.",
+    "translation": "去除白萝卜上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxEggplant",
+    "original": "Remove wax from an eggplant.",
+    "translation": "去除茄子上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxGrapefruit",
+    "original": "Remove wax from a grapefruit.",
+    "translation": "去除葡萄柚上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxGrapes",
+    "original": "Remove wax from grapes.",
+    "translation": "去除葡萄上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxGreenpeas",
+    "original": "Remove wax from green peas.",
+    "translation": "去除青豆上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxHam",
+    "original": "Remove wax from ham.",
+    "translation": "去除火腿上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxLeek",
+    "original": "Remove wax from a leek.",
+    "translation": "去除大葱上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxLemon",
+    "original": "Remove wax from a lemon.",
+    "translation": "去除柠檬上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxLime",
+    "original": "Remove wax from a lime.",
+    "translation": "去除青柠上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxMango",
+    "original": "Remove wax from a mango.",
+    "translation": "去除芒果上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxOnion",
+    "original": "Remove wax from an onion.",
+    "translation": "去除洋葱上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxOrange",
+    "original": "Remove wax from an orange.",
+    "translation": "去除橙子上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxPeach",
+    "original": "Remove wax from a peach.",
+    "translation": "去除桃子上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxPear",
+    "original": "Remove wax from a pear.",
+    "translation": "去除梨上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxPepperHabanero",
+    "original": "Remove wax from a habanero pepper.",
+    "translation": "去除哈瓦那辣椒上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxPepperJalapeno",
+    "original": "Remove wax from a jalapeno pepper.",
+    "translation": "去除墨西哥辣椒上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxPepperoni",
+    "original": "Remove wax from pepperoni.",
+    "translation": "去除意大利辣香肠上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxPineapple",
+    "original": "Remove wax from a pineapple.",
+    "translation": "去除菠萝上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxPork",
+    "original": "Remove wax from pork.",
+    "translation": "去除猪肉上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxPumpkin",
+    "original": "Remove wax from a pumpkin.",
+    "translation": "去除南瓜上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxSalami",
+    "original": "Remove wax from salami.",
+    "translation": "去除意大利香肠上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxSausage",
+    "original": "Remove wax from sausage.",
+    "translation": "去除香肠上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxSquash",
+    "original": "Remove wax from a squash.",
+    "translation": "去除西葫芦上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxSteak",
+    "original": "Remove wax from steak.",
+    "translation": "去除牛排上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxSugarBeet",
+    "original": "Remove wax from a sugar beet.",
+    "translation": "去除糖用甜菜上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxSweetPotato",
+    "original": "Remove wax from a sweet potato.",
+    "translation": "去除红薯上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxTurnip",
+    "original": "Remove wax from a turnip.",
+    "translation": "去除萝卜上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxVenison",
+    "original": "Remove wax from venison.",
+    "translation": "去除鹿肉上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_UnwaxZucchini",
+    "original": "Remove wax from a zucchini.",
+    "translation": "去除西葫芦上的蜡层。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_Wasp",
+    "original": "A small aggressive insect. Can be used as bait or food.",
+    "translation": "一种具有攻击性的小型昆虫，可用作鱼饵或食物。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaspLarvae",
+    "original": "Undeveloped wasps. Useful for fishing.",
+    "translation": "未发育的黄蜂幼虫，对钓鱼很有用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaspNest",
+    "original": "A wasp nest. Handle with care!",
+    "translation": "一个黄蜂巢。请小心处理！",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxApple",
+    "original": "Coat an apple with wax for preservation.",
+    "translation": "给苹果打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxAvocado",
+    "original": "Coat an avocado with wax for preservation.",
+    "translation": "给鳄梨打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxBaloney",
+    "original": "Coat baloney with wax for preservation.",
+    "translation": "给博洛尼亚香肠打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxBanana",
+    "original": "Coat a banana with wax for preservation.",
+    "translation": "给香蕉打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxBeef",
+    "original": "Coat beef with wax for preservation.",
+    "translation": "给牛肉打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxBellPepper",
+    "original": "Coat a bell pepper with wax for preservation.",
+    "translation": "给甜椒打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxBits",
+    "original": "Waxy substance from honeycomb. Used in crafting recipes.",
+    "translation": "蜂巢中的蜡质物质，可用于制作配方。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxBroccoli",
+    "original": "Coat broccoli with wax for preservation.",
+    "translation": "给西兰花打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxBrusselSprouts",
+    "original": "Coat Brussels sprouts with wax for preservation.",
+    "translation": "给孢子甘蓝打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxCarrots",
+    "original": "Coat carrots with wax for preservation.",
+    "translation": "给胡萝卜打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxCauliflower",
+    "original": "Coat cauliflower with wax for preservation.",
+    "translation": "给花椰菜打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxCoatedBaloney",
+    "original": "Baloney preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的博洛尼亚香肠，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxCoatedBeef",
+    "original": "Beef preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的牛肉，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxCoatedCheeseSlice",
+    "original": "A slice of cheese preserved with a wax coating.",
+    "translation": "一片涂蜡保鲜的奶酪。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxCoatedCheeseWheel",
+    "original": "A whole wheel of cheese preserved with a wax coating.",
+    "translation": "一块涂蜡保鲜的完整奶酪。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxCoatedHam",
+    "original": "Ham preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的火腿，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxCoatedPepperoni",
+    "original": "Pepperoni preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的意大利辣香肠，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxCoatedPork",
+    "original": "Pork preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的猪肉，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxCoatedSalami",
+    "original": "Salami preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的意大利香肠，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxCoatedSausage",
+    "original": "Sausage preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的香肠，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxCoatedSteak",
+    "original": "Steak preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的牛排，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxCoatedVenison",
+    "original": "Venison preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的鹿肉，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxCorn",
+    "original": "Coat corn with wax for preservation.",
+    "translation": "给玉米打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxCucumber",
+    "original": "Coat a cucumber with wax for preservation.",
+    "translation": "给黄瓜打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxDaikon",
+    "original": "Coat a daikon with wax for preservation.",
+    "translation": "给白萝卜打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxEggplant",
+    "original": "Coat an eggplant with wax for preservation.",
+    "translation": "给茄子打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxGrapefruit",
+    "original": "Coat a grapefruit with wax for preservation.",
+    "translation": "给葡萄柚打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxGrapes",
+    "original": "Coat grapes with wax for preservation.",
+    "translation": "给葡萄打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxGreenpeas",
+    "original": "Coat green peas with wax for preservation.",
+    "translation": "给青豆打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxHam",
+    "original": "Coat ham with wax for preservation.",
+    "translation": "给火腿打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxLeek",
+    "original": "Coat a leek with wax for preservation.",
+    "translation": "给大葱打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxLemon",
+    "original": "Coat a lemon with wax for preservation.",
+    "translation": "给柠檬打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxLime",
+    "original": "Coat a lime with wax for preservation.",
+    "translation": "给青柠打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxMango",
+    "original": "Coat a mango with wax for preservation.",
+    "translation": "给芒果打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxOnion",
+    "original": "Coat an onion with wax for preservation.",
+    "translation": "给洋葱打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxOrange",
+    "original": "Coat an orange with wax for preservation.",
+    "translation": "给橙子打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxPeach",
+    "original": "Coat a peach with wax for preservation.",
+    "translation": "给桃子打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxPear",
+    "original": "Coat a pear with wax for preservation.",
+    "translation": "给梨打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxPepperHabanero",
+    "original": "Coat a habanero pepper with wax for preservation.",
+    "translation": "给哈瓦那辣椒打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxPepperJalapeno",
+    "original": "Coat a jalapeno pepper with wax for preservation.",
+    "translation": "给墨西哥辣椒打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxPepperoni",
+    "original": "Coat pepperoni with wax for preservation.",
+    "translation": "给意大利辣香肠打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxPineapple",
+    "original": "Coat a pineapple with wax for preservation.",
+    "translation": "给菠萝打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxPork",
+    "original": "Coat pork with wax for preservation.",
+    "translation": "给猪肉打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxPumpkin",
+    "original": "Coat a pumpkin with wax for preservation.",
+    "translation": "给南瓜打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxSalami",
+    "original": "Coat salami with wax for preservation.",
+    "translation": "给意大利香肠打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxSausage",
+    "original": "Coat sausage with wax for preservation.",
+    "translation": "给香肠打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxSquash",
+    "original": "Coat a squash with wax for preservation.",
+    "translation": "给西葫芦打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxSteak",
+    "original": "Coat steak with wax for preservation.",
+    "translation": "给牛排打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxSugarBeet",
+    "original": "Coat a sugar beet with wax for preservation.",
+    "translation": "给糖用甜菜打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxSweetPotato",
+    "original": "Coat a sweet potato with wax for preservation.",
+    "translation": "给红薯打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxTurnip",
+    "original": "Coat a turnip with wax for preservation.",
+    "translation": "给萝卜打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxVenison",
+    "original": "Coat venison with wax for preservation.",
+    "translation": "给鹿肉打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxZucchini",
+    "original": "Coat a zucchini with wax for preservation.",
+    "translation": "给西葫芦打蜡以保鲜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedApple",
+    "original": "An apple preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的苹果，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedAvocado",
+    "original": "An avocado preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的鳄梨，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedBanana",
+    "original": "A banana preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的香蕉，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedBellPepper",
+    "original": "A bell pepper preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的甜椒，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedBroccoli",
+    "original": "Broccoli preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的西兰花，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedBrusselSprouts",
+    "original": "Brussels sprouts preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的孢子甘蓝，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedCarrots",
+    "original": "Carrots preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的胡萝卜，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedCauliflower",
+    "original": "Cauliflower preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的花椰菜，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedCorn",
+    "original": "Corn preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的玉米，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedCucumber",
+    "original": "A cucumber preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的黄瓜，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedDaikon",
+    "original": "A daikon preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的白萝卜，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedEggplant",
+    "original": "An eggplant preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的茄子，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedGrapefruit",
+    "original": "A grapefruit preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的葡萄柚，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedGrapes",
+    "original": "Grapes preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的葡萄，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedGreenpeas",
+    "original": "Green peas preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的青豆，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedLeek",
+    "original": "A leek preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的大葱，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedLemon",
+    "original": "A lemon preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的柠檬，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedLime",
+    "original": "A lime preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的青柠，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedMango",
+    "original": "A mango preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的芒果，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedOnion",
+    "original": "An onion preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的洋葱，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedOrange",
+    "original": "An orange preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的橙子，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedPeach",
+    "original": "A peach preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的桃子，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedPear",
+    "original": "A pear preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的梨，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedPepperHabanero",
+    "original": "A habanero pepper preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的哈瓦那辣椒，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedPepperJalapeno",
+    "original": "A jalapeno pepper preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的墨西哥辣椒，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedPineapple",
+    "original": "A pineapple preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的菠萝，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedPumpkin",
+    "original": "A pumpkin preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的南瓜，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedSquash",
+    "original": "A squash preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的西葫芦，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedSugarBeet",
+    "original": "A sugar beet preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的糖用甜菜，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedSweetPotato",
+    "original": "A sweet potato preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的红薯，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedTurnip",
+    "original": "A turnip preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的萝卜，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HydeCoBees_WaxedZucchini",
+    "original": "A zucchini preserved with a wax coating. Cook or unwax to consume.",
+    "translation": "涂蜡保鲜的西葫芦，需烹饪或去蜡后食用。",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_BeeKeeping",
+    "original": "BeeKeeping",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Tooltip_HydeCoBees_Beehive",
+    "original": "======Original Text Missing====",
+    "translation": "一个野生的蜂巢。打开后可收获蜂巢和蜜蜂。",
+    "stage": 2
+  }
+]

@@ -1,0 +1,440 @@
+[
+  {
+    "key": "Fluid_Name_Ginseng",
+    "original": "Ginseng Infusion",
+    "translation": "人参药剂",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Lemongrass",
+    "original": "Lemongrass Infusion",
+    "translation": "柠檬草药剂",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Mallow",
+    "original": "Mallow Herbal Tea",
+    "translation": "锦葵草本茶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_RiceMilk",
+    "original": "Rice Milk",
+    "translation": "米浆",
+    "stage": 1
+  },
+  {
+    "key": "Herbalist_DisableMakeBiofuel",
+    "original": "Disable the Biofuel Recipe",
+    "translation": "禁用生物燃料配方",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CraftCategory_Herbalist",
+    "original": "Herbalist",
+    "translation": "草药师",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.AcornCoffee",
+    "original": "Acorn Coffee",
+    "translation": "橡子咖啡",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.BlackSageCataplasm",
+    "original": "Black Sage Poultice",
+    "translation": "鼠尾草药膏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.BowlofChips",
+    "original": "Bowl of Chips",
+    "translation": "碗 (薯片)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.CommonMallowCataplasm",
+    "original": "Common Mallow Poultice",
+    "translation": "锦葵药膏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.Disinfectant",
+    "original": "Saucepan with Disinfectant",
+    "translation": "带消毒剂的炖锅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.DisinfectantUnboiled",
+    "original": "Disinfectant Unboiled",
+    "translation": "消毒剂 (未煮沸)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.DriedMushrooms",
+    "original": "Dried Mushrooms",
+    "translation": "蘑菇 (干)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.GinsengCataplasm",
+    "original": "Ginseng Poultice",
+    "translation": "人参药膏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.GinsengInfusion",
+    "original": "Ginseng Infusion",
+    "translation": "蒸煮锅 (人参药剂)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.GinsengInfusionUnboiled",
+    "original": "Ginseng Infusion Unboiled",
+    "translation": "蒸煮锅 (人参药剂,未烹饪)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.GranolaBarsTray",
+    "original": "Granola Bars Baking Tray",
+    "translation": "烤盘 (格兰诺拉燕麦棒)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.HoneyComb",
+    "original": "Honey Comb",
+    "translation": "蜂巢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.LemongrassRemedy",
+    "original": "Saucepan",
+    "translation": "炖锅 (柠檬草疗法)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.LemongrassRemedyBottle",
+    "original": "Lemongrass Remedy",
+    "translation": "柠檬草药剂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.LemongrassRemedyUnboiled",
+    "original": "Lemongrass Remedy Unboiled",
+    "translation": "蒸煮锅 (柠檬草药剂,未烹饪)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.MallowHerbalTea",
+    "original": "Saucepan",
+    "translation": "炖锅 (药蜀葵疗法)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.MallowHerbalTeaBottle",
+    "original": "Mallow Herbal Tea",
+    "translation": "锦葵草本茶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.MallowHerbalTeaUnboiled",
+    "original": "Mallow Herbal Tea Unboiled",
+    "translation": "蒸煮锅 (锦葵草本茶,未烹饪)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.PotofMapleSyrup",
+    "original": "Pot of Maple Syrup",
+    "translation": "蒸煮锅 (枫糖浆)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.PotofSapUnboiled",
+    "original": "Pot of Sap Unboiled",
+    "translation": "蒸煮锅 (树液,未烹饪)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.RiceMilk",
+    "original": "Rice Milk",
+    "translation": "米浆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.RiceMilkBottle",
+    "original": "Bottle of Rice Milk",
+    "translation": "瓶装米浆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.Sap",
+    "original": "Tree Sap",
+    "translation": "树液",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.SaucepanofDisinfectant",
+    "original": "Saucepan of Disinfectant",
+    "translation": "平底煎锅 (消毒剂)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.SaucepanofDisinfectantUnboiled",
+    "original": "Saucepan of Disinfectant Unboiled",
+    "translation": "平底煎锅 (消毒剂,未烹饪)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.ToastedAcorn",
+    "original": "Toasted Acorn",
+    "translation": "烤橡子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Herbalist.TortillaDough",
+    "original": "Tortilla Dough",
+    "translation": "墨西哥薄饼面团",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeAcornCoffee",
+    "original": "Make Acorn Coffee",
+    "translation": "制作橡子咖啡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeAntibioticsCompress",
+    "original": "Make Antibiotics Compress",
+    "translation": "制作抗生素绷带",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeAntidepressantsCompress",
+    "original": "Make Antidepressants Compress",
+    "translation": "制作抗抑郁绷带",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBiofuel",
+    "original": "Make Biofuel",
+    "translation": "制作生物燃料",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBlackSagePoultice",
+    "original": "Make Black Sage Poultice",
+    "translation": "制作鼠尾草药膏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBottleofDisinfectant",
+    "original": "Make Bottle of Disinfectant",
+    "translation": "将消毒剂装瓶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBowlofChips",
+    "original": "Make Bowl of Chips",
+    "translation": "制作将薯片放入碗中",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeButter",
+    "original": "Make Butter",
+    "translation": "制作黄油",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCommonMallowPoultice",
+    "original": "Make Common Mallow Poultice",
+    "translation": "制作锦葵药膏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCornFlour",
+    "original": "Make Corn Flour",
+    "translation": "制作玉米粉",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeDisinfectantUnboiled",
+    "original": "Make Disinfectant Unboiled",
+    "translation": "制作未煮沸的消毒剂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeDriedMushrooms",
+    "original": "Make Dried Mushrooms",
+    "translation": "制作干蘑菇",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeGinsengInfusionUnboiled",
+    "original": "Make Ginseng Infusion Unboiled",
+    "translation": "制作人参药剂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeGinsengPoultice",
+    "original": "Make Ginseng Poultice",
+    "translation": "制作人参药膏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeGranolaBars",
+    "original": "Make Granola Bars",
+    "translation": "制作格兰诺拉燕麦棒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeHoney",
+    "original": "Make Honey",
+    "translation": "制作蜂蜜",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeLemongrassRemedyUnboiled",
+    "original": "Make Lemongrass Remedy Unboiled",
+    "translation": "制作柠檬草药剂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeMallowHerbalTeaUnboiled",
+    "original": "Make Mallow Herbal Tea Unboiled",
+    "translation": "制作锦葵草本茶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeMapleSyrupBottle",
+    "original": "Make Maple Syrup Bottle",
+    "translation": "将枫糖浆装瓶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePainkillerCompress",
+    "original": "Make Painkiller Compress",
+    "translation": "制作止痛绷带",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePotofSap",
+    "original": "Make Pot of Sap",
+    "translation": "将树液装罐",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeRiceMilk",
+    "original": "Make Rice Milk",
+    "translation": "制作米浆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSaucepanofDisinfectant",
+    "original": "Make Saucepan of Disinfectant",
+    "translation": "制作消毒剂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSoap",
+    "original": "Make Soap",
+    "translation": "制作肥皂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeTacoShell",
+    "original": "Make Taco Shell",
+    "translation": "制作塔可壳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeToastedAcorn",
+    "original": "Make Toasted Acorn",
+    "translation": "制作烤橡子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeTortilla",
+    "original": "Make Tortilla",
+    "translation": "制作玉米饼",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeTortillaChips",
+    "original": "Make Tortilla Chips",
+    "translation": "制作玉米片",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeTortillaDough",
+    "original": "Make Tortilla Dough",
+    "translation": "制作墨西哥薄饼面团",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeVegetableOil",
+    "original": "Make Vegetable Oil",
+    "translation": "制作植物油",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WriteHerbalistforDummies",
+    "original": "Write Herbalist for Dummies",
+    "translation": "编写草药师入门指南",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Herbalist",
+    "original": "Herbalist",
+    "translation": "草药师",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Antibiotics",
+    "original": "Used to make antibiotics",
+    "translation": "用于制作抗生素",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Antidepressants",
+    "original": "Used to make antidepressants",
+    "translation": "用于制作抗抑郁药",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_DisinfectantPan",
+    "original": "To be drained well after use (Pour on ground)",
+    "translation": "使用后需沥干 (倒在地上)",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Ginseng",
+    "original": "Drink to restore some Endurance",
+    "translation": "服用以恢复耐力",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Honey",
+    "original": "Used to make honey",
+    "translation": "用于制作蜂蜜",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Painkillers",
+    "original": "Used to make painkillers",
+    "translation": "用于制作止痛药",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Sap",
+    "original": "Used to make Maple Syrup <br> Needs to be cooked",
+    "translation": "用于制作枫糖浆<br>需要烹饪",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Herbalist",
+    "original": "Herbalist",
+    "translation": "",
+    "stage": 0
+  }
+]

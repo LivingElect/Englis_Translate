@@ -1,0 +1,464 @@
+[
+  {
+    "key": "IGUI_Achievement_Achieved",
+    "original": "Achieved",
+    "translation": "已达成",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_1",
+    "original": "Start a game with Braven's Achievements activated.",
+    "translation": "开始游戏并激活勇敢的成就。 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_10",
+    "original": "Find a Revolver.",
+    "translation": "找到一把左轮手枪。 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_11",
+    "original": "Reach a new level of a skill.",
+    "translation": "达到新的技能水平。 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_12",
+    "original": "Reach level 7 of a skill.",
+    "translation": "某项技能达到 7 级。 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_13",
+    "original": "Reach level 10 of a skill.",
+    "translation": "某项技能达到 10 级。 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_14",
+    "original": "Drive a vehicle.",
+    "translation": "驾驶车辆。 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_15",
+    "original": "Become fully overburdened.",
+    "translation": "变得完全不堪重负。 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_16",
+    "original": "Find a shotgun.",
+    "translation": "找到一把霰弹枪。 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_17",
+    "original": "Find a rifle.",
+    "translation": "找到一支步枪。 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_18",
+    "original": "Find an assault rifle.",
+    "translation": "找到一把突击步枪。 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_19",
+    "original": "Read something.",
+    "translation": "读点东西。 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_2",
+    "original": "Kill your first zombie.",
+    "translation": "杀死你的第一个僵尸。 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_20",
+    "original": "Reach level 10 in 5 skills.",
+    "translation": "5 项技能达到 10 级。 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_21",
+    "original": "Experience Hypothermia",
+    "translation": "体验低温 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_22",
+    "original": "Experience Hyperthermia",
+    "translation": "体验热疗 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_23",
+    "original": "Survive for 28 days",
+    "translation": "存活28天 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_24",
+    "original": "Survive for 196 days",
+    "translation": "生存196天 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_25",
+    "original": "Have 1000 dollars",
+    "translation": "有1000块钱 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_26",
+    "original": "Take a Gnome with you.",
+    "translation": "带着一个花园小矮人。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_27",
+    "original": "(Accidentally?) Drink bleach.",
+    "translation": " (不小心？) 喝漂白剂。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_28",
+    "original": "Survive a month without killing zombies.",
+    "translation": "在一个月内生存而不杀死僵尸。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_29",
+    "original": "Survive for an entire year.",
+    "translation": "生存整整一年。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_3",
+    "original": "Have 100 items in your inventory.",
+    "translation": "您的库存中有 100 件商品。 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_30",
+    "original": "Unlock a door using a key.",
+    "translation": "使用钥匙开启一扇门。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_31",
+    "original": "Hack a car's ignition switch.",
+    "translation": "黑客汽车的点火开关。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_4",
+    "original": "Barricade for the first time.",
+    "translation": "完成你的第一个路障。 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_5",
+    "original": "Eliminate 50 zombies.",
+    "translation": "消灭 50 只僵尸。 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_6",
+    "original": "Eliminate 100 zombies.",
+    "translation": "消灭 100 只僵尸。 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_7",
+    "original": "Survive your first day.",
+    "translation": "度过第一天。 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_8",
+    "original": "Stay awake at night for more than 5 hours.",
+    "translation": "晚上保持清醒5小时以上。 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Desc_9",
+    "original": "Barricade 50 times.",
+    "translation": "完成 50 个路障。 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Description",
+    "original": "Description",
+    "translation": "描述",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Icon",
+    "original": "Icon",
+    "translation": "图标",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Name",
+    "original": "Name",
+    "translation": "姓名",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_1",
+    "original": "Hello World!",
+    "translation": "你好世界！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_10",
+    "original": "Big Iron",
+    "translation": "大铁",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_11",
+    "original": "Level Up!",
+    "translation": "升级！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_12",
+    "original": "The Grind is a Ladder",
+    "translation": "磨砺是阶梯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_13",
+    "original": "Go Beyond, Plus Ultra",
+    "translation": "超越，加上超",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_14",
+    "original": "Hot Wheels",
+    "translation": "风火轮",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_15",
+    "original": "Pack Rat",
+    "translation": "驮鼠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_16",
+    "original": "Stay awhile and blast them",
+    "translation": "呆一会儿然后炸掉他们",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_17",
+    "original": "Never know what hit 'em",
+    "translation": "他们永远不会知道是什么击中了他们",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_18",
+    "original": "Grand Assault Auto",
+    "translation": "盛大突击汽车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_19",
+    "original": "The Elder Scrolls",
+    "translation": "上古卷轴",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_2",
+    "original": "First Blood",
+    "translation": "第一滴血",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_20",
+    "original": "Superstar",
+    "translation": "超级明星",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_21",
+    "original": "To build a fire",
+    "translation": "生火",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_22",
+    "original": "To be on fire",
+    "translation": "着火",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_23",
+    "original": "28 Days Later",
+    "translation": "28天后",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_24",
+    "original": "28 Weeks Later",
+    "translation": "28 周后",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_25",
+    "original": "I'm Rich!",
+    "translation": "我很富有！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_26",
+    "original": "Guardin’ Gnome",
+    "translation": "守护小矮人",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_27",
+    "original": "Wait A Second...",
+    "translation": "等一下...",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_28",
+    "original": "Pacifist",
+    "translation": "和平主义者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_29",
+    "original": "I am Legend",
+    "translation": "我是传奇",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_3",
+    "original": "Scavenger",
+    "translation": "清道夫",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_30",
+    "original": "Open Sesame",
+    "translation": "开门吧",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_31",
+    "original": "Grand Theft Auto",
+    "translation": "侠盗猎车手",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_4",
+    "original": "Safe and Sound",
+    "translation": "安然无恙",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_5",
+    "original": "Survivor",
+    "translation": "幸存者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_6",
+    "original": "Undead Slayer",
+    "translation": "不死杀手",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_7",
+    "original": "Dying Light",
+    "translation": "垂死的光",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_8",
+    "original": "Night Owl",
+    "translation": "夜猫子",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Title_9",
+    "original": "Fortified",
+    "translation": "强化",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Achievements",
+    "original": "Achievements",
+    "translation": "成就",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Achievements_DisplayDuration",
+    "original": "Display Duration",
+    "translation": "显示时长",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Achievements_DisplayDuration_tooltip",
+    "original": "How long (in game ticks/frames) the achievement popup will be displayed for. ",
+    "translation": "成就弹出窗口将显示多长时间 (以游戏周期/帧为单位)。 ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Achievements_KeybindToggleWindow",
+    "original": "Toggle Window",
+    "translation": "切换窗口",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Achievements_KeybindToggleWindow_tooltip",
+    "original": "The keybind to toggle the Achievements window. MUST be ONLY ONE character.<br>Default = O",
+    "translation": "用于切换成就窗口的按键绑定。 只能是一个字符。<br>默认 = O ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Achievements_PlaySound",
+    "original": "Play Sound",
+    "translation": "播放声音",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Achievements_PlaySound_tooltip",
+    "original": "Play a sound effect when the Player completes an achievement. ",
+    "translation": "当玩家完成成就时播放音效。 ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Achievements_ResetOnDeath",
+    "original": "Reset on Death",
+    "translation": "死亡时重置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Achievements_ResetOnDeath_tooltip",
+    "original": "Resets all achievements when the Player character dies. ",
+    "translation": "当玩家角色死亡时重置所有成就。 ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Achievements_ResetOnSwitch",
+    "original": "Reset on Switch",
+    "translation": "切换时复位",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Achievements_ResetOnSwitch_tooltip",
+    "original": "Resets all achievements when the Player changes between characters. ",
+    "translation": "当玩家在角色之间切换时重置所有成就。 ",
+    "stage": 1
+  }
+]

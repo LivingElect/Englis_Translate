@@ -1,0 +1,770 @@
+[
+  {
+    "key": "ContextMenu_STA_PryOpen_Building",
+    "original": "Door",
+    "translation": "门",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_STA_PryOpen_Garage",
+    "original": "Garage Door",
+    "translation": "车库门",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_STA_PryOpen_JobLabel",
+    "original": "Prying...",
+    "translation": "正在撬开...",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_STA_PryOpen_Pry",
+    "original": "Pry Open %1",
+    "translation": "撬开 ",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_STA_PryOpen_Radial_NoCrowbar",
+    "original": "Need a crowbar",
+    "translation": "需要撬棍",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_STA_PryOpen_Radial_NoStrength",
+    "original": "Not enough strength",
+    "translation": "力量不足",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_STA_PryOpen_Secure",
+    "original": "Security Door",
+    "translation": "安全门",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_STA_PryOpen_Vehicle_FrontLeft",
+    "original": "Front Left Door",
+    "translation": "撬开左前门",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_STA_PryOpen_Vehicle_FrontRight",
+    "original": "Front Right Door",
+    "translation": "撬开右前门",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_STA_PryOpen_Vehicle_Generic",
+    "original": "Vehicle Door",
+    "translation": "撬开车门",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_STA_PryOpen_Vehicle_MiddleLeft",
+    "original": "Middle Left Door",
+    "translation": "撬开左中门",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_STA_PryOpen_Vehicle_MiddleRight",
+    "original": "Middle Right Door",
+    "translation": "撬开右中门",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_STA_PryOpen_Vehicle_Rear",
+    "original": "Rear Doors",
+    "translation": "撬开后门",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_STA_PryOpen_Vehicle_RearLeft",
+    "original": "Rear Left Door",
+    "translation": "撬开左后门",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_STA_PryOpen_Vehicle_RearRight",
+    "original": "Rear Right Door",
+    "translation": "撬开右后门",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_STA_PryOpen_Vehicle_Trunk",
+    "original": "Trunk",
+    "translation": "撬开后备箱",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_STA_PryOpen_Window",
+    "original": "Window",
+    "translation": "窗户",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_STA_PryOpen_CantPry",
+    "original": "I can't pry that.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_STA_PryOpen_Chance",
+    "original": "Chance: %1%%",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_STA_PryOpen_DisabledBySandbox",
+    "original": "Disabled by sandbox settings.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_STA_PryOpen_Failure",
+    "original": "No good... it won't budge.",
+    "translation": "不行...纹丝不动.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_STA_PryOpen_Injury",
+    "original": "Busted my hand, I'll need a bandage.",
+    "translation": "手受伤了, 需要包扎.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_STA_PryOpen_NeedCrowbar",
+    "original": "I need a usable crowbar.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_STA_PryOpen_NoLockedVehiclePart",
+    "original": "No locked vehicle door or trunk here.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_STA_PryOpen_RequiresStrength",
+    "original": "Requires Strength %1.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_STA_PryOpen_Success",
+    "original": "Open sesame.",
+    "translation": "芝麻开门.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen",
+    "original": "ST Additions - Pry Open",
+    "translation": "ST附加 - 撬棍撬门",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryBonusSkillBlacksmith",
+    "original": "Blacksmith Chance Per Level %",
+    "translation": "每级锻造加成 %",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryBonusSkillBlacksmith_tooltip",
+    "original": "Success chance bonus per Blacksmith level (only for security doors and garage doors).",
+    "translation": "每级锻造等级提供的成功率加成 (仅对安全门和车库门有效).",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryBonusSkillCarpentry",
+    "original": "Carpentry Chance Per Level %",
+    "translation": "每级木工加成 %",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryBonusSkillCarpentry_tooltip",
+    "original": "Success chance bonus per Carpentry level (only for Sandbox_STA_PryOpenndard doors and windows).",
+    "translation": "每级木工等级提供的成功率加成 (仅对标准门窗有效).",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryBonusSkillElectricity",
+    "original": "Electrical Alarm Chance Per Level",
+    "translation": "每级电工技能警报减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryBonusSkillElectricity_tooltip",
+    "original": "Alarm chance reduction per level of Electrical.",
+    "translation": "每级电工技能减少的警报触发几率.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryBonusSkillMaintenance",
+    "original": "Maintenance Durability Chance Per Level",
+    "translation": "每级维护技能耐久减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryBonusSkillMaintenance_tooltip",
+    "original": "Durability loss chance reduction per level of Maintenance.",
+    "translation": "每级保养维护减少的耐久损失几率.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryBonusSkillMechanics",
+    "original": "Mechanics Chance Per Level %",
+    "translation": "每级技工加成 %",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryBonusSkillMechanics_tooltip",
+    "original": "Success chance bonus per Mechanics level (only for vehicle doors and trunks).",
+    "translation": "每级技工等级提供的成功率加成 (仅对车门和后备箱有效).",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryBonusSkillNimble",
+    "original": "Nimble Skill Time Reduction",
+    "translation": "灵活技能时间减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryBonusSkillNimble_tooltip",
+    "original": "Time required reduction per Nimble level.",
+    "translation": "每级灵活技能减少的动作所需时间.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryBonusSkillSneak",
+    "original": "How many tiles the crowbar noise is reduced per Sneaking level.",
+    "translation": "每级潜行技能减少的撬棍噪音格数.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryBonusSkillStrength",
+    "original": "Strength Chance Per Level %",
+    "translation": "每级力量加成 %",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryBonusSkillStrength_tooltip",
+    "original": "Success chance bonus per Strength level.",
+    "translation": "每级力量等级提供的成功率加成.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryBonusTraitBurglar",
+    "original": "Burglar Trait Chance %",
+    "translation": "窃贼特质加成 %",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryBonusTraitBurglar_tooltip",
+    "original": "Success chance bonus for the Burglar trait.",
+    "translation": "窃贼特质提供的成功率加成.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryBonusTraitDexterous",
+    "original": "Dexterous Trait Time Reduction",
+    "translation": "眼疾手快特质时间减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryBonusTraitDexterous_tooltip",
+    "original": "Time required reduction for Dexterous trait.",
+    "translation": "眼疾手快特质减少的动作所需时间.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceAlarm",
+    "original": "Alarm Chance %",
+    "translation": "警报触发率 %",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceAlarm_tooltip",
+    "original": "Percent chance of an alarm being triggered after failing to pry something open.",
+    "translation": "撬开失败后触发警报的百分比几率.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceBase",
+    "original": "Base Success %",
+    "translation": "基础成功率 %",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceBase_tooltip",
+    "original": "Base success chance before modifiers.",
+    "translation": "修改前的初始成功率.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceBreakVehicleLock",
+    "original": "Vehicle Lock Break Chance %",
+    "translation": "车门锁损坏率 %",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceBreakVehicleLock_tooltip",
+    "original": "Percent chance a vehicle door lock breaks after failing to pry open the door.",
+    "translation": "撬车门失败后车门锁损坏的百分比几率.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceBreakVehicleWindow",
+    "original": "Vehicle Window Shatter Chance %",
+    "translation": "车窗破碎率 %",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceBreakVehicleWindow_tooltip",
+    "original": "Percent chance a vehicle window shatters after failing to pry open the door.",
+    "translation": "撬车窗失败后破碎的百分比几率.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceBreakWindow",
+    "original": "Window Shatter Chance %",
+    "translation": "窗户破碎率 %",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceBreakWindow_tooltip",
+    "original": "Percent chance a building window shatters after failing to it pry open.",
+    "translation": "撬建筑窗户失败后破碎的百分比几率.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceDurability",
+    "original": "Durability Loss Chance %",
+    "translation": "耐久损失率 %",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceDurability_tooltip",
+    "original": "Percent chance the crowbar loses durability after attempting to pry something open.",
+    "translation": "尝试撬开后撬棍损失耐久度的百分比几率.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceInjury",
+    "original": "Injury Chance %",
+    "translation": "受伤率 %",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceInjurySeverity01",
+    "original": "Percent chance that hand injury is a scratch.",
+    "translation": "手部受伤为刮伤的百分比几率.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceInjurySeverity02",
+    "original": "Percent chance that hand injury is a laceration.",
+    "translation": "手部受伤为撕裂伤的百分比几率.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceInjurySeverity03",
+    "original": "Percent chance that hand injury is a deep wound.",
+    "translation": "手部受伤为深伤口的百分比几率.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceInjury_tooltip",
+    "original": "Percent chance of hand injury occurring after failing to pry something open.",
+    "translation": "撬开失败后手部受伤的百分比几率.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceMultiplierBuilding",
+    "original": "Door Chance Multiplier %",
+    "translation": "撬门成功率乘数 %",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceMultiplierBuilding_tooltip",
+    "original": "Success chance multiplier for building doors (applied after bonuses).",
+    "translation": "撬开建筑门的成功率乘数 (在加成后应用).",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceMultiplierGarage",
+    "original": "Garage Chance Multiplier %",
+    "translation": "撬车库门成功率乘数 %",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceMultiplierGarage_tooltip",
+    "original": "Success chance multiplier for garage doors (applied after bonuses).",
+    "translation": "撬开车库门的成功率乘数 (在加成后应用).",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceMultiplierSecure",
+    "original": "Success chance multiplier for security doors (applied after bonuses).",
+    "translation": "撬开安全门的成功率乘数 (在加成后应用).",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceMultiplierTrunk",
+    "original": "Trunk Chance Multiplier %",
+    "translation": "撬后备箱成功率乘数 %",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceMultiplierTrunk_tooltip",
+    "original": "Success chance multiplier for vehicle trunks (applied after bonuses).",
+    "translation": "撬开车辆后备箱的成功率乘数 (在加成后应用).",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceMultiplierVehicle",
+    "original": "Vehicle Chance Multiplier %",
+    "translation": "撬车门成功率乘数 %",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceMultiplierVehicle_tooltip",
+    "original": "Success chance multiplier for vehicle doors (applied after bonuses).",
+    "translation": "撬开车门的成功率乘数 (在加成后应用).",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceMultiplierWindow",
+    "original": "Window Chance Multiplier %",
+    "translation": "撬窗成功率乘数 %",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryChanceMultiplierWindow_tooltip",
+    "original": "Success chance multiplier for building windows (applied after bonuses).",
+    "translation": "撬开建筑窗户的成功率乘数 (在加成后应用).",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryEnableAlarmForce",
+    "original": "Enable car/building alarms when the Alarm Chance % is triggered (alarms are otherwise only trigger if the Alarm Chance % is triggered and the vehicle/building alarm was previously enabled).",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryEnableAlarmSuccess",
+    "original": "Toggle Success Disable Alarms",
+    "translation": "启用成功撬开后禁用警报",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryEnableAlarmSuccess_tooltip",
+    "original": "Toggle disabling alarms after successfully prying something open.",
+    "translation": "切换是否在成功撬开后禁用警报系统.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryEnableBuilding",
+    "original": "Enable Door Prying",
+    "translation": "启用撬开房门",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryEnableBuilding_tooltip",
+    "original": "Toggle whether Players can pry open building doors.",
+    "translation": "切换玩家是否能撬开建筑的门.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryEnableGarage",
+    "original": "Enable Garage Prying",
+    "translation": "启用撬开车库门",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryEnableGarage_tooltip",
+    "original": "Toggle whether Players can pry open garage doors.",
+    "translation": "切换玩家是否能撬开车库门.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryEnablePity",
+    "original": "Enable Pity System",
+    "translation": "启用失败补偿系统",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryEnablePity_tooltip",
+    "original": "Toggle wheather prying gets easier with consecutive failures. (1% bonus up to 15%)",
+    "translation": "切换是否在连续失败后撬开变得更容易. (从1%增加到15%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryEnableSecure",
+    "original": "Enable Security Prying",
+    "translation": "启用撬开安全门",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryEnableSecure_tooltip",
+    "original": "Toggle whether Players can pry open security doors.",
+    "translation": "切换玩家是否能撬开安全门.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryEnableTrunk",
+    "original": "Enable Trunk Prying",
+    "translation": "启用撬开后备箱",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryEnableTrunk_tooltip",
+    "original": "Toggle whether Players can pry open vehicle trunks.",
+    "translation": "切换玩家是否能撬开车辆后备箱.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryEnableVehicle",
+    "original": "Enable Vehicle Prying",
+    "translation": "启用撬开车门",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryEnableVehicle_tooltip",
+    "original": "Toggle whether Players can pry open vehicle doors.",
+    "translation": "切换玩家是否能撬开车门.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryEnableWindow",
+    "original": "Enable Window Prying",
+    "translation": "启用撬开窗户",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryEnableWindow_tooltip",
+    "original": "Toggle whether Players can pry open building windows.",
+    "translation": "切换玩家是否能撬开建筑窗户.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryLevelBuilding",
+    "original": "Min Door Level",
+    "translation": "最低撬门等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryLevelBuilding_tooltip",
+    "original": "Minimum Strength level at which Players can pry open building doors.",
+    "translation": "玩家撬开建筑门所需的最低力量等级.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryLevelGarage",
+    "original": "Minimum Strength level at which Players can pry open garage doors.",
+    "translation": "玩家撬开车库门所需的最低力量等级.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryLevelSecure",
+    "original": "Min Security Level",
+    "translation": "最低撬安全门等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryLevelSecure_tooltip",
+    "original": "Minimum Strength level at which Players can pry open security doors.",
+    "translation": "玩家撬开安全门所需的最低力量等级.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryLevelTrunk",
+    "original": "Minimum Strength level at which Players can pry open vehicle trunks.",
+    "translation": "玩家撬开车辆后备箱所需的最低力量等级.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryLevelVehicle",
+    "original": "Minimum Strength level at which Players can pry open vehicle doors.",
+    "translation": "玩家撬开车门所需的最低力量等级.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryLevelWindow",
+    "original": "Min Window Level",
+    "translation": "最低撬窗等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryLevelWindow_tooltip",
+    "original": "Minimum Strength level at which Players can pry open building windows.",
+    "translation": "玩家撬开建筑窗户所需的最低力量等级.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryNoiseRadius",
+    "original": "Prying Noise Radius",
+    "translation": "撬开噪音半径",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryNoiseRadius_tooltip",
+    "original": "How many tiles the crowbar noise travels to attract zomboids.",
+    "translation": "撬棍噪音传播吸引僵尸的格数范围.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryTimeBuilding",
+    "original": "Door Action Time",
+    "translation": "撬门动作时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryTimeBuilding_tooltip",
+    "original": "Seconds required to attempt prying open building doors.",
+    "translation": "尝试撬开建筑门所需的秒数.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryTimeGarage",
+    "original": "Garage Action Time",
+    "translation": "撬车库门动作时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryTimeGarage_tooltip",
+    "original": "Seconds required to attempt prying open garage doors.",
+    "translation": "尝试撬开车库门所需的秒数.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryTimeSecure",
+    "original": "Security Action Time",
+    "translation": "撬安全门动作时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryTimeSecure_tooltip",
+    "original": "Seconds required to attempt prying open security doors.",
+    "translation": "尝试撬开安全门所需的秒数.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryTimeTrunk",
+    "original": "Trunk Action Time",
+    "translation": "撬后备箱动作时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryTimeTrunk_tooltip",
+    "original": "Seconds required to attempt prying open vehicle trunks.",
+    "translation": "尝试撬开后备箱所需的秒数.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryTimeVehicle",
+    "original": "Vehicle Action Time",
+    "translation": "撬车门动作时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryTimeVehicle_tooltip",
+    "original": "Seconds required to attempt prying open vehicle doors.",
+    "translation": "尝试撬开车门所需的秒数.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryTimeWindow",
+    "original": "Window Action Time",
+    "translation": "撬窗动作时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryTimeWindow_tooltip",
+    "original": "Seconds required to attempt prying open building windows.",
+    "translation": "尝试撬开建筑窗户所需的秒数.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_STA_PryOpen_NeedCrowbar",
+    "original": "Requires a usable crowbar.",
+    "translation": "需要一根可用的撬棍.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_STA_PryOpen_ReqStrength",
+    "original": "Strength %1/%2.",
+    "translation": "力量 %1/%2.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_STA_PryOpen_alreadyUnlocked",
+    "original": "%1 is already unlocked or open.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Tooltip_STA_PryOpen_chanceInjury",
+    "original": "Chance of injury:",
+    "translation": "受伤概率:",
+    "stage": 1
+  },
+  {
+    "key": "UI_STA_PryOpen_Options_CharacterSayOnSuccess",
+    "original": "Enable Player Says Results",
+    "translation": "启用玩家说出结果",
+    "stage": 1
+  },
+  {
+    "key": "UI_STA_PryOpen_Options_CharacterSayOnSuccess_tooltip",
+    "original": "Enables the option for a text notification if a pry attempt succeeds or fails.",
+    "translation": "启用后,在尝试撬开物品成功或失败时将显示对应的文字提示.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_STA_PryOpen_PryEnableAlarm",
+    "original": "======Original Text Missing====",
+    "translation": "触发车辆/建筑警报当警报触发几率 % 满足时 (否则，警报仅在触发几率 % 满足且车辆/建筑警报原先已启用时才会触发).",
+    "stage": 2
+  },
+  {
+    "key": "UI_STA_PryOpen_NeedCrowbar",
+    "original": "======Original Text Missing====",
+    "translation": "我需要一根可用的撬棍.",
+    "stage": 2
+  },
+  {
+    "key": "UI_STA_PryOpen_DisabledBySandbox",
+    "original": "======Original Text Missing====",
+    "translation": "已被沙盒设置禁用.",
+    "stage": 2
+  },
+  {
+    "key": "UI_STA_PryOpen_RequiresStrength",
+    "original": "======Original Text Missing====",
+    "translation": "需要力量等级 %1.",
+    "stage": 2
+  },
+  {
+    "key": "UI_STA_PryOpen_CantPry",
+    "original": "======Original Text Missing====",
+    "translation": "我无法撬开这个.",
+    "stage": 2
+  },
+  {
+    "key": "UI_STA_PryOpen_NoLockedVehiclePart",
+    "original": "======Original Text Missing====",
+    "translation": "此处没有上锁的车门或后备箱.",
+    "stage": 2
+  },
+  {
+    "key": "UI_STA_PryOpen_Chance",
+    "original": "======Original Text Missing====",
+    "translation": "成功率: %1%%",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_STA_PryOpen_Radial",
+    "original": "======Original Text Missing====",
+    "translation": "撬开 %s",
+    "stage": 2
+  }
+]

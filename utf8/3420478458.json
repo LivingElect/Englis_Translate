@@ -1,0 +1,206 @@
+[
+  {
+    "key": "IGUI_HotbarAttachment_MiningHelmet",
+    "original": "Mining Helmet with Mount",
+    "translation": "带支架的采矿头盔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BF_EgenerexLite",
+    "original": "EGENEREX Flashlite",
+    "translation": "EGENEREX 手电筒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BF_HeadLight",
+    "original": "Head Light for Mining Helmet",
+    "translation": "头灯 (矿用头盔)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BF_OldFlashlight",
+    "original": "Old Flashlight",
+    "translation": "旧手电筒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BF_SpiffoLite",
+    "original": "Spiffo Flashlite",
+    "translation": "斯皮福手电筒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HandTorch_Army1",
+    "original": "Army Flashlight",
+    "translation": "军用手电筒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HandTorch_Army2",
+    "original": "Army Flashlight",
+    "translation": "军用手电筒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HandTorch_CK_LED",
+    "original": "CK Hand Torch",
+    "translation": "CK 手电筒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HandTorch_ManLite",
+    "original": "Man Lite",
+    "translation": "精简手电筒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_HardHat_Miner_With_Light",
+    "original": "Mining Helmet with Mount",
+    "translation": "采矿头盔 (支架)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Torch1",
+    "original": "Flashlight",
+    "translation": "手提探照灯 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Torch2",
+    "original": "Flashlight",
+    "translation": "手提探照灯 (红)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Torch3",
+    "original": "Flashlight",
+    "translation": "手提探照灯 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Torch4",
+    "original": "Plastic  Flashlight",
+    "translation": "手提探照灯 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Torch5",
+    "original": "Plastic  Flashlight",
+    "translation": "手提探照灯 (粉)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Torch6",
+    "original": "Plastic  Flashlight",
+    "translation": "手提探照灯 (紫)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Torch7",
+    "original": "Emergency Flashlight",
+    "translation": "手提探照灯 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TorchArmy1",
+    "original": "Military Flashlight",
+    "translation": "军用手电筒 (浅绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TorchArmy2",
+    "original": "Military Flashlight",
+    "translation": "军用手电筒 (迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BF_EgenerexLite_BetterFlashlights",
+    "original": "An incredibly durable flashlight from EGENEREX.",
+    "translation": "EGENEREX 生产的极其耐用手电筒.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BF_OldFlashlight_BetterFlashlights",
+    "original": "A strange old rusty flashlight.",
+    "translation": "一把奇怪的生锈旧手电筒.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BF_SpiffoLitee_BetterFlashlights",
+    "original": "A cheap plastic flashlight from Spiffos.",
+    "translation": "斯皮福生产的廉价塑料手电筒.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_EmergencyFlashlight_BetterFlashlights",
+    "original": "A very powerful flashlight designed for emergencies.",
+    "translation": "专为紧急情况设计的强力手电筒.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HandTorch_Army1_BetterFlashlights",
+    "original": "A very strong hand torch.",
+    "translation": "一把非常坚固的手电筒.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HandTorch_Army2_BetterFlashlights",
+    "original": "A very powerful hand torch.",
+    "translation": "一把功率强大的手电筒.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HandTorch_BetterFlashlights",
+    "original": "A very ordinary flashlight.",
+    "translation": "一把非常普通的手电筒.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HandTorch_CK_LED_BetterFlashlights",
+    "original": "A very small hand torch.",
+    "translation": "一把非常小巧的手电筒.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HandTorch_ManLite_BetterFlashlights",
+    "original": "A very manly hand torch.",
+    "translation": "一把非常阳刚的手电筒.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HeadLight_BetterFlashlights",
+    "original": "This head light can be attached to a mining helmet with a mount.",
+    "translation": "此头灯可通过支架安装在矿工头盔上.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MiningHelmet_BetterFlashlights",
+    "original": "A headlamp can be attached to this helmet.",
+    "translation": "此头盔可安装头灯.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Torch1_BetterFlashlights",
+    "original": "A normal but powerful flashlight.",
+    "translation": "一把普通但功率强大的手电筒.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_TorchArmy1_BetterFlashlights",
+    "original": "A normal but powerful flashlight for military use.",
+    "translation": "军用普通但功率强大的手电筒.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Torch_BetterFlashlights",
+    "original": "A very ordinary hand torch.",
+    "translation": "一支非常普通的手持火炬.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ToyTorch_BetterFlashlights",
+    "original": "A crazy little toy flashlight.",
+    "translation": "一把疯狂的小玩具手电筒.",
+    "stage": 1
+  }
+]

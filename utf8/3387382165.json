@@ -1,0 +1,266 @@
+[
+  {
+    "key": "ContextMenu_Clipboard",
+    "original": "Clipboard",
+    "translation": "剪贴板",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Clipboard_AddPaper",
+    "original": "Add Paper",
+    "translation": "添加纸张",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Clipboard_ChangeName",
+    "original": "Change Name",
+    "translation": "重命名",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Clipboard_ErrorNewEmpty",
+    "original": "Error: Could not create new ClipboardEmpty item.",
+    "translation": "错误: 无法创建新的空白剪贴板项目.",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Clipboard_ErrorNewPaper",
+    "original": "Error: Could not create new ClipboardPaper item.",
+    "translation": "错误: 无法创建新的纸张剪贴板项目.",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Clipboard_ErrorNewWall",
+    "original": "Error: Could not create new ClipboardWall item.",
+    "translation": "错误: 无法创建新的墙上剪贴板项目.",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Clipboard_NoWall",
+    "original": "Take off Wall",
+    "translation": "从墙上取下",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Clipboard_Open",
+    "original": "Open Clipboard",
+    "translation": "打开剪贴板",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Clipboard_Prefix",
+    "original": "CB: ",
+    "translation": "剪贴板: ",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Clipboard_Read",
+    "original": "Read Clipboard",
+    "translation": "阅读剪贴板",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Clipboard_RemovePaper",
+    "original": "Remove Paper",
+    "translation": "移除纸张",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Clipboard_SwapHand",
+    "original": "Clipboard has been removed from the wall.",
+    "translation": "剪贴板已从墙上移除.",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Clipboard_SwapWall",
+    "original": "Clipboard is now able to be placed on the wall.",
+    "translation": "剪贴板现在可以放置在墙上了.",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Clipboard_Take",
+    "original": "Take Clipboard",
+    "translation": "拿起剪贴板",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Clipboard_TooLong",
+    "original": "Name is too long, please reduce it.",
+    "translation": "名称过长, 请缩短.",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Clipboard_Wall",
+    "original": "Put on Wall",
+    "translation": "挂在墙上",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Clipboard_AddPaper",
+    "original": "Add Paper: ",
+    "translation": "添加纸张: ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Clipboard_ChangeName",
+    "original": "Change Clipboard Name",
+    "translation": "修改剪贴板名称",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Clipboard_CheckOff",
+    "original": "I can't check items off unless I pick up the clipboard.",
+    "translation": "我必须先拿起剪贴板才能勾选项目.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Clipboard_MaxPaper",
+    "original": " / 5",
+    "translation": " / 5",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Clipboard_Next",
+    "original": "Next Page",
+    "translation": "下一页",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Clipboard_Of",
+    "original": " of ",
+    "translation": " 页, 共 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Clipboard_Page",
+    "original": "Page ",
+    "translation": "第 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Clipboard_PickUp",
+    "original": "I can't add paper to the clipboard unless I pick it up.",
+    "translation": "我必须先拿起剪贴板才能添加纸张.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Clipboard_Previous",
+    "original": "Previous Page",
+    "translation": "上一页",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Clipboard_ReadOnly",
+    "original": "[Read Only Mode]",
+    "translation": "[只读模式]",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Clipboard_ReadOnlyPage",
+    "original": "[Read Only Mode] Page ",
+    "translation": "[只读模式] 第 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Clipboard_X",
+    "original": "X",
+    "translation": "X",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ClipboardEmpty",
+    "original": "Empty Clipboard",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.ClipboardPaper",
+    "original": "Empty Clipboard",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.ClipboardWall",
+    "original": "Empty Clipboard",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Tooltip_Clipboard",
+    "original": "Allows you to create and share checklists",
+    "translation": "允许您创建和共享清单",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Clipboard_AddPaper",
+    "original": "Add a sheet of paper to the clipboard",
+    "translation": "向剪贴板添加一张纸",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Clipboard_ChangeName",
+    "original": "Change the name of the clipboard",
+    "translation": "修改剪贴板名称",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Clipboard_Full",
+    "original": "Clipboard is full",
+    "translation": "剪贴板已满",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Clipboard_NoPaper",
+    "original": "No paper in inventory",
+    "translation": "物品栏中没有纸张",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Clipboard_NoPaperInside",
+    "original": "No paper in clipboard",
+    "translation": "剪贴板内没有纸张",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Clipboard_NoWall",
+    "original": "Swap the model of the clipboard to lay flat..",
+    "translation": "切换剪贴板模型为平放模式",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Clipboard_Open",
+    "original": "Open the clipboard to view and edit the contents",
+    "translation": "打开剪贴板查看和编辑内容",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Clipboard_Pickup",
+    "original": "Pick up the clipboard",
+    "translation": "拿起剪贴板",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Clipboard_ReadOnly",
+    "original": "Read the clipboard, but you won't be able to make changes unless you pick it up.",
+    "translation": "阅读剪贴板内容, 但需要拿起后才能进行修改",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Clipboard_RemovePaper",
+    "original": "Remove a sheet of paper from the clipboard",
+    "translation": "从剪贴板移除一张纸",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Clipboard_TakeOff",
+    "original": "Clipboard must be in inventory to change position.",
+    "translation": "剪贴板必须在物品栏中才能改变位置",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Clipboard_Wall",
+    "original": "Swap the model of the clipboard to be placeable on the wall.",
+    "translation": "切换剪贴板模型为可挂在墙上模式",
+    "stage": 1
+  }
+]

@@ -1,0 +1,314 @@
+[
+  {
+    "key": "Moodles_Bloodlust_Bad_desc_lvl1",
+    "original": "Take action",
+    "translation": "需要采取行动",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Bloodlust_Bad_desc_lvl3",
+    "original": "Kill. Now.",
+    "translation": "立即杀戮",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Bloodlust_Bad_lvl1",
+    "original": "Tickly",
+    "translation": "嗜血冲动",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Bloodlust_Bad_lvl3",
+    "original": "Bloodlust",
+    "translation": "嗜血",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait",
+    "original": "Bloodlust",
+    "translation": "嗜血特质",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTraitRage",
+    "original": "Bloodlust Rage",
+    "translation": "嗜血狂暴",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_BloodinessDamageLimit",
+    "original": "Bloodiness Damage Limit",
+    "translation": "血腥伤害上限",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_BloodinessDamageLimit_tooltip",
+    "original": "The limit for the damage boost when bloody.\\n\\nSet as multiplier, e.g. 0.5 means 50% more damage at max.",
+    "translation": "血腥加成的伤害上限\\n\\n设为乘数，如0.5代表最高50%额外伤害",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_BloodinessDamageMultiplier",
+    "original": "Bloodiness Damage Multiplier",
+    "translation": "血腥度伤害倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_BloodinessDamageMultiplier_tooltip",
+    "original": "How much your bloodiness impacts your damage.\\n\\nThe damage is added via formula:\\nweapon damage * (bloodiness * BloodinessDamageMultiplier))\\nBloodiness is calculated by summing up body, clothing and weapon bloodiness.",
+    "translation": "血腥度对伤害的加成系数, 伤害公式:\\n\\n武器伤害×血腥度×本系数\\n血腥度=身体+衣物+武器总和",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_BloodinessImpactOnReduces",
+    "original": "Bloodiness Impact On Reduces",
+    "translation": "血腥减压系数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_BloodinessImpactOnReduces_tooltip",
+    "original": "Bloodiness impact factor on bad moodle reduces when killing a zombie.\\n\\nThe multiplier formula:\\n1 + (bloodiness * BloodinessImpactOnReduces)\\n\\nSet 0 to always reduce exactly the set values",
+    "translation": "击杀丧尸时血腥度对负面情绪的缓解效果, 计算公式:\\n\\n1+血腥度×本系数\\n\\n设为0则固定使用设定值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_BodyBloodinessFactor",
+    "original": "Body Bloodiness Factor",
+    "translation": "身体血腥系数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_BodyBloodinessFactor_tooltip",
+    "original": "How impactful body bloodiness is.\\n\\nIt's calculated by summing up bloodiness from all body parts, then dividing it by the total count of body parts.\\n\\nSet 0 to not consider body bloodiness",
+    "translation": "身体部位血腥度的影响权重, 计算公式:\\n\\n各部位血腥度总和/身体部位总数\\n\\n设为0则忽略身体血腥度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_BoredomGain",
+    "original": "Boredom Gain",
+    "translation": "无聊增长",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_BoredomGain_tooltip",
+    "original": "How much boredom to add every 10 ingame minutes in the state of bloodlust.",
+    "translation": "嗜血状态下每10分钟增加的无聊值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_BoredomReduce",
+    "original": "Boredom Reduce",
+    "translation": "无聊缓解",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_BoredomReduce_tooltip",
+    "original": "Minimum boredom to reduce with every kill.",
+    "translation": "每次击杀至少减少的无聊值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_CigarStressReduce",
+    "original": "Cigar Stress Reduce",
+    "translation": "烟瘾缓解",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_CigarStressReduce_tooltip",
+    "original": "Minimum cigarette stress to reduce with every kill.",
+    "translation": "每次击杀至少减少的烟瘾压力值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_ClothingBloodinessFactor",
+    "original": "Clothing Bloodiness Factor",
+    "translation": "衣物血腥系数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_ClothingBloodinessFactor_tooltip",
+    "original": "How impactful clothing bloodiness is.\\n\\nIt's calculated by summing up relative bloodiness from all worn items, then dividing it by the total count of body parts.\\n(The relative bloodiness is calculated by multiplying clothing bloodiness by the count of body parts it covers.)\\n\\nSet 0 to not consider clothing bloodiness",
+    "translation": "衣物血腥度的影响权重, 计算公式:\\n\\n 各衣物相对血腥度总和/身体部位总数\\n 相对血腥度=衣物血腥度×覆盖部位数\\n\\n设为0则忽略衣物血腥度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_DisablePanic",
+    "original": "Disable Panic",
+    "translation": "禁用恐慌",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_DisablePanic_tooltip",
+    "original": "Disable panic in the state of bloodlust.",
+    "translation": "嗜血状态下禁用恐慌效果",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_EarnBloodinessThreshold",
+    "original": "Bloodiness Threshold",
+    "translation": "血腥度阈值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_EarnBloodinessThreshold_tooltip",
+    "original": "How bloody your character must be for a kill to be considered bloody.\\n\\nCharacter bloodiness is calculated by summing up body, clothing and weapon bloodiness.\\nIt can be higher than 1.\\n\\nSet 0 to consider every single kill.",
+    "translation": "角色需要达到的血腥度阈值, 计算公式:\\n\\n血腥度=身体+衣物+武器血腥度总和\\n可超过1.0\\n\\n设为0则所有击杀都计入",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_EarnDecreaseBloodyKills",
+    "original": "Decrease Kills Over Time",
+    "translation": "击杀数衰减",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_EarnDecreaseBloodyKills_tooltip",
+    "original": "Whatever to decrease bloody kills every 10 ingame minutes if your character is not bloody enough.\\n\\nNote that this also happens when sleeping.\\n",
+    "translation": "当角色血腥度不足时，每10分钟游戏时间减少1次血腥击杀计数\\n\\n睡眠时同样生效",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_EarnIt",
+    "original": "Earn It",
+    "translation": "解锁条件",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_EarnIt_tooltip",
+    "original": "Enable the ability to earn the trait.",
+    "translation": "启用获取该特质的能力",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_EarnKiilsThreshold",
+    "original": "Kills Threshold",
+    "translation": "击杀阈值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_EarnKiilsThreshold_tooltip",
+    "original": "How many bloody* kills your character must do to earn the trait.\\n\\n* A kill is considered bloody if your overall bloodiness is higher than the set threshold.\\nNote that a kill must also be performed in melee combat.",
+    "translation": "角色需要完成多少 血腥* 击杀才能获得特质\\n\\n* 当角色整体血腥度超过设定阈值时，击杀才被记为血腥击杀\\n注意：必须通过近战完成击杀",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_MassiveDamageOnBloodlust",
+    "original": "Massive Damage",
+    "translation": "爆发伤害",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_MassiveDamageOnBloodlust_tooltip",
+    "original": "Make your first hit after a long break deal a lot of damage (Basically an instant kill)",
+    "translation": "长时间未杀戮后的首次攻击造成巨额伤害 (基本必杀)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_MaxMinutesNoKill",
+    "original": "Max Minutes Without Kills",
+    "translation": "最大杀戮间隔 (分钟)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_MaxMinutesNoKill_tooltip",
+    "original": "Maximum ingame minutes your character can be fine without killing anyone.\\n\\nThe time is decreased by multiplying it with 'cleanliness' (1 - bloodiness)\\nBloodiness is calculated by summing up body, clothing and weapon bloodiness.\\nIt can be higher than 1, in which case MinHoursNoKill is used.",
+    "translation": "不进行杀戮的最大耐受时间\\n\\n实际时间会根据清洁度 (1-血腥度)缩短\\n当血腥度>1时直接使用最小间隔",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_MinMinutesNoKill",
+    "original": "Min Minutes Without Kills",
+    "translation": "最小杀戮间隔 (分钟)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_MinMinutesNoKill_tooltip",
+    "original": "Minimum ingame minutes your character will be fine after a kill.",
+    "translation": "每次杀戮后的最小冷却时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_StressGain",
+    "original": "Stress Gain",
+    "translation": "压力增长",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_StressGain_tooltip",
+    "original": "How much stress to add every 10 ingame minutes in the state of bloodlust.",
+    "translation": "嗜血状态下每10分钟增加的压力值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_StressReduce",
+    "original": "Stress Reduce",
+    "translation": "压力缓解",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_StressReduce_tooltip",
+    "original": "Minimum stress to reduce with every kill.",
+    "translation": "每次击杀至少减少的压力值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_UnhappinessGain",
+    "original": "Unhappiness Gain",
+    "translation": "抑郁增长",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_UnhappinessGain_tooltip",
+    "original": "How much unhappiness to add every 10 ingame minutes in the state of bloodlust.",
+    "translation": "嗜血状态下每10分钟增加的抑郁值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_UnhappinessReduce",
+    "original": "Unhappiness Reduce",
+    "translation": "抑郁缓解",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_UnhappinessReduce_tooltip",
+    "original": "Minimum unhappiness to reduce with every kill.",
+    "translation": "每次击杀至少减少的抑郁值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_WeaponBloodinessFactor",
+    "original": "Weapon Bloodiness Factor",
+    "translation": "武器血腥系数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BloodlustTrait_WeaponBloodinessFactor_tooltip",
+    "original": "How impactful held weapon bloodiness is.\\n\\nIt just gets the primary hand weapon bloodiness. This means if the weapon is 100% bloody, it's valued the same as if every single part of your body was 100% bloody, so you might want to set this modifier lower.\\n\\nSet 0 to not consider weapon bloodiness",
+    "translation": "武器血腥度的影响权重\\n\\n仅计算主手武器血腥度\\n100%血腥武器=全身100%血腥效果\\n建议设置较低值\\n\\n设为0则忽略武器血腥度",
+    "stage": 1
+  },
+  {
+    "key": "UI_bloodlust_earned",
+    "original": "HELL YEAH!",
+    "translation": "爽翻天！",
+    "stage": 1
+  },
+  {
+    "key": "UI_bloodlust_first_kill_after_long_break",
+    "original": "FINALLY!",
+    "translation": "终于开张了！",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_bloodlust",
+    "original": "Bloodlust",
+    "translation": "嗜血成性",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_bloodlust_desc",
+    "original": "Uncontrollable desire to kill and an unhealthy obsession with bloodiness.",
+    "translation": "无法抑制的杀戮欲望和对血腥的病态迷恋。",
+    "stage": 1
+  }
+]

@@ -1,0 +1,4892 @@
+[
+  {
+    "key": "BWardrobe.Costume_GhostBride",
+    "original": "Ghost Bride",
+    "translation": "鬼新娘",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Costume_GhostFiance",
+    "original": "Ghost Fiance",
+    "translation": "鬼新郎",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Dress1_Long_Army",
+    "original": "Long Dress: Army",
+    "translation": "长裙：军旅风",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Dress1_Long_Denim",
+    "original": "Long Dress: Denim",
+    "translation": "长裙：牛仔布",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Dress1_Long_Silk",
+    "original": "Long Dress: Silk",
+    "translation": "长裙：丝绸",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Dress1_Long_Stamp",
+    "original": "Long Dress",
+    "translation": "长裙",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Dress1_Long_Tartan",
+    "original": "Long Dress: Tartan",
+    "translation": "长裙：牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Dress1_Short_Army",
+    "original": "Short Dress: Army",
+    "translation": "短裙：军旅风",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Dress1_Short_Denim",
+    "original": "Short Dress: Denim",
+    "translation": "短裙：牛仔布",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Dress1_Short_Silk",
+    "original": "Short Dress: Silk",
+    "translation": "短裙：丝绸",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Dress1_Short_Stamp",
+    "original": "Short Dress",
+    "translation": "短裙",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Dress1_Short_Tartan",
+    "original": "Short Dress: Tartan",
+    "translation": "短裙：牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Dress2_Long_Army",
+    "original": "Sleeveless Long Dress: Army",
+    "translation": "无袖长裙：军旅风",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Dress2_Long_Denim",
+    "original": "Sleeveless Long Dress: Denim",
+    "translation": "无袖长裙：牛仔布",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Dress2_Long_Silk",
+    "original": "Sleeveless Long Dress: Silk",
+    "translation": "无袖长裙：丝绸",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Dress2_Long_Stamp",
+    "original": "Sleeveless Long Dress",
+    "translation": "无袖长裙",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Dress2_Long_Tartan",
+    "original": "Sleeveless Long Dress: Tartan",
+    "translation": "无袖长裙：牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Dress2_Short_Army",
+    "original": "Sleeveless Short Dress: Army",
+    "translation": "无袖短裙：军旅风",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Dress2_Short_Denim",
+    "original": "Sleeveless Short Dress: Denim",
+    "translation": "无袖短裙：牛仔布",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Dress2_Short_Silk",
+    "original": "Sleeveless Short Dress: Silk",
+    "translation": "无袖短裙：丝绸",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Dress2_Short_Stamp",
+    "original": "Sleeveless Short Dress",
+    "translation": "无袖短裙",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Dress2_Short_Tartan",
+    "original": "Sleeveless Short Dress: Tartan",
+    "translation": "无袖短裙：牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Cash",
+    "original": "Earring: Cash",
+    "translation": "耳环：钞票",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Cash_L",
+    "original": "Left Earring: Cash",
+    "translation": "左耳环：钞票",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Cash_R",
+    "original": "Right Earring: Cash",
+    "translation": "右耳环：钞票",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Cross",
+    "original": "Earring: Cross",
+    "translation": "耳环：十字架",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Cross_Inverted",
+    "original": "Earring: Cross Inverted",
+    "translation": "耳环：倒十字架",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Cross_Inverted_L",
+    "original": "Left Earring: Cross Inverted",
+    "translation": "左耳环：倒十字架",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Cross_Inverted_R",
+    "original": "Right Earring: Cross Inverted",
+    "translation": "右耳环：倒十字架",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Cross_L",
+    "original": "Left Earring: Cross",
+    "translation": "左耳环：十字架",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Cross_R",
+    "original": "Right Earring: Cross",
+    "translation": "右耳环：十字架",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Dot",
+    "original": "Earring: Dot",
+    "translation": "耳环：圆点",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Dot_L",
+    "original": "Left Earring: Dot",
+    "translation": "左耳环：圆点",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Dot_R",
+    "original": "Right Earring: Dot",
+    "translation": "右耳环：圆点",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Dot_Triangle",
+    "original": "Earring: Dot Triangle",
+    "translation": "耳环：三角点",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Dot_Triangle_L",
+    "original": "Left Earring: Dot Triangle",
+    "translation": "左耳环：三角点",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Dot_Triangle_R",
+    "original": "Right Earring: Dot Triangle",
+    "translation": "右耳环：三角点",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Gun",
+    "original": "Earring: Gun",
+    "translation": "耳环：手枪",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Gun_L",
+    "original": "Left Earring: Gun",
+    "translation": "左耳环：手枪",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Gun_R",
+    "original": "Right Earring: Gun",
+    "translation": "右耳环：手枪",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Heart",
+    "original": "Earring: Heart",
+    "translation": "耳环：心形",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Heart_L",
+    "original": "Left Earring: Heart",
+    "translation": "左耳环：心形",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Heart_R",
+    "original": "Right Earring: Heart",
+    "translation": "右耳环：心形",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Hoop",
+    "original": "Earring: Hoop",
+    "translation": "耳环：圆环",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Hoop_L",
+    "original": "Left Earring: Hoop",
+    "translation": "左耳环：圆环",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Hoop_R",
+    "original": "Right Earring: Hoop",
+    "translation": "右耳环：圆环",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Lightning1",
+    "original": "Earring: Lightning 1",
+    "translation": "耳环：闪电1",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Lightning1_L",
+    "original": "Left Earring: Lightning 1",
+    "translation": "左耳环：闪电1",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Lightning1_R",
+    "original": "Right Earring: Lightning 1",
+    "translation": "右耳环：闪电1",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Lightning2",
+    "original": "Earring: Lightning 2",
+    "translation": "耳环：闪电2",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Lightning2_L",
+    "original": "Left Earring: Lightning 2",
+    "translation": "左耳环：闪电2",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Lightning2_R",
+    "original": "Right Earring: Lightning 2",
+    "translation": "右耳环：闪电2",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Pillar",
+    "original": "Earring: Pillar",
+    "translation": "耳环：柱形",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Pillar_L",
+    "original": "Left Earring: Pillar",
+    "translation": "左耳环：柱形",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Pillar_R",
+    "original": "Right Earring: Pillar",
+    "translation": "右耳环：柱形",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Triangle",
+    "original": "Earring: Triangle",
+    "translation": "耳环：三角形",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_TriangleClosed",
+    "original": "Earring: Closed Triangle",
+    "translation": "耳环：实心三角形",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_TriangleClosed_L",
+    "original": "Left Earring: Closed Triangle",
+    "translation": "左耳环：实心三角形",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_TriangleClosed_R",
+    "original": "Right Earring: Closed Triangle",
+    "translation": "右耳环：实心三角形",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Triangle_L",
+    "original": "Left Earring: Triangle",
+    "translation": "左耳环：三角形",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_Triangle_R",
+    "original": "Right Earring: Triangle",
+    "translation": "右耳环：三角形",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_X",
+    "original": "Earring: X",
+    "translation": "耳环：X形",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_X_L",
+    "original": "Left Earring: X",
+    "translation": "左耳环：X形",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Earring_X_R",
+    "original": "Right Earring: X",
+    "translation": "右耳环：X形",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Eyeglasses_Aviator_Black",
+    "original": "Aviator Prescription Glasses: Black",
+    "translation": "近视飞行员眼镜：黑色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Eyeglasses_Aviator_Gold",
+    "original": "Aviator Prescription Glasses: Gold",
+    "translation": "近视飞行员眼镜：金色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Eyeglasses_Aviator_Silver",
+    "original": "Aviator Prescription Glasses: Silver",
+    "translation": "近视飞行员眼镜：银色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Eyeglasses_Circle_Black",
+    "original": "Circular Prescription Glasses: Black",
+    "translation": "近视圆形眼镜：黑色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Eyeglasses_Circle_Gold",
+    "original": "Circular Prescription Glasses: Gold",
+    "translation": "近视圆形眼镜：金色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Eyeglasses_Circle_Silver",
+    "original": "Circular Prescription Glasses: Silver",
+    "translation": "近视圆形眼镜：银色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Eyeglasses_Cool_Black",
+    "original": "Polarized Prescription Glasses: Black",
+    "translation": "近视偏光眼镜：黑色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Eyeglasses_Cool_Gold",
+    "original": "Polarized Prescription Glasses: Gold",
+    "translation": "近视偏光眼镜：金色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Eyeglasses_Cool_Silver",
+    "original": "Polarized Prescription Glasses: Silver",
+    "translation": "近视偏光眼镜：银色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Eyeglasses_Round_Black",
+    "original": "Round Prescription Glasses: Black",
+    "translation": "近视圆框眼镜：黑色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Eyeglasses_Round_Gold",
+    "original": "Round Prescription Glasses: Gold",
+    "translation": "近视圆框眼镜：金色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Eyeglasses_Round_Silver",
+    "original": "Round Prescription Glasses: Silver",
+    "translation": "近视圆框眼镜：银色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Fashionmancer-CroppedSweater",
+    "original": "Fashionmancer: Cropped Sweater",
+    "translation": "时尚巫师：露脐毛衣",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Fashionmancer-CroppedTartanSweater",
+    "original": "Fashionmancer: Cropped Sweater Tartan",
+    "translation": "时尚巫师：牛仔格子露脐毛衣",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Fashionmancer-Dresses",
+    "original": "Fashionmancer: Dresses",
+    "translation": "时尚巫师：连衣裙",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Fashionmancer-Earrings",
+    "original": "Fashionmancer: Earrings",
+    "translation": "时尚巫师：耳环",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Fashionmancer-Glasses",
+    "original": "Fashionmancer: Glasses",
+    "translation": "时尚巫师：眼镜",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Fashionmancer-Jacket",
+    "original": "Fashionmancer: Jacket",
+    "translation": "时尚巫师：夹克",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Fashionmancer-JacketTartan",
+    "original": "Fashionmancer: Jacket Tartan",
+    "translation": "时尚巫师：牛仔格子夹克",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Fashionmancer-Necklace",
+    "original": "Fashionmancer: Necklace",
+    "translation": "时尚巫师：项链",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Fashionmancer-Pants",
+    "original": "Fashionmancer: Pants",
+    "translation": "时尚巫师：裤子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.GhostKnife",
+    "original": "Ghost Knife",
+    "translation": "幽灵小刀",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Glasses_Aviator_Black",
+    "original": "Aviator Glasses: Black",
+    "translation": "飞行员眼镜：黑色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Glasses_Aviator_Gold",
+    "original": "Aviator Glasses: Gold",
+    "translation": "飞行员眼镜：金色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Glasses_Aviator_Silver",
+    "original": "Aviator Glasses: Silver",
+    "translation": "飞行员眼镜：银色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Glasses_Circle_Black",
+    "original": "Circular Glasses: Black",
+    "translation": "圆形眼镜：黑色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Glasses_Circle_Gold",
+    "original": "Circular Glasses: Gold",
+    "translation": "圆形眼镜：金色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Glasses_Circle_Silver",
+    "original": "Circular Glasses: Silver",
+    "translation": "圆形眼镜：银色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Glasses_Cool_Black",
+    "original": "Polarized Glasses: Black",
+    "translation": "偏光眼镜：黑色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Glasses_Cool_Gold",
+    "original": "Polarized Glasses: Gold",
+    "translation": "偏光眼镜：金色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Glasses_Cool_Silver",
+    "original": "Polarized Glasses: Silver",
+    "translation": "偏光眼镜：银色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Glasses_Party",
+    "original": "Party Glasses",
+    "translation": "派对眼镜",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Glasses_Pixel",
+    "original": "Pixel Glasses",
+    "translation": "像素眼镜",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Glasses_Round_Black",
+    "original": "Round Glasses: Black",
+    "translation": "圆框眼镜：黑色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Glasses_Round_Gold",
+    "original": "Round Glasses: Gold",
+    "translation": "圆框眼镜：金色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Glasses_Round_Silver",
+    "original": "Round Glasses: Silver",
+    "translation": "圆框眼镜：银色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Hat_Cap_Casual",
+    "original": "Cap: Casual",
+    "translation": "休闲帽",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Hat_Cap_Casual_Reverse",
+    "original": "Cap Backwards: Casual",
+    "translation": "休闲帽 (反戴)",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Legs_Pants1_Army",
+    "original": "Pants: Army",
+    "translation": "长裤 (军旅风)",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Legs_Pants1_Basic",
+    "original": "Denim Jeans",
+    "translation": "牛仔裤",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Legs_Pants1_Silk",
+    "original": "Pants: Silk",
+    "translation": "长裤 (丝绸)",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Legs_Short1",
+    "original": "Short",
+    "translation": "短裤",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Legs_Short1_Basic",
+    "original": "Short: Basic",
+    "translation": "短裤：基础款",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Legs_Short1_Denim",
+    "original": "Short: Camo",
+    "translation": "短裤：牛仔布",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Legs_Short1_Tartan",
+    "original": "Short: Silk",
+    "translation": "短裤：牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Legs_Short2",
+    "original": "Short Shorts",
+    "translation": "超短裤",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Legs_Short2_Basic",
+    "original": "Short Shorts: Basic",
+    "translation": "超短裤：基础款",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Legs_Short2_Denim",
+    "original": "Short Shorts: Camo",
+    "translation": "超短裤：牛仔布",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Legs_Short2_Tartan",
+    "original": "Short Shorts: Silk",
+    "translation": "超短裤：牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Legs_Short3",
+    "original": "Large Shorts",
+    "translation": "宽松短裤",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Legs_Short3_Basic",
+    "original": "Large Short: Basic",
+    "translation": "宽松短裤：基础款",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Legs_Short3_Denim",
+    "original": "Large Short: Camo",
+    "translation": "宽松短裤：牛仔布",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Legs_Short3_Tartan",
+    "original": "Large Short: Silk",
+    "translation": "宽松短裤：牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Legs_Short_Boxer1",
+    "original": "Boxing Shorts",
+    "translation": "拳击短裤",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Legs_Short_Boxer1_Basic",
+    "original": "Boxing Shorts: Basic",
+    "translation": "拳击短裤：基础款",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Legs_Short_Boxer1_Camo",
+    "original": "Boxing Shorts: Camo",
+    "translation": "拳击短裤：迷彩",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Legs_Short_Boxer1_Sport",
+    "original": "Boxing Shorts: Sport",
+    "translation": "拳击短裤：运动款",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Legs_Short_Boxer2",
+    "original": "Shorter Boxing Shorts (F)",
+    "translation": "短款拳击短裤 (仅女性)",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Legs_Short_Boxer2_Basic",
+    "original": "Shorter Boxing Shorts (F): Basic",
+    "translation": "短款拳击短裤 (仅女性)：基础款",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Legs_Short_Boxer2_Camo",
+    "original": "Shorter Boxing Shorts (F): Camo",
+    "translation": "短款拳击短裤 (仅女性)：迷彩",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Legs_Short_Boxer2_Sport",
+    "original": "Shorter Boxing Shorts (F): Sport",
+    "translation": "短款拳击短裤 (仅女性)：运动款",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Necklace_Basic",
+    "original": "Necklace: Basic",
+    "translation": "项链：基础款",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Necklace_Pendant_Cash",
+    "original": "Pendant: Cash",
+    "translation": "吊坠：钞票",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Necklace_Pendant_Cross",
+    "original": "Pendant: Cross",
+    "translation": "吊坠：十字架",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Necklace_Pendant_Gun",
+    "original": "Pendant: Gun",
+    "translation": "吊坠：手枪",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Necklace_Pendant_Heart",
+    "original": "Pendant: Heart",
+    "translation": "吊坠：心形",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Necklace_Pendant_Lightning1",
+    "original": "Pendant: Lightning 1",
+    "translation": "吊坠：闪电1",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Necklace_Pendant_Lightning2",
+    "original": "Pendant: Lightning 2",
+    "translation": "吊坠：闪电2",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Necklace_Pendant_Pillar",
+    "original": "Pendant: Pillar",
+    "translation": "吊坠：柱形",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Necklace_Pendant_Triforce",
+    "original": "Pendant: Triforce",
+    "translation": "吊坠：三角力量",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Necklace_Pendant_X",
+    "original": "Pendant: X",
+    "translation": "吊坠：X形",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Piercing_Cross",
+    "original": "Cross Piercing",
+    "translation": "十字架脐环",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Piercing_Cross_Large",
+    "original": "Large Cross Piercing",
+    "translation": "大号十字架脐环",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Piercing_Round",
+    "original": "Round Piercing",
+    "translation": "圆形脐环",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Army",
+    "original": "Cropped Sweater: Army",
+    "translation": "露脐毛衣：军旅风",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Army_BSize",
+    "original": "Cropped Sweater: Army B Size",
+    "translation": "露脐毛衣：军旅风 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Bomber",
+    "original": "Cropped Sweater: Bomber",
+    "translation": "露脐毛衣：轰炸机夹克风",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Bomber_BSize",
+    "original": "Cropped Sweater: Bomber B Size",
+    "translation": "露脐毛衣：轰炸机夹克风 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Solid",
+    "original": "Cropped Sweater: Solid",
+    "translation": "露脐毛衣：纯色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Solid_BSize",
+    "original": "Cropped Sweater: Solid B Size",
+    "translation": "露脐毛衣：纯色 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Stamp1",
+    "original": "Cropped Sweater: Ink Print",
+    "translation": "露脐毛衣：墨印图案",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Stamp1_BSize",
+    "original": "Cropped Sweater: Ink Print B Size",
+    "translation": "露脐毛衣：墨印图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Stamp2",
+    "original": "Cropped Sweater: Blur Print",
+    "translation": "露脐毛衣：模糊图案",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Stamp2_BSize",
+    "original": "Cropped Sweater: Blur Print B Size",
+    "translation": "露脐毛衣：模糊图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Stamp3",
+    "original": "Cropped Sweater: Oriental Print",
+    "translation": "露脐毛衣：东方图案",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Stamp3_BSize",
+    "original": "Cropped Sweater: Oriental Print B Size",
+    "translation": "露脐毛衣：东方图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Stamp4",
+    "original": "Cropped Sweater: Zebra Print",
+    "translation": "露脐毛衣：斑马纹",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Stamp4_BSize",
+    "original": "Cropped Sweater: Zebra Print B Size",
+    "translation": "露脐毛衣：斑马纹 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Stamp5",
+    "original": "Cropped Sweater: Leopard Print",
+    "translation": "露脐毛衣：豹纹",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Stamp5_BSize",
+    "original": "Cropped Sweater: Leopard Print B Size",
+    "translation": "露脐毛衣：豹纹 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Stamp6",
+    "original": "Cropped Sweater: Geometric Print",
+    "translation": "露脐毛衣：几何图案",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Stamp6_BSize",
+    "original": "Cropped Sweater: Geometric Print B Size",
+    "translation": "露脐毛衣：几何图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Tartan",
+    "original": "Cropped Sweater: Tartan",
+    "translation": "露脐毛衣：牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Tartan_BSize",
+    "original": "Cropped Sweater: Tartan B Size",
+    "translation": "露脐毛衣：牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Tartan_Black",
+    "original": "Cropped Sweater: Tartan Black",
+    "translation": "露脐毛衣：黑色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Tartan_Black_BSize",
+    "original": "Cropped Sweater: Tartan Black B Size",
+    "translation": "露脐毛衣：黑色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Tartan_Blue",
+    "original": "Cropped Sweater: Tartan Blue",
+    "translation": "露脐毛衣：蓝色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Tartan_Blue_BSize",
+    "original": "Cropped Sweater: Tartan Blue B Size",
+    "translation": "露脐毛衣：蓝色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Tartan_Green",
+    "original": "Cropped Sweater: Tartan Green",
+    "translation": "露脐毛衣：绿色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Tartan_Green_BSize",
+    "original": "Cropped Sweater: Tartan Green B Size",
+    "translation": "露脐毛衣：绿色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Tartan_Leather",
+    "original": "Cropped Sweater: Tartan Leather",
+    "translation": "露脐毛衣：皮革牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Tartan_Leather_BSize",
+    "original": "Cropped Sweater: Tartan Leather B Size",
+    "translation": "露脐毛衣：皮革牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Tartan_Orange",
+    "original": "Cropped Sweater: Tartan Orange",
+    "translation": "露脐毛衣：橙色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Tartan_Orange_BSize",
+    "original": "Cropped Sweater: Tartan Orange B Size",
+    "translation": "露脐毛衣：橙色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Tartan_Pink",
+    "original": "Cropped Sweater: Tartan Pink",
+    "translation": "露脐毛衣：粉色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Tartan_Pink_BSize",
+    "original": "Cropped Sweater: Tartan Pink B Size",
+    "translation": "露脐毛衣：粉色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Tartan_Purple",
+    "original": "Cropped Sweater: Tartan Purple",
+    "translation": "露脐毛衣：紫色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Tartan_Purple_BSize",
+    "original": "Cropped Sweater: Tartan Purple B Size",
+    "translation": "露脐毛衣：紫色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Tartan_Red",
+    "original": "Cropped Sweater: Tartan Red",
+    "translation": "露脐毛衣：红色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Tartan_Red_BSize",
+    "original": "Cropped Sweater: Tartan Red B Size",
+    "translation": "露脐毛衣：红色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Tartan_White",
+    "original": "Cropped Sweater: Tartan White",
+    "translation": "露脐毛衣：白色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped1_Tartan_White_BSize",
+    "original": "Cropped Sweater: Tartan White B Size",
+    "translation": "露脐毛衣：白色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Army",
+    "original": "Cropped No Sleeve: Army",
+    "translation": "无袖露脐上衣：军旅风",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Army_BSize",
+    "original": "Cropped No Sleeve: Army B Size",
+    "translation": "无袖露脐上衣：军旅风 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Bomber",
+    "original": "Cropped No Sleeve: Bomber",
+    "translation": "无袖露脐上衣：轰炸机夹克风",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Bomber_BSize",
+    "original": "Cropped No Sleeve: Bomber B Size",
+    "translation": "无袖露脐上衣：轰炸机夹克风 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Solid",
+    "original": "Cropped No Sleeve: Solid",
+    "translation": "无袖露脐上衣：纯色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Solid_BSize",
+    "original": "Cropped No Sleeve: Solid B Size",
+    "translation": "无袖露脐上衣：纯色 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Stamp1",
+    "original": "Cropped No Sleeve: Ink Print",
+    "translation": "无袖露脐上衣：墨印图案",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Stamp1_BSize",
+    "original": "Cropped No Sleeve: Ink Print B Size",
+    "translation": "无袖露脐上衣：墨印图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Stamp2",
+    "original": "Cropped No Sleeve: Blur Print",
+    "translation": "无袖露脐上衣：模糊图案",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Stamp2_BSize",
+    "original": "Cropped No Sleeve: Blur Print B Size",
+    "translation": "无袖露脐上衣：模糊图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Stamp3",
+    "original": "Cropped No Sleeve: Oriental Print",
+    "translation": "无袖露脐上衣：东方图案",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Stamp3_BSize",
+    "original": "Cropped No Sleeve: Oriental Print B Size",
+    "translation": "无袖露脐上衣：东方图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Stamp4",
+    "original": "Cropped No Sleeve: Zebra Print",
+    "translation": "无袖露脐上衣：斑马纹",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Stamp4_BSize",
+    "original": "Cropped No Sleeve: Zebra Print B Size",
+    "translation": "无袖露脐上衣：斑马纹 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Stamp5",
+    "original": "Cropped No Sleeve: Leopard Print",
+    "translation": "无袖露脐上衣：豹纹",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Stamp5_BSize",
+    "original": "Cropped No Sleeve: Leopard Print B Size",
+    "translation": "无袖露脐上衣：豹纹 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Stamp6",
+    "original": "Cropped No Sleeve: Geometric Print",
+    "translation": "无袖露脐上衣：几何图案",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Stamp6_BSize",
+    "original": "Cropped No Sleeve: Geometric Print B Size",
+    "translation": "无袖露脐上衣：几何图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Tartan",
+    "original": "Cropped No Sleeve: Tartan",
+    "translation": "无袖露脐上衣：牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Tartan_BSize",
+    "original": "Cropped No Sleeve: Tartan B Size",
+    "translation": "无袖露脐上衣：牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Tartan_Black",
+    "original": "Cropped No Sleeve: Tartan Black",
+    "translation": "无袖露脐上衣：黑色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Tartan_Black_BSize",
+    "original": "Cropped No Sleeve: Tartan Black B Size",
+    "translation": "无袖露脐上衣：黑色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Tartan_Blue",
+    "original": "Cropped No Sleeve: Tartan Blue",
+    "translation": "无袖露脐上衣：蓝色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Tartan_Blue_BSize",
+    "original": "Cropped No Sleeve: Tartan Blue B Size",
+    "translation": "无袖露脐上衣：蓝色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Tartan_Green",
+    "original": "Cropped No Sleeve: Tartan Green",
+    "translation": "无袖露脐上衣：绿色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Tartan_Green_BSize",
+    "original": "Cropped No Sleeve: Tartan Green B Size",
+    "translation": "无袖露脐上衣：绿色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Tartan_Leather",
+    "original": "Cropped No Sleeve: Tartan Leather",
+    "translation": "无袖露脐上衣：皮革牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Tartan_Leather_BSize",
+    "original": "Cropped No Sleeve: Tartan Leather B Size",
+    "translation": "无袖露脐上衣：皮革牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Tartan_Orange",
+    "original": "Cropped No Sleeve: Tartan Orange",
+    "translation": "无袖露脐上衣：橙色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Tartan_Orange_BSize",
+    "original": "Cropped No Sleeve: Tartan Orange B Size",
+    "translation": "无袖露脐上衣：橙色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Tartan_Pink",
+    "original": "Cropped No Sleeve: Tartan Pink",
+    "translation": "无袖露脐上衣：粉色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Tartan_Pink_BSize",
+    "original": "Cropped No Sleeve: Tartan Pink B Size",
+    "translation": "无袖露脐上衣：粉色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Tartan_Purple",
+    "original": "Cropped No Sleeve: Tartan Purple",
+    "translation": "无袖露脐上衣：紫色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Tartan_Purple_BSize",
+    "original": "Cropped No Sleeve: Tartan Purple B Size",
+    "translation": "无袖露脐上衣：紫色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Tartan_Red",
+    "original": "Cropped No Sleeve: Tartan Red",
+    "translation": "无袖露脐上衣：红色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Tartan_Red_BSize",
+    "original": "Cropped No Sleeve: Tartan Red B Size",
+    "translation": "无袖露脐上衣：红色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Tartan_White",
+    "original": "Cropped No Sleeve: Tartan White",
+    "translation": "无袖露脐上衣：白色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Cropped2_Tartan_White_BSize",
+    "original": "Cropped No Sleeve: Tartan White B Size",
+    "translation": "无袖露脐上衣：白色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Army",
+    "original": "Cropped Jacket: Army",
+    "translation": "短款夹克：军旅风",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Army_BSize",
+    "original": "Cropped Jacket: Army B Size",
+    "translation": "短款夹克：军旅风 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Bomber",
+    "original": "Cropped Jacket: Bomber",
+    "translation": "短款夹克：轰炸机夹克风",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Bomber_BSize",
+    "original": "Cropped Jacket: Bomber B Size",
+    "translation": "短款夹克：轰炸机夹克风 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Solid",
+    "original": "Cropped Jacket: Solid",
+    "translation": "短款夹克：纯色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Solid_BSize",
+    "original": "Cropped Jacket: Solid B Size",
+    "translation": "短款夹克：纯色 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Stamp1",
+    "original": "Cropped Jacket: Ink Print",
+    "translation": "短款夹克：墨印图案",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Stamp1_BSize",
+    "original": "Cropped Jacket: Ink Print B Size",
+    "translation": "短款夹克：墨印图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Stamp2",
+    "original": "Cropped Jacket: Blur Print",
+    "translation": "短款夹克：模糊图案",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Stamp2_BSize",
+    "original": "Cropped Jacket: Blur Print B Size",
+    "translation": "短款夹克：模糊图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Stamp3",
+    "original": "Cropped Jacket: Oriental Print",
+    "translation": "短款夹克：东方图案",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Stamp3_BSize",
+    "original": "Cropped Jacket: Oriental Print B Size",
+    "translation": "短款夹克：东方图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Stamp4",
+    "original": "Cropped Jacket: Zebra Print",
+    "translation": "短款夹克：斑马纹",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Stamp4_BSize",
+    "original": "Cropped Jacket: Zebra Print B Size",
+    "translation": "短款夹克：斑马纹 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Stamp5",
+    "original": "Cropped Jacket: Leopard Print",
+    "translation": "短款夹克：豹纹",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Stamp5_BSize",
+    "original": "Cropped Jacket: Leopard Print B Size",
+    "translation": "短款夹克：豹纹 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Stamp6",
+    "original": "Cropped Jacket: Geometric Print",
+    "translation": "短款夹克：几何图案",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Stamp6_BSize",
+    "original": "Cropped Jacket: Geometric Print B Size",
+    "translation": "短款夹克：几何图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Tartan_Black",
+    "original": "Cropped Jacket: Black Tartan",
+    "translation": "短款夹克：黑色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Tartan_Black_BSize",
+    "original": "Cropped Jacket: Black Tartan B Size",
+    "translation": "短款夹克：黑色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Tartan_Blue",
+    "original": "Cropped Jacket: Blue Tartan",
+    "translation": "短款夹克：蓝色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Tartan_Blue_BSize",
+    "original": "Cropped Jacket: Blue Tartan B Size",
+    "translation": "短款夹克：蓝色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Tartan_Green",
+    "original": "Cropped Jacket: Green Tartan",
+    "translation": "短款夹克：绿色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Tartan_Green_BSize",
+    "original": "Cropped Jacket: Green Tartan B Size",
+    "translation": "短款夹克：绿色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Tartan_Orange",
+    "original": "Cropped Jacket: Orange Tartan",
+    "translation": "短款夹克：橙色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Tartan_Orange_BSize",
+    "original": "Cropped Jacket: Orange Tartan B Size",
+    "translation": "短款夹克：橙色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Tartan_Pink",
+    "original": "Cropped Jacket: Pink Tartan",
+    "translation": "短款夹克：粉色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Tartan_Pink_BSize",
+    "original": "Cropped Jacket: Pink Tartan B Size",
+    "translation": "短款夹克：粉色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Tartan_Purple",
+    "original": "Cropped Jacket: Purple Tartan",
+    "translation": "短款夹克：紫色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Tartan_Purple_BSize",
+    "original": "Cropped Jacket: Purple Tartan B Size",
+    "translation": "短款夹克：紫色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Tartan_Red",
+    "original": "Cropped Jacket: Red Tartan",
+    "translation": "短款夹克：红色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Tartan_Red_BSize",
+    "original": "Cropped Jacket: Red Tartan B Size",
+    "translation": "短款夹克：红色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Tartan_White",
+    "original": "Cropped Jacket: White Tartan",
+    "translation": "短款夹克：白色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket2_Tartan_White_BSize",
+    "original": "Cropped Jacket: White Tartan B Size",
+    "translation": "短款夹克：白色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Army",
+    "original": "Closed Cropped Jacket: Army",
+    "translation": "闭合短款夹克：军旅风",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Army_BSize",
+    "original": "Cropped Closed Jacket: Army B Size",
+    "translation": "闭合短款夹克：军旅风 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Bomber",
+    "original": "Closed Cropped Jacket: Bomber",
+    "translation": "闭合短款夹克：轰炸机夹克风",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Bomber_BSize",
+    "original": "Cropped Closed Jacket: Bomber B Size",
+    "translation": "闭合短款夹克：轰炸机夹克风 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Solid",
+    "original": "Closed Cropped Jacket: Solid",
+    "translation": "闭合短款夹克：纯色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Solid_BSize",
+    "original": "Cropped Closed Jacket: Solid B Size",
+    "translation": "闭合短款夹克：纯色 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Stamp1",
+    "original": "Closed Cropped Jacket: Ink Print",
+    "translation": "闭合短款夹克：墨印图案",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Stamp1_BSize",
+    "original": "Cropped Closed Jacket: Ink Print B Size",
+    "translation": "闭合短款夹克：墨印图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Stamp2",
+    "original": "Closed Cropped Jacket: Blur Print",
+    "translation": "闭合短款夹克：模糊图案",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Stamp2_BSize",
+    "original": "Cropped Closed Jacket: Blur Print B Size",
+    "translation": "闭合短款夹克：模糊图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Stamp3",
+    "original": "Closed Cropped Jacket: Oriental Print",
+    "translation": "闭合短款夹克：东方图案",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Stamp3_BSize",
+    "original": "Cropped Closed Jacket: Oriental Print B Size",
+    "translation": "闭合短款夹克：东方图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Stamp4",
+    "original": "Closed Cropped Jacket: Zebra Print",
+    "translation": "闭合短款夹克：斑马纹",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Stamp4_BSize",
+    "original": "Cropped Closed Jacket: Zebra Print B Size",
+    "translation": "闭合短款夹克：斑马纹 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Stamp5",
+    "original": "Closed Cropped Jacket: Leopard Print",
+    "translation": "闭合短款夹克：豹纹",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Stamp5_BSize",
+    "original": "Cropped Closed Jacket: Leopard Print B Size",
+    "translation": "闭合短款夹克：豹纹 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Stamp6",
+    "original": "Closed Cropped Jacket: Geometric Print",
+    "translation": "闭合短款夹克：几何图案",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Stamp6_BSize",
+    "original": "Cropped Closed Jacket: Geometric Print B Size",
+    "translation": "闭合短款夹克：几何图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Tartan_Black",
+    "original": "Closed Cropped Jacket: Black Tartan",
+    "translation": "闭合短款夹克：黑色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Tartan_Black_BSize",
+    "original": "Cropped Closed Jacket: Black Tartan B Size",
+    "translation": "闭合短款夹克：黑色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Tartan_Blue",
+    "original": "Closed Cropped Jacket: Blue Tartan",
+    "translation": "闭合短款夹克：蓝色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Tartan_Blue_BSize",
+    "original": "Cropped Closed Jacket: Blue Tartan B Size",
+    "translation": "闭合短款夹克：蓝色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Tartan_Green",
+    "original": "Closed Cropped Jacket: Green Tartan",
+    "translation": "闭合短款夹克：绿色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Tartan_Green_BSize",
+    "original": "Cropped Closed Jacket: Green Tartan B Size",
+    "translation": "闭合短款夹克：绿色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Tartan_Orange",
+    "original": "Closed Cropped Jacket: Orange Tartan",
+    "translation": "闭合短款夹克：橙色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Tartan_Orange_BSize",
+    "original": "Cropped Closed Jacket: Orange Tartan B Size",
+    "translation": "闭合短款夹克：橙色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Tartan_Pink",
+    "original": "Closed Cropped Jacket: Pink Tartan",
+    "translation": "闭合短款夹克：粉色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Tartan_Pink_BSize",
+    "original": "Cropped Closed Jacket: Pink Tartan B Size",
+    "translation": "闭合短款夹克：粉色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Tartan_Purple",
+    "original": "Closed Cropped Jacket: Purple Tartan",
+    "translation": "闭合短款夹克：紫色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Tartan_Purple_BSize",
+    "original": "Cropped Closed Jacket: Purple Tartan B Size",
+    "translation": "闭合短款夹克：紫色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Tartan_Red",
+    "original": "Closed Cropped Jacket: Red Tartan",
+    "translation": "闭合短款夹克：红色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Tartan_Red_BSize",
+    "original": "Cropped Closed Jacket: Red Tartan B Size",
+    "translation": "闭合短款夹克：红色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Tartan_White",
+    "original": "Closed Cropped Jacket: White Tartan",
+    "translation": "闭合短款夹克：白色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed2_Tartan_White_BSize",
+    "original": "Cropped Closed Jacket: White Tartan B Size",
+    "translation": "闭合短款夹克：白色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Army",
+    "original": "Closed Jacket: Army",
+    "translation": "闭合夹克：军旅风",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Army_BSize",
+    "original": "Closed Jacket: Army B Size",
+    "translation": "闭合夹克：军旅风 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Bomber",
+    "original": "Closed Jacket: Bomber",
+    "translation": "闭合夹克：轰炸机夹克风",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Bomber_BSize",
+    "original": "Closed Jacket: Bomber B Size",
+    "translation": "闭合夹克：轰炸机夹克风 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Solid",
+    "original": "Closed Jacket: Solid",
+    "translation": "闭合夹克：纯色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Solid_BSize",
+    "original": "Closed Jacket: Solid B Size",
+    "translation": "闭合夹克：纯色 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Stamp1",
+    "original": "Closed Jacket: Ink Print",
+    "translation": "闭合夹克：墨印图案",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Stamp1_BSize",
+    "original": "Closed Jacket: Ink Print B Size",
+    "translation": "闭合夹克：墨印图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Stamp2",
+    "original": "Closed Jacket: Blur Print",
+    "translation": "闭合夹克：模糊图案",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Stamp2_BSize",
+    "original": "Closed Jacket: Blur Print B Size",
+    "translation": "闭合夹克：模糊图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Stamp3",
+    "original": "Closed Jacket: Oriental Print",
+    "translation": "闭合夹克：东方图案",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Stamp3_BSize",
+    "original": "Closed Jacket: Oriental Print B Size",
+    "translation": "闭合夹克：东方图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Stamp4",
+    "original": "Closed Jacket: Zebra Print",
+    "translation": "闭合夹克：斑马纹",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Stamp4_BSize",
+    "original": "Closed Jacket: Zebra Print B Size",
+    "translation": "闭合夹克：斑马纹 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Stamp5",
+    "original": "Closed Jacket: Leopard Print",
+    "translation": "闭合夹克：豹纹",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Stamp5_BSize",
+    "original": "Closed Jacket: Leopard Print B Size",
+    "translation": "闭合夹克：豹纹 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Stamp6",
+    "original": "Closed Jacket: Geometric Print",
+    "translation": "闭合夹克：几何图案",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Stamp6_BSize",
+    "original": "Closed Jacket: Geometric Print B Size",
+    "translation": "闭合夹克：几何图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Tartan_Black",
+    "original": "Closed Jacket: Black Tartan",
+    "translation": "闭合夹克：黑色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Tartan_Black_BSize",
+    "original": "Closed Jacket: Black Tartan B Size",
+    "translation": "闭合夹克：黑色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Tartan_Blue",
+    "original": "Closed Jacket: Blue Tartan",
+    "translation": "闭合夹克：蓝色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Tartan_Blue_BSize",
+    "original": "Closed Jacket: Blue Tartan B Size",
+    "translation": "闭合夹克：蓝色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Tartan_Green",
+    "original": "Closed Jacket: Green Tartan",
+    "translation": "闭合夹克：绿色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Tartan_Green_BSize",
+    "original": "Closed Jacket: Green Tartan B Size",
+    "translation": "闭合夹克：绿色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Tartan_Orange",
+    "original": "Closed Jacket: Orange Tartan",
+    "translation": "闭合夹克：橙色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Tartan_Orange_BSize",
+    "original": "Closed Jacket: Orange Tartan B Size",
+    "translation": "闭合夹克：橙色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Tartan_Pink",
+    "original": "Closed Jacket: Pink Tartan",
+    "translation": "闭合夹克：粉色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Tartan_Pink_BSize",
+    "original": "Closed Jacket: Pink Tartan B Size",
+    "translation": "闭合夹克：粉色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Tartan_Purple",
+    "original": "Closed Jacket: Purple Tartan",
+    "translation": "闭合夹克：紫色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Tartan_Purple_BSize",
+    "original": "Closed Jacket: Purple Tartan B Size",
+    "translation": "闭合夹克：紫色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Tartan_Red",
+    "original": "Closed Jacket: Red Tartan",
+    "translation": "闭合夹克：红色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Tartan_Red_BSize",
+    "original": "Closed Jacket: Red Tartan B Size",
+    "translation": "闭合夹克：红色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Tartan_White",
+    "original": "Closed Jacket: White Tartan",
+    "translation": "闭合夹克：白色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_JacketClosed_Tartan_White_BSize",
+    "original": "Closed Jacket: White Tartan B Size",
+    "translation": "闭合夹克：白色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Army",
+    "original": "Jacket: Army",
+    "translation": "夹克：军旅风",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Army_BSize",
+    "original": "Jacket: Army B Size",
+    "translation": "夹克：军旅风 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Bomber",
+    "original": "Jacket: Bomber",
+    "translation": "夹克：轰炸机夹克风",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Bomber_BSize",
+    "original": "Jacket: Bomber B Size",
+    "translation": "夹克：轰炸机夹克风 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Solid",
+    "original": "Jacket: Solid",
+    "translation": "夹克：纯色",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Solid_BSize",
+    "original": "Jacket: Solid B Size",
+    "translation": "夹克：纯色 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Stamp1",
+    "original": "Jacket: Ink Print",
+    "translation": "夹克：墨印图案",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Stamp1_BSize",
+    "original": "Jacket: Ink Print B Size",
+    "translation": "夹克：墨印图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Stamp2",
+    "original": "Jacket: Blur Print",
+    "translation": "夹克：模糊图案",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Stamp2_BSize",
+    "original": "Jacket: Blur Print B Size",
+    "translation": "夹克：模糊图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Stamp3",
+    "original": "Jacket: Oriental Print",
+    "translation": "夹克：东方图案",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Stamp3_BSize",
+    "original": "Jacket: Oriental Print B Size",
+    "translation": "夹克：东方图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Stamp4",
+    "original": "Jacket: Zebra Print",
+    "translation": "夹克：斑马纹",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Stamp4_BSize",
+    "original": "Jacket: Zebra Print B Size",
+    "translation": "夹克：斑马纹 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Stamp5",
+    "original": "Jacket: Leopard Print",
+    "translation": "夹克：豹纹",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Stamp5_BSize",
+    "original": "Jacket: Leopard Print B Size",
+    "translation": "夹克：豹纹 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Stamp6",
+    "original": "Jacket: Geometric Print",
+    "translation": "夹克：几何图案",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Stamp6_BSize",
+    "original": "Jacket: Geometric Print B Size",
+    "translation": "夹克：几何图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Tartan_Black",
+    "original": "Jacket: Black Tartan",
+    "translation": "夹克：黑色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Tartan_Black_BSize",
+    "original": "Jacket: Black Tartan B Size",
+    "translation": "夹克：黑色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Tartan_Blue",
+    "original": "Jacket: Blue Tartan",
+    "translation": "夹克：蓝色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Tartan_Blue_BSize",
+    "original": "Jacket: Blue Tartan B Size",
+    "translation": "夹克：蓝色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Tartan_Green",
+    "original": "Jacket: Green Tartan",
+    "translation": "夹克：绿色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Tartan_Green_BSize",
+    "original": "Jacket: Green Tartan B Size",
+    "translation": "夹克：绿色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Tartan_Orange",
+    "original": "Jacket: Orange Tartan",
+    "translation": "夹克：橙色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Tartan_Orange_BSize",
+    "original": "Jacket: Orange Tartan B Size",
+    "translation": "夹克：橙色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Tartan_Pink",
+    "original": "Jacket: Pink Tartan",
+    "translation": "夹克：粉色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Tartan_Pink_BSize",
+    "original": "Jacket: Pink Tartan B Size",
+    "translation": "夹克：粉色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Tartan_Purple",
+    "original": "Jacket: Purple Tartan",
+    "translation": "夹克：紫色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Tartan_Purple_BSize",
+    "original": "Jacket: Purple Tartan B Size",
+    "translation": "夹克：紫色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Tartan_Red",
+    "original": "Jacket: Red Tartan",
+    "translation": "夹克：红色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Tartan_Red_BSize",
+    "original": "Jacket: Red Tartan B Size",
+    "translation": "夹克：红色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Tartan_White",
+    "original": "Jacket: White Tartan",
+    "translation": "夹克：白色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "BWardrobe.Top_Jacket_Tartan_White_BSize",
+    "original": "Jacket: White Tartan B Size",
+    "translation": "夹克：白色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_CapBack",
+    "original": "Wear Backwards",
+    "translation": "反戴",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_CapFront",
+    "original": "Wear Frontwards",
+    "translation": "正戴",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_CloseJacket",
+    "original": "Close Jacket",
+    "translation": "扣上夹克",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FullEarring",
+    "original": "Both ears",
+    "translation": "双耳",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_InvertEarring",
+    "original": "Invert Earring",
+    "translation": "反转耳环",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LeftEar",
+    "original": "Left ear",
+    "translation": "左耳",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LongerVersion",
+    "original": "Longer Version",
+    "translation": "长款",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_OpenJacket",
+    "original": "Open Jacket",
+    "translation": "解开夹克",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_PrescriptionLens",
+    "original": "Turn in Prescription Lens",
+    "translation": "更换为近视镜片",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RightEar",
+    "original": "Right ear",
+    "translation": "右耳",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ShorterVersionF",
+    "original": "Shorter Version (Female Only)",
+    "translation": "短款 (仅女性)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SolidLens",
+    "original": "Turn in Solid lens",
+    "translation": "更换为墨镜镜片",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Wear",
+    "original": "Wear",
+    "translation": "穿上",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Costume",
+    "original": "Costume",
+    "translation": "服装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Glowing",
+    "original": "Glowing",
+    "translation": "发光",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Costume_GhostBride",
+    "original": "Ghost Bride",
+    "translation": "鬼新娘",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Costume_GhostFiance",
+    "original": "Ghost Fiance",
+    "translation": "鬼新郎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Dress1_Long",
+    "original": "Long Dress",
+    "translation": "长裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Dress1_Long_Army",
+    "original": "Long Dress: Army",
+    "translation": "长裙：军旅风",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Dress1_Long_Denim",
+    "original": "Long Dress: Denim",
+    "translation": "长裙：牛仔布",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Dress1_Long_Silk",
+    "original": "Long Dress: Silk",
+    "translation": "长裙：丝绸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Dress1_Long_Stamp",
+    "original": "Long Dress: Stamp",
+    "translation": "长裙：印花",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Dress1_Long_Tartan",
+    "original": "Long Dress: Tartan",
+    "translation": "长裙：牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Dress1_Short",
+    "original": "Short Dress",
+    "translation": "短裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Dress1_Short_Army",
+    "original": "Short Dress: Army",
+    "translation": "短裙：军旅风",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Dress1_Short_Denim",
+    "original": "Short Dress: Denim",
+    "translation": "短裙：牛仔布",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Dress1_Short_Silk",
+    "original": "Short Dress: Silk",
+    "translation": "短裙：丝绸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Dress1_Short_Stamp",
+    "original": "Short Dress: Stamp",
+    "translation": "短裙：印花",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Dress1_Short_Tartan",
+    "original": "Short Dress: Tartan",
+    "translation": "短裙：牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Dress2_Long",
+    "original": "Sleeveless Long Dress",
+    "translation": "无袖长裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Dress2_Long_Army",
+    "original": "Sleeveless Long Dress: Army",
+    "translation": "无袖长裙：军旅风",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Dress2_Long_Denim",
+    "original": "Sleeveless Long Dress: Denim",
+    "translation": "无袖长裙：牛仔布",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Dress2_Long_Silk",
+    "original": "Sleeveless Long Dress: Silk",
+    "translation": "无袖长裙：丝绸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Dress2_Long_Stamp",
+    "original": "Sleeveless Long Dress: Stamp",
+    "translation": "无袖长裙：印花",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Dress2_Long_Tartan",
+    "original": "Sleeveless Long Dress: Tartan",
+    "translation": "无袖长裙：牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Dress2_Short",
+    "original": "Sleeveless Short Dress",
+    "translation": "无袖短裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Dress2_Short_Army",
+    "original": "Sleeveless Short Dress: Army",
+    "translation": "无袖短裙：军旅风",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Dress2_Short_Denim",
+    "original": "Sleeveless Short Dress: Denim",
+    "translation": "无袖短裙：牛仔布",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Dress2_Short_Silk",
+    "original": "Sleeveless Short Dress: Silk",
+    "translation": "无袖短裙：丝绸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Dress2_Short_Stamp",
+    "original": "Sleeveless Short Dress: Stamp",
+    "translation": "无袖短裙：印花",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Dress2_Short_Tartan",
+    "original": "Sleeveless Short Dress: Tartan",
+    "translation": "无袖短裙：牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Cash",
+    "original": "Earring: Cash",
+    "translation": "耳环：钞票",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Cash_L",
+    "original": "Earring Left: Cash",
+    "translation": "左耳环：钞票",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Cash_R",
+    "original": "Earring Right: Cash",
+    "translation": "右耳环：钞票",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Cross",
+    "original": "Earring: Cross",
+    "translation": "耳环：十字架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Cross_Inverted",
+    "original": "Earring: Cross Inverted",
+    "translation": "耳环：倒十字架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Cross_Inverted_L",
+    "original": "Earring: Inverted Cross Left",
+    "translation": "耳环：倒十字架 (左)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Cross_Inverted_R",
+    "original": "Earring: Inverted Cross Right",
+    "translation": "耳环：倒十字架 (右)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Cross_L",
+    "original": "Earring: Cross Left",
+    "translation": "耳环：十字架 (左)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Cross_R",
+    "original": "Earring: Cross Right",
+    "translation": "耳环：十字架 (右)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Dot",
+    "original": "Earring: Dot",
+    "translation": "耳环：圆点",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Dot_L",
+    "original": "Earring Left: Dot",
+    "translation": "左耳环：圆点",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Dot_R",
+    "original": "Earring Right: Dot",
+    "translation": "右耳环：圆点",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Dot_Triangle",
+    "original": "Earring: Dot Triangle",
+    "translation": "耳环：三角点",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Dot_Triangle_L",
+    "original": "Earring Left: Dot Triangle",
+    "translation": "左耳环：三角点",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Dot_Triangle_R",
+    "original": "Earring Right: Dot Triangle",
+    "translation": "右耳环：三角点",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Gun",
+    "original": "Earring: Gun",
+    "translation": "耳环：手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Gun_L",
+    "original": "Earring Left: Gun",
+    "translation": "左耳环：手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Gun_R",
+    "original": "Earring Right: Gun",
+    "translation": "右耳环：手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Heart",
+    "original": "Earring: Heart",
+    "translation": "耳环：心形",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Heart_L",
+    "original": "Earring Left: Heart",
+    "translation": "左耳环：心形",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Heart_R",
+    "original": "Earring Right: Heart",
+    "translation": "右耳环：心形",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Hoop",
+    "original": "Earring: Hoop",
+    "translation": "耳环：圆环",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Hoop_L",
+    "original": "Earring Left: Hoop",
+    "translation": "左耳环：圆环",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Hoop_R",
+    "original": "Earring Right: Hoop",
+    "translation": "右耳环：圆环",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Lightning1",
+    "original": "Earring: Lightning 1",
+    "translation": "耳环：闪电1",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Lightning1_L",
+    "original": "Earring Left: Lightning 1",
+    "translation": "左耳环：闪电1",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Lightning1_R",
+    "original": "Earring Right: Lightning 1",
+    "translation": "右耳环：闪电1",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Lightning2",
+    "original": "Earring: Lightning 2",
+    "translation": "耳环：闪电2",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Lightning2_L",
+    "original": "Earring Left: Lightning 2",
+    "translation": "左耳环：闪电2",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Lightning2_R",
+    "original": "Earring Right: Lightning 2",
+    "translation": "右耳环：闪电2",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Pillar",
+    "original": "Earring: Pillar",
+    "translation": "耳环：柱形",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Pillar_L",
+    "original": "Earring Left: Pillar",
+    "translation": "左耳环：柱形",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Pillar_R",
+    "original": "Earring Right: Pillar",
+    "translation": "右耳环：柱形",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Triangle",
+    "original": "Earring: Triangle",
+    "translation": "耳环：三角形",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_TriangleClosed",
+    "original": "Earring: Triangle Closed",
+    "translation": "耳环：实心三角形",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_TriangleClosed_L",
+    "original": "Earring Left: Triangle Closed",
+    "translation": "左耳环：实心三角形",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_TriangleClosed_R",
+    "original": "Earring Right: Triangle Closed",
+    "translation": "右耳环：实心三角形",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Triangle_L",
+    "original": "Earring Left: Triangle",
+    "translation": "左耳环：三角形",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_Triangle_R",
+    "original": "Earring Right: Triangle",
+    "translation": "右耳环：三角形",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_X",
+    "original": "Earring: X",
+    "translation": "耳环：X形",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_X_L",
+    "original": "Earring Left: X",
+    "translation": "左耳环：X形",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Earring_X_R",
+    "original": "Earring Right: X",
+    "translation": "右耳环：X形",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Eyeglasses_Aviator",
+    "original": "Prescription Aviator Glasses",
+    "translation": "近视飞行员眼镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Eyeglasses_Aviator_Black",
+    "original": "Aviator Prescription Glasses: Black",
+    "translation": "近视飞行员眼镜：黑色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Eyeglasses_Aviator_Gold",
+    "original": "Aviator Prescription Glasses: Gold",
+    "translation": "近视飞行员眼镜：金色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Eyeglasses_Aviator_Silver",
+    "original": "Aviator Prescription Glasses: Silver",
+    "translation": "近视飞行员眼镜：银色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Eyeglasses_Circle",
+    "original": "Circular Prescription Glasses",
+    "translation": "近视圆形眼镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Eyeglasses_Circle_Black",
+    "original": "Circular Prescription Glasses: Black",
+    "translation": "近视圆形眼镜：黑色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Eyeglasses_Circle_Gold",
+    "original": "Circular Prescription Glasses: Gold",
+    "translation": "近视圆形眼镜：金色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Eyeglasses_Circle_Silver",
+    "original": "Circular Prescription Glasses: Silver",
+    "translation": "近视圆形眼镜：银色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Eyeglasses_Cool",
+    "original": "Prescription Polarized Glasses",
+    "translation": "近视偏光眼镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Eyeglasses_Cool_Black",
+    "original": "Polarized Prescription Glasses: Black",
+    "translation": "近视偏光眼镜：黑色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Eyeglasses_Cool_Gold",
+    "original": "Polarized Prescription Glasses: Gold",
+    "translation": "近视偏光眼镜：金色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Eyeglasses_Cool_Silver",
+    "original": "Polarized Prescription Glasses: Silver",
+    "translation": "近视偏光眼镜：银色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Eyeglasses_Round",
+    "original": "Round Prescription Glasses",
+    "translation": "近视圆框眼镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Eyeglasses_Round_Black",
+    "original": "Round Prescription Glasses: Black",
+    "translation": "近视圆框眼镜：黑色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Eyeglasses_Round_Gold",
+    "original": "Round Prescription Glasses: Gold",
+    "translation": "近视圆框眼镜：金色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Eyeglasses_Round_Silver",
+    "original": "Round Prescription Glasses: Silver",
+    "translation": "近视圆框眼镜：银色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.GhostKnife",
+    "original": "Ghost Knife",
+    "translation": "幽灵小刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Glasses_Aviator",
+    "original": "Aviator Glasses",
+    "translation": "飞行员眼镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Glasses_Aviator_Black",
+    "original": "Aviator Glasses: Black",
+    "translation": "飞行员眼镜：黑色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Glasses_Aviator_Gold",
+    "original": "Aviator Glasses: Gold",
+    "translation": "飞行员眼镜：金色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Glasses_Aviator_Silver",
+    "original": "Aviator Glasses: Silver",
+    "translation": "飞行员眼镜：银色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Glasses_Circle",
+    "original": "Circle Glasses",
+    "translation": "圆形眼镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Glasses_Circle_Black",
+    "original": "Circle Glasses: Black",
+    "translation": "圆形眼镜：黑色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Glasses_Circle_Gold",
+    "original": "Circle Glasses: Gold",
+    "translation": "圆形眼镜：金色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Glasses_Circle_Silver",
+    "original": "Circle Glasses: Silver",
+    "translation": "圆形眼镜：银色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Glasses_Cool",
+    "original": "Polarized Glasses",
+    "translation": "偏光眼镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Glasses_Cool_Black",
+    "original": "Polarized Glasses: Black",
+    "translation": "偏光眼镜：黑色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Glasses_Cool_Gold",
+    "original": "Polarized Glasses: Gold",
+    "translation": "偏光眼镜：金色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Glasses_Cool_Silver",
+    "original": "Polarized Glasses: Silver",
+    "translation": "偏光眼镜：银色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Glasses_Party",
+    "original": "Party Glasses",
+    "translation": "派对眼镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Glasses_Pixel",
+    "original": "Pixel Glasses",
+    "translation": "像素眼镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Glasses_Round",
+    "original": "Round Glasses",
+    "translation": "圆框眼镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Glasses_Round_Black",
+    "original": "Round Glasses: Black",
+    "translation": "圆框眼镜：黑色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Glasses_Round_Gold",
+    "original": "Round Glasses: Gold",
+    "translation": "圆框眼镜：金色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Glasses_Round_Silver",
+    "original": "Round Glasses: Silver",
+    "translation": "圆框眼镜：银色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Hat_Cap_Casual",
+    "original": "Casual Cap",
+    "translation": "休闲帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Hat_Cap_Casual_Reverse",
+    "original": "Casual Cap",
+    "translation": "休闲帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Pants1",
+    "original": "Pants",
+    "translation": "长裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Pants1_Army",
+    "original": "Pants: Army",
+    "translation": "长裤 (军旅风)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Pants1_Basic",
+    "original": "Denim Jeans",
+    "translation": "牛仔裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Pants1_Silk",
+    "original": "Pants: Silk",
+    "translation": "长裤 (丝绸)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Short1",
+    "original": "Shorts",
+    "translation": "短裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Short1_Basic",
+    "original": "Shorts: Basic",
+    "translation": "短裤：基础款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Short1_Camo",
+    "original": "Shorts: Camo",
+    "translation": "短裤：迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Short1_Denim",
+    "original": "Shorts: Denim",
+    "translation": "短裤：牛仔布",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Short1_Silk",
+    "original": "Shorts: Silk",
+    "translation": "短裤：丝绸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Short1_Tartan",
+    "original": "Shorts: Tartan",
+    "translation": "短裤：牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Short2",
+    "original": "Short Shorts",
+    "translation": "超短裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Short2_Basic",
+    "original": "Short Shorts: Basic",
+    "translation": "超短裤：基础款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Short2_Camo",
+    "original": "Short Shorts: Camo",
+    "translation": "超短裤：迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Short2_Denim",
+    "original": "Short Shorts: Denim",
+    "translation": "超短裤：牛仔布",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Short2_Silk",
+    "original": "Short Shorts: Silk",
+    "translation": "超短裤：丝绸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Short2_Tartan",
+    "original": "Short Shorts: Tartan",
+    "translation": "超短裤：牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Short3",
+    "original": "Large Shorts",
+    "translation": "宽松短裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Short3_Basic",
+    "original": "Large Shorts: Basic",
+    "translation": "宽松短裤：基础款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Short3_Camo",
+    "original": "Large Shorts: Camo",
+    "translation": "宽松短裤：迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Short3_Denim",
+    "original": "Large Shorts: Denim",
+    "translation": "宽松短裤：牛仔布",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Short3_Silk",
+    "original": "Large Shorts: Silk",
+    "translation": "宽松短裤：丝绸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Short3_Tartan",
+    "original": "Large Shorts: Tartan",
+    "translation": "宽松短裤：牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Short_Boxer1",
+    "original": "Boxing Shorts",
+    "translation": "拳击短裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Short_Boxer1_Basic",
+    "original": "Boxing Shorts: Basic",
+    "translation": "拳击短裤：基础款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Short_Boxer1_Camo",
+    "original": "Boxing Shorts: Camo",
+    "translation": "拳击短裤：迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Short_Boxer1_Sport",
+    "original": "Boxing Shorts: Sport",
+    "translation": "拳击短裤：运动款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Short_Boxer2",
+    "original": "Short Boxing Shorts",
+    "translation": "短款拳击短裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Short_Boxer2_Basic",
+    "original": "Short Boxing Shorts: Basic",
+    "translation": "短款拳击短裤：基础款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Short_Boxer2_Camo",
+    "original": "Short Boxing Shorts: Camo",
+    "translation": "短款拳击短裤：迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Legs_Short_Boxer2_Sport",
+    "original": "Short Boxing Shorts: Sport",
+    "translation": "短款拳击短裤：运动款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Necklace_Basic",
+    "original": "Necklace: Basic",
+    "translation": "项链：基础款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Necklace_Pendant_Cash",
+    "original": "Necklace Pendant: Cash",
+    "translation": "项链吊坠：钞票",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Necklace_Pendant_Cross",
+    "original": "Necklace Pendant: Cross",
+    "translation": "项链吊坠：十字架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Necklace_Pendant_Gun",
+    "original": "Necklace Pendant: Gun",
+    "translation": "项链吊坠：手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Necklace_Pendant_Heart",
+    "original": "Necklace Pendant: Heart",
+    "translation": "项链吊坠：心形",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Necklace_Pendant_Lightning1",
+    "original": "Necklace Pendant: Lightning1",
+    "translation": "项链吊坠：闪电1",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Necklace_Pendant_Lightning2",
+    "original": "Necklace Pendant: Lightning2",
+    "translation": "项链吊坠：闪电2",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Necklace_Pendant_Pillar",
+    "original": "Necklace Pendant: Pillar",
+    "translation": "项链吊坠：柱形",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Necklace_Pendant_Triforce",
+    "original": "Necklace Pendant: Triforce",
+    "translation": "项链吊坠：三角力量",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Necklace_Pendant_X",
+    "original": "Necklace Pendant: X",
+    "translation": "项链吊坠：X形",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Piercing_Cross",
+    "original": "Piercing Cross",
+    "translation": "十字架脐环",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Piercing_Cross_Large",
+    "original": "Piercing Cross Large",
+    "translation": "大号十字架脐环",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Piercing_Round",
+    "original": "Piercing Round",
+    "translation": "圆形脐环",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1",
+    "original": "Cropped Sweater",
+    "translation": "露脐毛衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Army",
+    "original": "Cropped Sweater: Army",
+    "translation": "露脐毛衣：军旅风",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Army_BSize",
+    "original": "Cropped Sweater: Army B Size",
+    "translation": "露脐毛衣：军旅风 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_BaseTartan",
+    "original": "Tartan Cropped Sweater",
+    "translation": "牛仔格子露脐毛衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Bomber",
+    "original": "Cropped Sweater: Bomber",
+    "translation": "露脐毛衣：轰炸机夹克风",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Bomber_BSize",
+    "original": "Cropped Sweater: Bomber B Size",
+    "translation": "露脐毛衣：轰炸机夹克风 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Solid",
+    "original": "Cropped Sweater: Solid",
+    "translation": "露脐毛衣：纯色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Solid_BSize",
+    "original": "Cropped Sweater: Solid B Size",
+    "translation": "露脐毛衣：纯色 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Stamp1",
+    "original": "Cropped Sweater: Ink Print",
+    "translation": "露脐毛衣：墨印图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Stamp1_BSize",
+    "original": "Cropped Sweater: Ink Print B Size",
+    "translation": "露脐毛衣：墨印图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Stamp2",
+    "original": "Cropped Sweater: Blur Print",
+    "translation": "露脐毛衣：模糊图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Stamp2_BSize",
+    "original": "Cropped Sweater: Blur Print B Size",
+    "translation": "露脐毛衣：模糊图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Stamp3",
+    "original": "Cropped Sweater: Oriental Print",
+    "translation": "露脐毛衣：东方图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Stamp3_BSize",
+    "original": "Cropped Sweater: Oriental Print B Size",
+    "translation": "露脐毛衣：东方图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Stamp4",
+    "original": "Cropped Sweater: Zebra Print",
+    "translation": "露脐毛衣：斑马纹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Stamp4_BSize",
+    "original": "Cropped Sweater: Zebra Print B Size",
+    "translation": "露脐毛衣：斑马纹 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Stamp5",
+    "original": "Cropped Sweater: Leopard Print",
+    "translation": "露脐毛衣：豹纹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Stamp5_BSize",
+    "original": "Cropped Sweater: Leopard Print B Size",
+    "translation": "露脐毛衣：豹纹 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Stamp6",
+    "original": "Cropped Sweater: Geometry Print",
+    "translation": "露脐毛衣：几何图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Stamp6_BSize",
+    "original": "Cropped Sweater: Geometry Print B Size",
+    "translation": "露脐毛衣：几何图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Tartan",
+    "original": "Cropped Sweater: Tartan",
+    "translation": "露脐毛衣：牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Tartan_BSize",
+    "original": "Cropped Sweater: Tartan B Size",
+    "translation": "露脐毛衣：牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Tartan_Black",
+    "original": "Cropped Sweater: Tartan Black",
+    "translation": "露脐毛衣：黑色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Tartan_Black_BSize",
+    "original": "Cropped Sweater: Tartan Black B Size",
+    "translation": "露脐毛衣：黑色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Tartan_Blue",
+    "original": "Cropped Sweater: Tartan Blue",
+    "translation": "露脐毛衣：蓝色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Tartan_Blue_BSize",
+    "original": "Cropped Sweater: Tartan Blue B Size",
+    "translation": "露脐毛衣：蓝色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Tartan_Green",
+    "original": "Cropped Sweater: Tartan Green",
+    "translation": "露脐毛衣：绿色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Tartan_Green_BSize",
+    "original": "Cropped Sweater: Tartan Green B Size",
+    "translation": "露脐毛衣：绿色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Tartan_Leather",
+    "original": "Cropped Sweater: Tartan Leather",
+    "translation": "露脐毛衣：皮革牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Tartan_Leather_BSize",
+    "original": "Cropped Sweater: Tartan Leather B Size",
+    "translation": "露脐毛衣：皮革牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Tartan_Orange",
+    "original": "Cropped Sweater: Tartan Orange",
+    "translation": "露脐毛衣：橙色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Tartan_Orange_BSize",
+    "original": "Cropped Sweater: Tartan Orange B Size",
+    "translation": "露脐毛衣：橙色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Tartan_Pink",
+    "original": "Cropped Sweater: Tartan Pink",
+    "translation": "露脐毛衣：粉色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Tartan_Pink_BSize",
+    "original": "Cropped Sweater: Tartan Pink B Size",
+    "translation": "露脐毛衣：粉色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Tartan_Purple",
+    "original": "Cropped Sweater: Tartan Purple",
+    "translation": "露脐毛衣：紫色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Tartan_Purple_BSize",
+    "original": "Cropped Sweater: Tartan Purple B Size",
+    "translation": "露脐毛衣：紫色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Tartan_Red",
+    "original": "Cropped Sweater: Tartan Red",
+    "translation": "露脐毛衣：红色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Tartan_Red_BSize",
+    "original": "Cropped Sweater: Tartan Red B Size",
+    "translation": "露脐毛衣：红色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Tartan_White",
+    "original": "Cropped Sweater: Tartan White",
+    "translation": "露脐毛衣：白色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped1_Tartan_White_BSize",
+    "original": "Cropped Sweater: Tartan White B Size",
+    "translation": "露脐毛衣：白色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2",
+    "original": "Sleeveless Cropped Sweater",
+    "translation": "无袖露脐毛衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Army",
+    "original": "Cropped Sweater: Army",
+    "translation": "露脐毛衣：军旅风",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Army_BSize",
+    "original": "Cropped Sweater: Army B Size",
+    "translation": "露脐毛衣：军旅风 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_BaseTartan",
+    "original": "Tartan Sleeveless Cropped Sweater",
+    "translation": "牛仔格子无袖露脐毛衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Bomber",
+    "original": "Cropped Sweater: Bomber",
+    "translation": "露脐毛衣：轰炸机夹克风",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Bomber_BSize",
+    "original": "Cropped Sweater: Bomber B Size",
+    "translation": "露脐毛衣：轰炸机夹克风 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Solid",
+    "original": "Cropped Sweater: Solid",
+    "translation": "露脐毛衣：纯色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Solid_BSize",
+    "original": "Cropped Sweater: Solid B Size",
+    "translation": "露脐毛衣：纯色 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Stamp1",
+    "original": "Cropped Sweater: Ink Print",
+    "translation": "露脐毛衣：墨印图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Stamp1_BSize",
+    "original": "Cropped Sweater: Ink Print B Size",
+    "translation": "露脐毛衣：墨印图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Stamp2",
+    "original": "Cropped Sweater: Blur Print",
+    "translation": "露脐毛衣：模糊图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Stamp2_BSize",
+    "original": "Cropped Sweater: Blur Print B Size",
+    "translation": "露脐毛衣：模糊图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Stamp3",
+    "original": "Cropped Sweater: Oriental Print",
+    "translation": "露脐毛衣：东方图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Stamp3_BSize",
+    "original": "Cropped Sweater: Oriental Print B Size",
+    "translation": "露脐毛衣：东方图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Stamp4",
+    "original": "Cropped Sweater: Zebra Print",
+    "translation": "露脐毛衣：斑马纹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Stamp4_BSize",
+    "original": "Cropped Sweater: Zebra Print B Size",
+    "translation": "露脐毛衣：斑马纹 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Stamp5",
+    "original": "Cropped Sweater: Leopard Print",
+    "translation": "露脐毛衣：豹纹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Stamp5_BSize",
+    "original": "Cropped Sweater: Leopard Print B Size",
+    "translation": "露脐毛衣：豹纹 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Stamp6",
+    "original": "Cropped Sweater: Geometry Print",
+    "translation": "露脐毛衣：几何图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Stamp6_BSize",
+    "original": "Cropped Sweater: Geometry Print B Size",
+    "translation": "露脐毛衣：几何图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Tartan",
+    "original": "Cropped Sweater: Tartan",
+    "translation": "露脐毛衣：牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Tartan_BSize",
+    "original": "Cropped Sweater: Tartan B Size",
+    "translation": "露脐毛衣：牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Tartan_Black",
+    "original": "Cropped Sweater: Tartan Black",
+    "translation": "露脐毛衣：黑色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Tartan_Black_BSize",
+    "original": "Cropped Sweater: Tartan Black B Size",
+    "translation": "露脐毛衣：黑色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Tartan_Blue",
+    "original": "Cropped Sweater: Tartan Blue",
+    "translation": "露脐毛衣：蓝色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Tartan_Blue_BSize",
+    "original": "Cropped Sweater: Tartan Blue B Size",
+    "translation": "露脐毛衣：蓝色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Tartan_Green",
+    "original": "Cropped Sweater: Tartan Green",
+    "translation": "露脐毛衣：绿色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Tartan_Green_BSize",
+    "original": "Cropped Sweater: Tartan Green B Size",
+    "translation": "露脐毛衣：绿色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Tartan_Leather",
+    "original": "Cropped Sweater: Tartan Leather",
+    "translation": "露脐毛衣：皮革牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Tartan_Leather_BSize",
+    "original": "Cropped Sweater: Tartan Leather B Size",
+    "translation": "露脐毛衣：皮革牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Tartan_Orange",
+    "original": "Cropped Sweater: Tartan Orange",
+    "translation": "露脐毛衣：橙色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Tartan_Orange_BSize",
+    "original": "Cropped Sweater: Tartan Orange B Size",
+    "translation": "露脐毛衣：橙色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Tartan_Pink",
+    "original": "Cropped Sweater: Tartan Pink",
+    "translation": "露脐毛衣：粉色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Tartan_Pink_BSize",
+    "original": "Cropped Sweater: Tartan Pink B Size",
+    "translation": "露脐毛衣：粉色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Tartan_Purple",
+    "original": "Cropped Sweater: Tartan Purple",
+    "translation": "露脐毛衣：紫色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Tartan_Purple_BSize",
+    "original": "Cropped Sweater: Tartan Purple B Size",
+    "translation": "露脐毛衣：紫色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Tartan_Red",
+    "original": "Cropped Sweater: Tartan Red",
+    "translation": "露脐毛衣：红色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Tartan_Red_BSize",
+    "original": "Cropped Sweater: Tartan Red B Size",
+    "translation": "露脐毛衣：红色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Tartan_White",
+    "original": "Cropped Sweater: Tartan White",
+    "translation": "露脐毛衣：白色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Cropped2_Tartan_White_BSize",
+    "original": "Cropped Sweater: Tartan White B Size",
+    "translation": "露脐毛衣：白色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket",
+    "original": "Jacket",
+    "translation": "夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2",
+    "original": "Cropped Jacket",
+    "translation": "短款夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Army",
+    "original": "Jacket Cropped: Army",
+    "translation": "短款夹克：军旅风",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Army_BSize",
+    "original": "Jacket Cropped: Army B Size",
+    "translation": "短款夹克：军旅风 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Bomber",
+    "original": "Jacket Cropped: Bomber",
+    "translation": "短款夹克：轰炸机夹克风",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Bomber_BSize",
+    "original": "Jacket Cropped: Bomber B Size",
+    "translation": "短款夹克：轰炸机夹克风 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_OnlyBlack",
+    "original": "Cropped Jacket: Tartan Black",
+    "translation": "短款夹克：黑色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_OnlyGreen",
+    "original": "Cropped Jacket: Tartan Green",
+    "translation": "短款夹克：绿色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_OnlyOrange",
+    "original": "Cropped Jacket: Tartan Orange",
+    "translation": "短款夹克：橙色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_OnlyPurple",
+    "original": "Cropped Jacket: Tartan Purple",
+    "translation": "短款夹克：紫色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_OnlyWhite",
+    "original": "Cropped Jacket: Tartan White",
+    "translation": "短款夹克：白色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Solid",
+    "original": "Jacket Cropped: Solid",
+    "translation": "短款夹克：纯色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Solid_BSize",
+    "original": "Jacket Cropped: Solid B Size",
+    "translation": "短款夹克：纯色 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Stamp1",
+    "original": "Jacket Cropped: Ink Print",
+    "translation": "短款夹克：墨印图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Stamp1_BSize",
+    "original": "Jacket Cropped: Blur Print B Size",
+    "translation": "短款夹克：模糊图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Stamp2",
+    "original": "Jacket Cropped: Blur Print",
+    "translation": "短款夹克：模糊图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Stamp2_BSize",
+    "original": "Jacket Cropped: Blur Print B Size",
+    "translation": "短款夹克：模糊图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Stamp3",
+    "original": "Jacket Cropped: Oriental Print",
+    "translation": "短款夹克：东方图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Stamp3_BSize",
+    "original": "Jacket Cropped: Oriental Print B Size",
+    "translation": "短款夹克：东方图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Stamp4",
+    "original": "Jacket Cropped: Zebra Print",
+    "translation": "短款夹克：斑马纹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Stamp4_BSize",
+    "original": "Jacket Cropped: Zebra Print B Size",
+    "translation": "短款夹克：斑马纹 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Stamp5",
+    "original": "Jacket Cropped: Leopard Print",
+    "translation": "短款夹克：豹纹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Stamp5_BSize",
+    "original": "Jacket Cropped: Leopard Print B Size",
+    "translation": "短款夹克：豹纹 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Stamp6",
+    "original": "Jacket Cropped: Geometric Print",
+    "translation": "短款夹克：几何图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Stamp6_BSize",
+    "original": "Jacket Cropped: Geometric Print B Size",
+    "translation": "短款夹克：几何图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Tartan",
+    "original": "Cropped Jacket: Tartan",
+    "translation": "短款夹克：牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Tartan_Black",
+    "original": "Jacket Cropped: Tartan Black",
+    "translation": "短款夹克：黑色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Tartan_Black_BSize",
+    "original": "Jacket Cropped: Tartan Black B Size",
+    "translation": "短款夹克：黑色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Tartan_Blue",
+    "original": "Jacket Cropped: Tartan Blue",
+    "translation": "短款夹克：蓝色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Tartan_Blue_BSize",
+    "original": "Jacket Cropped: Tartan Blue B Size",
+    "translation": "短款夹克：蓝色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Tartan_Green",
+    "original": "Jacket Cropped: Tartan Green",
+    "translation": "短款夹克：绿色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Tartan_Green_BSize",
+    "original": "Jacket Cropped: Tartan Green B Size",
+    "translation": "短款夹克：绿色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Tartan_Orange",
+    "original": "Jacket Cropped: Tartan Orange",
+    "translation": "短款夹克：橙色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Tartan_Orange_BSize",
+    "original": "Jacket Cropped: Tartan Orange B Size",
+    "translation": "短款夹克：橙色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Tartan_Pink",
+    "original": "Jacket Cropped: Tartan Pink",
+    "translation": "短款夹克：粉色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Tartan_Pink_BSize",
+    "original": "Jacket Cropped: Tartan Pink B Size",
+    "translation": "短款夹克：粉色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Tartan_Purple",
+    "original": "Jacket Cropped: Tartan Purple",
+    "translation": "短款夹克：紫色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Tartan_Purple_BSize",
+    "original": "Jacket Cropped: Tartan Purple B Size",
+    "translation": "短款夹克：紫色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Tartan_Red",
+    "original": "Jacket Cropped: Tartan Red",
+    "translation": "短款夹克：红色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Tartan_Red_BSize",
+    "original": "Jacket Cropped: Tartan Red B Size",
+    "translation": "短款夹克：红色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Tartan_White",
+    "original": "Jacket Cropped: Tartan White",
+    "translation": "短款夹克：白色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket2_Tartan_White_BSize",
+    "original": "Jacket Cropped: Tartan White B Size",
+    "translation": "短款夹克：白色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed",
+    "original": "Jacket Closed",
+    "translation": "闭合夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2",
+    "original": "Cropped Jacket Closed",
+    "translation": "闭合短款夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Army",
+    "original": "Jacket Cropped Closed: Army",
+    "translation": "闭合短款夹克：军旅风",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Army_BSize",
+    "original": "Jacket Cropped Closed: Army B Size",
+    "translation": "闭合短款夹克：军旅风 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Bomber",
+    "original": "Jacket Cropped Closed: Bomber",
+    "translation": "闭合短款夹克：轰炸机夹克风",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Bomber_BSize",
+    "original": "Jacket Cropped Closed: Bomber B Size",
+    "translation": "闭合短款夹克：轰炸机夹克风 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_OnlyBlack",
+    "original": "Cropped Jacket Closed: Tartan Black",
+    "translation": "闭合短款夹克：黑色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_OnlyGreen",
+    "original": "Cropped Jacket Closed: Tartan Green",
+    "translation": "闭合短款夹克：绿色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_OnlyOrange",
+    "original": "Cropped Jacket Closed: Tartan Orange",
+    "translation": "闭合短款夹克：橙色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_OnlyPurple",
+    "original": "Cropped Jacket Closed: Tartan Purple",
+    "translation": "闭合短款夹克：紫色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_OnlyWhite",
+    "original": "Cropped Jacket Closed: Tartan White",
+    "translation": "闭合短款夹克：白色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Solid",
+    "original": "Jacket Cropped Closed: Solid",
+    "translation": "闭合短款夹克：纯色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Solid_BSize",
+    "original": "Jacket Cropped Closed: Solid B Size",
+    "translation": "闭合短款夹克：纯色 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Stamp1",
+    "original": "Jacket Cropped Closed: Blur Print",
+    "translation": "闭合短款夹克：模糊图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Stamp1_BSize",
+    "original": "Jacket Cropped Closed: Blur Print B Size",
+    "translation": "闭合短款夹к：模糊图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Stamp2",
+    "original": "Jacket Cropped Closed: Blur Print",
+    "translation": "闭合短款夹克：模糊图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Stamp2_BSize",
+    "original": "Jacket Cropped Closed: Blur Print B Size",
+    "translation": "闭合短款夹克：模糊图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Stamp3",
+    "original": "Jacket Cropped Closed: Oriental Print",
+    "translation": "闭合短款夹克：东方图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Stamp3_BSize",
+    "original": "Jacket Cropped Closed: Oriental Print B Size",
+    "translation": "闭合短款夹克：东方图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Stamp4",
+    "original": "Jacket Cropped Closed: Zebra Print",
+    "translation": "闭合短款夹克：斑马纹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Stamp4_BSize",
+    "original": "Jacket Cropped Closed: Zebra Print B Size",
+    "translation": "闭合短款夹克：斑马纹 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Stamp5",
+    "original": "Jacket Cropped Closed: Leopard Print",
+    "translation": "闭合短款夹克：豹纹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Stamp5_BSize",
+    "original": "Jacket Cropped Closed: Leopard Print B Size",
+    "translation": "闭合短款夹克：豹纹 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Stamp6",
+    "original": "Jacket Cropped Closed: Geometric Print",
+    "translation": "闭合短款夹克：几何图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Stamp6_BSize",
+    "original": "Jacket Cropped Closed: Geometric Print B Size",
+    "translation": "闭合短款夹克：几何图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Tartan",
+    "original": "Cropped Jacket Closed: Tartan",
+    "translation": "闭合短款夹克：牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Tartan_Black",
+    "original": "Jacket Cropped Closed: Tartan Black",
+    "translation": "闭合短款夹克：黑色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Tartan_Black_BSize",
+    "original": "Jacket Cropped Closed: Tartan Black B Size",
+    "translation": "闭合短款夹克：黑色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Tartan_Blue",
+    "original": "Jacket Cropped Closed: Tartan Blue",
+    "translation": "闭合短款夹克：蓝色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Tartan_Blue_BSize",
+    "original": "Jacket Cropped Closed: Tartan Blue B Size",
+    "translation": "闭合短款夹克：蓝色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Tartan_Green",
+    "original": "Jacket Cropped Closed: Tartan Green",
+    "translation": "闭合短款夹克：绿色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Tartan_Green_BSize",
+    "original": "Jacket Cropped Closed: Tartan Green B Size",
+    "translation": "闭合短款夹克：绿色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Tartan_Orange",
+    "original": "Jacket Cropped Closed: Tartan Orange",
+    "translation": "闭合短款夹克：橙色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Tartan_Orange_BSize",
+    "original": "Jacket Cropped Closed: Tartan Orange B Size",
+    "translation": "闭合短款夹克：橙色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Tartan_Pink",
+    "original": "Jacket Cropped Closed: Tartan Pink",
+    "translation": "闭合短款夹克：粉色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Tartan_Pink_BSize",
+    "original": "Jacket Cropped Closed: Tartan Pink B Size",
+    "translation": "闭合短款夹克：粉色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Tartan_Purple",
+    "original": "Jacket Cropped Closed: Tartan Purple",
+    "translation": "闭合短款夹克：紫色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Tartan_Purple_BSize",
+    "original": "Jacket Cropped Closed: Tartan Purple B Size",
+    "translation": "闭合短款夹克：紫色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Tartan_Red",
+    "original": "Jacket Cropped Closed: Tartan Red",
+    "translation": "闭合短款夹克：红色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Tartan_Red_BSize",
+    "original": "Jacket Cropped Closed: Tartan Red B Size",
+    "translation": "闭合短款夹克：红色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Tartan_White",
+    "original": "Jacket Cropped Closed: Tartan White",
+    "translation": "闭合短款夹克：白色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed2_Tartan_White_BSize",
+    "original": "Jacket Cropped Closed: Tartan White B Size",
+    "translation": "闭合短款夹克：白色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Army",
+    "original": "Jacket Closed: Army",
+    "translation": "闭合夹克：军旅风",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Army_BSize",
+    "original": "Jacket Closed: Army B Size",
+    "translation": "闭合夹克：军旅风 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Bomber",
+    "original": "Jacket Closed: Bomber",
+    "translation": "闭合夹克：轰炸机夹克风",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Bomber_BSize",
+    "original": "Jacket Closed: Bomber B Size",
+    "translation": "闭合夹克：轰炸机夹克风 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_OnlyBlack",
+    "original": "Jacket Closed: Tartan Black",
+    "translation": "闭合夹克：黑色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_OnlyGreen",
+    "original": "Jacket Closed: Tartan Green",
+    "translation": "闭合夹克：绿色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_OnlyOrange",
+    "original": "Jacket Closed: Tartan Orange",
+    "translation": "闭合夹克：橙色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_OnlyPurple",
+    "original": "Jacket Closed: Tartan Purple",
+    "translation": "闭合夹克：紫色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_OnlyWhite",
+    "original": "Jacket Closed: Tartan White",
+    "translation": "闭合夹克：白色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Solid",
+    "original": "Jacket Closed: Solid",
+    "translation": "闭合夹克：纯色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Solid_BSize",
+    "original": "Jacket Closed: Solid B Size",
+    "translation": "闭合夹克：纯色 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Stamp1",
+    "original": "Jacket Closed: Ink Print",
+    "translation": "闭合夹克：墨印图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Stamp1_BSize",
+    "original": "Jacket Closed: Ink Print B Size",
+    "translation": "闭合夹克：墨印图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Stamp2",
+    "original": "Jacket Closed: Blur Print",
+    "translation": "闭合夹克：模糊图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Stamp2_BSize",
+    "original": "Jacket Closed: Blur Print B Size",
+    "translation": "闭合夹克：模糊图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Stamp3",
+    "original": "Jacket Closed: Oriental Print",
+    "translation": "闭合夹克：东方图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Stamp3_BSize",
+    "original": "Jacket Closed: Oriental Print B Size",
+    "translation": "闭合夹克：东方图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Stamp4",
+    "original": "Jacket Closed: Zebra Print",
+    "translation": "闭合夹克：斑马纹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Stamp4_BSize",
+    "original": "Jacket Closed: Zebra Print B Size",
+    "translation": "闭合夹克：斑马纹 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Stamp5",
+    "original": "Jacket Closed: Leopard Print",
+    "translation": "闭合夹克：豹纹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Stamp5_BSize",
+    "original": "Jacket Closed: Leopard Print B Size",
+    "translation": "闭合夹克：豹纹 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Stamp6",
+    "original": "Jacket Closed: Geometric Print",
+    "translation": "闭合夹克：几何图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Stamp6_BSize",
+    "original": "Jacket Closed: Geometric Print B Size",
+    "translation": "闭合夹克：几何图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Tartan",
+    "original": "Jacket Closed: Tartan",
+    "translation": "闭合夹克：牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Tartan_Black",
+    "original": "Jacket Closed: Tartan Black",
+    "translation": "闭合夹克：黑色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Tartan_Black_BSize",
+    "original": "Jacket Closed: Tartan Black B Size",
+    "translation": "闭合夹克：黑色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Tartan_Blue",
+    "original": "Jacket Closed: Tartan Blue",
+    "translation": "闭合夹克：蓝色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Tartan_Blue_BSize",
+    "original": "Jacket Closed: Tartan Blue B Size",
+    "translation": "闭合夹克：蓝色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Tartan_Green",
+    "original": "Jacket Closed: Tartan Green",
+    "translation": "闭合夹克：绿色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Tartan_Green_BSize",
+    "original": "Jacket Closed: Tartan Green B Size",
+    "translation": "闭合夹克：绿色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Tartan_Orange",
+    "original": "Jacket Closed: Tartan Orange",
+    "translation": "闭合夹克：橙色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Tartan_Orange_BSize",
+    "original": "Jacket Closed: Tartan Orange B Size",
+    "translation": "闭合夹克：橙色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Tartan_Pink",
+    "original": "Jacket Closed: Tartan Pink",
+    "translation": "闭合夹克：粉色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Tartan_Pink_BSize",
+    "original": "Jacket Closed: Tartan Pink B Size",
+    "translation": "闭合夹克：粉色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Tartan_Purple",
+    "original": "Jacket Closed: Tartan Purple",
+    "translation": "闭合夹克：紫色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Tartan_Purple_BSize",
+    "original": "Jacket Closed: Tartan Purple B Size",
+    "translation": "闭合夹克：紫色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Tartan_Red",
+    "original": "Jacket Closed: Tartan Red",
+    "translation": "闭合夹克：红色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Tartan_Red_BSize",
+    "original": "Jacket Closed: Tartan Red B Size",
+    "translation": "闭合夹克：红色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Tartan_White",
+    "original": "Jacket Closed: Tartan White",
+    "translation": "闭合夹克：白色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_JacketClosed_Tartan_White_BSize",
+    "original": "Jacket Closed: Tartan White B Size",
+    "translation": "闭合夹克：白色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Army",
+    "original": "Jacket: Army",
+    "translation": "夹克：军旅风",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Army_BSize",
+    "original": "Jacket: Army B Size",
+    "translation": "夹克：军旅风 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Bomber",
+    "original": "Jacket: Bomber",
+    "translation": "夹克：轰炸机夹克风",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Bomber_BSize",
+    "original": "Jacket: Bomber B Size",
+    "translation": "夹克：轰炸机夹克风 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_OnlyBlack",
+    "original": "Jacket: Tartan Black",
+    "translation": "夹克：黑色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_OnlyGreen",
+    "original": "Jacket: Tartan Green",
+    "translation": "夹克：绿色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_OnlyOrange",
+    "original": "Jacket: Tartan Orange",
+    "translation": "夹克：橙色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_OnlyPurple",
+    "original": "Jacket: Tartan Purple",
+    "translation": "夹克：紫色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_OnlyWhite",
+    "original": "Jacket: Tartan White",
+    "translation": "夹克：白色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Solid",
+    "original": "Jacket: Solid",
+    "translation": "夹克：纯色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Solid_BSize",
+    "original": "Jacket: Solid B Size",
+    "translation": "夹к：纯色 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Stamp1",
+    "original": "Jacket: Ink Print",
+    "translation": "夹克：墨印图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Stamp1_BSize",
+    "original": "Jacket: Ink Print B Size",
+    "translation": "夹克：墨印图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Stamp2",
+    "original": "Jacket: Blur Print",
+    "translation": "夹克：模糊图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Stamp2_BSize",
+    "original": "Jacket: Blur Print B Size",
+    "translation": "夹克：模糊图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Stamp3",
+    "original": "Jacket: Oriental Print",
+    "translation": "夹克：东方图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Stamp3_BSize",
+    "original": "Jacket: Oriental Print B Size",
+    "translation": "夹克：东方图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Stamp4",
+    "original": "Jacket: Zebra Print",
+    "translation": "夹克：斑马纹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Stamp4_BSize",
+    "original": "Jacket: Zebra Print B Size",
+    "translation": "夹克：斑马纹 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Stamp5",
+    "original": "Jacket: Leopard Print",
+    "translation": "夹克：豹纹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Stamp5_BSize",
+    "original": "Jacket: Leopard Print B Size",
+    "translation": "夹克：豹纹 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Stamp6",
+    "original": "Jacket: Geometric Print",
+    "translation": "夹克：几何图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Stamp6_BSize",
+    "original": "Jacket: Geometric Print B Size",
+    "translation": "夹克：几何图案 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Tartan",
+    "original": "Jacket: Tartan",
+    "translation": "夹克：牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Tartan_Black",
+    "original": "Jacket: Tartan Black",
+    "translation": "夹克：黑色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Tartan_Black_BSize",
+    "original": "Jacket: Tartan Black B Size",
+    "translation": "夹克：黑色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Tartan_Blue",
+    "original": "Jacket: Tartan Blue",
+    "translation": "夹克：蓝色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Tartan_Blue_BSize",
+    "original": "Jacket: Tartan Blue B Size",
+    "translation": "夹克：蓝色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Tartan_Green",
+    "original": "Jacket: Tartan Green",
+    "translation": "夹克：绿色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Tartan_Green_BSize",
+    "original": "Jacket: Tartan Green B Size",
+    "translation": "夹克：绿色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Tartan_Orange",
+    "original": "Jacket: Tartan Orange",
+    "translation": "夹克：橙色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Tartan_Orange_BSize",
+    "original": "Jacket: Tartan Orange B Size",
+    "translation": "夹克：橙色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Tartan_Pink",
+    "original": "Jacket: Tartan Pink",
+    "translation": "夹克：粉色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Tartan_Pink_BSize",
+    "original": "Jacket: Tartan Pink B Size",
+    "translation": "夹克：粉色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Tartan_Purple",
+    "original": "Jacket: Tartan Purple",
+    "translation": "夹克：紫色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Tartan_Purple_BSize",
+    "original": "Jacket: Tartan Purple B Size",
+    "translation": "夹克：紫色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Tartan_Red",
+    "original": "Jacket: Tartan Red",
+    "translation": "夹克：红色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Tartan_Red_BSize",
+    "original": "Jacket: Tartan Red B Size",
+    "translation": "夹克：红色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Tartan_White",
+    "original": "Jacket: Tartan White",
+    "translation": "夹克：白色牛仔格子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BWardrobe.Top_Jacket_Tartan_White_BSize",
+    "original": "Jacket: Tartan White B Size",
+    "translation": "夹克：白色牛仔格子 B尺码",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe",
+    "original": "Bianca Wardrobe",
+    "translation": "比安卡衣柜",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Cropped",
+    "original": "Disable Container Spawn: Crop Tops",
+    "translation": "禁用容器生成：露脐上衣",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Cropped_tooltip",
+    "original": "Uncheking this option means that Crop Tops no longer appear in the world<br>Note: It will still be possible to obtain through Crafting and Zombies. If you don't want to, disable the magazine and zombie spawn option Mod Options",
+    "translation": "取消勾选此选项意味着露脐上衣不再在世界中生成<br>注意：仍然可以通过制作和僵尸获得。如果不需要，请在模组选项中禁用杂志和僵尸生成选项",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Dress",
+    "original": "Disable Container Spawn: Dresses",
+    "translation": "禁用容器生成：连衣裙",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Dress_tooltip",
+    "original": "Uncheking this option means that Dresses no longer appear in the world<br>Note: It will still be possible to obtain through Crafting and Zombies. If you don't want to, disable the magazine and zombie spawn option Mod Options",
+    "translation": "取消勾选此选项意味着连衣裙不再在世界中生成<br>注意：仍然可以通过制作和僵尸获得。如果不需要，请在模组选项中禁用杂志和僵尸生成选项",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Earring",
+    "original": "Disable Container Spawn: Earrings",
+    "translation": "禁用容器生成：耳环",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Earring_tooltip",
+    "original": "Uncheking this option means that Earrings no longer appear in the world<br>Note: It will still be possible to obtain through Crafting and Zombies. If you don't want to, disable the magazine and zombie spawn option Mod Options",
+    "translation": "取消勾选此选项意味着耳环不再在世界中生成<br>注意：仍然可以通过制作和僵尸获得。如果不需要，请在模组选项中禁用杂志和僵尸生成选项",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Glasses",
+    "original": "Disable Container Spawn: Glasses",
+    "translation": "禁用容器生成：眼镜",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Glasses_tooltip",
+    "original": "Uncheking this option means that Glasses no longer appear in the world<br>Note: It will still be possible to obtain through Crafting and Zombies. If you don't want to, disable the magazine and zombie spawn option Mod Options",
+    "translation": "取消勾选此选项意味着眼镜不再在世界中生成<br>注意：仍然可以通过制作和僵尸获得。如果不需要，请在模组选项中禁用杂志和僵尸生成选项",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Hat_Cap",
+    "original": "Disable Container Spawn: Cap",
+    "translation": "禁用容器生成：帽子",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Hat_Cap_tooltip",
+    "original": "Uncheking this option means that Caps no longer appear in the world containers",
+    "translation": "取消勾选此选项意味着帽子不再在世界容器中生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Jackets",
+    "original": "Disable Container Spawn: Jackets",
+    "translation": "禁用容器生成：夹克",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Jackets_tooltip",
+    "original": "Uncheking this option means that Jackets no longer appear in the world<br>Note: It will still be possible to obtain through Crafting and Zombies. If you don't want to, disable the magazine and zombie spawn in Mod Options",
+    "translation": "取消勾选此选项意味着夹克不再在世界中生成<br>注意：仍然可以通过制作和僵尸获得。如果不需要，请在模组选项中禁用杂志和僵尸生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Magazine_Cropped",
+    "original": "Disable Container Spawn: Fashionmancer Cropped Magazine",
+    "translation": "禁用容器生成：时尚巫师露脐上衣杂志",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Magazine_Cropped_tooltip",
+    "original": "<IMAGE:media/textures/Item_Fashionmancer_CroppedSweater.png><IMAGE:media/textures/Item_Fashionmancer_CroppedTartanSweater.png><br>Uncheking this option means that Fashionmancer: Cropped Crafting Magazine no longer appear in the world<br>Note: It will still be possible to obtain through Loot, Zombies and Crafting via \\\"Fashionmancer\\\" Trait. If you don't want to, disable these options",
+    "translation": "IMAGE:media/textures/Item_Fashionmancer_CroppedSweater.pngIMAGE:media/textures/Item_Fashionmancer_CroppedTartanSweater.png<br>取消勾选此选项意味着时尚巫师：露脐上衣制作杂志不再在世界中生成<br>注意：仍然可以通过战利品、僵尸和通过“时尚巫师”特质制作获得。如果不需要，请禁用这些选项",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Magazine_Dress",
+    "original": "Disable Container Spawn: Fashionmancer Dress Magazine",
+    "translation": "禁用容器生成：时尚巫师连衣裙杂志",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Magazine_Dress_tooltip",
+    "original": "<IMAGE:media/textures/Item_Fashionmancer_Dress.png><br>Uncheking this option means that Fashionmancer: Dress Crafting Magazine no longer appear in the world<br>Note: It will still be possible to obtain through Loot, Zombies and Crafting via \\\"Fashionmancer\\\" Trait. If you don't want to, disable these options",
+    "translation": "IMAGE:media/textures/Item_Fashionmancer_Dress.png<br>取消勾选此选项意味着时尚巫师：连衣裙制作杂志不再在世界中生成<br>注意：仍然可以通过战利品、僵尸和通过“时尚巫师”特质制作获得。如果不需要，请禁用这些选项",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Magazine_Earring",
+    "original": "Disable Container Spawn: Fashionmancer Earring Magazine",
+    "translation": "禁用容器生成：时尚巫师耳环杂志",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Magazine_Earring_tooltip",
+    "original": "<IMAGE:media/textures/Item_Fashionmancer_Earring.png><br>Uncheking this option means that Fashionmancer: Earring Crafting Magazine no longer appear in the world<br>Note: It will still be possible to obtain through Loot, Zombies and Crafting via \\\"Fashionmancer\\\" Trait. If you don't want to, disable these options",
+    "translation": "IMAGE:media/textures/Item_Fashionmancer_Earring.png<br>取消勾选此选项意味着时尚巫师：耳环制作杂志不再在世界中生成<br>注意：仍然可以通过战利品、僵尸和通过“时尚巫师”特质制作获得。如果不需要，请禁用这些选项",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Magazine_Glasses",
+    "original": "Disable Container Spawn: Fashionmancer Glasses Magazine",
+    "translation": "禁用容器生成：时尚巫师眼镜杂志",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Magazine_Glasses_tooltip",
+    "original": "<IMAGE:media/textures/Item_Fashionmancer_Glasses.png><br>Uncheking this option means that Fashionmancer: Glasses Crafting Magazine no longer appear in the world<br>Note: It will still be possible to obtain through Loot, Zombies and Crafting via \\\"Fashionmancer\\\" Trait. If you don't want to, disable these options",
+    "translation": "IMAGE:media/textures/Item_Fashionmancer_Glasses.png<br>取消勾选此选项意味着时尚巫师：眼镜制作杂志不再在世界中生成<br>注意：仍然可以通过战利品、僵尸和通过“时尚巫师”特质制作获得。如果不需要，请禁用这些选项",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Magazine_Jackets",
+    "original": "Disable Container Spawn: Fashionmancer Jackets Magazine",
+    "translation": "禁用容器生成：时尚巫师夹克杂志",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Magazine_Jackets_tooltip",
+    "original": "<IMAGE:media/textures/Item_Fashionmancer_Jacket.png><IMAGE:media/textures/Item_Fashionmancer_JacketTartan.png><br>Uncheking this option means that Fashionmancer: Jackets Crafting Magazine no longer appear in the world<br>Note: It will still be possible to obtain through Loot, Zombies and Crafting via \\\"Fashionmancer\\\" Trait. If you don't want to, disable these options",
+    "translation": "IMAGE:media/textures/Item_Fashionmancer_Jacket.pngIMAGE:media/textures/Item_Fashionmancer_JacketTartan.png<br>取消勾选此选项意味着时尚巫师：夹克制作杂志不再在世界中生成<br>注意：仍然可以通过战利品、僵尸和通过“时尚巫师”特质制作获得。如果不需要，请禁用这些选项",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Magazine_Necklace",
+    "original": "Disable Container Spawn: Fashionmancer Necklace Magazine",
+    "translation": "禁用容器生成：时尚巫师项链杂志",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Magazine_Necklace_tooltip",
+    "original": "<IMAGE:media/textures/Item_Fashionmancer_Necklace.png><br>Uncheking this option means that Fashionmancer: Necklace Crafting Magazine no longer appear in the world<br>Note: It will still be possible to obtain through Loot, Zombies and Crafting via \\\"Fashionmancer\\\" Trait. If you don't want to, disable these options",
+    "translation": "IMAGE:media/textures/Item_Fashionmancer_Necklace.png<br>取消勾选此选项意味着时尚巫师：项链制作杂志不再在世界中生成<br>注意：仍然可以通过战利品、僵尸和通过“时尚巫师”特质制作获得。如果不需要，请禁用这些选项",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Magazine_Pants",
+    "original": "Disable Container Spawn: Fashionmancer Pants Magazine",
+    "translation": "禁用容器生成：时尚巫师长裤杂志",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Magazine_Pants_tooltip",
+    "original": "<IMAGE:media/textures/Item_Fashionmancer_Pants.png><br>Uncheking this option means that Fashionmancer: Pants Crafting Magazine no longer appear in the world<br>Note: It will still be possible to obtain through Loot, Zombies and Crafting via \\\"Fashionmancer\\\" Trait. If you don't want to, disable these options",
+    "translation": "IMAGE:media/textures/Item_Fashionmancer_Pants.png<br>取消勾选此选项意味着时尚巫师：裤子制作杂志不再在世界中生成<br>注意：仍然可以通过战利品、僵尸和通过“时尚巫师”特质制作获得。如果不需要，请禁用这些选项",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Pants",
+    "original": "Disable Container Spawn: Pants",
+    "translation": "禁用容器生成：裤子",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Pants_tooltip",
+    "original": "Uncheking this option means that Pants no longer appear in the world<br>Note: It will still be possible to obtain through Crafting and Zombies. If you don't want to, disable the magazine and zombie spawn option Mod Options",
+    "translation": "取消勾选此选项意味着裤子不再在世界中生成<br>注意：仍然可以通过制作和僵尸获得。如果不需要，请在模组选项中禁用杂志和僵尸生成选项",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Separation1",
+    "original": "-----------------------------------> Container Spawn: Clothes <-----------------------------------",
+    "translation": "-----------------------------------> 容器生成：服装 <-----------------------------------",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Separation1_tooltip",
+    "original": "This option doesn't change anything, it's just visual",
+    "translation": "此选项不改变任何内容，仅为视觉分隔",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Separation2",
+    "original": "-----------------------------------> Container Spawn: Magazines (Crafting) <-----------------------------------",
+    "translation": "-----------------------------------> 容器生成：杂志 (制作) <-----------------------------------",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Separation2_tooltip",
+    "original": "This option doesn't change anything, it's just visual",
+    "translation": "此选项不改变任何内容，仅为视觉分隔",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Shorts",
+    "original": "Disable Container Spawn: Shorts",
+    "translation": "禁用容器生成：短裤",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BWardrobe.Shorts_tooltip",
+    "original": "Uncheking this option means that Shorts no longer appear in the world<br>Note: It will still be possible to obtain through Crafting and Zombies. If you don't want to, disable the magazine and zombie spawn option Mod Options",
+    "translation": "取消勾选此选项意味着短裤不再在世界中生成<br>注意：仍然可以通过制作和僵尸获得。如果不需要，请在模组选项中禁用杂志和僵尸生成选项",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Fashionmancer_CroppedSweater",
+    "original": "18 DIY tutorials for making the \\\"Cropped Sweater\\\" model. Level 3 sewing skill required.",
+    "translation": "18种“露脐毛衣”的DIY教程。需要3级缝纫技能。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Fashionmancer_CroppedTartanSweater",
+    "original": "20 DIY tutorials for making the \\\"Cropped Sweater\\\" model in Tartan style. Level 3 sewing skill required.",
+    "translation": "20种牛仔格子风格“露脐毛衣”的DIY教程。需要3级缝纫技能。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Fashionmancer_Dresses",
+    "original": "20 DIY tutorials for making dresses. Requires level 4 sewing skill.",
+    "translation": "20种连衣裙的DIY教程。需要4级缝纫技能。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Fashionmancer_Earring",
+    "original": "13 DIY tutorials for making distinctive earrings",
+    "translation": "13种特色耳环的DIY教程。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Fashionmancer_Glasses",
+    "original": "12 DIY tutorials for making different glasses",
+    "translation": "12种不同眼镜的DIY教程。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Fashionmancer_Jacket",
+    "original": "18 DIY tutorials for making the \\\"Jacket\\\" model. Level 3 sewing skill required.",
+    "translation": "18种“夹克”的DIY教程。需要3级缝纫技能。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Fashionmancer_JacketTartan",
+    "original": "16 DIY tutorials for making the \\\"Jacket\\\" model in Tartan style. Level 3 sewing skill required.",
+    "translation": "16种牛仔格子风格“夹克”的DIY教程。需要3级缝纫技能。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Fashionmancer_Necklace",
+    "original": "9 DIY tutorials for making Pendants and 1 necklace",
+    "translation": "9种吊坠和1种项链的DIY教程。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Fashionmancer_Pants",
+    "original": "3 DIY tutorials for making pants. Level 2 sewing skill required.",
+    "translation": "3种裤子的DIY教程。需要2级缝纫技能。",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClothingType_BCropped",
+    "original": "Wardrobe: Cropped",
+    "translation": "衣柜：露脐上衣",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClothingType_BDress",
+    "original": "Wardrobe: Dress",
+    "translation": "衣柜：连衣裙",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClothingType_BEarLeft",
+    "original": "Wardrobe: Earring Left",
+    "translation": "衣柜：左耳环",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClothingType_BEarRight",
+    "original": "Wardrobe: Earring Right",
+    "translation": "衣柜：右耳环",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClothingType_BEars",
+    "original": "Wardrobe: Earring",
+    "translation": "衣柜：耳环",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClothingType_BEyes",
+    "original": "Wardrobe: Glasses",
+    "translation": "衣柜：眼镜",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClothingType_BJacket",
+    "original": "Wardrobe: Jacket",
+    "translation": "衣柜：夹克",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClothingType_BNecklace",
+    "original": "Wardrobe: Necklace",
+    "translation": "衣柜：项链",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClothingType_BPants",
+    "original": "Wardrobe: Pants",
+    "translation": "衣柜：裤子",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClothingType_BPendant",
+    "original": "Wardrobe: Neck Pendant",
+    "translation": "衣柜：项链吊坠",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClothingType_BPiercing",
+    "original": "Wardrobe: Piercing",
+    "translation": "衣柜：脐环",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClothingType_BSizeClothes",
+    "original": "Wardrobe: B Size Clothes",
+    "translation": "衣柜：B尺码服装",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Fashionmancer",
+    "original": "Fashionmancer",
+    "translation": "时尚巫师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_FashionmancerDesc",
+    "original": "Do you know what is most important in an apocalypse? style!<br>Start the game knowing all the clothing recipes from the Bianca Wardrobe Mod.<br>+1 Tailoring",
+    "translation": "你知道在末世什么最重要吗？是时尚！<br>开局即可解锁比安卡衣柜模组的所有服装配方。<br>+1 缝纫",
+    "stage": 1
+  }
+]

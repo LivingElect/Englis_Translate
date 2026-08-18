@@ -1,0 +1,398 @@
+[
+  {
+    "key": "ItemName_Base.SkillRecoveryBoundJournal",
+    "original": "Bound Journal",
+    "translation": "技能恢复日记",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_BindSkillRecoveryJournal",
+    "original": "Bind Skill Recovery Journal",
+    "translation": "装订技能恢复日记",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Skill Journal",
+    "original": "Skill Journal",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_PlayerText_NothingWritten",
+    "original": "======Original Text Missing====",
+    "translation": "这里没有写任何东西.",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_PlayerText_DontHaveAnyXP",
+    "original": "======Original Text Missing====",
+    "translation": "我没有任何经验可以记录.",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_PlayerText_DoesntFeelRightToWrite",
+    "original": "======Original Text Missing====",
+    "translation": "在别人的日记上写东西感觉不太对.",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_PlayerText_DoesntFeelRightToRead",
+    "original": "======Original Text Missing====",
+    "translation": "阅读别人的日记感觉不太对.",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_PlayerText_NothingToAddToJournal",
+    "original": "======Original Text Missing====",
+    "translation": "没有什么可以添加的了.",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_PlayerText_AllDoneWithJournal",
+    "original": "======Original Text Missing====",
+    "translation": "全部完成.",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_PlayerText_Illiterate1",
+    "original": "======Original Text Missing====",
+    "translation": "我不识字.",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_PlayerText_Illiterate2",
+    "original": "======Original Text Missing====",
+    "translation": "我是文盲.",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_TranscribeIntoJournal",
+    "original": "======Original Text Missing====",
+    "translation": "转录到日记中",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_PlayerText_NeedGainWeight",
+    "original": "======Original Text Missing====",
+    "translation": "我应该先增加几磅体重...",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_PlayerText_NeedLoseWeight",
+    "original": "======Original Text Missing====",
+    "translation": "我应该先减掉几磅体重...",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_Tooltip_Empty",
+    "original": "======Original Text Missing====",
+    "translation": "一本空白的日记本,准备记录.",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_Tooltip_Start",
+    "original": "======Original Text Missing====",
+    "translation": "一个关于",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_Tooltip_End",
+    "original": "======Original Text Missing====",
+    "translation": "的生活记录.",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_Tooltip_Recipe",
+    "original": "======Original Text Missing====",
+    "translation": "配方",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_Tooltip_Recipes",
+    "original": "======Original Text Missing====",
+    "translation": "配方",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_Tooltip_Transcribing",
+    "original": "======Original Text Missing====",
+    "translation": "转录中",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_Tooltip_Learning",
+    "original": "======Original Text Missing====",
+    "translation": "学习中",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_perks_Lightfoot",
+    "original": "======Original Text Missing====",
+    "translation": "轻巧",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_perks_Sneak",
+    "original": "======Original Text Missing====",
+    "translation": "潜行",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_perks_PlantScavenging",
+    "original": "======Original Text Missing====",
+    "translation": "采集",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_Rename",
+    "original": "======Original Text Missing====",
+    "translation": "重命名",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_JournalXPUsedUp",
+    "original": "======Original Text Missing====",
+    "translation": "字迹太模糊,无法阅读... (经验值已用完)",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_CraftCategory_SkillJournal",
+    "original": "======Original Text Missing====",
+    "translation": "技能恢复日记",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_SkillJournal",
+    "original": "======Original Text Missing====",
+    "translation": "技能恢复日记",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_GainedXPText",
+    "original": "======Original Text Missing====",
+    "translation": "可恢复的经验值",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_OLDXP_WARNING",
+    "original": "======Original Text Missing====",
+    "translation": "警告：此日记包含更新前的\"旧\"经验值.日记可能最初会有一些问题.随着使用次数的增加,此警告信息将会消失.",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_OneTimeUse_Warning",
+    "original": "======Original Text Missing====",
+    "translation": "已启用阅读时消耗经验值的沙盒选项.",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_TV_XP_Warning",
+    "original": "======Original Text Missing====",
+    "translation": "从电视节目和录像带中获取经验值的沙盒选项已禁用.",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_Rename_Warning",
+    "original": "======Original Text Missing====",
+    "translation": "重命名此日记以禁用此警报.",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.SkillRecoveryJournal",
+    "original": "======Original Text Missing====",
+    "translation": "技能恢复日记 (已损坏)",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournal",
+    "original": "======Original Text Missing====",
+    "translation": "技能恢复技能恢复日记",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalPercentage",
+    "original": "======Original Text Missing====",
+    "translation": "通用技能恢复百分比",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalPercentage_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "阅读装订技能恢复日记时恢复的经验值.<br>如果其他选项设置为 -1,则默认使用此值.",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalTranscribeSpeed",
+    "original": "======Original Text Missing====",
+    "translation": "技能恢复转录速度倍率",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalTranscribeSpeed_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "转录技能恢复日记时的速度倍率.",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalReadTimeSpeed",
+    "original": "======Original Text Missing====",
+    "translation": "技能恢复阅读速度倍率",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalReadTimeSpeed_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "阅读装订技能恢复日记时的速度倍率.",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalTranscribeTVXP",
+    "original": "======Original Text Missing====",
+    "translation": "转录电视/VHS 获得的经验",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalTranscribeTVXP_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "启用后,玩家可以将观看电视/VHS 获得的经验转录到技能恢复日记中.注意：这意味着玩家可以在不同角色之间累积经验.",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalRecoverPhysicalCategorySkills",
+    "original": "======Original Text Missing====",
+    "translation": "体能技能恢复百分比",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalRecoverPhysicalCategorySkills_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "体能技能的恢复百分比.<br>设置为 -1 以使用通用技能恢复百分比.",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalRecoverCombatMeleeSkills",
+    "original": "======Original Text Missing====",
+    "translation": "近战技能恢复百分比",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalRecoverCombatMeleeSkills_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "近战技能的恢复百分比.<br>设置为 -1 以使用通用技能恢复百分比.",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalRecoverCombatFirearmsSkills",
+    "original": "======Original Text Missing====",
+    "translation": "枪械技能恢复百分比",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalRecoverCombatFirearmsSkills_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "枪械技能的恢复百分比.<br>设置为 -1 以使用通用技能恢复百分比.",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalRecoverCraftingSkills",
+    "original": "======Original Text Missing====",
+    "translation": "制作技能恢复百分比",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalRecoverCraftingSkills_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "制作技能的恢复百分比.<br>设置为 -1 以使用通用技能恢复百分比.",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalRecoverSurvivalistSkills",
+    "original": "======Original Text Missing====",
+    "translation": "生存技能恢复百分比",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalRecoverSurvivalistSkills_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "生存技能的恢复百分比.<br>设置为 -1 以使用通用技能恢复百分比.",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalRecoverFarmingCategorySkills",
+    "original": "======Original Text Missing====",
+    "translation": "农业技能恢复百分比",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalRecoverFarmingCategorySkills_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "农业技能的恢复百分比.<br>设置为 -1 以使用通用技能恢复百分比.",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalRecoverRecipes",
+    "original": "======Original Text Missing====",
+    "translation": "恢复配方",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalRecoverRecipes_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "禁用后,技能恢复日记将无法恢复/转录配方.",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalUsed",
+    "original": "======Original Text Missing====",
+    "translation": "技能恢复日记经验读取后消耗",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalUsed_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "通常,技能恢复日记可以无限次读取——启用此选项后,每个经验点只能恢复一次.你仍然可以向技能恢复日记添加内容,但每个经验点在每个技能恢复日记中只能恢复一次.注意：技能恢复日记的提示将显示未使用经验点的分数.",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalCraftRecipe",
+    "original": "======Original Text Missing====",
+    "translation": "技能恢复日记配方",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalCraftRecipe_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "将此值留空意味着技能恢复日记无法制作.\\n\\n语法遵循配方原料,如下：\\n每个物品用 '|' 分隔.\\n这些将直接输入到配方脚本的 input{} 中.",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalModDataTrack",
+    "original": "======Original Text Missing====",
+    "translation": "跟踪 ModData 值",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalModDataTrack_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "谨慎使用.\\n\\n示例语法：ModDataKey1|ModDataKey2\\n转录将存储玩家 ModData 中对应表的副本.\\n如果数据量较大,可能会导致严重问题.\\n如果不确定,请忽略并留空.",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SkillRecoveryJournalKillsTrack",
+    "original": "======Original Text Missing====",
+    "translation": "僵尸/幸存者击杀恢复百分比",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_DecayedJournal",
+    "original": "======Original Text Missing====",
+    "translation": "将其移至背包中以续期.",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_SkillJournal",
+    "original": "======Original Text Missing====",
+    "translation": "经验值取决于阅读者的身份.",
+    "stage": 2
+  }
+]

@@ -1,0 +1,392 @@
+[
+  {
+    "key": "IGUI_VehicleName93fordTaurus",
+    "original": "'93 Ford Taurus ",
+    "translation": "'93款福特金牛座",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93fordTaurusSHO",
+    "original": "'93 Ford Taurus SHO",
+    "translation": "'93款福特金牛座SHO版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93fordTaurusWagon",
+    "original": "'93 Ford Taurus Wagon",
+    "translation": "'93款福特金牛座旅行版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartTAU93Roofrack",
+    "original": "Roofrack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartTAU93TrunkS",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartTAU93TrunkW",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusBullbarFrontA",
+    "original": "93 Ford Taurus Bullbar",
+    "translation": "93款福特金牛座防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusBumperFront1",
+    "original": "93 Ford Taurus Front Bumper",
+    "translation": "93款福特金牛座前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusBumperFrontA",
+    "original": "93 Ford Taurus Reinforced Front Bumper",
+    "translation": "93款福特金牛座加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusEngineDoor1",
+    "original": "93 Ford Taurus Hood",
+    "translation": "93款福特金牛座引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusFrontDoor1",
+    "original": "93 Ford Taurus Front Door",
+    "translation": "93款福特金牛座前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusFrontSideWindow1",
+    "original": "93 Ford Taurus Front Side Window",
+    "translation": "93款福特金牛座前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusFrontWindowArmor",
+    "original": "93 Ford Taurus Front Window Armor",
+    "translation": "93款福特金牛座前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusMagazine",
+    "original": "93 Ford Taurus Auto Manual",
+    "translation": "93款福特金牛座汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusRearDoor1",
+    "original": "93 Ford Taurus Rear Door",
+    "translation": "93款福特金牛座后车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusRearSideWindow1",
+    "original": "93 Ford Taurus Rear Side Window",
+    "translation": "93款福特金牛座后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusRearWindowArmor",
+    "original": "93 Ford Taurus Rear Window Armor",
+    "translation": "93款福特金牛座后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusRoofrack1",
+    "original": "93 Ford Taurus Roofrack",
+    "translation": "93款福特金牛座车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusSHOBumperFront1",
+    "original": "93 Ford Taurus SHO Front Bumper",
+    "translation": "93款福特金牛座SHO版前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusSHOBumperFrontA",
+    "original": "93 Ford Taurus SHO Reinforced Front Bumper",
+    "translation": "93款福特金牛座SHO版加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusSHOBumperRear1",
+    "original": "93 Ford Taurus SHO Rear Bumper",
+    "translation": "93款福特金牛座SHO版后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusSHOSpoiler1",
+    "original": "93 Ford Taurus SHO Spoiler",
+    "translation": "93款福特金牛座SHO版扰流板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusSHOTire3",
+    "original": "93 Ford Taurus SHO Tire",
+    "translation": "93款福特金牛座SHO版轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusSeatFront1",
+    "original": "93 Ford Taurus Front Seat",
+    "translation": "93款福特金牛座前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusSeatRear1",
+    "original": "93 Ford Taurus Rear Seat",
+    "translation": "93款福特金牛座后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusSedanBumperRear1",
+    "original": "93 Ford Taurus Sedan Rear Bumper",
+    "translation": "93款福特金牛座轿车后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusSedanRearWindshield1",
+    "original": "93 Ford Taurus Sedan Rear Windshield",
+    "translation": "93款福特金牛座轿车后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusSedanTrunkDoor1",
+    "original": "93 Ford Taurus Sedan Trunk Lid",
+    "translation": "93款福特金牛座轿车后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusSedanWindshieldRearArmor",
+    "original": "93 Ford Taurus Sedan Rear Windshield Armor",
+    "translation": "93款福特金牛座轿车后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusTire1",
+    "original": "93 Ford Taurus Tire",
+    "translation": "93款福特金牛座轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusWagonBackSideWindow1",
+    "original": "93 Ford Taurus Wagon Back Side Window",
+    "translation": "93款福特金牛座旅行版后部侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusWagonBackWindowArmor",
+    "original": "93 Ford Taurus Wagon Back Window Armor",
+    "translation": "93款福特金牛座旅行版后部车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusWagonBumperRear1",
+    "original": "93 Ford Taurus Wagon Rear Bumper",
+    "translation": "93款福特金牛座旅行版后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusWagonRearWindshield1",
+    "original": "93 Ford Taurus Wagon Rear Windshield",
+    "translation": "93款福特金牛座旅行版后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusWagonRoofrack1",
+    "original": "93 Ford Taurus Improvised Roofrack",
+    "translation": "93款福特金牛座旅行版简易行李架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusWagonTrunkDoor1",
+    "original": "93 Ford Taurus Wagon Trunk Lid",
+    "translation": "93款福特金牛座旅行版后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusWagonWindshieldRearArmor",
+    "original": "93 Ford Taurus Wagon Rear Windshield Armor",
+    "translation": "93款福特金牛座旅行版后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusWindshield1",
+    "original": "93 Ford Taurus Windshield",
+    "translation": "93款福特金牛座前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordTaurusWindshieldArmor",
+    "original": "93 Ford Taurus Windshield Armor",
+    "translation": "93款福特金牛座前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordTaurus.MakeFrontBullbar",
+    "original": "Make 93 Ford Taurus Front Bullbar",
+    "translation": "制造93款福特金牛座前防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordTaurus.MakeFrontDoor",
+    "original": "Make 93 Ford Taurus Front Door",
+    "translation": "制造93款福特金牛座前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordTaurus.MakeFrontSeat",
+    "original": "Make 93 Ford Taurus Front Seat",
+    "translation": "制造93款福特金牛座前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordTaurus.MakeFrontSideWindow",
+    "original": "Make 93 Ford Taurus Front Side Window",
+    "translation": "制造93款福特金牛座前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordTaurus.MakeFrontWindowArmor",
+    "original": "Make 93 Ford Taurus Front Window Armor",
+    "translation": "制造93款福特金牛座前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordTaurus.MakeFrontWindshield",
+    "original": "Make 93 Ford Taurus Front Windshield",
+    "translation": "制造93款福特金牛座前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordTaurus.MakeFrontWindshieldArmor",
+    "original": "Make 93 Ford Taurus Front Windshield Armor",
+    "translation": "制造93款福特金牛座前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordTaurus.MakeHood",
+    "original": "Make 93 Ford Taurus Hood",
+    "translation": "制造93款福特金牛座引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordTaurus.MakeRearDoor",
+    "original": "Make 93 Ford Taurus Rear Door",
+    "translation": "制造93款福特金牛座后车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordTaurus.MakeRearSeat",
+    "original": "Make 93 Ford Taurus Rear Seat",
+    "translation": "制造93款福特金牛座后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordTaurus.MakeRearSideWindow",
+    "original": "Make 93 Ford Taurus Rear Side Window",
+    "translation": "制造93款福特金牛座后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordTaurus.MakeRearWindowArmor",
+    "original": "Make 93 Ford Taurus Rear Window Armor",
+    "translation": "制造93款福特金牛座后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordTaurus.MakeRearWindshield",
+    "original": "Make 93 Ford Taurus Sedan Rear Windshield",
+    "translation": "制造93款福特金牛座轿车后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordTaurus.MakeRearWindshieldArmor",
+    "original": "Make 93 Ford Taurus Sedan Rear Windshield Armor",
+    "translation": "制造93款福特金牛座轿车后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordTaurus.MakeReinforcedFrontBumper",
+    "original": "Make 93 Ford Taurus Reinforced Front Bumper",
+    "translation": "制造93款福特金牛座加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordTaurus.MakeRoofrack",
+    "original": "Make 93 Ford Taurus Roofrack",
+    "translation": "制造93款福特金牛座车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordTaurus.MakeTire",
+    "original": "Make 93 Ford Taurus Tire",
+    "translation": "制造93款福特金牛座轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordTaurus.MakeTrunkLid",
+    "original": "Make 93 Ford Taurus Sedan Trunk Lid",
+    "translation": "制造93款福特金牛座轿车后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordTaurusSHO.MakeReinforcedFrontBumper",
+    "original": "Make 93 Ford Taurus SHO Reinforced Front Bumper",
+    "translation": "制造93款福特金牛座SHO版加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordTaurusSHO.MakeTire",
+    "original": "Make 93 Ford Taurus SHO Tire",
+    "translation": "制造93款福特金牛座SHO版轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordTaurusWagon.MakeBackSideWindow",
+    "original": "Make 93 Ford Taurus Wagon Back Side Window",
+    "translation": "制造93款福特金牛座旅行版后部侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordTaurusWagon.MakeBackWindowArmor",
+    "original": "Make 93 Ford Taurus Wagon Back Window Armor",
+    "translation": "制造93款福特金牛座旅行版后部车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordTaurusWagon.MakeRearWindshield",
+    "original": "Make 93 Ford Taurus Wagon Rear Windshield",
+    "translation": "制造93款福特金牛座旅行版后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordTaurusWagon.MakeRearWindshieldArmor",
+    "original": "Make 93 Ford Taurus Wagon Rear Windshield Armor",
+    "translation": "制造93款福特金牛座旅行版后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordTaurusWagon.MakeRoofrack",
+    "original": "Make 93 Ford Taurus Wagon Improvised Roofrack",
+    "translation": "制造93款福特金牛座旅行版简易车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordTaurusWagon.MakeTrunkLid",
+    "original": "Make 93 Ford Taurus Wagon Trunk Lid",
+    "translation": "制造93款福特金牛座旅行版后备箱盖",
+    "stage": 1
+  }
+]

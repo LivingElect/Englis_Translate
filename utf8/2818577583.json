@@ -1,0 +1,128 @@
+[
+  {
+    "key": "Sandbox_BLTRandomZombies",
+    "original": "Random Zombies",
+    "translation": "随机僵尸",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BLTRandomZombies_CheckConfig",
+    "original": "[ADVANCED] Check config",
+    "translation": "[高级] 检查配置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BLTRandomZombies_CheckConfig_tooltip",
+    "original": "[ADVANCED OPTION] Disable this to ignore invalid config warnings and use relative weights as opposed to percentages that must add up to 100",
+    "translation": "[高级选项] 禁用此项将忽略无效配置警告, 并使用相对权重而非必须总和为 100 的百分比",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BLTRandomZombies_Crawler",
+    "original": "Crawler% (speed)",
+    "translation": "爬行者 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BLTRandomZombies_Crawler_tooltip",
+    "original": "Percentage of Crawlers present in the world. Crawler%, Shambler%, FastShambler% and Sprinter% must add up to 100.",
+    "translation": "世界上存在爬行者的百分比. <br> 爬行者 %, 蹒跚者 %, 快速蹒跚者 %, 和短跑者 % 的总和必须等于 100.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BLTRandomZombies_FastShambler",
+    "original": "FastShambler% (speed)",
+    "translation": "快走者 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BLTRandomZombies_FastShambler_tooltip",
+    "original": "Percentage of Fast Shamblers present in the world. Crawler%, Shambler%, FastShambler% and Sprinter% must add up to 100.",
+    "translation": "世界上存在快走者的百分比. <br> 爬行者 %, 蹒跚者 %, 快速蹒跚者 %, 和短跑者 % 的总和必须等于 100.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BLTRandomZombies_Fragile",
+    "original": "Fragile% (health)",
+    "translation": "脆弱 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BLTRandomZombies_Fragile_tooltip",
+    "original": "Percentage of Fragile zombies present in the world. Fragile%, Normal% and Tough% must add up to 100.",
+    "translation": "世界上存在脆弱硬度僵尸的百分比. <br> 脆弱、正常、坚硬的总和必须达到 100.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BLTRandomZombies_Frequency",
+    "original": "[ADVANCED] Frequency",
+    "translation": "[高级] 频率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BLTRandomZombies_Frequency_tooltip",
+    "original": "[ADVANCED OPTION] The interval in milliseconds between two updates. Higher number means less CPU usage, lower number means less correctness issues",
+    "translation": "[高级选项] 两次更新之间的时间间隔 (毫秒). 数值越高 CPU 占用越低, 数值越低正确性问题越少",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BLTRandomZombies_NormalTough",
+    "original": "Normal% (health)",
+    "translation": "正常 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BLTRandomZombies_NormalTough_tooltip",
+    "original": "Percentage of zombies with normal toughness present in the world. Fragile%, Normal% and Tough% must add up to 100.",
+    "translation": "世界上存在正常硬度僵尸的百分比. <br> 脆弱、正常、坚硬的总和必须达到 100.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BLTRandomZombies_Shambler",
+    "original": "Shambler% (speed)",
+    "translation": "蹒跚者 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BLTRandomZombies_Shambler_tooltip",
+    "original": "Percentage of Shamblers present in the world. Crawler%, Shambler%, FastShambler% and Sprinter% must add up to 100.",
+    "translation": "世界上存在蹒跚者的百分比. <br> 爬行者 %, 蹒跚者 %, 快速蹒跚者 %, 和短跑者 % 的总和必须等于 100.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BLTRandomZombies_Smart",
+    "original": "Smart% (brainz)",
+    "translation": "智能 (寻路)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BLTRandomZombies_Smart_tooltip",
+    "original": "Percentage of Smart zombies present in the world. These zombies can open doors and more.",
+    "translation": "世界上存在智能僵尸的百分比. <br> 这些僵尸可以打开门和更多.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BLTRandomZombies_Sprinter",
+    "original": "Sprinter% (speed)",
+    "translation": "奔跑者 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BLTRandomZombies_Sprinter_tooltip",
+    "original": "Percentage of Sprinters present in the world. Crawler%, Shambler%, FastShambler% and Sprinter% must add up to 100.",
+    "translation": "世界上存在奔跑者的百分比. <br> 爬行者 %, 蹒跚者 %, 快速蹒跚者 %, 和短跑者 % 的总和必须等于 100.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BLTRandomZombies_Tough",
+    "original": "Tough% (health)",
+    "translation": "坚硬 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BLTRandomZombies_Tough_tooltip",
+    "original": "Percentage of Tough zombies present in the world. Fragile%, Normal% and Tough% must add up to 100.",
+    "translation": "世界上存在坚硬硬度僵尸的百分比. <br> 脆弱、正常、坚硬的总和必须达到 100.",
+    "stage": 1
+  }
+]

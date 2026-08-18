@@ -1,0 +1,338 @@
+[
+  {
+    "key": "ContextMenu_P4HasBeenRead_ToDoAutoMark",
+    "original": "Enable auto marking",
+    "translation": "启用自动标记",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4HasBeenRead_ToDoNotAutoMark",
+    "original": "Disable auto marking",
+    "translation": "禁用自动标记",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Marked_ALL",
+    "original": "Mark All Selected literatures",
+    "translation": "标记所有选中的文献",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Marked_Book",
+    "original": "Mark this Book",
+    "translation": "标记这本书",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Marked_Brochure",
+    "original": "Mark this Brochure",
+    "translation": "标记这本手册",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Marked_CD",
+    "original": "Mark this CD",
+    "translation": "标记这张CD",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Marked_Flier",
+    "original": "Mark this Flier",
+    "translation": "标记这张传单",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Marked_Map",
+    "original": "Mark this Map",
+    "translation": "标记这张地图",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Marked_VHS",
+    "original": "Mark this VHS",
+    "translation": "标记这盘VHS",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Messages_ToDoAutoMark",
+    "original": "Enabled auto marking when the book is retrieved.",
+    "translation": "已启用拾取书籍时自动标记.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Messages_ToDoNotAutoMark",
+    "original": "Disabled auto marking when the book is retrieved.",
+    "translation": "已禁用拾取书籍时自动标记.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_AutoMark_Name",
+    "original": "Auto Marking",
+    "translation": "自动标记",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_AutoMark_Tooltip",
+    "original": "When the check box is turned ON, the book will be automatically marked when retrieved.<br>It can also be temporarily enabled or disabled from the context menu.",
+    "translation": "当复选框开启时,书籍在拾取时会被自动标记.<br>也可以在上下文菜单中临时启用或禁用.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_EnableBrochure_Name",
+    "original": "Show mark on Brochure",
+    "translation": "在手册上显示标记",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_EnableBrochure_Tooltip",
+    "original": "Select the check box if you want to show mark on Brochure.<br>To make the brochure already read, the brochure must be read after enabling this Mod.<br>Brochures read before enabling this Mod will be displayed as not read.",
+    "translation": "勾选复选框以在手册上显示标记.<br>要使手册显示为已读,必须在启用此模组后阅读手册.<br>在启用此模组前阅读的手册将显示为未读.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_EnableCD_Name",
+    "original": "Show mark on CD",
+    "translation": "在CD上显示标记",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_EnableCD_Tooltip",
+    "original": "Select the check box if you want to show mark on CD.",
+    "translation": "勾选复选框以在CD上显示标记.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_EnableFlier_Name",
+    "original": "Show mark on Flier",
+    "translation": "在传单上显示标记",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_EnableFlier_Tooltip",
+    "original": "Select the check box if you want to show mark on Flier.<br>To make the flier already read, the flier must be read after enabling this Mod.<br>Fliers read before enabling this Mod will be displayed as not read.",
+    "translation": "勾选复选框以在传单上显示标记.<br>要使传单显示为已读,必须在启用此模组后阅读传单.<br>在启用此模组前阅读的传单将显示为未读.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_EnableHVHS_Name",
+    "original": "Show mark on HomeVHS",
+    "translation": "在家庭VHS上显示标记",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_EnableHVHS_Tooltip",
+    "original": "Select the check box if you want to show mark on HomeVHS.",
+    "translation": "勾选复选框以在家庭VHS上显示标记.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_EnableMap_Name",
+    "original": "Show mark on Map",
+    "translation": "在地图上显示标记",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_EnableMap_Tooltip",
+    "original": "Select the check box if you want to show mark on Map.<br>To make the map already read, the map must be read after enabling this Mod.<br>Maps read before enabling this Mod will be displayed as not read.",
+    "translation": "勾选复选框以在地图上显示标记.<br>要使地图显示为已读,必须在启用此模组后阅读地图.<br>在启用此模组前阅读的地图将显示为未读.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_EnableTitled_Name",
+    "original": "Show mark on Titled Literature",
+    "translation": "在带标题的文献上显示标记",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_EnableTitled_Tooltip",
+    "original": "Select the check box if you want to show mark on Titled Literature.<br>To make the titled literature already read, the titled literature must be read after enabling this Mod.<br>Titled Literature read before enabling this Mod will be displayed as not read.",
+    "translation": "勾选复选框以在带标题的文献上显示标记.<br>要使带标题的文献显示为已读,必须在启用此模组后阅读.<br>在启用此模组前阅读的带标题的文献将显示为未读.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_EnableVHS_Name",
+    "original": "Show mark on VHS",
+    "translation": "在VHS上显示标记",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_EnableVHS_Tooltip",
+    "original": "Select the check box if you want to show mark on VHS.",
+    "translation": "勾选复选框以在VHS上显示标记.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_ReverseMarkDisplay_Name",
+    "original": "Reverse Self Marking Display",
+    "translation": "反转自我标记显示",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_ReverseMarkDisplay_Tooltip",
+    "original": "When the check box is turned ON, all books will be self-marked by default.<br>The display reversal can be at any time.",
+    "translation": "当复选框开启时,所有书籍将默认自我标记.<br>显示反转可以随时进行.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_ShareBrochure_Name",
+    "original": "Share Brochure Mark",
+    "translation": "分享手册标记",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_ShareBrochure_Tooltip",
+    "original": "Select the check box if you want to share the brochure marks with other players.",
+    "translation": "勾选复选框以与其他玩家分享手册标记.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_ShareFlier_Name",
+    "original": "Share Flier Mark",
+    "translation": "分享传单标记",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_ShareFlier_Tooltip",
+    "original": "Select the check box if you want to share the flier marks with other players.",
+    "translation": "勾选复选框以与其他玩家分享传单标记.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_ShareMarking_Name",
+    "original": "Share Self Marking",
+    "translation": "分享自我标记",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_ShareMarking_Tooltip",
+    "original": "Select the check box if you want to share the self marking with other players.",
+    "translation": "勾选复选框以与其他玩家分享自我标记.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_ShareTitled_Name",
+    "original": "Share Titled Literature Mark",
+    "translation": "分享带标题的文献标记",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_ShareTitled_Tooltip",
+    "original": "Select the check box if you want to share the titled literature marks with other players.",
+    "translation": "勾选复选框以与其他玩家分享带标题的文献标记.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_ShowAR_Name",
+    "original": "Show \\\"Already Read\\\" mark (v)",
+    "translation": "显示\"已读\"标记 (v)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_ShowAR_Tooltip",
+    "original": "Select the check box if you want to show \\\"Already Read\\\" mark.",
+    "translation": "勾选复选框以显示\"已读\"标记.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_ShowCT_Name",
+    "original": "Show \\\"Current Target\\\" mark (o)",
+    "translation": "显示\"当前目标\"标记 (o)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_ShowCT_Tooltip",
+    "original": "Select the check box if you want to show mark on skill books you currently need to read.",
+    "translation": "勾选复选框以显示在你当前需要阅读的技能书上的标记.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_ShowNC_Name",
+    "original": "Show \\\"Not Completed\\\" mark (!)",
+    "translation": "显示\"未完成\"标记 (!)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_ShowNC_Tooltip",
+    "original": "Select the check box if you want to show \\\"Not Completed\\\" mark.",
+    "translation": "勾选复选框以显示\"未完成\"标记.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_ShowNCasNR_Name",
+    "original": "Show \\\"Not Completed\\\" mark as \\\"Not Read\\\" mark (! -> ?)",
+    "translation": "将\"未完成\"标记显示为\"未读\"标记 (! -> ?)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_ShowNCasNR_Tooltip",
+    "original": "Select the check box if you want to show \\\"Not Completed\\\" mark as \\\"Not Read\\\" mark.",
+    "translation": "勾选复选框以将\"未完成\"标记显示为\"未读\"标记.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_ShowNR_Name",
+    "original": "Show \\\"Not Read\\\" mark (?)",
+    "translation": "显示\"未读\"标记 (?)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_ShowNR_Tooltip",
+    "original": "Select the check box if you want to show \\\"Not Read\\\" mark.",
+    "translation": "勾选复选框以显示\"未读\"标记.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_ShowSM_Name",
+    "original": "Show \\\"Self Marking\\\" mark (/)",
+    "translation": "显示\"自我标记\"标记 (/)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Options_ShowSM_Tooltip",
+    "original": "Select the check box if you want to show \\\"Self Marking\\\" mark.",
+    "translation": "勾选复选框以显示\"自我标记\"标记.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Unmarked_ALL",
+    "original": "Unmark All Selected literatures",
+    "translation": "取消标记所有选中的文献",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Unmarked_Book",
+    "original": "Unmark this Book",
+    "translation": "取消标记这本书",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Unmarked_Brochure",
+    "original": "Unmark this Brochure",
+    "translation": "取消标记这本手册",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Unmarked_CD",
+    "original": "Unmark this CD",
+    "translation": "取消标记这张CD",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Unmarked_Flier",
+    "original": "Unmark this Flier",
+    "translation": "取消标记这张传单",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Unmarked_Map",
+    "original": "Unmark this Map",
+    "translation": "取消标记这张地图",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4HasBeenRead_Unmarked_VHS",
+    "original": "Unmark this VHS",
+    "translation": "取消标记这盘VHS",
+    "stage": 1
+  }
+]

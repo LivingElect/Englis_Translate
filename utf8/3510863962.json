@@ -1,0 +1,1310 @@
+[
+  {
+    "key": "ItemName_MyAlcohol.Airlock",
+    "original": "Airlock",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.AlcoholBottle",
+    "original": "Bottle",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.BarleySeedsBox",
+    "original": "Sealed Box of Barley Seeds",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.BottleCap",
+    "original": "Bottle Cap",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.BottleCapper",
+    "original": "Bottle Capper",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.BottleCapsBox",
+    "original": "Box of Bottle Caps",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.BowlOfFruitSkinsNoYeast",
+    "original": "Bowl of Fruit Skins (No Yeast)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.BowlOfFruitSkinsYeastInfested",
+    "original": "Bowl of Fruit Skins (Yeast Infested)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.Cheesecloth",
+    "original": "Cheesecloth",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.CookingPotWithBerryMust",
+    "original": "Cooking Pot with Berry Must",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.CookingPotWithGrainMash",
+    "original": "Cooking Pot with Grain Mash",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.CookingPotWithGrapeMust",
+    "original": "Cooking Pot with Grape Must",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.CookingPotWithMeadWort",
+    "original": "Cooking Pot with Mead Wort",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.CookingPotWithPotatoMash",
+    "original": "Cooking Pot with Potato Mash",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.CookingPotWithWhiteGrapeMust",
+    "original": "Cooking Pot with White Grape Must",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.CookingPotWithWort",
+    "original": "Cooking Pot with Wort",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.CorksBox",
+    "original": "Box of Corks",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.DirtyGlassFermenter",
+    "original": "Dirty Glass Fermenter",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.DirtySteelKeg",
+    "original": "Dirty Steel Keg",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.DirtyWoodenKeg",
+    "original": "Dirty Wooden Keg",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassBottlesBox",
+    "original": "Box of Glass Bottles",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenter",
+    "original": "Glass Fermenter",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithAirlock",
+    "original": "Glass Fermenter with Airlock",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithBeer",
+    "original": "Glass Fermenter with Normal Beer",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithBerrywine",
+    "original": "Glass Fermenter with Normal Berrywine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithFBeer",
+    "original": "Glass Fermenter with Fermenting Beer",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithFBerrywine",
+    "original": "Glass Fermenter with Fermenting Berrywine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithFGin",
+    "original": "Glass Fermenter with Fermenting Gin",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithFMaltVinegar",
+    "original": "Glass Fermenter with Fermenting Malt Vinegar",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithFMead",
+    "original": "Glass Fermenter with Fermenting Mead",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithFRedWine",
+    "original": "Glass Fermenter with Fermenting Red Wine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithFVodka",
+    "original": "Glass Fermenter with Fermenting Vodka",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithFWhiskey",
+    "original": "Glass Fermenter with Fermenting Whiskey",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithFWhiteWine",
+    "original": "Glass Fermenter with Fermenting White Wine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithGin",
+    "original": "Glass Fermenter with Normal Gin",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithHQBeer",
+    "original": "Glass Fermenter with High-quality Beer",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithHQBerrywine",
+    "original": "Glass Fermenter with High-quality Berrywine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithHQGin",
+    "original": "Glass Fermenter with High-quality Gin",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithHQMead",
+    "original": "Glass Fermenter with High-quality Mead",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithHQRedWine",
+    "original": "Glass Fermenter with High-quality Red Wine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithHQVodka",
+    "original": "Glass Fermenter with High-quality Vodka",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithHQWhiskey",
+    "original": "Glass Fermenter with High-quality Whiskey",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithHQWhiteWine",
+    "original": "Glass Fermenter with High-quality White Wine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithLQBeer",
+    "original": "Glass Fermenter with Low-quality Beer",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithLQBerrywine",
+    "original": "Glass Fermenter with Low-quality Berrywine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithLQGin",
+    "original": "Glass Fermenter with Low-quality Gin",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithLQMead",
+    "original": "Glass Fermenter with Low-quality Mead",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithLQRedWine",
+    "original": "Glass Fermenter with Low-quality Red Wine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithLQVodka",
+    "original": "Glass Fermenter with Low-quality Vodka",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithLQWhiskey",
+    "original": "Glass Fermenter with Low-quality Whiskey",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithLQWhiteWine",
+    "original": "Glass Fermenter with Low-quality White Wine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithMaltVinegar",
+    "original": "Glass Fermenter with Malt Vinegar",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithMead",
+    "original": "Glass Fermenter with Normal Mead",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithRedWine",
+    "original": "Glass Fermenter with Normal Red Wine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithVodka",
+    "original": "Glass Fermenter with Normal Vodka",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithWhiskey",
+    "original": "Glass Fermenter with Normal Whiskey",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GlassFermenterWithWhiteWine",
+    "original": "Glass Fermenter with Normal White Wine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GrapesBox",
+    "original": "Sealed Box of Grapes",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.GreenAlcoholBottle",
+    "original": "Bottle",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.HomemadeBeerPack",
+    "original": "Pack of Homemade Beer",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.HomemadeBerrywinePack",
+    "original": "Pack of Homemade Berrywine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.HomemadeGinPack",
+    "original": "Pack of Homemade Gin",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.HomemadeMeadPack",
+    "original": "Pack of Homemade Mead",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.HomemadeNutrientBrothMoldy",
+    "original": "Bowl of Homemade Nutrient Broth (Moldy)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.HomemadeNutrientBrothNoMold",
+    "original": "Bowl of Homemade Nutrient Broth (No Mold)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.HomemadeRedWinePack",
+    "original": "Pack of Homemade Red Wine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.HomemadeVodkaPack",
+    "original": "Pack of Homemade Vodka",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.HomemadeWhiskeyPack",
+    "original": "Pack of Homemade Whiskey",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.HoneyPack",
+    "original": "Pack of Honey",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.HopsBox",
+    "original": "Sealed Box of Hops",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedBeer",
+    "original": "Bottle of Beer (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedBeerHQ",
+    "original": "Bottle of Beer - High Quality (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedBeerLQ",
+    "original": "Bottle of Beer - Low Quality (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedBeerWA",
+    "original": "Bottle of Beer - Well Aged (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedBerryWineWA",
+    "original": "Bottle of Berry Wine - Well Aged (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedBerrywine",
+    "original": "Bottle of Berrywine (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedBerrywineHQ",
+    "original": "Bottle of Berrywine - High Quality (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedBerrywineLQ",
+    "original": "Bottle of Berrywine - Low Quality (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedEthanolBottle",
+    "original": "Bottle of Ethanol",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedGin",
+    "original": "Bottle of Gin (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedGinHQ",
+    "original": "Bottle of Gin - High Quality (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedGinLQ",
+    "original": "Bottle of Gin - Low Quality (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedGinWA",
+    "original": "Bottle of Gin - Well Aged (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedMead",
+    "original": "Bottle of Mead (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedMeadHQ",
+    "original": "Bottle of Mead - High Quality (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedMeadLQ",
+    "original": "Bottle of Mead - Low Quality (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedMeadWA",
+    "original": "Bottle of Mead - Well Aged (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedRedWineWA",
+    "original": "Bottle of Red Wine - Well Aged (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedVodka",
+    "original": "Bottle of Vodka (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedVodkaHQ",
+    "original": "Bottle of Vodka - High Quality (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedVodkaLQ",
+    "original": "Bottle of Vodka - Low Quality (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedVodkaWA",
+    "original": "Bottle of Vodka - Well Aged (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedWhiskey",
+    "original": "Bottle of Whiskey (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedWhiskeyHQ",
+    "original": "Bottle of Whiskey - High Quality (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedWhiskeyLQ",
+    "original": "Bottle of Whiskey - Low Quality (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedWhiskeyWA",
+    "original": "Bottle of Whiskey - Well Aged (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedWhiteWine",
+    "original": "Bottle of White Wine (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedWhiteWineHQ",
+    "original": "Bottle of White Wine - High Quality (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedWhiteWineLQ",
+    "original": "Bottle of White Wine - Low Quality (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedWhiteWineWA",
+    "original": "Bottle of White Wine - Well Aged (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedWine",
+    "original": "Bottle of Wine (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedWineHQ",
+    "original": "Bottle of Wine - High Quality (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.OpenedWineLQ",
+    "original": "Bottle of Wine - Low Quality (Opened)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.PenicillinPowder",
+    "original": "Penicillin Powder",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.PillCapsule",
+    "original": "Pill Capsule (Empty)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.PillCapsuleBag",
+    "original": "Pill Capsule Bag",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.PotatoesBox",
+    "original": "Sealed Box of Potatoes",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.RyeSeedsBox",
+    "original": "Sealed Box of Rye Seeds",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedBeer",
+    "original": "Bottle of Beer",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedBeerHQ",
+    "original": "Bottle of Beer - High Quality",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedBeerLQ",
+    "original": "Bottle of Beer - Low Quality",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedBeerWA",
+    "original": "Bottle of Beer - Well Aged",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedBerryWineWA",
+    "original": "Bottle of Berry Wine - Well Aged",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedBerrywine",
+    "original": "Bottle of Berrywine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedBerrywineHQ",
+    "original": "Bottle of Berrywine - High Quality",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedBerrywineLQ",
+    "original": "Bottle of Berrywine - Low Quality",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedGin",
+    "original": "Bottle of Gin",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedGinHQ",
+    "original": "Bottle of Gin - High Quality",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedGinLQ",
+    "original": "Bottle of Gin - Low Quality",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedGinWA",
+    "original": "Bottle of Gin - Well Aged",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedMead",
+    "original": "Bottle of Mead",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedMeadHQ",
+    "original": "Bottle of Mead - High Quality",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedMeadLQ",
+    "original": "Bottle of Mead - Low Quality",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedMeadWA",
+    "original": "Bottle of Mead - Well Aged",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedRedWineWA",
+    "original": "Bottle of Red Wine - Well Aged",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedVodka",
+    "original": "Bottle of Vodka",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedVodkaHQ",
+    "original": "Bottle of Vodka - High Quality",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedVodkaLQ",
+    "original": "Bottle of Vodka - Low Quality",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedVodkaWA",
+    "original": "Bottle of Vodka - Well Aged",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedWhiskey",
+    "original": "Bottle of Whiskey",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedWhiskeyHQ",
+    "original": "Bottle of Whiskey - High Quality",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedWhiskeyLQ",
+    "original": "Bottle of Whiskey - Low Quality",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedWhiskeyWA",
+    "original": "Bottle of Whiskey - Well Aged",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedWhiteWine",
+    "original": "Bottle of White Wine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedWhiteWineHQ",
+    "original": "Bottle of White Wine - High Quality",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedWhiteWineLQ",
+    "original": "Bottle of White Wine - Low Quality",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedWhiteWineWA",
+    "original": "Bottle of White Wine - Well Aged",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedWine",
+    "original": "Bottle of Wine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedWineHQ",
+    "original": "Bottle of Wine - High Quality",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SealedWineLQ",
+    "original": "Bottle of Wine - Low Quality",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKeg",
+    "original": "Steel Keg",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithAirlock",
+    "original": "Steel Keg with Airlock",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithBeer",
+    "original": "Steel Keg with Normal Beer",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithBerrywine",
+    "original": "Steel Keg with Normal Berrywine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithFBeer",
+    "original": "Steel Keg with Fermenting Beer",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithFBerrywine",
+    "original": "Steel Keg with Fermenting Berrywine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithFGin",
+    "original": "Steel Keg with Fermenting Gin",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithFMaltVinegar",
+    "original": "Steel Keg with Fermenting Malt Vinegar",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithFMead",
+    "original": "Steel Keg with Fermenting Mead",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithFRedWine",
+    "original": "Steel Keg with Fermenting Red Wine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithFVodka",
+    "original": "Steel Keg with Fermenting Vodka",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithFWhiskey",
+    "original": "Steel Keg with Fermenting Whiskey",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithFWhiteWine",
+    "original": "Steel Keg with Fermenting White Wine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithGin",
+    "original": "Steel Keg with Normal Gin",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithHQBeer",
+    "original": "Steel Keg with High-quality Beer",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithHQBerrywine",
+    "original": "Steel Keg with High-quality Berrywine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithHQGin",
+    "original": "Steel Keg with High-quality Gin",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithHQMead",
+    "original": "Steel Keg with High-quality Mead",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithHQRedWine",
+    "original": "Steel Keg with High-quality Red Wine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithHQVodka",
+    "original": "Steel Keg with High-quality Vodka",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithHQWhiskey",
+    "original": "Steel Keg with High-quality Whiskey",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithHQWhiteWine",
+    "original": "Steel Keg with High-quality White Wine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithLQBeer",
+    "original": "Steel Keg with Low-quality Beer",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithLQBerrywine",
+    "original": "Steel Keg with Low-quality Berrywine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithLQGin",
+    "original": "Steel Keg with Low-quality Gin",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithLQMead",
+    "original": "Steel Keg with Low-quality Mead",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithLQRedWine",
+    "original": "Steel Keg with Low-quality Red Wine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithLQVodka",
+    "original": "Steel Keg with Low-quality Vodka",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithLQWhiskey",
+    "original": "Steel Keg with Low-quality Whiskey",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithLQWhiteWine",
+    "original": "Steel Keg with Low-quality White Wine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithMaltVinegar",
+    "original": "Steel Keg with Malt Vinegar",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithMead",
+    "original": "Steel Keg with Normal Mead",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithRedWine",
+    "original": "Steel Keg with Normal Red Wine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithVodka",
+    "original": "Steel Keg with Normal Vodka",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithWhiskey",
+    "original": "Steel Keg with Normal Whiskey",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.SteelKegWithWhiteWine",
+    "original": "Steel Keg with Normal White Wine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.StrawberriesBox",
+    "original": "Sealed Box of Strawberries",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.TreeBarkAndSapNoYeast",
+    "original": "Bowl of Tree Bark & Sap (No Yeast)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.TreeBarkAndSapYeastInfested",
+    "original": "Bowl of Tree Bark & Sap (Yeast Infested)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WheatSeedsBox",
+    "original": "Sealed Box of Wheat Seeds",
+    "translation": "小麦种子 (箱装, 密封)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MyAlcohol.WhiteGrapes",
+    "original": "White Grapes",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WhiteGrapesBox",
+    "original": "Sealed Box of White Grapes",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKeg",
+    "original": "Wooden Keg",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithAirlock",
+    "original": "Wooden Keg with Airlock",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithBeer",
+    "original": "Wooden Keg with Normal Beer",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithBerrywine",
+    "original": "Wooden Keg with Normal Berrywine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithFBeer",
+    "original": "Wooden Keg with Fermenting Beer",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithFBerrywine",
+    "original": "Wooden Keg with Fermenting Berrywine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithFGin",
+    "original": "Wooden Keg with Fermenting Gin",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithFMaltVinegar",
+    "original": "Wooden Keg with Fermenting Malt Vinegar",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithFMead",
+    "original": "Wooden Keg with Fermenting Mead",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithFRedWine",
+    "original": "Wooden Keg with Fermenting Red Wine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithFVodka",
+    "original": "Wooden Keg with Fermenting Vodka",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithFWhiskey",
+    "original": "Wooden Keg with Fermenting Whiskey",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithFWhiteWine",
+    "original": "Wooden Keg with Fermenting White Wine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithGin",
+    "original": "Wooden Keg with Normal Gin",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithHQBeer",
+    "original": "Wooden Keg with High-quality Beer",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithHQBerrywine",
+    "original": "Wooden Keg with High-quality Berrywine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithHQGin",
+    "original": "Wooden Keg with High-quality Gin",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithHQMead",
+    "original": "Wooden Keg with High-quality Mead",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithHQRedWine",
+    "original": "Wooden Keg with High-quality Red Wine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithHQVodka",
+    "original": "Wooden Keg with High-quality Vodka",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithHQWhiskey",
+    "original": "Wooden Keg with High-quality Whiskey",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithHQWhiteWine",
+    "original": "Wooden Keg with High-quality White Wine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithLQBeer",
+    "original": "Wooden Keg with Low-quality Beer",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithLQBerrywine",
+    "original": "Wooden Keg with Low-quality Berrywine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithLQGin",
+    "original": "Wooden Keg with Low-quality Gin",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithLQMead",
+    "original": "Wooden Keg with Low-quality Mead",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithLQRedWine",
+    "original": "Wooden Keg with Low-quality Red Wine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithLQVodka",
+    "original": "Wooden Keg with Low-quality Vodka",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithLQWhiskey",
+    "original": "Wooden Keg with Low-quality Whiskey",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithLQWhiteWine",
+    "original": "Wooden Keg with Low-quality White Wine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithMaltVinegar",
+    "original": "Wooden Keg with Malt Vinegar",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithMead",
+    "original": "Wooden Keg with Normal Mead",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithRedWine",
+    "original": "Wooden Keg with Normal Red Wine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithVodka",
+    "original": "Wooden Keg with Normal Vodka",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithWhiskey",
+    "original": "Wooden Keg with Normal Whiskey",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_MyAlcohol.WoodenKegWithWhiteWine",
+    "original": "Wooden Keg with Normal White Wine",
+    "translation": "",
+    "stage": 0
+  }
+]

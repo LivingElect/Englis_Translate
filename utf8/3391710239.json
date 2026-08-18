@@ -1,0 +1,176 @@
+[
+  {
+    "key": "Tooltip_SWSP_Axe",
+    "original": "Axe",
+    "translation": "斧",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SWSP_Blunt",
+    "original": "Long Blunt",
+    "translation": "长棍",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SWSP_BreakChance",
+    "original": "Break Chance: 1/(%d + %d)",
+    "translation": "武器损耗概率: 1/ (%d + %d)",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SWSP_Condition",
+    "original": "Condition: %d/%d",
+    "translation": "武器耐久: %d/%d",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SWSP_Crit",
+    "original": "Crit: %s%% (+%d%%), %sx",
+    "translation": "武器暴击: %s%% (+%d%%), %sx",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SWSP_Damage",
+    "original": "Damage: %s- %s (+%d%%)",
+    "translation": "武器伤害: %s- %s (+%d%%)",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SWSP_EnduranceMod",
+    "original": "Endurance: %s",
+    "translation": "Endurance: %s",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SWSP_Firearm",
+    "original": "Firearm",
+    "translation": "枪械",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SWSP_GunAccuracy",
+    "original": "Accuracy: %d%% (+%d)%%",
+    "translation": "枪械命中率: %d%% (+%d)%%",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SWSP_GunMisc",
+    "original": "Aim/Reload/Recoil time: %d/%d/%d",
+    "translation": "瞄准时间/装填时间/后坐力: %d/%d/%d",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SWSP_GunNoise",
+    "original": "Noise Radius/Volume: %d/%d",
+    "translation": "开枪声音半径/音量: %d/%d",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SWSP_GunRange",
+    "original": "Range: %s - %s (+%d%%)",
+    "translation": "枪械射程: %s - %s (+%d%%)",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SWSP_HeadCondition",
+    "original": "Head Condition: %s/%s",
+    "translation": "Head Condition: %s/%s",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SWSP_Improvised",
+    "original": "Improvised",
+    "translation": "临时武器",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SWSP_LongBlade",
+    "original": "Long Blade",
+    "translation": "长刀",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SWSP_MaxHit",
+    "original": "Max Hit: %d",
+    "translation": "最大命中数量: %d",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SWSP_Range",
+    "original": "Range: %s - %s",
+    "translation": "武器范围: %s - %s",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SWSP_SmallBlade",
+    "original": "Short Blade",
+    "translation": "短刀",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SWSP_SmallBlunt",
+    "original": "Short Blunt",
+    "translation": "短棍",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SWSP_Spear",
+    "original": "Spear",
+    "translation": "长矛",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SWSP_SwingTime",
+    "original": "Attack Speed: %s",
+    "translation": "Attack Speed: %s",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SWSP_TreeBreakChance",
+    "original": "Tree Break Chance: 1/%d",
+    "translation": "砍倒树木概率: 1/%d",
+    "stage": 1
+  },
+  {
+    "key": "UI_SWSP_Option_Improvised",
+    "original": "Improvised Weapons (Pen, Pencil)",
+    "translation": "临时武器 (钢笔, 铅笔)",
+    "stage": 1
+  },
+  {
+    "key": "UI_SWSP_Option_MaxHit",
+    "original": "Show Max Hit",
+    "translation": "显示最大命中数量",
+    "stage": 1
+  },
+  {
+    "key": "UI_SWSP_Option_Padding",
+    "original": "Tooltip Padding",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_SWSP_Option_SwingTime",
+    "original": "Show Attack Speed",
+    "translation": "显示攻击速度",
+    "stage": 1
+  },
+  {
+    "key": "UI_SWSP_Option_TextColor",
+    "original": "Text Color",
+    "translation": "文本颜色",
+    "stage": 1
+  },
+  {
+    "key": "UI_SWSP_Option_Tree",
+    "original": "Show Tree Break Chance",
+    "translation": "显示砍倒树木概率",
+    "stage": 1
+  },
+  {
+    "key": "UI_SWSP_Option_WeaponType",
+    "original": "Show Weapon Type",
+    "translation": "显示武器类型",
+    "stage": 1
+  }
+]

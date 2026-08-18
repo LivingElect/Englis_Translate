@@ -1,0 +1,218 @@
+[
+  {
+    "key": "Sandbox_BarricadesHurtZombies",
+    "original": "Barricades Hurt Zombies",
+    "translation": "路障伤害丧尸",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_BaseDamage",
+    "original": "Base Damage (Default: 5%)",
+    "translation": "基础伤害 (默认:5%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_BaseDamage_tooltip",
+    "original": "Base damage zombies take when hitting wooden barricades or unarmored vehicles (as a percentage of their health). This will be multiplied by material and armor type bonuses.",
+    "translation": "丧尸攻击木质路障或无装甲车辆时受到的基础伤害 (按生命值百分比计算)。此数值将与材料和装甲类型加成相乘。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_BloodEffects",
+    "original": "Blood Effects",
+    "translation": "血液效果",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_BloodEffects_tooltip",
+    "original": "If enabled, zombies will create blood splatters when taking damage. More blood appears with stronger materials and armor types.",
+    "translation": "启用后，丧尸受伤时会产生血迹。材料和装甲类型越强，血迹越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_CustomVehicleRanges",
+    "original": "Custom Vehicle Detection Ranges",
+    "translation": "自定义车辆检测范围",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_CustomVehicleRanges_tooltip",
+    "original": "Enable custom detection ranges for different vehicle parts. When disabled, uses default ranges.",
+    "translation": "为不同车辆部件启用自定义检测范围。禁用时使用默认范围。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_DamageMode",
+    "original": "Damage Source",
+    "translation": "伤害来源",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_DamageMode_option1",
+    "original": "Player Built Objects Only",
+    "translation": "仅玩家建造的物体",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_DamageMode_option2",
+    "original": "All Objects",
+    "translation": "所有物体",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_DamageMode_option3",
+    "original": "Disabled",
+    "translation": "禁用",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_DamageMode_tooltip",
+    "original": "Which types of objects will damage zombies when hit",
+    "translation": "哪些类型的物体在被攻击时会伤害丧尸",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_DebugMode",
+    "original": "Debug Mode",
+    "translation": "调试模式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_DebugMode_tooltip",
+    "original": "Enables debug logging for general mod operations. Use only when troubleshooting issues.",
+    "translation": "启用模组常规操作的调试日志记录。仅在排查问题时使用。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_HeavySpikeMultiplier",
+    "original": "Heavy Spike Multiplier",
+    "translation": "重型尖刺倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_HeavySpikeMultiplier_tooltip",
+    "original": "How much extra damage heavy spiked vehicle armor deals. 1.75 means 75% more damage than wood. Applies to heavy spiked protection and spiked plows.",
+    "translation": "重型尖刺车辆装甲造成的额外伤害。1.75表示比木头多75%伤害。适用于重型尖刺防护和尖刺犁。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_LightSpikeMultiplier",
+    "original": "Light Spike Multiplier",
+    "translation": "轻型尖刺倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_LightSpikeMultiplier_tooltip",
+    "original": "How much extra damage light spiked vehicle armor deals. 1.5 means 50% more damage than wood. Applies to light spiked protection and basic bullbars.",
+    "translation": "轻型尖刺车辆装甲造成的额外伤害。1.5表示比木头多50%伤害。适用于轻型尖刺防护和基础防撞杆。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_MetalHeavyMultiplier",
+    "original": "Heavy Metal Armor Multiplier",
+    "translation": "重型金属装甲倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_MetalHeavyMultiplier_tooltip",
+    "original": "How much extra damage heavy vehicle armor deals. 1.4 means 40% more damage than wood. Applies to non-spiked heavy protection.",
+    "translation": "重型车辆装甲造成的额外伤害。1.4表示比木头多40%伤害。适用于非尖刺重型防护。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_MetalMultiplier",
+    "original": "Metal Damage Multiplier",
+    "translation": "金属伤害倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_MetalMultiplier_tooltip",
+    "original": "How much extra damage metal barriers and basic vehicles deal compared to wooden structures. 1.25 means 25% more damage than wood.",
+    "translation": "金属障碍物和基础车辆相比木质结构造成的额外伤害。1.25表示比木头多25%伤害。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_ReinforcedMultiplier",
+    "original": "Reinforced Armor Multiplier",
+    "translation": "强化装甲倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_ReinforcedMultiplier_tooltip",
+    "original": "How much extra damage reinforced vehicle armor deals. 2.0 means double damage compared to wood. This is the strongest armor type.",
+    "translation": "强化车辆装甲造成的额外伤害。2.0表示伤害是木头的两倍。这是最强的装甲类型。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_VehicleDamageCooldown",
+    "original": "Vehicle Damage Cooldown",
+    "translation": "车辆伤害冷却时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_VehicleDamageCooldown_tooltip",
+    "original": "Minimum time (in milliseconds) between damage applications to zombies from vehicles. 0 means no cooldown.",
+    "translation": "车辆对丧尸造成伤害的最小间隔时间 (毫秒)。0表示无冷却。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_VehicleDebugMode",
+    "original": "Vehicle Debug Mode",
+    "translation": "车辆调试模式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_VehicleDebugMode_tooltip",
+    "original": "Enables detailed debug logging for vehicle interactions. May impact performance when enabled.",
+    "translation": "启用车辆交互的详细调试日志记录。启用后可能影响性能。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_VehicleDoorRange",
+    "original": "Door Detection Range",
+    "translation": "车门检测范围",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_VehicleDoorRange_tooltip",
+    "original": "How close zombies need to be to damage doors (in tiles). Only used if Custom Vehicle Detection Ranges is enabled.",
+    "translation": "丧尸需要多近才能伤害车门 (以格为单位)。仅在启用自定义车辆检测范围时使用。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_VehicleEngineRange",
+    "original": "Engine Detection Range",
+    "translation": "引擎检测范围",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_VehicleEngineRange_tooltip",
+    "original": "How close zombies need to be to damage the engine (in tiles). Only used if Custom Vehicle Detection Ranges is enabled.",
+    "translation": "丧尸需要多近才能伤害引擎 (以格为单位)。仅在启用自定义车辆检测范围时使用。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_VehicleTrunkRange",
+    "original": "Trunk Detection Range",
+    "translation": "后备箱检测范围",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_VehicleTrunkRange_tooltip",
+    "original": "How close zombies need to be to damage the trunk (in tiles). Only used if Custom Vehicle Detection Ranges is enabled.",
+    "translation": "丧尸需要多近才能伤害后备箱 (以格为单位)。仅在启用自定义车辆检测范围时使用。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_VehicleUpdateInterval",
+    "original": "Vehicle Check Interval",
+    "translation": "车辆检查间隔",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BarricadesHurtZombies_VehicleUpdateInterval_tooltip",
+    "original": "How often (in milliseconds) to check for zombie-vehicle interactions. Lower values are more responsive but may impact performance.",
+    "translation": "检查丧尸与车辆互动的频率 (毫秒)。数值越低响应越快，但可能影响性能。",
+    "stage": 1
+  }
+]

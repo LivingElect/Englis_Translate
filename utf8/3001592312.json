@@ -1,0 +1,236 @@
+[
+  {
+    "key": "IGUI_VehicleName93mustangSSP",
+    "original": "'93 Ford Mustang SSP",
+    "translation": "'93款福特野马SSP",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93mustangSSPksp",
+    "original": "'93 Ford Mustang SSP KY State Police",
+    "translation": "'93款福特野马SSP肯塔基州警版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93mustangSSPkspCol",
+    "original": "'93 Ford Mustang SSP Colonel's Special",
+    "translation": "'93款福特野马SSP上校特别版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93mustangSSPpd",
+    "original": "'93 Ford Mustang SSP Police",
+    "translation": "'93款福特野马SSP警用版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93mustangSSPunmarked",
+    "original": "'93 Ford Mustang SSP Unmarked",
+    "translation": "'93款福特野马SSP无标识版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSSP93Trunk",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93mustangSSPBumperFront0",
+    "original": "93 Ford Mustang SSP Front Bumper",
+    "translation": "93款福特野马SSP前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93mustangSSPBumperFront1",
+    "original": "93 Ford Mustang SSP Push Bumper",
+    "translation": "93款福特野马SSP前推式保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93mustangSSPBumperRear0",
+    "original": "93 Ford Mustang SSP Rear Bumper",
+    "translation": "93款福特野马SSP后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93mustangSSPEngineDoor1",
+    "original": "93 Ford Mustang SSP Hood",
+    "translation": "93款福特野马SSP引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93mustangSSPFrontDoor1",
+    "original": "93 Ford Mustang SSP Front Door",
+    "translation": "93款福特野马SSP前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93mustangSSPFrontSideWindow1",
+    "original": "93 Ford Mustang SSP Front Side Window",
+    "translation": "93款福特野马SSP前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93mustangSSPFrontWindowArmor",
+    "original": "93 Ford Mustang SSP Front Window Armor",
+    "translation": "93款福特野马SSP前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93mustangSSPMagazine",
+    "original": "93 Ford Mustang SSP Auto Manual",
+    "translation": "93款福特野马SSP汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93mustangSSPRearSideWindow1",
+    "original": "93 Ford Mustang SSP Rear Side Window",
+    "translation": "93款福特野马SSP后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93mustangSSPRearWindowArmor",
+    "original": "93 Ford Mustang SSP Rear Window Armor",
+    "translation": "93款福特野马SSP后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93mustangSSPRearWindshield1",
+    "original": "93 Ford Mustang SSP Rear Windshield",
+    "translation": "93款福特野马SSP后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93mustangSSPSeatFront1",
+    "original": "93 Ford Mustang SSP Front Seat",
+    "translation": "93款福特野马SSP前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93mustangSSPSeatRear1",
+    "original": "93 Ford Mustang SSP Rear Seat",
+    "translation": "93款福特野马SSP后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93mustangSSPTire1",
+    "original": "93 Ford Mustang SSP Tire",
+    "translation": "93款福特野马SSP轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93mustangSSPTrunkDoor1",
+    "original": "93 Ford Mustang SSP Trunk Lid",
+    "translation": "93款福特野马SSP后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93mustangSSPWindshield1",
+    "original": "93 Ford Mustang SSP Windshield",
+    "translation": "93款福特野马SSP前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93mustangSSPWindshieldArmor",
+    "original": "93 Ford Mustang SSP Windshield Armor",
+    "translation": "93款福特野马SSP前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93mustangSSPWindshieldRearArmor",
+    "original": "93 Ford Mustang SSP Rear Windshield Armor",
+    "translation": "93款福特野马SSP后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93mustangSSP.MakeFrontDoor",
+    "original": "Make 93 Ford Mustang SSP Front Door",
+    "translation": "制造93款福特野马SSP前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93mustangSSP.MakeFrontPushBumper",
+    "original": "Make 93 Ford Mustang SSP Front Push Bumper",
+    "translation": "制造93款福特野马SSP前推式保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93mustangSSP.MakeFrontSeat",
+    "original": "Make 93 Ford Mustang SSP Front Seat",
+    "translation": "制造93款福特野马SSP前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93mustangSSP.MakeFrontSideWindow",
+    "original": "Make 93 Ford Mustang SSP Front Side Window",
+    "translation": "制造93款福特野马SSP前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93mustangSSP.MakeFrontWindowArmor",
+    "original": "Make 93 Ford Mustang SSP Front Window Armor",
+    "translation": "制造93款福特野马SSP前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93mustangSSP.MakeFrontWindshield",
+    "original": "Make 93 Ford Mustang SSP Front Windshield",
+    "translation": "制造93款福特野马SSP前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93mustangSSP.MakeFrontWindshieldArmor",
+    "original": "Make 93 Ford Mustang SSP Front Windshield Armor",
+    "translation": "制造93款福特野马SSP前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93mustangSSP.MakeHood",
+    "original": "Make 93 Ford Mustang SSP Hood",
+    "translation": "制造93款福特野马SSP引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93mustangSSP.MakeRearSeat",
+    "original": "Make 93 Ford Mustang SSP Rear Seat",
+    "translation": "制造93款福特野马SSP后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93mustangSSP.MakeRearSideWindow",
+    "original": "Make 93 Ford Mustang SSP Rear Side Window",
+    "translation": "制造93款福特野马SSP后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93mustangSSP.MakeRearWindowArmor",
+    "original": "Make 93 Ford Mustang SSP Rear Window Armor",
+    "translation": "制造93款福特野马SSP后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93mustangSSP.MakeRearWindshield",
+    "original": "Make 93 Ford Mustang SSP Rear Windshield",
+    "translation": "制造93款福特野马SSP后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93mustangSSP.MakeRearWindshieldArmor",
+    "original": "Make 93 Ford Mustang SSP Rear Windshield Armor",
+    "translation": "制造93款福特野马SSP后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93mustangSSP.MakeTire",
+    "original": "Make 93 Ford Mustang SSP Tire",
+    "translation": "制造93款福特野马SSP轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93mustangSSP.MakeTrunkLid",
+    "original": "Make 93 Ford Mustang SSP Trunk Lid",
+    "translation": "制造93款福特野马SSP后备箱盖",
+    "stage": 1
+  }
+]

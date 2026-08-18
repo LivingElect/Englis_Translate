@@ -1,0 +1,398 @@
+[
+  {
+    "key": "IGUI_VehicleName87toyotaMR2",
+    "original": "'87 Toyota MR2",
+    "translation": "'87款丰田MR2",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName87toyotaMR2c",
+    "original": "'87 Toyota MR2 Convertible",
+    "translation": "'87款丰田MR2敞篷版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMR2BumperFront",
+    "original": "Front Bumper",
+    "translation": "前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMR2BumperRear",
+    "original": "Rear Bumper",
+    "translation": "后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMR2CenterConsole",
+    "original": "Center Console",
+    "translation": "中控台",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMR2FrontTrunk",
+    "original": "Front Trunk Storage",
+    "translation": "前储物箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMR2Mudflaps",
+    "original": "Mudflaps",
+    "translation": "挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMR2PopupLights",
+    "original": "Popup Lights",
+    "translation": "跳灯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMR2Roofrack",
+    "original": "Roofrack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMR2Sideskirts",
+    "original": "Sideskirts",
+    "translation": "侧裙",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMR2SpareTire",
+    "original": "Spare Tire",
+    "translation": "备用轮胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMR2Spoiler",
+    "original": "Rear Spoiler",
+    "translation": "后扰流板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMR2SpoilerRoof",
+    "original": "Roof Spoiler",
+    "translation": "车顶扰流板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMR2Sunroof",
+    "original": "Sunroof",
+    "translation": "天窗",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMR2Trunk",
+    "original": "Rear Trunk Storage",
+    "translation": "后储物箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMR2TrunkDoorFront",
+    "original": "Front Trunk Lid",
+    "translation": "前储物箱盖",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMR2WindowLeftArmor",
+    "original": "Front Left Window Armor",
+    "translation": "左前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMR2WindowRightArmor",
+    "original": "Front Right Window Armor",
+    "translation": "右前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMR2WindshieldArmor",
+    "original": "Windshield Armor",
+    "translation": "前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMR2WindshieldRearArmor",
+    "original": "Rear Windshield Armor",
+    "translation": "后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartWindowRemovableRoof",
+    "original": "Removable Roof",
+    "translation": "可拆卸车顶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2BullbarFrontA",
+    "original": "87 Toyota MR2 Front Bullbar",
+    "translation": "87款丰田MR2前防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2BumperFront0",
+    "original": "87 Toyota MR2 Front Bumper",
+    "translation": "87款丰田MR2前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2BumperFrontA",
+    "original": "87 Toyota MR2 Reinforced Front Bumper",
+    "translation": "87款丰田MR2加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2BumperRear0",
+    "original": "87 Toyota MR2 Rear Bumper",
+    "translation": "87款丰田MR2后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2Door3",
+    "original": "87 Toyota MR2 Door",
+    "translation": "87款丰田MR2车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2EngineDoor3",
+    "original": "87 Toyota MR2 Hood",
+    "translation": "87款丰田MR2引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2FrontSideWindow3",
+    "original": "87 Toyota MR2 Front Side Window",
+    "translation": "87款丰田MR2前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2FrontTrunkDoor3",
+    "original": "87 Toyota MR2 Front Trunk Lid",
+    "translation": "87款丰田MR2前储物箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2Magazine",
+    "original": "87 Toyota MR2 Auto Manual",
+    "translation": "87款丰田MR2汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2Mudflaps3",
+    "original": "87 Toyota MR2 Mudflaps",
+    "translation": "87款丰田MR2挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2PopupLights3",
+    "original": "87 Toyota MR2 Popup Lights",
+    "translation": "87款丰田MR2跳灯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2RearSideWindow3",
+    "original": "87 Toyota MR2 Rear Side Window",
+    "translation": "87款丰田MR2后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2RearTrunkDoor3",
+    "original": "87 Toyota MR2 Rear Trunk Lid",
+    "translation": "87款丰田MR2后储物箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2RearWindshield3",
+    "original": "87 Toyota MR2 Rear Windshield",
+    "translation": "87款丰田MR2后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2RemovableRoof3",
+    "original": "87 Toyota MR2 Removable Roof",
+    "translation": "87款丰田MR2可拆卸车顶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2RoofSpoiler3",
+    "original": "87 Toyota MR2 Roof Spoiler",
+    "translation": "87款丰田MR2车顶扰流板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2Roofrack3",
+    "original": "87 Toyota MR2 Roofrack",
+    "translation": "87款丰田MR2车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2Seat3",
+    "original": "87 Toyota MR2 Seat",
+    "translation": "87款丰田MR2座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2Sideskirts3",
+    "original": "87 Toyota MR2 Sideskirts",
+    "translation": "87款丰田MR2侧裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2Spoiler3",
+    "original": "87 Toyota MR2 Spoiler",
+    "translation": "87款丰田MR2后扰流板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2Sunroof3",
+    "original": "87 Toyota MR2 Sunroof",
+    "translation": "87款丰田MR2天窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2TireT13",
+    "original": "87 Toyota MR2 Type 1 Tire",
+    "translation": "87款丰田MR2 I型轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2TireT23",
+    "original": "87 Toyota MR2 Type 2 Tire",
+    "translation": "87款丰田MR2 II型轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2WindowArmor",
+    "original": "87 Toyota MR2 Window Armor",
+    "translation": "87款丰田MR2前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2Windshield3",
+    "original": "87 Toyota MR2 Windshield",
+    "translation": "87款丰田MR2前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2WindshieldArmor",
+    "original": "87 Toyota MR2 Windshield Armor",
+    "translation": "87款丰田MR2前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87toyotaMR2WindshieldRearArmor",
+    "original": "87 Toyota MR2 Rear Windshield Armor",
+    "translation": "87款丰田MR2后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87toyotaMR2.MakeFrontBullbar",
+    "original": "Make 87 Toyota MR2 Front Bullbar",
+    "translation": "制造87款丰田MR2前防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87toyotaMR2.MakeFrontDoor",
+    "original": "Make 87 Toyota MR2 Front Door",
+    "translation": "制造87款丰田MR2前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87toyotaMR2.MakeFrontSeat",
+    "original": "Make 87 Toyota MR2 Front Seat",
+    "translation": "制造87款丰田MR2前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87toyotaMR2.MakeFrontSideWindow",
+    "original": "Make 87 Toyota MR2 Front Side Window",
+    "translation": "制造87款丰田MR2前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87toyotaMR2.MakeFrontTrunkLid",
+    "original": "Make 87 Toyota MR2 Front Trunk Lid",
+    "translation": "制造87款丰田MR2前储物箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87toyotaMR2.MakeFrontWindowArmor",
+    "original": "Make 87 Toyota MR2 Front Window Armor",
+    "translation": "制造87款丰田MR2前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87toyotaMR2.MakeFrontWindshield",
+    "original": "Make 87 Toyota MR2 Front Windshield",
+    "translation": "制造87款丰田MR2前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87toyotaMR2.MakeFrontWindshieldArmor",
+    "original": "Make 87 Toyota MR2 Front Windshield Armor",
+    "translation": "制造87款丰田MR2前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87toyotaMR2.MakeHood",
+    "original": "Make 87 Toyota MR2 Hood",
+    "translation": "制造87款丰田MR2引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87toyotaMR2.MakeRearSideWindow",
+    "original": "Make 87 Toyota MR2 Rear Side Window",
+    "translation": "制造87款丰田MR2后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87toyotaMR2.MakeRearTrunkLid",
+    "original": "Make 87 Toyota MR2 Rear Trunk Lid",
+    "translation": "制造87款丰田MR2后储物箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87toyotaMR2.MakeRearWindshield",
+    "original": "Make 87 Toyota MR2 Rear Windshield",
+    "translation": "制造87款丰田MR2后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87toyotaMR2.MakeRearWindshieldArmor",
+    "original": "Make 87 Toyota MR2 Rear Windshield Armor",
+    "translation": "制造87款丰田MR2后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87toyotaMR2.MakeReinforcedBumper",
+    "original": "Make 87 Toyota MR2 Reinforced Bumper",
+    "translation": "制造87款丰田MR2加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87toyotaMR2.MakeRoofrack",
+    "original": "Make 87 Toyota MR2 Roofrack",
+    "translation": "制造87款丰田MR2车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87toyotaMR2.MakeSunRoof",
+    "original": "Make 87 Toyota MR2 Sun Roof",
+    "translation": "制造87款丰田MR2天窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87toyotaMR2.MakeTire",
+    "original": "Make 87 Toyota MR2 Type 1 Tire",
+    "translation": "制造87款丰田MR2 I型轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87toyotaMR2.MakeTire2",
+    "original": "Make 87 Toyota MR2 Type 2 Tire",
+    "translation": "制造87款丰田MR2 II型轮胎",
+    "stage": 1
+  }
+]

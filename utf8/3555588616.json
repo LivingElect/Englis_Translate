@@ -1,0 +1,1388 @@
+[
+  {
+    "key": "AS_DestroyRagsForCottonBalls",
+    "original": "Destroy Rags For Cotton Balls",
+    "translation": "撕碎破布获得棉球",
+    "stage": 1
+  },
+  {
+    "key": "AS_DestroyRagsForThread",
+    "original": "Destroy Rags For Thread",
+    "translation": "撕碎破布获得线",
+    "stage": 1
+  },
+  {
+    "key": "AS_SewBurlapPiece",
+    "original": "Sew Burlap Piece",
+    "translation": "缝制 麻布块",
+    "stage": 1
+  },
+  {
+    "key": "AS_SewFabricRollFromRags",
+    "original": "Sew Fabri Roll From Rags",
+    "translation": "用破布缝制布卷",
+    "stage": 1
+  },
+  {
+    "key": "AS_SewPillow",
+    "original": "Sew Pillow",
+    "translation": "缝制 枕头",
+    "stage": 1
+  },
+  {
+    "key": "AS_SewSheetFromRags",
+    "original": "Sew Sheet From Rags",
+    "translation": "用破布缝制床单",
+    "stage": 1
+  },
+  {
+    "key": "AS_SewTarpFromDenimStrips",
+    "original": "Sew Tarp",
+    "translation": "用牛仔布条缝制防水布",
+    "stage": 1
+  },
+  {
+    "key": "AS_TieRopeFromTwine",
+    "original": "Tie Rope From Twine",
+    "translation": "用细绳编成绳索",
+    "stage": 1
+  },
+  {
+    "key": "AS_TieTwineFromThread",
+    "original": "Tie Twine From Thread",
+    "translation": "用线编成细绳",
+    "stage": 1
+  },
+  {
+    "key": "AS_TieYarnFromTwineAndThread",
+    "original": "Tie Yarn From Twine And Thread",
+    "translation": "用细绳和线编成毛线",
+    "stage": 1
+  },
+  {
+    "key": "AS_UntieRope",
+    "original": "Untie Rope",
+    "translation": "解开绳索",
+    "stage": 1
+  },
+  {
+    "key": "AS_UntieTwine",
+    "original": "Untie Twine",
+    "translation": "解开细绳",
+    "stage": 1
+  },
+  {
+    "key": "AS_UntieYarn",
+    "original": "Untie Yarn",
+    "translation": "解开毛线",
+    "stage": 1
+  },
+  {
+    "key": "BlueElectricSewingDisplay",
+    "original": "Bermina 585QE - Industrial Sewing Machine",
+    "translation": "贝米娜585QE-工业缝纫机",
+    "stage": 1
+  },
+  {
+    "key": "BundleKevlarStrips",
+    "original": "Make Bundle of 12 Kevlar Strips",
+    "translation": "制作12条凯夫拉条束",
+    "stage": 1
+  },
+  {
+    "key": "BundleRubberStrips",
+    "original": "Make Bundle of 12 Rubber Strips",
+    "translation": "制作12条橡胶条束",
+    "stage": 1
+  },
+  {
+    "key": "CutUpKevlarStrips",
+    "original": "Cut Up Kevlar Strips",
+    "translation": "剪开凯夫拉条",
+    "stage": 1
+  },
+  {
+    "key": "CutUpRubberStrips",
+    "original": "Cut Up Rubber Strips",
+    "translation": "剪开橡胶条",
+    "stage": 1
+  },
+  {
+    "key": "ElectricSewingDisplay",
+    "original": "Bermina 370PU - Personal Sewing Machine",
+    "translation": "贝米娜370PU-家用缝纫机",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_SewingMachine",
+    "original": "Sewing Machine",
+    "translation": "缝纫机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_sewing_machine",
+    "original": "Sewing Machine",
+    "translation": "缝纫机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KevlarStrips",
+    "original": "Kevlar Strips",
+    "translation": "凯夫拉条",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KevlarStripsBundle",
+    "original": "Kevlar Strips Bundle",
+    "translation": "凯夫拉条束",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KevlarStripsDirty",
+    "original": "Kevlar Strips (Dirty)",
+    "translation": "凯夫拉条 (脏)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KevlarStripsDirtyBundle",
+    "original": "Kevlar Strips Bundle (Dirty)",
+    "translation": "凯夫拉条束 (脏)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_BlueElectricSewing",
+    "original": "Bermina 585QE - Industrial Sewing Machine",
+    "translation": "贝米娜585QE-工业缝纫机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_ElectricSewing",
+    "original": "Bermina 370PU - Personal Sewing Machine",
+    "translation": "贝米娜370PU-家用缝纫机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_OldSewing",
+    "original": "Bermina CL105 - Old Sewing Machine",
+    "translation": "贝米娜CL105-老式缝纫机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RubberStrips",
+    "original": "Rubber Strips",
+    "translation": "橡胶条",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RubberStripsBundle",
+    "original": "Rubber Strips Bundle",
+    "translation": "橡胶条束",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RubberStripsDirty",
+    "original": "Rubber Strips (Dirty)",
+    "translation": "橡胶条 (脏)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RubberStripsDirtyBundle",
+    "original": "Rubber Strips Bundle (Dirty)",
+    "translation": "橡胶条束 (脏)",
+    "stage": 1
+  },
+  {
+    "key": "OldSewingDisplay",
+    "original": "Bermina CL105 - Old Sewing Machine",
+    "translation": "贝米娜CL105-老式缝纫机",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AS_DestroyRagsForCottonBalls",
+    "original": "AS_Destroy Rags For Cotton Balls",
+    "translation": "撕碎破布获得棉球",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AS_DestroyRagsForThread",
+    "original": "AS_Destroy Rags For Thread",
+    "translation": "撕碎破布获得线",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AS_SewBurlapPiece",
+    "original": "AS_Sew Burlap Piece",
+    "translation": "缝制 麻布块",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AS_SewFabricRollFromRags",
+    "original": "AS_Sew Fabric Roll From Rags",
+    "translation": "用破布缝制布卷",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AS_SewPillow",
+    "original": "AS_Sew Pillow",
+    "translation": "缝制 枕头",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AS_SewSheetFromRags",
+    "original": "AS_Sew Sheet From Rags",
+    "translation": "用破布缝制床单",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AS_SewTarpFromDenimStrips",
+    "original": "AS_Sew Tarp From Denim Strips",
+    "translation": "用牛仔布条缝制防水布",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AS_TieRopeFromTwine",
+    "original": "AS_Tie Rope From Twine",
+    "translation": "用细绳编成绳索",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AS_TieTwineFromThread",
+    "original": "AS_Tie Twine From Thread",
+    "translation": "用线编成细绳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AS_TieYarnFromTwineAndThread",
+    "original": "AS_Tie Yarn From Twine And Thread",
+    "translation": "用细绳和线编成毛线",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AS_UntieRope",
+    "original": "AS_Untie Rope",
+    "translation": "解开绳索",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AS_UntieTwine",
+    "original": "AS_Untie Twine",
+    "translation": "解开细绳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AS_UntieYarn",
+    "original": "AS_Untie Yarn",
+    "translation": "解开毛线",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_BundleKevlarStrips",
+    "original": "Bundle Kevlar Strips",
+    "translation": "制作凯夫拉条束",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_BundleRubberStrips",
+    "original": "Bundle Rubber Strips",
+    "translation": "制作橡胶条束",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CutUpRubberStrips",
+    "original": "Cut Up Rubber Strips",
+    "translation": "剪开橡胶条",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnbundleKevlarStrips",
+    "original": "Unbundle Kevlar Strips",
+    "translation": "拆分凯夫拉条束",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnbundleRubberStrips",
+    "original": "Unbundle Rubber Strips",
+    "translation": "拆分橡胶条束",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BurlapFabric_MinConditionToRepairBurlap",
+    "original": "Minimum Condition to Repair Burlap",
+    "translation": "修复麻布的最低条件",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BurlapFabric_MinConditionToRepairBurlap_tooltip",
+    "original": "Item must be at least this condition (0–1) to be eligible for repair. Set 0.0 to allow repairing from broken state.",
+    "translation": "物品必须至少达到此条件 (0-1)才能修复,设为0.0可允许从损坏状态修复",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BurlapFabric_RequiredLevelToRepairBurlap",
+    "original": "Required Level to Repair Burlap",
+    "translation": "修复麻布所需等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BurlapFabric_RequiredLevelToRepairBurlap_tooltip",
+    "original": "Minimum tailoring level required to repair burlap items (0–10).",
+    "translation": "修复麻布物品所需的最低裁缝等级 (0-10)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BurlapFabric_T_CanRepairBurlap",
+    "original": "Enable Repair for Burlap",
+    "translation": "启用麻布修复",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BurlapFabric_T_CanRepairBurlap_tooltip",
+    "original": "If enabled, the Electric Sewing machine can repair burlap items.",
+    "translation": "启用后,电动缝纫机可修复麻布物品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Constants_BaseChanceToDamageMachine",
+    "original": "Base Chance to Damage Machine (%)",
+    "translation": "损坏机器概率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Constants_BaseChanceToDamageMachine_tooltip",
+    "original": "Base percentage chance per operation to inflict condition loss on the machine before skills/modifiers (1–100).",
+    "translation": "每次操作对机器造成损耗的基础概率 (1-100),不含技能/修正",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Constants_BaseChanceToDamageNeedle",
+    "original": "Base Chance to Damage Needle (%)",
+    "translation": "损坏针概率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Constants_BaseChanceToDamageNeedle_tooltip",
+    "original": "Base percentage chance per operation to damage/break the needle before skills/modifiers (1–100).",
+    "translation": "每次操作损坏/断针的基础概率 (1-100),不含技能/修正",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Constants_BaseMachineOilUse",
+    "original": "Base Oil Use per Operation",
+    "translation": "每次操作基础耗油量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Constants_BaseMachineOilUse_tooltip",
+    "original": "Base oil consumption applied each operation/cycle (units). Occurs before any modifiers (0.0001–0.1).",
+    "translation": "每次操作/循环消耗的基础油量 (单位),在任何修正前发生 (0.0001-0.1)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Constants_T_MinMachineConditionToWork",
+    "original": "Minimum Machine Condition to Operate",
+    "translation": "机器运行最低条件",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Constants_T_MinMachineConditionToWork_tooltip",
+    "original": "Machine must have at least this condition (0–1) to run. Increase to require better-maintained machines.",
+    "translation": "机器必须至少达到此条件 (0-1)才能运行,提高此值可要求更好维护的机器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CottonFabric_MinConditionToRepairCotton",
+    "original": "Minimum Condition to Repair Cotton",
+    "translation": "修复棉布最低条件",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CottonFabric_MinConditionToRepairCotton_tooltip",
+    "original": "Item must be at least this condition (0–1) to be eligible for repair. Set 0.0 to allow repairing from broken state.",
+    "translation": "物品必须至少达到此条件 (0-1)才能修复,设为0.0可允许从损坏状态修复",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CottonFabric_RequiredLevelToRepairCotton",
+    "original": "Required Level to Repair Cotton",
+    "translation": "修复棉布所需等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CottonFabric_RequiredLevelToRepairCotton_tooltip",
+    "original": "Minimum tailoring level required to repair cotton items (0–10).",
+    "translation": "修复棉布物品所需的最低裁缝等级 (0-10)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CottonFabric_T_CanRepairCotton",
+    "original": "Enable Repair for Cotton",
+    "translation": "启用棉布修复",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CottonFabric_T_CanRepairCotton_tooltip",
+    "original": "If enabled, the Electric Sewing machine can repair cotton items.",
+    "translation": "启用后,电动缝纫机可修复棉布物品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DenimFabric_MinConditionToRepairDenim",
+    "original": "Minimum Condition to Repair Denim",
+    "translation": "修复牛仔布最低条件",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DenimFabric_MinConditionToRepairDenim_tooltip",
+    "original": "Item must be at least this condition (0–1) to be eligible for repair. Set 0.0 to allow repairing from broken state.",
+    "translation": "物品必须至少达到此条件 (0-1)才能修复,设为0.0可允许从损坏状态修复",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DenimFabric_RequiredLevelToRepairDenim",
+    "original": "Required Level to Repair Denim",
+    "translation": "修复牛仔布所需等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DenimFabric_RequiredLevelToRepairDenim_tooltip",
+    "original": "Minimum tailoring level required to repair denim items (0–10).",
+    "translation": "修复牛仔布物品所需的最低裁缝等级 (0-10)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DenimFabric_T_CanRepairDenim",
+    "original": "Enable Repair for Denim",
+    "translation": "启用牛仔布修复",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DenimFabric_T_CanRepairDenim_tooltip",
+    "original": "If enabled, the Electric Sewing machine can repair denim items.",
+    "translation": "启用后,电动缝纫机可修复牛仔布物品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ElectricSewing",
+    "original": "Sewing Workbranch",
+    "translation": "缝纫工作台",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialMachine_ChanceToDamageMachineMultiplier",
+    "original": "Industrial Sewing Machine: Machine Damage Chance Multiplier",
+    "translation": "工业缝纫机：机器损坏概率倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialMachine_ChanceToDamageMachineMultiplier_tooltip",
+    "original": "Multiplies the base chance for the machine itself to lose condition on Industrial machines (0.1–10.0). Lower = safer; higher = riskier.",
+    "translation": "工业机损耗概率乘数 (0.1-10.0),越低越安全,越高越危险",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialMachine_ChanceToDamageNeedleMultiplier",
+    "original": "Industrial Sewing Machine: Needle Damage Chance Multiplier",
+    "translation": "工业缝纫机：针损坏概率倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialMachine_ChanceToDamageNeedleMultiplier_tooltip",
+    "original": "Multiplies the base chance to damage/break the needle on Industrial machines (0.1–10.0). Lower = safer; higher = riskier.",
+    "translation": "工业机断针概率乘数 (0.1-10.0),越低越安全,越高越危险",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialMachine_FindMultiplier",
+    "original": "Industrial Sewing Machine: Find Multiplier",
+    "translation": "工业缝纫机：发现概率倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialMachine_FindMultiplier_tooltip",
+    "original": "Multiplies how often Industrial sewing machines are found from loot and other sources (0.01–10.0). 1.0 = default; higher = more common; lower = rarer.",
+    "translation": "工业缝纫机从战利品等来源出现的概率乘数 (0.01-10.0),1.0=默认,越高越常见,越低越稀有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialMachine_OilUseMultiplier",
+    "original": "Industrial Sewing Machine: Oil Use Multiplier",
+    "translation": "工业缝纫机：耗油倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialMachine_OilUseMultiplier_tooltip",
+    "original": "Scales oil consumed per operation on Industrial machines (0.1–10.0). 1.0 = default; <1.0 saves oil; >1.0 uses more.",
+    "translation": "工业机每次操作耗油量倍数 (0.1-10.0),1.0=默认,小于1.0省油,大于1.0油耗高",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialMachine_RequiredLevelToUse",
+    "original": "Industrial Sewing Machine: Required Tailoring Level",
+    "translation": "工业缝纫机：所需裁缝等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialMachine_RequiredLevelToUse_tooltip",
+    "original": "Minimum Tailoring level required to operate an Industrial machine (0–10).",
+    "translation": "操作工业机所需的最低裁缝等级 (0-10)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialMachine_T_EfficiencyMultiplier",
+    "original": "Industrial Sewing Machine: Efficiency Multiplier",
+    "translation": "工业裁缝机：效率倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IndustrialMachine_T_EfficiencyMultiplier_tooltip",
+    "original": "Scales work efficiency for Industrial machines. Higher = faster throughput/shorter action time (0.1–10.0).",
+    "translation": "工业机工作效率倍数,越高越快 (0.1-10.0)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KevlarFabric_MinConditionToRepairKevlar",
+    "original": "Minimum Condition to Repair Kevlar",
+    "translation": "修复凯夫拉的最低条件",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KevlarFabric_MinConditionToRepairKevlar_tooltip",
+    "original": "Item must be at least this condition (0–1) to be eligible for repair. Set 0.0 to allow repairing from broken state.",
+    "translation": "物品必须至少达到此条件 (0-1)才能修复,设为0.0可允许从损坏状态修复",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KevlarFabric_RequiredLevelToRepairKevlar",
+    "original": "Required Level to Repair Kevlar",
+    "translation": "修复凯夫拉所需等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KevlarFabric_RequiredLevelToRepairKevlar_tooltip",
+    "original": "Minimum tailoring level required to repair kevlar items (0–10).",
+    "translation": "修复凯夫拉物品所需的最低裁缝等级 (0-10)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KevlarFabric_T_CanRepairKevlar",
+    "original": "Enable Repair for Kevlar",
+    "translation": "启用凯夫拉修复",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KevlarFabric_T_CanRepairKevlar_tooltip",
+    "original": "If enabled, the Electric Sewing machine can repair kevlar/ballistic fabric items.",
+    "translation": "启用后，电动缝纫机可修复凯夫拉/防弹布物品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LeatherFabric_MinConditionToRepairLeather",
+    "original": "Minimum Condition to Repair Leather",
+    "translation": "修复皮革的最低条件",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LeatherFabric_MinConditionToRepairLeather_tooltip",
+    "original": "Item must be at least this condition (0–1) to be eligible for repair. Set 0.0 to allow repairing from broken state.",
+    "translation": "物品必须至少达到此条件 (0-1)才能修复,设为0.0可允许从损坏状态修复",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LeatherFabric_RequiredLevelToRepairLeather",
+    "original": "Required Level to Repair Leather",
+    "translation": "修复皮革所需等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LeatherFabric_RequiredLevelToRepairLeather_tooltip",
+    "original": "Minimum tailoring level required to repair leather items (0–10).",
+    "translation": "修复皮革物品所需的最低裁缝等级 (0-10)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LeatherFabric_T_CanRepairLeather",
+    "original": "Enable Repair for Leather",
+    "translation": "启用凯夫拉修复",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LeatherFabric_T_CanRepairLeather_tooltip",
+    "original": "If enabled, the Electric Sewing machine can repair leather items.",
+    "translation": "启用后，电动缝纫机可修复皮革物品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Multipliers_CutDownMaterialGainMultiplier",
+    "original": "Material Multiplier: Tear Apart Global",
+    "translation": "材料倍数：全局拆解",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Multipliers_CutDownMaterialGainMultiplier_tooltip",
+    "original": "Scales the amount of materials gain per tear apart (0.1–10.0). 1.0 = default.",
+    "translation": "每次拆解获得材料的倍数 (0.1-10.0),0.1=默认",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Multipliers_HoleMaterialMultiplier",
+    "original": "Material Multiplier: Hole increment",
+    "translation": "材料倍数：补洞消耗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Multipliers_HoleMaterialMultiplier_tooltip",
+    "original": "Scales materials consumed by each hole in repairing item. 1.0 = normal; higher = more materials used (1.0–10.0).",
+    "translation": "修复物品每个洞消耗的材料倍数,1.0=正常,越高消耗越多 (1.0-10.0)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Multipliers_NoHoleMaterialMultiplier",
+    "original": "Material Multiplier: Can't have hole",
+    "translation": "材料倍数：无法有洞",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Multipliers_NoHoleMaterialMultiplier_tooltip",
+    "original": "Scales materials consumed when repairing an item that can't have a hole. 2.0 = normal; higher = more materials used (1.0–10.0).",
+    "translation": "修复无洞物品时消耗的材料倍数,2.0=正常,越高消耗越多 (1.0-10.0)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Multipliers_RepairMaterialCostMultiplier",
+    "original": "Material Multiplier: Repair Global",
+    "translation": "材料倍数：修复全局",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Multipliers_RepairMaterialCostMultiplier_tooltip",
+    "original": "Scales the amount of materials consumed per repair (0.1–10.0). 1.0 = default.",
+    "translation": "每次修复消耗材料的倍数 (0.1-10.0),1.0=默认",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Multipliers_T_TailoringXpMultiplier",
+    "original": "Tailoring XP Multiplier",
+    "translation": "裁缝经验倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Multipliers_T_TailoringXpMultiplier_tooltip",
+    "original": "Scales Tailoring experience gained from Electric Sewing operations (0.01–10.0). 1.0 = default.",
+    "translation": "电动缝纫操作获得裁缝经验的倍数 (0.01-10.0)，1.0=默认",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_OldMachine_ChanceToDamageMachineMultiplier",
+    "original": "Old Sewing Machine: Machine Damage Chance Multiplier",
+    "translation": "老式缝纫机：机器损坏概率倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_OldMachine_ChanceToDamageMachineMultiplier_tooltip",
+    "original": "Multiplies the base chance for the machine itself to lose condition on Old machines (0.1–10.0). Lower = safer; higher = riskier.",
+    "translation": "老式机损耗概率乘数 (0.1-10.0),越低越安全,越高越危险",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_OldMachine_ChanceToDamageNeedleMultiplier",
+    "original": "Old Sewing Machine: Needle Damage Chance Multiplier",
+    "translation": "老式缝纫机：针损坏概率倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_OldMachine_ChanceToDamageNeedleMultiplier_tooltip",
+    "original": "Multiplies the base chance to damage/break the needle on Old machines (0.1–10.0). Lower = safer; higher = riskier.",
+    "translation": "老式机断针概率乘数 (0.1-10.0),越低越安全,越高越危险",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_OldMachine_FindMultiplier",
+    "original": "Old Sewing Machine: Find Multiplier",
+    "translation": "老式缝纫机：发现概率倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_OldMachine_FindMultiplier_tooltip",
+    "original": "Multiplies how often Old sewing machines are found from loot and other sources (0.01–10.0). 1.0 = default; higher = more common; lower = rarer.",
+    "translation": "老式缝纫机从战利品等来源出现的概率乘数 (0.01-10.0),1.0=默认,越高越常见，越低越稀有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_OldMachine_OilUseMultiplier",
+    "original": "Old Sewing Machine: Oil Use Multiplier",
+    "translation": "老式缝纫机：耗油倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_OldMachine_OilUseMultiplier_tooltip",
+    "original": "Scales oil consumed per operation on Old machines (0.1–10.0). 1.0 = default; <1.0 saves oil; >1.0 uses more.",
+    "translation": "老式机每次操作耗油量倍数 (0.1-10.0),1.0=默认,小于1.0省油,大于1.0耗油多",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_OldMachine_RequiredLevelToUse",
+    "original": "Old Sewing Machine: Required Tailoring Level",
+    "translation": "老式缝纫机：所需裁缝等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_OldMachine_RequiredLevelToUse_tooltip",
+    "original": "Minimum Tailoring level required to operate an Old machine (0–10).",
+    "translation": "操作老式机所需的最低裁缝等级 (0-10)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_OldMachine_T_EfficiencyMultiplier",
+    "original": "Old Sewing Machine: Efficiency Multiplier",
+    "translation": "老式缝纫机：效率倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_OldMachine_T_EfficiencyMultiplier_tooltip",
+    "original": "Scales work efficiency for Old machines. Higher = faster throughput/shorter action time (0.1–10.0).",
+    "translation": "老式机工作效率倍数,越高越快 (0.1-10.0)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PersonalMachine_ChanceToDamageMachineMultiplier",
+    "original": "Personal Sewing Machine: Machine Damage Chance Multiplier",
+    "translation": "家用缝纫机：机器损坏概率倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PersonalMachine_ChanceToDamageMachineMultiplier_tooltip",
+    "original": "Multiplies the base chance for the machine itself to lose condition on Personal machines (0.1–10.0). Lower = safer; higher = riskier.",
+    "translation": "家用机损耗概率乘数 (0.1-10.0),越低越安全,越高越危险",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PersonalMachine_ChanceToDamageNeedleMultiplier",
+    "original": "Personal Sewing Machine: Needle Damage Chance Multiplier",
+    "translation": "家用缝纫机：针损坏概率倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PersonalMachine_ChanceToDamageNeedleMultiplier_tooltip",
+    "original": "Multiplies the base chance to damage/break the needle on Personal machines (0.1–10.0). Lower = safer; higher = riskier.",
+    "translation": "家用机断针概率乘数 (0.1-10.0),越低越安全,越高越危险",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PersonalMachine_FindMultiplier",
+    "original": "Personal Sewing Machine: Find Multiplier",
+    "translation": "家用缝纫机：发现概率倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PersonalMachine_FindMultiplier_tooltip",
+    "original": "Multiplies how often Personal sewing machines are found from loot and other sources (0.01–10.0). 1.0 = default; higher = more common; lower = rarer.",
+    "translation": "家用缝纫机从战利品等来源出现的概率乘数 (0.01-10.0),1.0=默认,越高越常见,越低越稀有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PersonalMachine_OilUseMultiplier",
+    "original": "Personal Sewing Machine: Oil Use Multiplier",
+    "translation": "家用缝纫机：耗油倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PersonalMachine_OilUseMultiplier_tooltip",
+    "original": "Scales oil consumed per operation on Personal machines (0.1–10.0). 1.0 = default; <1.0 saves oil; >1.0 uses more.",
+    "translation": "家用缝纫机每次操作耗油量倍数 (0.1-10.0),1.0=默认,小于1.0省油,大于1.0耗油多",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PersonalMachine_RequiredLevelToUse",
+    "original": "Personal Sewing Machine: Required Tailoring Level",
+    "translation": "家用缝纫机：所需裁缝等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PersonalMachine_RequiredLevelToUse_tooltip",
+    "original": "Minimum Tailoring level required to operate a Personal machine (0–10).",
+    "translation": "操作家用缝纫机所需的最低裁缝等级 (0-10)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PersonalMachine_T_EfficiencyMultiplier",
+    "original": "Personal Sewing Machine: Efficiency Multiplier",
+    "translation": "家用缝纫机：效率倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PersonalMachine_T_EfficiencyMultiplier_tooltip",
+    "original": "Scales work efficiency for Personal machines. Higher = faster throughput/shorter action time (0.1–10.0).",
+    "translation": "家用缝纫机工作效率倍数,越高越快 (0.1-10.0)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RubberFabric_MinConditionToRepairRubber",
+    "original": "Minimum Condition to Repair Rubber",
+    "translation": "修复橡胶的最低条件",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RubberFabric_MinConditionToRepairRubber_tooltip",
+    "original": "Item must be at least this condition (0–1) to be eligible for repair. Set 0.0 to allow repairing from broken state.",
+    "translation": "物品必须至少达到此条件 (0-1)才能修复,设为0.0可允许从损坏状态修复",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RubberFabric_RequiredLevelToRepairRubber",
+    "original": "Required Level to Repair Rubber",
+    "translation": "修复橡胶所需等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RubberFabric_RequiredLevelToRepairRubber_tooltip",
+    "original": "Minimum tailoring level required to repair rubber items (0–10).",
+    "translation": "修复橡胶物品所需的最低裁缝等级 (0-10)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RubberFabric_T_CanRepairRubber",
+    "original": "Enable Repair for Rubber",
+    "translation": "启用橡胶修复",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RubberFabric_T_CanRepairRubber_tooltip",
+    "original": "If enabled, the Electric Sewing machine can repair rubber items or rubberized sections.",
+    "translation": "启用后,电动缝纫机可修复橡胶或橡胶部件",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StuffingDenimFabric_MinConditionToRepairStuffingDenim",
+    "original": "Minimum Condition to Repair Stuffing (Denim)",
+    "translation": "修复填充物 (牛仔布)的最低条件",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StuffingDenimFabric_MinConditionToRepairStuffingDenim_tooltip",
+    "original": "Item must be at least this condition (0–1) to be eligible for repair. Set 0.0 to allow repairing from broken state.",
+    "translation": "物品必须至少达到此条件 (0-1)才能修复,设为0.0可允许从损坏状态修复",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StuffingDenimFabric_RequiredLevelToRepairStuffingDenim",
+    "original": "Required Level to Repair Stuffing (Denim)",
+    "translation": "修复填充物 (牛仔布)所需等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StuffingDenimFabric_RequiredLevelToRepairStuffingDenim_tooltip",
+    "original": "Minimum tailoring level required to repair denim stuffing/padding (0–10).",
+    "translation": "修复牛仔布填充物/衬垫所需的最低裁缝等级 (0-10)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StuffingDenimFabric_T_CanRepairStuffingDenim",
+    "original": "Enable Repair for Stuffing (Denim)",
+    "translation": "启用填充物 (牛仔布)修复",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StuffingDenimFabric_T_CanRepairStuffingDenim_tooltip",
+    "original": "If enabled, the Electric Sewing machine can repair padding/stuffing made of denim.",
+    "translation": "启用后,电动缝纫机可修复牛仔布填充物/衬垫",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StuffingKevlarFabric_MinConditionToRepairStuffingKevlar",
+    "original": "Minimum Condition to Repair Stuffing (Kevlar)",
+    "translation": "修复填充物 (凯夫拉)的最低条件",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StuffingKevlarFabric_MinConditionToRepairStuffingKevlar_tooltip",
+    "original": "Item must be at least this condition (0–1) to be eligible for repair. Set 0.0 to allow repairing from broken state.",
+    "translation": "物品必须至少达到此条件 (0-1)才能修复,设为0.0可允许从损坏状态修复",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StuffingKevlarFabric_RequiredLevelToRepairStuffingKevlar",
+    "original": "Required Level to Repair Stuffing (Kevlar)",
+    "translation": "修复填充物 (凯夫拉)所需等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StuffingKevlarFabric_RequiredLevelToRepairStuffingKevlar_tooltip",
+    "original": "Minimum tailoring level required to repair kevlar stuffing/padding (0–10).",
+    "translation": "修复凯夫拉填充物/衬垫所需的最低裁缝等级 (0-10)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StuffingKevlarFabric_T_CanRepairStuffingKevlar",
+    "original": "Enable Repair for Stuffing (Kevlar)",
+    "translation": "启用填充物 (凯夫拉)修复",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StuffingKevlarFabric_T_CanRepairStuffingKevlar_tooltip",
+    "original": "If enabled, the Electric Sewing machine can repair padding/stuffing made of kevlar.",
+    "translation": "启用后,电动缝纫机可修复凯夫拉填充物/衬垫",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TarpFabric_MinConditionToRepairTarp",
+    "original": "Minimum Condition to Repair Tarp",
+    "translation": "修复防水布的最低条件",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TarpFabric_MinConditionToRepairTarp_tooltip",
+    "original": "Item must be at least this condition (0–1) to be eligible for repair. Set 0.0 to allow repairing from broken state.",
+    "translation": "物品必须至少达到此条件 (0-1)才能修复,设为0.0可允许从损坏状态修复",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TarpFabric_RequiredLevelToRepairTarp",
+    "original": "Required Level to Repair Tarp",
+    "translation": "修复防水布所需等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TarpFabric_RequiredLevelToRepairTarp_tooltip",
+    "original": "Minimum tailoring level required to repair tarp items (0–10).",
+    "translation": "修复防水布物品所需的最低裁缝等级 (0-10)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TarpFabric_T_CanRepairTarp",
+    "original": "Enable Repair for Tarp",
+    "translation": "启用防水布修复",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TarpFabric_T_CanRepairTarp_tooltip",
+    "original": "If enabled, the Electric Sewing machine can repair tarp/synthetic cloth items.",
+    "translation": "启用后,电动缝纫机可修复防水布/合成布物品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Title_ElectricSewing.BurlapFabric",
+    "original": "Burlap Fabric",
+    "translation": "麻布",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Title_ElectricSewing.Constants",
+    "original": "Constants",
+    "translation": "常量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Title_ElectricSewing.CottonFabric",
+    "original": "Cotton Fabric",
+    "translation": "棉布",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Title_ElectricSewing.DenimFabric",
+    "original": "Denim Fabric",
+    "translation": "牛仔布",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Title_ElectricSewing.IndustrialMachine",
+    "original": "Industrial Sewing Machine",
+    "translation": "工业缝纫机",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Title_ElectricSewing.KevlarFabric",
+    "original": "Kevlar Fabric",
+    "translation": "凯夫拉",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Title_ElectricSewing.LeatherFabric",
+    "original": "Leather Fabric",
+    "translation": "皮革",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Title_ElectricSewing.Multipliers",
+    "original": "Multipliers",
+    "translation": "倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Title_ElectricSewing.OldMachine",
+    "original": "Old Sewing Machine",
+    "translation": "老式缝纫机",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Title_ElectricSewing.PersonalMachine",
+    "original": "Personal Sewing Machine",
+    "translation": "家用缝纫机",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Title_ElectricSewing.RubberFabric",
+    "original": "Rubber Fabric",
+    "translation": "橡胶",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Title_ElectricSewing.StuffingDenimFabric",
+    "original": "Stuffing Denim Fabric",
+    "translation": "牛仔布填充物",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Title_ElectricSewing.StuffingKevlarFabric",
+    "original": "Stuffing Kevlar Fabric",
+    "translation": "凯夫拉填充物",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Title_ElectricSewing.TarpFabric",
+    "original": "Tarp Fabric",
+    "translation": "防水布",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_MENU_ENTRY_SEWING_MACHINE",
+    "original": "Sewing Machine",
+    "translation": "缝纫机",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_MENU_ENTRY_USE_SEWING_MACHINE",
+    "original": "Use Sewing Machine",
+    "translation": "使用缝纫机",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_TXT_ALL_CLOTH_ITEMS",
+    "original": "All Cloth Items",
+    "translation": "所有布料物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_TXT_CONDITION_LOWER_THAN_CLOTH_ITEMS",
+    "original": "Condition Lower than %.2f%%",
+    "translation": "状态低于 %.2f%%",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_BUTTON_CONSOLIDATE",
+    "original": "Consolidate",
+    "translation": "合并",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_BUTTON_REFRESH_NEEDLE",
+    "original": "Refresh Needle",
+    "translation": "更换针头",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_BUTTON_REPAIR_SELECTED_ITEM",
+    "original": "Repair Selected Item",
+    "translation": "修复选中物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_BUTTON_TEAR_APART_SELECTED_ITEM",
+    "original": "Tear Apart Selected Item",
+    "translation": "拆解选中物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_CUTDOWN_LIGHT_FILTER_HINT",
+    "original": "If checked, only items that can be cut down in the current light conditions will be shown.",
+    "translation": "勾选后,仅显示当前光照条件下可拆解的物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_CUTDOWN_TAB_AT_LEAST_ONE_NOT_DRAINABLE_HINT",
+    "original": "When item over 50% condition at least one item not\\ndrainable will result.",
+    "translation": "当物品状态超过50%时,至少有一个物品不会被消耗",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_CUTDOWN_TAB_BLOOD_LABEL",
+    "original": "Blood:",
+    "translation": "血迹：",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_CUTDOWN_TAB_DIRT_LABEL",
+    "original": "Dirt:",
+    "translation": "污渍：",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_CUTDOWN_TAB_ITEMS_TOKEN",
+    "original": "items",
+    "translation": "物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_CUTDOWN_TAB_NO_BLOOD",
+    "original": "No blood!",
+    "translation": "无血迹!",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_CUTDOWN_TAB_NO_DIRT",
+    "original": "No dirt!",
+    "translation": "无污渍!",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_CUTDOWN_TAB_OUTPUTS_LABEL",
+    "original": "Cut down outputs:",
+    "translation": "拆解产物：",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_CUTDOWN_TAB_OUTPUT_RANGE_FMT",
+    "original": "%d to %d %s - [ %d%% ]",
+    "translation": "%d 到 %d %s - [ %d%% ]",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_CUTDOWN_TAB_SELECT_ITEM_PROMPT",
+    "original": "Select a cloth item to tear apart!",
+    "translation": "请选择要拆解的布料物品!",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_CUTDOWN_TAB_USES_TOKEN",
+    "original": "uses",
+    "translation": "用途",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_REPAIR_ALL",
+    "original": "Repair all items in the list",
+    "translation": "修复列表中所有物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_REPAIR_AUTO_CONTINUE_HINT",
+    "original": "If checked, it will continue to repair if it can be done.",
+    "translation": "勾选后,若可修复将自动继续",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_REPAIR_LIGHT_FILTER_HINT",
+    "original": "If checked, only items that can be repaired in the current light conditions will be shown.",
+    "translation": "勾选后,仅显示当前光照条件下可修复的物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_REPAIR_TAB_BODY_LOCATION_LABEL",
+    "original": "Body Location:",
+    "translation": "身体部位：",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_REPAIR_TAB_CANT_HAVE_HOLES",
+    "original": "Can't have holes!",
+    "translation": "不能有洞!",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_REPAIR_TAB_EXTRA_TOOLS_LABEL",
+    "original": "Extra tools:",
+    "translation": "额外工具：",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_REPAIR_TAB_FABRIC_TYPE_LABEL",
+    "original": "Fabric type:",
+    "translation": "布料类型：",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_REPAIR_TAB_FIXING_MATERIALS_LABEL",
+    "original": "Fixing materials:",
+    "translation": "修复材料：",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_REPAIR_TAB_HOLES_LABEL",
+    "original": "Holes:",
+    "translation": "洞数：",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_REPAIR_TAB_ITEM_INFO_FMT",
+    "original": "\\n(Fabric: %s, Holes: %d, Condition: %d/%d)",
+    "translation": "\\n (布料：%s，洞数：%d，状态：%d/%d)",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_REPAIR_TAB_MACHINE_THREAD_LABEL",
+    "original": "Machine thread:",
+    "translation": "机器线：",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_REPAIR_TAB_MATERIALS_TOKEN",
+    "original": "materials",
+    "translation": "材料",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_REPAIR_TAB_MISSING_REQUIRED_FMT",
+    "original": "Missing required %s!",
+    "translation": "缺少必需的 %s!",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_REPAIR_TAB_SELECT_ITEM_PROMPT",
+    "original": "Select a cloth item to repair!",
+    "translation": "请选择要修复的布料物品!",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_REPAIR_TAB_THREAD_TOKEN",
+    "original": "thread",
+    "translation": "线",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_REPAIR_TAB_TIME_REQUIRED_FMT",
+    "original": "Time Required: %02dm %02ds.",
+    "translation": "所需时间：%02dm %02ds",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_REPAIR_TAB_TOOLS_TOKEN",
+    "original": "tools",
+    "translation": "工具",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_REPAIR_TAB_UNKNOWN",
+    "original": "Unknown",
+    "translation": "未知",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_REPAIR_TAB_USES_FMT",
+    "original": "%d uses - [ %d ]",
+    "translation": "%d 用途 - [ %d ]",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_SHOW_ONLY_ENABLED",
+    "original": "Show only enabled items",
+    "translation": "仅显示已启用物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_STATUS_TAB_CONSOLIDATE_AVAILABLE_HINT",
+    "original": "It is possible to consolidate sewing materials!",
+    "translation": "可合并缝纫材料!",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_STATUS_TAB_ITEMS_AND_USES_FMT",
+    "original": "%d items [%d uses]",
+    "translation": "%d 个物品 [%d 用途]",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_STATUS_TAB_SEWING_MATERIALS_LABEL",
+    "original": "Sewing materials:",
+    "translation": "缝纫材料：",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_STATUS_TAB_WORKING_FMT",
+    "original": "Working: %s!",
+    "translation": "工作中：%s!",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_TAB_CUT_DOWN_RAGS",
+    "original": "Cut Down Rags",
+    "translation": "拆解破布",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_TAB_MACHINE_STATUS",
+    "original": "Machine Status",
+    "translation": "机器状态",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_TAB_REPAIR_CLOTHES",
+    "original": "Repair Clothes",
+    "translation": "修复衣物",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_TAB_SEWING_RECIPES",
+    "original": "Sewing Recipes",
+    "translation": "缝纫配方",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_TEAR_APART_ALL",
+    "original": "Tear apart all items in the list",
+    "translation": "拆解列表中所有物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_SEWINGWORKBRANCH_UI_TEAR_APART_AUTO_CONTINUE_HINT",
+    "original": "If checked, it will continue to tear apart if it can be done.",
+    "translation": "勾选后,若可拆解将自动继续",
+    "stage": 1
+  },
+  {
+    "key": "UI_SewingWorkbranch_ItemName_BlueElectricSewing",
+    "original": "Bermina 585QE - Industrial Sewing Machine",
+    "translation": "贝米娜585Q-工业缝纫机",
+    "stage": 1
+  },
+  {
+    "key": "UI_SewingWorkbranch_ItemName_ElectricSewing",
+    "original": "Bermina 370PU - Personal Sewing Machine",
+    "translation": "贝米娜370PU-家用缝纫机",
+    "stage": 1
+  },
+  {
+    "key": "UI_SewingWorkbranch_ItemName_OldSewing",
+    "original": "Bermina CL105 - Old Sewing Machine",
+    "translation": "贝米娜CL105-老式缝纫机",
+    "stage": 1
+  },
+  {
+    "key": "UI_SewingWorkbranch_Tooltip_BlueElectricSewing",
+    "original": "Industrial sewing machine, needs power to work.",
+    "translation": "工业缝纫机,需要电力",
+    "stage": 1
+  },
+  {
+    "key": "UI_SewingWorkbranch_Tooltip_ElectricSewing",
+    "original": "Personal sewing machine, needs power to work.",
+    "translation": "家用缝纫机,需要电力",
+    "stage": 1
+  },
+  {
+    "key": "UI_SewingWorkbranch_Tooltip_OldSewing",
+    "original": "Old sewing machine, no needs power to work.",
+    "translation": "老式缝纫机,需要电力",
+    "stage": 1
+  },
+  {
+    "key": "UnbundleKevlarStrips",
+    "original": "Unbundle 12 Kevlar Strips",
+    "translation": "拆分12条凯夫拉条",
+    "stage": 1
+  },
+  {
+    "key": "UnbundleRubberStrips",
+    "original": "Unbundle 12 Rubber Strips",
+    "translation": "拆分12条橡胶条",
+    "stage": 1
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "key": "IGUI_BetterFPS_Error",
+    "original": "Unable to find BetterFPS Java class File, you may still use the vanilla file",
+    "translation": "无法找到BetterFPS Java类文件，您仍可使用游戏原生文件",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_BetterFPS",
+    "original": "Render distance",
+    "translation": "渲染距离",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_BetterFPS_title",
+    "original": "BetterFPS settings",
+    "translation": "BetterFPS 设置",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_BetterFPS_tooltip",
+    "original": "Set the maximum render distance.<br>Change the settings and reload your save to apply to apply.",
+    "translation": "设置最大渲染距离。<br>修改设置后请重新加载存档以生效。",
+    "stage": 1
+  }
+]

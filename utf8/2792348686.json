@@ -1,0 +1,3968 @@
+[
+  {
+    "key": "ItemName_PompsItems.BittersBar",
+    "original": "Bitters Bar",
+    "translation": "横扫棒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.BittersBarEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.BittersBrownie",
+    "original": "Bitters Bar Brownie",
+    "translation": "横扫布朗尼能量棒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.BittersBrownieEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.Brawndo",
+    "original": "Brawndo",
+    "translation": "布兰多",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.Buckeyes",
+    "original": "Buckeyes",
+    "translation": "七叶树糖果",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.BuckeyesEmpty",
+    "original": "Empty Buckeyes Container",
+    "translation": "空七叶树糖果盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.BuckeyesPack",
+    "original": "Bastler's Buckeyes",
+    "translation": "巴斯勒七叶树糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.COreoPackage",
+    "original": "Package of Chocolate Sandwich Cookies",
+    "translation": "巧克力夹心饼干 (袋装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.COreoPackageEmpty",
+    "original": "Empty Cookie Package",
+    "translation": "空饼干包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.ChoccDark",
+    "original": "Dark Chocolate",
+    "translation": "黑巧克力",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.ChoccDarkEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.ChoccWhite",
+    "original": "White Chocolate",
+    "translation": "白巧克力",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.ChoccWhiteEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.ChocolateCross",
+    "original": "Chocolate Cross",
+    "translation": "巧克力十字架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.ChocolateCrossBox",
+    "original": "Packaged Chocolate Cross",
+    "translation": "巧克力十字架 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.ChocolateCrossBoxEmpty",
+    "original": "Empty Chocolate Box",
+    "translation": "空巧克力盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.ChocolateRabbit",
+    "original": "Chocolate Rabbit",
+    "translation": "巧克力兔子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.ChocolateRabbitBox",
+    "original": "Packaged Chocolate Rabbit",
+    "translation": "巧克力兔子 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.ChocolateRabbitBoxEmpty",
+    "original": "Empty Chocolate Box",
+    "translation": "空巧克力盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.CircusPeanuts",
+    "original": "Circus Peanuts",
+    "translation": "马戏团花生糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.CircusPeanutsEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.CocoGlee",
+    "original": "Coconut Glee",
+    "translation": "椰子欢乐糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.CocoGleeEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.CzechCoffee",
+    "original": "Lenni & Co. Coffee",
+    "translation": "莱尼公司咖啡",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.CzechCoffeeEmpty",
+    "original": "Empty Coffee Package",
+    "translation": "空咖啡包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.Dabs",
+    "original": "Gum Drops",
+    "translation": "软糖豆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.DabsEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.DinoNug",
+    "original": "Frozen Dinosaur Nuggets",
+    "translation": "冷冻恐龙鸡块",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.DinoNugBox",
+    "original": "Box of Dinosaur Nuggets",
+    "translation": "恐龙鸡块 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.DinoNugBoxEmpty",
+    "original": "Empty Dino Nuggets Box",
+    "translation": "空恐龙鸡块盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.EmptyRootBeerBox",
+    "original": "Empty Box",
+    "translation": "空纸盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.FrozenWafflez",
+    "original": "Frozen Waffle",
+    "translation": "冷冻华夫饼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.GooberBar",
+    "original": "Peanut Bar",
+    "translation": "花生棒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.GooberBarEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.GummyBearsEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装袋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.GummyBearsPacket",
+    "original": "Packet of Gummy Bears",
+    "translation": "小熊软糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.GummySharks",
+    "original": "Gummy Sharks",
+    "translation": "鲨鱼软糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.GummySharksEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.GummyWormsEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装袋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.JellyBeansEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装袋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.JiangLi1",
+    "original": "Frozen Asian Meal",
+    "translation": "冷冻亚洲餐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.JiangLi1Empty",
+    "original": "Empty Asian Meal Tub",
+    "translation": "空亚洲餐盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.JiangLi2",
+    "original": "Frozen Asian Meal",
+    "translation": "冷冻亚洲餐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.JiangLi2Empty",
+    "original": "Empty Asian Meal Tub",
+    "translation": "空亚洲餐盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.JiangLi3",
+    "original": "Frozen Asian Meal",
+    "translation": "冷冻亚洲餐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.JiangLi3Empty",
+    "original": "Empty Asian Meal Tub",
+    "translation": "空亚洲餐盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.JiangLi4",
+    "original": "Frozen Asian Meal",
+    "translation": "冷冻亚洲餐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.JiangLi4Empty",
+    "original": "Empty Asian Meal Tub",
+    "translation": "空亚洲餐盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.JiangLi5",
+    "original": "Frozen Asian Meal",
+    "translation": "冷冻亚洲餐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.JiangLi5Empty",
+    "original": "Empty Asian Meal Tub",
+    "translation": "空亚洲餐盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.JiangLi6",
+    "original": "Frozen Asian Meal",
+    "translation": "冷冻亚洲餐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.JiangLi6Empty",
+    "original": "Empty Asian Meal Tub",
+    "translation": "空亚洲餐盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.JiangLi7",
+    "original": "Frozen Asian Meal",
+    "translation": "冷冻亚洲餐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.JiangLi7Empty",
+    "original": "Empty Asian Meal Tub",
+    "translation": "空亚洲餐盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.JiangLi8",
+    "original": "Frozen Asian Meal",
+    "translation": "冷冻亚洲餐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.JiangLi8Empty",
+    "original": "Empty Asian Meal Tub",
+    "translation": "空亚洲餐盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.JiangLi9",
+    "original": "Frozen Asian Meal",
+    "translation": "冷冻亚洲餐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.JiangLi9Empty",
+    "original": "Empty Asian Meal Tub",
+    "translation": "空亚洲餐盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.KFCheese",
+    "original": "Phoenix Mac & Cheese",
+    "translation": "凤凰奶酪通心粉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.KFCheeseOpen",
+    "original": "Mac & Cheese Container",
+    "translation": "奶酪通心粉容器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.KFMarley",
+    "original": "Marley Fried Chicken",
+    "translation": "马利炸鸡",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.KFMarleyTrash",
+    "original": "Empty Fried Chicken Tub",
+    "translation": "空炸鸡桶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.LugRootBeer",
+    "original": "Root Beer",
+    "translation": "根汁汽水",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.LugRootBeerBox",
+    "original": "Box of Lug Root Beer",
+    "translation": "卢格根汁汽水 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.LugRootBeerBoxEmpty",
+    "original": "Empty Box",
+    "translation": "空纸箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.LunchableBolognaSmall",
+    "original": "Snackable",
+    "translation": "速享小食",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.LunchableExtraCheesePizzaSmall",
+    "original": "Snackable",
+    "translation": "速享小食",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.LunchableHamAmericanSmall",
+    "original": "Snackable",
+    "translation": "速享小食",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.LunchableHamCheddarSmall",
+    "original": "Snackable",
+    "translation": "速享小食",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.LunchableHamSwissSmall",
+    "original": "Snackable",
+    "translation": "速享小食",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.LunchableNachosSmall",
+    "original": "Snackable",
+    "translation": "速享小食",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.LunchableNuggetPizzaSmall",
+    "original": "Snackable",
+    "translation": "速享小食",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.LunchablePepperoniMoxSmall",
+    "original": "Snackable",
+    "translation": "速享小食",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.LunchablePepperoniPizzaSmall",
+    "original": "Snackable",
+    "translation": "速享小食",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.LunchableSmallEmpty",
+    "original": "Empty Package",
+    "translation": "空包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.LunchableTurkeyCheddarSmall",
+    "original": "Snackable",
+    "translation": "速享小食",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.MaplesSyrup",
+    "original": "Maple's Maple Syrup",
+    "translation": "梅普尔枫糖浆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.MaplesSyrupEmpty",
+    "original": "Bottle",
+    "translation": "空瓶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.MoneyChoc",
+    "original": "Million Bucks Chocolate",
+    "translation": "百万富翁巧克力",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.MoneyChocEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.MoxxBox",
+    "original": "Moz's Mozzarrela Sticks",
+    "translation": "莫兹马苏里拉奶酪棒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.MoxxBoxDestroyed",
+    "original": "Empty Mozzarrela Sticks Box",
+    "translation": "空莫兹奶酪棒盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.MoxxStick",
+    "original": "Frozen Mozzarrela Stick",
+    "translation": "冷冻马苏里拉奶酪棒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PBCup",
+    "original": "Peanut Butter Cup",
+    "translation": "花生酱杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PBCupBig",
+    "original": "Big Peanut Butter Cup",
+    "translation": "大号花生酱杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIABCSoup",
+    "original": "Canned Alphabet Soup",
+    "translation": "字母汤罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIABCSoupOpen",
+    "original": "Opened Alphabet Soup",
+    "translation": "字母汤罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIAlcopop",
+    "original": "Beer Bottle",
+    "translation": "啤酒瓶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIAmerican",
+    "original": "Snackable American Cheese",
+    "translation": "速享装美国芝士",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIApplePieFilling",
+    "original": "Canned Pie Filling",
+    "translation": "馅饼馅料罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIApplePieFillingOpen",
+    "original": "Apple Filling",
+    "translation": "苹果馅料罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIBagOfDisappointment",
+    "original": "Bag of Disappointment",
+    "translation": "失望之袋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIBagOfDisappointmentEmpty",
+    "original": "Empty Bag",
+    "translation": "空袋子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIBerryPieFilling",
+    "original": "Canned Pie Filling",
+    "translation": "馅饼馅料罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIBerryPieFillingOpen",
+    "original": "Berry Medley Filling",
+    "translation": "混合浆果馅料罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIBlackberryPieFilling",
+    "original": "Canned Pie Filling",
+    "translation": "馅饼馅料罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIBlackberryPieFillingOpen",
+    "original": "Blackberry Filling",
+    "translation": "黑莓馅料罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIBlueberryPieFilling",
+    "original": "Canned Pie Filling",
+    "translation": "馅饼馅料罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIBlueberryPieFillingOpen",
+    "original": "Blueberry Filling",
+    "translation": "蓝莓馅料罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIBologna",
+    "original": "Snackable Bologna",
+    "translation": "速享装博洛尼亚香肠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIBonnieBites",
+    "original": "Bonnie Bites",
+    "translation": "邦尼小食",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIBonnieBitesEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIBottledTeaExtraSweet",
+    "original": "Bottle",
+    "translation": "特甜茶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIBottledTeaGreenTea",
+    "original": "Bottle",
+    "translation": "绿茶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIBottledTeaLemon",
+    "original": "Bottle",
+    "translation": "柠檬茶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIBottledTeaPeach",
+    "original": "Bottle",
+    "translation": "蜜桃茶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIBottledTeaRaspberry",
+    "original": "Bottle",
+    "translation": "树莓茶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIBottledTeaSweet",
+    "original": "Bottle",
+    "translation": "甜茶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIBottledUnsweetTea",
+    "original": "Bottle",
+    "translation": "无糖茶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIBunnBourbon",
+    "original": "Glass Bottle",
+    "translation": "玻璃瓶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PICandyCigarettes",
+    "original": "Candy Cigarettes",
+    "translation": "香烟糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PICandyCigarettes2",
+    "original": "Candy Cigarettes",
+    "translation": "香烟糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PICandyCigarettes2Empty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PICandyCigarettesEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PICannedMacCheese",
+    "original": "Canned Macaroni & Cheese",
+    "translation": "奶酪通心粉罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PICannedMacCheeseOpen",
+    "original": "Opened Macaroni & Cheese",
+    "translation": "奶酪通心粉罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PICannedRavioli",
+    "original": "Canned Ravioli",
+    "translation": "意式馄饨罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PICannedRavioliOpen",
+    "original": "Opened Ravioli",
+    "translation": "意式馄饨罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PICheddar",
+    "original": "Snackable Cheddar",
+    "translation": "速享装切达芝士",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PICheeseBalls",
+    "original": "Cheese Balls",
+    "translation": "芝士球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PICheeseBallsEmpty",
+    "original": "Empty Cheese Balls Container",
+    "translation": "空芝士球容器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PICheeseBallsSmall",
+    "original": "Cheese Balls",
+    "translation": "芝士球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PICheeseBallsSmallEmpty",
+    "original": "Empty Cheese Balls Container",
+    "translation": "空芝士球容器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PICheeseStickDip",
+    "original": "Cheese & Breadstick Dipper",
+    "translation": "芝士面包棒蘸酱套装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PICheeseStickDipEmpty",
+    "original": "Empty Package",
+    "translation": "空包装盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PICheeseStickDipPack",
+    "original": "Pack of Cheese & Breadstick Dippers",
+    "translation": "芝士面包棒蘸酱套装 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PICheesyPoofs",
+    "original": "Cheesy Poofs",
+    "translation": "芝士噗噗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PICheesyPoofsEmpty",
+    "original": "Empty Box",
+    "translation": "空盒子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PICherryPieFilling",
+    "original": "Canned Pie Filling",
+    "translation": "馅饼馅料罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PICherryPieFillingOpen",
+    "original": "Cherry Filling",
+    "translation": "樱桃馅料罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIChickenStars",
+    "original": "Canned Chicken & Stars",
+    "translation": "小鸡星星意面罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIChickenStarsOpen",
+    "original": "Opened Chicken & Stars",
+    "translation": "小鸡星星意面罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIChocDonut",
+    "original": "Mini Donut",
+    "translation": "迷你甜甜圈",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIChocDonutBag",
+    "original": "Bag of Mini Donuts",
+    "translation": "迷你甜甜圈 (袋装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIChocDonutBagEmpty",
+    "original": "Empty Package",
+    "translation": "空包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIChocMilk",
+    "original": "Jug",
+    "translation": "巧克力奶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIClamChowder",
+    "original": "Canned Clam Chowder",
+    "translation": "蛤蜊浓汤罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIClamChowderOpen",
+    "original": "Opened Clam Chowder",
+    "translation": "蛤蜊浓汤罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIDiamondCola",
+    "original": "Diamond Cola",
+    "translation": "钻石可乐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIDrDoctor",
+    "original": "Dr. Doctor Ph.D.",
+    "translation": "医生博士博士",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIElChips",
+    "original": "El Chip's",
+    "translation": "奇普先生薯片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIElChipsEmpty",
+    "original": "Empty Bag",
+    "translation": "空袋子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFazbar",
+    "original": "Fazbar",
+    "translation": "菲兹棒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFazbarEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFigBar",
+    "original": "Fig Bar",
+    "translation": "无花果棒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFigBox",
+    "original": "Box of Fig Bars",
+    "translation": "无花果棒 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFigBoxEmpty",
+    "original": "Empty Box",
+    "translation": "空盒子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFireball",
+    "original": "Shooter",
+    "translation": "肉桂威士忌",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFishSnackems",
+    "original": "Fish Snack 'Ems",
+    "translation": "小鱼饼干",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFishSnackemsEmpty",
+    "original": "Empty Bag",
+    "translation": "空袋子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFizzyFazGrape",
+    "original": "Fizzy Faz",
+    "translation": "葡萄菲兹汽水",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFizzyFazOrange",
+    "original": "Fizzy Faz",
+    "translation": "橙味菲兹汽水",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFizzyFazPinkLemonade",
+    "original": "Fizzy Faz",
+    "translation": "粉红柠檬菲兹汽水",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFizzyFazSourLime",
+    "original": "Fizzy Faz",
+    "translation": "酸柠菲兹汽水",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFreddyFudgebar",
+    "original": "Freddy Fudgebar",
+    "translation": "弗莱迪巧克力条",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFreddyFudgebarEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFreezePopBlue",
+    "original": "Freeze Pop",
+    "translation": "冰棒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFreezePopGreen",
+    "original": "Freeze Pop",
+    "translation": "冰棒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFreezePopMango",
+    "original": "Freeze Pop",
+    "translation": "冰棒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFreezePopNougat",
+    "original": "Freeze Pop",
+    "translation": "冰棒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFreezePopOrange",
+    "original": "Freeze Pop",
+    "translation": "冰棒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFreezePopPink",
+    "original": "Freeze Pop",
+    "translation": "冰棒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFreezePopPurple",
+    "original": "Freeze Pop",
+    "translation": "冰棒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFreezePopRed",
+    "original": "Freeze Pop",
+    "translation": "冰棒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFreezePopWhite",
+    "original": "Freeze Pop",
+    "translation": "冰棒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFreezePopYellow",
+    "original": "Freeze Pop",
+    "translation": "冰棒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFreezePops",
+    "original": "Box of Freeze Pops",
+    "translation": "冰棒 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFreezePopsEmpty",
+    "original": "Empty Box",
+    "translation": "空盒子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFrozenPizzaCheese",
+    "original": "Frozen Pizza",
+    "translation": "冷冻披萨",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFrozenPizzaCheeseBox",
+    "original": "Boxed Frozen Pizza",
+    "translation": "冷冻披萨 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFrozenPizzaCheeseBoxEmpty",
+    "original": "Empty Box",
+    "translation": "空盒子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFrozenPizzaMeat",
+    "original": "Frozen Pizza",
+    "translation": "冷冻披萨",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFrozenPizzaMeatBox",
+    "original": "Boxed Frozen Pizza",
+    "translation": "冷冻披萨 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFrozenPizzaMeatBoxEmpty",
+    "original": "Empty Box",
+    "translation": "空盒子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFrozenPizzaPepperoni",
+    "original": "Frozen Pizza",
+    "translation": "冷冻披萨",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFrozenPizzaPepperoniBox",
+    "original": "Boxed Frozen Pizza",
+    "translation": "冷冻披萨 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFrozenPizzaPepperoniBoxEmpty",
+    "original": "Empty Box",
+    "translation": "空盒子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFrozenPizzaSupreme",
+    "original": "Frozen Pizza",
+    "translation": "冷冻披萨",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFrozenPizzaSupremeBox",
+    "original": "Boxed Frozen Pizza",
+    "translation": "冷冻披萨 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFrozenPizzaSupremeBoxEmpty",
+    "original": "Empty Box",
+    "translation": "空盒子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFruitBarrel",
+    "original": "Bottle",
+    "translation": "桶装果汁",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFruitBarrelBox",
+    "original": "Box of Fruit Barrels",
+    "translation": "桶装果汁 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFruitBarrelBoxEmpty",
+    "original": "Empty Box",
+    "translation": "空箱子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFruitSpillers",
+    "original": "Fruit Spillers",
+    "translation": "爆浆水果糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFruitSpillersBox",
+    "original": "Box of Fruit Spillers",
+    "translation": "爆浆水果糖 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIFruitSpillersBoxEmpty",
+    "original": "Empty Box",
+    "translation": "空盒子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIGeeks",
+    "original": "Geeks",
+    "translation": "极客糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIGeeksEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIGlazeDonut",
+    "original": "Mini Donut",
+    "translation": "迷你甜甜圈",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIGlazeDonutBag",
+    "original": "Bag of Mini Donuts",
+    "translation": "迷你甜甜圈 (袋装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIGlazeDonutBagEmpty",
+    "original": "Empty Package",
+    "translation": "空包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIGummyFrogs",
+    "original": "Gummy Frogs",
+    "translation": "青蛙软糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIGummyFrogsEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIGummyWorms",
+    "original": "Packet of Gummy Worms",
+    "translation": "蠕虫软糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIHam",
+    "original": "Snackable Ham",
+    "translation": "速享装火腿",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIHeadHonchoChew",
+    "original": "Head Honcho Chew",
+    "translation": "头号人物嚼嚼糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIHeadHonchoChewEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIHoneyBun",
+    "original": "Honey Bun",
+    "translation": "蜂蜜小面包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIHoneyBunBox",
+    "original": "Box of Honey Buns",
+    "translation": "蜂蜜小面包 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIHoneyBunBoxEmpty",
+    "original": "Empty Box",
+    "translation": "空盒子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIHotChachas",
+    "original": "Hot Chachas",
+    "translation": "辣恰恰",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIHotChachasEmpty",
+    "original": "Empty Package",
+    "translation": "空包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIHotSauceBlack",
+    "original": "Smoked Habanero Hot Sauce",
+    "translation": "烟熏哈瓦那辣酱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIHotSauceCaribbean",
+    "original": "Caribbean-Style Hot Sauce",
+    "translation": "加勒比风格辣酱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIHotSauceChipotle",
+    "original": "Chipotle Hot Sauce",
+    "translation": "奇波雷辣酱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIHotSauceGreen",
+    "original": "Green Habanero Hot Sauce",
+    "translation": "绿哈瓦那辣酱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIHotSauceRed",
+    "original": "Red Habanero Hot Sauce",
+    "translation": "红哈瓦那辣酱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIHotSauceXtraHot",
+    "original": "XXXtra Hot Sauce",
+    "translation": "超超超辣酱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIIceCaps",
+    "original": "Ice Caps",
+    "translation": "冰盖糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIIceCapsEmpty",
+    "original": "Empty Package",
+    "translation": "空包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIIceCreamSandwich",
+    "original": "Ice Cream Sandwich",
+    "translation": "冰淇淋三明治",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIIceCreamSandwichBox",
+    "original": "Box of Ice Cream Sandwiches",
+    "translation": "冰淇淋三明治 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIIceCreamSandwichBoxEmpty",
+    "original": "Empty Box",
+    "translation": "空盒子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIIceCreamSandwichRotten",
+    "original": "Melted Ice Cream Sandwich",
+    "translation": "融化的冰淇淋三明治",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIIslandChips",
+    "original": "Potato Chips",
+    "translation": "薯片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIIslandChipsEmpty",
+    "original": "Empty Bag",
+    "translation": "空袋子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIJaguarsCrunchy",
+    "original": "Jaguars Crunchy",
+    "translation": "美洲虎脆片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIJaguarsCrunchyEmpty",
+    "original": "Empty Bag",
+    "translation": "空袋子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIJaguarsFlaming",
+    "original": "Hot Jaguars",
+    "translation": "劲辣美洲虎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIJaguarsFlamingEmpty",
+    "original": "Empty Bag",
+    "translation": "空袋子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIJaguarsPoofy",
+    "original": "Jaguars Poofs",
+    "translation": "美洲虎膨化条",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIJaguarsPoofyEmpty",
+    "original": "Empty Bag",
+    "translation": "空袋子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIJavaCrunch",
+    "original": "Java Crunch",
+    "translation": "咖啡脆脆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIJavaCrunchEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIJawbreaker",
+    "original": "Jawbreaker",
+    "translation": "下巴终结者",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIJellyBeans",
+    "original": "Packet of Jelly Beans",
+    "translation": "雷根糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIKidCuisineCornDogs",
+    "original": "Bountiful Kids",
+    "translation": "丰盛儿童餐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIKidCuisineEmpty",
+    "original": "Empty Package",
+    "translation": "空包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIKidCuisineNuggets",
+    "original": "Bountiful Kids",
+    "translation": "丰盛儿童餐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIKidCuisinePizza",
+    "original": "Bountiful Kids",
+    "translation": "丰盛儿童餐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIKidCuisinePopcornChicken",
+    "original": "Bountiful Kids",
+    "translation": "丰盛儿童餐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIKidCuisineSpaghetti",
+    "original": "Bountiful Kids",
+    "translation": "丰盛儿童餐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PILemonChica",
+    "original": "Lemon Chica Bar",
+    "translation": "柠檬奇卡棒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PILemonChicaEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PILemonPieFilling",
+    "original": "Canned Pie Filling",
+    "translation": "馅饼馅料罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PILemonPieFillingOpen",
+    "original": "Lemon Filling",
+    "translation": "柠檬馅料罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIMacBeef",
+    "original": "Canned Macaroni Beef",
+    "translation": "牛肉通心粉罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIMacBeefOpen",
+    "original": "Opened Macaroni Beef",
+    "translation": "牛肉通心粉罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIMilkMolars",
+    "original": "Milk Molars",
+    "translation": "牛奶磨牙糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIMozzarella",
+    "original": "Snackable Mozzarella",
+    "translation": "速享装马苏里拉芝士",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIMysteryFoodIcon",
+    "original": "Something Edible?",
+    "translation": "可食用物？",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIOyster",
+    "original": "Rocky Mountain Oyster",
+    "translation": "落基山牡蛎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPeachPieFilling",
+    "original": "Canned Pie Filling",
+    "translation": "馅饼馅料罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPeachPieFillingOpen",
+    "original": "Peach Filling",
+    "translation": "桃子馅料罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPepperoni",
+    "original": "Snackable Pepperoni",
+    "translation": "速享装意大利辣香肠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPiratePlunderbar",
+    "original": "Pirate Plunderbar",
+    "translation": "海盗掠夺棒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPiratePlunderbarEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPizzaBlank",
+    "original": "Snackable Pizza Blank",
+    "translation": "速享装披萨饼底",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPizzaMarinara",
+    "original": "Snackable Marinara Sauce",
+    "translation": "速享装玛丽娜拉酱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPizzaSliceCheese",
+    "original": "Frozen Pizza Slice",
+    "translation": "冷冻披萨片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPizzaSliceMeat",
+    "original": "Frozen Pizza Slice",
+    "translation": "冷冻披萨片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPizzaSlicePepperoni",
+    "original": "Frozen Pizza Slice",
+    "translation": "冷冻披萨片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPizzaSliceSupreme",
+    "original": "Frozen Pizza Slice",
+    "translation": "冷冻披萨片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPompsBig",
+    "original": "Pomp's Big Cup",
+    "translation": "庞氏大杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPopRocksBlue",
+    "original": "Crack Pops",
+    "translation": "爆爆珠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPopRocksGreen",
+    "original": "Crack Pops",
+    "translation": "爆爆珠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPopRocksRed",
+    "original": "Crack Pops",
+    "translation": "爆爆珠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPopTartBB",
+    "original": "Whip Tart",
+    "translation": "旋风果酱派",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPopTartBBBox",
+    "original": "Box of Whip Tarts",
+    "translation": "旋风果酱派 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPopTartBS",
+    "original": "Whip Tart",
+    "translation": "旋风果酱派",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPopTartBSBox",
+    "original": "Box of Whip Tarts",
+    "translation": "旋风果酱派 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPopTartCC",
+    "original": "Whip Tart",
+    "translation": "旋风果酱派",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPopTartCCBox",
+    "original": "Box of Whip Tarts",
+    "translation": "旋风果酱派 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPopTartCH",
+    "original": "Whip Tart",
+    "translation": "旋风果酱派",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPopTartCHBox",
+    "original": "Box of Whip Tarts",
+    "translation": "旋风果酱派 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPopTartSM",
+    "original": "Whip Tart",
+    "translation": "旋风果酱派",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPopTartSMBox",
+    "original": "Box of Whip Tarts",
+    "translation": "旋风果酱派 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPopTartSW",
+    "original": "Whip Tart",
+    "translation": "旋风果酱派",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPopTartSWBox",
+    "original": "Box of Whip Tarts",
+    "translation": "旋风果酱派 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPopTartWB",
+    "original": "Whip Tart",
+    "translation": "旋风果酱派",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPopTartWBBox",
+    "original": "Box of Whip Tarts",
+    "translation": "旋风果酱派 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPopcornButter",
+    "original": "Instant Popcorn",
+    "translation": "即食爆米花",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPopcornCheddar",
+    "original": "Instant Popcorn",
+    "translation": "即食爆米花",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPowderDonut",
+    "original": "Mini Donut",
+    "translation": "迷你甜甜圈",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPowderDonutBag",
+    "original": "Bag of Mini Donuts",
+    "translation": "迷你甜甜圈 (袋装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPowderDonutBagEmpty",
+    "original": "Empty Package",
+    "translation": "空包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPumpkinPieFilling",
+    "original": "Canned Pie Filling",
+    "translation": "馅饼馅料罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPumpkinPieFillingOpen",
+    "original": "Pumpkin Filling",
+    "translation": "南瓜馅料罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPushPopBlue",
+    "original": "Prod Stick",
+    "translation": "推推乐棒棒糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPushPopBlueEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPushPopRed",
+    "original": "Prod Stick",
+    "translation": "推推乐棒棒糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPushPopRedEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIRMOysters",
+    "original": "Rocky Mountain Oysters",
+    "translation": "落基山牡蛎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIRMOystersEmpty",
+    "original": "Empty Package",
+    "translation": "空包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIRaspberryPieFilling",
+    "original": "Canned Pie Filling",
+    "translation": "馅饼馅料罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIRaspberryPieFillingOpen",
+    "original": "Raspberry Filling",
+    "translation": "覆盆子馅料罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIRingPopBlue",
+    "original": "Whizzy Sucker",
+    "translation": "戒指糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIRingPopFancy",
+    "original": "Whizzy Sucker",
+    "translation": "戒指糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIRingPopGreen",
+    "original": "Whizzy Sucker",
+    "translation": "戒指糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIRingPopPurple",
+    "original": "Whizzy Sucker",
+    "translation": "戒指糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIRingPopRed",
+    "original": "Whizzy Sucker",
+    "translation": "戒指糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIRitz",
+    "original": "Snackable Cracker",
+    "translation": "速享装乐之饼干",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIRootBeer",
+    "original": "Root Beer",
+    "translation": "根汁汽水",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIRyeWhiskey",
+    "original": "Glass Bottle",
+    "translation": "玻璃瓶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISWDonut",
+    "original": "Mini Donut",
+    "translation": "迷你甜甜圈",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISWDonutBag",
+    "original": "Bag of Mini Donuts",
+    "translation": "迷你甜甜圈 (袋装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISWDonutBagEmpty",
+    "original": "Empty Package",
+    "translation": "空包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISchoolMilkChocolate",
+    "original": "Bottle",
+    "translation": "学校巧克力奶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISchoolMilkRegular",
+    "original": "Bottle",
+    "translation": "学校普通奶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISchoolMilkStrawberry",
+    "original": "Bottle",
+    "translation": "学校草莓奶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISkyDullards",
+    "original": "Sky Dullards",
+    "translation": "天际呆瓜糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISkyDullardsEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISnackCheese",
+    "original": "Snackable Shredded Cheese",
+    "translation": "速享装碎芝士",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISnackNuggs",
+    "original": "Snackable Nuggets",
+    "translation": "速享装鸡块",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISnackableBolognaCracker",
+    "original": "Snackable Cracker",
+    "translation": "速享装饼干",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISnackableHamAmericanCracker",
+    "original": "Snackable Cracker",
+    "translation": "速享装饼干",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISnackableHamCracker",
+    "original": "Snackable Cracker",
+    "translation": "速享装饼干",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISnackableHamSwissCracker",
+    "original": "Snackable Cracker",
+    "translation": "速享装饼干",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISnackablePepperoniCracker",
+    "original": "Snackable Cracker",
+    "translation": "速享装饼干",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISnackablePizzaRecipe",
+    "original": "Snackable Pizza",
+    "translation": "速享披萨",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISnackableTurkeyCheddarCracker",
+    "original": "Snackable Cracker",
+    "translation": "速享装饼干",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISpaghettiOs",
+    "original": "Canned Pasta O's",
+    "translation": "圆圈意面罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISpaghettiOsOpen",
+    "original": "Opened Pasta O's",
+    "translation": "圆圈意面罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISpam",
+    "original": "Canned Ham",
+    "translation": "火腿罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISpamOpen",
+    "original": "Opened Canned Ham",
+    "translation": "火腿罐头 (已打开) (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISparklingWater",
+    "original": "Sparkling Water",
+    "translation": "气泡水",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISpiffoSquish",
+    "original": "Spiffo Squish'ems",
+    "translation": "斯皮菲挤压糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISpiffoSquishEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISportsDrinkBlue",
+    "original": "Bottle",
+    "translation": "运动饮料",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISportsDrinkFruit",
+    "original": "Bottle",
+    "translation": "运动饮料",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISportsDrinkGrape",
+    "original": "Bottle",
+    "translation": "运动饮料",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISportsDrinkLemonade",
+    "original": "Bottle",
+    "translation": "运动饮料",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISportsDrinkLime",
+    "original": "Bottle",
+    "translation": "运动饮料",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISportsDrinkOrange",
+    "original": "Bottle",
+    "translation": "运动饮料",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIStonewallChew",
+    "original": "Stonewall Chew",
+    "translation": "石墙嚼嚼糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIStonewallChewEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISweetTea",
+    "original": "Jug",
+    "translation": "甜茶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISwissCheese",
+    "original": "Snackable Swiss Cheese",
+    "translation": "速享装瑞士芝士",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PITix",
+    "original": "Tix",
+    "translation": "提克斯糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PITixEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PITurkey",
+    "original": "Snackable Turkey",
+    "translation": "速享装火鸡肉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIVeggieDrank",
+    "original": "Vegetable Juice",
+    "translation": "蔬菜汁",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIWhizzyPops",
+    "original": "Whizzy Suckers",
+    "translation": "旋风棒棒糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIWhizzyPopsEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIWillysWonderlandPunch",
+    "original": "Punch",
+    "translation": "能量潘趣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIWingSauceBBQ",
+    "original": "Barbecue Sauce",
+    "translation": "烧烤酱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIWingSauceBBQWater",
+    "original": "Bottle",
+    "translation": "空瓶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIWingSauceBuffalo",
+    "original": "Buffalo Wing Sauce",
+    "translation": "布法罗鸡翅酱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIWingSauceBuffaloWater",
+    "original": "Bottle",
+    "translation": "空瓶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIWingSauceGarlicParm",
+    "original": "Garlic Parmesan Sauce",
+    "translation": "蒜香帕尔玛干酪酱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIWingSauceGarlicParmWater",
+    "original": "Bottle",
+    "translation": "空瓶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIWingSauceHoneyBBQ",
+    "original": "Honey Barbecue",
+    "translation": "蜂蜜烧烤酱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIWingSauceHoneyBBQWater",
+    "original": "Bottle",
+    "translation": "空瓶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIWingSauceHoneyMustard",
+    "original": "Honey Mustard",
+    "translation": "蜂蜜芥末酱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIWingSauceHoneyMustardWater",
+    "original": "Bottle",
+    "translation": "空瓶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIWingSauceSRC",
+    "original": "Sweet Red Chili Sauce",
+    "translation": "甜辣椒酱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIWingSauceSRCWater",
+    "original": "Bottle",
+    "translation": "空瓶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIWingSauceTeriyaki",
+    "original": "Sweet Teriyaki Sauce",
+    "translation": "照烧酱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIWingSauceTeriyakiWater",
+    "original": "Bottle",
+    "translation": "空瓶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIWormholes",
+    "original": "Sour Wormholes",
+    "translation": "酸味虫洞糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIWormholesEmpty",
+    "original": "Empty Package",
+    "translation": "空包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.POreo",
+    "original": "Chocolate Sandwich Cookie",
+    "translation": "巧克力夹心饼干",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.POreoVanilla",
+    "original": "Vanilla Sandwich Cookie",
+    "translation": "香草夹心饼干",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.Pomps",
+    "original": "Pomp's",
+    "translation": "庞氏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PompsWrapper",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.RMRootBeer",
+    "original": "Root Beer",
+    "translation": "根汁汽水",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.RootBeerBox",
+    "original": "Box of RB Root Beer",
+    "translation": "RB根汁汽水 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.SbeveGin",
+    "original": "Glass Bottle",
+    "translation": "玻璃瓶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.SourGummies",
+    "original": "Sour Gummy Horses",
+    "translation": "酸味小马软糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.SourGummiesEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.StallionMilk",
+    "original": "Cosmos Co. Canned Stallion Milk",
+    "translation": "宇宙公司种马奶罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.StallionMilkOpen",
+    "original": "Stallion Milk Can",
+    "translation": "种马奶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.Sunbooms",
+    "original": "Sunbooms",
+    "translation": "阳光爆爆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.SunboomsEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.SunboomsTropical",
+    "original": "Sunbooms Tropical",
+    "translation": "热带阳光爆爆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.SunboomsTropicalEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.Tangsy",
+    "original": "Tangsy Extreme Sours",
+    "translation": "唐西超酸糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.TangsyEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.Tartsies",
+    "original": "Tartsies",
+    "translation": "小塔糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.TartsiesEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.TastyTarts",
+    "original": "Tasty Tarts",
+    "translation": "美味塔糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.TastyTartsEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.TaterSticks",
+    "original": "Potato Sticks",
+    "translation": "土豆条",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.TaterSticksEmpty",
+    "original": "Empty Potato Sticks Bag",
+    "translation": "空土豆条袋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.TwistysBlack",
+    "original": "Twistys Licorice Black",
+    "translation": "扭扭乐黑甘草糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.TwistysBlackEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.TwistysRed",
+    "original": "Twistys Licorice Red",
+    "translation": "扭扭乐红甘草糖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.TwistysRedEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.UtahWaferPack",
+    "original": "Utah Wafers",
+    "translation": "犹他威化饼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.UtahWaferPackEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.UtahWafers",
+    "original": "Chocolate Wafers",
+    "translation": "巧克力威化饼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.VOreoPackage",
+    "original": "Package of Vanilla Sandwich Cookies",
+    "translation": "香草夹心饼干包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.VOreoPackageEmpty",
+    "original": "Empty Cookie Package",
+    "translation": "空饼干包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.VermontWaffles",
+    "original": "Vermont-ified Waffles",
+    "translation": "佛蒙特风味华夫饼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.VodkaAus",
+    "original": "Glass Bottle",
+    "translation": "玻璃瓶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.WafflezBox",
+    "original": "Wafflez' Waffles",
+    "translation": "华夫兹华夫饼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.WafflezBoxDestroyed",
+    "original": "Frozen Waffles Box",
+    "translation": "冷冻华夫饼盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.WasabiWaferPack",
+    "original": "Wasabi Utah Wafers",
+    "translation": "芥末犹他威化饼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.WasabiWaferPackEmpty",
+    "original": "Empty Wrapper",
+    "translation": "空包装纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.WasabiWafers",
+    "original": "Wasabi Wafers",
+    "translation": "芥末威化饼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.WildPegasus",
+    "original": "Glass Bottle",
+    "translation": "玻璃瓶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIChickenTub",
+    "original": "PI Chicken Tub",
+    "translation": "从桶中取出鸡肉",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIFrozenPizzaCheese",
+    "original": "PI Frozen Pizza Cheese",
+    "translation": "打开冷冻披萨",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIFrozenPizzaMeat",
+    "original": "PI Frozen Pizza Meat",
+    "translation": "打开冷冻披萨",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIFrozenPizzaPepperoni",
+    "original": "PI Frozen Pizza Pepperoni",
+    "translation": "打开冷冻披萨",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIFrozenPizzaSupreme",
+    "original": "PI Frozen Pizza Supreme",
+    "translation": "打开冷冻披萨",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMakeSnackableBO",
+    "original": "PI Make Snackable BO",
+    "translation": "制作博洛尼亚美式奶酪饼干",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMakeSnackableHA",
+    "original": "PI Make Snackable HA",
+    "translation": "制作火腿美式奶酪饼干",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMakeSnackableHC",
+    "original": "PI Make Snackable HC",
+    "translation": "制作火腿奶酪饼干",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMakeSnackableHS",
+    "original": "PI Make Snackable HS",
+    "translation": "制作火腿瑞士奶酪饼干",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMakeSnackablePM",
+    "original": "PI Make Snackable PM",
+    "translation": "制作意大利辣香肠马苏里拉饼干",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMakeSnackableTC",
+    "original": "PI Make Snackable TC",
+    "translation": "制作火鸡切达饼干",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMoxxSticks",
+    "original": "PI Moxx Sticks",
+    "translation": "打开马苏里拉奶酪条盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMysteryFoodOpen",
+    "original": "PI Mystery Food Open",
+    "translation": "进一步检查",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenBigPomps",
+    "original": "PI Open Big Pomps",
+    "translation": "拆开Pomp's大杯包装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenBuckeyes",
+    "original": "PI Open Buckeyes",
+    "translation": "打开七叶树糖果",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenCannedFood",
+    "original": "PI Open Canned Food",
+    "translation": "打开罐头",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenChocBunn",
+    "original": "PI Open Choc Bunn",
+    "translation": "拆开巧克力兔子包装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenChocCross",
+    "original": "PI Open Choc Cross",
+    "translation": "拆开巧克力十字包装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenChocOreo",
+    "original": "PI Open Choc Oreo",
+    "translation": "打开夹心饼干包装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenDinoNugs",
+    "original": "PI Open Dino Nugs",
+    "translation": "打开恐龙鸡块盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenDippers1",
+    "original": "PI Open Dippers1",
+    "translation": "打开奶酪面包棒蘸酱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenDonuts1",
+    "original": "PI Open Donuts1",
+    "translation": "打开迷你甜甜圈包装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenDonuts2",
+    "original": "PI Open Donuts2",
+    "translation": "打开迷你甜甜圈包装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenDonuts3",
+    "original": "PI Open Donuts3",
+    "translation": "打开迷你甜甜圈包装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenDonuts4",
+    "original": "PI Open Donuts4",
+    "translation": "打开迷你甜甜圈包装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenFigBars",
+    "original": "PI Open Fig Bars",
+    "translation": "打开无花果条包装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenFreezePops",
+    "original": "PI Open Freeze Pops",
+    "translation": "打开冰棒箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenFruitBarrels",
+    "original": "PI Open Fruit Barrels",
+    "translation": "打开水果桶箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenFruitSpillers",
+    "original": "PI Open Fruit Spillers",
+    "translation": "打开水果撒糖盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenHoneyBuns",
+    "original": "PI Open Honey Buns",
+    "translation": "打开蜂蜜面包盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenIceCreamSandwiches",
+    "original": "PI Open Ice Cream Sandwiches",
+    "translation": "打开冰淇淋三明治盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenPomps",
+    "original": "PI Open Pomps",
+    "translation": "拆开Pomp's包装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenPopTarts1",
+    "original": "PI Open Pop Tarts1",
+    "translation": "打开威化挞盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenPopTarts2",
+    "original": "PI Open Pop Tarts2",
+    "translation": "打开威化挞盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenPopTarts3",
+    "original": "PI Open Pop Tarts3",
+    "translation": "打开威化挞盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenPopTarts4",
+    "original": "PI Open Pop Tarts4",
+    "translation": "打开威化挞盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenPopTarts5",
+    "original": "PI Open Pop Tarts5",
+    "translation": "打开威化挞盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenPopTarts6",
+    "original": "PI Open Pop Tarts6",
+    "translation": "打开威化挞盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenPopTarts7",
+    "original": "PI Open Pop Tarts7",
+    "translation": "打开威化挞盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenRMOysters",
+    "original": "PI Open RM Oysters",
+    "translation": "打开落基山牡蛎袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenRootBeer1",
+    "original": "PI Open Root Beer1",
+    "translation": "打开根汁啤酒箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenRootBeer2",
+    "original": "PI Open Root Beer2",
+    "translation": "打开根汁啤酒箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenSnackableBO",
+    "original": "PI Open Snackable BO",
+    "translation": "打开便携零食",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenSnackableHA",
+    "original": "PI Open Snackable HA",
+    "translation": "打开便携零食",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenSnackableHC",
+    "original": "PI Open Snackable HC",
+    "translation": "打开便携零食",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenSnackableHS",
+    "original": "PI Open Snackable HS",
+    "translation": "打开便携零食",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenSnackablePM",
+    "original": "PI Open Snackable PM",
+    "translation": "打开便携零食",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenSnackablePizzaCheese",
+    "original": "PI Open Snackable Pizza Cheese",
+    "translation": "打开便携零食",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenSnackablePizzaNugs",
+    "original": "PI Open Snackable Pizza Nugs",
+    "translation": "打开便携零食",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenSnackablePizzaPepperoni",
+    "original": "PI Open Snackable Pizza Pepperoni",
+    "translation": "打开便携零食",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenSnackableTC",
+    "original": "PI Open Snackable TC",
+    "translation": "打开便携零食",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenSpam",
+    "original": "PI Open Spam",
+    "translation": "打开午餐肉罐头",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenUtahWafers",
+    "original": "PI Open Utah Wafers",
+    "translation": "拆开犹他薄饼包装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenVanOreo",
+    "original": "PI Open Van Oreo",
+    "translation": "打开夹心饼干包装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenWaffles",
+    "original": "PI Open Waffles",
+    "translation": "打开华夫饼盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenWasabiWafers",
+    "original": "PI Open Wasabi Wafers",
+    "translation": "拆开芥末薄饼包装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIOpenWhizzyPops",
+    "original": "PI Open Whizzy Pops",
+    "translation": "打开威兹棒棒糖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIPizza",
+    "original": "PI Pizza",
+    "translation": "PI披萨",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISlicePepCheese",
+    "original": "PI Slice Pep Cheese",
+    "translation": "切片冷冻披萨",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISlicePepMeat",
+    "original": "PI Slice Pep Meat",
+    "translation": "切片冷冻披萨",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISlicePepPizza",
+    "original": "PI Slice Pep Pizza",
+    "translation": "切片冷冻披萨",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISlicePepSupreme",
+    "original": "PI Slice Pep Supreme",
+    "translation": "切片冷冻披萨",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_EvolvedRecipe_PIMacCheese",
+    "original": "======Original Text Missing====",
+    "translation": "通心粉和奶酪",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_EvolvedRecipe_PIPizza",
+    "original": "======Original Text Missing====",
+    "translation": "即食披萨",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_PlayWith",
+    "original": "======Original Text Missing====",
+    "translation": "玩耍",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIAlcopopBottle",
+    "original": "======Original Text Missing====",
+    "translation": "啤酒瓶",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIBottledTeaExtraSweet",
+    "original": "======Original Text Missing====",
+    "translation": "瓶装",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIBottledTeaGreenTea",
+    "original": "======Original Text Missing====",
+    "translation": "瓶装",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIBottledTeaLemon",
+    "original": "======Original Text Missing====",
+    "translation": "瓶装",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIBottledTeaPeach",
+    "original": "======Original Text Missing====",
+    "translation": "瓶装",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIBottledTeaRaspberry",
+    "original": "======Original Text Missing====",
+    "translation": "瓶装",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIBottledTeaSweet",
+    "original": "======Original Text Missing====",
+    "translation": "瓶装",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIBottledUnsweetTea",
+    "original": "======Original Text Missing====",
+    "translation": "瓶装",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIBrawndoCan",
+    "original": "======Original Text Missing====",
+    "translation": "汽水罐",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIBunnBottle",
+    "original": "======Original Text Missing====",
+    "translation": "玻璃瓶",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIChocMilkJug",
+    "original": "======Original Text Missing====",
+    "translation": "壶",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIDiamondColaCan",
+    "original": "======Original Text Missing====",
+    "translation": "汽水罐",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIDrDoctorCan",
+    "original": "======Original Text Missing====",
+    "translation": "汽水罐",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIFireball",
+    "original": "======Original Text Missing====",
+    "translation": "小杯",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIFizzyFazGrapeCan",
+    "original": "======Original Text Missing====",
+    "translation": "汽水罐",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIFizzyFazOrangeCan",
+    "original": "======Original Text Missing====",
+    "translation": "汽水罐",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIFizzyFazPinkLemonadeCan",
+    "original": "======Original Text Missing====",
+    "translation": "汽水罐",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIFizzyFazSourLimeCan",
+    "original": "======Original Text Missing====",
+    "translation": "汽水罐",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIFruitBarrel",
+    "original": "======Original Text Missing====",
+    "translation": "桶装",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIMaplesSyrup",
+    "original": "======Original Text Missing====",
+    "translation": "玻璃瓶",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIPunchCan",
+    "original": "======Original Text Missing====",
+    "translation": "汽水罐",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIRootBeerCan1",
+    "original": "======Original Text Missing====",
+    "translation": "汽水罐",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIRootBeerCan2",
+    "original": "======Original Text Missing====",
+    "translation": "汽水罐",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIRootBeerCan3",
+    "original": "======Original Text Missing====",
+    "translation": "汽水罐",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIRyeWhiskeyBottle",
+    "original": "======Original Text Missing====",
+    "translation": "玻璃瓶",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PISbeveGin",
+    "original": "======Original Text Missing====",
+    "translation": "玻璃瓶",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PISchoolMilkChocolate",
+    "original": "======Original Text Missing====",
+    "translation": "小纸盒",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PISchoolMilkRegular",
+    "original": "======Original Text Missing====",
+    "translation": "小纸盒",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PISchoolMilkStrawberry",
+    "original": "======Original Text Missing====",
+    "translation": "小纸盒",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PISparklingCan",
+    "original": "======Original Text Missing====",
+    "translation": "汽水罐",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PISportsDrinkBlueBottle",
+    "original": "======Original Text Missing====",
+    "translation": "瓶",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PISportsDrinkFruitBottle",
+    "original": "======Original Text Missing====",
+    "translation": "瓶",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PISportsDrinkGrapeBottle",
+    "original": "======Original Text Missing====",
+    "translation": "瓶",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PISportsDrinkLemonadeBottle",
+    "original": "======Original Text Missing====",
+    "translation": "瓶",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PISportsDrinkLimeBottle",
+    "original": "======Original Text Missing====",
+    "translation": "瓶",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PISportsDrinkOrangeBottle",
+    "original": "======Original Text Missing====",
+    "translation": "瓶",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIStallionMilk",
+    "original": "======Original Text Missing====",
+    "translation": "马口铁罐",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PISweetTeaJug",
+    "original": "======Original Text Missing====",
+    "translation": "壶",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIVeggieDrankCan",
+    "original": "======Original Text Missing====",
+    "translation": "汽水罐",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIWildPegasusBottle",
+    "original": "======Original Text Missing====",
+    "translation": "玻璃瓶",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIWingSauceBBQWater",
+    "original": "======Original Text Missing====",
+    "translation": "瓶装",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIWingSauceBuffaloWater",
+    "original": "======Original Text Missing====",
+    "translation": "瓶装",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIWingSauceGarlicParmWater",
+    "original": "======Original Text Missing====",
+    "translation": "瓶装",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIWingSauceHoneyBBQWater",
+    "original": "======Original Text Missing====",
+    "translation": "瓶装",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIWingSauceHoneyMustardWater",
+    "original": "======Original Text Missing====",
+    "translation": "瓶装",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIWingSauceSRCWater",
+    "original": "======Original Text Missing====",
+    "translation": "瓶装",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_PIWingSauceTeriyakiWater",
+    "original": "======Original Text Missing====",
+    "translation": "瓶装",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Container_VodkaAusBottle",
+    "original": "======Original Text Missing====",
+    "translation": "玻璃瓶",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PIAlcopop",
+    "original": "======Original Text Missing====",
+    "translation": "朗姆阿姆斯特朗",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PIBlueRaspberry",
+    "original": "======Original Text Missing====",
+    "translation": "蓝莓汁",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PIBrawndo",
+    "original": "======Original Text Missing====",
+    "translation": "布朗多",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PIBunnBourbon",
+    "original": "======Original Text Missing====",
+    "translation": "邦恩波本",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PICinnamonWhiskey",
+    "original": "======Original Text Missing====",
+    "translation": "肉桂威士忌",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PICraftRootBeer",
+    "original": "======Original Text Missing====",
+    "translation": "精酿根汁啤酒",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PIDiamondCola",
+    "original": "======Original Text Missing====",
+    "translation": "钻石可乐",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PIDrDoctor",
+    "original": "======Original Text Missing====",
+    "translation": "博士医生",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PIExtraSweetTea",
+    "original": "======Original Text Missing====",
+    "translation": "特甜茶",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PIFizzyFazGrape",
+    "original": "======Original Text Missing====",
+    "translation": "葡萄菲兹汽水",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PIFizzyFazOrange",
+    "original": "======Original Text Missing====",
+    "translation": "橙味菲兹汽水",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PIFizzyFazPinkLemonade",
+    "original": "======Original Text Missing====",
+    "translation": "粉红柠檬菲兹汽水",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PIFizzyFazSourLime",
+    "original": "======Original Text Missing====",
+    "translation": "酸柠菲兹汽水",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PIGin",
+    "original": "======Original Text Missing====",
+    "translation": "史蒂夫高级金酒",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PIGreenTea",
+    "original": "======Original Text Missing====",
+    "translation": "绿茶",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PIKiwiStrawberry",
+    "original": "======Original Text Missing====",
+    "translation": "猕猴桃草莓汁",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PILemonTea",
+    "original": "======Original Text Missing====",
+    "translation": "柠檬茶",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PIPeachTea",
+    "original": "======Original Text Missing====",
+    "translation": "蜜桃茶",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PIRaspberryTea",
+    "original": "======Original Text Missing====",
+    "translation": "树莓茶",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PIRootBeer",
+    "original": "======Original Text Missing====",
+    "translation": "根汁啤酒",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PIRyeWhiskey",
+    "original": "======Original Text Missing====",
+    "translation": "黑麦威士忌",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PISportsDrinkBlue",
+    "original": "======Original Text Missing====",
+    "translation": "酷蓝运动饮料",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PISportsDrinkFruit",
+    "original": "======Original Text Missing====",
+    "translation": "水果潘趣运动饮料",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PISportsDrinkGrape",
+    "original": "======Original Text Missing====",
+    "translation": "葡萄运动饮料",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PISportsDrinkLemonade",
+    "original": "======Original Text Missing====",
+    "translation": "草莓柠檬运动饮料",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PISportsDrinkLime",
+    "original": "======Original Text Missing====",
+    "translation": "青柠运动饮料",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PISportsDrinkOrange",
+    "original": "======Original Text Missing====",
+    "translation": "橙味运动饮料",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PIStallionMilk",
+    "original": "======Original Text Missing====",
+    "translation": "种马奶",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PIStrawberryMilk",
+    "original": "======Original Text Missing====",
+    "translation": "草莓牛奶",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PISweetTea",
+    "original": "======Original Text Missing====",
+    "translation": "甜茶",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PIUnsweetTea",
+    "original": "======Original Text Missing====",
+    "translation": "无糖茶",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PIVeggieDrank",
+    "original": "======Original Text Missing====",
+    "translation": "蔬菜汁",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PIVodka",
+    "original": "======Original Text Missing====",
+    "translation": "圣伏特加",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PIWWPunch",
+    "original": "======Original Text Missing====",
+    "translation": "能量潘趣",
+    "stage": 2
+  },
+  {
+    "key": "Fluid_Name_PIWildPegasus",
+    "original": "======Original Text Missing====",
+    "translation": "野生飞马",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Assemble_Pizza",
+    "original": "======Original Text Missing====",
+    "translation": "制作披萨",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_PIPrepMacCheese",
+    "original": "======Original Text Missing====",
+    "translation": "准备通心粉奶酪",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems",
+    "original": "======Original Text Missing====",
+    "translation": "Pomp的物品",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_CandySpawnRate",
+    "original": "======Original Text Missing====",
+    "translation": "糖果生成倍率",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_CandySpawnRate_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "糖果生成几率的倍率。<br>",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_CannedGoodsSpawnRate",
+    "original": "======Original Text Missing====",
+    "translation": "罐头食品生成倍率",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_CannedGoodsSpawnRate_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "罐头食品生成几率的倍率。<br>",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_DrinksSpawnRate",
+    "original": "======Original Text Missing====",
+    "translation": "饮料生成倍率",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_DrinksSpawnRate_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "饮料生成几率的倍率。<br>",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_EasterStuff",
+    "original": "======Original Text Missing====",
+    "translation": "启用复活节糖果",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_EasterStuff_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "启用游戏世界中生成复活节主题糖果。",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_EnergyDrinkSpawnRate",
+    "original": "======Original Text Missing====",
+    "translation": "能量饮料生成倍率",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_EnergyDrinkSpawnRate_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "能量饮料生成几率的倍率。<br>",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_FrozenGoodsSpawnRate",
+    "original": "======Original Text Missing====",
+    "translation": "冷冻食品生成倍率",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_FrozenGoodsSpawnRate_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "冰柜中冷冻食品生成几率的倍率。<br>",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_LiquorSpawnRate",
+    "original": "======Original Text Missing====",
+    "translation": "酒精饮料生成倍率",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_LiquorSpawnRate_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "酒精饮料生成几率的倍率。<br>",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_Littering",
+    "original": "======Original Text Missing====",
+    "translation": "禁用垃圾",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_Littering_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "禁用无用的垃圾物品。",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_MiscSpawnRate",
+    "original": "======Original Text Missing====",
+    "translation": "杂项食品生成倍率",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_MiscSpawnRate_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "杂项食品生成几率的倍率。<br>",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_RefrigeratedGoodsSpawnRate",
+    "original": "======Original Text Missing====",
+    "translation": "冷藏食品生成倍率",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_RefrigeratedGoodsSpawnRate_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "冰箱中冷藏食品生成几率的倍率。<br>",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_SnacksSpawnRate",
+    "original": "======Original Text Missing====",
+    "translation": "零食生成倍率",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_SnacksSpawnRate_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "零食生成几率的倍率。<br>",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_StallionMilk",
+    "original": "======Original Text Missing====",
+    "translation": "启用罐装牛奶",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_StallionMilk_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "启用游戏世界中生成'Cosmos Co. 罐装牛奶'。",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_ZombieLoot",
+    "original": "======Original Text Missing====",
+    "translation": "启用僵尸食物掉落",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_ZombieLootSpawnRate",
+    "original": "======Original Text Missing====",
+    "translation": "僵尸食物掉落生成倍率",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_ZombieLootSpawnRate_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "僵尸掉落食物和饮料的生成几率的倍率。<br>",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_ZombieLoot_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "启用僵尸掉落的随机低阶食物物品。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_1895IR22",
+    "original": "======Original Text Missing====",
+    "translation": "德国士兵制服的一部分，1895年款军服。<br>这件似乎属于第22步兵团。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_BRBarrel",
+    "original": "======Original Text Missing====",
+    "translation": "蓝树莓味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIApplePieFilling",
+    "original": "======Original Text Missing====",
+    "translation": "乡村苹果味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIAsianMeal1",
+    "original": "======Original Text Missing====",
+    "translation": "牛肉西兰花。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIAsianMeal2",
+    "original": "======Original Text Missing====",
+    "translation": "鸡肉炒饭。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIAsianMeal3",
+    "original": "======Original Text Missing====",
+    "translation": "鸡肉炒面。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIAsianMeal4",
+    "original": "======Original Text Missing====",
+    "translation": "什锦炒饭。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIAsianMeal5",
+    "original": "======Original Text Missing====",
+    "translation": "左宗棠鸡。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIAsianMeal6",
+    "original": "======Original Text Missing====",
+    "translation": "橙子鸡。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIAsianMeal7",
+    "original": "======Original Text Missing====",
+    "translation": "胡椒牛肉。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIAsianMeal8",
+    "original": "======Original Text Missing====",
+    "translation": "虾仁炒饭。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIAsianMeal9",
+    "original": "======Original Text Missing====",
+    "translation": "照烧鸡。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIBanana",
+    "original": "======Original Text Missing====",
+    "translation": "香蕉味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIBerryPieFilling",
+    "original": "======Original Text Missing====",
+    "translation": "混合浆果味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIBerryTwist",
+    "original": "======Original Text Missing====",
+    "translation": "浆果扭纹味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIBlackberryPieFilling",
+    "original": "======Original Text Missing====",
+    "translation": "黑莓味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIBlueberryPieFilling",
+    "original": "======Original Text Missing====",
+    "translation": "蓝莓味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIBrawndo",
+    "original": "======Original Text Missing====",
+    "translation": "解渴神器。<br>它含有植物渴望的东西！它含有电解质。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIBronco",
+    "original": "======Original Text Missing====",
+    "translation": "Bronco品牌。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIBrownSugar",
+    "original": "======Original Text Missing====",
+    "translation": "红糖肉桂味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIButter",
+    "original": "======Original Text Missing====",
+    "translation": "额外黄油味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PICheddar",
+    "original": "======Original Text Missing====",
+    "translation": "切达味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PICheese",
+    "original": "======Original Text Missing====",
+    "translation": "芝士味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PICheetosMacCheese",
+    "original": "======Original Text Missing====",
+    "translation": "经典通心粉和奶酪。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PICherry",
+    "original": "======Original Text Missing====",
+    "translation": "樱桃味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PICherryPieFilling",
+    "original": "======Original Text Missing====",
+    "translation": "乡村樱桃味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIChoc",
+    "original": "======Original Text Missing====",
+    "translation": "巧克力味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PICookiesCream",
+    "original": "======Original Text Missing====",
+    "translation": "曲奇奶油味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PICowPun1",
+    "original": "======Original Text Missing====",
+    "translation": "奶牛在哪里吃午饭？<br>在小牛餐厅！",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PICowPun2",
+    "original": "======Original Text Missing====",
+    "translation": "你怎么数奶牛？<br>用奶牛计算器！",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PICowPun3",
+    "original": "======Original Text Missing====",
+    "translation": "奶牛妈妈对奶牛宝宝说了什么？<br>该去牧场睡觉了！",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIDummyPone",
+    "original": "======Original Text Missing====",
+    "translation": "你不应该获得这个物品！",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIExtraSweet",
+    "original": "======Original Text Missing====",
+    "translation": "超甜味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIFNAFBag",
+    "original": "======Original Text Missing====",
+    "translation": "玩具熊的五夜后宫。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIGlaze",
+    "original": "======Original Text Missing====",
+    "translation": "糖霜味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIGreenBarrel",
+    "original": "======Original Text Missing====",
+    "translation": "猕猴桃草莓味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIGreenTea",
+    "original": "======Original Text Missing====",
+    "translation": "绿茶味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIHitch",
+    "original": "======Original Text Missing====",
+    "translation": "Hitch品牌。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIIslandStyle",
+    "original": "======Original Text Missing====",
+    "translation": "岛屿风味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIKidCuisineCornDogs",
+    "original": "======Original Text Missing====",
+    "translation": "迷你玉米热狗和薯条。<br>配菜包括玉米和软糖布朗尼。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIKidCuisineNuggets",
+    "original": "======Original Text Missing====",
+    "translation": "鸡块和薯条。<br>配菜包括通心粉和奶酪以及撒有糖霜的软糖布朗尼。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIKidCuisinePizza",
+    "original": "======Original Text Missing====",
+    "translation": "意大利辣香肠披萨。<br>配菜包括玉米和肉桂酱桃子。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIKidCuisinePopcornChicken",
+    "original": "======Original Text Missing====",
+    "translation": "爆米花鸡和薯条。<br>配菜包括通心粉和奶酪以及草莓布朗尼。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIKidCuisineSpaghetti",
+    "original": "======Original Text Missing====",
+    "translation": "意大利面和肉丸。<br>配菜包括玉米和巧克力曲奇。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PILemonPieFilling",
+    "original": "======Original Text Missing====",
+    "translation": "柠檬味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIMango",
+    "original": "======Original Text Missing====",
+    "translation": "芒果味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIMeat",
+    "original": "======Original Text Missing====",
+    "translation": "肉类爱好者味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIPeachPieFilling",
+    "original": "======Original Text Missing====",
+    "translation": "桃子味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIPepperoni",
+    "original": "======Original Text Missing====",
+    "translation": "意大利辣香肠味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIPina",
+    "original": "======Original Text Missing====",
+    "translation": "椰林飘香味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIPinkLemonade",
+    "original": "======Original Text Missing====",
+    "translation": "粉红柠檬水。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIPowdered",
+    "original": "======Original Text Missing====",
+    "translation": "粉状味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIPumpkinPieFilling",
+    "original": "======Original Text Missing====",
+    "translation": "南瓜味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIRaspberryPieFilling",
+    "original": "======Original Text Missing====",
+    "translation": "覆盆子味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PISanitaryPad",
+    "original": "======Original Text Missing====",
+    "translation": "紧急情况下可以用作绷带。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PISmores",
+    "original": "======Original Text Missing====",
+    "translation": "烤棉花糖味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PISourLime",
+    "original": "======Original Text Missing====",
+    "translation": "酸青柠味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PISportsDrinkBlue",
+    "original": "======Original Text Missing====",
+    "translation": "酷蓝味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PISportsDrinkFruit",
+    "original": "======Original Text Missing====",
+    "translation": "水果潘趣味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PISportsDrinkGrape",
+    "original": "======Original Text Missing====",
+    "translation": "葡萄味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PISportsDrinkLemonade",
+    "original": "======Original Text Missing====",
+    "translation": "草莓柠檬水。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PISportsDrinkLime",
+    "original": "======Original Text Missing====",
+    "translation": "柠檬青柠味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PISportsDrinkOrange",
+    "original": "======Original Text Missing====",
+    "translation": "橙子味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIStrawberry",
+    "original": "======Original Text Missing====",
+    "translation": "草莓味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PISupreme",
+    "original": "======Original Text Missing====",
+    "translation": "至尊味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PISweet",
+    "original": "======Original Text Missing====",
+    "translation": "甜味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIUnsweet",
+    "original": "======Original Text Missing====",
+    "translation": "无糖味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIWatermelon",
+    "original": "======Original Text Missing====",
+    "translation": "西瓜味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIWildBerry",
+    "original": "======Original Text Missing====",
+    "translation": "野生浆果味。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIWillysWonderlandPunch",
+    "original": "======Original Text Missing====",
+    "translation": "一记充满咖啡因的重拳。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_RBAW",
+    "original": "======Original Text Missing====",
+    "translation": "RB根汁汽水。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_RBLug",
+    "original": "======Original Text Missing====",
+    "translation": "Lug根汁汽水。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_RMRootBeer",
+    "original": "======Original Text Missing====",
+    "translation": "本地精品根汁汽水。<br>有感冒药的味道。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_SnackableBologna",
+    "original": "======Original Text Missing====",
+    "translation": "博洛尼亚美式饼干。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_SnackableBolognaCracker",
+    "original": "======Original Text Missing====",
+    "translation": "博洛尼亚美式奶酪饼干。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_SnackableCheesePizza",
+    "original": "======Original Text Missing====",
+    "translation": "超多芝士披萨。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_SnackableHamAmerican",
+    "original": "======Original Text Missing====",
+    "translation": "火腿美式饼干。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_SnackableHamAmericanCracker",
+    "original": "======Original Text Missing====",
+    "translation": "火腿美式奶酪饼干。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_SnackableHamCheddar",
+    "original": "======Original Text Missing====",
+    "translation": "火腿切达饼干配香草曲奇。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_SnackableHamCheddarCracker",
+    "original": "======Original Text Missing====",
+    "translation": "火腿切达饼干。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_SnackableHamSwiss",
+    "original": "======Original Text Missing====",
+    "translation": "火腿瑞士饼干。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_SnackableNachos",
+    "original": "======Original Text Missing====",
+    "translation": "玉米片配奶酪蘸酱和莎莎酱。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_SnackableNuggetPizza",
+    "original": "======Original Text Missing====",
+    "translation": "鸡肉披萨。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_SnackablePepperMoxCracker",
+    "original": "======Original Text Missing====",
+    "translation": "火腿瑞士奶酪饼干。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_SnackablePepperoniMox",
+    "original": "======Original Text Missing====",
+    "translation": "意大利辣香肠马苏里拉饼干。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_SnackablePepperoniPizza",
+    "original": "======Original Text Missing====",
+    "translation": "意大利辣香肠披萨。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_SnackableTurkeyCheddar",
+    "original": "======Original Text Missing====",
+    "translation": "火鸡切达饼干。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_SnackableTurkeyCheddarCracker",
+    "original": "======Original Text Missing====",
+    "translation": "火鸡切达饼干。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_StallionMilk",
+    "original": "======Original Text Missing====",
+    "translation": "你确定要喝这个吗？",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_StallionMilkOpen",
+    "original": "======Original Text Missing====",
+    "translation": "它相当粘稠。",
+    "stage": 2
+  }
+]

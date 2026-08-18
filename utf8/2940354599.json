@@ -1,0 +1,260 @@
+[
+  {
+    "key": "IGUI_BenchPress",
+    "original": "BenchPress",
+    "translation": "卧推",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BenchPress_Tooltip",
+    "original": "Train on BenchPress",
+    "translation": "在卧推架上训练",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Treadmill",
+    "original": "Treadmill",
+    "translation": "跑步机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Treadmill_Tooltip",
+    "original": "Run on Treadmill",
+    "translation": "在跑步机上跑步",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_heavy",
+    "original": "Too heavy to use right now",
+    "translation": "现在太重了无法使用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_low_endurance",
+    "original": "I'm Too exhausted",
+    "translation": "我太疲惫了",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_need_barbell",
+    "original": "I need a barbell to do this exercise",
+    "translation": "我需要杠铃来进行这项锻炼",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_pain",
+    "original": "I'm in too much pain",
+    "translation": "我太疼了",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FWOWorkingTreadmill",
+    "original": "FWO Treadmill & Bench-Press",
+    "translation": "FWO 跑步机与卧推",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FWOWorkingTreadmill_BenchTreadKeepBagsOn",
+    "original": "keep Bags equiped",
+    "translation": "保持背包装备",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FWOWorkingTreadmill_BenchpressDropBags",
+    "original": "Bench-Press Drop Bags On Floor On Unequip",
+    "translation": "脱下装备时将背包放在卧推旁的地上",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FWOWorkingTreadmill_SprintingXPMultiply",
+    "original": "Treadmill Sprinting XP Multiplier",
+    "translation": "跑步机冲刺经验乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FWOWorkingTreadmill_StrengthXPMultiply",
+    "original": "Treadmill Strength XP Multiplier",
+    "translation": "跑步机力量经验乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FWOWorkingTreadmill_TreadmillDropBags",
+    "original": "Treadmill Drop Bags On Floor on Unequip",
+    "translation": "脱下装备时将背包放在跑步机旁的地上",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FWOFitness",
+    "original": "======Original Text Missing====",
+    "translation": "FWO 健身与锻炼大修",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_InitialPerkBonus",
+    "original": "======Original Text Missing====",
+    "translation": "初始技能加成",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_InitialPerkBonus_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "考虑初始技能加成 (75% 100% 125%)",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_currentExerciseRegularityBonus",
+    "original": "======Original Text Missing====",
+    "translation": "当前锻炼规律加成",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_currentExerciseRegularityBonus_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "根据锻炼规律获得加成",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_currentExerciseOffset",
+    "original": "======Original Text Missing====",
+    "translation": "当前锻炼偏移",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_currentExerciseOffset_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "线性计算的零点",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_currentExerciseRate",
+    "original": "======Original Text Missing====",
+    "translation": "当前锻炼速率",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_currentExerciseRate_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "线性角度的陡峭程度 (数值越高,乘数越大) (偏移越大,负值越高)",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_AverageExerciseRegularityBonus",
+    "original": "======Original Text Missing====",
+    "translation": "平均锻炼规律加成",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_AverageExerciseRegularityBonus_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "根据所有锻炼的平均规律获得加成",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_LevelBonus",
+    "original": "======Original Text Missing====",
+    "translation": "等级加成",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_LevelBonus_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "每级技能获得的乘数",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_SpaceOutExercise",
+    "original": "======Original Text Missing====",
+    "translation": "间隔锻炼",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_SpaceOutExercise_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "当你间隔锻炼 (约8小时或当肌肉酸痛开始时) 时获得经验增益,独立于健身和力量",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_SpaceOutExerciseNegative",
+    "original": "======Original Text Missing====",
+    "translation": "间隔锻炼负乘数",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_RestedBonus",
+    "original": "======Original Text Missing====",
+    "translation": "休息加成",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_RestedBonus_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "当你肌肉酸痛时获得经验减益,当‘休息’时 (无肌肉酸痛) 获得增益",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_RestedBonusNegative",
+    "original": "======Original Text Missing====",
+    "translation": "休息加成负乘数",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_XPMultiplier",
+    "original": "======Original Text Missing====",
+    "translation": "可选经验乘数",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_XPMultiplier_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "全局经验乘数 (使你更快或更慢地获得经验,推荐小幅度调整)",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_PassiveMultiplier",
+    "original": "======Original Text Missing====",
+    "translation": "被动经验乘数 (非锻炼时)",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_PassiveMultiplier_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "决定你在非锻炼时的乘数.例如：战斗、冲刺等 (0 = 关闭,无被动经验乘数)",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_BoredomMultiplier",
+    "original": "======Original Text Missing====",
+    "translation": "无聊乘数",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_BoredomMultiplier_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "调整获得的无聊减少 (0 = 关闭)",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_UnhappynessMultiplier",
+    "original": "======Original Text Missing====",
+    "translation": "不快乐乘数",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_UnhappynessMultiplier_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "调整获得的不快乐减少 (0 = 关闭)",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_KeepBagsOn",
+    "original": "======Original Text Missing====",
+    "translation": "保持背包装备",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_FWOFitness_DropBags",
+    "original": "======Original Text Missing====",
+    "translation": "将背包放在地上",
+    "stage": 2
+  }
+]

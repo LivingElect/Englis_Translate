@@ -1,0 +1,1382 @@
+[
+  {
+    "key": "Sandbox_lgd_antibodies_condition",
+    "original": "Antibodies - Condition",
+    "translation": "抗体 - 状态",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_anger",
+    "original": "Anger",
+    "translation": "愤怒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_anger_tooltip",
+    "original": "Raw value is converted to -1 to 1 value, and multiplied by this effect.",
+    "translation": "原始值转换为-1到1的范围，并乘以此效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_boredom",
+    "original": "Boredom",
+    "translation": "无聊",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_boredom_tooltip",
+    "original": "Raw value is converted to -1 to 1 value, and multiplied by this effect.",
+    "translation": "原始值转换为-1到1的范围，并乘以此效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_drunkness",
+    "original": "Drunkness",
+    "translation": "醉酒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_drunkness_tooltip",
+    "original": "Raw value is converted to -1 to 1 value, and multiplied by this effect.",
+    "translation": "原始值转换为-1到1的范围，并乘以此效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_endurance",
+    "original": "Endurance",
+    "translation": "耐力",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_endurance_tooltip",
+    "original": "Converted to 0 to -1 range, and multiplied by this effect.",
+    "translation": "转换为0到-1的范围，并乘以此效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_fatigue",
+    "original": "Fatigue",
+    "translation": "疲劳",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_fatigue_tooltip",
+    "original": "Converted to 0 to -1 range, and multiplied by this effect.",
+    "translation": "转换为0到-1的范围，并乘以此效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_fear",
+    "original": "Fear",
+    "translation": "恐惧",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_fear_tooltip",
+    "original": "Raw value is converted to -1 to 1 value, and multiplied by this effect.",
+    "translation": "原始值转换为-1到1的范围，并乘以此效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_fitness",
+    "original": "Fitness",
+    "translation": "体能",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_fitness_tooltip",
+    "original": "Points below 5 are regarded as negative effects, each multiplied by its respective value. Conversely, points exceeding 5 are considered positive effects, with each value being multiplied accordingly.",
+    "translation": "低于5的点数被视为负面效果，每个点数乘以其相应的值。反之，超过5的点数被视为正面效果，每个点数乘以其相应的值。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_foodSickness",
+    "original": "Food Sickness",
+    "translation": "食物中毒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_foodSickness_tooltip",
+    "original": "Converted to 0 to -1 range, and multiplied by this effect.",
+    "translation": "转换为0到-1的范围，并乘以此效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_hunger",
+    "original": "Hunger",
+    "translation": "飢饿",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_hunger_tooltip",
+    "original": "Raw value is converted to -1 to 1 value, and multiplied by this effect.",
+    "translation": "原始值转换为-1到1的范围，并乘以此效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_pain",
+    "original": "Pain",
+    "translation": "疼痛",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_pain_tooltip",
+    "original": "Raw value is converted to -1 to 1 value, and multiplied by this effect.",
+    "translation": "原始值转换为-1到1的范围，并乘以此效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_panic",
+    "original": "Panic",
+    "translation": "恐慌",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_panic_tooltip",
+    "original": "Raw value is converted to -1 to 1 value, and multiplied by this effect.",
+    "translation": "原始值转换为-1到1的范围，并乘以此效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_sanity",
+    "original": "Sanity",
+    "translation": "理智",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_sanity_tooltip",
+    "original": "Raw value is converted to -1 to 1 value, and multiplied by this effect.",
+    "translation": "原始值转换为-1到1的范围，并乘以此效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_sickness",
+    "original": "Sickness",
+    "translation": "疾病",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_sickness_tooltip",
+    "original": "Converted to 0 to -1 range, and multiplied by this effect.",
+    "translation": "转换为0到-1的范围，并乘以此效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_strength",
+    "original": "Strength",
+    "translation": "力量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_strength_tooltip",
+    "original": "Points below 5 are regarded as negative effects, each multiplied by its respective value. Conversely, points exceeding 5 are considered positive effects, with each value being multiplied accordingly.",
+    "translation": "低于5的点数被视为负面效果，每个点数乘以其相应的值。反之，超过5的点数被视为正面效果，每个点数乘以其相应的值。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_stress",
+    "original": "Stress",
+    "translation": "压力",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_stress_tooltip",
+    "original": "Raw value is converted to -1 to 1 value, and multiplied by this effect.",
+    "translation": "原始值转换为-1到1的范围，并乘以此效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_temperature",
+    "original": "Temperature",
+    "translation": "体温",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_temperature_tooltip",
+    "original": "Raw value is converted to -1 to 1 value, and multiplied by this effect.",
+    "translation": "原始值转换为-1到1的范围，并乘以此效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_thirst",
+    "original": "Thirst",
+    "translation": "口渴",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_thirst_tooltip",
+    "original": "Converted to 0 to -1 range, and multiplied by this effect.",
+    "translation": "转换为0到-1的范围，并乘以此效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_unhappiness",
+    "original": "Unhappiness",
+    "translation": "不快乐",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_unhappiness_tooltip",
+    "original": "Raw value is converted to -1 to 1 value, and multiplied by this effect.",
+    "translation": "原始值转换为-1到1的范围，并乘以此效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_weight",
+    "original": "Weight",
+    "translation": "体重",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_condition_weight_tooltip",
+    "original": "Converted to 0 to -1 range, and multiplied by this effect.",
+    "translation": "转换为0到-1的范围，并乘以此效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_general",
+    "original": "Antibodies - General",
+    "translation": "抗体 - 常规",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_general_baseAntibodyGrowth",
+    "original": "Base Antibodies Growth",
+    "translation": "基础抗体增长",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_general_baseAntibodyGrowth_tooltip",
+    "original": "Represents base difficulty.<br>Other effects will be added to this value.",
+    "translation": "表示基础难度。<br>其他效果将叠加到此值上。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_general_debug",
+    "original": "Debug",
+    "translation": "调试模式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_general_debug_tooltip",
+    "original": "Disables First-Aid level requirement.",
+    "translation": "禁用急救等级要求。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_general_diagnoseEnabled",
+    "original": "Enable Knox Diagnosis",
+    "translation": "启用诺克斯诊断",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_general_diagnoseEnabled_tooltip",
+    "original": "Adds Knox diagnosis panel.",
+    "translation": "添加诺克斯诊断面板。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_general_diagnoseSkillNeeded",
+    "original": "Knox Diagnosis First-Aid Level",
+    "translation": "诺克斯诊断所需急救等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_general_diagnoseSkillNeeded_tooltip",
+    "original": "First-Aid skill requried.",
+    "translation": "所需的急救技能等级。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_general_doctorSkillTreatmentMod",
+    "original": "Doctor Skill Treatment Mod",
+    "translation": "医生技能治疗效果修正",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_general_doctorSkillTreatmentMod_tooltip",
+    "original": "Each treatment (disinfection, bandaging, poultice) applied provides this effect multiplied by doctor skill.",
+    "translation": "每次治疗 (消毒、包扎、药膏) 应用时，提供此效果乘以医生技能。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_general_hygienePanelEnabled",
+    "original": "Enable Hygiene Panel",
+    "translation": "启用卫生面板",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_general_hygienePanelEnabled_tooltip",
+    "original": "Adds hygiene panel to character window.",
+    "translation": "在角色窗口中添加卫生面板。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_general_knoxInfectionsSurvivedEffect",
+    "original": "Recovery Effect",
+    "translation": "恢复效果",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_general_knoxInfectionsSurvivedEffect_tooltip",
+    "original": "Each survived Knox infection provides this effect.",
+    "translation": "每次成功抵抗诺克斯感染后提供的效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_general_knoxInfectionsSurvivedThreshold",
+    "original": "Recovery Effect Threshold",
+    "translation": "恢复效果阈值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_general_knoxInfectionsSurvivedThreshold_tooltip",
+    "original": "Absolute effect won't be bigger that this value.",
+    "translation": "绝对效果不会超过此值。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_general_knoxMutationEffect",
+    "original": "Time Effect",
+    "translation": "时间效果",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_general_knoxMutationEffect_tooltip",
+    "original": "Each passing day increases this effect.",
+    "translation": "每过一天增加此效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_general_knoxMutationStart",
+    "original": "Time Effect From",
+    "translation": "时间效果起始点",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_general_knoxMutationStart_option1",
+    "original": "World start",
+    "translation": "世界开始",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_general_knoxMutationStart_option2",
+    "original": "Character spawn",
+    "translation": "角色生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_general_knoxMutationStart_tooltip",
+    "original": "Calculate number of days from",
+    "translation": "从以下时间点开始计算天数：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_general_knoxMutationThreshold",
+    "original": "Time Effect Threshold",
+    "translation": "时间效果阈值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_general_knoxMutationThreshold_tooltip",
+    "original": "Absolute effect won't be bigger that this value",
+    "translation": "绝对效果不会超过此值。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene",
+    "original": "Antibodies - Hygiene",
+    "translation": "抗体 - 卫生",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_bandaged",
+    "original": "Bandaged Mod",
+    "translation": "包扎修正",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_bandaged_tooltip",
+    "original": "Sum of all hygiene mods will be multipled by blood and dirt effect",
+    "translation": "所有卫生修正的总和将乘以血液和污垢效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_bitten",
+    "original": "Bitten Mod",
+    "translation": "咬伤修正",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_bitten_tooltip",
+    "original": "Sum of all hygiene mods will be multipled by blood and dirt effect",
+    "translation": "所有卫生修正的总和将乘以血液和污垢效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_bleeding",
+    "original": "Bleeding Mod",
+    "translation": "流血修正",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_bleeding_tooltip",
+    "original": "Sum of all hygiene mods will be multipled by blood and dirt effect",
+    "translation": "所有卫生修正的总和将乘以血液和污垢效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_bloodEffect",
+    "original": "Blood Effect",
+    "translation": "血液效果",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_bloodEffect_tooltip",
+    "original": "Applied per affected body part independently (18 in total). Multiplied by sum of hygiene mods.",
+    "translation": "每个受影响的身体部位独立应用 (共18个) 。乘以卫生修正的总和。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_burnt",
+    "original": "Burnt Mod",
+    "translation": "烧伤修正",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_burnt_tooltip",
+    "original": "Sum of all hygiene mods will be multipled by blood and dirt effect",
+    "translation": "所有卫生修正的总和将乘以血液和污垢效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_cleanBandage",
+    "original": "Clean Bandage Mod",
+    "translation": "乾淨绷带修正",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_cleanBandage_tooltip",
+    "original": "Sum of all hygiene mods will be multipled by blood and dirt effect",
+    "translation": "所有卫生修正的总和将乘以血液和污垢效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_comfrey",
+    "original": "Comfrey Poultice",
+    "translation": "紫草药膏",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_comfrey_tooltip",
+    "original": "Sum of all hygiene mods will be multipled by blood and dirt effect",
+    "translation": "所有卫生修正的总和将乘以血液和污垢效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_cut",
+    "original": "Cut/Laceration Mod",
+    "translation": "割伤/撕裂伤修正",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_cut_tooltip",
+    "original": "Sum of all hygiene mods will be multipled by blood and dirt effect",
+    "translation": "所有卫生修正的总和将乘以血液和污垢效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_deepWounded",
+    "original": "Deep Wound Mod",
+    "translation": "深伤口修正",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_deepWounded_tooltip",
+    "original": "Sum of all hygiene mods will be multipled by blood and dirt effect",
+    "translation": "所有卫生修正的总和将乘以血液和污垢效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_dirtEffect",
+    "original": "Dirt Effect",
+    "translation": "污垢效果",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_dirtEffect_tooltip",
+    "original": "Applied per affected body part independently (18 in total). Multiplied by sum of hygiene mods.",
+    "translation": "每个受影响的身体部位独立应用 (共18个) 。乘以卫生修正的总和。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_garlic",
+    "original": "Garlic Poultice",
+    "translation": "大蒜药膏",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_garlic_tooltip",
+    "original": "Sum of all hygiene mods will be multipled by blood and dirt effect",
+    "translation": "所有卫生修正的总和将乘以血液和污垢效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_haveBullet",
+    "original": "Lodged Bullet Mod",
+    "translation": "子弹残留修正",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_haveBullet_tooltip",
+    "original": "Sum of all hygiene mods will be multipled by blood and dirt effect",
+    "translation": "所有卫生修正的总和将乘以血液和污垢效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_haveGlass",
+    "original": "Lodged Glass Mod",
+    "translation": "玻璃残留修正",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_haveGlass_tooltip",
+    "original": "Sum of all hygiene mods will be multipled by blood and dirt effect",
+    "translation": "所有卫生修正的总和将乘以血液和污垢效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_needBurnWash",
+    "original": "Burnt Dirty Mod",
+    "translation": "烧伤未清洗修正",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_needBurnWash_tooltip",
+    "original": "Sum of all hygiene mods will be multipled by blood and dirt effect",
+    "translation": "所有卫生修正的总和将乘以血液和污垢效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_plantain",
+    "original": "Plantain Poultice",
+    "translation": "车前草药膏",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_plantain_tooltip",
+    "original": "Sum of all hygiene mods will be multipled by blood and dirt effect",
+    "translation": "所有卫生修正的总和将乘以血液和污垢效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_scratched",
+    "original": "Scratched Mod",
+    "translation": "抓伤修正",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_scratched_tooltip",
+    "original": "Sum of all hygiene mods will be multipled by blood and dirt effect",
+    "translation": "所有卫生修正的总和将乘以血液和污垢效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_sterilizedBandage",
+    "original": "Sterilized Bandage Mod",
+    "translation": "消毒绷带修正",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_sterilizedBandage_tooltip",
+    "original": "Sum of all hygiene mods will be multipled by blood and dirt effect",
+    "translation": "所有卫生修正的总和将乘以血液和污垢效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_sterilizedWound",
+    "original": "Sterilized Wound Mod",
+    "translation": "消毒伤口修正",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_sterilizedWound_tooltip",
+    "original": "Sum of all hygiene mods will be multipled by blood and dirt effect",
+    "translation": "所有卫生修正的总和将乘以血液和污垢效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_stiched",
+    "original": "Stitched Mod",
+    "translation": "缝合修正",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_hygiene_stiched_tooltip",
+    "original": "Sum of all hygiene mods will be multipled by blood and dirt effect",
+    "translation": "所有卫生修正的总和将乘以血液和污垢效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_infections",
+    "original": "Antibodies - Infections",
+    "translation": "抗体 - 感染",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_infections_regular",
+    "original": "Regular Infection",
+    "translation": "普通感染",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_infections_regular_tooltip",
+    "original": "Applied per affected<br>body part independently (18 in total)",
+    "translation": "每个受影响的身体部位独立应用 (共18个) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_infections_virusBite",
+    "original": "Virus Bite Infection",
+    "translation": "病毒咬伤感染",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_infections_virusBite_tooltip",
+    "original": "Applied per affected<br>body part independently (18 in total)",
+    "translation": "每个受影响的身体部位独立应用 (共18个) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_infections_virusCut",
+    "original": "Virus Cut/Laceration Infection",
+    "translation": "病毒割伤/撕裂伤感染",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_infections_virusCut_tooltip",
+    "original": "Applied per affected<br>body part independently (18 in total)",
+    "translation": "每个受影响的身体部位独立应用 (共18个) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_infections_virusScratch",
+    "original": "Virus Scratch Infection",
+    "translation": "病毒抓伤感染",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_infections_virusScratch_tooltip",
+    "original": "Applied per affected<br>body part independently (18 in total)",
+    "translation": "每个受影响的身体部位独立应用 (共18个) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds",
+    "original": "Antibodies - Wounds",
+    "translation": "抗体 - 伤口",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_bandaged",
+    "original": "Bandaged",
+    "translation": "包扎",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_bandaged_tooltip",
+    "original": "Multiplied by the doctor's skill and the treatment mod. Applied per affected body part independently (18 in total)",
+    "translation": "乘以医生的技能和治疗修正。每个受影响的身体部位独立应用 (共18个) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_bitten",
+    "original": "Bitten",
+    "translation": "咬伤",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_bitten_tooltip",
+    "original": "Applied per affected body part independently (18 in total)",
+    "translation": "每个受影响的身体部位独立应用 (共18个) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_bleeding",
+    "original": "Bleeding",
+    "translation": "流血",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_bleeding_tooltip",
+    "original": "Applied per affected body part independently (18 in total)",
+    "translation": "每个受影响的身体部位独立应用 (共18个) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_burnt",
+    "original": "Burnt",
+    "translation": "烧伤",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_burnt_tooltip",
+    "original": "Applied per affected body part independently (18 in total)",
+    "translation": "每个受影响的身体部位独立应用 (共18个) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_cleanBandage",
+    "original": "Clean Bandage",
+    "translation": "乾淨绷带",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_cleanBandage_tooltip",
+    "original": "Multiplied by the doctor's skill and the treatment mod. Applied per affected body part independently (18 in total)",
+    "translation": "乘以医生的技能和治疗修正。每个受影响的身体部位独立应用 (共18个) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_comfrey",
+    "original": "Comfrey Poultice",
+    "translation": "紫草药膏",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_comfrey_tooltip",
+    "original": "Multiplied by the doctor's skill and the treatment mod. Applied per affected body part independently (18 in total)",
+    "translation": "乘以医生的技能和治疗修正。每个受影响的身体部位独立应用 (共18个) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_cut",
+    "original": "Cut/Laceration",
+    "translation": "割伤/撕裂伤",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_cut_tooltip",
+    "original": "Applied per affected body part independently (18 in total)",
+    "translation": "每个受影响的身体部位独立应用 (共18个) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_deepWounded",
+    "original": "Deep Wound",
+    "translation": "深伤口",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_deepWounded_tooltip",
+    "original": "Applied per affected body part independently (18 in total)",
+    "translation": "每个受影响的身体部位独立应用 (共18个) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_garlic",
+    "original": "Garlic Poultice",
+    "translation": "大蒜药膏",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_garlic_tooltip",
+    "original": "Multiplied by the doctor's skill and the treatment mod. Applied per affected body part independently (18 in total)",
+    "translation": "乘以医生的技能和治疗修正。每个受影响的身体部位独立应用 (共18个) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_haveBullet",
+    "original": "Lodged Bullet",
+    "translation": "子弹残留",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_haveBullet_tooltip",
+    "original": "Applied per affected body part independently (18 in total)",
+    "translation": "每个受影响的身体部位独立应用 (共18个) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_haveGlass",
+    "original": "Lodged Glass",
+    "translation": "玻璃残留",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_haveGlass_tooltip",
+    "original": "Applied per affected body part independently (18 in total)",
+    "translation": "每个受影响的身体部位独立应用 (共18个) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_needBurnWash",
+    "original": "Burnt Dirty",
+    "translation": "烧伤未清洗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_needBurnWash_tooltip",
+    "original": "Applied per affected body part independently (18 in total)",
+    "translation": "每个受影响的身体部位独立应用 (共18个) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_plantain",
+    "original": "Plantain Poultice",
+    "translation": "车前草药膏",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_plantain_tooltip",
+    "original": "Multiplied by the doctor's skill and the treatment mod. Applied per affected body part independently (18 in total)",
+    "translation": "乘以医生的技能和治疗修正。每个受影响的身体部位独立应用 (共18个) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_scratched",
+    "original": "Scratched",
+    "translation": "抓伤",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_scratched_tooltip",
+    "original": "Applied per affected body part independently (18 in total)",
+    "translation": "每个受影响的身体部位独立应用 (共18个) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_sterilizedBandage",
+    "original": "Sterilized Bandage",
+    "translation": "消毒绷带",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_sterilizedBandage_tooltip",
+    "original": "Multiplied by the doctor's skill and the treatment mod. Applied per affected body part independently (18 in total)",
+    "translation": "乘以医生的技能和治疗修正。每个受影响的身体部位独立应用 (共18个) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_sterilizedWound",
+    "original": "Sterilized Wound",
+    "translation": "消毒伤口",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_sterilizedWound_tooltip",
+    "original": "Multiplied by the doctor's skill and the treatment mod. Applied per affected body part independently (18 in total)",
+    "translation": "乘以医生的技能和治疗修正。每个受影响的身体部位独立应用 (共18个) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_stiched",
+    "original": "Stitched",
+    "translation": "缝合",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_lgd_antibodies_wounds_stiched_tooltip",
+    "original": "Applied per affected body part independently (18 in total)",
+    "translation": "每个受影响的身体部位独立应用 (共18个) 。",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_BodyParts_Foot_L",
+    "original": "Left foot (%1)",
+    "translation": "左脚 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_BodyParts_Foot_R",
+    "original": "Right foot (%1)",
+    "translation": "右脚 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_BodyParts_ForeArm_L",
+    "original": "Left forearm (%1)",
+    "translation": "左前臂 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_BodyParts_ForeArm_R",
+    "original": "Right forearm (%1)",
+    "translation": "右前臂 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_BodyParts_Groin",
+    "original": "Groin (%1)",
+    "translation": "腹股沟 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_BodyParts_Hand_L",
+    "original": "Left hand (%1)",
+    "translation": "左手 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_BodyParts_Hand_R",
+    "original": "Right hand (%1)",
+    "translation": "右手 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_BodyParts_Head",
+    "original": "Head (%1)",
+    "translation": "头部 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_BodyParts_LowerLeg_L",
+    "original": "Left shin (%1)",
+    "translation": "左小腿 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_BodyParts_LowerLeg_R",
+    "original": "Right shin (%1)",
+    "translation": "右小腿 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_BodyParts_Neck",
+    "original": "Neck (%1)",
+    "translation": "颈部 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_BodyParts_Torso_Lower",
+    "original": "Lower torso (%1)",
+    "translation": "下躯干 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_BodyParts_Torso_Upper",
+    "original": "Upper torso (%1)",
+    "translation": "上躯干 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_BodyParts_UpperArm_L",
+    "original": "Left upper arm (%1)",
+    "translation": "左上臂 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_BodyParts_UpperArm_R",
+    "original": "Right upper arm (%1)",
+    "translation": "右上臂 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_BodyParts_UpperLeg_L",
+    "original": "Left thigh (%1)",
+    "translation": "左大腿 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_BodyParts_UpperLeg_R",
+    "original": "Right thigh (%1)",
+    "translation": "右大腿 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Condition_anger",
+    "original": "Anger (%1)",
+    "translation": "愤怒 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Condition_boredom",
+    "original": "Boredom (%1)",
+    "translation": "无聊 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Condition_carbohydrates",
+    "original": "Carbohydrates (%1)",
+    "translation": "碳水化合物 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Condition_drunkness",
+    "original": "Drunkness (%1)",
+    "translation": "醉酒 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Condition_endurance",
+    "original": "Endurance (%1)",
+    "translation": "耐力 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Condition_fatigue",
+    "original": "Fatigue (%1)",
+    "translation": "疲劳 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Condition_fear",
+    "original": "Fear (%1)",
+    "translation": "恐惧 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Condition_fitness",
+    "original": "Fitness (%1)",
+    "translation": "体能 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Condition_foodSickness",
+    "original": "Food sickness (%1)",
+    "translation": "食物中毒 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Condition_hunger",
+    "original": "Hunger (%1)",
+    "translation": "飢饿 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Condition_lipids",
+    "original": "Lipids (%1)",
+    "translation": "脂肪 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Condition_pain",
+    "original": "Pain (%1)",
+    "translation": "疼痛 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Condition_panic",
+    "original": "Panic (%1)",
+    "translation": "恐慌 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Condition_proteins",
+    "original": "Proteins (%1)",
+    "translation": "蛋白质 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Condition_sanity",
+    "original": "Sanity (%1)",
+    "translation": "理智 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Condition_sickness",
+    "original": "Sickness (%1)",
+    "translation": "疾病 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Condition_strength",
+    "original": "Strength (%1)",
+    "translation": "力量 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Condition_stress",
+    "original": "Stress (%1)",
+    "translation": "压力 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Condition_stressSmoker",
+    "original": "Smoker stress (%1)",
+    "translation": "吸烟压力 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Condition_temperature",
+    "original": "Temperature (%1)",
+    "translation": "体温 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Condition_thirst",
+    "original": "Thirst (%1)",
+    "translation": "口渴 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Condition_unhappiness",
+    "original": "Unhappiness (%1)",
+    "translation": "不快乐 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Condition_weight",
+    "original": "Weight (%1)",
+    "translation": "体重 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Hygiene",
+    "original": "Hygiene",
+    "translation": "卫生",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Hygiene_Info",
+    "original": " <CENTRE> <SIZE:medium> This is the Hygiene Panel. <LINE> <LINE> <LEFT> Proper hygiene ensures that your character stays healthy, avoids infections, and recovers effectively. <LINE> <LINE> Timely attention to wounds and employing proper wound care techniques can temporarily mitigate the effects of poor hygiene.",
+    "translation": " <CENTRE> <SIZE:medium> 这是卫生面板。 <LINE> <LINE> <LEFT> 良好的卫生确保你的角色保持健康，避免感染并有效恢复。 <LINE> <LINE> 及时处理伤口并采用适当的伤口护理技术可以暂时缓解不良卫生的影响。",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Infection_Stage_0",
+    "original": "None",
+    "translation": "无",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Infection_Stage_1",
+    "original": "Incubation",
+    "translation": "潜伏期",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Infection_Stage_2",
+    "original": "Prodromal",
+    "translation": "前驱期",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Infection_Stage_3",
+    "original": "Illness",
+    "translation": "发病期",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Infection_Stage_4",
+    "original": "Terminal",
+    "translation": "末期",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Infection_Stage_5",
+    "original": "Decline",
+    "translation": "衰退期",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Infection_Stage_6",
+    "original": "Convalescence",
+    "translation": "恢复期",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Infection_Stage_Unknown",
+    "original": "Unknown",
+    "translation": "未知",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Infections_regular",
+    "original": "Infected (%1)",
+    "translation": "感染 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Infections_virus",
+    "original": "Virus (%1)",
+    "translation": "病毒 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Infections_virusBite",
+    "original": "Virus bite (%1)",
+    "translation": "病毒咬伤 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Infections_virusCut",
+    "original": "Virus cut (%1)",
+    "translation": "病毒割伤 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Infections_virusScratch",
+    "original": "Virus scratch (%1)",
+    "translation": "病毒抓伤 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_KnoxInfection_Antibodies",
+    "original": "Antibodies: %1% (%2)",
+    "translation": "抗体: %1% (%2)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_KnoxInfection_Button",
+    "original": "Knox Infection",
+    "translation": "诺克斯感染",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_KnoxInfection_ConditionEffects",
+    "original": "Condition Effects",
+    "translation": "状态效果",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_KnoxInfection_HygieneEffects",
+    "original": "Hygiene Effects",
+    "translation": "卫生效果",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_KnoxInfection_InfectionEffects",
+    "original": "Infection Effects",
+    "translation": "感染效果",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_KnoxInfection_NoEffect",
+    "original": "No active effects",
+    "translation": "无活跃效果",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_KnoxInfection_Stage",
+    "original": "STAGE",
+    "translation": "阶段",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_KnoxInfection_TitleOther",
+    "original": "%1's Knox Infection",
+    "translation": "%1 的诺克斯感染",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_KnoxInfection_TitleSelf",
+    "original": "Knox Infection",
+    "translation": "诺克斯感染",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_KnoxInfection_Virus",
+    "original": "Virus: %1% (%2)",
+    "translation": "病毒: %1% (%2)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_KnoxInfection_WoundEffects",
+    "original": "Wound Effects",
+    "translation": "伤口效果",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Wounds_bandaged",
+    "original": "Bandaged (%1)",
+    "translation": "包扎 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Wounds_bitten",
+    "original": "Bitten (%1)",
+    "translation": "咬伤 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Wounds_bleeding",
+    "original": "Bleeding (%1)",
+    "translation": "流血 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Wounds_burnt",
+    "original": "Burnt (%1)",
+    "translation": "烧伤 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Wounds_cleanBandage",
+    "original": "Clean bandage (%1)",
+    "translation": "乾淨绷带 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Wounds_comfrey",
+    "original": "Comfrey poultice (%1)",
+    "translation": "紫草药膏 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Wounds_cut",
+    "original": "Laceration (%1)",
+    "translation": "撕裂伤 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Wounds_deepWounded",
+    "original": "Deep wound (%1)",
+    "translation": "深伤口 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Wounds_garlic",
+    "original": "Garlic poultice (%1)",
+    "translation": "大蒜药膏 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Wounds_haveBullet",
+    "original": "Lodged bullet (%1)",
+    "translation": "子弹残留 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Wounds_haveGlass",
+    "original": "Lodged glass (%1)",
+    "translation": "玻璃残留 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Wounds_needBurnWash",
+    "original": "Burn needs wash (%1)",
+    "translation": "烧伤需清洗 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Wounds_plantain",
+    "original": "Plantain poultice (%1)",
+    "translation": "车前草药膏 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Wounds_scratched",
+    "original": "Scratched (%1)",
+    "translation": "抓伤 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Wounds_sterilizedBandage",
+    "original": "Sterilized bandage (%1)",
+    "translation": "消毒绷带 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Wounds_sterilizedWound",
+    "original": "Sterilized wound (%1)",
+    "translation": "消毒伤口 (%1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Antibodies_Wounds_stiched",
+    "original": "Stiched (%1)",
+    "translation": "缝合 (%1)",
+    "stage": 1
+  }
+]

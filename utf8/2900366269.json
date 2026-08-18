@@ -1,0 +1,452 @@
+[
+  {
+    "key": "Add_Crack_To_Drug_Pipe",
+    "original": "Add crack to drug pipe",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Add_Crystal_Meth_To_Drug_Pipe",
+    "original": "Add crystal meth to drug pipe",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Add_Heroin_To_Needle",
+    "original": "Add heroin to needle",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ContextMenu_Inhale",
+    "original": "Inhale",
+    "translation": "吸入",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Inject",
+    "original": "Inject",
+    "translation": "注射",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Put On Tongue",
+    "original": "======Original Text Missing====",
+    "translation": "舌下含服",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_Snort",
+    "original": "Snort",
+    "translation": "鼻吸",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Take Pill",
+    "original": "======Original Text Missing====",
+    "translation": "服用药片",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_Take Shrooms",
+    "original": "======Original Text Missing====",
+    "translation": "食用蘑菇",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_CraftCategory_Drugs",
+    "original": "Drugs",
+    "translation": "毒品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Item",
+    "original": "Item",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_DrugMod.Acid",
+    "original": "Tablet of Acid",
+    "translation": "迷幻药片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrugMod.BagShrooms",
+    "original": "Bag of Magic Shrooms",
+    "translation": "袋装迷幻蘑菇",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrugMod.BakingTrayCrystalMeth",
+    "original": "Baking Tray with Crystal Meth",
+    "translation": "烤板 (结晶冰毒)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrugMod.Blockcocaine",
+    "original": "Bricks of Cocaine",
+    "translation": "可卡因砖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrugMod.Cocaine",
+    "original": "Bag of Cocaine",
+    "translation": "袋装可卡因",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrugMod.CookingCrystalMeth",
+    "original": "Cooking Pot with Crystal Meth",
+    "translation": "蒸煮锅 (结晶冰毒)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrugMod.Crack",
+    "original": "Crack",
+    "translation": "快克可卡因",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrugMod.CrackPipe",
+    "original": "Pipe With Crack",
+    "translation": "吸毒管 (快克可卡因)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrugMod.DrugPipe",
+    "original": "Drug Pipe",
+    "translation": "吸毒管 ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrugMod.Fentanyl",
+    "original": "Bag of Fentanyl",
+    "translation": "袋装芬太尼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrugMod.Heroin",
+    "original": "Heroin",
+    "translation": "海洛因",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrugMod.HeroinNeedle",
+    "original": "Needle With Heroin",
+    "translation": "毒品注射器 (海洛因)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrugMod.Meth",
+    "original": "Bag of Crystal Meth",
+    "translation": "袋装结晶冰毒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrugMod.MethPipe",
+    "original": "Pipe With Crystal Meth",
+    "translation": "冰毒烟斗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrugMod.MirrorWith1LineCocaine",
+    "original": "Mirror With 1 Line",
+    "translation": "带有 1 条可卡因的镜子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrugMod.MirrorWith2LineCocaine",
+    "original": "Mirror With 2 Line",
+    "translation": "带有 2 条可卡因的镜子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrugMod.MirrorWith3LineCocaine",
+    "original": "Mirror With 3 Line",
+    "translation": "带有 3 条可卡因的镜子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrugMod.MirrorWith4LineCocaine",
+    "original": "Mirror With 4 Line",
+    "translation": "带有 4 条可卡因的镜子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrugMod.Needle",
+    "original": "Drug Needle",
+    "translation": "毒品注射器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrugMod.Oxycodone",
+    "original": "Bottle of Oxycodone",
+    "translation": "瓶装羟考酮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrugMod.Percocet",
+    "original": "Bottle of Percocet",
+    "translation": "瓶装扑热息痛",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrugMod.Shrooms",
+    "original": "Shrooms",
+    "translation": "迷幻蘑菇",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrugMod.Speed",
+    "original": "Bottle of Speed",
+    "translation": "瓶装安非他命",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrugMod.UncookedCrystalMeth",
+    "original": "Uncooked Pot with Crystal Meth",
+    "translation": "蒸煮锅 (结晶冰毒)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrugMod.Xanax",
+    "original": "Bottle of Xanax",
+    "translation": "瓶装阿普唑仑",
+    "stage": 1
+  },
+  {
+    "key": "Lay_Out_Four_Lines",
+    "original": "Lay out four lines",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Make_Baking_Tray_with_Crystal_Meth",
+    "original": "Cool crystal meth in a baking tray",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Make_Crack",
+    "original": "Make crack",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Make_Pot_of_Crystal_Meth",
+    "original": "Cook pot of crystal meth",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Open_Bag_Of_Shrooms",
+    "original": "Open bag of shrooms",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Open_Cocaine_Brick",
+    "original": "Open cocaine brick",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Package_Crystal_Meth",
+    "original": "Package crystal meth",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Add_Crack_To_Drug_Pipe",
+    "original": "Add Crack To Drug Pipe",
+    "translation": "将快克加入吸毒管",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Add_Crystal_Meth_To_Drug_Pipe",
+    "original": "Add Crystal Meth To Drug Pipe",
+    "translation": "将冰毒加入吸毒管",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Add_Heroin_To_Needle",
+    "original": "Add Heroin To Needle",
+    "translation": "将海洛因装入注射器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Lay_Out_Four_Lines",
+    "original": "Lay Out Four Lines",
+    "translation": "准备四道粉状线",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Baking_Tray_with_Crystal_Meth",
+    "original": "Make Baking Tray with Crystal Meth",
+    "translation": "在烤盘中冷却冰毒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Crack",
+    "original": "Make Crack",
+    "translation": "制作快克",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Pot_of_Crystal_Meth",
+    "original": "Make Pot of Crystal Meth",
+    "translation": "烹制一锅冰毒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Open_Bag_Of_Shrooms",
+    "original": "Open Bag Of Shrooms",
+    "translation": "打开袋装蘑菇",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Open_Cocaine_Brick",
+    "original": "Open Cocaine Brick",
+    "translation": "打开可卡因砖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Package_Crystal_Meth",
+    "original": "Package Crystal Meth",
+    "translation": "分装冰毒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Acid",
+    "original": "A powerful hallucinogenic drug.",
+    "translation": "一种强效致幻剂.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BagShrooms",
+    "original": "Contains a large quantity of magic mushrooms.",
+    "translation": "含有大量迷幻蘑菇.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Blockcocaine",
+    "original": "Contains a substantial amount of cocaine.",
+    "translation": "含有大量可卡因.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Cocaine",
+    "original": "Used for snorting cocaine out of the bag or can used to crafting line of Cocaine.",
+    "translation": "用于从袋中吸食可卡因, 或可用于制作成条状可卡因.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Crack",
+    "original": "Requires a drug pipe to smoke crack cocaine.",
+    "translation": "需要吸毒工具来吸食快克可卡因.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_CrackPipe",
+    "original": "Used to smoke crack cocaine.",
+    "translation": "用于吸食快克可卡因.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_DrugPipe",
+    "original": "Used to smoke meth and crack. Requires a way to light it.",
+    "translation": "用于吸食冰毒和快克可卡因. 需要点火工具.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Fentanyl",
+    "original": "Inhale Fentanyl, Why Not?",
+    "translation": "吸入芬太尼, 为何不可?",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Heroin",
+    "original": "Requires a needle for heroin injection.",
+    "translation": "需要注射器来注射海洛因.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HeroinNeedle",
+    "original": "Used for injecting heroin.",
+    "translation": "用于注射海洛因.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_LineCocaine",
+    "original": "Used for snorting cocaine.",
+    "translation": "用于吸食成条状的可卡因.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Meth",
+    "original": "Requires a drug pipe to smoke methamphetamine.",
+    "translation": "需要吸毒工具来吸食冰毒.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MethPipe",
+    "original": "Specifically designed for smoking methamphetamine.",
+    "translation": "专门用于吸食冰毒的工具.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Needle",
+    "original": "Used to inject heroin.",
+    "translation": "用于注射海洛因.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Oxycodone",
+    "original": "A potent opioid pain medication.",
+    "translation": "一种强效阿片类止痛药.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Shrooms",
+    "original": "Contains magic mushrooms that induce hallucinations.",
+    "translation": "含有能诱发幻觉的迷幻蘑菇.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Speed",
+    "original": "A stimulant drug that increases energy and alertness.",
+    "translation": "一种兴奋剂药物, 能增加能量和警觉性.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Xanax",
+    "original": "A medication for anxiety and panic disorders.",
+    "translation": "用于治疗焦虑和恐慌障碍的药物.",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Drugs",
+    "original": "Drugs",
+    "translation": "毒品",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrugMod.CrystalMethPipe",
+    "original": "======Original Text Missing====",
+    "translation": "吸毒管 (结晶冰毒)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_DrugMod.MediocreMeth",
+    "original": "======Original Text Missing====",
+    "translation": "袋装普通冰毒",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_DrugMod.MediocreMethPipe",
+    "original": "======Original Text Missing====",
+    "translation": "吸毒管 (普通冰毒)",
+    "stage": 2
+  }
+]

@@ -1,0 +1,326 @@
+[
+  {
+    "key": "IGUI_VehicleName92fordCV",
+    "original": "'92 Ford Crown Victoria",
+    "translation": "'92款福特皇冠维多利亚",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92fordCVPI",
+    "original": "'92 Ford Crown Victoria Police Interceptor",
+    "translation": "'92款福特皇冠维多利亚警用拦截车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92fordCVPI2",
+    "original": "'92 Ford Crown Victoria Police Interceptor",
+    "translation": "'92款福特皇冠维多利亚警用拦截车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92fordCVPI2ksp",
+    "original": "'92 Ford Crown Victoria KYSP Interceptor",
+    "translation": "'92款福特皇冠维多利亚肯州警用拦截车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92fordCVPI2kspst",
+    "original": "'92 Ford Crown Victoria KYSP Interceptor",
+    "translation": "'92款福特皇冠维多利亚肯州警用拦截车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92fordCVPI2so",
+    "original": "The Sheriff",
+    "translation": "\\\"治安官\\\"特别版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92fordCVPI2sup",
+    "original": "'92 Ford Crown Victoria Patrol Supervisor",
+    "translation": "'92款福特皇冠维多利亚巡逻指挥车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92fordCVPIfd",
+    "original": "'92 Ford Crown Victoria KC Fire Rescue",
+    "translation": "'92款福特皇冠维多利亚消防指挥车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92fordCVPIpdu",
+    "original": "'92 Ford Crown Victoria Undercover",
+    "translation": "'92款福特皇冠维多利亚便衣警车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92fordCVPItaxi",
+    "original": "'92 Ford Crown Victoria Taxi",
+    "translation": "'92款福特皇冠维多利亚出租车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92fordCVPIunmarked",
+    "original": "'92 Ford Crown Victoria Unmarked",
+    "translation": "'92款福特皇冠维多利亚无标识警车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCVPI92Barrier",
+    "original": "Cab Barrier",
+    "translation": "驾驶室隔离栅",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCVPI92BumperFront",
+    "original": "Front Bumper",
+    "translation": "前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCVPI92BumperRear",
+    "original": "Rear Bumper",
+    "translation": "后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCVPI92Gunrack",
+    "original": "Gun Rack",
+    "translation": "枪械架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCVPI92SpareTire",
+    "original": "Spare Tire",
+    "translation": "备胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCVPI92Trunk",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCVPI92WindowFrontLeftArmor",
+    "original": "Front Left Window Armor",
+    "translation": "前左窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCVPI92WindowFrontRightArmor",
+    "original": "Front Right Window Armor",
+    "translation": "前右窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCVPI92WindowRearLeftArmor",
+    "original": "Rear Left Window Armor",
+    "translation": "后左窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCVPI92WindowRearRightArmor",
+    "original": "Rear Right Window Armor",
+    "translation": "后右窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCVPI92WindshieldArmor",
+    "original": "Windshield Armor",
+    "translation": "挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCVPI92WindshieldRearArmor",
+    "original": "Rear Windshield Armor",
+    "translation": "后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92fordCVPIBumperFront0",
+    "original": "92 Ford CVPI Front Bumper",
+    "translation": "92款福特警用拦截车前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92fordCVPIBumperFront1",
+    "original": "92 Ford CVPI Push Bumper",
+    "translation": "92款福特警用拦截车防撞杆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92fordCVPIBumperFront2",
+    "original": "92 Ford CVPI Push Bumper Mk2",
+    "translation": "92款福特警用拦截车Mk2防撞杆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92fordCVPIBumperFront3",
+    "original": "92 Ford CVPI Push Bumper Mk3",
+    "translation": "92款福特警用拦截车Mk3防撞杆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92fordCVPIBumperRear0",
+    "original": "92 Ford CVPI Rear Bumper",
+    "translation": "92款福特警用拦截车后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92fordCVPICabBarrier1",
+    "original": "92 Ford CVPI Cab Barrier",
+    "translation": "92款福特警用拦截车驾驶室隔离栅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92fordCVPIEngineDoor1",
+    "original": "92 Ford CVPI Hood",
+    "translation": "92款福特警用拦截车引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92fordCVPIFrontDoor1",
+    "original": "92 Ford CVPI Front Door",
+    "translation": "92款福特警用拦截车前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92fordCVPIFrontSideWindow1",
+    "original": "92 Ford CVPI Front Side Window",
+    "translation": "92款福特警用拦截车前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92fordCVPIMagazine",
+    "original": "92 Ford CVPI Auto Manual",
+    "translation": "92款福特警用拦截车汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92fordCVPIRearDoor1",
+    "original": "92 Ford CVPI Rear Door",
+    "translation": "92款福特警用拦截车后车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92fordCVPIRearSideWindow1",
+    "original": "92 Ford CVPI Rear Side Window",
+    "translation": "92款福特警用拦截车后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92fordCVPIRearWindshield1",
+    "original": "92 Ford CVPI Rear Windshield",
+    "translation": "92款福特警用拦截车后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92fordCVPISeatFront1",
+    "original": "92 Ford CVPI Front Seat",
+    "translation": "92款福特警用拦截车前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92fordCVPISeatRear1",
+    "original": "92 Ford CVPI Rear Seat",
+    "translation": "92款福特警用拦截车后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92fordCVPITrunkDoor1",
+    "original": "92 Ford CVPI Trunk Lid",
+    "translation": "92款福特警用拦截车后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.92fordCVPIWindshield1",
+    "original": "92 Ford CVPI Windshield",
+    "translation": "92款福特警用拦截车前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92fordCVPI.CabBarrier",
+    "original": "Cab 92 Ford CVPI Barrier",
+    "translation": "制造92款福特警用拦截车驾驶室隔离栅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92fordCVPI.MakeFrontDoor",
+    "original": "Make 92 Ford CVPI Front Door",
+    "translation": "制造92款福特警用拦截车前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92fordCVPI.MakeFrontSeat",
+    "original": "Make 92 Ford CVPI Front Seat",
+    "translation": "制造92款福特警用拦截车前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92fordCVPI.MakeFrontSideWindow",
+    "original": "Make 92 Ford CVPI Front Side Window",
+    "translation": "制造92款福特警用拦截车前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92fordCVPI.MakeFrontWindshield",
+    "original": "Make 92 Ford CVPI Front Windshield",
+    "translation": "制造92款福特警用拦截车前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92fordCVPI.MakeHood",
+    "original": "Make 92 Ford CVPI Hood",
+    "translation": "制造92款福特警用拦截车引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92fordCVPI.MakePushBumper1",
+    "original": "Make 92 Ford CVPI Push Bumper",
+    "translation": "制造92款福特警用拦截车防撞杆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92fordCVPI.MakePushBumper2",
+    "original": "Make 92 Ford CVPI Push Bumper Mk2",
+    "translation": "制造92款福特警用拦截车Mk2防撞杆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92fordCVPI.MakePushBumper3",
+    "original": "Make 92 Ford CVPI Push Bumper Mk3",
+    "translation": "制造92款福特警用拦截车Mk3防撞杆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92fordCVPI.MakeRearDoor",
+    "original": "Make 92 Ford CVPI Rear Door",
+    "translation": "制造92款福特警用拦截车后车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92fordCVPI.MakeRearSeat",
+    "original": "Make 92 Ford CVPI Rear Seat",
+    "translation": "制造92款福特警用拦截车后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92fordCVPI.MakeRearSideWindow",
+    "original": "Make 92 Ford CVPI Rear Side Window",
+    "translation": "制造92款福特警用拦截车后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92fordCVPI.MakeRearWindshield",
+    "original": "Make 92 Ford CVPI Rear Windshield",
+    "translation": "制造92款福特警用拦截车后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_92fordCVPI.MakeTrunkLid",
+    "original": "Make 92 Ford CVPI Trunk Lid",
+    "translation": "制造92款福特警用拦截车后备箱盖",
+    "stage": 1
+  }
+]

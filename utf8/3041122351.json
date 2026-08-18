@@ -1,0 +1,506 @@
+[
+  {
+    "key": "IGUI_VehicleName63Type2Van",
+    "original": "'63 Volkswagen Type 2 Van",
+    "translation": "63款大众Type 2厢式货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName63Type2VanApocalypse",
+    "original": "'63 Volkswagen Type 2 Apocalypse Van",
+    "translation": "63款大众Type 2末日货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName63Type2VanHippie",
+    "original": "'63 Volkswagen Type 2 Hippie Van",
+    "translation": "63款大众Type 2嬉皮货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName63Type2VanMilitary",
+    "original": "'63 Volkswagen Type 2 Military Van",
+    "translation": "63款大众Type 2军用货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartVAN63HeadlightGuardLeft",
+    "original": "Headlight Left Guard",
+    "translation": "左侧大灯护网",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartVAN63HeadlightGuardRight",
+    "original": "Headlight Right Guard",
+    "translation": "右侧大灯护网",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartVAN63InnerTrunk",
+    "original": "Rear Trunk Storage",
+    "translation": "后部储物区",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartVAN63Roofrack",
+    "original": "Roofrack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartVAN63TarpCover",
+    "original": "Tarp Cover",
+    "translation": "防水篷布罩",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartVAN63ToolBoxLeft",
+    "original": "Left Toolbox",
+    "translation": "左侧工具箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartVAN63ToolBoxRight",
+    "original": "Right Toolbox",
+    "translation": "右侧工具箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartVAN63Trunk",
+    "original": "Trunk Storage",
+    "translation": "前部储物区",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartVAN63UnderMiddleLeftSeat",
+    "original": "Under Left Seat",
+    "translation": "中排左座下方",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartVAN63UnderMiddleRightSeat",
+    "original": "Under Right Seat",
+    "translation": "中排右座下方",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartVAN63UnderRearLeftSeat",
+    "original": "Under Left Seat",
+    "translation": "后排左座下方",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartVAN63UnderRearRightSeat",
+    "original": "Under Right Seat",
+    "translation": "后排右座下方",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartVAN63WeldedRoofrack",
+    "original": "Welded Roofrack",
+    "translation": "焊接式车顶架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanBullbarFrontA",
+    "original": "63 VW Type 2 Front Plow",
+    "translation": "63款大众Type 2前犁式护栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanBumperFront0",
+    "original": "63 VW Type 2 Front Bumper",
+    "translation": "63款大众Type 2前保险杠MK1",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanBumperFront1",
+    "original": "63 VW Type 2 Front Bumper mk2",
+    "translation": "63款大众Type 2前保险杠MK2",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanBumperRear0",
+    "original": "63 VW Type 2 Rear Bumper",
+    "translation": "63款大众Type 2后保险杠MK1",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanBumperRear1",
+    "original": "63 VW Type 2 Rear Bumper mk2",
+    "translation": "63款大众Type 2后保险杠MK2",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanCageRear1",
+    "original": "63 VW Type 2 Rear Cage",
+    "translation": "63款大众Type 2后部防护笼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanDoubleRearWindowArmor",
+    "original": "63 VW Type 2 Double Rear Window Armor",
+    "translation": "63款大众Type 2后双联窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanEngineDoor1",
+    "original": "63 VW Type 2 Hood",
+    "translation": "63款大众Type 2引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanFrontDoor1",
+    "original": "63 VW Type 2 Front Door",
+    "translation": "63款大众Type 2前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanFrontSideWindow1",
+    "original": "63 VW Type 2 Front Side Window",
+    "translation": "63款大众Type 2前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanFrontWindowArmor",
+    "original": "63 VW Type 2 Front Window Armor",
+    "translation": "63款大众Type 2前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanHeadlightGuard0",
+    "original": "63 VW Type 2 Headlight Guard",
+    "translation": "63款大众Type 2车灯护网",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanMagazine",
+    "original": "63 VW Type 2 Auto Manual",
+    "translation": "63款大众Type 2汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanMudflaps0",
+    "original": "63 VW Type 2 Mudflaps",
+    "translation": "63款大众Type 2挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanRearDoor1",
+    "original": "63 VW Type 2 Rear Door",
+    "translation": "63款大众Type 2后车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanRearDoubleWindow1",
+    "original": "63 VW Type 2 Rear Double Windows",
+    "translation": "63款大众Type 2后双联窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanRearSideWindow1",
+    "original": "63 VW Type 2 Rear Side Window",
+    "translation": "63款大众Type 2后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanRearSplitDoor1",
+    "original": "63 VW Type 2 Rear Split Doors",
+    "translation": "63款大众Type 2后对开门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanRearWindowArmor",
+    "original": "63 VW Type 2 Rear Window Armor",
+    "translation": "63款大众Type 2后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanRoofrackLarge1",
+    "original": "63 VW Type 2 Large Roofrack",
+    "translation": "63款大众Type 2大型车顶架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanRoofrackSmall1",
+    "original": "63 VW Type 2 Small Roofrack",
+    "translation": "63款大众Type 2小型车顶架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanSidesteps0",
+    "original": "63 VW Type 2 Sidesteps",
+    "translation": "63款大众Type 2防滑脚踏板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanTarpCover0",
+    "original": "63 VW Type 2 Tarp Cover",
+    "translation": "63款大众Type 2防水篷布罩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanTireOffroad2",
+    "original": "63 VW Type 2 Reinforced Offroad Tire",
+    "translation": "63款大众Type 2加固越野胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanTruckBedLid1",
+    "original": "63 VW Type 2 Truck Bed Lid",
+    "translation": "63款大众Type 2货厢盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanTrunkDoor1",
+    "original": "63 VW Type 2 Trunk Lid",
+    "translation": "63款大众Type 2后箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanWindshield1",
+    "original": "63 VW Type 2 Windshield",
+    "translation": "63款大众Type 2前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanWindshieldArmor",
+    "original": "63 VW Type 2 Windshield Armor",
+    "translation": "63款大众Type 2前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanWindshieldRear1",
+    "original": "63 VW Type 2 Rear Windshield",
+    "translation": "63款大众Type 2后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63Type2VanWindshieldRearArmor",
+    "original": "63 VW Type 2 Rear Windshield Armor",
+    "translation": "63款大众Type 2后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63beetleFrontSeat1",
+    "original": "63 VW Type 1 Front Seat",
+    "translation": "63款大众Type 2前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.63beetleRearSeat1",
+    "original": "63 VW Type 1 Rear Seat",
+    "translation": "63款大众Type 2后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.dasBootEmpty",
+    "original": "Das Boot Empty",
+    "translation": "靴形啤酒杯 (空)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.dasBootFull",
+    "original": "Das Boot Beer",
+    "translation": "靴形啤酒杯 (满)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.greenGoo",
+    "original": "Green Goo",
+    "translation": "绿色粘液",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeBedCover",
+    "original": "Make 63 VW Type 2 Bed Cover",
+    "translation": "制造63款大众Type 2货厢盖板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeFrontBullbar",
+    "original": "Make 63 VW Type 2 Front Bullbar",
+    "translation": "制造63款大众Type 2前防撞牛栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeFrontBumper",
+    "original": "Make 63 VW Type 2 Front Bumper MK1",
+    "translation": "制造63款大众Type 2前保险杠MK1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeFrontBumperMK2",
+    "original": "Make 63 VW Type 2 Front Bumper MK2",
+    "translation": "制造63款大众Type 2前保险杠MK2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeFrontDoor",
+    "original": "Make 63 VW Type 2 Front Door",
+    "translation": "制造63款大众Type 2前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeFrontSeat",
+    "original": "Make 63 VW Type 2 Front Seat",
+    "translation": "制造63款大众Type 2前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeFrontSideWindow",
+    "original": "Make 63 VW Type 2 Front Side Window",
+    "translation": "制造63款大众Type 2前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeFrontWindowArmor",
+    "original": "Make 63 VW Type 2 Front Window Armor",
+    "translation": "制造63款大众Type 2前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeFrontWindshield",
+    "original": "Make 63 VW Type 2 Front Windshield",
+    "translation": "制造63款大众Type 2前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeFrontWindshieldArmor",
+    "original": "Make 63 VW Type 2 Front Windshield Armor",
+    "translation": "制造63款大众Type 2前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeHood",
+    "original": "Make 63 VW Type 2 Hood",
+    "translation": "制造63款大众Type 2引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeLargeRoofrack",
+    "original": "Make 63 VW Type 2 Large Roofrack",
+    "translation": "制造63款大众Type 2大型车顶架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeLightGuard",
+    "original": "Make 63 VW Type 2 Light Guard",
+    "translation": "制造63款大众Type 2车灯护网",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeMudflaps",
+    "original": "Make 63 VW Type 2 Mudflaps",
+    "translation": "制造63款大众Type 2挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeRearBumper",
+    "original": "Make 63 VW Type 2 Rear Bumper MK1",
+    "translation": "制造63款大众Type 2后保险杠MK1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeRearBumperMK2",
+    "original": "Make 63 VW Type 2 Rear Bumper MK2",
+    "translation": "制造63款大众Type 2后保险杠MK2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeRearCage",
+    "original": "Make 63 VW Type 2 Rear Cage",
+    "translation": "制造63款大众Type 2后部防护笼",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeRearDoor",
+    "original": "Make 63 VW Type 2 Rear Door",
+    "translation": "制造63款大众Type 2后车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeRearDoubleWindow",
+    "original": "Make 63 VW Type 2 Rear Double Window",
+    "translation": "制造63款大众Type 2后双联窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeRearDoubleWindowArmor",
+    "original": "Make 63 VW Type 2 Rear Double Window Armor",
+    "translation": "制造63款大众Type 2后双联窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeRearSeat",
+    "original": "Make 63 VW Type 2 Rear Seat",
+    "translation": "制造63款大众Type 2后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeRearSideWindow",
+    "original": "Make 63 VW Type 2 Rear Side Window",
+    "translation": "制造63款大众Type 2后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeRearSplitDoor",
+    "original": "Make 63 VW Type 2 Rear Split Door",
+    "translation": "制造63款大众Type 2后对开门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeRearWindowArmor",
+    "original": "Make 63 VW Type 2 Rear Window Armor",
+    "translation": "制造63款大众Type 2后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeRearWindshield",
+    "original": "Make 63 VW Type 2 Rear Windshield",
+    "translation": "制造63款大众Type 2后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeRearWindshieldArmor",
+    "original": "Make 63 VW Type 2 Rear Windshield Armor",
+    "translation": "制造63款大众Type 2后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeRoofrack",
+    "original": "Make 63 VW Type 2 Roofrack",
+    "translation": "制造63款大众Type 2车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeSidesteps",
+    "original": "Make 63 VW Type 2 Sidesteps",
+    "translation": "制造63款大众Type 2防滑脚踏板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeTire1",
+    "original": "Make 63 VW Type 2 Tire",
+    "translation": "制造63款大众Type 2轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeTire2",
+    "original": "Make 63 VW Type 2 Reinforced Offroad Tire",
+    "translation": "制造63款大众Type 2加固越野胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeTruckBedLid",
+    "original": "Make 63 VW Type 2 Truck Bed Lid",
+    "translation": "制造63款大众Type 2货厢盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_63Type2Van.MakeTrunkLid",
+    "original": "Make 63 VW Type 2 Trunk Lid",
+    "translation": "制造63款大众Type 2后箱盖",
+    "stage": 1
+  }
+]

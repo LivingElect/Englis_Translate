@@ -1,0 +1,152 @@
+[
+  {
+    "key": "AssembleLegendarySatchel_Black",
+    "original": "Make Black Legendary Satchel",
+    "translation": "制作传奇挎包 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "AssembleLegendarySatchel_Brown",
+    "original": "Make Brown Legendary Satchel",
+    "translation": "制作传奇挎包 (棕)",
+    "stage": 1
+  },
+  {
+    "key": "AssembleLegendarySatchel_Green",
+    "original": "Make Green Legendary Satchel",
+    "translation": "制作传奇挎包 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "AssembleLegendarySatchel_Grey",
+    "original": "Make Grey Legendary Satchel",
+    "translation": "制作传奇挎包 (灰)",
+    "stage": 1
+  },
+  {
+    "key": "AssembleLegendarySatchel_Pink",
+    "original": "Make Pink Legendary Satchel",
+    "translation": "制作传奇挎包 (粉)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LS.Bag_LegendarySatchel_Black",
+    "original": "Legendary Satchel (Black)",
+    "translation": "传奇挎包 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LS.Bag_LegendarySatchel_Brown",
+    "original": "Legendary Satchel (Brown)",
+    "translation": "传奇挎包 (棕)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LS.Bag_LegendarySatchel_Green",
+    "original": "Legendary Satchel (Green)",
+    "translation": "传奇挎包 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LS.Bag_LegendarySatchel_Grey",
+    "original": "Legendary Satchel (Grey)",
+    "translation": "传奇挎包 (灰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LS.Bag_LegendarySatchel_Pink",
+    "original": "Legendary Satchel (Pink)",
+    "translation": "传奇挎包 (粉)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LS.LSMagLegendary",
+    "original": "How to Make a Legendary Satchel",
+    "translation": "如何制作传奇挎包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AssembleLegendarySatchel_Black",
+    "original": "Assemble Legendary Satchel_Black",
+    "translation": "制作传奇挎包 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AssembleLegendarySatchel_Brown",
+    "original": "Assemble Legendary Satchel_Brown",
+    "translation": "制作传奇挎包 (棕)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AssembleLegendarySatchel_Green",
+    "original": "Assemble Legendary Satchel_Green",
+    "translation": "制作传奇挎包 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AssembleLegendarySatchel_Grey",
+    "original": "Assemble Legendary Satchel_Grey",
+    "translation": "制作传奇挎包 (灰)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AssembleLegendarySatchel_Pink",
+    "original": "Assemble Legendary Satchel_Pink",
+    "translation": "制作传奇挎包 (粉)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSO",
+    "original": "Legendary Satchel",
+    "translation": "传奇背包",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSO_BagCapacity",
+    "original": "Satchel capacity",
+    "translation": "背包容量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSO_BagRunSpeedModifier",
+    "original": "Satchel run speed modifier",
+    "translation": "背包速度修正值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSO_DropLS",
+    "original": "Chance of finding Legendary Satchel",
+    "translation": "传奇背包掉落概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSO_DropLS_tooltip",
+    "original": "<RGB:0,1,0>Chance of finding Legendary Satchel, higher value higher probability",
+    "translation": "<RGB:0,1,0>传奇背包掉落概率，数值越高概率越大",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSO_DropMLS",
+    "original": "Chance of finding Legendary Satchel Magazine",
+    "translation": "传奇背包杂志掉落概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSO_DropMLS_tooltip",
+    "original": "<RGB:0,1,0>Chance of finding Legendary Satchel Magazine, higher value higher probability",
+    "translation": "<RGB:0,1,0>传奇背包杂志掉落概率，数值越高概率越大",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSO_WeightReduction",
+    "original": "Satchel Weight Reduction",
+    "translation": "背包减重效果",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LS.Bag_LegendarySatchel",
+    "original": "======Original Text Missing====",
+    "translation": "传奇背包 (灰)",
+    "stage": 2
+  }
+]

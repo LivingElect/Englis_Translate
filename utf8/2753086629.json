@@ -1,0 +1,56 @@
+[
+  {
+    "key": "Sandbox_sts",
+    "original": "Surviving Through Seasons",
+    "translation": "生存四季",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_sts_MaxDaysInMonthFall",
+    "original": "How many days per month during fall(Sep - Nov)?",
+    "translation": "秋季 (九月 - 十一月)每月有多少天？",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_sts_MaxDaysInMonthFall_tooltip",
+    "original": "Set to 0 for normal length months in fall. Example: setting this to 10 days per months for all seasons will skip 2 days for every day played, creating 120-day years with only human played days simulating erosion, farming, etc.",
+    "translation": "设置为0以保持秋季的正常月份长度.例如：将所有季节设置为每月10天,将跳过每游玩一天的两天,创造120天的年份,仅通过人类游玩的日数模拟侵蚀、农业等.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_sts_MaxDaysInMonthSpring",
+    "original": "How many days per month during spring(Mar - May)?",
+    "translation": "春季 (三月 - 五月)每月有多少天？",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_sts_MaxDaysInMonthSpring_tooltip",
+    "original": "Set to 0 for normal length months in spring. Example: setting this to 10 days per months for all seasons will skip 2 days for every day played, creating 120-day years with only human played days simulating erosion, farming, etc.",
+    "translation": "设置为0以保持春季的正常月份长度.例如：将所有季节设置为每月10天,将跳过每游玩一天的两天,创造120天的年份,仅通过人类游玩的日数模拟侵蚀、农业等.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_sts_MaxDaysInMonthSummer",
+    "original": "How many days per month during summer(Jun - Aug)?",
+    "translation": "夏季 (六月 - 八月)每月有多少天？",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_sts_MaxDaysInMonthSummer_tooltip",
+    "original": "Set to 0 for normal length months in summer. Example: setting this to 10 days per months for all seasons will skip 2 days for every day played, creating 120-day years with only human played days simulating erosion, farming, etc.",
+    "translation": "设置为0以保持夏季的正常月份长度.例如：将所有季节设置为每月10天,将跳过每游玩一天的两天,创造120天的年份,仅通过人类游玩的日数模拟侵蚀、农业等.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_sts_MaxDaysInMonthWinter",
+    "original": "How many days per month during winter(Dec - Feb)?",
+    "translation": "冬季 (十二月 - 二月)每月有多少天？",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_sts_MaxDaysInMonthWinter_tooltip",
+    "original": "Set to 0 for normal length months in winter. Example: setting this to 10 days per months for all seasons will skip 2 days for every day played, creating 120-day years with only human played days simulating erosion, farming, etc.",
+    "translation": "设置为0以保持冬季的正常月份长度.例如：将所有季节设置为每月10天,将跳过每游玩一天的两天,创造120天的年份,仅通过人类游玩的日数模拟侵蚀、农业等.",
+    "stage": 1
+  }
+]

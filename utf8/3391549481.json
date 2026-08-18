@@ -1,0 +1,32 @@
+[
+  {
+    "key": "ContextMenu_VehicleGetKey",
+    "original": "Craft Car Key",
+    "translation": "制作车钥匙",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_VehicleGetKeySkill",
+    "original": "You need <br>Electrical level 10 and<br>Mechanics level 10 and<br>Metalworking level 8<br>to craft car key",
+    "translation": "需要<br>电工等级 10 级和<br>技工等级 10 级和<br>金工等级 8 级<br>才能制作车钥匙",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_VehicleHotwireSkill",
+    "original": "You need <br>Electrical level 4 and<br>Mechanics level 6 and<br>Metalworking level 1<br>to hotwire",
+    "translation": "需要钥匙才可启动车辆。<br>电工技能达到4，技工技能达到6级时可短接启动车辆。",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_VehicleUnhotwire",
+    "original": "Un-hotwire Engine",
+    "translation": "解除引擎短接",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_VehicleUnhotwireSkill",
+    "original": "You need <br>Electrical level 6 and<br>Mechanics level 8 and<br>Metalworking level 4<br>to un-hotwire",
+    "translation": "需要<br>电工等级 6 级和<br>技工等级 8 级和<br>金工等级 4 级<br>才能解除短接",
+    "stage": 1
+  }
+]

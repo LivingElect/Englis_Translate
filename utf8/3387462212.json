@@ -1,0 +1,20 @@
+[
+  {
+    "key": "Sandbox_ExtendedBatteryLife",
+    "original": "Extended Battery Life",
+    "translation": "延长电池寿命",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ExtendedBatteryLife_BatteryMultiplier",
+    "original": "Battery Multiplier",
+    "translation": "电池寿命系数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ExtendedBatteryLife_BatteryMultiplier_tooltip",
+    "original": "Multiplier for battery life. Lower values make batteries last longer. Default: 0.5 (2x longer). Does not apply to car batteries.",
+    "translation": "电池寿命的调整系数。数值越小电池持续时间越长。默认值：0.5 (2倍时长) 。不适用于汽车电池。",
+    "stage": 1
+  }
+]

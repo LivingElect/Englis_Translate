@@ -1,0 +1,782 @@
+[
+  {
+    "key": "BreakMirror",
+    "original": "Break Mirror",
+    "translation": "打碎镜子",
+    "stage": 1
+  },
+  {
+    "key": "DisassembleWatch",
+    "original": "Disassemble Watch",
+    "translation": "拆解手表",
+    "stage": 1
+  },
+  {
+    "key": "DismantleToolBox",
+    "original": "Dismantle Tool Box",
+    "translation": "拆解工具箱",
+    "stage": 1
+  },
+  {
+    "key": "DismatleBulletproofVest",
+    "original": "Dismantle Bulletproof Vest",
+    "translation": "拆解防弹衣",
+    "stage": 1
+  },
+  {
+    "key": "ExtractSugarBerries",
+    "original": "Extract Sugar from Berries",
+    "translation": "从浆果中提取糖",
+    "stage": 1
+  },
+  {
+    "key": "GrindCandies",
+    "original": "Grind Sugar from Candies",
+    "translation": "磨碎糖果",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_EssencialR.CharcoalPowder",
+    "original": "Charcoal Powder",
+    "translation": "炭粉",
+    "stage": 1
+  },
+  {
+    "key": "MakeAlcoholWipes",
+    "original": "Make Alcohol Wipes",
+    "translation": "制作酒精湿巾",
+    "stage": 1
+  },
+  {
+    "key": "MakeAluminium",
+    "original": "Recycle Cans",
+    "translation": "回收玻璃罐",
+    "stage": 1
+  },
+  {
+    "key": "MakeAmmoStraps",
+    "original": "Make Ammo Straps",
+    "translation": "制作弹药带",
+    "stage": 1
+  },
+  {
+    "key": "MakeAnimalFeedBag",
+    "original": "Make Animal Feed Bag",
+    "translation": "制作袋装动物饲料",
+    "stage": 1
+  },
+  {
+    "key": "MakeBakingSoda",
+    "original": "Make Baking Soda",
+    "translation": "制作小苏打",
+    "stage": 1
+  },
+  {
+    "key": "MakeBlackPaint",
+    "original": "Make Black Paint",
+    "translation": "制作黑色油漆",
+    "stage": 1
+  },
+  {
+    "key": "MakeBluePaint",
+    "original": "Make Blue Paint",
+    "translation": "制作蓝色油漆",
+    "stage": 1
+  },
+  {
+    "key": "MakeBrownPaint",
+    "original": "Make Brown Paint",
+    "translation": "制作棕色油漆",
+    "stage": 1
+  },
+  {
+    "key": "MakeCarBatteryCharger",
+    "original": "Make Car Battery Charger",
+    "translation": "制作汽车电池充电器",
+    "stage": 1
+  },
+  {
+    "key": "MakeCharcoalPowder",
+    "original": "Make Charcoal Powder",
+    "translation": "制作炭粉",
+    "stage": 1
+  },
+  {
+    "key": "MakeCleaningLiquid",
+    "original": "Make Cleaning Liquid",
+    "translation": "制作清洁液",
+    "stage": 1
+  },
+  {
+    "key": "MakeCyanPaint",
+    "original": "Make Cyan Paint",
+    "translation": "制作青色油漆",
+    "stage": 1
+  },
+  {
+    "key": "MakeDisinfectant",
+    "original": "Make Disinfectant",
+    "translation": "制作消毒剂",
+    "stage": 1
+  },
+  {
+    "key": "MakeElectricWire",
+    "original": "Make Electric Wire",
+    "translation": "制作电线",
+    "stage": 1
+  },
+  {
+    "key": "MakeEngineParts",
+    "original": "Make Spare Engine Parts",
+    "translation": "制作备用发动机零件",
+    "stage": 1
+  },
+  {
+    "key": "MakeFiberglassTape",
+    "original": "Make Fiberglass Tape",
+    "translation": "制作玻璃纤维胶带",
+    "stage": 1
+  },
+  {
+    "key": "MakeFishingHook",
+    "original": "Make Fishing Hook",
+    "translation": "制作鱼钩",
+    "stage": 1
+  },
+  {
+    "key": "MakeGenerator",
+    "original": "Make Generator",
+    "translation": "制作发电机",
+    "stage": 1
+  },
+  {
+    "key": "MakeGeneratorPremium",
+    "original": "Make Generator Premium",
+    "translation": "制作高级发电机",
+    "stage": 1
+  },
+  {
+    "key": "MakeGlue",
+    "original": "Make Glue",
+    "translation": "制作胶水",
+    "stage": 1
+  },
+  {
+    "key": "MakeGrayPaint",
+    "original": "Make Gray Paint",
+    "translation": "制作灰色油漆",
+    "stage": 1
+  },
+  {
+    "key": "MakeGreenPaint",
+    "original": "Make Green Paint",
+    "translation": "制作绿色染料",
+    "stage": 1
+  },
+  {
+    "key": "MakeGunLight",
+    "original": "Make Gun Light",
+    "translation": "制作战术手电",
+    "stage": 1
+  },
+  {
+    "key": "MakeHay",
+    "original": "Make Hay",
+    "translation": "制作干草",
+    "stage": 1
+  },
+  {
+    "key": "MakeJack",
+    "original": "Make Jack",
+    "translation": "制作千斤顶",
+    "stage": 1
+  },
+  {
+    "key": "MakeLightBluePaint",
+    "original": "Make Light Blue Paint",
+    "translation": "制作浅蓝色油漆",
+    "stage": 1
+  },
+  {
+    "key": "MakeLightBrownPaint",
+    "original": "Make Light Brown Paint",
+    "translation": "制作浅棕色油漆",
+    "stage": 1
+  },
+  {
+    "key": "MakeMatches",
+    "original": "Make Matches",
+    "translation": "制作火柴",
+    "stage": 1
+  },
+  {
+    "key": "MakeMop",
+    "original": "Make Mop",
+    "translation": "制作拖把",
+    "stage": 1
+  },
+  {
+    "key": "MakeMotionSensor",
+    "original": "Make Motion Sensor",
+    "translation": "制作运动传感器",
+    "stage": 1
+  },
+  {
+    "key": "MakeNails",
+    "original": "Make Nails",
+    "translation": "制作钉子",
+    "stage": 1
+  },
+  {
+    "key": "MakeNeedle",
+    "original": "Make Needle",
+    "translation": "制作针",
+    "stage": 1
+  },
+  {
+    "key": "MakeNutsBolts",
+    "original": "Make Nuts and Bolts",
+    "translation": "制作螺母和螺栓",
+    "stage": 1
+  },
+  {
+    "key": "MakeOrangePaint",
+    "original": "Make Orange Paint",
+    "translation": "制作橙色油漆",
+    "stage": 1
+  },
+  {
+    "key": "MakePaper",
+    "original": "Make Paper",
+    "translation": "制作纸张",
+    "stage": 1
+  },
+  {
+    "key": "MakePeanutButter",
+    "original": "Make Peanut Butter",
+    "translation": "制作花生酱",
+    "stage": 1
+  },
+  {
+    "key": "MakePinkPaint",
+    "original": "Make Pink Paint",
+    "translation": "制作粉色油漆",
+    "stage": 1
+  },
+  {
+    "key": "MakePurplePaint",
+    "original": "Make Purple Paint",
+    "translation": "制作紫色油漆",
+    "stage": 1
+  },
+  {
+    "key": "MakeRedPaint",
+    "original": "Make Red Paint",
+    "translation": "制作红色油漆",
+    "stage": 1
+  },
+  {
+    "key": "MakeRollingPaper",
+    "original": "Make Rolling Paper",
+    "translation": "制作卷纸",
+    "stage": 1
+  },
+  {
+    "key": "MakeSalt",
+    "original": "Make Salt",
+    "translation": "制作盐",
+    "stage": 1
+  },
+  {
+    "key": "MakeScrews",
+    "original": "Make Screws",
+    "translation": "制作螺丝",
+    "stage": 1
+  },
+  {
+    "key": "MakeSledgehammer",
+    "original": "Make Sledgehammer",
+    "translation": "制作破墙大锤",
+    "stage": 1
+  },
+  {
+    "key": "MakeSugar",
+    "original": "Make Sugar",
+    "translation": "制作糖",
+    "stage": 1
+  },
+  {
+    "key": "MakeTarp",
+    "original": "Make Tarp",
+    "translation": "制作油布",
+    "stage": 1
+  },
+  {
+    "key": "MakeTritiumSights",
+    "original": "Make Tritium Sights",
+    "translation": "制作氚瞄具",
+    "stage": 1
+  },
+  {
+    "key": "MakeTurquoisePaint",
+    "original": "Make Turquoise Paint",
+    "translation": "制作青绿色油漆",
+    "stage": 1
+  },
+  {
+    "key": "MakeUnusableMetal",
+    "original": "Make Unusable Metal",
+    "translation": "制作废金属",
+    "stage": 1
+  },
+  {
+    "key": "MakeVinegar",
+    "original": "Make Vinegar",
+    "translation": "制作醋",
+    "stage": 1
+  },
+  {
+    "key": "MakeWeldingRods",
+    "original": "Make Welding Rods",
+    "translation": "制作焊条",
+    "stage": 1
+  },
+  {
+    "key": "MakeWhetstone",
+    "original": "Make Whetstone",
+    "translation": "制作磨刀石",
+    "stage": 1
+  },
+  {
+    "key": "MakeWhitePaint",
+    "original": "Make White Paint",
+    "translation": "制作白色油漆",
+    "stage": 1
+  },
+  {
+    "key": "MakeWoodGlue",
+    "original": "Make Wood Glue using Unusable Wood",
+    "translation": "制作木胶",
+    "stage": 1
+  },
+  {
+    "key": "MakeWoodGlueTwigs",
+    "original": "Make Wood Glue using Twigs",
+    "translation": "从树枝中提取木胶",
+    "stage": 1
+  },
+  {
+    "key": "MakeYeast",
+    "original": "Make Yeast from Berries",
+    "translation": "从浆果中提取酵母",
+    "stage": 1
+  },
+  {
+    "key": "Makex2Scope",
+    "original": "Make x2 Scope",
+    "translation": "制作2倍瞄准镜",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_BreakMirror",
+    "original": "Break Mirror",
+    "translation": "打碎镜子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DisassembleWatch",
+    "original": "Disassemble Watch",
+    "translation": "拆解手表",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DismantleToolBox",
+    "original": "Dismantle Tool Box",
+    "translation": "拆解工具箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DismatleBulletproofVest",
+    "original": "Dismatle Bulletproof Vest",
+    "translation": "拆解防弹衣",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ExtractSugarBerries",
+    "original": "Extract Sugar Berries",
+    "translation": "从浆果中提取糖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_GrindCandies",
+    "original": "Grind Candies",
+    "translation": "磨碎糖果",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeAlcoholWipes",
+    "original": "Make Alcohol Wipes",
+    "translation": "制作酒精湿巾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeAluminium",
+    "original": "Make Aluminium",
+    "translation": "制作铝",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeAmmoStraps",
+    "original": "Make Ammo Straps",
+    "translation": "制作弹药带",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeAnimalFeedBag",
+    "original": "Make Animal Feed Bag",
+    "translation": "制作袋装动物饲料",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBakingSoda",
+    "original": "Make Baking Soda",
+    "translation": "制作小苏打",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBlackPaint",
+    "original": "Make Black Paint",
+    "translation": "制作黑色油漆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBluePaint",
+    "original": "Make Blue Paint",
+    "translation": "制作蓝色油漆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBrownPaint",
+    "original": "Make Brown Paint",
+    "translation": "制作棕色油漆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCarBatteryCharger",
+    "original": "Make Car Battery Charger",
+    "translation": "制作汽车电池充电器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCleaningLiquid",
+    "original": "Make Cleaning Liquid",
+    "translation": "制作清洁液",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCyanPaint",
+    "original": "Make Cyan Paint",
+    "translation": "制作情色油漆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeDisinfectant",
+    "original": "Make Disinfectant",
+    "translation": "制作消毒剂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeElectricWire",
+    "original": "Make Electric Wire",
+    "translation": "制作电线",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeEngineParts",
+    "original": "Make Engine Parts",
+    "translation": "制作发动机零件",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeFiberglassTape",
+    "original": "Make Fiberglass Tape",
+    "translation": "制作玻璃纤维胶带",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeFishingHook",
+    "original": "Make Fishing Hook",
+    "translation": "制作鱼钩",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeGenerator",
+    "original": "Make Generator",
+    "translation": "制作发电机",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeGeneratorPremium",
+    "original": "Make Generator Premium",
+    "translation": "制作高级发电机",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeGrayPaint",
+    "original": "Make Gray Paint",
+    "translation": "制作灰色油漆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeGreenPaint",
+    "original": "Make Green Paint",
+    "translation": "制作绿色油漆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeGunLight",
+    "original": "Make Gun Light",
+    "translation": "制作战术手电",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeHay",
+    "original": "Make Hay",
+    "translation": "制作干草",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeJack",
+    "original": "Make Jack",
+    "translation": "制作千斤顶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeLightBluePaint",
+    "original": "Make Light Blue Paint",
+    "translation": "制作浅蓝色油漆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeLightBrownPaint",
+    "original": "Make Light Brown Paint",
+    "translation": "制作浅棕色油漆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeMatches",
+    "original": "Make Matches",
+    "translation": "制作火柴",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeMop",
+    "original": "Make Mop",
+    "translation": "制作拖把",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeMotionSensor",
+    "original": "Make Motion Sensor",
+    "translation": "制作运动传感器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeNails",
+    "original": "Make Nails",
+    "translation": "制作钉子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeNeedle",
+    "original": "Make Needle",
+    "translation": "制作针",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeNutsBolts",
+    "original": "Make Nuts Bolts",
+    "translation": "制作螺母和螺栓",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeOrangePaint",
+    "original": "Make Orange Paint",
+    "translation": "制作橙色油漆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePaper",
+    "original": "Make Paper",
+    "translation": "制作纸张",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePeanutButter",
+    "original": "Make Peanut Butter",
+    "translation": "制作花生酱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePinkPaint",
+    "original": "Make Pink Paint",
+    "translation": "制作粉色油漆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePurplePaint",
+    "original": "Make Purple Paint",
+    "translation": "制作紫色油漆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeRedPaint",
+    "original": "Make Red Paint",
+    "translation": "制作红色油漆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeRollingPaper",
+    "original": "Make Rolling Paper",
+    "translation": "制作卷纸",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSalt",
+    "original": "Make Salt",
+    "translation": "制作盐",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeScrews",
+    "original": "Make Screws",
+    "translation": "制作螺丝",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSledgehammer",
+    "original": "Make Sledgehammer",
+    "translation": "制作破墙大锤",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSugar",
+    "original": "Make Sugar",
+    "translation": "制作糖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeTarp",
+    "original": "Make Tarp",
+    "translation": "制作油布",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeTritiumSights",
+    "original": "Make Tritium Sights",
+    "translation": "制作氚瞄具",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeTurquoisePaint",
+    "original": "Make Turquoise Paint",
+    "translation": "制作青绿色油漆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeUnusableMetal",
+    "original": "Make Unusable Metal",
+    "translation": "制作废金属",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeVinegar",
+    "original": "Make Vinegar",
+    "translation": "制作醋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeWeldingRods",
+    "original": "Make Welding Rods",
+    "translation": "制作焊条",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeWhetstone",
+    "original": "Make Whetstone",
+    "translation": "制作磨刀石",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeWhitePaint",
+    "original": "Make White Paint",
+    "translation": "制作白色油漆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeWoodGlue",
+    "original": "Make Wood Glue",
+    "translation": "制作木胶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeWoodGlueTwigs",
+    "original": "Make Wood Glue Twigs",
+    "translation": "从树枝中提取木胶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeYeast",
+    "original": "Make Yeast",
+    "translation": "制作酵母",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Makex2Scope",
+    "original": "Makex2 Scope",
+    "translation": "制作2倍瞄准镜",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecycleElectricWire",
+    "original": "Recycle Electric Wire",
+    "translation": "回收电线",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RipNotebook",
+    "original": "Rip Notebook",
+    "translation": "撕碎笔记本",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RipSLeatherItem",
+    "original": "Rip S Leather Item",
+    "translation": "撕碎小皮革物品",
+    "stage": 1
+  },
+  {
+    "key": "RecycleElectricWire",
+    "original": "Recycle Electrical Wires",
+    "translation": "回收电线",
+    "stage": 1
+  },
+  {
+    "key": "RipNotebook",
+    "original": "Rip Notebook",
+    "translation": "撕碎笔记本",
+    "stage": 1
+  },
+  {
+    "key": "RipSLeatherItem",
+    "original": "Rip Small Leather Item",
+    "translation": "撕碎小皮革物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Essential",
+    "original": "Essential",
+    "translation": "",
+    "stage": 0
+  }
+]

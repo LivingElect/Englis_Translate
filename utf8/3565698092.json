@@ -1,0 +1,200 @@
+[
+  {
+    "key": "UI_InjuryIndicator_EnableHealNotify",
+    "original": "Enable heal pop-up",
+    "translation": "启用治愈弹窗",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_EnableHealNotify_Tooltip",
+    "original": "Enables pop-up text when healed.",
+    "translation": "治愈时显示提示文字",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_EnableInjureNotify",
+    "original": "Enable injury pop-up",
+    "translation": "启用受伤弹窗",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_EnableInjureNotify_Tooltip",
+    "original": "Enables pop-up text when injured.<br>This is the main purpose of the mod.",
+    "translation": "受伤时显示提示文字.<br>这是本模组的主要功能.",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_Foot_L",
+    "original": "Left Foot",
+    "translation": "左脚",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_Foot_R",
+    "original": "Right Foot",
+    "translation": "右脚",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_ForeArm_L",
+    "original": "Left Forearm",
+    "translation": "左前臂",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_ForeArm_R",
+    "original": "Right Forearm",
+    "translation": "右前臂",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_Groin",
+    "original": "Groin",
+    "translation": "腹股沟",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_Hand_L",
+    "original": "Left Hand",
+    "translation": "左手",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_Hand_R",
+    "original": "Right Hand",
+    "translation": "右手",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_Head",
+    "original": "Head",
+    "translation": "头部",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_HealSpeech0",
+    "original": "is healed",
+    "translation": "已痊愈",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_HealSpeech1",
+    "original": "is feeling better",
+    "translation": "状态好转了",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_HealSpeech2",
+    "original": "feels better now",
+    "translation": "感觉好多了",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_HealSpeech3",
+    "original": "is feeling fine",
+    "translation": "恢复良好",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_HealSpeech4",
+    "original": "feels fine now",
+    "translation": "感觉良好",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_HurtSpeech0",
+    "original": "Ouch",
+    "translation": "哎呀",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_HurtSpeech1",
+    "original": "Ow",
+    "translation": "嗷",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_HurtSpeech2",
+    "original": "Oof",
+    "translation": "哦豁",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_HurtSpeech3",
+    "original": "Argh",
+    "translation": "啊!",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_HurtSpeech4",
+    "original": "Oh no",
+    "translation": "哦不",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_LowerLeg_L",
+    "original": "Left Shin",
+    "translation": "左小腿",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_LowerLeg_R",
+    "original": "Right Shin",
+    "translation": "右小腿",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_Neck",
+    "original": "NECK",
+    "translation": "颈部",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_SpeechSwitch",
+    "original": "Use speech text",
+    "translation": "使用对话文本",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_SpeechSwitch_Tooltip",
+    "original": "Switch for using speech text.<br>Instead of 'skill up' text.",
+    "translation": "切换使用对话文本<br>而非技能提升文本。",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_Torso_Lower",
+    "original": "Lower Torso",
+    "translation": "下身",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_Torso_Upper",
+    "original": "Upper Torso",
+    "translation": "上身",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_UpperArm_L",
+    "original": "Left Upper Arm",
+    "translation": "左上臂",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_UpperArm_R",
+    "original": "Right Upper Arm",
+    "translation": "右上臂",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_UpperLeg_L",
+    "original": "Left Thigh",
+    "translation": "左大腿",
+    "stage": 1
+  },
+  {
+    "key": "UI_InjuryIndicator_UpperLeg_R",
+    "original": "Right Thigh",
+    "translation": "右大腿",
+    "stage": 1
+  }
+]

@@ -1,0 +1,404 @@
+[
+  {
+    "key": "Sandbox_MoreItemInformation",
+    "original": "More Item Information",
+    "translation": "更多物品信息",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MoreItemInformation_FoodLevelRequirement",
+    "original": "Food Info Level Requirements",
+    "translation": "食物信息等级要求",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MoreItemInformation_FoodLevelRequirement_tooltip",
+    "original": "If some cooking levels are needed to see information about the expiry and calories of food.",
+    "translation": "是否需要特定烹饪等级才能查看食物的保质期和卡路里信息。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MoreItemInformation_MaintenanceLevelRequirement",
+    "original": "Weapon Condition Info Level Requirements",
+    "translation": "武器状态信息等级要求",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MoreItemInformation_MaintenanceLevelRequirement_tooltip",
+    "original": "If levels in maintenance are needed to see more information about the condition of a weapon.",
+    "translation": "是否需要特定维修技能等级才能查看武器的状态信息。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MoreItemInformation_WeaponLevelRequirement",
+    "original": "Weapon Info Level Requirements",
+    "translation": "武器信息等级要求",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MoreItemInformation_WeaponLevelRequirement_tooltip",
+    "original": "If levels in a weapon skill are needed to see more information about a weapon.",
+    "translation": "是否需要特定武器技能等级才能查看武器的详细信息。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_Accuracy",
+    "original": "Accuracy",
+    "translation": "命中率",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_AttackSpeed",
+    "original": "Attack Speed",
+    "translation": "攻击速度",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_ConditionLowerChance",
+    "original": "Condition Lower Chance",
+    "translation": "耐久损耗概率",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_CritChance",
+    "original": "Crit Chance",
+    "translation": "暴击概率",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_Electronic",
+    "original": "Electronic",
+    "translation": "电子元件",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_FireFuel",
+    "original": "Fire Fuel",
+    "translation": "燃料",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_Gold",
+    "original": "Gold",
+    "translation": "金块",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_GrowingSeasons",
+    "original": "Growing Seasons",
+    "translation": "生长季节",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_GrowthTime",
+    "original": "Growth Time",
+    "translation": "生长时间",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_Knockback",
+    "original": "Knockback",
+    "translation": "击退",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_LargeAluminium",
+    "original": "Large Aluminium",
+    "translation": "大块铝",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_LargeCopper",
+    "original": "Large Copper",
+    "translation": "大块铜",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_LargeIron",
+    "original": "Large Iron",
+    "translation": "大块铁",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_LargeSteel",
+    "original": "Large Steel",
+    "translation": "大块钢",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_MediumCopper",
+    "original": "Medium Copper",
+    "translation": "中块铜",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_MediumIron",
+    "original": "Medium Iron",
+    "translation": "中块铁",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_MediumPlusIron",
+    "original": "Medium Plus Iron",
+    "translation": "中块铁加固",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_MediumPlusSteel",
+    "original": "Medium Plus Steel",
+    "translation": "中大块钢",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_MediumSteel",
+    "original": "Medium Steel",
+    "translation": "中块钢",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_MeltedDays",
+    "original": "Days Until Melted",
+    "translation": "融化天数",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_NoiseRadius",
+    "original": "Noise Radius",
+    "translation": "噪音半径",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_ReadTimeLeft",
+    "original": "Read Time Left",
+    "translation": "剩余阅读时间",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_ReloadTime",
+    "original": "Reload Time",
+    "translation": "装填时间",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_RottenDays",
+    "original": "Days Until Rotten",
+    "translation": "腐烂天数",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_Scrappable",
+    "original": "Scrappable",
+    "translation": "可拆解",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_Seasoning",
+    "original": "Seasoning",
+    "translation": "调味料",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_Silver",
+    "original": "Silver",
+    "translation": "银块",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_SmallGold",
+    "original": "Small Gold",
+    "translation": "小粒金",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_SmallIron",
+    "original": "Small Iron",
+    "translation": "小块铁",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_SmallSilver",
+    "original": "Small Silver",
+    "translation": "小粒银",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_SmallSteel",
+    "original": "Small Steel",
+    "translation": "小块钢",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_SmallerGold",
+    "original": "Smaller Gold",
+    "translation": "较小粒金",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_SmallerSilver",
+    "original": "Smaller Silver",
+    "translation": "较小粒银",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_SmallestGold",
+    "original": "Smallest Gold",
+    "translation": "极小粒金",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_SmallestSilver",
+    "original": "Smallest Silver",
+    "translation": "极小粒银",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_Smeltable",
+    "original": "Smeltable",
+    "translation": "可熔炼",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_StaleDays",
+    "original": "Days Until Stale",
+    "translation": "变质天数",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_Tinder",
+    "original": "Tinder",
+    "translation": "引火物",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_TinyGold",
+    "original": "Tiny Gold",
+    "translation": "微粒金",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_TinySilver",
+    "original": "Tiny Silver",
+    "translation": "微粒银",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MII_UsesLeft",
+    "original": "Uses Left",
+    "translation": "剩余使用次数",
+    "stage": 1
+  },
+  {
+    "key": "UI_MII_Options",
+    "original": "More Item Information",
+    "translation": "更多物品信息",
+    "stage": 1
+  },
+  {
+    "key": "UI_MII_Options_BookInfo",
+    "original": "Show Book Info",
+    "translation": "显示书籍信息",
+    "stage": 1
+  },
+  {
+    "key": "UI_MII_Options_BookInfo_Tooltip",
+    "original": "Shows remaining time left to finish reading a skill book.",
+    "translation": "显示技能书籍的剩余阅读时间。",
+    "stage": 1
+  },
+  {
+    "key": "UI_MII_Options_ClothingInfo",
+    "original": "Show Clothing Info",
+    "translation": "显示服装信息",
+    "stage": 1
+  },
+  {
+    "key": "UI_MII_Options_ClothingInfo_Tooltip",
+    "original": "Shows numeric stats of clothing items.",
+    "translation": "显示服装类物品的详细数值属性。",
+    "stage": 1
+  },
+  {
+    "key": "UI_MII_Options_ElectronicsInfo",
+    "original": "Show Electronics Info",
+    "translation": "显示电子元件信息",
+    "stage": 1
+  },
+  {
+    "key": "UI_MII_Options_ElectronicsInfo_Tooltip",
+    "original": "Shows if an item is an electronic which can be dismantled for electrical XP.",
+    "translation": "显示物品是否属于可拆解获取电子经验的电子元件。",
+    "stage": 1
+  },
+  {
+    "key": "UI_MII_Options_FoodInfo",
+    "original": "Show Food Info",
+    "translation": "显示食物信息",
+    "stage": 1
+  },
+  {
+    "key": "UI_MII_Options_FoodInfo_Tooltip",
+    "original": "Shows time until rotten, time until stale, and calories for food if the cooking level requirements are met.",
+    "translation": "满足烹饪等级要求时，显示食物变质天数、腐坏天数及卡路里信息。",
+    "stage": 1
+  },
+  {
+    "key": "UI_MII_Options_FuelInfo",
+    "original": "Show Fire Fuel Info",
+    "translation": "显示燃料信息",
+    "stage": 1
+  },
+  {
+    "key": "UI_MII_Options_FuelInfo_Tooltip",
+    "original": "Shows the amount of time a burnable item can fuel a fire for.",
+    "translation": "显示可燃物品能为火源提供的持续燃烧时间。",
+    "stage": 1
+  },
+  {
+    "key": "UI_MII_Options_MetalInfo",
+    "original": "Show Metal Info",
+    "translation": "显示金属信息",
+    "stage": 1
+  },
+  {
+    "key": "UI_MII_Options_MetalInfo_Tooltip",
+    "original": "Shows if an item can be smelted or scrapped into a metal, and how much metal is produced.",
+    "translation": "显示物品是否可熔炼/拆解为金属，以及可获得的金属数量。",
+    "stage": 1
+  },
+  {
+    "key": "UI_MII_Options_RemainingInfo",
+    "original": "Show Remaining Info",
+    "translation": "显示剩余量信息",
+    "stage": 1
+  },
+  {
+    "key": "UI_MII_Options_RemainingInfo_Tooltip",
+    "original": "Shows numerical value of remaining uses in items such as lighters, pills and batteries.",
+    "translation": "显示物品剩余使用次数 (如打火机、药片、电池等) 。",
+    "stage": 1
+  },
+  {
+    "key": "UI_MII_Options_SeedInfo",
+    "original": "Show Seed Info",
+    "translation": "显示种子信息",
+    "stage": 1
+  },
+  {
+    "key": "UI_MII_Options_SeedInfo_Tooltip",
+    "original": "Shows growing months and growth time of seeds if the information for it has been learned.",
+    "translation": "若已学习相关知识，显示种子的生长季节和生长周期。",
+    "stage": 1
+  },
+  {
+    "key": "UI_MII_Options_WeaponInfo",
+    "original": "Show Weapon Info",
+    "translation": "显示武器信息",
+    "stage": 1
+  },
+  {
+    "key": "UI_MII_Options_WeaponInfo_Tooltip",
+    "original": "Shows various stats of a weapon based on the weapon skill level and maintenance level.",
+    "translation": "根据武器技能和维护等级，显示武器的各项属性数值。",
+    "stage": 1
+  }
+]

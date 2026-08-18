@@ -1,0 +1,404 @@
+[
+  {
+    "key": "ItemName_Base.Bag_BurlapTote",
+    "original": "Burlap Tote",
+    "translation": "粗麻手提袋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CanPipe_Hemp",
+    "original": "Can Pipe with Hemp",
+    "translation": "罐制烟斗 (含大麻)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CigarWrap",
+    "original": "Large Tobacco Wrap",
+    "translation": "大雪茄烟叶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CigarilloWrap",
+    "original": "Small Tobacco Wrap",
+    "translation": "小雪茄烟叶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CiggyPack",
+    "original": "Rolled Cigarette Pack",
+    "translation": "成品卷烟包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GlassSmokingPipe",
+    "original": "Glass Smoking Pipe",
+    "translation": "玻璃烟斗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GlassSmokingPipe_Hemp",
+    "original": "Glass Smoking Pipe with Hemp",
+    "translation": "玻璃烟斗 (含大麻)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GlassSmokingPipe_Tobacco",
+    "original": "Glass Smoking Pipe with Tobacco",
+    "translation": "玻璃烟斗 (含烟草)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HempBuds",
+    "original": "Hemp Buds (Dried)",
+    "translation": "大麻花蕾 (干燥)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HempChewing",
+    "original": "Hemp Leaf Chew",
+    "translation": "大麻嚼烟",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HempCigar",
+    "original": "Hemp Cigar",
+    "translation": "大麻雪茄",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HempCigarette",
+    "original": "Hemp Joint",
+    "translation": "大麻烟卷",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HempCigarillo",
+    "original": "Hemp Cheroot",
+    "translation": "大麻细支雪茄",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HempCiggyPack",
+    "original": "Hemp Joint Pack",
+    "translation": "大麻烟卷包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HempLeavesDried",
+    "original": "Hemp Leaves (Dried)",
+    "translation": "大麻叶 (干燥)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HempLoose",
+    "original": "Pouch of Hemp",
+    "translation": "大麻 (袋装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HempMag2",
+    "original": "Magazine: Paraphernalia!",
+    "translation": "杂志：《烟具！》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HempPaper",
+    "original": "Hemp Paper",
+    "translation": "大麻纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HempPulp",
+    "original": "Hemp Pulp",
+    "translation": "大麻纸浆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HempRollingPapers",
+    "original": "Hemp Rolling Papers",
+    "translation": "大麻卷烟纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HerbGrinder",
+    "original": "Herb Grinder",
+    "translation": "草药研磨器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SeasoningHemp",
+    "original": "Hemp (Powdered)",
+    "translation": "大麻 (粉末)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SmokingPipe_Hemp",
+    "original": "Smoking Pipe with Hemp",
+    "translation": "烟斗 (含大麻)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WoodenRollingPapersMold",
+    "original": "Wooden Rolling Papers Mold",
+    "translation": "木质卷烟纸模具",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AddHempCigarettetoPack",
+    "original": "Add Hemp Joint to Pack",
+    "translation": "将大麻烟卷加入烟包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AddRolledCigarettetoPack",
+    "original": "Add Rolled Cigarette to Pack",
+    "translation": "将卷烟加入烟包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CarveHerbGrinder",
+    "original": "Carve Herb Grinder",
+    "translation": "雕刻草药研磨器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CutCherootWraps",
+    "original": "Cut Small Tobacco Wraps",
+    "translation": "裁剪小雪茄烟叶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CutCigarWrapintoCherootWraps",
+    "original": "Cut Large Tobacco Wrap in Half",
+    "translation": "将大雪茄烟叶对半切开",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CutCigarWraps",
+    "original": "Cut Large Tobacco Wraps",
+    "translation": "裁剪大雪茄烟叶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CutHemp",
+    "original": "Cut Hemp",
+    "translation": "切割大麻",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DismantleHemp",
+    "original": "Dismantle Hemp",
+    "translation": "拆解大麻",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DismantleTobacco",
+    "original": "Dismantle Tobacco",
+    "translation": "拆解烟草",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_FillGlassPipe",
+    "original": "Fill Glass Pipe",
+    "translation": "填充玻璃烟斗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_FillPipewithHemp",
+    "original": "Fill Pipe with Hemp",
+    "translation": "用大麻填充烟斗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_GrindHempBuds",
+    "original": "Grind Hemp Buds",
+    "translation": "研磨大麻花蕾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_GrindUpHempBuds",
+    "original": "Grind Hemp Buds",
+    "translation": "研磨大麻花蕾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeFliesCurefromLooseHemp",
+    "original": "Make Flies Cure from Loose Hemp",
+    "translation": "用散装大麻制作驱蝇剂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeGlassPipe",
+    "original": "Make Glass Pipe",
+    "translation": "制作玻璃烟斗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeHempLeafChew",
+    "original": "Make Hemp Leaf Chew",
+    "translation": "制作大麻嚼烟",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeHempLeafSeasoning",
+    "original": "Make Hemp Seasoning",
+    "translation": "制作大麻调味料",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeWoodenRollingPapersMold",
+    "original": "Make Wooden Rolling Papers Mold",
+    "translation": "制作木质卷烟纸模具",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MixHempPulp",
+    "original": "Mix Bowl of Hemp Pulp",
+    "translation": "混合大麻纸浆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Pack20HempCigarettes",
+    "original": "Pack 20 Hemp Joints",
+    "translation": "打包20支大麻烟卷",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Pack20RolledCigarettes",
+    "original": "Pack 20 Rolled Cigarettes",
+    "translation": "打包20支卷烟",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PressHempPaper",
+    "original": "Press Hemp Papers",
+    "translation": "压制大麻纸",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PressHempRollingPaper",
+    "original": "Press Hemp Rolling Papers",
+    "translation": "压制大麻卷烟纸",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RollCheroot",
+    "original": "Roll Cheroot",
+    "translation": "卷制细支雪茄",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RollCherootwithHemp",
+    "original": "Roll Hemp Cheroot",
+    "translation": "卷制大麻细支雪茄",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RollCigar",
+    "original": "Roll Cigar",
+    "translation": "卷制雪茄",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RollCigarettewithHemp",
+    "original": "Roll Hemp Joint",
+    "translation": "卷制大麻烟卷",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RollCigarwithHemp",
+    "original": "Roll Hemp Cigar",
+    "translation": "卷制大麻雪茄",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewBurlapTote",
+    "original": "Sew Burlap Tote",
+    "translation": "缝制 粗麻手提袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_TakeHempCigarette",
+    "original": "Take Hemp Joint",
+    "translation": "取出一支大麻烟卷",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_TakeRolledCigarette",
+    "original": "Take Rolled Cigarette",
+    "translation": "取出一只卷烟",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnpackHempCigarettes",
+    "original": "Unpack Hemp Joints",
+    "translation": "拆开大麻烟卷包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnpackRolledCigarettes",
+    "original": "Unpack Rolled Cigarettes",
+    "translation": "拆开烟卷包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WeaveBurlapwithTwine",
+    "original": "Weave Burlap with Twine",
+    "translation": "用麻线编制粗麻布",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_CigarWrap",
+    "original": "Used for rolling Cigars.",
+    "translation": "用于卷制雪茄",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_CigarilloWrap",
+    "original": "Used for rolling Cheroots.",
+    "translation": "用于卷制细支雪茄",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Hemp_Chew",
+    "original": "All natural, does not cause food illness.",
+    "translation": "纯天然，不会引起食物中毒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Hemp_Leaves",
+    "original": "Eat to treat minor food illness.",
+    "translation": "食用可以治疗轻微食物中毒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Hemp_Smoking",
+    "original": "Reduces feelings of pain and unhappiness.",
+    "translation": "减轻疼痛和不快感",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HerbGrinder",
+    "original": "Used for grinding dry plant material.",
+    "translation": "用于研磨干燥植物材料",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Farming",
+    "original": "Farming",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_CraftCat_Glassmaking",
+    "original": "Glassmaking",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_CraftCat_Miscellaneous",
+    "original": "Miscellaneous",
+    "translation": "",
+    "stage": 0
+  }
+]

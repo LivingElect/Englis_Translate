@@ -1,0 +1,56 @@
+[
+  {
+    "key": "Sandbox_AmmoLootDropVanilla",
+    "original": "Zombies Drop Ammo",
+    "translation": "僵尸掉落弹药",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AmmoLootDropVanillaBox",
+    "original": "Zombies Drop Ammo Box",
+    "translation": "僵尸掉落盒装弹药",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AmmoLootDropVanillaCarton",
+    "original": "Zombies Drop Ammo Carton",
+    "translation": "僵尸掉落箱装弹药",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VanillaBoxDropRate",
+    "original": "Ammo Box Drop Rate",
+    "translation": "子弹掉落率 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VanillaBoxDropRate_tooltip",
+    "original": "Drop Rate Multiplier",
+    "translation": "掉落率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VanillaCartonDropRate",
+    "original": "Ammo Carton Drop Rate",
+    "translation": "弹药掉落率 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VanillaCartonDropRate_tooltip",
+    "original": "Drop Rate Multiplier",
+    "translation": "掉落率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VanillaDropRate",
+    "original": "Ammo Drop Rate",
+    "translation": "子弹掉落率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VanillaDropRate_tooltip",
+    "original": "Drop Rate Multiplier",
+    "translation": "掉落率倍率",
+    "stage": 1
+  }
+]

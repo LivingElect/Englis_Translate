@@ -1,0 +1,26 @@
+[
+  {
+    "key": "ContextMenu_AutomaticStoveShutoffOnOff",
+    "original": "Automatic Stove Shutoff Off",
+    "translation": "自动关闭烹饪台 - 关闭",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AutomaticStoveShutoff_Say1",
+    "original": "======Original Text Missing====",
+    "translation": "你已超出目标烤箱的有效范围。<br>烤箱追踪功能已停用。<br>请立刻返回关闭烤箱！",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_AutomaticStoveShutoff_Say2",
+    "original": "======Original Text Missing====",
+    "translation": "微波炉内含有金属物品",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_AutomaticStoveShutoff_Say3",
+    "original": "======Original Text Missing====",
+    "translation": "内部存在烧焦食物残留",
+    "stage": 2
+  }
+]

@@ -1,0 +1,860 @@
+[
+  {
+    "key": "ContextMenu_FireMode_HandGunAuto",
+    "original": "Auto",
+    "translation": "自动",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FireMode_MHAuto",
+    "original": "Auto",
+    "translation": "自动",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AUGMagazine",
+    "original": "Steyr AUG Magazine",
+    "translation": "Steyr AUG 弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BerettaCX4Storm",
+    "original": "Beretta CX4 Storm",
+    "translation": "Beretta CX4 Storm",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BerettaCXMagazine",
+    "original": "Beretta CX4 Storm Magazine",
+    "translation": "Beretta CX4 Storm 弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BerettaM1918",
+    "original": "Beretta M1918",
+    "translation": "Beretta M1918",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BerettaM1918Magazine",
+    "original": "Beretta M1918 Magazine",
+    "translation": "Beretta M1918 弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BerylM762",
+    "original": "Beryl M762",
+    "translation": "Beryl M762",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BerylMagazine",
+    "original": "Beryl Magazine",
+    "translation": "Beryl 弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DDM4V7",
+    "original": "DDM4 V7",
+    "translation": "DDM4 V7",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DDM4V7Magazine",
+    "original": "DDM4 V7 Magazine",
+    "translation": "DDM4 V7 弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DDM4V7V1",
+    "original": "DDM4 V7",
+    "translation": "DDM4 V7",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DDM4V7V2",
+    "original": "DDM4 V7",
+    "translation": "DDM4 V7",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DDM4V7V3",
+    "original": "DDM4 V7",
+    "translation": "DDM4 V7",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DesertTechMDRX",
+    "original": "Desert Tech MDRX",
+    "translation": "Desert Tech MDRX",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FAMAS",
+    "original": "FAMAS",
+    "translation": "FAMAS",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FAMASMagazine",
+    "original": "FAMAS Magazine",
+    "translation": "FAMAS 弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FAMASV1",
+    "original": "FAMAS",
+    "translation": "FAMAS",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FAMASV2",
+    "original": "FAMAS",
+    "translation": "FAMAS",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FNP90Magazine",
+    "original": "FN-P90 Magazine",
+    "translation": "FN-P90 弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FNScarH",
+    "original": "FN Scar H",
+    "translation": "FN Scar H",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FNScarL",
+    "original": "FN Scar L",
+    "translation": "FN Scar L",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FN_P90",
+    "original": "FN-P90",
+    "translation": "FN-P90",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FN_P90V1",
+    "original": "FN-P90",
+    "translation": "FN-P90",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FN_P90V10",
+    "original": "FN-P90",
+    "translation": "FN-P90",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FN_P90V2",
+    "original": "FN-P90",
+    "translation": "FN-P90",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FN_P90V3",
+    "original": "FN-P90",
+    "translation": "FN-P90",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FN_P90V4",
+    "original": "FN-P90",
+    "translation": "FN-P90",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FN_P90V5",
+    "original": "FN-P90",
+    "translation": "FN-P90",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FN_P90V6",
+    "original": "FN-P90",
+    "translation": "FN-P90",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FN_P90V7",
+    "original": "FN-P90",
+    "translation": "FN-P90",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FN_P90V8",
+    "original": "FN-P90",
+    "translation": "FN-P90",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FN_P90V9",
+    "original": "FN-P90",
+    "translation": "FN-P90",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FedorovAvtomat",
+    "original": "Fedorov Avtomat",
+    "translation": "Fedorov Avtomat",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FedorovMagazine",
+    "original": "Fedorov Avtomat Magazine",
+    "translation": "Fedorov Avtomat 弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FostechMagazine",
+    "original": "Fostech Origin 12 Magazine",
+    "translation": "Fostech Origin 12 弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FostechOrigin12",
+    "original": "Fostech Origin 12",
+    "translation": "Fostech Origin 12",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.G36",
+    "original": "G36",
+    "translation": "G36",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.G36Magazine",
+    "original": "G36 Magazine",
+    "translation": "G36 弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.G36V1",
+    "original": "G36",
+    "translation": "G36",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.G36V2",
+    "original": "G36",
+    "translation": "G36",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.G36V3",
+    "original": "G36",
+    "translation": "G36",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hellriegel",
+    "original": "Hellriegel M1915",
+    "translation": "Hellriegel M1915",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HellriegelMagazine",
+    "original": "Hellriegel Magazine",
+    "translation": "Hellriegel 弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.LewisGun",
+    "original": "Lewis Gun",
+    "translation": "Lewis Gun",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.LewisMagazine",
+    "original": "Lewis Gun Magazine",
+    "translation": "Lewis Gun 弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MDRXMagazine",
+    "original": "Desert Tech MDRX Magazine",
+    "translation": "Desert Tech MDRX 弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP18",
+    "original": "MP18",
+    "translation": "MP18",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP18Magazine",
+    "original": "MP18 Magazine",
+    "translation": "MP18 弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP40",
+    "original": "MP40",
+    "translation": "MP40",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP40Magazine",
+    "original": "MP40 Magazine",
+    "translation": "MP40 弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP412Rex",
+    "original": "MP-412 Rex",
+    "translation": "MP-412 Rex",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP9",
+    "original": "MP9",
+    "translation": "MP9",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP9Magazine",
+    "original": "MP9 Magazine",
+    "translation": "MP9 弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP9V1",
+    "original": "MP9",
+    "translation": "MP9",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP9V2",
+    "original": "MP9",
+    "translation": "MP9",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP9V3",
+    "original": "MP9",
+    "translation": "MP9",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP9V4",
+    "original": "MP9",
+    "translation": "MP9",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP9V5",
+    "original": "MP9",
+    "translation": "MP9",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PerinoM1908",
+    "original": "Perino M1908",
+    "translation": "Perino M1908",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PerinoM1908V1",
+    "original": "Perino M1908",
+    "translation": "Perino M1908",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PerinoMagazine",
+    "original": "Perino M1908 Magazine",
+    "translation": "Perino M1908 弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RugerPCCarbine",
+    "original": "Ruger PC Carbine",
+    "translation": "Ruger PC Carbine",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RugerPCCarbineV1",
+    "original": "Ruger PC Carbine",
+    "translation": "Ruger PC Carbine",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RugerPCCarbineV2",
+    "original": "Ruger PC Carbine",
+    "translation": "Ruger PC Carbine",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RugerPCCarbineV3",
+    "original": "Ruger PC Carbine",
+    "translation": "Ruger PC Carbine",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RugerPCCarbineV4",
+    "original": "Ruger PC Carbine",
+    "translation": "Ruger PC Carbine",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RugerPCMagazine",
+    "original": "Ruger PC Carbine Magazine",
+    "translation": "Ruger PC Carbine 弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ScarMagazine",
+    "original": "Scar Magazine",
+    "translation": "Scar 弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.StenMK2",
+    "original": "Sten MK2",
+    "translation": "Sten MK2",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.StenMK6",
+    "original": "Sten MK6",
+    "translation": "Sten MK6",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.StenMagazine",
+    "original": "Sten Magazine",
+    "translation": "Sten 弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SteyrAUG",
+    "original": "Steyr AUG",
+    "translation": "Steyr AUG",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Striker12",
+    "original": "Striker 12",
+    "translation": "Striker 12",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TavorMagazine",
+    "original": "Tavor X95 Magazine",
+    "translation": "Tavor X95 弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TavorX95",
+    "original": "Tavor X95",
+    "translation": "Tavor X95",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Thompson",
+    "original": "Thompson",
+    "translation": "汤普森",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ThompsonMagazine",
+    "original": "Thompson Magazine",
+    "translation": "汤普森 弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.VEPR12",
+    "original": "VEPR 12",
+    "translation": "VEPR 12",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.VEPRMagazine",
+    "original": "VEPR 12 Magazine",
+    "translation": "VEPR 12 弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.VectorMagazine",
+    "original": "KRISS Vector Magazine",
+    "translation": "KRISS Vector 弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.VillarPerosa",
+    "original": "Villar Perosa",
+    "translation": "Villar Perosa",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.VillarPerosaMagazine",
+    "original": "Villar Perosa Magazine",
+    "translation": "Villar Perosa 弹匣",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_AttachedArmyHeavyZombies",
+    "original": "Allows spawn heavy weapons on Army Zombies",
+    "translation": "允许在军队僵尸身上生成重型武器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_AttachedArmyZombies",
+    "original": "Allows spawn some weapons on Army Zombies",
+    "translation": "允许在军队僵尸身上生成一些武器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_AttachedCivilianZombies",
+    "original": "Allows spawn some weapons on Survivor Zombies",
+    "translation": "允许在幸存者僵尸身上生成一些武器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_AttachedHolsterGuns",
+    "original": "Allows spawn holster weapons on Zombies",
+    "translation": "允许在僵尸身上生成枪套武器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_AttachedPoliceShotguns",
+    "original": "Allows spawn shotguns on Police Zombies",
+    "translation": "允许在警察僵尸身上生成霰弹枪",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseBerettaCX4Storm_Enable",
+    "original": "Allows spawn Beretta CX4 Storm",
+    "translation": "允许生成Beretta CX4 Storm",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseBerettaM1918_Enable",
+    "original": "Allows spawn Beretta M1918",
+    "translation": "允许生成Beretta M1918",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseBerylM762_Enable",
+    "original": "Allows spawn Beryl M762",
+    "translation": "允许生成Beryl M762",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseDDM4V7V1_Enable",
+    "original": "Allows spawn DDM4 V7 Variant 1",
+    "translation": "允许生成DDM4 V7 变体1",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseDDM4V7V2_Enable",
+    "original": "Allows spawn DDM4 V7 Variant 2",
+    "translation": "允许生成DDM4 V7 变体2",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseDDM4V7V3_Enable",
+    "original": "Allows spawn DDM4 V7 Variant 3",
+    "translation": "允许生成DDM4 V7 变体3",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseDDM4V7_Enable",
+    "original": "Allows spawn DDM4 V7",
+    "translation": "允许生成DDM4 V7",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseDesertTechMDRX_Enable",
+    "original": "Allows spawn Desert Tech MDRX",
+    "translation": "允许生成Desert Tech MDRX",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseFAMASV1_Enable",
+    "original": "Allows spawn FAMAS Variant 1",
+    "translation": "允许生成FAMAS 变体1",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseFAMASV2_Enable",
+    "original": "Allows spawn FAMAS Variant 2",
+    "translation": "允许生成FAMAS 变体2",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseFAMAS_Enable",
+    "original": "Allows spawn FAMAS",
+    "translation": "允许生成FAMAS",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseFNP90V10_Enable",
+    "original": "Allows spawn FN P90 Variant 10",
+    "translation": "允许生成FN P90 变体10",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseFNP90V1_Enable",
+    "original": "Allows spawn FN P90 Variant 1",
+    "translation": "允许生成FN P90 变体1",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseFNP90V2_Enable",
+    "original": "Allows spawn FN P90 Variant 2",
+    "translation": "允许生成FN P90 变体2",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseFNP90V3_Enable",
+    "original": "Allows spawn FN P90 Variant 3",
+    "translation": "允许生成FN P90 变体3",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseFNP90V4_Enable",
+    "original": "Allows spawn FN P90 Variant 4",
+    "translation": "允许生成FN P90 变体4",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseFNP90V5_Enable",
+    "original": "Allows spawn FN P90 Variant 5",
+    "translation": "允许生成FN P90 变体5",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseFNP90V6_Enable",
+    "original": "Allows spawn FN P90 Variant 6",
+    "translation": "允许生成FN P90 变体6",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseFNP90V7_Enable",
+    "original": "Allows spawn FN P90 Variant 7",
+    "translation": "允许生成FN P90 变体7",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseFNP90V8_Enable",
+    "original": "Allows spawn FN P90 Variant 8",
+    "translation": "允许生成FN P90 变体8",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseFNP90V9_Enable",
+    "original": "Allows spawn FN P90 Variant 9",
+    "translation": "允许生成FN P90 变体9",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseFNP90_Enable",
+    "original": "Allows spawn FN P90",
+    "translation": "允许生成FN P90",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseFedorovAvtomat_Enable",
+    "original": "Allows spawn Fedorov Avtomat",
+    "translation": "允许生成Fedorov Avtomat",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseFostechOrigin12_Enable",
+    "original": "Allows spawn Fostech Origin 12",
+    "translation": "允许生成Fostech Origin 12",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseG36V1_Enable",
+    "original": "Allows spawn G36 Variant 1",
+    "translation": "允许生成G36 变体1",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseG36V2_Enable",
+    "original": "Allows spawn G36 Variant 2",
+    "translation": "允许生成G36 变体2",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseG36V3_Enable",
+    "original": "Allows spawn G36 Variant 3",
+    "translation": "允许生成G36 变体3",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseG36_Enable",
+    "original": "Allows spawn G36",
+    "translation": "允许生成G36",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseHellriegel_Enable",
+    "original": "Allows spawn Hellriegel",
+    "translation": "允许生成Hellriegel",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseKrissVector_Enable",
+    "original": "Allows spawn KRISS Vector",
+    "translation": "允许生成KRISS Vector",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseLewisGun_Enable",
+    "original": "Allows spawn Lewis Gun",
+    "translation": "允许生成Lewis Gun",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseMP18_Enable",
+    "original": "Allows spawn MP18",
+    "translation": "允许生成MP18",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseMP40_Enable",
+    "original": "Allows spawn MP40",
+    "translation": "允许生成MP40",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseMP412Rex_Enable",
+    "original": "Allows spawn MP412 Rex",
+    "translation": "允许生成MP412 Rex",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseMP9V1_Enable",
+    "original": "Allows spawn MP9 Variant 1",
+    "translation": "允许生成MP9 变体1",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseMP9V2_Enable",
+    "original": "Allows spawn MP9 Variant 2",
+    "translation": "允许生成MP9 变体2",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseMP9V3_Enable",
+    "original": "Allows spawn MP9 Variant 3",
+    "translation": "允许生成MP9 变体3",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseMP9V4_Enable",
+    "original": "Allows spawn MP9 Variant 4",
+    "translation": "允许生成MP9 变体4",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseMP9V5_Enable",
+    "original": "Allows spawn MP9 Variant 5",
+    "translation": "允许生成MP9 变体5",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseMP9_Enable",
+    "original": "Allows spawn MP9",
+    "translation": "允许生成MP9",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BasePerinoM1908V1_Enable",
+    "original": "Allows spawn Perino M1908 Variant 1",
+    "translation": "允许生成Perino M1908 变体1",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BasePerinoM1908_Enable",
+    "original": "Allows spawn Perino M1908",
+    "translation": "允许生成Perino M1908",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseRugerPCCarbineV1_Enable",
+    "original": "Allows spawn Ruger PC Carbine Variant 1",
+    "translation": "允许生成Ruger PC Carbine 变体1",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseRugerPCCarbineV2_Enable",
+    "original": "Allows spawn Ruger PC Carbine Variant 2",
+    "translation": "允许生成Ruger PC Carbine 变体2",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseRugerPCCarbineV3_Enable",
+    "original": "Allows spawn Ruger PC Carbine Variant 3",
+    "translation": "允许生成Ruger PC Carbine 变体3",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseRugerPCCarbineV4_Enable",
+    "original": "Allows spawn Ruger PC Carbine Variant 4",
+    "translation": "允许生成Ruger PC Carbine 变体4",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseRugerPCCarbine_Enable",
+    "original": "Allows spawn Ruger PC Carbine",
+    "translation": "允许生成Ruger PC Carbine",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseSteyrAUG_Enable",
+    "original": "Allows spawn Steyr AUG",
+    "translation": "允许生成Steyr AUG",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseStriker12_Enable",
+    "original": "Allows spawn Striker 12",
+    "translation": "允许生成Striker 12",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseTavorX95_Enable",
+    "original": "Allows spawn Tavor X95",
+    "translation": "允许生成Tavor X95",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseThompson_Enable",
+    "original": "Allows spawn Thompson",
+    "translation": "允许生成汤普森",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseVEPR12_Enable",
+    "original": "Allows spawn VEPR 12",
+    "translation": "允许生成VEPR 12",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_BaseVillarPerosa_Enable",
+    "original": "Allows spawn Villar Perosa",
+    "translation": "允许生成Villar Perosa",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_FNScarGuns_Enable",
+    "original": "Allows spawn Scar H and Scar L",
+    "translation": "允许生成Scar H和Scar L",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MHFirearms_StenGuns_Enable",
+    "original": "Allows spawn Sten MK2 and Sten MK6",
+    "translation": "允许生成Sten MK2和Sten MK6",
+    "stage": 1
+  }
+]

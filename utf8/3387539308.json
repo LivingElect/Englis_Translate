@@ -1,0 +1,74 @@
+[
+  {
+    "key": "ContextMenu_AutoMechanics",
+    "original": "Train Mechanics",
+    "translation": "训练技工",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_AutoMechanics_UninstallAll",
+    "original": "Uninstall All",
+    "translation": "全部卸下",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoMechanics",
+    "original": "Mod AutoMechanics",
+    "translation": "自动练习技工",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoMechanics_ConditionLossPercentageThreshold",
+    "original": "Failure threshold",
+    "translation": "故障阈值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoMechanics_ConditionLossPercentageThreshold_tooltip",
+    "original": "Accepted risk percentage of losing part condition. <LINE> 0 (default - recommended for public servers) will protect your vehicles parts conditions. <LINE> 100 let players do whatever they want (recommended for private servers). <LINE> Only active on multiplayer clients or solo users with Verbose on.",
+    "translation": "可接受的部件状态损失百分比.<LINE> 0 (默认 - 推荐用于公共服务器) 将保护车辆部件的状态.<LINE> 100 允许玩家为所欲为 (推荐用于私人服务器) .<LINE> 仅在多人游戏客户端或启用了详细模式 (Verbose) 的单人玩家中生效.",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoMechanics_EndPause",
+    "original": "End pause",
+    "translation": "结束暂停",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoMechanics_FailThreshold",
+    "original": "Failure threshold",
+    "translation": "故障阈值",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoMechanics_Tooltip_EndPause",
+    "original": "Pauses the game at the end of the training. <LINE> No effect in MP.",
+    "translation": "在训练结束时暂停游戏.<LINE> 在多人模式中无效.",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoMechanics_Tooltip_FailThreshold",
+    "original": "Accepted risk percentage of losing part condition. <LINE> Can be overriden by server sandbox options in MP.",
+    "translation": "可接受的部件状态损失百分比.<LINE> 在多人模式中,可被服务器沙盒选项覆盖.",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoMechanics_Tooltip_UntilSuccess",
+    "original": "Re-try Un/Install actions until they succeed or become impossible.",
+    "translation": "重试安装/卸下操作,直到成功或无法继续为止.",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoMechanics_UntilSuccess",
+    "original": "Re-try Un/Install",
+    "translation": "重试安装/卸下",
+    "stage": 1
+  },
+  {
+    "key": "UI_Tooltip_Verbose",
+    "original": "That's usefull for debug. <LINE> Induces performances drawback. <LINE> In doubt keep it deactivated.",
+    "translation": "这对调试很有用.<LINE> 会导致性能下降.<LINE> 如果不确定,请保持禁用状态.",
+    "stage": 1
+  }
+]

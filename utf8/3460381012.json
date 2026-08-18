@@ -1,0 +1,32 @@
+[
+  {
+    "key": "Sandbox_NEPCappedStressDebugMode",
+    "original": "Enable debug mode",
+    "translation": "启用调试模式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NEPCappedStressDebugMode_tooltip",
+    "original": "Prints additional debug information to console",
+    "translation": "在控制台输出额外的调试信息",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NEPCappedStressMaxPerTick",
+    "original": "Max stress gain from sound",
+    "translation": "声音产生的最大压力值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NEPCappedStressMaxPerTick_tooltip",
+    "original": "Default = 15, which is equivilent to standing right next to a zombie thumping on a door",
+    "translation": "默认=15，相当于紧挨着正在敲门的僵尸时所承受的压力值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NepCappedStress",
+    "original": "Capped Stress Gain",
+    "translation": "撞击声压力减少",
+    "stage": 1
+  }
+]

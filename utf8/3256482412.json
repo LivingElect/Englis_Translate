@@ -1,0 +1,1964 @@
+[
+  {
+    "key": "ItemName_Base.ARRLHandbook",
+    "original": "'The ARRL Handbook for Radio Amateurs' - American Radio Relay League",
+    "translation": "《业余无线电手册》- 美国无线电中继联盟",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BlacksmithsHammer",
+    "original": " Blacksmith's Hammer ",
+    "translation": "铁匠锤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BuildersHammer",
+    "original": "Builder's Hammer ",
+    "translation": "建筑工之锤 ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ChefsPan",
+    "original": "Chef's Pan",
+    "translation": "主厨锅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ChefsPanHandle",
+    "original": "Chef's Pan Handle ",
+    "translation": "主厨锅手柄",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ContractorsVest",
+    "original": "Mercenaries's Vest ",
+    "translation": "雇佣兵背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FarmersSeedbag",
+    "original": "Farmer's Seedbag",
+    "translation": "农夫种子袋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FieldMedicFannyPack",
+    "original": "Field Medic Fanny Pack",
+    "translation": "战地医疗腰包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FieldMedicFannyPackBack",
+    "original": "Field Medic's Fanny Pack (Back)",
+    "translation": "战地医疗腰包 (背后)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FlexTape",
+    "original": "Flex Tape",
+    "translation": "万能胶带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Folgers",
+    "original": "Folgers Classic Roast",
+    "translation": "福爵经典烘焙咖啡",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HeavyWormScrew",
+    "original": "Heavy Worm Screw ",
+    "translation": "重型蜗杆螺丝",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ItbyStephenKing",
+    "original": "'IT' - Stephen King",
+    "translation": "《它》——史蒂芬-金",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jim",
+    "original": "Jim the Earthworm",
+    "translation": "蚯蚓吉姆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.JurassicPark",
+    "original": "'Jurassic Park' - Michael Crichton",
+    "translation": "《侏罗纪公园》——迈克尔-克莱顿",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MechanicsWrench",
+    "original": "Mechanic's Wrench ",
+    "translation": "机械师扳手",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.OutcastBox",
+    "original": "Outcast Box",
+    "translation": "流亡者工具箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Petrus1970",
+    "original": "Petrus 1970 - Pomerol",
+    "translation": "1070年帕图斯——波美侯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ScoutsSatchel",
+    "original": "Scout's Satchel",
+    "translation": "侦察兵挎包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ScrapAngler_Vest",
+    "original": "Scrap Angler's Vest",
+    "translation": "废土钓客背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SinCity",
+    "original": "Sin City - The Hard Goodbye",
+    "translation": "《罪恶之城》——艰难告别",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SpecialistRadio",
+    "original": "Specialist's Radio",
+    "translation": "专家无线电",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SurvivorsCrunch",
+    "original": "Survivor's Crunch",
+    "translation": "幸存者压缩饼干",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ThreadsmithsKit",
+    "original": "Threadsmith's Kit",
+    "translation": "织匠工具包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TinkerersGloves",
+    "original": "Tinkerer's Gloves",
+    "translation": "修补匠手套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TrackersHat",
+    "original": "Tracker's Hat",
+    "translation": "追踪者帽子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TradersFannyPack",
+    "original": "Trader's Fanny Pack",
+    "translation": "商人腰包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TradersFannyPackBack",
+    "original": "Trader's Fanny Pack (Back)",
+    "translation": "商人腰包 (背后)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WanderersBoots",
+    "original": " Wanderer's Boots",
+    "translation": "漫游者靴子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WatchmensGloves",
+    "original": "Watchmen's Gloves",
+    "translation": "守卫手套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WoodcuttersShirt",
+    "original": "Woodcutter's Shirt",
+    "translation": "伐木工衬衫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Chefs_Pan_Cooking_Time",
+    "original": "Dettach Chef's Handle From Pan",
+    "translation": "拆卸主厨锅手柄",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Chefs_Pan_Fighting_Time",
+    "original": "Attach Chef's Handle To Pan",
+    "translation": "为煎锅安装厨师大手柄",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Flex_Tape",
+    "original": "Craft Flext Tape",
+    "translation": "制作万能胶带",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Cut_Flex_Tape",
+    "original": "Cut Flex Tape",
+    "translation": "裁剪万能胶带",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Survivors_Crunch",
+    "original": "Make Survivors Crunch",
+    "translation": "制作幸存者压缩饼干",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Tool_Mode",
+    "original": "Tool Mode",
+    "translation": "工具模式",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Weapon_Mode",
+    "original": "Weapon Mode",
+    "translation": "武器模式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha",
+    "original": "Hephas Occupations & Traits",
+    "translation": "赫菲职业与特质",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_AmountOfCigsToGetSmokerMax",
+    "original": "Max Amount of Cigs to gain Smoker",
+    "translation": "获得吸烟者特质的最大香烟数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_AmountOfCigsToGetSmokerMin",
+    "original": "Min Amount of Cigs to gain Smoker",
+    "translation": "获得吸烟者特质的最小香烟数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_BraveSeparator",
+    "original": "____________Brave____________",
+    "translation": "____________勇敢特质____________",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_BraveSeparator_tooltip",
+    "original": "This is only a line separator, checking it has no effect!",
+    "translation": "这只是一个分隔线，勾选它没有任何效果！",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_ChanceToIncreaseEnduranceSmallBlade",
+    "original": "Chance to spend more endurance with small blade weapons with Smoker",
+    "translation": "吸烟者使用小型刃武器时耐力消耗增加的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_ChanceToIncreaseEnduranceSmallBlunt",
+    "original": "Chance to spend more endurance with small blunt weapons with Smoker",
+    "translation": "吸烟者使用小型钝器时耐力消耗增加的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_ChanceToIncreaseEnduranceTwoHanded",
+    "original": "Chance to spend more endurance with two handed weapons with Smoker",
+    "translation": "吸烟者使用双手武器时耐力消耗增加的几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_DaysToGainBraveMax",
+    "original": "Max DAYS to gain Brave",
+    "translation": "获得勇敢特质的最大天数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_DaysToGainBraveMin",
+    "original": "Min DAYS to gain Brave",
+    "translation": "获得勇敢特质的最小天数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_DaysToGainBraveWithCowardAndPacifistMax",
+    "original": "Max DAYS to gain Brave WITH Cowardly & Pacifist / Peaceful Whimp",
+    "translation": "获得勇敢特质的最大天数 (同时有懦弱与和平主义/和平懦夫特质)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_DaysToGainBraveWithCowardAndPacifistMin",
+    "original": "Min DAYS to gain Brave WITH Cowardly & Pacifist / Peaceful Whimp",
+    "translation": "获得勇敢特质的最小天数 (同时有懦弱与和平主义/和平懦夫特质)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_DaysToGainBraveWithCowardMax",
+    "original": "Max DAYS to gain Brave WITH Cowardly",
+    "translation": "获得勇敢特质的最大天数 (同时有懦弱特质)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_DaysToGainBraveWithCowardMin",
+    "original": "Min DAYS to gain Brave WITH Cowardly",
+    "translation": "获得勇敢特质的最小天数 (同时有懦弱特质)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_DaysToGainBraveWithPacifistMax",
+    "original": "Max DAYS to gain Brave WITH Pacifist / Peaceful Whimp",
+    "translation": "获得勇敢特质的最大天数 (同时有和平主义/和平懦夫特质)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_DaysToGainBraveWithPacifistMin",
+    "original": "Min DAYS to gain Brave WITH Pacifist / Peaceful Whimp",
+    "translation": "获得勇敢特质的最小天数 (同时有和平主义/和平懦夫特质)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_DaysToGainDesensMax",
+    "original": "Max DAYS to gain Desensitized",
+    "translation": "获得麻木特质的最大天数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_DaysToGainDesensMin",
+    "original": "Min DAYS to gain Desensitized",
+    "translation": "获得麻木特质的最小天数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_DaysToGainDesensWithPsychoMax",
+    "original": "Max DAYS to gain Desensitized WITH Psyched Killer",
+    "translation": "获得麻木特质的最大天数 (同时有嗜杀特质)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_DaysToGainDesensWithPsychoMin",
+    "original": "Min DAYS to gain Desensitized WITH Psyched Killer",
+    "translation": "获得麻木特质的最小天数 (同时有嗜杀特质)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_DaysToLoseSmokerMax",
+    "original": "Max DAYS to lose Smoker",
+    "translation": "失去吸烟者特质的最大天数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_DaysToLoseSmokerMin",
+    "original": "Min DAYS to lose Smoker",
+    "translation": "失去吸烟者特质的最小天数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_DesensitizedSeparator",
+    "original": "____________Desensitized____________",
+    "translation": "____________麻木特质____________",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_DesensitizedSeparator_tooltip",
+    "original": "This is only a line separator, checking it has no effect!",
+    "translation": "这只是一个分隔线，勾选它没有任何效果！",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_DisableStartingItems",
+    "original": "Disable all occupation starting items",
+    "translation": "禁用所有职业初始物品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_KillsToGainBraveMax",
+    "original": "Max KILLS to gain Brave",
+    "translation": "获得勇敢特质的最大击杀数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_KillsToGainBraveMin",
+    "original": "Min KILLS to gain Brave",
+    "translation": "获得勇敢特质的最小击杀数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_KillsToGainBraveWithCowardAndPacifistMax",
+    "original": "Max DAYS to gain Brave WITH Cowardly & Pacifist / Peaceful Whimp",
+    "translation": "获得勇敢特质的最小天数 (同时有懦弱与和平主义/和平懦夫特质)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_KillsToGainBraveWithCowardAndPacifistMin",
+    "original": "Min KILLS to gain Brave WITH Cowardly & Pacifist / Peaceful Whimp",
+    "translation": "获得勇敢特质的最小击杀数 (同时有懦弱与和平主义/和平懦夫特质)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_KillsToGainBraveWithCowardMax",
+    "original": "Max KILLS to gain Brave WITH Cowardly",
+    "translation": "获得勇敢特质的最大击杀数 (同时有懦弱特质)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_KillsToGainBraveWithCowardMin",
+    "original": "Min KILLS to gain Brave WITH Cowardly",
+    "translation": "获得勇敢特质的最小击杀数 (同时有懦弱特质)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_KillsToGainBraveWithPacifistMax",
+    "original": "Max KILLS to gain Brave WITH Pacifist / Peaceful Whimp",
+    "translation": "获得勇敢特质的最大击杀数 (同时有和平主义/和平懦夫特质)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_KillsToGainBraveWithPacifistMin",
+    "original": "Min KILLS to gain Brave WITH Pacifist / Peaceful Whimp",
+    "translation": "获得勇敢特质的最小击杀数 (同时有和平主义/和平懦夫特质)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_KillsToGainDesensMax",
+    "original": "Max KILLS to gain Desensitized",
+    "translation": "获得麻木特质的最大击杀数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_KillsToGainDesensMin",
+    "original": "Min KILLS to gain Desensitized",
+    "translation": "获得麻木特质的最小击杀数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_KillsToGainDesensWithPsychoMax",
+    "original": "Max KILLS to gain Desensitized WITH Psyched Killer",
+    "translation": "获得麻木特质的最大击杀数 (同时有嗜杀特质)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_KillsToGainDesensWithPsychoMin",
+    "original": "Min KILLS to gain Desensitized WITH Psyched Killer",
+    "translation": "获得麻木特质的最小击杀数 (同时有嗜杀特质)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_SmokerSeparator",
+    "original": "____________Smoker____________",
+    "translation": "____________吸烟者特质____________",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Hepha_SmokerSeparator_tooltip",
+    "original": "This is only a line separator, checking it has no effect!",
+    "translation": "这只是一个分隔线，勾选它没有任何效果！",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BlacksmithsHammer",
+    "original": "An old and robust tool, showing signs of years of hard work at the forge.",
+    "translation": "一把古老而坚固的工具，表面留有多年锻造的痕迹。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BuildersHammer",
+    "original": "An old and reliable companion, bearing the marks of countless construction projects.",
+    "translation": "一把可靠的老伙伴，锤身上布满无数建筑工程留下的印记。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ChefsPan",
+    "original": "An old essential tool in any kitchen. <br>This well-worn pan is crafted from tungsten and has exceptional durability.",
+    "translation": "厨房必备的古老工具。<br>这款磨损严重的钨制煎锅具有非凡的耐用性。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ChefsPanHandle",
+    "original": "A well-crafted pan handle, commonly used by chefs who respect themselves.",
+    "translation": "工艺精湛的锅柄，自尊的主厨才会使用的款式。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ContractorsVest",
+    "original": "Modified and well maintained hunting vest. <br>It's featuring additional padding tailored on the inside for better protection against scratches and bites.",
+    "translation": "经过改装保养良好的狩猎背心。<br>内部加装特制衬垫，增强了对抓咬的防护。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FarmersSeedbag",
+    "original": "Remarkably well-crafted seedbag made from exquisite leather. <br>Who would take the time to make such a trivial item with such precision in these dire times?",
+    "translation": "用上等皮革精工制作的种子袋。<br>在这末世谁还会费心制作如此精致的日常用品？",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FieldMedicFannyPack",
+    "original": "An old yet well-maintained fanny pack, crafted from durable materials. <br>Tailored with extra pockets for medical supplies, ensuring easy access and better freedom of movement.",
+    "translation": "陈旧但维护良好的耐用腰包。<br>特制医疗物资口袋确保快速取用且不影响行动。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FlexTape",
+    "original": "This crafted Flex Tape can be cut into versatile Duct Tape",
+    "translation": "这种手工万能胶带可裁剪成多用途管道胶带",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HeavyWormScrew",
+    "original": "Masterfully forged heavy worm screw.<br>Can be inserted into a wrench to make it a bit heavier, but more effective in crushing the skulls of the undead.",
+    "translation": "大师锻造的重型蜗杆螺丝。<br>嵌入扳手可增加重量，更有效击碎丧尸头骨。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Jim",
+    "original": "This wriggly companion seems oddly familiar, as if he's been on many heroic adventures before.",
+    "translation": "这条蠕动的伙伴莫名眼熟，仿佛经历过无数英雄冒险。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MechanicsWrench",
+    "original": "An old, rusty, and bent wrench, reinforced in key places for added durability.<br>Can't be used as a tool due to the embedded heavy worm screw, but is very effective for bashing undead brains out.",
+    "translation": "一把老旧生锈的弯头扳手，关键部位经过加固。<br>因嵌有重型蜗杆螺丝无法作为工具使用，但砸碎丧尸脑袋效果极佳。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_OutcastBox",
+    "original": "Vintage lunchbox with a familiar hero plastered on it. <br>Perfect for carrying your midday meal, just like a hero would.",
+    "translation": "印有熟悉英雄团的古董饭盒。非常适合携带你的午餐，就像英雄那样",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ScoutsSatchel",
+    "original": "Crafted from lightweight fabric, this satchel is designed to avoid encumbering the scout, allowing for quick and agile movements during missions.",
+    "translation": "轻量化面料制成的挎包，避免妨碍侦察兵执行任务时的敏捷动作。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ScrapAngler_Vest",
+    "original": "A customized and worn vest, reinforced with salvaged metal scraps. <br>Offers reliable protection without sacrificing the practicality needed for long days of fishing.",
+    "translation": "用废金属片加固的定制旧背心。<br>在保持垂钓实用性的同时提供可靠防护。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SpecialistRadio",
+    "original": "This custom-built radio, belonging to a communication specialist, rivals military-grade two-way radios in performance. <br>Robust reliable and compact, it ensures clear and secure communication in the toughest conditions.",
+    "translation": "通讯专家专属的定制无线电，性能堪比军用设备。<br>坚固可靠且紧凑，确保最恶劣环境下的清晰通讯。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SurvivorsCrunch",
+    "original": "Made by a skilled chef from insects, sawdust, and a hint of potatoes and fruits. <br>Despite its unusual crunchy flavor, it rejuvenates the body and helps improve endurance.",
+    "translation": "由昆虫、木屑和微量土豆水果制成的生存口粮。<br>尽管口感奇特，但能恢复体力提升耐力。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ThreadsmithsKit",
+    "original": "Highly modified sewing kit with expanded storage and improved organization.",
+    "translation": "深度改装的缝纫工具包，扩展了储物空间并优化了收纳布局。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_TinkerersGloves",
+    "original": "Sturdy gloves made from thick leather and rubber, providing excellent protection and grip for intricate repairs and inventions.",
+    "translation": "厚皮革与橡胶制成的结实手套，为精密维修发明提供绝佳防护和抓握力。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_TrackersHat",
+    "original": "Sturdy hat crafted from robust leather. <br>Ideal for shielding you from the elements while navigating the wild.",
+    "translation": "结实皮革制成的坚固帽子。<br>野外行进时抵御恶劣天气的理想选择。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_TradersFannyPack",
+    "original": "An old yet well maintained fanny pack, crafted from exquisite leather. <br>Tailored with extra straps and leather pockets for enhanced capacity and better freedom of movement.",
+    "translation": "陈旧但保养精良的皮质腰包。<br>额外皮带和皮兜设计提升容量且不影响活动灵活度。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_WanderersBoots",
+    "original": "Customized for long journeys. <br>These boots feature inner and outer soles tailored for improved running performance at the cost of stomping strength.",
+    "translation": "专为长途跋涉定制。<br>内外双层鞋底设计提升奔跑性能，但会减弱踩踏力量。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_WatchmensGloves",
+    "original": "A more robust and tailored version of leather gloves. <br>Provides superior protection and durability.",
+    "translation": "加强定制的皮革手套。<br>提供卓越的保护性和耐用度。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_WoodcuttersShirt",
+    "original": "Robust and well-tailored shirt with inner padding for additional protection. <br>Perfect for those who face the dangers of the forest and the undead.",
+    "translation": "加装内衬的坚固定制衬衫。<br>专为面对森林与丧尸双重威胁者打造。",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Survivor",
+    "original": "Survivor",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_breathingTechniquefullendurance",
+    "original": "You feel that your breathing is steady again",
+    "translation": "你感觉呼吸重新变得平稳",
+    "stage": 1
+  },
+  {
+    "key": "UI_gain_Bravey",
+    "original": "Bravery fills your heart!",
+    "translation": "勇气充满你的内心！",
+    "stage": 1
+  },
+  {
+    "key": "UI_gain_Desensitized",
+    "original": "Emotions begin to fade",
+    "translation": "情感开始麻木",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_agriculturist",
+    "original": "Agriculturist",
+    "translation": "农艺师",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_blacksmith",
+    "original": "Blacksmith",
+    "translation": "铁匠",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_commsspecialist",
+    "original": "Comms Specialist",
+    "translation": "通讯专家",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_contractgun",
+    "original": "Contract Gun",
+    "translation": "雇佣枪手",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_fieldmedic",
+    "original": "Field Medic",
+    "translation": "战地医护",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_firepitchef",
+    "original": "Firepit Chef",
+    "translation": "野炊主厨",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_gearhead",
+    "original": "Gearhead",
+    "translation": "机械狂",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_outcast",
+    "original": "Outcast",
+    "translation": "流亡者",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_rancher",
+    "original": "Rancher",
+    "translation": "牧场主",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_rancher2",
+    "original": "Rancher",
+    "translation": "牧场主",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_scout",
+    "original": "Scout",
+    "translation": "侦察兵",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_scrapangler",
+    "original": "Scrap Angler",
+    "translation": "废品渔夫",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_shelterbuilder",
+    "original": "Shelter Builder",
+    "translation": "庇护所建造师",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_threadsmith",
+    "original": "Threadsmith",
+    "translation": "织匠",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_tinkerer",
+    "original": "Tinkerer",
+    "translation": "巧匠",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_tracker",
+    "original": "Tracker",
+    "translation": "追踪者",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_trademaster",
+    "original": "Trader",
+    "translation": "商人",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_unemployed",
+    "original": "Wanderer",
+    "translation": "流浪者",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_wanderer",
+    "original": "Wanderer",
+    "translation": "流浪者",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_watchmen",
+    "original": "Watchman",
+    "translation": "守卫",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_woodcutter",
+    "original": "Woodcutter",
+    "translation": "伐木工",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_unemployed",
+    "original": "Forge your own story",
+    "translation": "谱写你自己的生存篇章",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_wanderer",
+    "original": "Forge your own story",
+    "translation": "谱写你自己的生存篇章",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Agile",
+    "original": "Agile",
+    "translation": "敏捷",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_AgileDesc",
+    "original": "Nimble, quick & knows the basics of fluid movement.",
+    "translation": "身手敏捷，掌握流畅移动的基础技巧",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Agriculturist",
+    "original": "Agriculturist",
+    "translation": "农艺师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_AgriculturistDesc",
+    "original": "Expert in crop cultivation. <br>Highly skilled in managing diverse crops, their specific requirements & growing optimization.",
+    "translation": "作物种植专家<br>精通各类作物的特定需求和优化生长",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Aim1",
+    "original": "Aim Basics",
+    "translation": "射击基础",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Aim1Desc",
+    "original": "Fundamental training in aiming & shooting.",
+    "translation": "瞄准射击的基础训练",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Aim2",
+    "original": "Trained Shooter",
+    "translation": "训练射手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Aim2Desc",
+    "original": "Trained survivor in advanced aiming & shooting techniques.",
+    "translation": "掌握高级瞄准射击技巧的幸存者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Aim3",
+    "original": "Marksman",
+    "translation": "神射手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Aim3Desc",
+    "original": "Highly skilled & trained survivor. <br>Excels at precise shooting with ranged weapons.",
+    "translation": "训练有素的神枪手<br>擅长远程武器的精准射击",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_AllHailCaesar",
+    "original": "All Hail Caesar",
+    "translation": "凯撒万岁",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_AllHailCaesarDesc",
+    "original": "Apes! Together! Strong! <br>[+30% foraging bonus to firewood and stones]",
+    "translation": "猿族！团结！强大！<br>[+30% 采集柴火和石头的加成]",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Axe1",
+    "original": "Hatchet Swinger",
+    "translation": "短斧新手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Axe1Desc",
+    "original": "Survivor learning basics of hatchet combat",
+    "translation": "学习斧头战斗基础的幸存者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Axe2",
+    "original": "Axe Wielder",
+    "translation": "斧手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Axe2Desc",
+    "original": "Seasoned warrior adept in axe combat & is able to cut through both wood & undead flesh with ease.",
+    "translation": "熟练的斧战士，能轻松劈开木头和丧尸",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Axe3",
+    "original": "Axe Master",
+    "translation": "斧王",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Axe3Desc",
+    "original": "Highly skilled logger & axe handler. <br>Known for their unparalleled ability to cleave through hordes of undeads.",
+    "translation": "高超的伐木工和斧手<br>以劈开丧尸群的无双技艺闻名",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BagsAndBelts",
+    "original": "Bags and Belts",
+    "translation": "背包与腰带",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BagsAndBeltsDesc",
+    "original": "Trader who is well-versed in efficient bags and belts usage. <br>Has higher maximum carrying capacity during their travels and trades. <br>Increased maximum carrying capacity. <br>[32 at max strength]",
+    "translation": "精通高效使用背包腰带的商人<br>旅行交易时拥有更高携带容量<br>[最大力量时32kg]",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BlacksmithMaster",
+    "original": "Expert Blacksmith",
+    "translation": "铁匠大师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BlacksmithMasterDesc",
+    "original": "Can create exquisite weaponry with rare resources",
+    "translation": "能用稀有资源打造精良武器",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Blade1",
+    "original": "Machete Swinger",
+    "translation": "砍刀新手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Blade1Desc",
+    "original": "Survivor learning the art of sword combat.",
+    "translation": "学习剑术的幸存者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Blade2",
+    "original": "Sword Wielder",
+    "translation": "剑士",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Blade2Desc",
+    "original": "Seasoned warrior skilled in sword combat, adept at slicing through undead.",
+    "translation": "熟练的剑客，擅长斩切丧尸",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Blade3",
+    "original": "Samurai",
+    "translation": "武士",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Blade3Desc",
+    "original": "Masterful warrior trained in the ancient art of the blade.<br> Deadly force that elegantly slices through undead ranks with unparalleled skill & precision",
+    "translation": "精通古剑术的大师<br>优雅精准地斩切丧尸群",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Bleeder",
+    "original": "Bleeder",
+    "translation": "易出血体质",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BleederDesc",
+    "original": "Wounds bleed excessively, heightening their severity and endangering survival. <br>[+100% damage from bleeding]",
+    "translation": "伤口出血严重，加剧伤势危及生存<br>[出血伤害+100%]",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Blunt1",
+    "original": "Club Initiate",
+    "translation": "长钝器新手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Blunt1Desc",
+    "original": "Survivor learning basics of long blunt combat",
+    "translation": "学习长钝器战斗基础的幸存者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Blunt2",
+    "original": "Crowbar Specialist",
+    "translation": "撬棍专家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Blunt2Desc",
+    "original": "Skilled in long blunt combat, adept at breaking through obstacles & undead.",
+    "translation": "长钝器好手，擅长突破障碍和击杀丧尸",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Blunt3",
+    "original": "Demolisher",
+    "translation": "破坏者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Blunt3Desc",
+    "original": "Powerful fighter wielding long blunt weapons, bulldozes through undead hordes effortlessly.",
+    "translation": "挥舞长钝器的强力战士，轻松碾压丧尸群",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BookLover",
+    "original": "Book Lover",
+    "translation": "书迷",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BookLoverDesc",
+    "original": "This survivor treasures two well-preserved books, one of the few really rare finds in the apocalypse.",
+    "translation": "这位幸存者珍藏两本保存完好的书籍，是末日中难得的发现",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BrittleBody",
+    "original": "Brittle Body",
+    "translation": "脆弱身躯",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BrittleBodyDesc",
+    "original": "Feels like every step is an effort, and every lift a strain.",
+    "translation": "每走一步都很费力，每次举起都是负担",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ChronicPain",
+    "original": "Chronic Pain",
+    "translation": "慢性疼痛",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ChronicPainDesc",
+    "original": "Constant pain at night plagues this survivor, making their daily life uncomfortable. <br>Painkillers are crucial. <br>[Receives random pain levels nightly, ranging from \\\"Pain\\\" to \\\"Severe Pain\\\" (rarely \\\"Agony\\\")]",
+    "translation": "夜间持续疼痛困扰着这位幸存者，让日常生活不适<br>止痛药至关重要<br>[每晚随机产生\"疼痛\"至\"剧痛\" (偶有\"极度痛苦\")]",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_CoffeeLover",
+    "original": "Coffee Lover",
+    "translation": "咖啡爱好者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_CoffeeLoverDesc",
+    "original": "Treasures a rare find: a pack of premium coffee. <br>A precious commodity in the apocalypse.",
+    "translation": "珍视稀有发现：一包精品咖啡<br>末日中的珍贵商品",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ComicGeek",
+    "original": "Comic Geek",
+    "translation": "漫画迷",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ComicGeekDesc",
+    "original": "True comic lover at heart, treasures two well-preserved exemplars.",
+    "translation": "真正的漫画爱好者，珍藏两本保存完好的漫画",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_CommSpecialist",
+    "original": "Radio Technician",
+    "translation": "无线电技师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_CommSpecialistDesc",
+    "original": "Highly skilled in operation, crafting & maintenance of communication devices. <br>Proficient at establishing contact and surveilling frequencies.",
+    "translation": "精通通讯设备的操作、制作和维护<br>擅长建立联系和监听频率",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Cook3",
+    "original": "Firepit Chef",
+    "translation": "野炊主厨",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Cook3Desc",
+    "original": "Knows recipes from pre fall & how to decently fry a fresh rat ",
+    "translation": "掌握灾前食谱，擅长料理新鲜老鼠",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Cooking1",
+    "original": "Amateur Cook",
+    "translation": "业余厨师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Cooking1Desc",
+    "original": "Skilled at making meals that won't kill you.... instantly. <br>Consider it a culinary survival test.",
+    "translation": "能做吃了不会立刻致死的饭菜<br>就当是烹饪生存测试吧",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_DislikesHeavyLoad",
+    "original": "Dislikes Heavy Load",
+    "translation": "厌恶重负",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_DislikesHeavyLoadDesc",
+    "original": "Carrying too much makes this survivor gradually stressed. <br>[+Stress if over 80% of the max carry capacity]",
+    "translation": "携带过多物品会让这位幸存者逐渐产生压力<br>[超过最大携带量80%时增加压力]",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_DrunkenMaster",
+    "original": "Drunken Master",
+    "translation": "醉拳大师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_DrunkenMasterDesc",
+    "original": "Survivor who uses intoxication to enhance combat. <br>However each undead defeated brings them closer to sobriety. <br>[+25% DMG while being drunk]",
+    "translation": "借酒助战的幸存者<br>但每击杀一个丧尸都会让他们更清醒<br>[醉酒时+25%伤害]",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Elect1",
+    "original": "Electrical Apprentice",
+    "translation": "电工学徒",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Elect1Desc",
+    "original": "Has basic knowledge of electrical systems.",
+    "translation": "掌握电气系统基础知识",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Elect2",
+    "original": "Electrical Specialist",
+    "translation": "电气专家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Elect2Desc",
+    "original": "Intermediate skill in electrical systems <br>Proficient in repairing complex circuits & electrical devices.",
+    "translation": "电气系统中级技能<br>擅长维修复杂电路和电器设备",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_EngineBuilder",
+    "original": "Engine Builder",
+    "translation": "引擎建造师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_EngineBuilderDesc",
+    "original": "Highly skilled mechanic. <br>Knows the maintenance & repair of all vehicle models.",
+    "translation": "高级机械师<br>精通所有车型的维护与修理",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Farm2",
+    "original": "Planter",
+    "translation": "种植者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Farm2Desc",
+    "original": "Highly advanced understanding of crop cultivation <br> Knowledgeable in diverse crops & their specific needs for optimal growth.",
+    "translation": "精通作物栽培<br>了解各类作物特定需求以实现最优生长",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Farm3",
+    "original": "Harvester",
+    "translation": "收割者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Farm3Desc",
+    "original": "Advanced understanding of crop cultivation <br> Knowledgeable in diverse crops & their specific needs for optimal growth.",
+    "translation": "作物栽培高级知识<br>了解各类作物特定需求以实现最优生长",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_FieldMedic",
+    "original": "Field Medic",
+    "translation": "战地医护",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_FieldMedicDesc",
+    "original": "Veteran in emergency care, very experienced in diagnosing & treating injuries & illnesses. <br>Adept at using whatever's on hand to provide effective medical aid in the field.",
+    "translation": "急救老手，擅长诊断治疗伤病<br>精于就地取材提供有效医疗援助",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Fishing1",
+    "original": "Spear Fisher",
+    "translation": "鱼叉手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Fishing1Desc",
+    "original": "Skilled in spearfishing techniques.",
+    "translation": "掌握鱼叉捕鱼技术",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Fishing2",
+    "original": "Expert Angler",
+    "translation": "钓鱼专家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Fishing2Desc",
+    "original": "Survivor with advanced fishing proficiency. <br>Adept at catching a variety of fish with specialized techniques & equipment.",
+    "translation": "拥有高级钓鱼技巧的幸存者<br>能用专业技术和装备捕获各种鱼类",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_FlexTaper",
+    "original": "Flex Taper",
+    "translation": "万能胶带专家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_FlexTaperDesc",
+    "original": "Knows how to create the ultimate Flex Tape.",
+    "translation": "懂得制作终极万能胶带",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Forage1",
+    "original": "Nature Seeker",
+    "translation": "自然探索者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Forage1Desc",
+    "original": "Keen observer of the natural world.",
+    "translation": "自然界的敏锐观察者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Forage2",
+    "original": "Wilderness Warden",
+    "translation": "荒野守护者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Forage2Desc",
+    "original": "Experienced in navigating diverse terrains and environments.",
+    "translation": "擅长在不同地形环境中穿行",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Forage3",
+    "original": "Wilderness Sage",
+    "translation": "荒野智者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Forage3Desc",
+    "original": "Master of finding ressources in the wild <br>Posses highly advanced knowledge of flora & fauna, able to sustain themselves within the wilderness.",
+    "translation": "野外觅食大师<br>拥有极其丰富的动植物知识，能在荒野中自给自足",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_FrogFriend",
+    "original": "Frog Companion",
+    "translation": "青蛙伙伴",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_FrogFriendDesc",
+    "original": "Welcomes a trusty frog friend into your company, providing companionship as you traverse the world.",
+    "translation": "与可靠的青蛙朋友结伴同行，为旅途增添陪伴",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Guardsmen",
+    "original": "Guardsmen",
+    "translation": "守卫",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_GuardsmenDesc",
+    "original": "Hardened survivor. <br>Skilled in perimeter defending against both undead & living threats.",
+    "translation": "硬派幸存者<br>擅长防御丧尸和活体威胁的围攻",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Hoat_CouchPotato",
+    "original": "Couch Potato",
+    "translation": "沙发土豆",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Hoat_CouchPotatoDesc",
+    "original": "Always lazy and weak, this survivor has spent more time on the couch than anywhere else. <br>How they survived this long is anyone's guess.",
+    "translation": "总是懒惰虚弱，在沙发上度过的时间比哪儿都多<br>能活到现在真是个谜",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_InsectHunter",
+    "original": "Insect Hunter",
+    "translation": "昆虫猎手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_InsectHunterDesc",
+    "original": "An uncanny knack for spotting insects, this survivor can find bugs where others see none. <br>Increased chances of finding insects in the wilderness. <br>[+30% foraging bonus for insects & fishbait]",
+    "translation": "善于发现昆虫的独特天赋<br>增加在野外发现昆虫的几率<br>[+30%采集昆虫和鱼饵加成]",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_KillerEcstasy",
+    "original": "Psyched Killer",
+    "translation": "嗜杀成性",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_KillerEcstasyDesc",
+    "original": "Every kill fills you with a rush of excitement, boosting happiness & lowering your boredom. <br>However, the intense thrill makes you sweat more than usual.",
+    "translation": "每次击杀都让你兴奋不已，提升快乐值降低无聊感<br>但强烈的刺激让你比平时更易出汗",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Lifter",
+    "original": "Heavy Lifter",
+    "translation": "大力士",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_LifterDesc",
+    "original": "Comfortable carrying more than most, this survivor sees every additional load as training. <br>Increased maximum carrying capacity. <br>[27kg at max strength]",
+    "translation": "比常人更能负重，视每次负重为训练<br>增加最大携带容量<br>[最大力量时27kg]",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_LightLoadLover",
+    "original": "Light Load Lover",
+    "translation": "喜爱轻装",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_LightLoadLoverDesc",
+    "original": "This survivor finds happiness and stress relief when carrying a light load, preferring agility and freedom over heavy burdens. <br>[+Stress relief & happiness if under 30% of the max carry capacity]",
+    "translation": "轻装让这位幸存者感到快乐和解压，偏好灵活自由而非沉重负担<br>[低于最大携带量30%时缓解压力和增加快乐值]",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_LightweightTraveler",
+    "original": "Lightweight Traveler",
+    "translation": "轻装旅者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_LightweightTravelerDesc",
+    "original": "Uncomfortable with carrying too much, this survivor shies away from excessive loads. <br>Reduced maximum carrying capacity. <br>[15kg at max strength]",
+    "translation": "不堪重负，回避携带过多物品<br>降低最大携带容量<br>[最大力量时15kg]",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_LittleBuddy",
+    "original": "Little Buddy",
+    "translation": "小伙伴",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_LittleBuddyDesc",
+    "original": "This survivor is never without their beloved Spiffo doll, their closest companion in a harsh world. <br> Losing Spiffo would be the most awful thing that could happen to this survivor. <br>[Small boost to stress, boredom, and unhappiness when Spiffo is in inventory, but don't you dare lose Spiffo...You will regret it]",
+    "translation": "这位幸存者永远带着心爱的Spiffo玩偶，残酷世界中最亲密的伙伴<br>失去Spiffo将是最可怕的事<br>[携带Spiffo时小幅缓解压力、无聊和不快乐，但千万别弄丢Spiffo...否则后果严重]",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Lumberjack",
+    "original": "Lumberjack",
+    "translation": "伐木工",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_LumberjackDesc",
+    "original": "An expert in timber harvesting and preparing wood. <br>Skilled in felling trees, the undead and the living.",
+    "translation": "木材采伐和处理专家<br>同样擅长砍倒树木、丧尸和活人",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Maint1",
+    "original": "Basic Maintenance",
+    "translation": "基础维护",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Maint1Desc",
+    "original": "Knowledge of basic usage of glue & duct tape.",
+    "translation": "掌握胶水和管道胶带的基本用法",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Maint2",
+    "original": "Advanced Maintenance",
+    "translation": "高级维护",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Maint2Desc",
+    "original": "Knowledge of advanced equipment repairs & basic optimization.",
+    "translation": "精通设备维修和基础优化",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mechanics3",
+    "original": "Trained Mechanic",
+    "translation": "训练机械师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mechanics3Desc",
+    "original": "Advanced knowledge in vehicle repair",
+    "translation": "掌握车辆维修高级知识",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mechanics4",
+    "original": "Expert Mechanic",
+    "translation": "机械专家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mechanics4Desc",
+    "original": "Specialist in automotive machinery. <br>Highly skilled in building & maintaining vehicle systems if provided reference material.",
+    "translation": "汽车机械专家<br>若有参考资料，能高超地建造维护车辆系统",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Medic2",
+    "original": "Medical Assistant",
+    "translation": "医疗助理",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Medic2Desc",
+    "original": "Proficient in basic medical care <br>Skilled in treating injuries, illnesses, & first aid.",
+    "translation": "掌握基础医疗护理<br>擅长处理伤病和急救",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Medic3",
+    "original": "Medical Specialist",
+    "translation": "医疗专家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Medic3Desc",
+    "original": "Expert in comprehensive medical care. <br>Highly skilled in diagnosing & treating injuries, illnesses & conditions effectively.",
+    "translation": "全面医疗护理专家<br>高超的诊断治疗伤病能力",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Metal1",
+    "original": "Welder Apprentice",
+    "translation": "焊工学徒",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Metal1Desc",
+    "original": "Has Basic understanding of metalworking",
+    "translation": "掌握金属加工基础知识",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Metal2",
+    "original": "Welder Specialist",
+    "translation": "焊接专家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Metal2Desc",
+    "original": "Advanced skill in metalworking. <br>Proficient in shaping, joining & repairing metal.",
+    "translation": "金属加工高级技能<br>擅长成型、连接和修复金属",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Metal3",
+    "original": "Welder Expert",
+    "translation": "焊接大师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Metal3Desc",
+    "original": "Expert in metalworking techniques. <br>Highly skilled in forging & fabricating intricate metal structures using advanced welding methods.",
+    "translation": "金属加工技术专家<br>精通使用先进焊接方法锻造复杂金属结构",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_MushroomGatherer",
+    "original": "Mushroom Gatherer",
+    "translation": "采菇人",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_MushroomGathererDesc",
+    "original": "Survivor with a keen eye for spotting fungi. <br>However, they lack knowledge of whether the mushrooms they find are edible or poisonous.<br>[+30% foraging bonus to mushrooms]",
+    "translation": "善于发现菌类的幸存者<br>但无法辨别采集的蘑菇是否有毒<br>[+30%采集蘑菇加成]",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Nudist",
+    "original": "Nudist",
+    "translation": "裸体主义者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_NudistDesc",
+    "original": "Prefers the freedom of no clothing. Increases happiness when unclothed but causes discomfort when wearing clothes. <br>[Backpacks, shoes, watches, and all \\\"Accessory\\\" type items do not count as clothing]",
+    "translation": "偏好无拘无束的裸体状态。不穿衣服增加快乐值，穿衣服则造成不适<br>[背包、鞋子、手表和所有\"配件\"类物品不计为衣服]",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Peaceful",
+    "original": "Peaceful Whimp",
+    "translation": "和平懦夫",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_PeacefulDesc",
+    "original": "Each zombie kill brings a wave of unease, making you unhappier & more stressed. <br>What if there are alive and just trapped inside their minds?",
+    "translation": "每次击杀丧尸都会带来不安，让你更不快乐更紧张<br>万一他们还活着，只是被困在自己脑海里呢？",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_QuietMovement",
+    "original": "Quiet Movement",
+    "translation": "无声行动",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_QuietMovementDesc",
+    "original": "Survivor who prefers moving quietly.",
+    "translation": "偏好悄无声息行动的幸存者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Rancher",
+    "original": "Rancher",
+    "translation": "牧场主",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_RancherDesc",
+    "original": "Knows the rhythm of life and death on the farm. <br>Proficient in tending livestock and processing them for essential supplies in harsh times.",
+    "translation": "深谙农场生死轮回<br>擅长饲养牲畜并在艰难时期加工成必需品",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Reload1",
+    "original": "Novice Reloader",
+    "translation": "装弹新手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Reload1Desc",
+    "original": "Fundamental knowledge of firearm reloading.",
+    "translation": "掌握枪械装弹基础知识",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Reload2",
+    "original": "Advanced Reloader",
+    "translation": "高级装弹手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Reload2Desc",
+    "original": "Experienced survivor in firearm reloading. <br> Proficient at quicker & smoother reloads under pressure.",
+    "translation": "经验丰富的装弹手<br>能在压力下更快更顺滑地装弹",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Reload3",
+    "original": "Master Reloader",
+    "translation": "装弹大师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Reload3Desc",
+    "original": "Highly proficient in firearm reloading. <br> Executes lightning-fast reloads, minimizing downtime in combat.",
+    "translation": "装弹技艺炉火纯青<br>闪电般快速装弹，最大限度减少战斗间隙",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ScrapAngler",
+    "original": "Scrap Angler",
+    "translation": "废品渔夫",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ScrapAnglerDesc",
+    "original": "An expert in fishing with a shallow understanding of makeshift metalworking.<br>Utilizing salvaged materials, they craft and maintain their own fishing gear, transforming scrap into fishing tools.",
+    "translation": "钓鱼专家兼初级金属工匠<br>利用废料制作维护渔具，变废为宝",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Sew1",
+    "original": "Skilled Sewer",
+    "translation": "缝纫好手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Sew1Desc",
+    "original": "Intermediate skill in tailoring.",
+    "translation": "缝纫中级技能",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Sew2",
+    "original": "Master Sewer",
+    "translation": "缝纫大师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Sew2Desc",
+    "original": "Expert in tailoring techniques <br>Highly skilled in designing and crafting clothing & utilizing advanced sewing skills.",
+    "translation": "缝纫技术专家<br>擅长设计制作服装，缝纫技艺高超",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ShelterBuilder",
+    "original": "Shelter Builder",
+    "translation": "庇护所建造师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ShelterBuilderDesc",
+    "original": "Mastery in carpentry and construction. <br>Renowned for crafting sturdy & functional shelters, structures & fortifications.",
+    "translation": "木工与建筑大师<br>以建造坚固实用的庇护所和防御工事闻名",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ShortBlade1",
+    "original": "Dagger Initiate",
+    "translation": "短刃新手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ShortBlade1Desc",
+    "original": "Survivor learning basics of knife combat.",
+    "translation": "学习匕首战斗基础的幸存者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ShortBlade2",
+    "original": "Knife Specialist",
+    "translation": "匕首专家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ShortBlade2Desc",
+    "original": "Seasoned warrior skilled in knife combat, adept at silently killing undeads.",
+    "translation": "熟练的匕首战士，擅长无声击杀丧尸",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ShortBlade3",
+    "original": "Knife Master",
+    "translation": "匕首大师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ShortBlade3Desc",
+    "original": "Masterful fighter wielding knifes. <br>Strikes with deadly precision, swiftly taking down undead & living foes.",
+    "translation": "匕首战斗大师<br>出手精准致命，快速解决丧尸和活体敌人",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ShortBlunt1",
+    "original": "Bludgeon Initiate",
+    "translation": "钝器新手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ShortBlunt1Desc",
+    "original": "Survivor learning basics of blunt combat.",
+    "translation": "学习钝器战斗基础的幸存者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ShortBlunt2",
+    "original": "Baton Specialist",
+    "translation": "警棍专家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ShortBlunt2Desc",
+    "original": "Seasoned warrior skilled in blunt combat, adept at taking down obstacles & undead.",
+    "translation": "熟练的钝器战士，擅长击倒障碍物和丧尸",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ShortBlunt3",
+    "original": "Juggernaut",
+    "translation": "碾压者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ShortBlunt3Desc",
+    "original": "Brute force in the field, this fighter wields blunt weapons with unmatched power, smashing through undead hordes with ease.",
+    "translation": "战场上的蛮力存在，挥舞钝器所向披靡，轻松粉碎丧尸群",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Shunned",
+    "original": "Shunned One",
+    "translation": "被放逐者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ShunnedDesc",
+    "original": "An outcast among survivors, ostracized for reasons unknown or misunderstood by others.",
+    "translation": "幸存者中的异类，因未知或误解的原因被排斥",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_SoftWalker",
+    "original": "Soft Walker",
+    "translation": "轻盈步伐",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_SoftWalkerDesc",
+    "original": "Moves with near silence, making it hard for enemies to detect.",
+    "translation": "移动近乎无声，敌人难以察觉",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Spear1",
+    "original": "Spear Initiate",
+    "translation": "长矛新手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Spear1Desc",
+    "original": "Survivor learning the art of spear combat.",
+    "translation": "学习长矛战斗基础的幸存者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Spear2",
+    "original": "Spear Specialist",
+    "translation": "长矛专家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Spear2Desc",
+    "original": "Seasoned warrior skilled in spear combat. <br> Adept at thrusting through & piercing undead.",
+    "translation": "熟练的长矛手<br>擅长刺穿丧尸",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Spear3",
+    "original": "Spear Master",
+    "translation": "长矛大师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Spear3Desc",
+    "original": "Masterful fighter wielding spears. <br>Perfectly maintains distance, while skewering undead with precision & agility.",
+    "translation": "长矛战斗大师<br>完美保持距离，精准敏捷地刺穿丧尸",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Sprinter",
+    "original": "Sprinter",
+    "translation": "短跑健将",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_SprinterDesc",
+    "original": "Finds joy and relief in sprinting. <br>[Slowly gains happiness and reduces boredom while sprinting]",
+    "translation": "在冲刺中找到快乐和解脱<br>[冲刺时缓慢增加快乐值并减少无聊感]",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_StressEater",
+    "original": "Stress Eater",
+    "translation": "压力进食者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_StressEaterDesc",
+    "original": "Feels hungry whenever stressed, leading to increased food consumption during stressful times. <br>[Slowly Increases hunger level to \\\"Hungry\\\" when under stress]",
+    "translation": "压力大时容易感到饥饿，导致压力期间食物消耗增加<br>[压力状态下饥饿值会缓慢升至\"饥饿\"水平]",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Thanathophobic",
+    "original": "Thanathophobic",
+    "translation": "死亡恐惧症",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ThanathophobicDesc",
+    "original": "Intense fear of death causing the survivor constant stress when injured. <br>[Gains constant stress up to \\\"Agitated\\\" when under 90% HP]",
+    "translation": "对死亡的强烈恐惧让受伤时持续产生压力<br>[生命值低于90%时压力值会持续升至\"焦躁\"水平]",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ThreadSmith",
+    "original": "Thread Smith",
+    "translation": "织匠大师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ThreadSmithDesc",
+    "original": "Master of the needle and thread & is known for their unparalleled skill in tailoring. <br>Very experienced at crafting intricate garments and textile creations.",
+    "translation": "针线活大师<br>擅长制作精美服装和纺织品",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Tracker",
+    "original": "Tracker",
+    "translation": "追踪者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_TrackerDesc",
+    "original": "Survivor with special tracking skills, able to read the signs of the wilderness. <br> Whether it's following the trail of prey or tracking the movements of other survivors, their expertise is highly advanced.",
+    "translation": "拥有特殊追踪技能的幸存者<br>无论是追踪猎物还是其他幸存者都技艺高超",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Trader",
+    "original": "Trader",
+    "translation": "商人",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_TraderDesc",
+    "original": "Resourceful merchant navigating through dangerous places, seeking profit amidst the chaos.",
+    "translation": "在危险之地穿梭的机灵商人，在混乱中寻求利益",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_TrainedGunman",
+    "original": "Trained Gunman",
+    "translation": "训练有素的枪手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_TrainedGunmanDesc",
+    "original": "Masterful skilled fighter in firearm handling & tactics. <br> Proficient with various firearms for effective combat against undead & living threats.",
+    "translation": "精通枪械使用与战术<br>擅长使用各类枪械有效对抗丧尸和活体威胁",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Trap1",
+    "original": "Trap Setter",
+    "translation": "陷阱设置者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Trap1Desc",
+    "original": "Has basic understanding of traps to catch small game.",
+    "translation": "掌握捕捉小动物的基础陷阱知识",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Trap2",
+    "original": "Trap Specialist",
+    "translation": "陷阱专家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Trap2Desc",
+    "original": "Proficient in setting snares & simple traps.",
+    "translation": "擅长设置圈套和简单陷阱",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Trap3",
+    "original": "Trap Expert",
+    "translation": "陷阱大师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Trap3Desc",
+    "original": "Expert in trapping craft & setup. <br>Capable of designing & deploying sophisticated traps to catch elusive prey.",
+    "translation": "陷阱工艺专家<br>能设计布置复杂陷阱捕捉狡猾猎物",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Vern",
+    "original": "Vern",
+    "translation": "维恩之道",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_VernDesc",
+    "original": "Embrace the Vern way! <br>Vern hates guns and everything that comes with it.",
+    "translation": "信奉维恩之道！<br>维恩憎恶枪支及其相关的一切",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Wanderer",
+    "original": "Wanderer",
+    "translation": "流浪者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_WandererDesc",
+    "original": "Lone traveler, weaving their own tale in a harsh world teeming with threats.",
+    "translation": "孤独旅人，在危机四伏的世界书写自己的故事",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_WineLover",
+    "original": "Wine Lover",
+    "translation": "红酒爱好者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_WineLoverDesc",
+    "original": "Treasures a rare find: a fine bottle of wine & a delicate wine glass. <br>A really rare commodity in the apocalypse.",
+    "translation": "珍视稀有发现：一瓶美酒和精致酒杯<br>末日中极其罕见的商品",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Wood1",
+    "original": "Woodwork Novice",
+    "translation": "木工新手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Wood1Desc",
+    "original": "Basic carpentry skills.",
+    "translation": "基础木工技能",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Wood2",
+    "original": "Skilled Carpenter",
+    "translation": "熟练木匠",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Wood2Desc",
+    "original": "Advanced carpentry knowledge.<br> Proficient in building sturdy structures & furniture.",
+    "translation": "高级木工知识<br>擅长建造坚固结构和家具",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Wood3",
+    "original": "Expert Carpenter",
+    "translation": "专家木匠",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Wood3Desc",
+    "original": "Expert in carpentry <br>Adept at repurposing salvaged materials to create durable constructions.",
+    "translation": "木工专家<br>善于利用回收材料打造耐用建筑",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_breathingTechnique",
+    "original": "Seiza Breathing",
+    "translation": "静坐呼吸法",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_breathingTechniqueDesc",
+    "original": "Survivor who has mastered a special breathing technique, allowing them to recover from exhaustion faster while sitting on the ground. <br>[+25% endurance recovery bonus while sitting]",
+    "translation": "掌握特殊呼吸技巧的幸存者，坐地时能更快恢复体力<br>[+25%坐地时耐力恢复加成]",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_tinkerer2",
+    "original": "Tinkerer",
+    "translation": "巧匠",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_tinkerer2Desc",
+    "original": "The go-to tech guru: adept at repairing gadgets & knows how to craft special explosives.",
+    "translation": "技术达人：擅长修理设备，懂得制作特殊爆炸物",
+    "stage": 1
+  }
+]

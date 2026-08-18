@@ -1,0 +1,698 @@
+[
+  {
+    "key": "ContextMenu_RollDownSleeves",
+    "original": "Unroll Sleeves",
+    "translation": "放下袖子",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RollUpSleeves",
+    "original": "Roll up Sleeves",
+    "translation": "卷起袖子",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_TuckIn",
+    "original": "Tuck In",
+    "translation": "塞入",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_TuckOut",
+    "original": "Tuck Out",
+    "translation": "扯出",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_VestClose",
+    "original": "Close Vest",
+    "translation": "关闭背心",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_VestOpen",
+    "original": "Open Vest",
+    "translation": "敞开背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_ANAT",
+    "original": "Assault Backpack",
+    "translation": "突击背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_BOOT_1",
+    "original": "Iron Ranger Boots",
+    "translation": "铁制巡游靴",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Bomber",
+    "original": "Bomber Jacket",
+    "translation": "飞行员夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_CAPARM_1",
+    "original": "Woodland Army Cap",
+    "translation": "丛林军用帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_CAPARM_2",
+    "original": "Urban Army Cap",
+    "translation": "城市军用帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_CAPARM_3",
+    "original": "Desert Army Cap",
+    "translation": "沙漠军用帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_CAPARM_4",
+    "original": "Patrol Cap",
+    "translation": "橄榄绿巡逻帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_CropTop",
+    "original": "Crop Top",
+    "translation": "露脐装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_CropTop_White",
+    "original": "Crop Top",
+    "translation": "露脐装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Glasses_1",
+    "original": "Welder Goggles",
+    "translation": "焊工护目镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Glasses_2",
+    "original": "Prescription Aviators",
+    "translation": "飞行员护目镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Glasses_3",
+    "original": "Librarian Glasses",
+    "translation": "图书管理员眼镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_HR",
+    "original": "Field Backpack",
+    "translation": "野外背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_KOF1",
+    "original": "V-Neck Sweater",
+    "translation": "V领毛衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_KOF2",
+    "original": "Cold-Shoulder Sweater",
+    "translation": "露肩毛衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_KOMB",
+    "original": "Worker Coveralls",
+    "translation": "工人工作服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_KOS",
+    "original": "Biker Jacket",
+    "translation": "机车夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Kurtk_1",
+    "original": "Winter Coat",
+    "translation": "冬大衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Kurtk_10",
+    "original": "Chesterfield Coat",
+    "translation": "切斯特菲尔德外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Kurtk_10OP",
+    "original": "Chesterfield Coat",
+    "translation": "切斯特菲尔德外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Kurtk_2",
+    "original": "Trench Coat",
+    "translation": "风衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Kurtk_3",
+    "original": "Duster",
+    "translation": "防尘服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Kurtk_4",
+    "original": "Work Jacket",
+    "translation": "工作夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Kurtk_5",
+    "original": "Cardigan Sweater",
+    "translation": "开衫毛衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Kurtk_5OP",
+    "original": "Cardigan Sweater",
+    "translation": "开衫毛衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Kurtk_6",
+    "original": "Samurai Bomber Jacket",
+    "translation": "武士飞行员夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Kurtk_6OP",
+    "original": "Samurai Bomber Jacket",
+    "translation": "武士飞行员夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Kurtk_7",
+    "original": "Classic Cloak",
+    "translation": "经典斗篷",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Kurtk_7OP",
+    "original": "Classic Cloak",
+    "translation": "经典斗篷",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Kurtk_7_1",
+    "original": "Detective Trench Coat",
+    "translation": "侦探风衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Kurtk_7_1OP",
+    "original": "Detective Trench Coat",
+    "translation": "侦探风衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Kurtk_8",
+    "original": "Fuzzy Coat",
+    "translation": "毛绒大衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Kurtk_8OP",
+    "original": "Fuzzy Coat",
+    "translation": "毛绒大衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Kurtk_9",
+    "original": "Tactical Coat with Hood",
+    "translation": "连帽战术外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Kurtk_9OP",
+    "original": "Tactical Coat with Hood",
+    "translation": "连帽战术外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_LIF1",
+    "original": "Straps Bra",
+    "translation": "肩带文胸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_LIF1_1",
+    "original": "White Straps Bra",
+    "translation": "肩带文胸 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_LIF2",
+    "original": "Sports Bra",
+    "translation": "运动文胸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_LIF3",
+    "original": "Leia Brazzier",
+    "translation": "莱娅内衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_OHI_1",
+    "original": "Designer Eyes Glasses",
+    "translation": "设计师眼镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_OHI_2",
+    "original": "Cat Eye Glasses",
+    "translation": "猫眼眼镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_OHI_3",
+    "original": "Brow Bar Perscription Aviators",
+    "translation": "飞行员护目镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_OHI_4",
+    "original": "Perscription Glasses",
+    "translation": "飞行员护目镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_OHI_5",
+    "original": "Horn Rimmed Eye Glasses",
+    "translation": "牛角框眼镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_OHI_6",
+    "original": "Shutter Glasses",
+    "translation": "拖镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_OHI_7",
+    "original": "Super Cat Eye Glasses",
+    "translation": "超级猫眼眼镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_OHI_8",
+    "original": "Bifocal Glasses",
+    "translation": "双光眼镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_PAN",
+    "original": "Running Shorts",
+    "translation": "跑步短裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_PAN_2",
+    "original": "Two-Piece Bottoms",
+    "translation": "比基尼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_PAN_3",
+    "original": "White Two-Piece Bottoms",
+    "translation": "比基尼 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_PAN_4",
+    "original": "Two-Piece Bottoms",
+    "translation": "比基尼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_PAN_5",
+    "original": "Thong",
+    "translation": "丁字裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_PAN_6",
+    "original": "G-String Thong",
+    "translation": "丁字裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_PAN_7",
+    "original": "Bananna Hammock",
+    "translation": "男士比基尼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_RUB",
+    "original": "Long Jacket",
+    "translation": "长外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_RUBOP",
+    "original": "Long Jacket",
+    "translation": "长外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_RUKSAK",
+    "original": "Hunting Backpack",
+    "translation": "狩猎背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_RUKSAK1",
+    "original": "Old tourist backpack",
+    "translation": "老式旅游背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_RUKSAK2",
+    "original": "SPOSN Tortilla Backpack",
+    "translation": "SPOSN玉米饼背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Ras_army",
+    "original": "Bank Robber Chest Rig",
+    "translation": "银行劫匪背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Ras_ohota",
+    "original": "Tactical Combat Unloading Vest",
+    "translation": "战术背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_SHO1",
+    "original": "Thigh-high Socks",
+    "translation": "长筒袜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_SK1",
+    "original": "One-piece Swimsuit",
+    "translation": "连体泳衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_SP1",
+    "original": "Wind Breaker",
+    "translation": "冲锋衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_SP1OP",
+    "original": "Wind Breaker",
+    "translation": "冲锋衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_SP2",
+    "original": "Tracksuit Pants",
+    "translation": "运动裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_ST2",
+    "original": "Cargo Pants",
+    "translation": "工装裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_ST3",
+    "original": "Bellbottoms",
+    "translation": "喇叭裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_ST4",
+    "original": "Mini Skirt",
+    "translation": "迷你裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_ST5",
+    "original": "Mini Skirt",
+    "translation": "迷你裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Sumk_1M_L",
+    "original": "Medical Bag",
+    "translation": "医疗包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Sumk_1M_R",
+    "original": "Medical Bag",
+    "translation": "医疗包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Sumk_1_L",
+    "original": "Courier Bag",
+    "translation": "快递包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Sumk_1_R",
+    "original": "Courier Bag",
+    "translation": "快递包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Sumk_2_L",
+    "original": "Multi-Person Trauma Kit",
+    "translation": "多人创伤应急包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Sumk_2_R",
+    "original": "Multi-Person Trauma Kit",
+    "translation": "多人创伤应急包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Sumk_3_L",
+    "original": "Messanger Bag",
+    "translation": "斜挎包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Sumk_3_R",
+    "original": "Messanger Bag",
+    "translation": "斜挎包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Sumk_4_L",
+    "original": "Book Bag",
+    "translation": "书袋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Sumk_4_R",
+    "original": "Book Bag",
+    "translation": "书袋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Sumk_5_L",
+    "original": "Documents Case",
+    "translation": "文件盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Sumk_5_R",
+    "original": "Documents Case",
+    "translation": "文件盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Sumk_6",
+    "original": "Tactical Belt",
+    "translation": "战术腰带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Sumk_7_L",
+    "original": "Drop Leg Pouch",
+    "translation": "左腿包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Sumk_7_R",
+    "original": "Drop Leg Pouch",
+    "translation": "右腿包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Sumk_8",
+    "original": "Military Fanny Pack",
+    "translation": "军用腰包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Sumk_8P",
+    "original": "Military Fanny Pack",
+    "translation": "军用腰包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Trousers_CamoDesert",
+    "original": "Military Desert Camo Pants",
+    "translation": "军用沙漠迷彩裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Trousers_CamoDesert2",
+    "original": "Military Desert Camo Pants",
+    "translation": "军用沙漠迷彩裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Trousers_CamoGreen",
+    "original": "Woodland Camo Pants",
+    "translation": "林地迷彩裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Trousers_CamoGreen2",
+    "original": "Woodland Camo Pants",
+    "translation": "林地迷彩裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Trousers_CamoUrban",
+    "original": "Military Urban Camo Pants",
+    "translation": "军用城市迷彩裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Trousers_CamoUrban2",
+    "original": "Military Urban Camo Pants",
+    "translation": "军用城市迷彩裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Trousers_Worker",
+    "original": "Carhartt Dungarees",
+    "translation": "卡哈特工装裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Vest_Foreman",
+    "original": "Foreman Vest",
+    "translation": "工头背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Vest_ForemanOPEN",
+    "original": "Foreman Vest",
+    "translation": "工头背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Vest_HighViz",
+    "original": "High Visibility Vest",
+    "translation": "高能见度背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Vest_HighVizOPEN",
+    "original": "High Visibility Vest",
+    "translation": "高能见度背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Vest_Hunting_Camo",
+    "original": "Camo Hunting Vest",
+    "translation": "迷彩狩猎背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Vest_Hunting_CamoGreen",
+    "original": "Green Camo Hunting Vest",
+    "translation": "绿色迷彩狩猎背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Vest_Hunting_CamoGreenOPEN",
+    "original": "Green Camo Hunting Vest",
+    "translation": "绿色迷彩狩猎背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Vest_Hunting_CamoOPEN",
+    "original": "Camo Hunting Vest",
+    "translation": "迷彩狩猎背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Vest_Hunting_Grey",
+    "original": "Grey Hunting Vest",
+    "translation": "灰色狩猎背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Vest_Hunting_GreyOPEN",
+    "original": "Grey Hunting Vest",
+    "translation": "灰色狩猎背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Vest_Hunting_Orange",
+    "original": "Orange Hunting Vest",
+    "translation": "橙色狩猎背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Vest_Hunting_OrangeOPEN",
+    "original": "Orange Hunting Vest",
+    "translation": "橙色狩猎背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_Waterproof",
+    "original": "Waterproof Overalls",
+    "translation": "防水服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_kupalnuk",
+    "original": "Swimsuit",
+    "translation": "泳衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CBX_tanktops",
+    "original": "======Original Text Missing====",
+    "translation": "短款上衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.CBX_tanktops1",
+    "original": "======Original Text Missing====",
+    "translation": "短款上衣",
+    "stage": 2
+  }
+]

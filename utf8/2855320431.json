@@ -1,0 +1,3710 @@
+[
+  {
+    "key": "Sandbox_EvenMoreTraits",
+    "original": "Even More Traits",
+    "translation": "更多特质",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_ADHDBoredomFromActionsModifier",
+    "original": "ADHD: Boredom From Actions Modifier",
+    "translation": "多动症：进行重复行为时增加的无聊倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_ADHDBoredomFromActionsModifier_tooltip",
+    "original": "Modifier applied to boredeom gained by doing 'Mundane' actions, such as reading and dissassembling items",
+    "translation": "进行重复行为时无聊增加的倍率，好比读书与拆解物品时",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_ADHDBoredomFromReadingModifier",
+    "original": "ADHD: Boredom From Reading Modifier",
+    "translation": "多动症：读书时增加的无聊倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_ADHDBoredomFromReadingModifier_tooltip",
+    "original": "Modifier applied to only boredom gained by reading, this modifier is multiplied with BoredomFromActionsModifier",
+    "translation": "读书时单独增加的无聊倍率，这一倍率将与进行重复行为增加的无聊倍率相乘",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_ADHDBoredomGainModifier",
+    "original": "ADHD: Boredom Gain Modifier",
+    "translation": "多动症：无聊增加倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_ADHDBoredomGainModifier_tooltip",
+    "original": "Multiplier applied to all boredom gains at all times",
+    "translation": "无聊增加的全局倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_ADHDName",
+    "original": "ADHD",
+    "translation": "多动症",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AddictName",
+    "original": "Addict",
+    "translation": "瘾君子",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AddictRecoverySpeedModifier",
+    "original": "Addict: Recovery Time Modifier",
+    "translation": "瘾君子：康复时长倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AddictRecoverySpeedModifier_tooltip",
+    "original": "Multiplier applied to the amount of time needed to recover 1 point of addiction, Default is 1 in-game hour \\n(You only begin recovering at the end of the withdrawls timer)",
+    "translation": "戒掉1点毒瘾所需的时长倍率，默认为游戏内的1小时 \\n (你只有在撑过戒断反应之后才会开始摆脱毒瘾)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AddictRelapseEnabled",
+    "original": "Addict: Relapse Enabled",
+    "translation": "瘾君子：启用复发",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AddictRelapseEnabled_tooltip",
+    "original": "Weather or not you can relapse by taking too many pills in quick succession",
+    "translation": "短时间内服用过多药物时会不会导致复发",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AddictWithdrawlPenaltiesModifier",
+    "original": "Addict: Withdrawl Penalties Modifier",
+    "translation": "瘾君子：戒断反应的惩罚倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AddictWithdrawlPenaltiesModifier_tooltip",
+    "original": "Multiplier applied to all withdrawl effects",
+    "translation": "戒断反应的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AddictWithdrawlTimeScaleModifier",
+    "original": "Addict: Withdrawl Time Scale Modifier",
+    "translation": "瘾君子：戒断反应的时长倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AddictWithdrawlTimeScaleModifier_tooltip",
+    "original": "Multiplier applied to the amount of time it takes to progress through withdrawls, Default time is 4 in-game days \\n(You must reach the end of withdrawls to start recovering)",
+    "translation": "戒断反应的时长倍率，默认时长为游戏内的4天 \\n (你必须熬到戒断反应结束才能开始康复)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AmbitiousName",
+    "original": "Ambitious",
+    "translation": "贪多嚼得烂",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AmbitiousXPBase",
+    "original": "Ambitious: Crafting XP Base Modifier",
+    "translation": "贪多嚼得烂：合成技能的基础经验倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AmbitiousXPBase_tooltip",
+    "original": "Multiplier applied to Crafting XP gains",
+    "translation": "合成物品时获得经验的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AmbitiousXPScale",
+    "original": "Ambitious: XP Scale Value",
+    "translation": "贪多嚼得烂：经验比例数值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AmbitiousXPScale_tooltip",
+    "original": "Additive Bonus XP applied to the Base Modifier per level of any crafting skill",
+    "translation": "各项合成技能的等级为基础经验倍率额外附加的经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AnabolicEnduranceLossModifier",
+    "original": "Anabolic: Exercising Endurance Modifier",
+    "translation": "激素高昂：健身消耗耐力倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AnabolicEnduranceLossModifier_tooltip",
+    "original": "Multiplier applied to endurance loses while exercising",
+    "translation": "健身时消耗的体力的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AnabolicName",
+    "original": "Anabolic",
+    "translation": "激素高昂",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AnabolicXPModifier",
+    "original": "Anabolic: XP Base Modifier",
+    "translation": "激素高昂：基础经验倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AnabolicXPModifier_tooltip",
+    "original": "Multiplier applied to all strength and fitness XP gains",
+    "translation": "获取力量与体格经验的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AnorexicCalorieGainModifier",
+    "original": "Anorexic: Calorie Gain Modifier",
+    "translation": "厌食症：卡路里摄入倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AnorexicCalorieGainModifier_tooltip",
+    "original": "Global multiplier applied to all calorie gains",
+    "translation": "摄入卡路里后体重提高的全局倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AnorexicCalorieMax",
+    "original": "Anorexic: Calorie Max",
+    "translation": "厌食症：卡路里摄入极限",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AnorexicCalorieMax_tooltip",
+    "original": "Maximum value for Calories allowed for the trait \\n(1600 calories is required to gain any weight)",
+    "translation": "厌食症所能忍受的最大卡路里数值 \\n (想要提高体重至少需要1600卡路里)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AnorexicCarbsGainModifier",
+    "original": "Anorexic: Carbs Gain Modifier",
+    "translation": "厌食症：碳水摄入倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AnorexicCarbsGainModifier_tooltip",
+    "original": "Global multiplier applied to all carb gains",
+    "translation": "摄入碳水后体重提高的全局倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AnorexicCarbsMax",
+    "original": "Anorexic: Carbs Max",
+    "translation": "厌食症：碳水摄入极限",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AnorexicCarbsMax_tooltip",
+    "original": "Maximum value for Carbs allowed for the trait",
+    "translation": "厌食症所能忍受的最大碳水数值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AnorexicFatsGainModifier",
+    "original": "Anorexic: Fats Gain Modifier",
+    "translation": "厌食症：脂肪摄入倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AnorexicFatsGainModifier_tooltip",
+    "original": "Global multiplier applied to all fat gains",
+    "translation": "摄入脂肪后体重提高的全局倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AnorexicFatsMax",
+    "original": "Anorexic: Fats Max",
+    "translation": "厌食症：脂肪摄入极限",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AnorexicFatsMax_tooltip",
+    "original": "Maximum value for Fats allowed for the trait",
+    "translation": "厌食症所能忍受的最大脂肪数值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_AnorexicName",
+    "original": "Anorexic",
+    "translation": "厌食症",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BacktrackingCheck",
+    "original": "Wanderer: Backtracking check",
+    "translation": "漫步者：路线检测",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BacktrackingCheck_tooltip",
+    "original": "Disables the trait if you are backtracking, ie: walking in a circle or against a wall",
+    "translation": "行走距离不远时关闭特质效果，例如：转着圈走或者顶着墙壁走时",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BerserkerEnableFatigue",
+    "original": "Berserker: Rage Causes Fatigue",
+    "translation": "狂战士：怒火将招致疲乏",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BerserkerEnableFatigue_tooltip",
+    "original": "Raging causes small amounts of fatigue to be gained based on the ammount of endurance regenerated.<br>The penalty is not applied until berserker killstreak decays back to 0",
+    "translation": "愤怒状态下会视乎玩家所回复的耐力量而产生少量疲劳<br>在狂战士的连杀数量回跌到0之前这个惩罚不会起效",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BerserkerEnableHunger",
+    "original": "Berserker: Rage Causes Hunger",
+    "translation": "狂战士：怒火将招致饥饿",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BerserkerEnableHunger_tooltip",
+    "original": "Raging causes small amounts of Hunger to be consumed based on the ammount of endurance regenerated.",
+    "translation": "愤怒状态下会视乎玩家所回复的耐力量而产生少量饥饿",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BerserkerName",
+    "original": "Berserker",
+    "translation": "狂战士",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BerserkerOnKillEnduranceGainModifier",
+    "original": "Berserker: Endurance Regeneration Amount Modifier",
+    "translation": "狂战士：耐力回复数值倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BerserkerOnKillEnduranceGainModifier_tooltip",
+    "original": "Multiplier applied to the endurance gains from getting kills with the berserker trait",
+    "translation": "击杀敌人时获得耐力的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BerserkerRageDamageMultiplier",
+    "original": "Berserker: Rage Damage Modifier",
+    "translation": "狂战士：愤怒增伤倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BerserkerRageDamageMultiplier_tooltip",
+    "original": "Multiplier applied to the damage bonus from rage",
+    "translation": "愤怒状态下增加的伤害的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BerserkerShoutingNoise",
+    "original": "Berserker: Battleshouts Noise",
+    "translation": "狂战士：战吼之声",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BerserkerShoutingNoise_tooltip",
+    "original": "Weather or not battleshouts make noise that zombies can hear<br>(With this disabled you will still talk. To disable chat see the Mod Options menu)",
+    "translation": "丧尸能不能听到狂战士发出的战吼声<br> (关闭该选项后狂战士的战吼仍会于头顶显示消息字幕。如要关闭消息字幕的显示请去模组选项菜单内修改设置)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BetrayedName",
+    "original": "Betrayed",
+    "translation": "遇人不淑",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BetrayedStressModifier",
+    "original": "Betrayed: Stress Modifier",
+    "translation": "遇人不淑：压力倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BetrayedStressModifier_tooltip",
+    "original": "Multiplier applied to stress gains caused by Betrayed",
+    "translation": "遇人不淑引发的压力的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BloatCalorieGainModifier",
+    "original": "Bloat: Calorie Gain Modifier",
+    "translation": "痴肥：卡路里摄入倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BloatCalorieGainModifier_tooltip",
+    "original": "Global multiplier applied to all calorie gains",
+    "translation": "摄入卡路里后体重提高的全局倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BloatCalorieMin",
+    "original": "Bloat: Calorie Min",
+    "translation": "痴肥：最低卡路里",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BloatCalorieMin_tooltip",
+    "original": "Minimum value for Calories allowed for the trait \\n(700 calories is required to lose any weight)",
+    "translation": "痴肥所能容忍的最低卡路里数值 \\n (想要减去体重至少需要700卡路里)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BloatCarbsGainModifier",
+    "original": "Bloat: Carbs Gain Modifier",
+    "translation": "痴肥：碳水摄入倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BloatCarbsGainModifier_tooltip",
+    "original": "Global multiplier applied to all carb gains",
+    "translation": "摄入碳水后体重提高的全局倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BloatCarbsMin",
+    "original": "Bloat: Carbs Min",
+    "translation": "痴肥：最低碳水",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BloatCarbsMin_tooltip",
+    "original": "Minimum value for Carbs allowed for the trait",
+    "translation": "痴肥所能容忍的最低碳水数值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BloatFatsGainModifier",
+    "original": "Bloat: Fats Gain Modifier",
+    "translation": "痴肥：脂肪摄入倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BloatFatsGainModifier_tooltip",
+    "original": "Global multiplier applied to all fat gains",
+    "translation": "摄入脂肪后体重提高的全局倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BloatFatsMin",
+    "original": "Bloat: Fats Min",
+    "translation": "痴肥：最低脂肪",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BloatFatsMin_tooltip",
+    "original": "Minimum value for Fats allowed for the trait",
+    "translation": "痴肥所能容忍的最低脂肪数值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BloatName",
+    "original": "Bloat",
+    "translation": "痴肥",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BushmanName",
+    "original": "Bushman",
+    "translation": "丛林人",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BushmanXPBonus",
+    "original": "Bushman: Survivalist XP Base Modifier",
+    "translation": "丛林人：生存类技能经验基础倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BushmanXPBonusMax",
+    "original": "Bushman: Survivalist XP Scale Value",
+    "translation": "丛林人：生存类技能经验最大加成数值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BushmanXPBonusMax_tooltip",
+    "original": "Maximum bonus added onto the Base Modifier over time",
+    "translation": "随时间推移而加在基础倍率上的最大加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BushmanXPBonusTime",
+    "original": "Bushman: Time to reach max bonus",
+    "translation": "丛林人：加成需要经过多久时间才最大化",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BushmanXPBonusTime_tooltip",
+    "original": "How many in-game days it takes to reach the maximum bonus. Scales Linearly.",
+    "translation": "需要经过游戏里的多少天加成才会最大化。该时间将线性缩短",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_BushmanXPBonus_tooltip",
+    "original": "Multiplier applied to Survivalist XP gains",
+    "translation": "获取生存类技能的经验的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_CardioEnduranceGainModifier",
+    "original": "Cardio: Endurance Gain Modifier",
+    "translation": "心肺强健：耐力获得倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_CardioEnduranceGainModifier_tooltip",
+    "original": "Global Modifier applied to all endurance gains",
+    "translation": "作用于所有耐力获得的全局倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_CardioEnduranceLossModifier",
+    "original": "Cardio: Endurance Loss Modifier",
+    "translation": "心肺强健：耐力消耗倍率\",",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_CardioEnduranceLossModifier_tooltip",
+    "original": "Global Modifier applied to all endurance losses",
+    "translation": "作用于所有耐力消耗的全局倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_CardioName",
+    "original": "Cardio",
+    "translation": "心肺强健",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_CodependantName",
+    "original": "Codependant",
+    "translation": "社交依存",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_CodependantUnhappinessModifier",
+    "original": "Codependant: Unhappiness Modifier",
+    "translation": "社交依存：悲伤倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_CodependantUnhappinessModifier_tooltip",
+    "original": "Multiplier applied to unhappiness gains caused by Codependant",
+    "translation": "社交依存引发的悲伤的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_ComposureName",
+    "original": "Composure",
+    "translation": "心沉则灵",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_ComposureXPModifierMax",
+    "original": "Composure: Maximum XP Modifier",
+    "translation": "心沉则灵：最大经验倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_ComposureXPModifierMax_tooltip",
+    "original": "The maximum value for the modifier of compsure, (reduces linearly to min value based on panic level)",
+    "translation": "心沉则灵的最大倍率数值 (以最小倍率数值为下限并随着惊慌程度降低)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_ComposureXPModifierMin",
+    "original": "Composure: Minimum XP Modifier",
+    "translation": "心沉则灵：最低经验倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_ComposureXPModifierMin_tooltip",
+    "original": "The minimum value for the combat xp bonus from Composure",
+    "translation": "心沉则灵在战斗起效时的最低经验倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_ExpeditiousName",
+    "original": "Expeditious",
+    "translation": "雷厉风行",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_ExpeditiousRunningEnduranceLossModifier",
+    "original": "Expeditious: Running Endurance Modifier",
+    "translation": "雷厉风行：奔跑耐力倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_ExpeditiousRunningEnduranceLossModifier_tooltip",
+    "original": "Multiplier applied to endurance losses while running.",
+    "translation": "奔跑时耐力流失的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_ExpeditiousSprintingEnduranceLossMod",
+    "original": "Expeditious: Sprinting Endurance Modifier",
+    "translation": "雷厉风行：冲刺耐力倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_ExpeditiousSprintingEnduranceLossMod_tooltip",
+    "original": "Multiplier applied to endurance losses while sprinting.",
+    "translation": "冲刺时耐力流失的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_ExpeditiousSprintingXpMod",
+    "original": "Expeditious: Sprinting XP Modifier",
+    "translation": "雷厉风行：冲刺经验倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_ExpeditiousSprintingXpMod_tooltip",
+    "original": "Multiplier applied to Sprinting XP gains while sprinting.",
+    "translation": "冲刺时获得经验的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_HomebodyName",
+    "original": "Homebody",
+    "translation": "死宅",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_HomebodyStressRecoveryModifier",
+    "original": "Homebody: Stress Recovery Modifier",
+    "translation": "死宅：压力恢复倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_HomebodyStressRecoveryModifier_tooltip",
+    "original": "Multiplier applied to stress reduction from homebody",
+    "translation": "死宅减免压力的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_HomebodyTimeToActivate",
+    "original": "Homebody: Time to activate",
+    "translation": "死宅：触发时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_HomebodyTimeToActivate_tooltip",
+    "original": "How long in in-game minutes you have to spend indoors before homebody activates",
+    "translation": "触发死宅时需要在室内停留的分钟数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_HomebodyUnhappinessRecoveryModifier",
+    "original": "Homebody: Unhappiness Recovery Modifier",
+    "translation": "死宅：心情恢复倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_HomebodyUnhappinessRecoveryModifier_tooltip",
+    "original": "Multiplier applied to unhappiness reduction from homebody",
+    "translation": "死宅的心情减免效果的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityDillusionsEnabled",
+    "original": "Insanity: Enable Dillusions",
+    "translation": "神智错乱：启用妄想",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityDillusionsEnabled_tooltip",
+    "original": "Weather or not your character has a small chance to cancel a timed action instead of completing it.",
+    "translation": "在进行动作时角色是否会有微小的几率自己取消动作",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityItemRejectionCanForceTrip",
+    "original": "Insanity: Item Rejection Can Force Trip",
+    "translation": "神智错乱：抗拒物品是否会导致摔跤",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityItemRejectionCanForceTrip_tooltip",
+    "original": "Weather or not the mod will force you to trip to prevent cheesing the item drop mechanic by running",
+    "translation": "模组是否会强制玩家摔跤以避免对跑动机制的滥用",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityItemRejectionCooldown",
+    "original": "Insanity: Item Rejection Cooldown",
+    "translation": "神智错乱：物品抗拒的冷却时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityItemRejectionCooldown_tooltip",
+    "original": "Minimum amount of in game hours that must pass before a new item can be rejected",
+    "translation": "再次抗拒一件物品之前最少需要经过这么长时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityItemRejectionEnabled",
+    "original": "Insanity: Item Rejection Enabled",
+    "translation": "神智错乱：启用抗拒物品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityItemRejectionEnabled_tooltip",
+    "original": "Weather or not your character will reject items and refuse to pick them up",
+    "translation": "角色是否会对物品有抗拒行为并拒绝持有它们",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityItemRejectionFrequencyModifier",
+    "original": "Insanity: Item Rejection Frequency Modifier",
+    "translation": "神智错乱：物品抗拒发生频率的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityItemRejectionFrequencyModifier_tooltip",
+    "original": "Multiplier applied to the frequency of item rejections \\n(Default 1 in-game day after cooldown, Higher = more frequent)",
+    "translation": "物品抗拒的发生频率的倍率 \\n (默认为冷却结束后游戏内的1天，设置越高则发作越频繁)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityManiaCooldown",
+    "original": "Insanity: Mania Cooldown",
+    "translation": "神智错乱：躁狂冷却时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityManiaCooldown_tooltip",
+    "original": "Minimum amount of in-game hours that must pass before mania can reactivate",
+    "translation": "躁狂再次发作之前最少需要经过这么长时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityManiaDurationModifier",
+    "original": "Insanity: Mania Duration Modifier",
+    "translation": "神智错乱：躁狂持续时间倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityManiaDurationModifier_tooltip",
+    "original": "Multiplier applied to the duration of mania \\n(Default 150-210 in-game minutes)",
+    "translation": "躁狂症状的持续时间的倍率 \\n (默认为游戏内每150到210分钟)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityManiaEnabled",
+    "original": "Insanity: Enable Mania",
+    "translation": "神智错乱：启用躁狂",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityManiaEnabled_tooltip",
+    "original": "If you disable this you're a wimp",
+    "translation": "只有废物才会关闭这个！",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityManiaFrequency",
+    "original": "Insanity: Mania Frequency",
+    "translation": "神智错乱：躁狂发作频率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityManiaFrequency_tooltip",
+    "original": "Multiplier applied to the frequency of Mania events \\n(Default 1 in 480 every in-game hour after the cooldown, Higher = more frequent)",
+    "translation": "躁狂症状发作频率的倍率 \\n (默认为冷却结束后游戏内每480分钟1次，设置越高则发作越频繁)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityManiaItemDroppingFrequencyModifier",
+    "original": "Insanity: Mania Item Dropping Frequency Modifier",
+    "translation": "神智错乱：躁狂时乱丢物品的频率的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityManiaItemDroppingFrequencyModifier_tooltip",
+    "original": "Multiplier applied to the chance that a Drop event is triggered while mania is active.",
+    "translation": "躁狂状态当中角色乱丢物品的发生几率的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityManiaTrippingChanceModifier",
+    "original": "Insanity: Mania Tripping Chance Modifier",
+    "translation": "神智错乱：躁狂时摔跤的几率的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityManiaTrippingChanceModifier_tooltip",
+    "original": "Global multiplier applied to trip chances during mania. (Default tripping is dramatically more likely while sprinting/running, but can happen while walking too.)",
+    "translation": "躁狂状态当中角色摔跤的几率的全局倍率 (默认为跑步与冲刺时更容易摔跤，但步行时也一样有可能)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityMoodSwingsEnabled",
+    "original": "Insanity: Enable Mood Swings",
+    "translation": "神智错乱：启用情绪波动",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityMoodSwingsEnabled_tooltip",
+    "original": "Weather or not your character will have mood swings",
+    "translation": "角色的情绪是否会波动",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityMoodSwingsFrequencyModifier",
+    "original": "Insanity: Mood Swing Frequency Modifier",
+    "translation": "神智错乱：情绪波动发生频率的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityMoodSwingsFrequencyModifier_tooltip",
+    "original": "Multiplier applied to the frequency of mood swings, \\n(Default every 90-180 in-game minutes, Higher = more frequent)",
+    "translation": "情绪波动发生的频率的倍率 \\n (默认为游戏内每90到180分钟，设置越高则发作越频繁)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityMoodSwingsIntensityModifier",
+    "original": "Insanity: Mood Swing Intensity Modifier",
+    "translation": "神智错乱：情绪波动强度倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityMoodSwingsIntensityModifier_tooltip",
+    "original": "Multiplier applied to the stress and/or unhappiness caused by mood swings",
+    "translation": "情绪波动所导致的悲伤/压力倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityName",
+    "original": "Insanity",
+    "translation": "神智错乱",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityStressGainModifier",
+    "original": "Insanity: Stress Gain Modifier",
+    "translation": "神智错乱：压力增加倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityStressGainModifier_tooltip",
+    "original": "Global multiplier applied to all stress gains.",
+    "translation": "压力增加的全局倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityStressLossModifier",
+    "original": "Insanity: Stress Loss Modifier",
+    "translation": "神智错乱：压力缓解倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityStressLossModifier_tooltip",
+    "original": "Global multiplier applied to all stress losses",
+    "translation": "压力缓解的全局倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityUnhappinessGainModifier",
+    "original": "Insanity: Unhappiness Gain Modifier",
+    "translation": "神智错乱：悲伤增加倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityUnhappinessGainModifier_tooltip",
+    "original": "Global multiplier applied to all unhappiness gains",
+    "translation": "悲伤增加的全局倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityUnhappinessLossModifier",
+    "original": "Insanity: Unhappiness Loss Modifier",
+    "translation": "神智错乱：悲伤平复倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_InsanityUnhappinessLossModifier_tooltip",
+    "original": "Global multiplier applied to all unhappiness losses",
+    "translation": "悲伤平复的全局倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_JuggernautCritChanceScale",
+    "original": "Juggernaut: Crit Chance Scale",
+    "translation": "无畏重炮：暴击几率比例",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_JuggernautCritChanceScale_tooltip",
+    "original": "Additive crit chance added to the weapons equal to this times the users skill level",
+    "translation": "额外暴击几率将由该数值与玩家的技能等级相乘后得到",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_JuggernautCritDamageScale",
+    "original": "Juggernaut: Crit Damage Scale",
+    "translation": "无畏重炮：暴击伤害比例",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_JuggernautCritDamageScale_tooltip",
+    "original": "Crit damage multiplier applied to weapons equal to this times the users skill level",
+    "translation": "暴击伤害比例将由该数值与玩家的技能等级相乘后得到",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_JuggernautDamageBonusScale",
+    "original": "Juggernaut: Damage Bonus Scale",
+    "translation": "无畏重炮：增伤比例",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_JuggernautDamageBonusScale_tooltip",
+    "original": "Damge multiplier applied to weapons equal to this times the users skill level",
+    "translation": "增伤比例将由该数值与玩家的技能等级相乘后得到",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_JuggernautDurabilityBonusScale",
+    "original": "Juggernaut: Durability Scale",
+    "translation": "无畏重炮：耐久度比例",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_JuggernautDurabilityBonusScale_tooltip",
+    "original": "Durability Multiplier applied to weapons equal to this times the users skill level",
+    "translation": "耐久度比例将由该数值与玩家的技能等级相乘后得到",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_JuggernautName",
+    "original": "Juggernaut",
+    "translation": "无畏重炮",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_NecrophobicName",
+    "original": "Necrophobic",
+    "translation": "恐尸症",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_NecrophobicPanicScale",
+    "original": "Necrophobic: Panic Scale",
+    "translation": "恐尸症：惊慌比例",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_NightRunnerMinLightValue",
+    "original": "Umbral Sight: Minimum Light Value",
+    "translation": "暗里见光：最低亮度数值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_NightRunnerMinLightValue_tooltip",
+    "original": "The minimum light value the game will allow with the trait active \\n(0.3-0.5 is normal darkness, 0.8 is a cloudy day)",
+    "translation": "当特质起效时游戏所允许的最低亮度数值 \\n (作为参考：一般夜晚为0.3至0.5，阴天为0.8)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_NightRunnerName",
+    "original": "Umbral Sight",
+    "translation": "暗里见光",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_PTSDName",
+    "original": "PTSD",
+    "translation": "创伤后应激障碍",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_PTSDSmokerGainMod",
+    "original": "PTSD: Smoker Cigarette Stress Gain Modifier",
+    "translation": "创伤后应激障碍：嗜烟如命无烟可抽时压力提高的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_PTSDSmokerGainMod_tooltip",
+    "original": "Multiplier applied to the cigarette stress gain of the Smoker trait",
+    "translation": "拥有嗜烟如命特质却不抽烟时压力提高的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_PTSDSmokerLossMod",
+    "original": "PTSD: Smoker Cigarette Stress Loss Modifier",
+    "translation": "创伤后应激障碍：嗜烟如命在抽烟时降低压力的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_PTSDSmokerLossMod_tooltip",
+    "original": "Multiplier applied to cigarette stress loss of the smoker trait.",
+    "translation": "拥有嗜烟如命特质时抽烟降低压力的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_PTSDSmokerLossModifier",
+    "original": "PTSD: Smoker Cigarette Stress Loss Modifier",
+    "translation": "创伤后应激障碍：嗜烟如命在抽烟时降低压力的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_PTSDStressFromPanicModifier",
+    "original": "PTSD: Stress From Panic Modifier",
+    "translation": "创伤后应激障碍：惊慌时获得压力的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_PTSDStressFromPanicModifier_tooltip",
+    "original": "Multiplier applied to the stress gains from having high panic",
+    "translation": "当处于高度恐慌时获得压力的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_PTSDStressLossModifier",
+    "original": "PTSD: Stress Loss Modifier",
+    "translation": "创伤后应激障碍：压力流失倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_PTSDStressLossModifier_tooltip",
+    "original": "Multiplier applied to the cigarette stress loss of the Smoker trait",
+    "translation": "拥有嗜烟如命特质时抽烟降低压力的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_PlotArmorName",
+    "original": "Plot Armor",
+    "translation": "主角光环",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_PlotArmorPreventCombatActivation",
+    "original": "Plot Armor: Combat Prevents Activation",
+    "translation": "主角光环：战斗行为会阻止该特质生效",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_PlotArmorPreventCombatActivation_tooltip",
+    "original": "Prevent Plot armor from activating until you have been away from zombies for a while.",
+    "translation": "在玩家远离丧尸，退出战斗一段时间之前阻止主角光环起效",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_PsychopathCritChanceScale",
+    "original": "Psychopath: Crit Chance Scale",
+    "translation": "心理变态狂：暴击几率比例",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_PsychopathCritChanceScale_tooltip",
+    "original": "Additive crit chance added to the weapons equal to this times the users skill level",
+    "translation": "暴击几率比例将由该数值与玩家的技能等级相乘后得到",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_PsychopathCritDamageScale",
+    "original": "Psychopath: Crit Damage Scale",
+    "translation": "心理变态狂：暴击伤害比例",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_PsychopathCritDamageScale_tooltip",
+    "original": "Crit damage multiplier applied to weapons equal to this times the users skill level",
+    "translation": "暴击伤害比例将由该数值与玩家的技能等级相乘后得到",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_PsychopathDamageBonusScale",
+    "original": "Psychopath: Damage Bonus Scale",
+    "translation": "心理变态狂：增伤比例",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_PsychopathDamageBonusScale_tooltip",
+    "original": "Damge multiplier applied to weapons equal to this times the users skill level",
+    "translation": "增伤比例将由该数值与玩家的技能等级相乘后得到",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_PsychopathDurabilityBonusScale",
+    "original": "Psychopath: Durability Scale",
+    "translation": "心理变态狂：武器耐久度比例",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_PsychopathDurabilityBonusScale_tooltip",
+    "original": "Durability Multiplier applied to weapons equal to this times the users skill level",
+    "translation": "武器耐久度比例将由该数值与玩家的技能等级相乘后得到",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_PsychopathName",
+    "original": "Psychopath",
+    "translation": "心理变态狂",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_QuicksilverName",
+    "original": "Quicksilver",
+    "translation": "泻地水银",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_QuicksilverXPModifier",
+    "original": "Quicksilver: XP Modifier",
+    "translation": "泻地水银：经验倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_QuicksilverXPModifierScaling",
+    "original": "Quicksilver: XP Modifier Scaling",
+    "translation": "泻地水银：经验倍率比例",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_QuicksilverXPModifierScaling_tooltip",
+    "original": "XP multiplier increases based on number of nearby or chasing zombies \\n(see mod discussions page for details)",
+    "translation": "当被丧尸锁定，或身周3格距离内有丧尸时的经验倍率 \\n (身周3格内的每1个丧尸会增加10%的经验；如果有丧尸追踪并企图攻击你，则每1个丧尸增加12%的经验)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_QuicksilverXPModifier_tooltip",
+    "original": "Global XP modifier applied to all relevant stats at all times",
+    "translation": "作用于所有相关属性的全局经验倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_QuicksilverXPOnKill",
+    "original": "Quicksilver: Nimble XP on Melee Kill",
+    "translation": "泻地水银：近战击杀时获取的灵活技能经验",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_QuicksilverXPOnKill_tooltip",
+    "original": "Gain nimble xp on melee zombie kill, amount scales with nimble level",
+    "translation": "以近战击杀丧尸时获得灵活技能经验，获得的经验量会视乎灵活技能的等级而成比例提升",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_RestrictiveEnablePositiveStats",
+    "original": "Restrictive: Enable Positive Stats",
+    "translation": "不喜拘束：启用正面属性",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_RestrictiveEnablePositiveStats_tooltip",
+    "original": "Weather or not the 10% endurance reduction at low protection values is enabled",
+    "translation": "当防护率低时是否启用10%的耐力消耗减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_RestrictiveName",
+    "original": "Restrictive",
+    "translation": "不喜拘束",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_RestrictivePenaltiesPreset",
+    "original": "Restrictive: Penalties Preset",
+    "translation": "不喜拘束：惩罚预设",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_RestrictivePenaltiesPreset_option1",
+    "original": "Forgiving",
+    "translation": "宽松",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_RestrictivePenaltiesPreset_option2",
+    "original": "Standard",
+    "translation": "普通",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_RestrictivePenaltiesPreset_option3",
+    "original": "Harsh",
+    "translation": "严苛",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_RestrictivePenaltiesPreset_tooltip",
+    "original": "Preset values for the trait. (see Mod discussions page for details)",
+    "translation": "不喜拘束的预设数值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_SentimentalItemGeneration",
+    "original": "Sentimental: Enable Item Recreation",
+    "translation": "多愁念旧：允许生成寄情旧物",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_SentimentalItemGeneration_tooltip",
+    "original": "Weather or not a new sentimental item can be generated by holding a tree branch in your secondary hand for 5 in-game minutes. \\n(This will not recreate a lost item, it makes an entirely new one)",
+    "translation": "可不可以通过用左手握住一截树枝五分钟来生成寄情旧物 \\n (这一行为并不会重造先前的寄情旧物，而是会生成一个全新的)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_SentimentalLostItemMaximumUnhappiness",
+    "original": "Sentimental: Max Unhappiness",
+    "translation": "多愁念旧：最坏心情",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_SentimentalLostItemMaximumUnhappiness_tooltip",
+    "original": "Unhappiness percentage the trait will stop at if you've lost your item",
+    "translation": "失去寄情旧物后，该特质停止起效所需的最低悲伤百分比",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_SentimentalName",
+    "original": "Sentimental",
+    "translation": "多愁念旧",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_SpartanDamageBonusScale",
+    "original": "Spartan: Damage Bonus Scale",
+    "translation": "斯巴达人：增伤比例",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_SpartanDamageBonusScale_tooltip",
+    "original": "Damage Multiplier applied to weapon damage equal to this times the users skill level",
+    "translation": "增伤比例将由该数值与玩家的技能等级相乘后得到",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_SpartanDurabilityBonusScale",
+    "original": "Spartan: Durability Bonus Scale",
+    "translation": "斯巴达人：武器耐久度奖励比例",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_SpartanName",
+    "original": "Spartan",
+    "translation": "斯巴达人",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_StressEaterHungerGainModifier",
+    "original": "Stress Eater: Hunger Gain Modifier",
+    "translation": "压力性进食：饥饿增加倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_StressEaterHungerGainModifier_tooltip",
+    "original": "Multiplier applied to hunger gains caused by high stress",
+    "translation": "高度压力下饥饿增加的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_StressEaterName",
+    "original": "Stress Eater",
+    "translation": "压力性进食",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_StressEaterStressGainModifier",
+    "original": "Stress Eater: Stress Gain Modifier",
+    "translation": "压力性进食：压力增加倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_StressEaterStressGainModifier_tooltip",
+    "original": "Multiplier applied to stress gains caused by high hunger",
+    "translation": "高度饥饿时获得压力的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_TemperatureLargestModifier",
+    "original": "Temperature Traits: Largest Modifier",
+    "translation": "体温类特质：最高数值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_TemperatureLargestModifier_tooltip",
+    "original": "The highets value for the modifier of Natural Insulation, Warm Bodied, and Cold Bodied.",
+    "translation": "天生隔温，燥热体质，虚寒体质等三项特质的倍率所能设置的最高数值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_TemperatureSmallestModifier",
+    "original": "The lowest value for the modifier of Natural Insulation, Warm Bodied, and Cold Bodied.",
+    "translation": "体温类特质：最低数值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_VitaminJunkieDurationModifier",
+    "original": "Vitamin Junkie: Duration Modifier",
+    "translation": "维他命成瘾者：持续时间倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_VitaminJunkieDurationModifier_tooltip",
+    "original": "Multiplier applied to the duration of the buff granted by vitamin junkie \\n(This duration varies, see the discussions tab of the mod workshop page for details)",
+    "translation": "维他命成瘾者的效果持续时间的倍率 \\n (该持续时间的倍率视乎情况变化，具体的英语原文数值请参考本mod在创意工坊讨论组内的置顶帖)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_VitaminJunkieEffectModifier",
+    "original": "Vitamin Junkie: Effect Modifier",
+    "translation": "维他命成瘾者：效果倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_VitaminJunkieEffectModifier_tooltip",
+    "original": "Multiplier applied to the endurance gain and loss multipliers of the trait",
+    "translation": "回复与流失耐力的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_VitaminJunkieEnduranceGain",
+    "original": "Vitamin Junkie: Endurance Regeneration Amount",
+    "translation": "维他命成瘾者：耐力恢复数值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_VitaminJunkieEnduranceGain_tooltip",
+    "original": "Amount of endurance regenerated when taking vitamins",
+    "translation": "服用维他命时回复的耐力量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_VitaminJunkieName",
+    "original": "Vitamin Junkie",
+    "translation": "维他命成瘾者",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_WandererName",
+    "original": "Wanderer",
+    "translation": "漫步者",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_WandererStressRecoveryModifier",
+    "original": "Wanderer: Stress Recovery Modifier",
+    "translation": "漫步者：压力恢复倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_WandererStressRecoveryModifier_tooltip",
+    "original": "Multiplier applied to stress reduction from wanderer",
+    "translation": "漫步者的心情减免效果的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_WandererUnhappinessRecoveryModifier",
+    "original": "Wanderer: Unhappiness Recovery Modifier",
+    "translation": "漫步者：心情恢复倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_WandererUnhappinessRecoveryModifier_tooltip",
+    "original": "Multiplier applied to unhappiness reduction from wanderer",
+    "translation": "作用于漫步者的心情恢复效果的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits__tooltip",
+    "original": "Durability Multiplier applied to weapon damage equal to this times the users skill level",
+    "translation": "武器耐久度的奖励比例将由该数值与玩家的技能等级相乘后得到",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox__tooltip",
+    "original": "Sets a minimum panic amount equal to this value times the number of zombies chasing you",
+    "translation": "设置最小单体恐慌值, 使得总的最小恐慌值等于此值乘以追逐你的僵尸数量",
+    "stage": 1
+  },
+  {
+    "key": "UI_ADHD_Distracted1",
+    "original": "I can't focus",
+    "translation": "我集中不了注意力",
+    "stage": 1
+  },
+  {
+    "key": "UI_ADHD_Distracted2",
+    "original": "I can't focus on that right now",
+    "translation": "我没法专心解决这个",
+    "stage": 1
+  },
+  {
+    "key": "UI_ADHD_Distracted3",
+    "original": "I'm too distracted right now",
+    "translation": "现在我实在心烦意乱",
+    "stage": 1
+  },
+  {
+    "key": "UI_ADHD_Distracted4",
+    "original": "I'm too distracted",
+    "translation": "我的注意力太过分散",
+    "stage": 1
+  },
+  {
+    "key": "UI_ADHD_Distracted5",
+    "original": "I need to do something else for a bit",
+    "translation": "我得找点其他事干才行",
+    "stage": 1
+  },
+  {
+    "key": "UI_ADHD_Distracted6",
+    "original": "Time to do something more interesting",
+    "translation": "是时候找点乐子啦",
+    "stage": 1
+  },
+  {
+    "key": "UI_ADHD_Distracted7",
+    "original": "I need to do something more interesting for a while",
+    "translation": "我想先去找些有趣的事",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_PillsTaken1",
+    "original": "Ahh... thats the ticket..",
+    "translation": "啊……就是这样……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_PillsTaken10",
+    "original": "Ahh.. very.. very good",
+    "translation": "啊啊……非常……非常爽",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_PillsTaken11",
+    "original": "Just a little bit.. more..",
+    "translation": "再来一点……就一点……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_PillsTaken2",
+    "original": "Mmmm.... much better",
+    "translation": "嗯……好多了",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_PillsTaken3",
+    "original": "Mmm.. there we go..",
+    "translation": "嗯……就是这样……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_PillsTaken4",
+    "original": "Better.. Much.. Better",
+    "translation": "最好……更多……越好",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_PillsTaken5",
+    "original": "Much.. more better",
+    "translation": "还要……越多越好",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_PillsTaken6",
+    "original": "Ohh.. yes..",
+    "translation": "哦……真爽……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_PillsTaken7",
+    "original": "God... yes..",
+    "translation": "天……爽啊……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_PillsTaken8",
+    "original": "Mmmhmm... thats good..",
+    "translation": "嗯哼……真爽……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_PillsTaken9",
+    "original": "Mmmhmmhmm.. yes..",
+    "translation": "嗯哼哼……爽……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_RecoveredPillsTaken1",
+    "original": "Should be careful about taking too many of these..",
+    "translation": "得注意一下药别吃太多……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_RecoveredPillsTaken10",
+    "original": "Just one... maybe two..",
+    "translation": "就来一片吧……两片也行……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_RecoveredPillsTaken2",
+    "original": "Careful.. dont want to relapse..",
+    "translation": "小心……可不想复发……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_RecoveredPillsTaken3",
+    "original": "Probably don't want to take too many of these",
+    "translation": "应该少吃点药最好",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_RecoveredPillsTaken4",
+    "original": "Careful..",
+    "translation": "得悠着点儿……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_RecoveredPillsTaken5",
+    "original": "Not too many..",
+    "translation": "别吃太多……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_RecoveredPillsTaken6",
+    "original": "Just a few..",
+    "translation": "只吃几片好了……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_RecoveredPillsTaken7",
+    "original": "Just one",
+    "translation": "就吃一片",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_RecoveredPillsTaken8",
+    "original": "I'm not relapsing am I?",
+    "translation": "我没有复发吧应该？",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_RecoveredPillsTaken9",
+    "original": "Hello old friend..",
+    "translation": "我又来了，老朋友……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsHeavy1",
+    "original": "I'm going to d-die, i can't t-t-take this.",
+    "translation": "我要史——死了，我锁——搜——受不了",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsHeavy2",
+    "original": "G-GIVE ME DRUGS, PLEASE GOD",
+    "translation": "让——让我嗑药，求你了天啊",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsHeavy3",
+    "original": "M-maybe i can find some at the pharmacy? yeah, lets go N-NOW",
+    "translation": "说不——说不定我可以在药店找到药？好，咱们马上过——过去",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsHeavy4",
+    "original": "I-I am going to LOSE IT... please..",
+    "translation": "我——我快不行了……拜托……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsHeavy5",
+    "original": "I c-can't live without my p-p-pills, I NEED THEM",
+    "translation": "我没——没有药会死的，我急需嗑药",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsHeavy6",
+    "original": "It hurts.. e-everything hurts..",
+    "translation": "好痛……全——全身都痛……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsLight1",
+    "original": "Pills.. Please..",
+    "translation": "药……求求你……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsLight2",
+    "original": "My head.. I need pills..",
+    "translation": "我的头好痛……我要吃药……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsLight3",
+    "original": "Feining.. Need pills..",
+    "translation": "头晕……得吃药……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsModerate1",
+    "original": "God.. I can't do this.. i need drugs NOW",
+    "translation": "老天啊……我不行了……我得马上嗑点",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsModerate2",
+    "original": "Give... PILLS..",
+    "translation": "给我……药啊……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsModerate3",
+    "original": "Everything hurts.. I need PILLS.",
+    "translation": "到处都痛……我得找药",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsModerate4",
+    "original": "I can not do this.. i need PILLS NOW",
+    "translation": "我没办法了……我现在就得嗑药",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsRecoveryProgressing1",
+    "original": "Alright.. i can do this",
+    "translation": "好的……我能做到",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsRecoveryProgressing2",
+    "original": "I don't need them.. i can make it",
+    "translation": "我不嗑也行……我可以的",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsRecoveryProgressing3",
+    "original": "I feel so much better..",
+    "translation": "我感觉好了太多……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsRecoveryProgressing4",
+    "original": "Alright.. Just a little while longer..",
+    "translation": "行了……就再忍一下……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsRecoveryProgressing5",
+    "original": "I'm doing it.. IM DONE!",
+    "translation": "我快好了……我要成功了！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsRecoveryProgressing6",
+    "original": "I can make it.. I don't need them..",
+    "translation": "我能做到的……我可以戒掉……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsRecoveryProgressing7",
+    "original": "I'm ok.. I'll be ok.. I don't need them..",
+    "translation": "我没事的……我会好起来的……我不需要吃药……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsRecoveryStarted1",
+    "original": "Everything hurts still..",
+    "translation": "全身上下还是隐隐作痛……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsRecoveryStarted2",
+    "original": "Please.. Make it stop..",
+    "translation": "求你了……不要痛了……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsRecoveryStarted3",
+    "original": "I can't.. I just.. need them..",
+    "translation": "我不……我只……要药……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsRecoveryStarted4",
+    "original": "My head... I need them... right?",
+    "translation": "我的头……我得吃药……可以吧？",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsRecoveryStarted5",
+    "original": "Mm... its getting better.. slowly..",
+    "translation": "呃嗯……开始好转了……慢慢地……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsStarted1",
+    "original": "Pills..",
+    "translation": "药……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsStarted2",
+    "original": "I need something to take the edge off..",
+    "translation": "我得找点什么来顶一顶……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsStarted3",
+    "original": "Pills.. Painkillers..",
+    "translation": "药啊……止痛药……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsStarted4",
+    "original": "I need pills..",
+    "translation": "我想吃药……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Addict_WithdrawlsStarted5",
+    "original": "gah.. Do i have any more pills?",
+    "translation": "嘎啊……我还有药吗？",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_AdrenalineAttackSpeed",
+    "original": "Adrenaline: +Attack Speed",
+    "translation": "肾上腺素： +攻击速度",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_AdrenalineEnded",
+    "original": "Berserker Adrenaline Ended",
+    "translation": "肾上腺素退去",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_AdrenalineEndurance",
+    "original": "Adrenaline: +25% Endurance",
+    "translation": "肾上腺素： +25% 体力",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_BerserkerStreak",
+    "original": "Berserker Streak",
+    "translation": "狂战士连杀数",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_BerserkerStreakShort",
+    "original": "Streak",
+    "translation": "连杀数",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageAdrenaline1",
+    "original": "RAAAAAAAAAAAAGH!!!",
+    "translation": "日啊啊啊啊啊啊啊啊啊！！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageAdrenaline2",
+    "original": "I'M NOT FINISHED YET!",
+    "translation": "还没完呢！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageAdrenaline3",
+    "original": "I'M NOT DONE YET!",
+    "translation": "还没结束呢！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageAdrenaline4",
+    "original": "NOTHING CAN STOP ME!",
+    "translation": "我无人能挡！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageAdrenaline5",
+    "original": "SMASH SMASH SMASH HAHAHAHAHAHA",
+    "translation": "砸！砸！砸！哈哈哈哈哈哈！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageAdrenaline6",
+    "original": "ENDLESS RAGEEEEEEEEE!",
+    "translation": "无尽狂怒啊啊啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageHungry1",
+    "original": "Ok.. I need food soon.",
+    "translation": "好吧……我得赶紧吃点东西",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageHungry2",
+    "original": "Gonna be hungry after this one for sure.",
+    "translation": "待会儿肯定会饿",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageHungry3",
+    "original": "Did I bring extra food?",
+    "translation": "我带了吃的没？",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageHungry4",
+    "original": "Getting hungry..",
+    "translation": "开始饿了……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageHungry5",
+    "original": "Getting weaker..",
+    "translation": "有点没力气了……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageHungry6",
+    "original": "I need more food if i'm gonna keep fighting.",
+    "translation": "我得吃点东西才能继续打架",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageHungry7",
+    "original": "Getting weak.. need food.",
+    "translation": "没力了……得吃东西",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageHungry8",
+    "original": "Hungry..",
+    "translation": "饿啊……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageHungry9",
+    "original": "Where did i plut those snacks?",
+    "translation": "那堆零食我都放哪了？",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageShout1",
+    "original": "Bring it meatbag!",
+    "translation": "放马过来烂肉！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageShout10",
+    "original": "POW!",
+    "translation": "乓！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageShout11",
+    "original": "BONK!",
+    "translation": "嘣！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageShout12",
+    "original": "RAAAAAAAGH!",
+    "translation": "呃啊啊啊啊嗄！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageShout13",
+    "original": "YEEEAAAAHHH!",
+    "translation": "耶啊啊啊啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageShout14",
+    "original": "YEEAAAAAAAAAAHHH!",
+    "translation": "耶也啊啊啊啊啊啊啊嗄！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageShout15",
+    "original": "DIEEE!!!",
+    "translation": "去死吧！！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageShout2",
+    "original": "Eat dirt maggot brain!",
+    "translation": "吔屎啦脑里长蛆的！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageShout3",
+    "original": "This is MY town now!",
+    "translation": "这片场子我说了算！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageShout4",
+    "original": "I'm just getting started!",
+    "translation": "我这才刚热完身！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageShout5",
+    "original": "Bring it!",
+    "translation": "放马过来！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageShout6",
+    "original": "Get BENT!",
+    "translation": "一边去！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageShout7",
+    "original": "That all you got?!",
+    "translation": "你就这点本事？！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageShout8",
+    "original": "Get some!",
+    "translation": "来啊！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Berserker_RageShout9",
+    "original": "And another one bites the dust!",
+    "translation": "又一个败者倒地食尘！",
+    "stage": 1
+  },
+  {
+    "key": "UI_EvenMoreTraits_Options_AddictTalk",
+    "original": "Addict Talking",
+    "translation": "毒虫的消息字幕",
+    "stage": 1
+  },
+  {
+    "key": "UI_EvenMoreTraits_Options_AddictTalk_ToolTip",
+    "original": "Periodic talking about current addiction level, and when taking valid pills",
+    "translation": "定期自言自语地说出自己当下的成瘾等级，服用无成瘾性的药物时也一样",
+    "stage": 1
+  },
+  {
+    "key": "UI_EvenMoreTraits_Options_BerserkerDisplayStreak",
+    "original": "Berseker Display Current Killstreak",
+    "translation": "狂战士连杀数显示",
+    "stage": 1
+  },
+  {
+    "key": "UI_EvenMoreTraits_Options_BerserkerDisplayStreak_ToolTip",
+    "original": "Display the current Killstreak from Berserker",
+    "translation": "显示目前狂战士特质的连杀数",
+    "stage": 1
+  },
+  {
+    "key": "UI_EvenMoreTraits_Options_BerserkerTalk",
+    "original": "Berserker Talking",
+    "translation": "狂战士的消息字幕",
+    "stage": 1
+  },
+  {
+    "key": "UI_EvenMoreTraits_Options_BerserkerTalk_ToolTip",
+    "original": "Battle Shouts and Hunger awareness.<br>(Disabling this does not turn off the noise generated from shouting, see Sandbox options for that)",
+    "translation": "狂战士的头顶将显示战吼与饥饿的消息字幕<br> (关闭这一选项并不会让丧尸听不到狂战士发出的吼叫，如要关闭战吼的声音请去沙盒选项内设置)",
+    "stage": 1
+  },
+  {
+    "key": "UI_EvenMoreTraits_Options_InsaneTalk",
+    "original": "Insane Talking",
+    "translation": "精神失常的消息字幕",
+    "stage": 1
+  },
+  {
+    "key": "UI_EvenMoreTraits_Options_InsaneTalk_ToolTip",
+    "original": "Manic screaming and Mood swings. <br>(Disabling this does not turn off the noise generated from screaming, see Sandbox options for that)",
+    "translation": "显示情绪波动与躁狂发作大吼大叫时的消息字幕 <br> (关闭这一选项并不会关闭精神失常发出的声音，如要关闭躁狂请去沙盒选项内设置)",
+    "stage": 1
+  },
+  {
+    "key": "UI_EvenMoreTraits_Options_JuggernautTwoHandedKnockbackHits",
+    "original": "Juggernaut: 2 Handed Weapon Knockback",
+    "translation": "巨兽: 双手武器击退",
+    "stage": 1
+  },
+  {
+    "key": "UI_EvenMoreTraits_Options_JuggernautTwoHandedKnockbackHits_ToolTip",
+    "original": "Hits with 2 handed weapons cause zombies to stagger back, similar to being pushed. <br>This removes their normal hit stun effect.",
+    "translation": "使用双手武器攻击会导致僵尸踉跄后退, 类似于被推倒.<br>这会移除武器通常的硬直效果.",
+    "stage": 1
+  },
+  {
+    "key": "UI_EvenMoreTraits_Options_TooltipBehavior",
+    "original": "Tooltip Behavior",
+    "translation": "提示类型",
+    "stage": 1
+  },
+  {
+    "key": "UI_EvenMoreTraits_Options_TooltipBehavior_ToolTip",
+    "original": "Behavior of tooltips added by this mod<br>Replace: Overrides all tooltips if needed<br>Combine: attempts to combine tooltips with existing ones (this breaks many pre-existing tooltips)<br>Only if empty: Only places tooltips on items that do not have one.",
+    "translation": "该模组增加的提示的类型<br>替换：如有必要将覆盖所有提示<br>共存：尝试与现有的提示混合 (该选项将导致许多现有提示产生故障)<br>仅在无提示时显示：只有在物品没有提示时才显示本模组的提示",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDillusion1",
+    "original": "I DON'T WANNA",
+    "translation": "可我不想",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDillusion10",
+    "original": "HOW DO I DO THIS AGAIN?",
+    "translation": "我该怎样来着？",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDillusion11",
+    "original": "I FORGOT HOW TO DO THIS",
+    "translation": "我忘了该怎么办",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDillusion12",
+    "original": "CAN I EVEN DO THAT?",
+    "translation": "我真能这么干？",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDillusion13",
+    "original": "HOW DID I DO THIS BEFORE",
+    "translation": "我以前是怎么干的",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDillusion14",
+    "original": "I FORGOT HOW TO DO THAT",
+    "translation": "我想不起要怎么样了",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDillusion2",
+    "original": "NO",
+    "translation": "不",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDillusion3",
+    "original": "I'M NOT DOING THAT",
+    "translation": "我不干",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDillusion4",
+    "original": "I DON'T WANT TO DO THAT",
+    "translation": "我不想这样",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDillusion5",
+    "original": "I REFUSE TO DO THAT",
+    "translation": "我拒绝这样",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDillusion6",
+    "original": "I'M NOT DOING IT",
+    "translation": "我才不会这么干",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDillusion7",
+    "original": "I NEED TO BE RUNNING",
+    "translation": "我得跑起来",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDillusion8",
+    "original": "I DON'T WANT TO DO IT",
+    "translation": "我不想这么干",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDillusion9",
+    "original": "I CAN'T DO THAT",
+    "translation": "我不能这么干",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDropHandItem1",
+    "original": "TOO HOT TOO HOT",
+    "translation": "好烫好烫",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDropHandItem2",
+    "original": "OW OW OW OW",
+    "translation": "嗷嗷嗷嗷",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDropHandItem3",
+    "original": "BAD BAD DROP IT DROP IT",
+    "translation": "不妙不妙扔了扔了",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDropHandItem4",
+    "original": "HAND DROP DROP IT NOW OW HAND",
+    "translation": "手扔扔了它马上昂手",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDropHandItem5",
+    "original": "LET GO LET GO LET GO",
+    "translation": "松开松开松开",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDropInventoryItem1",
+    "original": "DON'T NEED THESE ANYMORE",
+    "translation": "以后用不着这些东西了",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDropInventoryItem10",
+    "original": "WHAT IS THIS?!",
+    "translation": "这什么来的？！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDropInventoryItem11",
+    "original": "ON THE FLOOR YOU GO!",
+    "translation": "爬地上吧你！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDropInventoryItem12",
+    "original": "I DON'T WANT THIS ANYMORE!",
+    "translation": "我再也不需要这个了！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDropInventoryItem13",
+    "original": "WORTHLESS!",
+    "translation": "毫无价值！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDropInventoryItem2",
+    "original": "WHY AM I CARRYING THIS THING?!",
+    "translation": "我怎么带着这玩意儿？！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDropInventoryItem3",
+    "original": "WHAT IS THIS FOR?!",
+    "translation": "这有啥用？！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDropInventoryItem4",
+    "original": "GABLDEGOOK, BEGONE",
+    "translation": "奉天承运，消失",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDropInventoryItem5",
+    "original": "USELESS!",
+    "translation": "没用！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDropInventoryItem6",
+    "original": "GARBAGE!",
+    "translation": "废物！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDropInventoryItem7",
+    "original": "TRASH!",
+    "translation": "垃圾！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDropInventoryItem8",
+    "original": "BEGONE!",
+    "translation": "消失！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaDropInventoryItem9",
+    "original": "YEET!",
+    "translation": "走你！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout1",
+    "original": "HAHAHAHHAHAHAHAHAHAHAHAHAHAHA",
+    "translation": "哈哈哈啊哈哈哈哈哈哈哈哈哈哈",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout10",
+    "original": "STOP! YOU HAVE VIOLATED THE LAW! PAY THE COURT A FINE OR SERVE YOUR SENTANCE",
+    "translation": "住手！你已触犯法律！向法庭支付罚款不然就入狱服刑！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout11",
+    "original": "ARE YOU READY FOR A BAD TIME",
+    "translation": "你准备好迎接倒霉时光了吗",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout12",
+    "original": "SPIFFFFFOOOOOOOOOOO!",
+    "translation": "斯皮仪福无无无无无无！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout13",
+    "original": "SPIIIIIFFFFFFOOO!!",
+    "translation": "斯皮仪仪仪仪仪福无无无！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout14",
+    "original": "SPIIIIIIIIIIIFFFFFFFFFFFOOOOOO!!!",
+    "translation": "斯皮仪仪仪仪仪福福福福福无无无无无无无无无！！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout15",
+    "original": "MEDIC, I NEED A MEDIC!!",
+    "translation": "医生，我需要医生！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout16",
+    "original": "MEEEEEDDDDIIICCC",
+    "translation": "医一一一生恩恩嗯嗯",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout17",
+    "original": "It's a beautiful day outside, SHOOT ME IN THE FACE!!! IN THE FACEEEEE",
+    "translation": "外头的天气真是好，射爆我的脸！！！我的脸啊啊啊",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout18",
+    "original": "SANS UNDERTALE, SAAAAANNSS UNDERTALE!!!",
+    "translation": "SANS传说之下，SAAAANNSS传说之下！！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout19",
+    "original": "HELP ME PLEASE HELPP MEEEEE!",
+    "translation": "救救我求你了救救救我哦哦哦哦哦！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout2",
+    "original": "AHHHHHHHH!!!",
+    "translation": "啊啊啊啊啊啊啊啊啊！！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout20",
+    "original": "THERE HE GO HE BE ROLLIN DOWN DA STREET!",
+    "translation": "他来了他在碾马路了！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout21",
+    "original": "HEYYY YOU, YEAH YOU, UGLY",
+    "translation": "嘿哎哎你，对你，真丑",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout22",
+    "original": "YOU, YEAH YOU, COME AND GET ME!",
+    "translation": "你，就是你，来打我啊！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout23",
+    "original": "YOO HOO, COME AND GET ITTTT!!",
+    "translation": "芜湖，过来抓我啊啊啊！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout24",
+    "original": "DINNER BELLS ARE RINGING!!!",
+    "translation": "晚饭铃响啦！！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout25",
+    "original": "TIME TO EAT!!!!",
+    "translation": "到饭点了！！！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout26",
+    "original": "WHOOO HOOOO, DINNER TIMEE!",
+    "translation": "芜呜呜呜湖呼呼呼，开饭！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout27",
+    "original": "SCREAMING EAGLESS!",
+    "translation": "天鹰鹰呼啸！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout28",
+    "original": "HEEEELLLLPPPP",
+    "translation": "救呦呦呦命嘤嘤嘤",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout29",
+    "original": "AHHHHHHHHHHHHHH!!!",
+    "translation": "嗄啊啊啊啊啊啊啊啊啊啊啊啊啊！！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout3",
+    "original": "OH MY GOD WHAT IS THAT",
+    "translation": "我的老天啊那是什么啊",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout30",
+    "original": "AHHHHHH!!!!",
+    "translation": "啊啊啊啊嗄！！！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout31",
+    "original": "AHHHHHHHH!!!!",
+    "translation": "啊啊啊啊啊啊啊啊啊！！！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout32",
+    "original": "AHHHHHH!!!!",
+    "translation": "啊啊啊啊啊啊啊啊！！！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout33",
+    "original": "WEEE WOO WEE WOO\\\"",
+    "translation": "威武威武\"",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout34",
+    "original": "WEEEEEEEEE WOOOOOOO WEEEEEEEE WOOOOO",
+    "translation": "威诶诶诶诶诶武呜呜呜威诶诶诶诶武呜呜",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout35",
+    "original": "YIPEEEEEEE!!",
+    "translation": "噫皮一一一一！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout36",
+    "original": "WHOP DIDDLY BOP DE DOP",
+    "translation": "呜滴滴卟嘚嘟",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout37",
+    "original": "BOO!!",
+    "translation": "卟！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout38",
+    "original": "REEEEEEEEEEE!!",
+    "translation": "噫噫噫噫噫噫噫噫噫噫！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout39",
+    "original": "AHHHHHHH!!",
+    "translation": "啊啊啊啊啊啊啊！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout4",
+    "original": "WHAT  IS  THAT",
+    "translation": "那，是，什么啊",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout40",
+    "original": "ARHHHHHHHHHHHHHHHH!",
+    "translation": "呃啊啊啊啊啊啊啊啊啊啊啊嗄！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout41",
+    "original": "AUGHHHHHHHHHHHHHHHHHHHH!!",
+    "translation": "嗷呜啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout42",
+    "original": "SOMEONE HELP ME!!!!",
+    "translation": "谁来帮帮我！！！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout43",
+    "original": "PLEASE HELP!!",
+    "translation": "求你救我！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout44",
+    "original": "AHHHAHAHAHAHAHAHAHA!!",
+    "translation": "啊哈啊哈哈哈哈哈哈哈哈！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout45",
+    "original": "ARHEHHHHHHH!!",
+    "translation": "啊哈噫噫噫噫噫噫！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout46",
+    "original": "NOOOOOOO!!",
+    "translation": "不——！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout47",
+    "original": "EEEEEEEEEK!!",
+    "translation": "哎诶诶诶诶诶诶呀！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout48",
+    "original": "EEEK!!",
+    "translation": "哎呀！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout49",
+    "original": "EEP!",
+    "translation": "噫！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout5",
+    "original": "A H H H H H H H H H",
+    "translation": "啊，啊，啊，啊，啊，啊，啊，啊，啊",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout50",
+    "original": "AHH!",
+    "translation": "啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout51",
+    "original": "EEK!",
+    "translation": "噫噫！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout52",
+    "original": "AHHHHH!",
+    "translation": "啊啊啊啊啊啊！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout53",
+    "original": "TRANSLATION!!",
+    "translation": "翻译！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout54",
+    "original": "NOOOOOOOO",
+    "translation": "不呜呜呜呜呜呜",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout55",
+    "original": "AHHHHHHHHHHH",
+    "translation": "啊啊啊啊啊啊啊啊啊啊",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout6",
+    "original": "HAAAAAHAAHAAAHAAAHAHAHAHAHAHAAHHAHA",
+    "translation": "哈啊啊啊啊哈啊啊啊啊哈啊哈哈哈哈哈哈哈哈哈哈哈",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout7",
+    "original": "HEHEHEHEHEHEHEEHHAHAAHAHAHAHAH!!",
+    "translation": "嘿嘿嘿嘿嘿嘿哎哈啊哈啊哈哈哈哈哈哈！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout8",
+    "original": "WAIT PLEASE NO, NO NOOOOO",
+    "translation": "等等不要，不要，不要啊啊啊",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaShout9",
+    "original": "HELP MEEE SOMEONE HELP MEE",
+    "translation": "帮我啊啊谁来帮我啊",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaTripped1",
+    "original": "MY LEGS",
+    "translation": "我的腿",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaTripped2",
+    "original": "EOUUFFF",
+    "translation": "哟呼",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaTripped3",
+    "original": "WHPHMMM",
+    "translation": "唔嗯嗯",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaTripped4",
+    "original": "WOAHP",
+    "translation": "哇喔",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaTripped5",
+    "original": "AHHHDRPH",
+    "translation": "啊这啊",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaTripped6",
+    "original": "AEIOU",
+    "translation": "哎哟",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaTripped7",
+    "original": "#$@&",
+    "translation": "#$@&",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_ManiaTripped8",
+    "original": "*#$@",
+    "translation": "*#$@",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_RejectionDropInitial1",
+    "original": "Why am I carrying this thing again?",
+    "translation": "是说我怎么带的这玩意儿？",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_RejectionDropInitial2",
+    "original": "What's this for?",
+    "translation": "这干嘛的？",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_RejectionDropInitial3",
+    "original": "I don't think I need this anymore",
+    "translation": "我不觉得这玩意儿还会有用",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_RejectionDropInitial4",
+    "original": "I don't want this anymore",
+    "translation": "这东西我不想要了",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_RejectionDropInitial5",
+    "original": "This has outlived its usefullness",
+    "translation": "这东西没有用处了",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_RejectionDropInitial6",
+    "original": "What do I want this for again?",
+    "translation": "我需要这东西干嘛来着？",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_RejectionDropRepeat1",
+    "original": "No",
+    "translation": "不",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_RejectionDropRepeat10",
+    "original": "I'm not doing it",
+    "translation": "我不干",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_RejectionDropRepeat11",
+    "original": "I won't do it",
+    "translation": "我不管",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_RejectionDropRepeat12",
+    "original": "Quit it",
+    "translation": "还来",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_RejectionDropRepeat2",
+    "original": "Nuh-uh",
+    "translation": "不了",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_RejectionDropRepeat3",
+    "original": "Not touching it",
+    "translation": "才不碰它",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_RejectionDropRepeat4",
+    "original": "I don't want it",
+    "translation": "我不想要",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_RejectionDropRepeat5",
+    "original": "I don't need it",
+    "translation": "我不需要",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_RejectionDropRepeat6",
+    "original": "I'm fine without it",
+    "translation": "我没它也行",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_RejectionDropRepeat7",
+    "original": "Nope",
+    "translation": "不要",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_RejectionDropRepeat8",
+    "original": "Stop",
+    "translation": "停",
+    "stage": 1
+  },
+  {
+    "key": "UI_Insanity_RejectionDropRepeat9",
+    "original": "Stop it",
+    "translation": "停下",
+    "stage": 1
+  },
+  {
+    "key": "UI_Necrophobic_RefuseCorpsePickup1",
+    "original": "Nuh-uh",
+    "translation": "没门儿",
+    "stage": 1
+  },
+  {
+    "key": "UI_Necrophobic_RefuseCorpsePickup2",
+    "original": "I'm not touching that",
+    "translation": "我不去",
+    "stage": 1
+  },
+  {
+    "key": "UI_Necrophobic_RefuseCorpsePickup3",
+    "original": "I refuse to touch it",
+    "translation": "我拒绝搬它",
+    "stage": 1
+  },
+  {
+    "key": "UI_Necrophobic_RefuseCorpsePickup4",
+    "original": "I won't touch it",
+    "translation": "我不会碰它",
+    "stage": 1
+  },
+  {
+    "key": "UI_Necrophobic_RefuseCorpsePickup5",
+    "original": "Not gonna happen",
+    "translation": "不可能的",
+    "stage": 1
+  },
+  {
+    "key": "UI_Necrophobic_RefuseCorpsePickup6",
+    "original": "I am not touching that",
+    "translation": "我才不去",
+    "stage": 1
+  },
+  {
+    "key": "UI_Necrophobic_RefuseCorpsePickup7",
+    "original": "I will not touch that",
+    "translation": "我才不会去动它",
+    "stage": 1
+  },
+  {
+    "key": "UI_Necrophobic_RefuseCorpsePickup8",
+    "original": "I'm not putting my hands anywhere near it",
+    "translation": "我绝不会用自己的手去碰那东西",
+    "stage": 1
+  },
+  {
+    "key": "UI_Necrophobic_RefuseCorpsePickup9",
+    "original": "Nope, Not touching it",
+    "translation": "没戏，我不搬",
+    "stage": 1
+  },
+  {
+    "key": "UI_Restrictive_Heavyweight1",
+    "original": "Heavier.. Slower.. Dangerous..",
+    "translation": "更重……更慢……更险……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Restrictive_Heavyweight2",
+    "original": "Harder to move.. risky..",
+    "translation": "行动变慢了……有风险了……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Restrictive_Heavyweight3",
+    "original": "It's hard to move with this on..",
+    "translation": "穿这么多有点不方便啊……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Restrictive_Lightweight1",
+    "original": "Light is fast, fast is safe",
+    "translation": "轻装就是快速，快速就是安全",
+    "stage": 1
+  },
+  {
+    "key": "UI_Restrictive_Lightweight2",
+    "original": "Can't bite me if they can't catch me",
+    "translation": "挨不着我的话它们就咬不到我",
+    "stage": 1
+  },
+  {
+    "key": "UI_Restrictive_Lightweight3",
+    "original": "Smaller, Lighter, Faster..",
+    "translation": "更小，更轻，更快……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Restrictive_Lightweight4",
+    "original": "Light and Agile, This works.",
+    "translation": "轻快又敏捷，这样才行",
+    "stage": 1
+  },
+  {
+    "key": "UI_Restrictive_Massiveweight1",
+    "original": "Can't.. breathe..",
+    "translation": "呼吸……不了……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Restrictive_Massiveweight2",
+    "original": "Can't.. Move..",
+    "translation": "不能……动了……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Restrictive_Massiveweight3",
+    "original": "Too much.. they'll catch me for sure",
+    "translation": "太重了……我一定会被抓住",
+    "stage": 1
+  },
+  {
+    "key": "UI_Restrictive_Massiveweight4",
+    "original": "This is a terrible idea.. I can barley move",
+    "translation": "这可不是什么好主意……我简直动弹不得",
+    "stage": 1
+  },
+  {
+    "key": "UI_Restrictive_Neutralweight1",
+    "original": "This.. should be fine",
+    "translation": "这样……应该没事",
+    "stage": 1
+  },
+  {
+    "key": "UI_Restrictive_Neutralweight2",
+    "original": "Slower.. but not too bad",
+    "translation": "慢了一点……但还算可以",
+    "stage": 1
+  },
+  {
+    "key": "UI_Restrictive_Neutralweight3",
+    "original": "I think this will be ok",
+    "translation": "我感觉这样应该没事吧",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_Beany",
+    "original": "Beany",
+    "translation": "针织帽",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_Beret",
+    "original": "Beret",
+    "translation": "贝雷帽",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_Boonie",
+    "original": "Boonie",
+    "translation": "奔尼帽",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_CrossNecklace",
+    "original": "Cross Necklace",
+    "translation": "十字项链",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_DogTags",
+    "original": "Tags",
+    "translation": "士兵狗牌",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_Earrings",
+    "original": "Earrings",
+    "translation": "耳环",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_EasterEggJasonsMask",
+    "original": "Jason's Mask",
+    "translation": "杰森的曲棍球面具",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_EasterEggJasonsMaskTooltip",
+    "original": "     Ki Ki Ki<br>                 Ma Ma Ma",
+    "translation": "     杀 杀 杀<br>                 妈 妈 妈",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_EasterEggLalaozsHat",
+    "original": "Lalaoz's Favorite Hat",
+    "translation": "拉劳兹医生最喜欢的帽子",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_EasterEggLalaozsHatTooltip",
+    "original": "He died thinking he could fight 30 zombies with a wood axe.",
+    "translation": "他死时以为自己能凭一柄伐木斧对付30个丧尸",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_EasterEggLeesHat",
+    "original": "Lee's Hat",
+    "translation": "李的帽子",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_EasterEggLeesHatTooltip",
+    "original": "Still. Not. Bitten.",
+    "translation": "还是。没有。被咬。",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_EasterEggLionShakxtra",
+    "original": "Lion's Friendship Bracelet",
+    "translation": "狮子的友谊手镯",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_EasterEggLionShakxtraTooltip",
+    "original": "Never forget, we are with you.",
+    "translation": "莫失莫忘.  我们与你同在.",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_EasterEggLolasEars",
+    "original": "Lola's Ears",
+    "translation": "萝拉兔的耳朵",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_EasterEggLolasEarsTooltip",
+    "original": "She was a little quirky..",
+    "translation": "她有点神奇……",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_EasterEggNerdyGlasses",
+    "original": "Nerdy Glasses",
+    "translation": "死宅的眼镜",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_EasterEggNerdyGlassesTooltip",
+    "original": "+1 Intelligance, +20% XP <br>(not really)",
+    "translation": "+1 智力, +20% 经验 <br> (不是)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_EasterEggNursesMask",
+    "original": "Nurse's Mask",
+    "translation": "护士的面罩",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_EasterEggNursesMaskTooltip",
+    "original": "May it's knowledge protect you as it protected me.",
+    "translation": "愿它的知识像保护我一样保护你",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_EasterEggPickleKey",
+    "original": "Pickle Key",
+    "translation": "小黄瓜钥匙",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_EasterEggPickleKeyTooltip",
+    "original": "I guess you won't need those lockpickles after all",
+    "translation": "我看你其实并不需要那些开瓜器嘛",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_EasterEggRicksTags",
+    "original": "Rick's tags",
+    "translation": "瑞克的狗牌",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_EasterEggRicksTagsTooltip",
+    "original": "You were good son, real good, maybe even the best.",
+    "translation": "你是个好孩子，非常好，甚至可以说是我见过最好的",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_EasterEggWeskerGlasses",
+    "original": "Albert's Sunglasses",
+    "translation": "威叔的墨镜",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_EasterEggWeskerGlassesTooltip",
+    "original": "7 minutes is all I can spare to play with you",
+    "translation": "我最多陪你们玩七分钟",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_Hat",
+    "original": "Hat",
+    "translation": "帽子",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesFemale1",
+    "original": "Jessica",
+    "translation": "杰西卡",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesFemale10",
+    "original": "Sophie",
+    "translation": "索菲",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesFemale11",
+    "original": "Eve",
+    "translation": "伊芙",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesFemale12",
+    "original": "Delila",
+    "translation": "德丽拉",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesFemale13",
+    "original": "Mom",
+    "translation": "妈妈",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesFemale14",
+    "original": "Grandma",
+    "translation": "奶奶",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesFemale2",
+    "original": "Amanda",
+    "translation": "阿曼达",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesFemale3",
+    "original": "Mary",
+    "translation": "玛丽",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesFemale4",
+    "original": "Lisa",
+    "translation": "丽莎",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesFemale5",
+    "original": "Faith",
+    "translation": "菲丝",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesFemale6",
+    "original": "Emma",
+    "translation": "艾玛",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesFemale7",
+    "original": "Ava",
+    "translation": "亚娃",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesFemale8",
+    "original": "Mia",
+    "translation": "米娅",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesFemale9",
+    "original": "Sarah",
+    "translation": "莎拉",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesMale1",
+    "original": "Jeff",
+    "translation": "杰夫",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesMale10",
+    "original": "Roy",
+    "translation": "罗伊",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesMale11",
+    "original": "Noah",
+    "translation": "诺亚",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesMale12",
+    "original": "Oliver",
+    "translation": "奥利弗",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesMale13",
+    "original": "William",
+    "translation": "威廉",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesMale14",
+    "original": "Bill",
+    "translation": "比尔",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesMale15",
+    "original": "Ben",
+    "translation": "本",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesMale16",
+    "original": "Luke",
+    "translation": "卢克",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesMale17",
+    "original": "Henry",
+    "translation": "亨利",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesMale18",
+    "original": "Mac",
+    "translation": "麦克",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesMale19",
+    "original": "Gill",
+    "translation": "基尔",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesMale2",
+    "original": "Andrew",
+    "translation": "安德鲁",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesMale20",
+    "original": "Jack",
+    "translation": "杰克",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesMale21",
+    "original": "Cameron",
+    "translation": "卡梅隆",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesMale22",
+    "original": "Tod",
+    "translation": "托德",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesMale23",
+    "original": "Pat",
+    "translation": "派特",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesMale24",
+    "original": "Eric",
+    "translation": "埃里克",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesMale25",
+    "original": "Dad",
+    "translation": "爸爸",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesMale26",
+    "original": "Grandpa",
+    "translation": "爷爷",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesMale3",
+    "original": "George",
+    "translation": "乔治",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesMale4",
+    "original": "Greg",
+    "translation": "格雷果",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesMale5",
+    "original": "Alex",
+    "translation": "艾利克斯",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesMale6",
+    "original": "Jimmy",
+    "translation": "吉米",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesMale7",
+    "original": "Jacob",
+    "translation": "雅各布",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesMale8",
+    "original": "John",
+    "translation": "约翰",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_NamesMale9",
+    "original": "Trevor",
+    "translation": "崔佛",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_Necklace",
+    "original": "Necklace",
+    "translation": "项链",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_OwnershipSuffix",
+    "original": "'s",
+    "translation": "的",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_RacoonHat",
+    "original": "Racoon Hat",
+    "translation": "浣熊皮帽",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_Sunglasses",
+    "original": "Sunglasses",
+    "translation": "墨镜",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_Tooltip",
+    "original": "Sentimental Item",
+    "translation": "寄情旧物",
+    "stage": 1
+  },
+  {
+    "key": "UI_Sentimental_Watch",
+    "original": "Watch",
+    "translation": "手表",
+    "stage": 1
+  },
+  {
+    "key": "UI_Tooltip_BoostedBy",
+    "original": "Boosted by",
+    "translation": "受益于",
+    "stage": 1
+  },
+  {
+    "key": "UI_Tooltip_CritChance",
+    "original": "Crit Chance",
+    "translation": "暴击几率",
+    "stage": 1
+  },
+  {
+    "key": "UI_Tooltip_CritDamage",
+    "original": "Crit Damage",
+    "translation": "暴击伤害",
+    "stage": 1
+  },
+  {
+    "key": "UI_Tooltip_Damage",
+    "original": "Damage",
+    "translation": "伤害",
+    "stage": 1
+  },
+  {
+    "key": "UI_Tooltip_DoorDamage",
+    "original": "Door Damage",
+    "translation": "破门效率",
+    "stage": 1
+  },
+  {
+    "key": "UI_Tooltip_Durability",
+    "original": "Durability",
+    "translation": "耐久度",
+    "stage": 1
+  },
+  {
+    "key": "UI_Tooltip_EnduranceLoss",
+    "original": "Endurance Loss",
+    "translation": "体力消耗",
+    "stage": 1
+  },
+  {
+    "key": "UI_Tooltip_MaxHits",
+    "original": "Max Hits",
+    "translation": "最大攻击次数",
+    "stage": 1
+  },
+  {
+    "key": "UI_Tooltip_MaxRange",
+    "original": "Max Range",
+    "translation": "最大攻击范围",
+    "stage": 1
+  },
+  {
+    "key": "UI_Tooltip_MinRange",
+    "original": "Min Range",
+    "translation": "最小攻击范围",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_ADHD",
+    "original": "ADHD",
+    "translation": "多动症",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_ADHDDesc",
+    "original": "Prone to becoming bored, Can't focus on most tasks when highly bored <br>Boredom gain affected by profession and skill levels",
+    "translation": "容易变得无聊，当感到非常无聊时角色将难以专心完成大部分事情 <br>无聊程度的提升会受到职业与技能等级的影响",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_Addict",
+    "original": "Addict",
+    "translation": "瘾君子",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_AddictDesc",
+    "original": "Addicted to sedatives like Painkillers and Sleeping Tablets <br>Withdrawls are intense but will fade over time if abstained.",
+    "translation": "对止痛药与安眠药等镇定药物上瘾 <br>戒断反应十分强烈但会随着节制行为而逐渐弱化",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_Ambitious",
+    "original": "Ambitious",
+    "translation": "贪多嚼得烂",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_AmbitiousDesc",
+    "original": "Gains 20% more Crafting skill XP <br>Bonus increases by 2% for every level of any crafting skill.",
+    "translation": "合成技能的经验获取增加20% <br>任意一个合成技能的每个技能等级都会再度将此增益提升2%",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_AnabolicBoost",
+    "original": "Anabolic Boost",
+    "translation": "激素高昂",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_AnabolicBoostDesc",
+    "original": "Gains 50% more Strength and Fitness XP <br>Uses 50% less endurance while exercising<br>Consumes excess protein for additional strength XP",
+    "translation": "获得的力量与体格经验增加50% <br>健身消耗的体力减少50%<br>摄入的过量蛋白质将转化为力量经验",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_Anorexic",
+    "original": "Anorexic",
+    "translation": "厌食症",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_AnorexicDesc",
+    "original": "Gains 30% less calories from food<br>Harder to gain weight",
+    "translation": "进食摄入的卡路里减少30%<br>更难增加体重",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_Berserker",
+    "original": "Berserker",
+    "translation": "狂战士",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_BerserkerDesc",
+    "original": "Killing zombies regenerates increasing amounts of endurance <br>Enters a rage after enough bloodshed.",
+    "translation": "击杀丧尸时恢复越来越多的体力 <br>血流遍地后进入愤怒状态Enters a rage after enough bloodshed.",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_Betrayed",
+    "original": "Betrayed",
+    "translation": "遇人不淑",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_BetrayedDesc",
+    "original": "Gains stress when near living players <br>Gains stress when unarmed",
+    "translation": "待在未死的玩家身边会感到不安 <br> 徒手空拳时会感到不安",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_Bloat",
+    "original": "Bloat",
+    "translation": "痴肥",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_BloatDesc",
+    "original": "Gains 150% more calories from food<br>Harder to lose weight",
+    "translation": "进食摄入的卡路里增加150%<br>减肥更难",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_Bushman",
+    "original": "Bushman",
+    "translation": "丛林原始人",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_BushmanDesc",
+    "original": "Gains 30% more Survivalist XP <br>Bonus increases by up to 50% the longer you are away from Urban environments <br>Fishing and Foraging reduce stress and unhappiness",
+    "translation": "额外获得 30% 的生存经验. <br>随着远离城市环境的时间延长, 加成最高可增加到 50%.<br>钓鱼和搜寻可以降低压力和不快乐.",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_Cardio",
+    "original": "Cardio",
+    "translation": "心肺强健",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_CardioDesc",
+    "original": "Use 25% less endurance and recover endurance 30% faster at all times",
+    "translation": "耐力消耗减少25%并且耐力恢复速度会在任何加成的基础上一律增加30%",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_Codependant",
+    "original": "Codependant",
+    "translation": "社交依存",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_CodependantDesc",
+    "original": "Becomes sad when alone for extended periods of time",
+    "translation": "独处太久的话会伤心",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_ColdBodied",
+    "original": "Cold Bodied",
+    "translation": "虚寒体质",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_ColdBodiedDesc",
+    "original": "Generates less body heat than normal",
+    "translation": "比常人产生更少的身体热量",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_Composure",
+    "original": "Composure",
+    "translation": "心沉则灵",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_ComposureDesc",
+    "original": "Gain up to 40% more Combat xp based on panic level <br>(Higher panic means less bonus)",
+    "translation": "视乎惊慌程度增加最多40%的战斗经验 <br> (惊慌等级越高则经验奖励越少)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_Expeditious",
+    "original": "Expeditious",
+    "translation": "雷厉风行",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_ExpeditiousDesc",
+    "original": "Uses 30% less endurance while running, and 75% less while sprinting <br> Gains 4x sprinting xp from sprinting <br>+3 sprinting",
+    "translation": "跑步时的体力消耗减少30%，冲刺时则减少75% <br> 冲刺时获得4倍冲刺技能经验 <br>+3 冲刺",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_Homebody",
+    "original": "Homebody",
+    "translation": "死宅",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_HomebodyDesc",
+    "original": "Slowly recovers mental state after staying indoors for a time <br>Is less bored when indoors",
+    "translation": "停留在室内一段时间后心理状态将缓慢恢复 <br>待在室内时不容易无聊",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_Insanity",
+    "original": "Insanity",
+    "translation": "神智错乱",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_InsanityDesc",
+    "original": "Suffers from abject insanity <br>Subjected to episodes of complete mania and irrational acts",
+    "translation": "患有重度精神失常 <br>受到各种错乱行为与高功能躁狂症状困扰",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_Juggernaut",
+    "original": "Juggernaut",
+    "translation": "无畏重炮",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_JuggernautDesc",
+    "original": "Dramatically improve blunt weapon and axe effectiveness, but increase their endurance cost <br>Pushes have more range and wider hit angle. <br> +2 Strength <br> +1 Long Blunt <br> +1 Axe",
+    "translation": "大幅提升钝器与斧头的效果，但增加它们的体力消耗 <br>推人动作的范围更宽且距离也更长 <br> +2 力量 <br> +1 长棍 <br> +1 斧头",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_NaturalInsulation",
+    "original": "Natural Insulation",
+    "translation": "天生隔温",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_NaturalInsulationDesc",
+    "original": "Naturally regulates body temperature better than normal",
+    "translation": "你生来就有着比一般人更灵活的体温",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_Necrophobic",
+    "original": "Necrophobic",
+    "translation": "恐尸症",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_NecrophobicDesc",
+    "original": "Terrified of the undead, Becomes panicked when being chased by zombies<br>Refuses to carry corpses",
+    "translation": "极度害怕尸体，被丧尸追逐会感到惊慌<br>拒绝搬运任何尸体",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_NightWalker",
+    "original": "Umbral Sight",
+    "translation": "夜视",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_NightWalkerDesc",
+    "original": "Can see very well in the dark, <br>(does not affect vision cone)",
+    "translation": "在黑暗中能很好地看见东西 <br> (不影响视野范围)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_Nyctophobic",
+    "original": "Nyctophobic",
+    "translation": "恐黑症",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_NyctophobicDesc",
+    "original": "Gets panicked when standing in darkness.",
+    "translation": "身处黑暗时会感到惊慌",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_Offroader",
+    "original": "Off-Roader",
+    "translation": "越野车手",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_OffroaderDesc",
+    "original": "Vehicles handle much better off road",
+    "translation": "载具在野路上好开很多",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_PTSD",
+    "original": "PTSD",
+    "translation": "创伤后应激障碍",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_PTSDDesc",
+    "original": "Stress reduction is 65% less effective<br>Gains stress when highly panicked<br>Smoker trait gains stress twice as fast.",
+    "translation": "压力减免的效果降低65%<br>高度惊慌时压力也会增加<br>嗜烟如命特质引发压力的速度翻倍",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_Photophobic",
+    "original": "Photophobic",
+    "translation": "畏阳症",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_PhotophobicDesc",
+    "original": "Gets panicked when exposed to sunlight.",
+    "translation": "被阳光照射会感到惊慌",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_PlotArmor",
+    "original": "Plot Armor",
+    "translation": "主角光环",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_PlotArmorDesc",
+    "original": "Ignores the first time you would be infected with the knox virus <br>You will lose this trait when it activates",
+    "translation": "在初次感染诺克斯病毒时会逃过一劫 <br>该效果触发后玩家将失去这一特质",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_Psychopath",
+    "original": "Psychopath",
+    "translation": "心理变态狂",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_PsychopathDesc",
+    "original": "Dramatically improve blade weapon effectiveness.<br>Killing zombies reduces stress and unhappiness<br> +1 Short Blade<br> +1 Long Blade",
+    "translation": "大幅提高利器的效果<br>击杀丧尸会降低压力与悲伤<br> +1 短刀<br> +1 长刀",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_Quicksilver",
+    "original": "Quicksilver",
+    "translation": "泻地水银",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_QuicksilverDesc",
+    "original": "Gain 30% more Agility xp<br> This bonus increases when interacting with zombies.<br>+1 Nimble",
+    "translation": "获得的敏捷类技能经验增加30%<br> 该增益在角色直面丧尸时该还会继续提升<br>+1 灵活",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_Restrictive",
+    "original": "Restrictive",
+    "translation": "不喜拘束",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_RestrictiveDesc",
+    "original": "Use more endurance when highly protected",
+    "translation": "防护周全时消耗更多体力",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_SecondWind",
+    "original": "Second Wind",
+    "translation": "后力迸发",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_SecondWindDesc",
+    "original": "Gain a burst of energy when you need it most",
+    "translation": "危难交加之际你将爆发出自己潜在的能量",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_Sentimental",
+    "original": "Sentimental",
+    "translation": "多愁念旧",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_SentimentalDesc",
+    "original": "Start with a randomized sentimental item, you will gain unhappiness if it is ever lost or destroyed",
+    "translation": "开始游戏时自带一个随机的寄情旧物，信物在遗失或被毁后角色会感到悲伤",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_Spartan",
+    "original": "Spartan",
+    "translation": "斯巴达人",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_SpartanDesc",
+    "original": "Dramatically improves spear effectiveness. <br>Killing zombies reduces panic <br>+2 Fitness<br>+2 Spears",
+    "translation": "大幅提升长矛的效果 <br>击杀丧尸会降低惊恐 <br>+2 体格<br>+2 长矛",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_StressEater",
+    "original": "Stress Eater",
+    "translation": "焦虑性暴食",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_StressEaterDesc",
+    "original": "Becomes hungry when stressed, becomes stressed when hungry <br>Eating reduces stress",
+    "translation": "感到不安时会饥饿，感到饥饿时会不安 <br>进食会缓解不安",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_VitaminJunkie",
+    "original": "Vitamin Junkie",
+    "translation": "维他命成瘾者",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_VitaminJunkieDesc",
+    "original": "Taking vitamins provides an immediate boost to endurance and gives a stacking bonuses to endurance and the EXP gain of athletic skills<br>(Strength, Fitness, Sprinting)",
+    "translation": "服用维他命后耐力会立即得到补充，并让角色获取的体育类技能经验与耐力都得到一系列叠加增益<br> (即力量，体格，冲刺等三项技能)",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_Wanderer",
+    "original": "Wanderer",
+    "translation": "漫步者",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_WandererDesc",
+    "original": "Slowly recovers mental state by walking around safe areas outside. <br>Is less bored when outdoors",
+    "translation": "在安全的户外地带行走时心理状态会缓慢恢复 <br>身处室外时更不容易无聊",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_WarmBodied",
+    "original": "Warm Bodied",
+    "translation": "燥热体质",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_WarmBodiedDesc",
+    "original": "Generates more body heat than normal",
+    "translation": "比常人产生更多的身体热量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_NecrophobicPanicScale_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "最低的起步惊慌比例将由该数值与追逐玩家的丧尸数量相乘后得到",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_EvenMoreTraits_TemperatureSmallestModifier_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "天生隔温，燥热体质，虚寒体质等三项特质的倍率所能设置的最低数值",
+    "stage": 2
+  }
+]

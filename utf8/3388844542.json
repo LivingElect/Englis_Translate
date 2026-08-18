@@ -1,0 +1,296 @@
+[
+  {
+    "key": "ContextMenu_MinimalDisplayBars_All",
+    "original": "All",
+    "translation": "所有",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_Height",
+    "original": "Height",
+    "translation": "高度",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_Hide",
+    "original": "Hide",
+    "translation": "隐藏",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_Hide_All_Display_Bars",
+    "original": "Hide All Display Bars",
+    "translation": "隐藏所有显示栏",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_Hide_Bar",
+    "original": "Hide Bar",
+    "translation": "隐藏栏",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_IconSize",
+    "original": "Icon Size",
+    "translation": "图标大小",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_OFF",
+    "original": "OFF",
+    "translation": "关",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_ON",
+    "original": "ON",
+    "translation": "上",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_Reset",
+    "original": "Reset All",
+    "translation": "重置所有显示",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_Reset_Display_Bar",
+    "original": "Reset Display Bar",
+    "translation": "重置显示栏",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_RestoreYourSettings",
+    "original": "RESTORE YOUR SETTINGS",
+    "translation": "恢复您的设置",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_Set_Color",
+    "original": "Set Color",
+    "translation": "设置颜色",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_Set_HeightWidth",
+    "original": "Set Height/Width",
+    "translation": "设置高度/宽度",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_Set_Horizontal",
+    "original": "Set Horizontal",
+    "translation": "设置水平",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_Set_Vertical",
+    "original": "Set Vertical",
+    "translation": "设置垂直",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_Show_All_Display_Bars",
+    "original": "Show All Display Bars",
+    "translation": "显示所有显示栏",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_Show_Bar",
+    "original": "Show Bar",
+    "translation": "显示栏",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_Title",
+    "original": "Minimal Display Bars",
+    "translation": "最小显示栏",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_Toggle_Always_Bring_Display_Bars_To_Top",
+    "original": "Toggle Always Bring Display Bars To Top",
+    "translation": "切换始终将显示栏置于顶部",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_Toggle_Compact",
+    "original": "Toggle Compact",
+    "translation": "开启/关闭紧凑型",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_Toggle_Export_Preset",
+    "original": "Export Preset",
+    "translation": "导出预设",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_Toggle_Import_Preset",
+    "original": "Import Preset",
+    "translation": "导入预设",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_Toggle_Load_Preset",
+    "original": "Load Preset",
+    "translation": "加载预设",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_Toggle_Moodlet_Threshold_Lines",
+    "original": "Toggle Moodlet Threshold Lines on Display Bars",
+    "translation": "在显示栏上切换Moodlet阈值线",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_Toggle_Movable_All",
+    "original": "Toggle Movable For All",
+    "translation": "所有人都可移动",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_Toggle_Move_Bars_Together",
+    "original": "Toggle Move Display Bars Together",
+    "translation": "切换在一起移动显示栏",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_Toggle_Resizable_All",
+    "original": "Toggle Resizable For All",
+    "translation": "切换全部大小",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_Toggle_Show_Icon",
+    "original": "Toggle Display Bar Icons",
+    "translation": "切换显示栏图标",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_Tutorial_LeftClick",
+    "original": "Left Click Hold + Drag to move.",
+    "translation": "左键按住，拖动移动。",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_Tutorial_RightClick",
+    "original": "Right Click for more options.",
+    "translation": "右键单击以获取更多选项。",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_Width",
+    "original": "Width",
+    "translation": "宽度",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_boredomlevel",
+    "original": "Boredom Level",
+    "translation": "无聊的水平",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_calorie",
+    "original": "Calories",
+    "translation": "卡路里",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_carbohydrates",
+    "original": "Carbohydrates",
+    "translation": "碳水化合物",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_discomfortlevel",
+    "original": "Discomfort Level",
+    "translation": "不适程度",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_endurance",
+    "original": "Endurance",
+    "translation": "耐力",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_fatigue",
+    "original": "Fatigue",
+    "translation": "疲劳",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_hp",
+    "original": "Health",
+    "translation": "身体",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_hunger",
+    "original": "Hunger",
+    "translation": "饥饿",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_lipids",
+    "original": "Lipids",
+    "translation": "脂肪",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_menu",
+    "original": "Menu",
+    "translation": "菜单",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_proteins",
+    "original": "Proteins",
+    "translation": "蛋白质",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_sickness",
+    "original": "Sickness",
+    "translation": "生病状态",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_stress",
+    "original": "Stress",
+    "translation": "压力值",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_temperature",
+    "original": "Temperature",
+    "translation": "温度",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_thirst",
+    "original": "Thirst",
+    "translation": "口渴",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_MinimalDisplayBars_unhappynesslevel",
+    "original": "Unhappiness Level",
+    "translation": "不快乐程度",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImportPreset_Info",
+    "original": "<H1> <RGB:1,1,1> YOU'RE GOING TO IMPORT THIS PRESET <LINE> <TEXT> <IMAGECENTRE:media/ui/mdbImport%1.png> <LINE> <CENTRE> <SIZE:large> <RGB:0,1,1>Enjoy customizing your Minimal Display Bars! <LINE><LINE> ",
+    "translation": "<H1> <RGB:1,1,1> 您即将导入此预设 <LINE> <TEXT> <IMAGECENTRE:media/ui/mdbImport%1.png> <LINE> <CENTRE> <SIZE:large> <RGB:0,1,1> 祝您自定义极简显示条愉快！<LINE><LINE> ",
+    "stage": 1
+  },
+  {
+    "key": "UI_LoadPreset_Info",
+    "original": "<H1> <RGB:1,1,1> HOW TO LOAD A CUSTOM PRESET FOR MDB! <LINE> <TEXT> <IMAGECENTRE:media/ui/mdbPresetFolder.png> <LINE> <CENTRE> <SIZE:large> <RGB:1,0,0>Follow these simple steps to load your custom preset: <LINE><LINE> <CENTRE> <SIZE:medium> <RGB:1,0.5,0>1. <SPACE><RGB:1,1,1> Locate the file <SPACE><RGB:0,1,0> \"CONFIG.LUA\" <SPACE><RGB:1,1,1> that you want to use as a preset. <LINE><LINE> <CENTRE> <SIZE:medium> <RGB:1,0.5,0>2. <SPACE><RGB:1,1,1> Rename the file to <SPACE><RGB:0,1,0> MDB_Preset.LUA <LINE><LINE> <CENTRE> <SIZE:medium> <RGB:1,0.5,0>3. <SPACE><RGB:1,1,1> Place the file in the folder: <LINE> <RGB:0,1,0>%UserProfile%\\Zomboid\\Lua <LINE><LINE> <CENTRE> <SIZE:medium> <RGB:1,0.5,0>4. <SPACE><RGB:1,1,1> Press <SPACE><RGB:0,1,0> YES <SPACE><RGB:1,1,1> button in the game to confirm and apply your preset. <LINE><LINE> <CENTRE> <SIZE:large> <RGB:0,1,1>Enjoy customizing your Minimal Display Bars! <LINE><LINE> ",
+    "translation": "<H1> <RGB:1,1,1> 如何为MDB加载自定义预设 <LINE> <TEXT> <IMAGECENTRE:media/ui/mdbPresetFolder.png> <LINE> <CENTRE> <SIZE:large> <RGB:1,0,0> 请按照以下简单步骤加载您的自定义预设: <LINE><LINE> <CENTRE> <SIZE:medium> <RGB:1,0.5,0>1. <SPACE><RGB:1,1,1> 找到您想用作预设的 <SPACE><RGB:0,1,0> \"CONFIG.LUA\" <SPACE><RGB:1,1,1> 文件 <LINE><LINE> <CENTRE> <SIZE:medium> <RGB:1,0.5,0>2. <SPACE><RGB:1,1,1> 将文件重命名为 <SPACE><RGB:0,1,0> MDB_Preset.LUA <LINE><LINE> <CENTRE> <SIZE:medium> <RGB:1,0.5,0>3. <SPACE><RGB:1,1,1> 将文件放入此文件夹: <LINE> <RGB:0,1,0>%UserProfile%\\Zomboid\\Lua <LINE><LINE> <CENTRE> <SIZE:medium> <RGB:1,0.5,0>4. <SPACE><RGB:1,1,1> 在游戏中按下 <SPACE><RGB:0,1,0> YES <SPACE><RGB:1,1,1> 按钮以确认并应用您的预设. <LINE><LINE> <CENTRE> <SIZE:large> <RGB:0,1,1> 祝您自定义极简显示条愉快！ <LINE><LINE> ",
+    "stage": 1
+  }
+]

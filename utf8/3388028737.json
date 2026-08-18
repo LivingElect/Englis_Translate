@@ -1,0 +1,68 @@
+[
+  {
+    "key": "Sandbox_BecomeBrave",
+    "original": "Become Brave",
+    "translation": "变得勇敢",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ConsiderOccupations",
+    "original": "Consider Occupations",
+    "translation": "受影响的职业",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ConsiderOccupations_tooltip",
+    "original": "Consider occupations Police, Fireman, Park Ranger, Security Guard, Doctor and Nurse that can increase the chance of becoming brave",
+    "translation": "受影响的职业可增加获得勇敢特质的概率：警察、消防员、护林员、保安、医生和护士",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ConsiderTraits",
+    "original": "Consider Traits",
+    "translation": "受影响的特质",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ConsiderTraits_tooltip",
+    "original": "Consider traits that can increase the chance of becoming brave (more info in workshop page)",
+    "translation": "受影响的特质可增加或降低获得勇敢特质的概率 (创意工坊页面有更多说明)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Logging",
+    "original": "Enable Console Logging",
+    "translation": "启用控制台日志",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Logging_tooltip",
+    "original": "Ideal for servers to debug issues that may arise or just for testing.",
+    "translation": "适用于服务器调试问题或测试场景",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MaximumZombieKills",
+    "original": "Maximum Zombie Kills (MUST BE GREATER THAN MINIMUM ZOMBIE KILLS)",
+    "translation": "最高僵尸击杀数 (必须高于最低僵尸击杀数)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MaximumZombieKills_tooltip",
+    "original": "Maximum zombie kills required to become brave",
+    "translation": "获得勇敢特质所需的最高僵尸击杀数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MinimumZombieKills",
+    "original": "Minimum Zombie Kills (MUST BE LESS THAN MAXIMUM ZOMBIE KILLS)",
+    "translation": "最低僵尸击杀数 (必须低于最高僵尸击杀数)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MinimumZombieKills_tooltip",
+    "original": "Minimum zombie kills required to have a chance to become brave.",
+    "translation": "概率获得勇敢特质所需的最低僵尸击杀数量",
+    "stage": 1
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "key": "IGUI_VehicleKitNotFound_HeavyDuty",
+    "original": " (Heavy-Duty Vehicle Kit Not Found)",
+    "translation": " (未找到重型车辆套件)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleKitNotFound_Sport",
+    "original": " (Sport Vehicle Kit Not Found)",
+    "translation": " (未找到运动型车辆套件)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleKitNotFound_Standard",
+    "original": " (Standard Vehicle Kit Not Found)",
+    "translation": " (未找到标准车辆套件)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleKitNotFound_Trailer",
+    "original": " (Trailer Kit Not Found)",
+    "translation": " (未找到拖车套件)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleType_Trailer",
+    "original": "Trailer",
+    "translation": "拖车",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.Book_Schilton",
+    "original": "Schilton Vehicle Repair Manual",
+    "translation": "希尔顿车辆维修手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.HeavyDutyVehicleFrameKit",
+    "original": "Heavy Duty Class Vehicle Frame Kit",
+    "translation": "重型车辆框架套件",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.SportVehicleFrameKit",
+    "original": "Sport Class Vehicle Frame Kit",
+    "translation": "运动型车辆框架套件",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.StandardVehicleFrameKit",
+    "original": "Standard Class Vehicle Frame Kit",
+    "translation": "标准型车辆框架套件",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IndustrialRevolution.TrailerVehicleFrameKit",
+    "original": "Trailer Frame Kit",
+    "translation": "拖车框架套件",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_IRHeavyDutyVehicleFrameKit",
+    "original": "A frame kit used to make a new heavy duty vehicle class frame. Use at a garage lift.",
+    "translation": "用于制作新型重型车辆框架的套件。请在车库升降机上使用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_IRSchiltonBook",
+    "original": "A book used to make frame kits into specific vehicles. Use at a garage lift.",
+    "translation": "用于将框架套件制作成特定车辆的书籍。请在车库升降机上使用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_IRSportVehicleFrameKit",
+    "original": "A frame kit used to make a new sport vehicle class frame. Use at a garage lift.",
+    "translation": "用于制作新型运动型车辆框架的套件。请在车库升降机上使用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_IRStandardVehicleFrameKit",
+    "original": "A frame kit used to make a new standard vehicle class frame. Use at a garage lift.",
+    "translation": "用于制作新型标准型车辆框架的套件。请在车库升降机上使用。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_IRTrailerVehicleFrameKit",
+    "original": "A frame kit used to make a new trailer frame. Use at a garage lift.",
+    "translation": "用于制作新型拖车框架的套件。请在车库升降机上使用。",
+    "stage": 1
+  },
+  {
+    "key": "UI_IndustrialRevolution_sayvehicleblocked",
+    "original": "There is already a vehicle here.",
+    "translation": "这里已经有一辆车了。",
+    "stage": 1
+  }
+]

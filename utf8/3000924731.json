@@ -1,0 +1,2282 @@
+[
+  {
+    "key": "ItemName_Base.TatteredPaper",
+    "original": "Tattered Paper",
+    "translation": "破旧的纸张",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveLore_BlacklistedStories",
+    "original": "Blacklisted Stories",
+    "translation": "黑名单故事",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveLore_BlacklistedStories_tooltip",
+    "original": "IDs of stories you don't want to spawn, separated by semicolons. Requires a restart after changing.",
+    "translation": "你不想生成的故事的 ID, 两个 ID 之间以英文分号分隔. 更改后需要重启.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ImmersiveLore_Options",
+    "original": "Immersive Lore Options",
+    "translation": "沉浸式故事选项",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_0_Content",
+    "original": "Son, if you find this letter know that I'm almost certainly dead.\\n\\nIt was not your fault, at the time I didn't know the monster your mother had become and she got me.\\nI didn't think much of it because I didn't know what would be the consequence of the bite but I can feel my body getting weaker and weaker and feel like this wretched disease is trying to take over my mind like a parasite. I plan to drive out to the cabin and go out on my own terms.\\nPlease know that this is my own decision and not your fault.\\n\\nI will and always have loved you son, Goodbye.\\n\\n-Dad",
+    "translation": "儿子, 如果你找到这封信, 那你应当知道我已九死一生. \\n\\n这并不是你的错. 当时, 我不知道你母亲变成了什么怪物, 而她咬了我. \\n我没想太多, 因为我不知道被咬了会有什么后果, 但我能感觉到我的身体越来越虚弱, 感觉这种该死的疾病就像寄生虫一样试图吞噬我的大脑. 我打算开车去小屋, 自己静一静. \\n请理解, 这是我自己的决定, 不是你的错. \\n\\n儿子, 我永远爱你. 永别了. \\n\\n——爸爸",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_0_Title",
+    "original": "Letter to Son",
+    "translation": "写给儿子的信",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_100_Content",
+    "original": "Louisville ZOO\\nCome and have a WILD and unforgettable time in Louisville!\\nAdmit ONE (+ any child under 5)\\nValid thru: 7-2-93\\nNon-transferable",
+    "translation": "路易斯维尔动物园\\n快来路易斯维尔, 享受一段狂野难忘的时光吧! \\n一人入场 (+5岁以下儿童) \\n有效期至: 7-2-93\\n不可转让",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_100_Title",
+    "original": "Louisville Zoological Gardens Ticket",
+    "translation": "路易斯维尔动物园门票",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_101_Content",
+    "original": "Content: Another attack on America has begun! On our HEARTLAND no less! And I know who it was that done it! It was the CONTRAS! Always meddling in our affairs and giving us a bad name! JUST LIKE THE DIRTY FOREIGNERS THEY ARE! We shoulda nuked them when we had the chance. If I'd been the one with the button in my hand you can be sure as hell they WOULDA BEEN! Now they got us turning on one another just like they did to the MEXICANS!\\nWell I ain't MEXICAN I'm AMERICAN and I know BETTER! I ain't gonna eat my neighbor! I'm gonna find and eat YOU! Damn you CONTRAS! Damn you all to HELL!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_101_Title",
+    "original": "Speculative Scribbling",
+    "translation": "思辨涂鸦",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_102_Content",
+    "original": "ONE NIGHT ONLY!\\nJOEY and the MONSTERS!\\nCome catch the most AMERICAN rockers to hit the stage since 1976!\\n\\nStraight out of the post-punk scene of SoCal, Joey and the band are tearing across America on their annual cross-country 4th of July Tour! From Los Angeles to Woodstock, it's a different city every night for the Monsters, so catch them while you can!\\n\\nONE NIGHT ONLY!\\nAT ROMUALD DRON MEMORIAL PARK\\nIN THE LOUISVILLE FAIRGROUNDS, LOUISVILLE, KENTUCKY\\nJUNE 30, 1993\\nGates open at 4 PM\\nGET TICKETS NOW!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_102_Title",
+    "original": "Crumpled Music Festival Flyer",
+    "translation": "皱巴巴的音乐节传单",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_103_Content",
+    "original": "You are cordially invited to...\\n\\nA 4th of July Luxury Cruise Aboard The Historic P.S. Delilah\\n\\nStep back in time to a more elegant, simpler period in history when you board the luxury sternwheel steamship Delilah for this extravagant pleasure cruise celebrating both the exciting Independence Day holiday and our ship's own centennial.\\n\\nP.S. Delilah was constructed in Pittsburgh, PA, in 1893 as a revenue steamer ferrying passengers up and down the majestic Ohio River. In 1967, a fire destroyed much of the ship's superstructure and threatened her with scrapping. However after a generous grant to the Friends of Delilah by a Louisville-based benefactor, our proud ship was restored in 1984 and returned to its rightful place as a shining gem among the paddlewheel steamships of the upper Mississippi system.\\n\\nToday the P.S. Delilah cruises the pristine Ohio River along one of its most verdant stretches, navigating between Brandenburg and Louisville, KY, with exciting views of riverfront New Albany, IN, as the ship circles back under the grand Sherman Minton Bridge. Operated by Friends of Delilah, LLC, the P.S. Delilah makes for a beautiful and thoughtfully curated venue for your party, function, or any other gathering.\\n\\nThis Independence Day, the Friends of Delilah invite you to join us for a five-hour dinner excursion, leaving port in Brandenburg at 5 PM and returning around 10 PM. Live music, fresh-cooked food, and dancing will be on the itinerary as the P.S. Delilah gently glides along the banks of Knox Country, lit up in the warm and mesmerizing glow of fireworks displays challenging even the Moon in their brightness and majesty.\\n\\nBook your spot to partake in this once-in-a-lifetime event now. Tickets begin at $150. First come, first served. Friends of Delilah, LLC, is not responsible for the health or safety of individuals or parties aboard the historic P.S. Delilah. Alcohol is not permitted on deck.",
+    "translation": "诚挚邀请您参加…\\n\\n搭乘历史悠久的迪莉娅号, 体验 7 月 4 日豪华游轮之旅\\n\\n登上豪华明轮蒸汽船迪莉娅号, 仿佛回到了更优雅、更简单的历史时期. 这次奢华的游轮之旅, 不仅庆祝激动人心的独立日假期, 也庆祝我们邮轮的百年华诞. \\n\\n迪莉娅号于 1893 年在宾夕法尼亚州匹兹堡建造, 最初是一艘载客量很大的邮轮, 在雄伟的俄亥俄河上载客. 1967 年, 一场大火烧毁了邮轮的大部分建筑, 使其濒临报废. 然而, 在路易斯维尔的一位捐助者向\\\"迪莉娅之友\\\"慷慨解囊后, 我们引以为豪的邮轮于 1984 年得以修复, 并重回巅峰, 成为密西西比河上游明轮船群中一颗璀璨的明珠. \\n\\n如今,迪莉娅号沿着原始的俄亥俄河最翠绿的河段之一航行, 在勃兰登堡和肯塔基州路易斯维尔之间航行, 在绕过雄伟的谢尔曼·明顿大桥时, 可以欣赏到印第安纳州新奥尔巴尼河畔的迷人景色. 邮轮由 Friends of Delilah, LLC 运营. 迪莉娅号是您举办派对、活动或其他聚会的理想场所, 这里环境优美, 活动精心策划. \\n\\n值此独立日之际, 迪莉娅之友诚邀您参加我们为时五小时的晚餐之旅, 下午 5 点从勃兰登堡港出发, 晚上 10 点左右返回. 现场音乐、新鲜烹制的美食和舞蹈将伴您度过悠闲的时光.迪莉娅号将缓缓驶过诺克斯郡的河岸, 在温暖迷人的烟火表演中, 其璀璨夺目甚至比月亮还要璀璨. \\n\\n立即预订席位, 参与这场千载难逢的活动吧! 门票 150 美元起, 先到先得. 迪莉娅之友有限责任公司, 对历史悠久的迪莉娅号上个人或团体的健康和安全概不负责. 甲板上禁止饮酒.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_103_Title",
+    "original": "P.S. Delilah 4th of July River Cruise Flyer",
+    "translation": "迪莉娅号 7 月 4 日河上游船传单",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_104_Content",
+    "original": "Don't drink the stuff in the milk jugs. It's hydrogen peroxide. It looks like water and you're probably thirsty but it won't quench your thirst, it'll just liquify your guts. Just leave it alone, OK? It's only good for cleaning out wounds and getting blood out of stuff. So it's useful but DON'T DRINK IT. I really don't want to have to clean up afterwards if you do.",
+    "translation": "别喝牛奶罐里的东西. 那是过氧化氢. 它看起来像水, 或许你很渴, 但它不能解渴, 只会溶解你的内脏. 别碰它, 好吗? 它只能用来清理伤口和血液. 所以它很有用, 但别喝. 我真的不想在你喝下去之后清理你的尸体.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_104_Title",
+    "original": "Don't Drink It",
+    "translation": "别喝它",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_105_Content",
+    "original": "3-2-8-3-2-8-3-2-8\\n4-2-3-6-4\\n0-8-9\\n3-2-8-3-2-8-3-2-8\\nx2\\nthen it beeps a few times, then it says\\n3-7-4-1-1\\n6-3-9-6-0\\n4-0-2-6-7\\n3-2-6-2-8\\n3-4-6-7-4\\n4-9-8-7-0\\n3-6-2-4-3\\n4-7-8-7-9\\n8-6-0-8-9\\n9-3-1-8-1\\n5-0-8-1-9\\n5-7-4-9-9\\n0-3-8-1-3\\n9-7-6-6-5\\n2-1-6-9-6\\n9-9-6-7-7\\n8-0-7-8-5\\n1-8-8-0-3\\n8-4-1-9-8\\n9-2-8-1-3\\nTHEN it says\\n\"I say again...\"\\nand repeats some of it and says\\n\"End\"\\nwhat the hell?",
+    "translation": "3-2-8-3-2-8-3-2-8\\n4-2-3-6-4\\n0-8-9\\n3-2-8-3-2-8-3-2-8\\nx2\\n然后哔哔响了几下, 之后是: \\n3-7-4-1-1\\n6-3-9-6-0\\n4-0-2-6-7\\n3-2-6-2-8\\n3-4-6-7-4\\n4-9-8-7-0\\n3-6-2-4-3\\n4-7-8-7-9\\n8-6-0-8-9\\n9-3-1-8-1\\n5-0-8-1-9\\n5-7-4-9-9\\n0-3-8-1-3\\n9-7-6-6-5\\n2-1-6-9-6\\n9-9-6-7-7\\n8-0-7-8-5\\n1-8-8-0-3\\n8-4-1-9-8\\n9-2-8-1-3\\n然后是: \\n\\\"以下内容为重复播报.\\\"\\n重复了几次之后，我听到收音机里传来: \\n\\\"结束.\\\"\\n这啥玩意?",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_105_Title",
+    "original": "Something I recorded off the radio",
+    "translation": "我从收音机里录到的一些东西",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_106_Content",
+    "original": "Kentucky Driver's License\\nTEMP\\nSHARON DELANEY\\n633 BLAND STREET\\nBRANDENBURG KY 40108\\n\\nW14810-68482 03/25/76\\nF 5 04 127 RED BLU X\\n04/12/93 10/12/93\\nT 14153143 8410801\\n\\nRose Delaney",
+    "translation": "肯塔基州驾照\\n临时\\nSHARON DELANEY\\n633 BLAND STREET\\nBRANDENBURG KY 40108\\n\\nW14810-68482 03/25/76\\nF 5 04 127 RED BLU X\\n04/12/93 10/12/93\\nT 14153143 8410801\\n\\nRose Delaney",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_106_Title",
+    "original": "Temporary Driver's License",
+    "translation": "临时驾照",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_107_Content",
+    "original": "PARKING VIOLATION\\nCity of Louisville\\n\\nCITATION# 552439\\nVIOLATION FIRE HYDRANT\\nDATE/TIME 06/29/93 04:09 PM\\nLOCATION CHICKASAW\\nPLATE/STATE CACHUP NY\\nFEE $100\\nDUE 07/29/93",
+    "translation": "停车违规\\n路易斯维尔市\\n\\n罚单编号: 552439\\n违规地点: 消防栓\\n日期/时间: 1993年6月29日 下午4:09\\n地点: 奇克索\\n车牌/所在州: 纽约州\\n罚款: 100美元\\n到期日期: 1993年7月29日",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_107_Title",
+    "original": "Ruined Parking Ticket",
+    "translation": "被毁的停车罚单",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_108_Content",
+    "original": "Mom and dad are fighting again so I'm hiding here again. It's not very comfy but atleast I can't hear them. Don't know why I'm writing this time. Guess because the paper's here. I hate it when they fight. Atleast this time it's not about something stupid like mowing the lawn. Whatever. I'm gonna ask to stay over at Kenny's this weekend to get away from them. His room doesn't smell like gas atleast. Wish this flashlight wasn't such a battery hog. It's already going out. Stupid.",
+    "translation": "爸爸妈妈又吵架了, 所以我又躲在这里了. 虽然不太舒服, 但至少我听不到他们说话. 不知道这次我为什么写信. 大概是因为这儿有一些报纸吧. 我讨厌他们吵架. 至少这次不是因为修剪草坪这种蠢事. 算了. 我要去肯尼家过夜. 这个周末就离开他们吧. 至少他的房间没有煤气味. 真希望这手电筒别这么耗电. 它快没电了. 真蠢.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_108_Title",
+    "original": "Forgotten Note",
+    "translation": "被遗忘的纸条",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_109_Content",
+    "original": "Roses are red,\\nviolets are blue,\\nI wish I were dead,\\nhow about you?",
+    "translation": "玫瑰是红色的, \\n紫罗兰是蓝色的, \\n我希望我死了, \\n你呢? ",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_109_Title",
+    "original": "Derivative Love Poem",
+    "translation": "衍生情诗",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_10_Content",
+    "original": "To whoever finds this letter, I hope you're not alone in this wretched world. I write this as a final testament, a chronicle of what we once were. We were a group of survivors, bound by hope and resilience. We fought tooth and nail to stay alive, facing hordes of the undead and the ever-encroaching darkness. We formed a family of sorts, finding solace in each other's presence amidst the chaos.\\n\\nBut one by one, we fell, overwhelmed by the relentless onslaught. I am the last one left, and with a heavy heart, I pen these words. Know that we fought bravely, that our spirits were indomitable until the very end. May this letter be a testament to our strength and a reminder to never lose hope. Carry our memories forward and build a better future. You are not alone. We may be gone, but our spirit lives on.",
+    "translation": "致所有发现这封信的人, 我希望你在这个悲惨的世界里并不孤单. 我写下这封信作为最后的遗言, 记录我们曾经的点点滴滴. 我们是一群幸存者, 被希望和韧性紧紧联系在一起. 我们拼尽全力活下去, 面对成群的亡灵和不断侵蚀的黑暗. 我们组成了一个类似家庭的群体, 在混乱中彼此相伴, 寻求慰藉. \\n\\n但我们一个接一个地倒下, 被无情的冲击击垮. 我是最后一个留下的人, 怀着沉重的心情, 我写下这些文字. 要知道, 我们曾英勇奋战, 我们的精神始终不屈不挠, 直到最后一刻. 愿这封信成为我们力量的证明, 并提醒我们永不放弃希望. 传承我们的记忆, 共创更美好的未来. 你并不孤单. 我们或许已逝, 但我们的精神永存.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_10_Title",
+    "original": "The Last Testament",
+    "translation": "最后的遗言",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_110_Content",
+    "original": "This shirt belongs to:\\nRICKY LOWELL\\nPhone 555-0182\\nPlease return if found!\\nThanks!",
+    "translation": "这件衬衫属于: \\nRICKY LOWELL\\n电话 555-0182\\n如寻获, 请归还! \\n谢谢! ",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_110_Title",
+    "original": "Unstitched Name Tag",
+    "translation": "未缝合的姓名牌",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_111_Content",
+    "original": "My plan was simple, grab some supplies, pick up Joe, and GTFO of Knox County. I grabbed my last 2 tins of peaches, my largest kitchen knife and my water bottle, keeping silent I headed out the front door and across the street to Joe's place. As I got closer, I could hear dull crackling sounds. Making my way up the front path to Joe's front door, the dull crackling was now deeper and the smell of burning suddenly filled my nose.\\nI opened the door and walked inside. Looking around the smoke-filled hallway I found no signs of anyone so I made my way to the stairs and headed up slowly, I had covered my mouth with a rag and was taking as small a breath as I could,\\n‘'Joe, you up here'' I spoke as loudly as I dared to. My question was answered not 3 seconds later, BANG BANG, the bedroom door burst open, the entire landing filled with orange light and running at me fully in flames was Joe, A thick gurgle sound came from his ripped open throat.\\nI spun on my heels and ran down the stairs and out the front door, slamming it shut behind me, I headed across the street and jumped over my fence. Taking 1 long breath I looked back at Joe's place, fire had taken hold of the front room and Joe was standing at the window, motionless, like a statue engulfed in flames. Staring straight at me.\\nI am sorry I couldn't save you Joe",
+    "translation": "我的计划很简单, 带上一些补给, 接上乔, 然后滚出诺克斯县. 我抓起最后两罐桃子、一把最大的菜刀和一瓶水, 悄无声息地走出前门, 穿过马路, 来到乔的家. 当我走近时, 我听到了沉闷的噼啪声. 我沿着前路走到乔家门口, 沉闷的噼啪声越来越大, 一股烧焦的味道突然充斥着我的鼻子. \\n我打开门走了进去. 环顾烟雾缭绕的走廊, 我没有发现任何人的踪迹, 于是走到楼梯口, 慢慢地往上走. 我用一块抹布捂住嘴, 尽可能小地吸了一口气. \\n\\\"乔, 你在上面? \\\"我尽可能大声地喊道. 不到三秒钟, 我的问题就得到了回答, \\\"砰砰\\\", 卧室的门突然打开, 整个楼梯平台充满了橙色的光芒, 向我扑来. 火焰是乔, 他被撕开的喉咙里发出一声粗重的咕噜声. \\n我猛地转身, 跑下楼梯, 冲出前门, 砰地一声关上, 穿过街道, 翻过篱笆. 我深吸一口气, 回头看了看乔的住处, 火势已经吞噬了前屋, 乔站在窗边, 一动不动, 就像一座被火焰吞没的雕像. 直视着我. \\n很抱歉, 我没能救你, 乔",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_111_Title",
+    "original": "I Watched Him Burn",
+    "translation": "我看着他被烧死",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_112_Content",
+    "original": "Day 6 – It's been near a week since me and my parents left the city. Dad says the infected won't get better. The army guys at this checkpoint won't talk to anyone, I wish things would just go back to normal.\\nDay 8 – The Army have gone! We woke up to the sounds of helicopters and trucks coming to life, before anyone could find out whats going on they had all left. The sick people are at the fences and I think they might break them down. Mom and dad said we got to head west\\nDay 9 – We got rammed off the road, those men, they shot my dad and took off in our car. Me and Mom ran into the forest. Why did they do that, why is this happening!\\nDay 10 – The men came back, nearly found me. Mom says we will find somewhere to sleep with an actual roof. I think we might be near a town, but I don't know for sure. We need to get through this forest quick as possible\\nDay 12 – We are safe for now. Snuck into this house, found some food and 4 bottles of water, we're in the bedroom taking turns keeping watch outside. I hope we get through this.",
+    "translation": "第六天 - 我和父母离开这座城市已经快一周了. 爸爸说感染者不会好转. 这个检查站的军人不跟任何人说话, 我希望一切都恢复正常. \\n第八天 - 军队撤走了! 我们被直升机的轰鸣声吵醒, 卡车启动了, 还没等人们发现发生了什么事, 他们就都走了. 病人在栅栏边, 我想他们可能会把栅栏弄坏. 爸爸妈妈说我们得往西走\\n第九天——我们被撞出了公路, 那些人, 他们枪杀了我爸爸, 然后开着我们的车逃走了. 我和妈妈跑进了森林. 他们为什么这么做? 为什么会发生这种事! \\n第十天——那些人回来了, 差点就找到我了. 妈妈说我们会找个有屋顶的地方睡觉. 我想我们可能在城镇附近, 但我不确定. 我们需要尽快穿过这片森林\\n第十二天——我们现在安全了. 我们偷偷溜进了这所房子, 找到了一些食物和四瓶水, 我们在卧室里轮流守在外面. 我希望我们能渡过难关. ",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_112_Title",
+    "original": "Diary Of Jane",
+    "translation": "简的日记",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_113_Content",
+    "original": "Dear Applicant,\\nAt this time, we wish to thank you for your application for the position of firefighter at Rosewood Fire Dept.\\nAs you are aware, we have received more than 200 applications for the position and only have 7 spaces available at Rosewood FD.\\nAfter several conversations with the surrounding fire departments, we have decided to spread out the applications to every FD in the county. This means that you may be relocated to another FD within the county should you pass the selection process.\\nThank you and good luck\\nChief George Ridgewood",
+    "translation": "亲爱的申请人, \\n在此, 我们感谢您申请罗斯伍德消防局的消防员职位. \\n如您所知, 我们已收到 200 多份申请, 罗斯伍德消防局目前仅剩 7 个名额. \\n在与周边消防部门多次沟通后, 我们决定将申请分散到县内所有消防局. 这意味着, 如果您通过了筛选, 您可能会被调到县内的其他消防局. \\n谢谢您, 祝您好运\\n局长乔治·里奇伍德",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_113_Title",
+    "original": "Job Application",
+    "translation": "职位申请",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_114_Content",
+    "original": "Why did I take the scholarship to Louisville? I miss my family, I hate this lockdown, I just want to go home. Shit has hit the fan and I am just stuck here, alone.. My roommate got sick and I don't want to get close to em, looking pale as a cloud right now. How the hell do I get back home? Well, at least I don't have to worry about student loans now..",
+    "translation": "我为什么要拿着奖学金去路易斯维尔? 我想念家人, 我讨厌这次封锁, 我只想回家. 情况很糟糕, 我只能孤零零地困在这里…我的室友病了, 我不想靠近他, 现在脸色苍白得像一团云. 我该怎么办? 我回家了吗? 好吧, 至少现在不用担心学生贷款了…",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_114_Title",
+    "original": "Homesick",
+    "translation": "想家",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_115_Content",
+    "original": "You have moved into a dark place.\\nIt is pitch black. You are likely to be eaten by a grue.",
+    "translation": "你进入了一个黑暗的地方. \\n这里漆黑一片. 你很可能会被怪物吃掉.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_115_Title",
+    "original": "Short, Strange Note",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_116_Content",
+    "original": "Doe Valley Baptist Church, est. 1967\\n\\nWe invite you and your family to join us this Saturday, June 12th, to our church for a free all-day BBQ! All are welcome to come enjoy what's sure to be a beautiful summer day and tasty pork ribs fresh smoked by our very own pastor Jimmy Anderson. Games of cornhole and horseshoes will be going around the clock! Seating and shade will be provided, so come one come all!\\n\\nJune 12th, 1993\\n10:00 AM to Sunset\\nDoe Valley Baptist Church\\n1595 Christian Church Road\\n\\nWe look forward to seeing you!\\nSPONSORED BY CONSOLIDATED CHEMICAL CORP.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_116_Title",
+    "original": "Public Barbecue Flyer",
+    "translation": "公共烧烤传单",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_117_Content",
+    "original": "Compuware DOORWAYS\\nOperating System Version 3.1\\n\\n$149\\n\\nThe Compuware Doorways operating system enhances CW-DOS to make your computer easier to use. Discover the thoughtless simplicity of Doorways! Create impressive plans with software for Doorways. And save data for use in your favorite programs for CW-DOS. Join the millions worldwide who have made Doorways their standard operating system!\\n\\nEasy to install, learn, and use.\\nExpress Install automatically loads the Doorways operating system onto your computer.",
+    "translation": "Compuware DOORWAYS\\n操作系统 3.1 版\\n\\n$149\\n\\nCompuware Doorways 操作系统增强了 CW-DOS 功能, 让您的电脑更易于使用. Doorways 简洁易用, 快来亲身体验吧! 你可以用 Doorways 软件制定计划. 还可以保存数据, 以便在您常用的 CW-DOS 程序中使用. 加入全球数百万将 Doorways 选为标准操作系统的用户吧! \\n\\n易于安装、学习和使用. \\n\\\"快速安装\\\"会自动将 Doorways 操作系统安装到您的电脑上.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_117_Title",
+    "original": "Shredded Doorways 3.1 Packaging",
+    "translation": "被撕碎的 Doorways 3.1 软件包装",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_118_Content",
+    "original": "Linda,\\nIt aint getting better out there. People losing there minds. Wont be long til little places like Rosewood get hit by folks running from Muldraugh. Im getting my stuff together and going somewhere safer. The shop has a big fence and metal doors in case folks try something stupid you know? Im offering you to come out there and stay with me least til the army rolls in. I want to see you there and know your safe. I care about you.\\n\\nPB Auto Yard. West on Route 60 by the post office cross from the old battle field. Ill be there.",
+    "translation": "Linda, \\n外面的情况越来越糟了. 人们都疯了. 像罗斯伍德这样的小地方很快就会被从马尔德劳逃走的人袭击. 我正在收拾东西. 去个更安全的地方. 这家店有大栅栏和金属门, 以防有人想出什么蠢事, 你知道吗? 我邀请你来这里, 至少在我军队进驻之前待着. 我想在那里看到你, 确保你的安全. 我关心你. \\n\\nPB 汽车场. 沿着60号公路向西, 邮局路口, 旧战场对面. 我会去的.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_118_Title",
+    "original": "Unsent Invitation",
+    "translation": "未发出的邀请",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_119_Content",
+    "original": "I wanna cheeseburger. Steven said he was gonna go get Waffles and we would make cheeseburgers with Waffles but Waffles is with Uncle Harold and Uncle Harold is a vampire so he doesnt have anything to make cheeseburgers with. I wonder if they have cheeseburgers in the future. Steven left his hat in the past with me so I dont know how hes going to find any hamburger. Man I am hungry. Maybe theres still some leftover pancakes. The people outside are making a lot of noise but thats OK. The toilet is clogged again. Uncle Harold would fix it if he wasn't a vampire. Steven would want his hat if he was going where Uncle Harold went so maybe Steven isnt a vampire. I think I should go give Steven his hat. Maybe Ill see Waffles. Maybe Ill find a cheeseburger!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_119_Title",
+    "original": "Bobby's Note",
+    "translation": "鲍比的信",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_11_Content",
+    "original": "Dear Mommy and Daddy,\\n\\nI hope you find this letter someday. It's been so long since I've seen you, and I miss you more than words can say. The world has turned into a scary place, and I've had to be really brave. But sometimes, when the nights are dark and the zombies groan outside, I feel really scared. I wish you were here to hold me tight and tell me everything will be okay.\\n\\nI've made friends with other survivors, and we try to take care of each other. We share food and stories, and we try to find fun things to do. Sometimes we play hide-and-seek in abandoned houses, but it's not the same without you. I wish I could hear your laughter again and see your smiles.\\n\\nI found a box of crayons, and I draw pictures to remember you. I draw our old house and the sunny days we used to have picnics in the park. I draw rainbows and flowers because they make me feel happy. I hope you can see these pictures and remember the good times we had.\\n\\nPlease know that I love you with all my heart, and I'll never stop hoping to see you again. Until then, I'll keep being brave and remembering the love you gave me.\\n\\nLove,\\n\\nYour Little Survivor",
+    "translation": "亲爱的爸爸妈妈, \\n\\n我希望你们有一天能找到这封信. 我已经很久没见到你们了, 我对你们的思念难以言表. 这个世界变成了一个可怕的地方, 我不得不非常勇敢. 但有时, 当夜深人静, 僵尸在外面呻吟时, 我真的很害怕. 我希望你们在这里紧紧抱住我, 告诉我一切都会好起来的. 好的. \\n\\n我和其他幸存者交了朋友, 我们互相照顾. 我们分享食物和故事, 也试着找些有趣的事情做. 有时我们会在废弃的房子里玩捉迷藏, 但没有你, 一切都不一样了. 我希望我能再次听到你的笑声, 看到你的笑容. \\n\\n我找到了一盒蜡笔, 我画画来纪念你. 我画我们的老房子, 还有我们曾经在公园野餐的阳光灿烂的日子. 我画彩虹和花朵, 因为它们让我感到快乐. 我希望你能看到这些画, 记住我们在一起的美好时光. \\n\\n请相信我全心全意地爱你, 我永远不会停止再次见到你的希望. 在那之前, 我会一直勇敢, 铭记你给我的爱. \\n\\n爱你的, \\n\\n你的小幸存者",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_11_Title",
+    "original": "Love in the Darkness",
+    "translation": "爱在黑暗",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_120_Content",
+    "original": "1. Cannibal? Bite marks all over DB washed up on river bank, most organs shredded/missing\\n2. Jurisdiction. Til body ID this guy could be from anywhere, poss. even Indiana\\n3. Second DB like this. If 3 found this becomes serial. I REALLY do not want to have to get feds involved, let alone staties.\\n4. Decomp suggest TOD 4 days ago. Vic 1 was 6 days ago, found in woods by bridge\\n5. Possible multiple perps, no way one person can just tear someone's guts open like this with nothing but bare hands",
+    "translation": "1. 食人族? 受害者身上到处都是咬痕, 被冲上河岸, 大部分器官被撕碎/缺失\\n2. 管辖范围. 直到尸体身份确认, 这家伙可能来自任何地方, 甚至可能来自印第安纳\\n3. 第二个受害者也这样. 再发现一位受害者, 这案子就会变成连环杀人案. 我真的不想让联邦调查局介入, 更别提州政府了. \\n4. 尸体解剖显示 TOD 发生在 4 天前. 受害者 1 发生在 6 天前, 在桥边的树林里被发​​现\\n5. 可能有多名罪犯, 一个人不可能赤手空拳就把别人的肠子撕开",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_120_Title",
+    "original": "Cannibalism Case Notes",
+    "translation": "食人族案件笔记",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_121_Content",
+    "original": "Is this some kind of sick joke? I've finally saved up enough money to buy this brand new PC with a built in CD drive, playback capabilities, and immersive audio so I could play CD ROM games like the CD ROM version of King's Quest 5 with fully voiced lines, and let me tell you I was blown away with how immersive it felt, it was like interacting with a live play! Course I've already beaten the game back in 1991 when it was out on floppy but I thought it would be a good test to see what this beast was capable of, and I was ready to go out and buy a few CD ROM games to see what I've been missing out on. But I can't now, why? Because a friggin' zombie apocalypse broke out! And it doesn't seem like this is going to pass either, there's like hundreds of them on my street and NOBODY is taking action, I think the military has given up on us. Well great! And here I was, ready to see the future of gaming only to have a bunch of gray skinned bastards ruined it for me. There was this one game I saw in a PC game magazine, it was called Mist or something, I think they spelled it differently? I don't remember, anyway that magazine was boasting on how that game had 3D rendered graphics, full video play back, and this age system that let you travel to different worlds to solve puzzles. Seems cool right? Probably was going to be ground breaking even, and it was going to release this year but that doesn't seem possible anymore on the account of the world collapsing around me. Awesome!\\n\\nDon't even know why I'm writing this out, guess I needed to vent, I did spent a lot of money on that PC after all, probably just going to rob the nearby retailer and take a hand full of games to play before the government shuts down... Least I don't have to worry about work tomorrow.",
+    "translation": "这是个恶作剧吗? 我终于攒够钱买了一台全新的电脑, 它内置 CD 光驱, 具备播放功能, 还有沉浸式音频, 这样我就可以玩 CD 游戏了, 比如 CD 版的《国王密使5》, 而且还有全程语音. 说实话, 我被它的沉浸感震撼了, 就像在和真人演员互动一样! 当然, 早在1991年这款游戏以软盘形式发行的时候, 我就通关了, 但我觉得这应该是一个很好的测试, 看看这款游戏到底有多厉害. 我准备出去买几款 CD 游戏, 看看我错过了什么. 但现在我买不起了, 为什么? 因为一场该死的僵尸末日爆发了! 而且看起来这种情况也持续不了多久, 我家附近有几百只僵尸, 却没有人采取行动, 我想军方已经…放弃了我们. 太棒了! 我正准备一睹游戏的未来, 却被一群灰皮肤的混蛋毁了. 我曾在一本电脑游戏杂志上看到过一款游戏, 名字叫《迷雾》 (Mist) 什么的, 好像他们拼得不一样? 我不记得了, 反正那本杂志吹嘘说它有 3D 渲染画面、全视频播放, 还有那个可以让你穿越到不同世界解谜的时代系统. 看起来很酷吧? 它本来可能会是开创性的, 本来计划今年发售, 但考虑到我周围的世界正在崩塌, 这似乎已经不可能了. 太棒了! \\n\\n我都不知道为什么要写这些, 我想我需要发泄一下, 毕竟我在那台电脑上花了不少钱, 估计得去抢附近的零售商, 买一堆游戏在政府关门前玩玩…至少我不用担心工作了. 至少明天如此.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_121_Title",
+    "original": "I got a New PC and THIS Happens!?",
+    "translation": "我买了台新电脑, 结果就发生这种事! ? ",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_122_Content",
+    "original": "*You notice half the journal's pages are missing, if not more, before you start reading*\\n\\nFuck. I got up this morning to go for a drive north. I'd been planning out a raid on the police station, I wanted to see if there was any ammo or whatnot left behind. I didn't get past the bend in the highway before I started having corpses bouncing off my hood. They started converging on me, and the more I tried to push on the more I ran into. I won't lie, that shit was hairy. Even with all the armor on my car, if too many of them piled up on me I'd never be able to get out of there.\\n\\nProbably end up getting stuck tryna drive over piles of guts n shit. So I whipped a quick spin and booked it back south as fast as I could... But I'm not stupid. I know damn well that pretty soon, alllll the freaks from West Point are gonna start stumbling here, and it'll come to a point of me needing to figure out real quick if I wanna stay or go. I REFUSE to be eaten, REFUSE to turn into one of those things, REFUSE to go out like that. I've spent a lot of time fortifying, stocking up, but if it comes down to me vs. a thousand-strong herd of walking corpses, I'm choosing me, no matter what I have to leave behind.\\n\\nI might as well start packing the trunk and back seat with gear and supplies... I might or might not have enough ammo to take on a herd, but I don't intend to burn through it all to find out. Besides.... At this point, I'd rather save my ammo for other people than the dead ones. I've already had one shootout, their bodies are still rotting out in the street; I run over em every time I go for a drive.\\n\\nNow that was a story... I think it was... two weeks ago? I wasn't keeping track of the days until now to be honest. I was still in a moody mood from losing the Doc and Alex (fuck Oscar, dumb idiot), and being alone. I go walking out the clinic one day to poke my head around, maybe hit up the bar, see if I can't get something to drink, when out of nowhere a car pulls up. They don't spot me at first. I tensed up, won't lie. Froze on the spot for a sec, rifle slung over my back, pistol on my hip. They got out, four of em.\\n\\nOne had a metal baseball bat, one had a fireaxe, and two were toting Glocks and machetes. They start looking around the houses first, maybe one of em was from around here, I don't know, but that all changed when one looked down the street and stopped right at me. I guess his silence told the rest of them something was up, because then they ALL looked at me.\\n\\nKeep in mind... I've been doing shooting competitions, especially fast draw, since I was 10. I'm 24 now, with combat experience to boot from Desert Storm. Anyway... I suppose from the beginning these guys decided that the gear I had was worth the risk, and their moral compasses. We all stood there, staring at each other likes deer in headlights, until the tall one on the side of the car facing me goes for his gun. The other guy does the same, and then axe and bat guy jump to get out of the way-- smart.\\n\\nProblem is, the driver and other guy didn't even clear their holsters before I dropped em, one shot each. Closer guy wasn't dead though, he starts crying out and tries to pick up his gun now that he'd dropped it. His buddy with the bat also tries to go for it. I pop him first, like three times, he falls down, pistol guy manages to get his gun up. He starts shooting wildly at me, clearly had no aim, but I still ran for cover behind a wall anyway. Instinct I guess.\\n\\nAxe guy in that time runs back into the fold to get dead driver's piece, and helps his buddy back up. They both start popping rounds at my general direction, but the whole time I've been going round the other side to flank them in the alley, and it works. Pop pop, pop pop, both are dead. I go to grab their guns and search them, and right as I'm packing everything up, the corpses come stumbling out of the woods.\\n\\nWell, now it's been two weeks, and it's been mostly quiet in the streets, but that's all about to change here soon. I dunno how long it'll take em to shuffle from the bend in the road to here, but I'm seriously wondering if I REALLY want to be here when they show up.",
+    "translation": "*还没开始读, 你就注意到日记缺了一半甚至更多页*\\n\\n操. 我今天早上起床准备开车北上. 我本来计划突袭警察局, 想看看有没有弹药之类的东西落下. 还没开过高速公路的弯道, 我的引擎盖就开始撞上一堆尸体. 它们开始向我涌来, 我越往前开, 撞上去的尸体就越多. 说实话, 那玩意儿真吓人. 就算我的车全副武装, 如果太多尸体围上来, 我也绝对出不去. \\n\\n说不定最后会被卡在一堆堆的内脏和粪便上. 所以我迅速掉头, 飞快地向南开去…但我不傻. 我很清楚, 很快, 所有来自西部的怪胎…点会开始在这里跌跌撞撞, 到时候我得赶紧想清楚是走是留. 我拒绝被吃掉, 拒绝变成那种东西, 拒绝像那样出去. 我花了很多时间强化自己, 储备物资, 但如果最终是我和一千只行尸走肉, 我选择我自己, 无论我得留下什么. \\n\\n我还是开始往后备箱和后座塞装备和补给吧…我可能有足够的弹药去对付一群行尸走肉, 也可能没有足够的, 但我不打算为了找到答案而把它们都烧光. 再说…现在, 我宁愿把弹药留给别人, 而不是那些死人. 我已经经历过一次枪战了, 他们的尸体还在街上腐烂; 我每次开车都会碾过他们. \\n\\n这才是一个故事…我记得是…两周前? 我当时没记下来. 说实话, 直到现在, 我都还是个郁闷鬼, 因为失去了医生和亚历克斯 (奥斯卡是个傻逼, 妈了个逼的) , 再加上孤身一人. 有一天, 我走出诊所, 想四处看看, 或许去酒吧, 看看能不能喝点东西, 这时不知从哪儿冒出来一辆车. 他们一开始没发现我. 我紧张起来, 说实话. 我愣在原地一动不动, 步枪背在身后, 手枪挂在腰间. 他们下了车, 一共四个人. \\n\\n一个拿着金属棒球棒, 一个拿着消防斧, 还有两个人拿着格洛克手枪和砍刀. 他们先是开始四处张望, 也许其中一个人是附近的人, 我不知道, 但当一个人朝街上望去, 然后停在我面前时, 一切都变了. 我想他的沉默告诉了其他人有什么事, 因为他们都看向了我. \\n\\n记住…我一直在练习射击. 我从10岁起就参加比赛, 尤其是快速拔枪. 现在我24岁了, 还积累了沙漠风暴行动的战斗经验. 总之…我想从一开始, 这些家伙就认定我的装备值得冒险, 他们的道德准则也值得. 我们都站在那里, 面面相觑, 就像被车灯照到的鹿一样, 直到车对面那个高个子的人去拔枪. 另一个人也照做了, 然后拿斧头和蝙蝠的家伙跳起来躲开了——真聪明. \\n\\n问题是, 司机和另一个家伙甚至还没来得及清理枪套, 我就把他们一枪打掉了. 靠近的那个家伙还没死, 他开始大叫, 试图捡起他掉在地上的枪. 他拿蝙蝠的伙伴也想去捡. 我先打了他一下, 大概打了三次, 他倒下了, 拿手枪的家伙才举起了枪. 他开始疯狂地向我射击, 显然没有瞄准, 但我还是跑到墙后找个掩护. 我想是出于本能. \\n\\n当时, 斧头男跑回羊圈去拿死去司机的零件, 并帮助他的伙伴重新站起来. 他们俩都开始朝我的方向开枪, 但我一直绕到另一边, 在小巷里包抄他们, 而且很有效. 砰砰砰, 砰砰砰, 两人都死了. 我去拿他们的枪搜身, 就在我收拾好一切的时候, 尸体从树林里踉踉跄跄地走了出来. \\n\\n嗯, 现在已经过去两周了, 街上基本都很安静, 但这里很快就会改变. 我不知道他们要花多长时间才能从拐弯处走到这里, 但我真的很想知道, 当他们出现的时候, 我是否真的想待在这里. ",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_122_Title",
+    "original": "Mordecai's Journal, Entry 2",
+    "translation": "Mordecai 的日记, 条目 2",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_123_Content",
+    "original": "My eyesight's getting blurry now. Figures. It's been three days since I had any insulin. My blood's probably sweeter than damn table syrup at this point. Why the hell would they do that? Close all the pharmacies after one riot? People are stuck on one or the other side of the fence, can't get their meds, trapped either way. I get that some morons figured they could get high nice and quick but the rest of us are just going to die nice and slow. Most everybody just wanted flu meds, all the talk about people getting sick. And I'm stuck here sucking down grey tap water like a humpless camel and eating nothing but string cheese like I'm back in fourth grade. I don't want to die like this, but damn if I don't know what else I'm going to do.",
+    "translation": "我的视力现在越来越模糊了. 真是的. 我已经三天没注射胰岛素了. 现在我的血液可能比该死的糖浆还要甜. 他们为什么要这么做? 一场暴乱就关闭所有药店? 人们要么被困在围栏的这一边, 要么被困在另一边, 拿不到药, 无论如何都会被困住. 我知道有些白痴以为他们可以快速嗨起来, 但我们其他人只会慢慢死去. 大多数人只想要流感药, 所有人都在谈论人们生病. 而我却被困在这里, 像一头没有驼峰的骆驼一样喝着灰色的自来水, 只吃奶酪条, 就像回到了四年级一样. 我不想这样死去, 但该死的, 我不知道我还能做什么.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_123_Title",
+    "original": "Sloppily-written Rant",
+    "translation": "草率的写作咆哮",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_124_Content",
+    "original": "I'd never been out of Louisville until all this happened. Never even been over in Indiana for more than a few hours. What would've been the point? I worked in town, I lived in town, same thing for mom and LaShawn. It was all there. Whole world, between boxing and batting, Louisville was it all.\\n\\nAnd now here I am. Sitting in this shed. Don't know whose it was and I don't care too much and I hope he doesn't either because it's mine now and I don't want to deal with him. But if he's out there then he's crazy. Everything out there is crazy. The army shooting folks, folks biting eachother, cars on fire, choppers filming us instead of dropping us food and water. Crazy.\\n\\nI don't really know how it happened. How I got here. I just got in the car and went driving. People out in the streets, running around, being chased. Mom was sick and LaShawn went out to get meds and didn't come home. And I just left. I couldn't do it anymore. Sit in the middle of it all watching everything break. The entire world went away. I left it behind.\\n\\nBut it's quiet here. Nobody running and no shooting and nothing on fire that shouldn't be. Just the wind and smell of wood and all this stuff that looks like it's been here for years. Just normal and the same. Like nothing happened. I don't know anything about any of it but it's like I'm home for the first time in two weeks. Even though I can't hear any cars going down the street or children playing in the yard next door or mom yelling for LaShawn to bring her the clicker.\\n\\nThis is all I need now. This is all the world I need. Just quiet and walls and nothing and me. It's all I need. This is everything.",
+    "translation": "在这一切发生之前, 我从未离开过路易斯维尔. 我甚至从未在印第安纳州待过超过几个小时. 那还有什么意义呢? 我曾在城里工作, 也曾在城里生活, 妈妈和拉肖恩也是如此. 一切都在那里. 全世界, 从拳击到击球, 路易斯维尔就是一切. \\n\\n而现在我却在这里. 坐在这个棚子里. 不知道这是谁的, 我不太在意, 我希望他也不知道, 因为现在是我的了, 我不想和他打交道. 但如果他在外面, 那他就疯了. 外面的一切都疯了. 军队开枪打人, 人们互相咬伤, 汽车着火, 直升机不给我们送食物和水, 而是拍摄我们. 疯了. \\n\\n我真的不知道这一切是怎么发生的. 我是怎么到这里来的. 我只是上了车, 开走了. 街上到处都是人, 到处都是人, 被追赶. 妈妈我病了, 拉肖恩出去拿药, 没回家. 我就离开了. 我再也受不了了. 坐在中间, 看着一切都崩塌. 整个世界都消失了. 我把它抛在了身后. \\n\\n但这里很安静. 没有人奔跑, 没有枪声, 也没有不该发生的火灾. 只有风声、木头的味道, 以及所有那些看起来像是已经存在多年的东西. 一切都很正常, 一成不变. 就像什么都没发生过一样. 我对这一切一无所知, 但感觉就像两周来我第一次回家一样. 尽管我听不到街上驶过的汽车, 听不到隔壁院子里玩耍的孩子, 也听不到妈妈叫拉肖恩给她拿遥控器. \\n\\n这就是我现在所需要的一切. 这就是我需要的全部世界. 只有安静, 只有墙壁, 没有任何东西, 只有我. 这就是我所需要的一切. 这就是一切. ",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_124_Title",
+    "original": "The World",
+    "translation": "世界",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_125_Content",
+    "original": "The Ruler of the Entire Universe wages psychological warfare on the galaxy.\\nInnocent millions suffer under the reign of darkness which has fallen across all of space.\\nOnly a courageous hero with quick reflexes and sharp wit can hope to challenge the cruelty and vanity now seated at the dark heart of time and space.\\n\\nWill you prove yourself to be that hero? Will you team up with the most ultimate Ghost-Ball Beast against the Ruler of the Entire Universe's scurvy canine lieutenants, Duchess and Foxy?\\nWill you conquer all quadrants of the galactic arena and restore peace across the dusky expanses, allowing life and hope to spring anew? Will tales of your fortitude live on for a thousand generations?\\n\\nDiscover your destiny in...\\n\\nBIP-BOP III\\n\\nSend $20 to S&M Software\\nDeltona, FL\\nCopyright 1993",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_125_Title",
+    "original": "Weird Video Game Advertisement",
+    "translation": "奇怪的电子游戏广告",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_126_Content",
+    "original": "1987 Chevalier Dart\\nRUNS GOOD\\nSmokes Around Exhaust Manifold\\nFLOOR SOLID\\nRocker/Fender Surface Rust\\nGAS SAVER\\n3spd Auto Trans\\n1.5L MASTERSON ENGINE\\n$750 555-0121",
+    "translation": "1987 年骑士·飞镖\\n运行良好\\n排气歧管周围有点冒烟\\n底盘坚固耐用\\n车门轴和叶子板表面有些生锈\\n省油\\n三速自动变速箱\\n1.5 升 MASTERSON 发动机\\n750 美元. 电话: 555-0121",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_126_Title",
+    "original": "For Sale Window Card",
+    "translation": "汽车出售卡片",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_127_Content",
+    "original": "My name is Oliver if you are reading this than good job, that means you are still alive if you want to keep that way you will head to March Ridge. There is a bunker close to the school that is where I am heading I've heard other people are there. I have been leaving notes on the way so if you find this leave it for the next person. Play it slow and have hope, I will see you there.",
+    "translation": "我叫 Oliver, 如果你正在读这篇文章, 那太好了, 这意味着你还活着, 如果你想继续活下去, 就去 三月岭. 学校附近有一个地堡, 我要去那里我听说其他人也在那里. 我一直在路上留字条, 所以如果你发现了, 就留给下一个人吧. 慢慢来, 抱有希望, 我们会在那里等你. ",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_127_Title",
+    "original": "Have Hope",
+    "translation": "抱有希望",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_128_Content",
+    "original": "My name is Oliver if you came here from one of my notes don't worry I left whatever I couldn't carry behind. I was planning on sticking around and trying to see if anyone would show but it's becoming more apparent that it doesn't matter if anyone even did. You have seen it, you know what its like. So that's it, I am going to try and make to Missouri, I had family there and even if they didn't make it I think they deserve a proper burial. Hope is gone friend, there is only the hope of making it long enough to die from age and not one of them cannibalized freaks. If someone is reading this you are dead you just don't know it yet.",
+    "translation": "我叫奥利弗, 如果你是从我的笔记里看到这里来的, 别担心, 我把所有带不走的东西都留下了. 我本来打算留下来看看有没有人会来, 但越来越明显的是, 即使有人来也无所谓. 你也见过, 你知道那是什么滋味. 就这样吧, 我要试着去密苏里州, 我的家人在那里, 即使他们没能活下来, 我也认为他们应该得到一个体面的安葬. 希望破灭了, 朋友, 唯一的希望就是活得足够久, 直到老死, 而不是变成那些吃人的怪物. 如果有人读到这篇文章, 那你就已经死了, 只是你还不知道而已.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_128_Title",
+    "original": "Hope is gone",
+    "translation": "希望破灭了",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_129_Content",
+    "original": "*Hastily written* My name was Oliver!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_129_Title",
+    "original": "Bloodied crumpled note",
+    "translation": "沾满鲜血的皱巴巴的纸条",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_12_Content",
+    "original": "Dear Diary (and any fellow survivors who might find this),\\n\\nToday I had the most hilarious encounter with a zombie. Picture this: I was sneaking through an abandoned grocery store, scavenging for supplies when I accidentally knocked over a shelf full of canned goods. The noise attracted a nearby zombie, and as it stumbled towards me, I did the only thing I could think of-I threw a banana at it.\\n\\nYes, a banana! I mean, who knew zombies could slip on banana peels just like in those old cartoons? It was like watching a slapstick comedy routine come to life. That zombie went down faster than a sack of potatoes. I couldn't help but burst into laughter while it flailed around on the slippery floor.\\n\\nI know, I know, it's a strange and absurd tactic, but desperate times call for desperate measures, right? Plus, it lifted my spirits and reminded me that even in the darkest moments, laughter can be found.\\n\\nSo, fellow survivors, if you're feeling down or need a good chuckle, consider the power of the banana. Not only is it a tasty snack, but it also doubles as a zombie-trippin' device. Just make sure you have a backup plan in case they regain their footing!\\n\\nStay safe and keep laughing,\\n\\nThe Banana Bandit",
+    "translation": "亲爱的日记 (以及所有可能找到这张纸条的幸存者们), \\n\\n今天我和僵尸经历了一次极其搞笑的遭遇. 想象一下: 我正偷偷溜进一家废弃的杂货店, 四处寻找补给, 不小心撞倒了一个摆满罐头食品的架子. 这声音引来了附近的一只僵尸, 它踉跄着向我走来, 我做了唯一能想到的事——朝它扔了一根香蕉. \\n\\n没错, 一根香蕉! 我是说, 谁知道僵尸会像老动画片里那样踩到香蕉皮滑倒呢? 这感觉就像在看一场滑稽的喜剧表演. 那只僵尸倒下的速度比一袋土豆还快. 看着它在湿滑的地板上挣扎, 我忍不住大笑起来. \\n\\n我我知道, 这策略很奇怪也很荒谬, 但危急时刻需要孤注一掷, 对吧? 而且, 它让我振奋起来, 让我意识到即使在最黑暗的时刻, 也能找到欢笑. \\n\\n所以, 幸存者们, 如果你感到沮丧或需要好好笑一笑, 不妨想想香蕉的力量. 它不仅是美味的零食, 还能成为僵尸的绊脚石. 只要确保你有一个备用计划, 以防他们重新站稳脚跟! \\n\\n注意安全, 继续欢笑, \\n\\n香蕉强盗",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_12_Title",
+    "original": "Slipping Away",
+    "translation": "溜走",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_130_Content",
+    "original": "The knuckle bone's connected to the ankle bone.\\nThe ankle bone's connected to the neck bone.\\nThe neck bone's connected to the tooth bone.\\nThe tooth bone's connected to the eye bone.\\nThe eye bone's connected to the bone bone.\\nThe bone bone's connected to the bone bone.\\nBone bone bone's bone boned bone bone bone bone.\\nBone bone bone bone bone bone bone bone bone bone bone bone bone.",
+    "translation": "关节骨与踝骨相连. \\n踝骨与颈骨相连. \\n颈骨与牙骨相连. \\n牙骨与眼骨相连. \\n眼骨与骨头相连. \\n骨头与骨头相连. \\n骨头. \\n骨头. \\n骨头. \\n骨头. \\n骨头. \\n骨头. \\n骨头. \\n骨头. \\n骨头. \\n",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_130_Title",
+    "original": "Bones",
+    "translation": "骨头",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_131_Content",
+    "original": "Make it back to the van X\\nClean up the old rifle X\\nDig up ammo cache X\\nStake out the firewatch tower X\\nSet traps X\\nCall mom & dad",
+    "translation": "回到货车 X\\n清理旧步枪 X\\n挖出弹药库 X\\n监视火警塔 X\\n设置陷阱 X\\n打电话给爸爸妈妈",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_131_Title",
+    "original": "A Plan to Kill Everyone You Meet",
+    "translation": "一个杀死你所有敌人的计划见面吧",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_132_Content",
+    "original": "I can't wait for the power to go out. All the damn noises everything makes. Refrigerators humming, water heaters hissing, thermostats clicking, and God forbid the clocks ticking. Tick tick tock, hickory-dickory-dock, goes the DEMON we call a clock. It's only gotta be another couple weeks. Only another couple weeks before tick-tick-tick-tick-tick-tick-tick gives way to beautiful silence and I can smile again. I'd kill them if they had any life in them. Evil things. Monsters. Tick-tock-tick-tock-tick-tock... Gonna make me go to the funny farm.",
+    "translation": "快停电吧, 我等不及了. 所有东西都发出各种该死的噪音. 冰箱嗡嗡作响, 热水器嘶嘶作响, 恒温器咔哒作响, 上帝保佑时钟不要滴答作响. 滴答滴答, 滴答滴答, 我们称之为时钟的恶魔在滴答作响. 只需要再过几周. 再过几周, 滴答滴答滴答滴答滴答滴答的声音就会消失, 取而代之的是美丽的寂静, 我就能再次微笑. 如果它们还有生命, 我就会杀了它们. 邪恶的东西. 怪物. 滴答滴答滴答滴答…会让我进精神病院的.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_132_Title",
+    "original": "Can't Wait",
+    "translation": "等不及了",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_133_Content",
+    "original": "So what's your reason for going on? Unless you're delusional - and no judgements there - you know there really isn't any hope left for things to go back the way they were. But you're reading this and that means you're still living. What for? Why? Got to be some reason, some purpose, some meaning. Before, we all had excuses, ways to avoid the real answers. Get a promotion, buy a new car, see the kids grow up, make it to retirement. But what now? What's got you here? I'm probably long gone. But I'm writing this for a reason, too, even if I'll never know the answer. I'm curious. I can't fully answer it myself, but I've got the idea. I've always wanted to know what others were up to, what they were doing, and why. I rarely ever got an answer but it's never kept me from asking. And maybe that's the point. Maybe I'm curious because I want you to know, too, the what and the why. Not trying to make you reflective or introspective or what-have-you, you're as busy as I am trying to not die, but you must be asking yourself sometimes as to why. What for? If you figure it out, good for you. If you don't, that's alright. You've got something either way. Some reason to go on, not to give up, not to lie down and die and get back up without any rhyme or reason. I hope you find what you're living for. I hope atleast one of us does, no better me than you, and I hope I figure it out someday, too.",
+    "translation": "那么你继续下去的理由是什么? 除非你产生了妄想——而且没有任何主见——一切已无可挽回. 但你正在读这篇文章, 这意味着你还活着. 为了什么? 为什么? 一定有什么原因, 有什么目的, 有什么意义. 以前, 我们都有借口, 都有逃避真正答案的方法. 升职, 买新车, 看着孩子们长大, 熬到退休. 但现在呢? 你为什么来到这里? 我可能早就走了. 但我写这篇文章也是有原因的, 即使我永远也不会知道答案. 我很好奇. 我自己无法完全回答, 但我有这个想法. 我一直想知道别人在做什么, 他们在做什么, 以及为什么. 我很少得到答案, 但这从未阻止我去问. 也许这就是重点. 也许我好奇是因为我也想让你知道, 事情是什么, 为什么. 并不是想让你反思、自省, 或者不管怎样, 你和我一样忙着活下去, 努力活下去, 但你肯定有时会问自己为什么. 为了什么? 如果你明白了, 那很好. 如果你不明白, 也没关系. 无论如何, 你都有自己的理由. 一些让你坚持下去的理由, 一些让你不放弃的理由, 一些让你躺下死去然后毫无理由地爬起来的理由. 我希望你能找到你活着的意义. 我希望我们中至少有一个人能找到, 我和你一样, 我希望有一天我也能找到.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_133_Title",
+    "original": "A Question of Meaning",
+    "translation": "意义之问",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_134_Content",
+    "original": "Happy holidays!\\n\\nWishing you a warm winter, a merry Christmas, and a wonderful New Year.\\n\\nDon't let Jack Frost bite!\\n\\nNena & Keith",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_134_Title",
+    "original": "Mold-Speckled Christmas Card",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_135_Content",
+    "original": "This is just a precaution; if you don't heal, I want you to find this note. I have such a strong connection to you, so this paper has to find its way to you, my dear Rick. It's been 10 hours now; I've been counting every minute. I know it's wrong of me to think of the worst, and I know you always tell me not to, but I can't help it. My body is weak; I don't feel well. I'm confused; I'm scared. The van is cold, and without you it feels even colder; it's so fucking cold. I know I should've gotten out with you to try to help you to find more ammo. I can't shake this feeling of dread, Rick. I wish I had been by your side. Please come back to me soon; I need you more than ever. I remember the first time you disappeared for more than a few hours; I was a wreck. I can't go through that again. Please, Rick, come back to me. I'll never take your safety for granted again. Only you can help me contain these emotions for me; only you can help me. I had no one; you knew that the first time we met. Do you know how much I cherish the day we met? I'm sorry, my love. I'm so sorry, Rick, for any pain I may have caused you. Please forgive me and come back to me. I don't want to see you hurt, see you bloody… I'm so scared. I know I physically can't protect you like you do for me, but I promise I'm useful.\\nI need you to know you're the red in my blood, and you're my veins. My lover, partner and best friend for life cannot disappear.",
+    "translation": "这只是预防措施; 如果你没能痊愈, 我希望你能找到这张纸条. 我和你有如此强烈的联系, 所以这张纸条必须找到你, 我亲爱的瑞克. 现在已经10个小时了; 我一直在分秒必争. 我知道往坏处想是不对的, 我也知道你总是告诉我不要这样做, 但我控制不住自己. 我的身体很虚弱; 我感觉不舒服. 我很困惑; 我很害怕. 货车里很冷, 没有你感觉更冷; 真是太冷了. 我知道我应该和你一起出去, 试着帮你找到更多的弹药. 我无法摆脱这种恐惧的感觉, 瑞克. 我希望我当时在你身边. 请快点回到我身边; 我比以往任何时候都更需要你. 我记得你第一次消失超过几个小时; 我崩溃了. 我不能再经历那种感觉了. 瑞克, 求你了, 回到我身边. 我再也不会把你的安全视为理所当然. 只有你能帮我控制这些情绪; 只有你能帮助我. 我孤身一人; 你第一次见面时就知道了. 你知道我有多珍惜我们相遇的那一天吗? 对不起, 我的爱人. 瑞克, 我为你可能造成的任何痛苦感到抱歉. 请原谅我, 回到我身边. 我不想看到你受伤, 不想看到你血流满面…我好害怕. 我知道我无法像你那样保护你, 但我保证我有用. \\n我需要你知道, 你是我血液中的红色, 你是我的血管. 我的爱人、伴侣和一生挚友, 永远不会消失.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_135_Title",
+    "original": "Lucia's Dream",
+    "translation": "露西亚的梦",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_136_Content",
+    "original": "I have to save you, Lucia. I saw you cry in the middle of the night again. Do you know how much it fucking breaks me? I promised to always protect you, and I will. I won't let anyone or anything hurt you, Lucia. I'll show you there's more to life than you think there is. I know you and I are not the perfect example of what a healthy life should be, but I swear even in this, our new normal, I'll show you what it means to have freedom. How it feels to not be tied to your sicknesses, emotions, and disorders\\nI read through the diary. I'm sorry. I know I shouldn't have, but I promise it was for your own good.\\nPlease trust me; it really was for your own good.\\nI know it can be better; I know it will be soon enough. Because I know you, I know the deepest parts of you.\\nI know how pure you are, even when outside is bloody, gory, and messed up. I know how your eyes lit up from the simplest things; I know how happy you get when we go out looting and you find something pretty, even if it's useless for survival. Even if it's just a bracelet, someone's doodle, I know humanity exists because you have it in you, my dear Lucia. I know my Lucia; I know you'll feel better soon.\\nToday, I'll go out to loot some more houses, and I promise you I'll bring you something that'll make you happy. No one will love me like you; I know that.\\nLive for me, I promise it'll be healing.",
+    "translation": "我必须救你, 露西亚. 我又看到你在半夜哭泣了. 你知道这他妈的让我有多心碎吗? 我答应过要永远保护你, 我会的. 我不会让任何人或任何事伤害你, 露西亚. 我会让你知道, 生活远比你想象的要丰富. 我知道你我都不是健康生活的完美典范, 但我发誓, 即使在这种新的常态下, 我也会让你知道自由的意义. 不受疾病、情绪和紊乱束缚的感觉是怎样的\\n我读完了日记. 对不起. 我知道我不应该, 但我保证这都是为了你好. \\n请相信我; 这真的是为了你好. \\n我知道情况可以好起来; 我知道很快就会好起来. 因为我了解你, 我了解你内心最深处的部分. \\n我知道你有多纯洁, 即使外面血腥、血腥、混乱. 我知道你的眼睛是如何因为最简单的事情而闪闪发光的; 我知道当我们出去淘宝, 你找到一些漂亮的东西时, 你会多么高兴, 甚至即使它对生存毫无用处. 即使它只是一个手镯, 一个涂鸦, 我知道人性仍然存在, 因为你身上有它, 我亲爱的露西亚. 我了解我的露西亚; 我知道你很快就会好起来. \\n今天, 我要出去再搜刮几栋房子, 我保证会给你带些让你开心的东西. 没有人会像你一样爱我; 我知道. \\n为我而活, 我保证这会治愈你.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_136_Title",
+    "original": "Dia soleado",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_137_Content",
+    "original": "I wonder if it's still standing there, in that field east of Irvington. Used to drive past it all the time when I waited tables at Darkwallow Lakehouse. Lots of little trees popping up in that field, but that lone pine looked like it'd been there forever. I don't know what it was, if there had been a farm there once, now just returning to the Earth. Why'd they leave that old pine? What did it mean? Why it, all alone? Did somebody love it once? Or was it just another random sprout? I wish I knew.\\n\\nI hope it's still standing. I'd like to see it again someday.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_137_Title",
+    "original": "Lone Pine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_138_Content",
+    "original": "Yo Jared, I woulda called but the phones are still dead. Carl and Jessie swung by and asked me if I wanted to check out this place they been hangin at, so I said hell yeah. They said it was cool if I let you know about it too, figured you wouldnt want to just be sittin around my place all night milking your meat. It's outside of Ekron a few miles, bout halfway to that discount warehouse place. Road ins got fences so you gotta hop a few but they keep the other losers out, yknow? Jessie says it was a college or something, but Carls serious it was some sort of cult fortress with rituals and sh!t. But theres pool tables and a soccer field and other cool stuff to do. Figure it beats smokin in your basement, plus your mom cant smell it when were all the way out in the woods huh? Haha\\nSee ya there!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_138_Title",
+    "original": "Dope Hangout",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_139_Content",
+    "original": "... those who are experienced hikers will be familiar with them, an important convenience and maybe even lifesaving tool that many novice backpackers are unaware of is the wilderness hut.\\n\\nA wilderness hut is typically a one or two-room cabin stocked with simple survival tools and dry goods for the explorer in need, intended to be shared alike by all backpackers under an honor code. Take no more than you need, replace what you are able to, and always respect any others who you may need to share the shelter with. These simple cabins are built by park services and private owners alike expressly for the benefit and protection of hikers in remote or dangerous places all around the world, from the rural woodlands of Kentucky to the frigid crags of the Alps.\\n\\nIn the British Archipelago, a wilderness hut is often called a \"bothy,\" while in continental Europe they might be called \"bivou...",
+    "translation": "... 经验丰富的徒步旅行者对荒野小屋并不陌生, 它是一种重要的便利设施, 甚至可以说是救命的工具, 但许多新手背包客并不知道. \\n\\n荒野小屋通常是一个一到两个房间的小木屋, 里面备有简单的生存工具和干货, 供有需要的探险者使用, 旨在由所有背包客在遵守荣誉准则的情况下共享. 不要携带超过你需要的东西, 尽量替换你能替换的东西, 并始终尊重任何可能需要与你共享住所的人. 这些简易小屋由公园管理部门和私人业主建造, 专门用于保护世界各地偏远或危险地区的徒步旅行者, 从肯塔基州的乡村林地到阿尔卑斯山的严寒峭壁. \\n\\n在英国群岛, 荒野小屋通常被称为\\\"bothy\\\", 而在欧洲大陆, 它们可能被称为\\\"露营...\\\"",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_139_Title",
+    "original": "Torn page from a backpacking magazine",
+    "translation": "从背包旅行杂志上撕下来的一页",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_13_Content",
+    "original": "Hey Ethan,\\n\\nI hope this note finds you safe and sound. I've gone out on a daring expedition to scavenge for supplies. I know it's risky, but we're running low on essentials, and someone's got to do it, right? Don't worry, I've taken every precaution. I've got my trusty baseball bat, a backpack full of snacks, and my lucky socks (yes, the ones with the polka dots). I've left a trail of breadcrumbs to let you know my route, just in case. Okay, maybe not actual breadcrumbs because, let's face it, that would just attract zombies. But I've marked the path with random objects like rubber ducks and colorful ribbons. You can't miss them!\\n\\nWhile I'm out there, I promise to keep an eye out for that rare item you've been searching for. Who knows, maybe I'll stumble upon a treasure trove of canned goods or a hidden stash of chocolate. I'll do my best to make it back with something special to lift our spirits.\\n\\nRemember, patience is key. If you don't hear from me right away, don't worry. It's probably just me tripping over my own feet or getting distracted by a squirrel.\\n\\nStay strong, my friend. I'll be back before you know it, armed with supplies and ridiculous stories to share. Until then, keep that positive attitude and keep those zombie-free dance moves going.\\n\\nYours in fearless scavenging,\\n\\nDavid",
+    "translation": "嘿, 伊森, \\n\\n希望你收到这张纸条时平安无事. 我出去进行了一次大胆的探险, 去寻找补给. 我知道这很危险, 但我们的必需品快用完了, 总得有人去做吧? 别担心, 我已经做好了一切准备. 我带了我可靠的棒球棒、一个装满零食的背包, 还有我的幸运袜 (没错, 就是那双带波点的) . 为了以防万一, 我还留下了一些面包屑, 让你知道我的路线. 好吧, 也许不是真正的面包屑, 因为说实话, 那只会引来僵尸. 但我用一些随机的东西, 比如橡皮鸭和彩色丝带, 标记了路线. 你可别错过! \\n\\n我出去的时候, 一定会留意你一直在寻找的稀有物品. 谁知道呢, 说不定我会偶然发现一堆罐头食品, 或者一堆隐藏的巧克力. 我会尽力带回一些特别的东西, 让我们振奋起来. \\n\\n记住, 耐心是关键. 如果你没有立即收到我的消息, 别担心. 可能只是我绊倒了, 或者被松鼠分散了注意力. \\n\\n坚强起来, 我的朋友. 我会在你不知不觉中回来, 带着补给品和一些有趣的故事与你分享. 在此之前, 请保持积极的态度, 继续跳着那些没有僵尸的舞步. \\n\\n祝您无畏的拾荒之旅顺利, \\n\\n大卫",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_13_Title",
+    "original": "Adventure Awaits",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_140_Content",
+    "original": "502 - ident\\nTHIS IS THE AUTOMATED EMERGENCY BROADCAST SYSTEM. - more succinct?\\nTHIS SIGNAL ORIGINATES FROM STATION ROSE-099 IN MEADE COUNTY, KENTUCKY - superfluous beyond diags\\nAND APPLIES TO THE GREATER KNOX COUNTRY REGION.\\nTODAY, AVERAGE TEMPERATURE 92.4 DEGREES FAHRENHEIT. MINIMUM, 88.6 DEGREES FAHRENHEIT. MAXIMUM, 96.3 DEGREES FAHRENHEIT. HUMIDITY, 87%.\\nCALM WIND FROM THE WEST. MAXIMUM OF 3 MPH EXPECTED. NO CLOUDS. - all looks good\\nTOMORROW, AVERAGE TEMPERATURE 94.6 DEGREES FAHRENHEIT. MINIMUM, 90.2 DEGREES FAHRENHEIT. MAXIMUM, 96.4 DEGREES FAHRENHEIT. HUMIDITY, 92%.\\nKNOX POWER GRID: STABLE.\\nAIR ACTIVITY DETECTED. - reqd by camo guys, not sure what for\\nBROADCAST SYSTEM INTEGRITY: SYSTEMS NOMINAL. - just for diags\\n- might hook in water dept? flood & fire warnings? gotta make some calls",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_140_Title",
+    "original": "Old AEBS Printout with Handwritten Notes",
+    "translation": "旧AEBS打印件, 附手写笔记",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_141_Content",
+    "original": "There hasn't been a barge on the river in days. Some of the sick people are out in the street so I haven't been able to go down to the park to watch for boats, but I could always see the towboat pilothouses from my window. Usually so many in one day you'd have a hard time counting. But none today, yesterday, or the day before that. Have they closed McAlpine? Markland? Meldahl? Greenup? Even higher? Delilah's been moored over a week. Even if they've got us locked up at home, folks elsewhere need their coal and lime.\\n\\nI'm thinking I'll make for the Browns' boat and go down to the launch. Even without gas I ought to be able to guide her downriver atleast to Alton. Worst case they got to fish me out at Cannelton. I just need to get somewhere with folks who know what's going on, because this ain't right.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_141_Title",
+    "original": "Going Downriver",
+    "translation": "顺流而下",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_142_Content",
+    "original": "This article has been prepared by the Office of Civil Defense at the behest of the United States Army. It is intended for personnel and their families retained at the Fort Knox Emergency Shelter, March Ridge, to educate and prepare them for returning to the surface following an extended period of habitation in the Fort Knox Emergency Shelter, March Ridge. Content follows.\\n\\nLEAVING THE SHELTER\\n\\nRemember to follow these BASIC RULES:\\n\\nRule #1 - LINE UP IN AN ORDERLY FASHION\\nWhile excitement to leave the shelter may be high, disorder and delay can endanger the lives of you and others.\\n\\nRule #2 - USE PROTECTIVE EYE WEAR\\nYears of living in the shelter can make the eyes sensitive to natural sunlight. Without protective eye wear, extreme eye damage could result.\\n\\nRule #3 - BE PREPARED\\nWith supplies stockpiled in the shelter, prepare yourself to live life anew on the surface. Reclaiming and rebuilding the America of your dreams begins with you.\\n\\nProp. US Gov't. Article no. 10101997 [67-5]",
+    "translation": "本文由民防办公室应美国陆军的要求编写. 它旨在为留在诺克斯堡紧急避难所 (位于三月岭) 的人员及其家属提供教育, 并帮助他们做好在诺克斯堡紧急避难所 (位于三月岭) 长期居住后返回地面的准备. 内容如下. \\n\\n离开避难所\\n\\n请记住遵守以下基本规则: \\n\\n规则 1 - 有序排队\\n虽然离开避难所的兴奋感可能很高, 但混乱和延误可能会危及您和他人的生命. \\n\\n规则 2 - 佩戴护目镜\\n常年居住在避难所会使眼睛对自然阳光敏感. 如果不佩戴护目镜, 可能会导致严重的视力损伤. \\n\\n规则 3 - 做好准备\\n在避难所储备物资后, 做好准备让自己在地面上重新开始生活. 重建你梦想中的美国, 从你开始. \\n\\n美国政府提案, 第 10101997 号 [67-5]",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_142_Title",
+    "original": "A Plan to Build a Dream On",
+    "translation": "构建梦想的计划",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_143_Content",
+    "original": "bulls cleared out 2 days ago\\nyard been still since\\nthey leavin us here?\\nmostly drank all I got\\nthot Id be at queensgate by now\\ngotta walk else Ill be a raisin soon",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_143_Title",
+    "original": "Hobo's Note",
+    "translation": "流浪汉的笔记",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_144_Content",
+    "original": "Where do all the roads go? They all go somewhere. But there are so many roads. They can't all go everywhere. There are so many roads. Where do all the roads go? They can't all go somewhere. They all go everywhere. Where do all the roads go? There are so many roads. They can't all go everywhere. But they can't all go somewhere. Where do all the roads go? They all go somewhere. But there are so many roads. They can't all go everywhere. There are so many roads. Where do all the roads go? They can't all go somewhere. They all go everywhere. Where do all the roads go? There are so many roads. They can't all go everywhere. But they can't all go somewhere. Where do all the roads go? They all go somewhere. But there are so many roads. They can't all go everywhere. There are so many roads. Where do all the roads go? They can't all go somewhere. They all go everywhere. Where do all the roads go? There are so many roads. They can't all go everywhere. But they can't all go somewhere.",
+    "translation": "所有的路都通向哪里? 它们都通向某个地方. 但路太多了. 它们不可能通向所有地方. 路太多了路. 所有的路都通向哪里? 它们不可能都通向某个地方. 它们都通向所有的地方. 所有的路都通向哪里? 有这么多条路. 它们不可能都通向所有的地方. 但它们也不可能都通向某个地方. 所有的路都通向哪里? 它们不可能都通向某个地方. 但有这么多条路. 它们不可能都通向所有的地方. 有这么多条路. 所有的路都通向哪里? 它们不可能都通向某个地方. 它们都通向所有的地方. 所有的路都通向哪里? 有这么多条路. 它们不可能都通向某个地方. 它们也不可能都通向所有的地方. 所有的路都通向哪里? 有这么多条路. 它们不可能都通向某个地方. 它们也不可能都通向所有的地方. 所有的路都通向哪里? 有这么多条路. 它们不可能都通向所有的地方. 但它们也不可能都通向所有的地方. 某处.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_144_Title",
+    "original": "Roads to Nowhere",
+    "translation": "通往无处的道路",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_145_Content",
+    "original": "I can't get the fire started. It's too wet or I can't work it fast enough or something. There's snow already starting. I thought the walls would be thick enough but there's a hole somewhere or I was just wrong. It's so cold. I'm so cold. I still have the bars and the 2 liters but it's so cold I can't stand putting anything in me. I couldn't have made it to Bowling Green. I should've turned back when it hit 60. I should've stayed in Saint Meinrad. I couldn't have. I'm so cold. I just want to wake up. But it's so cold.",
+    "translation": "我没法生火. 要么是因为引火物太湿了, 要么是我生火的速度不够快, 要么是因为其他原因. 已经开始下雪了. 我以为墙应该够厚, 但某个地方有个洞之类的. 太冷了. 我太冷了. 我还有能量棒和两升水, 但天气太冷了, 我啥也吃不下. 我去不了鲍灵格林. 气温达到60华氏度 (约15摄氏度) 的时候我应该返航. 我应该留在圣迈因拉德. 我做不到. 我太冷了. 我只想保持清醒. 但天气太冷了.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_145_Title",
+    "original": "Faded, ruined scrap of paper",
+    "translation": "褪色、破损的纸",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_146_Content",
+    "original": "thats the reason im gonna kill everyone\\ncause there a buncha dirty pigs\\nwhere am i\\ni love sneakin up on people an bashin there heads in\\nYOU FOOLS\\nno one ever sees THE BREECH\\nthis is my code\\nthe thing happened\\nnow no man woman child can survive\\nEVERYONE MUST DIE\\nthis is my code\\nTHE BREECH WILL COME FOR YOU\\nyou cannot defeat THE BREECH\\nIM COMING\\nTHE BREECH IS COMING\\nno ones safe at all\\nTHIS IS THE BREECH DOCTRINE\\ndoodleydoodledeedoo",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_146_Title",
+    "original": "The Breech Doctrine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_147_Content",
+    "original": "Lots of traffic as of late. Army open & scrambled. They don't know much about the zone either. Was fishing around and got from KP0TIS that nobody outside KY has any idea and the gov is shut up. When politicals cork it you know SHTF. Might be time to go natural. Hate to leave the rig though. Could sell modem on way out. Figure details later.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_147_Title",
+    "original": "A memo scribbled by WZ4XUI",
+    "translation": "WZ4XUI 写的备忘录",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_148_Content",
+    "original": "To anybody coming in to check their mail or dial into your favorite BBS, we're sorry but the phone outage means we can't call out of the local net. Sorry if you drove all the way here but we're just as up the creek as you are.\\n\\nWe're still open for print jobs and, of course, LAN parties. F-16 V3 and our local door games are available as usual. Please use the hand sanitizer beside your keyboard before and after your time slot!\\n\\nThanks,\\nYour sysop",
+    "translation": "对于任何来查看邮件或访问你最喜欢的BBS的人, 我们很抱歉, 但由于电话中断, 我们无法在本地网络外拨打电话. 如果你一路开车过来, 我们深感抱歉, 但我们和你一样在困境中. \\n\\n我们仍然开放印刷工作, 当然还有局域网聚会. F-16 V3和我们当地的室内游戏照常开放. 请在使用前和使用前使用键盘旁边的洗手液. 在您的时间段之后! \\n\\n谢谢, \\n您的系统操作员",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_148_Title",
+    "original": "Printed Notice to Customers",
+    "translation": "打印的客户通知",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_149_Content",
+    "original": "Louisville\\nTO SDF\\nAL659 11JUL\\nVIA CVG\\nAL782 11JUL\\nVIA ATL\\nAL541 11JUL\\nVIA BOS\\nAL937 10JUL\\nVIA LGW\\nAL241 09JUL",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_149_Title",
+    "original": "Orphaned Luggage Tag",
+    "translation": "遗失的行李标签",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_14_Content",
+    "original": "My Dearest David\\n\\nIt has been weeks since you embarked on your journey for supplies, and still, there is no sign of your return. Each passing day fills my heart with worry and a growing sense of despair. I've searched tirelessly, hoping to find a clue or a trace of your presence, but the world remains silent, unwilling to reveal your fate.\\n\\nThe days blend together in a bleak haze of loneliness and unanswered questions. The once vibrant colors of our memories have faded, overshadowed by the weight of uncertainty. I find myself replaying our last moments together, wondering if there was something more I could have done or said to keep you by my side.\\n\\nIn the darkest corners of my mind, I entertain thoughts of the worst possible outcomes. Did you encounter a horde too large to overcome? Were you ambushed by desperate survivors, consumed by their own desperation? Or did the unrelenting nature of this forsaken world simply claim you as another casualty?\\n\\nThe pain of your absence is a constant companion, an ache that gnaws at my soul. The remnants of hope that once flickered dimly within me now struggle to survive. I am left with the bitter taste of regret, wishing I had been able to say a proper goodbye, to express the depth of our friendship and the gratitude I hold for the times we shared.\\n\\nI will continue to remember you, not as a lost soul, but as a beacon of courage and resilience. Your memory will be my guiding light through the encroaching darkness, reminding me of the strength we once possessed as a united front.\\n\\nThough you may never read these words, I pen them with a heavy heart, hoping that in some cosmic twist of fate, they find their way to you. If you are out there, my friend, know that you are sorely missed and that your absence has left an indelible void in my life.\\n\\nWith love and sorrow,\\n\\nEthan",
+    "translation": "我最亲爱的大卫\\n\\n你踏上寻找补给的旅程已经数周了, 却依然不见你归来的迹象. 每过一天, 我的心中都充满了担忧和与日俱增的绝望. 我孜孜不倦地搜寻, 希望能找到你存在的线索或踪迹, 但世界依然沉默, 不愿透露你的命运. \\n\\n日子在一片孤独和未解之谜的阴霾中交织在一起. 我们记忆中曾经鲜活的色彩已然褪色, 被巨大的不确定性所笼罩. 我发现自己不断回想着我们在一起的最后时光, 想知道我是否还能做些什么或说些什么, 让你留在我身边. \\n\\n在我内心最黑暗的角落里, 我幻想着最糟糕的结果. 你是否遭遇了难以战胜的庞大部落? 你是否被绝望的幸存者伏击, 被自身的绝望所吞噬? 还是这个被遗弃的世界的残酷本质难道就这么把你当成另一个牺牲品? \\n\\n你离去的痛苦始终如一, 折磨着我的灵魂. 我心中曾经闪烁的希望之光, 如今却难以为继. 我满怀悔恨, 多希望自己能好好地道别, 表达我们深厚的友谊, 以及我对共同度过的时光的感激. \\n\\n我会继续铭记你, 不是把你当成一个迷失的灵魂, 而是当作一座勇气和韧性的灯塔. 你的记忆将成为我穿越黑暗的指路明灯, 提醒我我们曾经团结一致的力量. \\n\\n虽然你可能永远也读不到这些文字, 但我怀着沉重的心情写下它们, 希望在命运的某种安排下, 它们能找到你. 如果你还在, 我的朋友, 请知道, 我非常想念你, 你的离去在我的生命中留下了不可磨灭的空白. \\n\\n带着爱和悲伤, \\n\\n伊森",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_14_Title",
+    "original": "Lost in Shadows",
+    "translation": "迷失在阴影中",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_150_Content",
+    "original": "Boys, that fuel spill on the south end of taxiway A didn't amazingly clean itself up yesterday and unless one of you is a magic princess in disguise I don't believe it will today. The bagboys are all complaining about headaches now and unless you wanna join them in huffing airgas you better stop trying to climb up hostess skirts and grab your damn mops.\\n\\nIf A isn't clear by lunch you all will have much worse to worry about than lung cancer.\\nWilson",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_150_Title",
+    "original": "Get Your Mops",
+    "translation": "拿起你们的拖把",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_151_Content",
+    "original": "Adam's Ribs\\n\\\"World-famed from Joliet to Korea\\\"\\n10 W Polk St, Chicago, Ill.\\nDEarborn 5-2750\\n\\n40lbs PORK SPARERIBS\\n1gal BARBECUE SAUCE\\n\\nPHONE ORDER\\nFOR Cranston Lamont\\n$74.19",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_151_Title",
+    "original": "Weathered Receipt from a Barbecue Restaurant",
+    "translation": "烧烤餐厅的破旧收据",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_152_Content",
+    "original": "TACOS\\nServed with rice and refried beans\\nPachuca Street-Style $3\\n+Carne add $1\\nGuadalajara Resort Special $5\\n+Carne add $1\\nTexas Market-Style $2\\n+Carne add $1\\n\\nBURRITOS\\nServed with refried beans\\nBurrito Mexicano $5\\n+Carnitas add $2\\nBurrito California $6\\n+Pollo add $1\\nBurrito Hawaiian\\n+SHAM add $2\\n\\nAMERICAN\\nChicken Strips $4\\nFried Chicken Breast Strips with French Fries\\nCheezburger $4\\nHamburger Patty with Cheese and French Fries\\nSalisbury Steak $4\\nMeatloaf with Brown Sauce and Mash Potatoes\\nKentucky Steak $5\\nBreaded & Fried Chopsteak with Mash Potatoes",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_152_Title",
+    "original": "Dia de los Tacos Menu",
+    "translation": "墨西哥卷饼日菜单",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_153_Content",
+    "original": "Noam from Nome knows Gnomes and Gnomes from Nome know Noam. Nome Noam and Gnome Noam and Nome Gnomes otherwise know Nome like no Gnome known. Nome Noam's Gnomes from Nome know Noam from Nome knows Gnome Noam and Nome's Gnomes. No Gnomes from Nome know Gnomes but Gnome Noam and Nome Noam's Gnomes. Nome Noam and Gnome Noam and Nome Gnomes know Gnomes like Nome. Nome likes Noam from Nome and Gnome Noam and Gnomes from Nome like Gnomes like Nome.",
+    "translation": "诺姆的诺姆认识侏儒, 诺姆的侏儒也认识诺姆. 诺姆的诺姆、侏儒诺姆和诺姆的侏儒对诺姆的了解无人能及. 诺姆的诺姆侏儒认识诺姆的诺姆, 诺姆的诺姆认识侏儒诺姆和诺姆的侏儒. 没有一个诺姆的侏儒认识侏儒, 只有侏儒诺姆和诺姆的诺姆侏儒. 诺姆的诺姆、侏儒诺姆和诺姆的侏儒认识像诺姆一样的侏儒. 诺姆喜欢诺姆的诺姆, 诺姆的侏儒和诺姆的侏儒喜欢像诺姆一样的侏儒.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_153_Title",
+    "original": "Noam's Gnomes",
+    "translation": "诺姆牌侏儒",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_154_Content",
+    "original": "Chris and I stayed nearly 2 hours here waiting for you guys! You may have been busy getting supplies further intown but please come back as soon as you find this note. We left a car for you, just please come back to our place.\\nxoxo, C & T",
+    "translation": "克里斯和我在这里等了将近两个小时! 你们可能你正忙着去城里采购物资, 但找到这张纸条后请尽快回来. 我们给你留了辆车, 请回我们家. \\nXoxo, C & T",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_154_Title",
+    "original": "Dirty letter",
+    "translation": "肮脏的信",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_155_Content",
+    "original": "My biscottino, I don't know what happened or why you left home but please stay here if you found this letter and we will come back tomorrow.\\nMum is worried about you and Grandma has gotten sick, we left some water and food for you here. Spots is also eager to see you and play catch with you once you get back. Love, dad",
+    "translation": "我的比斯科蒂诺, 我不知道发生了什么事, 也不知道你为什么离开家, 但如果你找到这封信, 请留在这里, 我们明天再来. \\n妈妈很担心你, 奶奶也病了, 我们在这里给你留了一些水和食物. Spots 也很想见到你, 等你回来后和你玩接球游戏. 爱你的爸爸",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_155_Title",
+    "original": "Mossy note",
+    "translation": "苔藓纸条",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_156_Content",
+    "original": "...and mom said i cant bring too much stuff, only essentials which totally sucks cause i wont be able to listen to music on our way out. she wont say to me whats going on and dad is dead silent, like he always does when hes stressed out or thinking what to do. im kinda scared but i know uncle fred's house is kin...",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_156_Title",
+    "original": "Torn paper",
+    "translation": "撕纸",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_157_Content",
+    "original": "…we thought the quarantine zone would save us, but it's chaos here too. We heard about a safe haven near Fallas Lake, though it could just be a rumor. Pack light, move fast. If I don't make it, I hope someone else finds peace.",
+    "translation": "…我们以为隔离区能救我们, 但这里也很乱. 我们听说法拉斯湖附近有个避风港, 不过这可能只是谣言. 轻装上阵, 快速行动. 如果我没能成功, 我希望其他人也能找到安宁.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_157_Title",
+    "original": "Forgotten journal page",
+    "translation": "被遗忘的日记页",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_158_Content",
+    "original": "A crumpled piece of paper shows a hastily drawn house, stick figures of people holding hands, and a cat labeled “Mikey.” The back reads: “we are hideing in the basement please dont let the monsters gets us. Mommy says you will come”",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_158_Title",
+    "original": "Child's drawing",
+    "translation": "儿童画",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_159_Content",
+    "original": "Day 42. Supplies running low. Biters outside have tripled. Saw one of them trying to break the fence today—didn't know they could do that. Keeping the generator running for as long as I can. Whoever finds this, use the tools in the garage and hope they're still of use, and if you see Darlene, please put her to rest. I couldn't.",
+    "translation": "第 42 天. 补给即将耗尽. 外面的活死人数量增加了两倍. 今天看到其中一只试图破坏栅栏——我没想到它们竟然能破坏栅栏. 我会让发电机尽可能的一直运转下去的. 谁捡到这个, 就去取用车库里的工具吧, 希望它们还能用. 如果你看到达琳, 请让她安息. 我已经失败了.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_159_Title",
+    "original": "Old Man's Notes",
+    "translation": "老人的笔记",
+    "stage": 1
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_15_Content",
+    "original": "*A scribbled note, barely legible*\\n\\nIn the depths of this forsaken world, I am but a broken soul. I have lost all I held dear, consumed by the relentless void of grief. Hope has abandoned me, leaving only darkness in its wake. The echoes of their laughter haunt my every waking moment. I am adrift, a shattered vessel in an empty sea. There is no solace, no salvation. Only the fragments of a broken spirit remain.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_15_Title",
+    "original": "A Shattered Existence",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_160_Content",
+    "original": "The static on the radio is unbearable, but through the noise, I caught a message: “Head north… safety… river.” I don't know if it's real or some cruel prank, but it's my only lead. If you find this note, take the walkie-talkie and keep listening. Maybe you'll hear more.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_160_Title",
+    "original": "Heading north",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_161_Content",
+    "original": "It's been three weeks since I heard another voice. I thought loneliness was supposed to be peaceful, but the silence presses on me like a weight. I left a thermos of coffee by the campfire. If you find this, please… take a sip for me.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_161_Title",
+    "original": "Alone",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_162_Content",
+    "original": "Dear Bea and Frank, I left some jars of preserves in the basement—canned peaches, tomatoes, and even strawberry jam. If you find this, take whatever you need. If we've made it to the farm outside of town, you're welcome there too. All the best, Elsa",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_162_Title",
+    "original": "Laussen Family",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_163_Content",
+    "original": "The terminal was packed. People shouting, crying, shoving their way through the crowds. The military tried to keep order but it was hopeless. Then someone screamed and I knew it was time to just go. Everything collapsed in minutes.\\nI saw soldiers retreating down the runway, but I don't think they'll make it. How can a sick person do this? Are they even people anymore? I don't even know why I'm writing this. I miss you mom.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_163_Title",
+    "original": "Rugged paper",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_164_Content",
+    "original": "The suburb was quiet at first. Almost peaceful. But then the noise from the city spread: sirens, gunshots, explosions. People started locking their doors, boarding their windows. A few tried to head for Louisville, but none of them came back.\\n\\nI stayed.\\n\\nI don't know if that was the right choice.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_164_Title",
+    "original": "Valley station in turmoil",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_165_Content",
+    "original": "I forced myself back into Louisville today. Didn't think I could do it, but I had to try. The city… it's not a city anymore. It's fire and smoke and rot. Streets choked with wreckage, bodies—so many bodies. I screamed her name until my throat felt raw, but the only response was the groans of the infected. I don't know how much longer I can keep this up. I want to believe she's still out there, but hope feels heavier every day.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_165_Title",
+    "original": "Still looking for you",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_166_Content",
+    "original": "Tried to get across the river today but the military has the bridge blocked off and a freaking tank parked right in the middle. They wouldn't let anyone through, not even families with kids, this is INSANE!\\nThe line of cars stretches for miles, and people are starting to abandon them... The waiting is bad, but knowing there's no escape is worse",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_166_Title",
+    "original": "Do not cross the bridge",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_167_Content",
+    "original": "Alex, we couldn't stay, it's too dangerous. The city's getting worse by the hour, and those things… they're everywhere now. We've gone to our farm near Brandenburg with the Henderson's kids. Grandpa keeps calling your name. He's terrified, and honestly, so am I. Please, if you find this, come find us. We need you.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_167_Title",
+    "original": "We had to go",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_168_Content",
+    "original": "They promised us safety—a load of crap, that was. The soldiers with their shiny guns, the fences taller than trees. What good did it do when the gates got torn apart? People were scrambling over each other, screaming louder than the infected.\\n\\nI should've been one of them, crushed in the chaos, but somehow I wasn't. Guess fate decided to keep me around, though I don't know why. This city's just another deathtrap now.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_168_Title",
+    "original": "Bullsh!t",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_169_Content",
+    "original": "The group is splitting up tomorrow. Tensions are high, and everyone's looking for someone to blame. I tried to convince them to stay together, but no one's listening anymore. We lost Jacob yesterday, and I don't think anyone wants to talk about it. We're barely holding on.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_169_Title",
+    "original": "Note with blurry ink",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_16_Content",
+    "original": "I'm all alone now. I don't know where everyone went. The streets are empty, and the silence is so loud. I miss my mommy's warm hugs and daddy's silly jokes. I used to have a teddy bear to keep me safe, but I lost it somewhere. I'm scared and tired. I wish someone would find me and take me home. I want to feel safe again.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_16_Title",
+    "original": "Lost in the Silence",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_170_Content",
+    "original": "Don't, just don't go to the airport\\nIt's done for. The military's gone, left days ago. Planes are still there, but so are the sick. Swarming everywhere.\\n\\nIf you're heading to the city, turn around. It's all gone.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_170_Title",
+    "original": "Airport's Gone",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_171_Content",
+    "original": "Whole town's gone, just… empty. Last family I saw packed up and left yesterday, but not before the dad had to put down his own son. I tried not to watch, but the sound… it'll stick with me. I'm not stayin' here long. Gotta keep movin'.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_171_Title",
+    "original": "Leaving",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_172_Content",
+    "original": "They told us to stay calm, but nobody knows what's going on. The soldiers just stand there, barely speaking. I asked one of them what's happening in Louisville and he just stared at me and said, “Move along.”\\nThe checkpoints aren't for keeping people out; they're for keeping us in.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_172_Title",
+    "original": "Are we safe?",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_173_Content",
+    "original": "Tried calling my brother yesterday—no signal. Tried the neighbors, too, but their phones were dead. I saw a convoy pass by on the highway, but they didn't stop or say anything. What's happening out there? Why won't anyone tell us?",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_173_Title",
+    "original": "Weird stuff's happening, Claire",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_174_Content",
+    "original": "Why's it so quiet now? Just a week ago, this place was full of life. Kids playing in the yards, dogs barking, Mr. Wilkins yelling about his damn mailbox. Now… nothing.\\n\\nI don't think I've seen another living person in days. Feels like the world forgot about us.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_174_Title",
+    "original": "I'm uneasy",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_175_Content",
+    "original": "We gave everything we had—supplies, time, hope. The shelter's full of coughing, crying, and whispers about what's happening outside.\\n\\nNo one's answering the phones anymore. I saw some of the kids run and I don't even know where they went.\\n\\nGod, I hope they're safe.\\nPlease let them be safe.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_175_Title",
+    "original": "Volunteer's last entry",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_176_Content",
+    "original": "I'm coughing again, worse than yesterday. Grandma's pills are the only thing keeping me upright, but we're running low. If I pass out again, she said she'll find help somehow.\\nHow? There's no help left, not here.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_176_Title",
+    "original": "Note with blood stain",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_177_Content",
+    "original": "Steve, the baby's coming. I need you home. Please don't make me go through this alone.\\nMom's making soup again, like that'll fix everything, but even she's falling apart. I'm scared... I don't think I've ever been this scared.\\n\\nI keep thinking maybe you got stuck somewhere, or worse… Please come back.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_177_Title",
+    "original": "Diary page",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_178_Content",
+    "original": "It was the cop from downtown... Officer Warren, I think? I saw him a month back, stopping a fight at the diner. He always had that air of control, you know? But there he was, shambling down the street like the rest of them. He was still in his uniform. Same badge, same face.\\nPeople around me started crying. That was the moment we realized the uniforms weren't coming to save us.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_178_Title",
+    "original": "Seeing the uniforms fall",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_179_Content",
+    "original": "The pastor's voice was calm, steady, like he wasn't surrounded by chaos. He said we're being punished, and that only the faithful will find salvation. I want to believe him, but the others… they're following him without question. I see it in their eyes—that kind of blind devotion that leads nowhere good.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_179_Title",
+    "original": "Have faith",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_17_Content",
+    "original": "Are you tired of facing the undead hordes alone? Do you long for someone to share the thrill of survival in this post-apocalyptic world? Look no further! I am seeking a fellow survivor to join forces and conquer the zombie apocalypse together.\\n\\nQualifications:\\n\\nProficient in zombie impersonations (bonus points for creepy moans and shuffling walk)\\nExpert in board games (we need entertainment during those long nights of barricading)\\nStrong stomach (zombie guts and canned food aren't always a pleasant combination)\\nQuick reflexes and sharp aim (let's show those zombies who's boss!)\\nAppreciation for terrible zombie-related puns (we'll need to keep our sense of humor intact)\\n\\nPerks of being my Zombie Apocalypse Buddy:\\n\\nNon-stop adventure and adrenaline rushes\\nEndless conversations about our favorite zombie movies and TV shows\\nSharing survival tips and strategies (like using canned beans as impromptu weapons)\\nBackup during zombie encounters and an extra pair of eyes to watch your back\\nUnwavering support and friendship in the face of the undead menace\\n\\nIf you think you have what it takes to be my trusty companion in this chaotic world, meet me at the gas station on your way to Louisville from Westpoint, just after the mall. Look for the person with a nerdy t-shirt and a determined glint in their eye. Let's team up, survive, and make unforgettable memories amidst the zombie apocalypse!\\n\\nTogether we'll face the undead with courage and a whole lot of fun!\\n\\nSincerly,\\n\\nYour Future Zombie Apocalypse Buddy",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_17_Title",
+    "original": "Wanted: Zombie Apocalypse Buddy",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_180_Content",
+    "original": "The dress shop is eerily quiet now. Rows of white gowns, waiting for weddings that will never happen. I used to dream of my own day—the flowers, the music, the promise of forever. Now forever feels meaningless. I guess I'll grab the sturdy heels from the back room. If I'm going to keep running, I might as well look good doing it.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_180_Title",
+    "original": "Paper",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_181_Content",
+    "original": "Everyone's talking about the bunker near Doe Valley. They say it's stocked with food, water, everything we need. But nobody knows for sure. I saw a family leave this morning, their car packed to the brim. I wanted to follow them, but what if it's just another lie?",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_181_Title",
+    "original": "Bunker?",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_182_Content",
+    "original": "I met a girl today near Fallas. Her name was Alice. She handed me a can of beans and smiled, like it was the most natural thing in the world. She said something about heading north, looking for safety. I hope she finds it.\\nPeople like her deserve better than this.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_182_Title",
+    "original": "A whisper of kindness",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_183_Content",
+    "original": "Somehow, people are still holding on. A man shared the last of his bread with a stranger today, and an older woman taught the kids how to sew patches onto their clothes. It's little things like this that remind me: humanity isn't gone yet. We're still here.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_183_Title",
+    "original": "Folded note of a volunteer",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_184_Content",
+    "original": "We had to turn people away today. It's the first time we've ever done it, but there's no room left, no food, no warmth to offer. I can't get their faces out of my head—the mother with the baby, the guy limping with a makeshift crutch. What happens to them now?",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_184_Title",
+    "original": "A volunteer's diary page",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_185_Content",
+    "original": "We turned the school gym into a clinic, but it's not enough. People keep pouring in with scratches, fevers, bites. We're out of antibiotics, and the nurse hasn't slept in three days. Sometimes, I think she's worse off than the patients.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_185_Title",
+    "original": "We need help",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_186_Content",
+    "original": "Checkup list:\\n\\nMrs. Avery: fever hasn't gone down, gave her last dose of Tylenol.\\n\\nMr. Greene: still not eating, says he wants to save food for the kids.\\n\\nCarson family: baby's got a rash, suggested boiled water for bathing.\\n\\nSam, age 11: still shaken about what happened, gave him a stuffed rabbit.\\n\\nMrs. Linares: fever stable, no medication needed for now.\\n\\nMr. Alvarez: fainted this morning from exhaustion. Revived with cold water and a few crackers.\\n\\nJackson family: still looking for relatives, no news yet.\\n\\nNew arrivals: 16 people from the outskirts of Brandenburg, tired but thankful. A young man brought in gauze and alcohol wipes, said his mom was a nurse.\\n\\nSupplies: Just enough for everyone to have two small meals a day. Volunteers are turning scavenged veggies and rice into gold.\\n\\nEvery name feels like a weight in my chest. I don't know how much longer I can keep this list.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_186_Title",
+    "original": "Volunteer's notebook",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_187_Content",
+    "original": " [9-4-1993] It's Evan again... Don't know why or who i'm writing to, suppose it helps me forget 'bout Eli... Found Johnny, at least, I think that was his name? Whatever it was, don't suppose it matters now, not unless somebody's ID'ing dead bodies. I improved my writing skill's a bit, now whoever finds these notes won't have to look at my crappy handwriting no longer. Found a family portrait while looting a nearby house. Poor bastards...\\n\\n[9-12-1993] Shit... Holy. Ever-Loving. Shit.\\nI don't know what happened... I heard the door get broke down and I freaked... I was in... God, I think one of those mart's? I can never remember the name... I was in a back room, I had my back turned to the door, then I heard it get bust down... I didn't think, I grabbed my shotgun so fast and shot... I didn't even check who it was... Ended up shooting a... a Person... Not one of those things.. An actual person... She looked only like 17? 19 maybe?! It was hard to tell when there was no face to look at... There was brains.. everywhere... I already know I was unholy for taking Johnny and his wife out, but this... THIS?!\\nI'm so going to hell...\\n\\n[9-15-1993] I keep having flashbacks and nightmares, about the girl, about Eli... I almost screamed and attracted a horde... Doesn't help that I'm sleeping hungry..\\n\\n[9-25-1993] I found a barricaded house, I broke in and found another person, A real Person. His name is James, We had each other at gun-point for a few seconds but we started to talk and... It doesn't matter, It's been so long since I've spoken to someone else... I need this, I can't let another person die... Plus it'd be nice to have a friend again, ever since Eli died, I just... Well, I just need another person to tell jokes to, to laugh with, I guess.\\n\\n[10-4-1993] Me and James have gotten along pretty well! I finally feel happy again! I can't remember the last anti-depressant I took! I might be able to forget this stupid journalism thing as the stupid coping mechanism it is! I felt motivated today and decided to start drawing again!\\n\\n*On the page resided a bit above average drawing of a fluffy cat with the title \"Black-Berry\"*\\n\\n[10-23-93] Well, Me and James finally moved to that farmhouse... It's quiet, really quiet. The farm that was left in the back is trampled but still fertile, we might be okay after all... If we can stay here, barricade like a mother-Effer, and get some crops a-growing, We'll be able to wait this apocalypse out...",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_187_Title",
+    "original": "One hell of a burden",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_18_Content",
+    "original": "In the midst of this bleak and decaying world, we could all use a good laugh, even if it's at the expense of the undead. Here's a collection of zombie-themed jokes and one-liners to lighten the mood and tickle your funny bone:\\n\\n1- Why don't zombies eat clowns? Because they taste funny!\\n2- What do you call a zombie with a great sense of humor? A comic rot!\\n3- Why did the zombie go to the dentist? To improve his *graveyard* smile!\\n4- What's a zombie's favorite exercise? The dead-lift!\\n5- Did you hear about the zombie marathon? People were dying to get in!\\n6- What's a zombie's favorite kind of music? Decomposing!\\n7- Why did the zombie go to the party alone? Because he had no body to go with him!\\n\\nRemember, these jokes may not be as lively as they once were, but they still pack a punch. So, share them with your fellow survivors, and let laughter be the soundtrack that drowns out the moans of the undead. After all, a good sense of humor can be the best weapon in our survival arsenal.\\n\\nStay alive and keep the laughs coming!\\n\\nYours Sincerly,\\n\\nJack",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_18_Title",
+    "original": "Laughs in the Apocalypse",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_19_Content",
+    "original": "Hey there!\\n\\nSo, I find myself in a bathroom during the zombie apocalypse. It's quite a sight, let me tell you. I never thought I'd be writing a letter while sitting on a toilet seat, but desperate times call for desperate measures, right?\\n\\nFirst things first, let me assure you that this bathroom is fully stocked with toilet paper. Yes, you heard that right! I hit the jackpot in the midst of chaos. It's like winning the lottery, except the prize is soft and absorbent.\\n\\nNow, don't get me wrong, surviving the zombie apocalypse is no joke. But there's something oddly hilarious about trying to take care of business while the world is falling apart outside. You know, finding humor in the absurdity of it all.\\n\\nI've had to come up with creative strategies to distract myself from the moans and groans of the undead roaming around. Counting tiles on the wall, playing toilet paper basketball, or even having conversations with myself to maintain some form of sanity. It's a one-person sitcom in here!\\n\\nI must say, though, the bathroom has become my sanctuary. It's the one place where I can escape the chaos, even if only for a few minutes. The porcelain throne has become my throne of solitude and contemplation. Who knew the bathroom would become my fortress of calm in a world gone mad?\\n\\nAs I sit here, contemplating the meaning of life and the importance of clean underwear, I can't help but wonder if future civilizations will dig up these bathrooms and ponder over the artifacts they find. Perhaps they'll think that this was some kind of secret communication chamber.\\n\\nAnyway, I hope this note brings a smile to your face. Remember, even in the most dire situations, it's important to find laughter. Life may be messy right now, but at least I have a toilet seat to keep me company.\\n\\nStay safe out there, and may your toilet always be stocked with the finest of paper.\\n\\nFlushingly yours,\\n\\nKyle",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_19_Title",
+    "original": "Toilet Troubles",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_1_Content",
+    "original": "*The handwriting on the page is blurred and smudged on different areas, as if the writer's teardrops fell on the page as they wrote*\\n\\nMy dearest Ava,\\n\\nI am writing this letter to you with a heavy heart, knowing that it may never reach you. I was bit, and I am not sure how much time I have left. All I can do now is express my deepest regrets and apologies for the way things ended between us.\\n\\nI can't help but think about all the times I let my work consume me, and how I let it get in the way of our relationship. I should have made more time for you and our family. I should have fought for us, instead of running away from our problems. I know that my actions have hurt you deeply, and for that, I am truly sorry.\\n\\nAs I sit here, alone and afraid, I can't help but think about all the moments we shared together. The way your laugh lit up my world, the way your touch made my heart race. I regret not cherishing those moments more, and not being the husband and father that you deserved.\\n\\nBut most of all, I regret leaving you when you needed me the most. I should have been there to hold you, to protect you, and to keep you safe. Instead, I left you to face this horror alone. And for that, I am truly sorry.\\n\\nI wish I could turn back time, to fix things between us, but unfortunately, it's too late. All I can do now is pray that you are safe. Please know that I love you, and I will love you until my dying breath. I hope that one day you can forgive me, and th--\\n\\n*The writing becomes increasingly faint and difficult to read as the letter comes to an end, the words barely legible. The letter ends abruptly*",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_1_Title",
+    "original": "Dear Ava",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_20_Content",
+    "original": "ROGERS AND CAMPBELL DEAD. REST ARE INJURED.\\nEVACUATING BUT THEY'RE EVERYWHERE.\\nDYLAN IF YOU FIND THIS PLEASE TAKE CARE OF MY WIFE\\nSHE'S JUST PAST THE BRIDGE",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_20_Title",
+    "original": "FOR DYLAN",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_21_Content",
+    "original": "we need meds bad, antibiotics preferred but anything you can find will help. please dont take too long.\\nlove you xoxo",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_21_Title",
+    "original": "Need Medical Supplies!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_22_Content",
+    "original": "Hey Bob - I'm sorry, but your dog wouldn't shut up no matter what we did. We decided to let him loose in the woods. The noise made it too late to save the house so we packed up and moved to the other side of town. We're okay though. Use your walkie-talkie to find us and be careful.\\nAgain, I'm so sorry it had to be like this. Please don't look for him, you'll only get yourself killed.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_22_Title",
+    "original": "Bob's Dog",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_23_Content",
+    "original": "to anyone who stumbles across this, we went to the river and we'll be back by the 14th. we humbly ask you to leave our things how they are and not take anything. there's many other places to loot.\\nthank you. -the morrisson family",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_23_Title",
+    "original": "The Morrisson Family",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_24_Content",
+    "original": "There it is again. That uneasy feeling of dread is washing over this house. Windows are all covered and boarded, and what little light can crack through the boards? It lights up a mirror; my face is on there. Why am I so pale?\\n\\nThe neighbors-oh, I hear them alright-are scrambling about like cockroaches, stocking up their vehicles with whatever they can carry. Why do they try? Don't they see that there is no hope?\\n\\nIt doesn't matter; I must take care of my sister. She is always hungry, always biting at the air. Our poor housecat became her dinner last night. Most would think me insane, but she is my sister. She is sick; it will pass.\\n\\nI managed to snatch our neighbors dog before they left in a hurry. They did not even bother looking for their pet; they were too afraid of inevitability, I suppose, and had no time to find a mere mutt.\\n\\nHas it been a week or two? I don't remember. Oh, and she still screams. Again. Wanting... more. There is nothing left to give her. Wait, Is that a dead child on the porch?\\n\\nIt's been a month now. I'm hungry and thirsty. She has been quiet for some time in her bedroom.\\n\\nPerhaps I should check on her...",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_24_Title",
+    "original": "She only wanted more",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_25_Content",
+    "original": "I believe it was a week before the evacuation order was issued for Knox County. The surrounding air was awful to the nose, as if a field of cows had died and rotted away somewhere in this god-forsaken land. My wife, Hannah, wanted to stay here in our new home in Rosewood, despite the smell. I prepare my morning routine of waking up the kids for school and showering for work as if it were any other day. Though, at the time, we did not know any better.\\n\\nThree days later, our neighbors can be seen packing in a hurry, as if we were at war. Well, the man in that house is a military man; surely he must know something. As I approached him and asked, he only replied with a chilling word and a stern look, \"Pack up and leave now\". Before I could even ask any further questions, the man simply drove off with his family in such a hurry that I'm surprised he wasn't stopped by a police officer for breaking at least a few dozen traffic laws. Hannah saw everything from the kitchen window, waving at me as if asking what had just happened. I walked back into the house and talked to her.\\n\\nToday, after my morning routine and an argument with Hannah on the topic of how we should have left the same day as that family did, the television goes blank, along with the colored bars and emergency sounds. A broadcast from the U.S. military is played, ordering citizens to evacuate the state as soon as possible. Chaos unfolded in the neighborhood that morning. Military infantry and vehicles flooded the streets, and jets flew by. The ground shook often, as if they were aftershocks of an earthquake.\\n\\nWithout hesitation, I ordered Hannah to get the kids and pack the essentials. She argues with me still, wanting to stay. I had to slap her; never had I done that to my wife, but this was serious. After calming her down, I instruct her once again, \"Grab the kids and pack clothes, food, and water\". I rush upstairs to grab my registered Beretta M9 pistol; hopefully I don't need to use it on anyone. I hear gunshots outside the window, my god... A firefighter just smashed someone's head in with a crowbar!\\n\\nHannah is waiting at the front door with me and our two kids. The children are scared and asking dozens of questions, which I ignore and order everyone to get inside the car. As far as I can remember, we were leaving the neighborhood and heading onto the highway to Louisville, as they have a military safe zone there. The explosions, the screams, the blood, the carnage, and then... nothing. Just silence and the sounds of a car horn endlessly going off.\\n\\nNow, I'm here in a crushed car, my children dead on impact. And Hannah, oh Hannah, Gnawing away at their corpses. I write this with my only good hand; hopefully someone out there finds this and buries my family... What's left of them, at least.\\n\\nI suppose I did end up killing someone in the end with this pistol. God bless Amer-\\n*The end of this paper sheet is covered in blood and hair.*",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_25_Title",
+    "original": "We should have left",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_26_Content",
+    "original": "James, im sorry to tell you this but your dog Maxie passed away.\\n\\nI dont know what happened to him, but last week he just randomly got ill. He didnt move around much and i swear he was drooling when he sees my neighbour. Yesterday, i took him to the vet, but he died on the way there man. I know how much he meant to you, hes been with you ever since we met back in Bolton.\\n\\nIf you want to keep your mind off of him, i can drive you to the burger joint in Riverside. I will be buying.\\n\\nTake care mate.\\n-Michal",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_26_Title",
+    "original": "James Please Read",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_27_Content",
+    "original": "blood needs cold water, not hot to wash out\\ninstall industrial showerhead later\\nboil clothes for sanitary reasons",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_27_Title",
+    "original": "An Almost Bathroom Haiku",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_28_Content",
+    "original": "they all got sick, they all died, and i couldnt help any of them -\\nfor a few days i felt guilty but then i realized i was glad to be free of them, of all of it.\\nwe all deserved this. the whole thing needed to come down.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_28_Title",
+    "original": "Grimy paper",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_29_Content",
+    "original": "genny\\nbette trailer\\nduct tape\\nwire\\ncircuits\\nmagazine\\ncanned foods\\nlumber + more nails\\nwhiskey",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_29_Title",
+    "original": "Dog-Eared Shopping List",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_2_Content",
+    "original": "The world as I knew it has ended. I never thought the virus that had been making headlines for weeks would reach me, not here, not now. But it did, and it brought with it an unimaginable horror.\\n\\nI remember sitting in my hotel room, flipping through channels, trying to distract myself from the unease that had been building inside me for days. And then I heard it, the screams. At first, I thought it was just some kind of accident, but as the noise grew louder and more frantic, I knew something was very, very wrong. I peered out the window and what I saw will haunt me forever.\\n\\nPeople, my neighbors, running, panicked, and behind them, the dead, risen, hunting. My heart raced as I slammed the window shut and locked it tight. I knew then that this was the end of the world. And I was trapped in a hotel room with only a few supplies, and no idea of what to do next.\\n\\nI'm writing this now, with shaking hands, tears streaming down my face, knowing that I might not make it out of this alive. But I have to try. I have to fight.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_2_Title",
+    "original": "Goodbye",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_30_Content",
+    "original": "In the morning, I sat with him and watched the dawn. The smell had cleared, the sun shone on emerald grass. My husband will never share another sunrise with me, at least not until we meet on the opposite shore. I understand that it would be a sin to simply end it now, the easy way. There is still time I have to spend on this earth, I just wish I could understand why. I've prayed on it every night, prayed every morning. Waited. There was no rescue, there was no deliverance. He's buried somewhere nice, and though I know I should be at peace it still hurts so bad. Don't know if I'm being tested. It feels like I've been abandoned by the world itself. -Sophie",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_30_Title",
+    "original": "Water-Blotted Letter",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_31_Content",
+    "original": "Things Kevin Isn't Allowed To Do:\\n\\nbreak windows\\nyell about exciting discoveries\\nuse the walkies for chat\\nborrow andy's car\\ncomplain about the transportation situation\\nborrow anyone else's car\\nsiphon or transfer gas, especially from other people's cars\\nborrow anyone else's stuff\\nborrow anything that doesn't have kevin's name on it\\nwrite his name on other people's stuff\\neven if he pretends not to see the other persons name first\\nuse the stove\\ncomplain about the food\\nuse the microwave\\nput himself in charge of most stuff - actually anything\\never mention safehouse location on the walkies\\nplay with the lamps\\ninvite 'babes' over to 'preserve the future of the species'\\nopen the safehouse to strangers\\ntell raiders if your friends have valuables on them\\ntell raiders 'Come back soon y'all!'\\neat food that isn't his\\nnot work for days at a time\\ncomplain about the weather\\nuse heavy rifle ammunition on tin cans for 'target practice'\\nno lighting fires of any kind, ever\\npropose elections, change in group organization/attempt coup\\ndrive\\nread a map\\nread instructions\\nuse a power drill",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_31_Title",
+    "original": "Hastily-Amended List",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_32_Content",
+    "original": "Keith, the Military lifted the roadblocks. They are apparently pulling back to form another quarantine line. Hopefully I can get me and Jason across before they lock down the border again and get him to a Hospital. If I don't come back we either got through or they caught us. I'm sorry but I couldn't wait for you. Jason is getting worse and worse and he needs professional help; the Antibiotics weren't helping. Use whatever you were able to scrounge up while you were gone and stay safe. Remember to keep the windows and doors covered; also be sure to lock them. Try to conserve the food left in the house. The MOST important thing though is to avoid the sick; don't make noise or draw their attention. I'll try to find a way to get in contact with you to let you know we made it and plan on getting you out too.\\n-Lilith",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_32_Title",
+    "original": "Sorry Keith",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_33_Content",
+    "original": "To whoever finds this I worked Logistics for the Military Force trying to contain the infection ravaging Knox Country. We are currently pulling out of this Sector, however we are leaving a good bit of gear behind. If you are here that means you are looking for items to help in your survival in our absence. In our failure here is my gift to you:\\n\\nThis legal document authorizes the civilian in its possession the authorization to acquire and make use of any and all gear abandoned at this Military Facility to aid in their survival. If we are able to retake the Sector and re-establish control make sure to hand them this document to show you are not a looter and have been approved to make use of this equipment under my authority.\\n\\nThey may ask for it back but you won't go to jail for it. I hope we succeed in our goal and can save everyone in Knox Country before you can find this message.\\n-Sgt. Major Douglas",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_33_Title",
+    "original": "Military Logistics Sheet",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_34_Content",
+    "original": "I don't know what I'm going to do now. Never should've let Debbie and that creep pick me up. I just wanted to get out so bad, I guess I can't judge driving high, or drunk, or whatever.\\n\\nAt least I wasn't doing sixty when I hit stuff...\\n\\nMy chest hurts so bad. Dragged myself this far without getting spotted, but the crash was so LOUD! God, Debbie.. I can't believe what's happening out there. I'm so sorry. I'm so afraid.\\n\\nI can't even take a deep breath. I just wish I could take a deep breath! Maybe writing more will help. Just gotta find some more paper. And a decent bandage, and maybe something to take the edge off...",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_34_Title",
+    "original": "it isn't working",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_35_Content",
+    "original": "Dale, things are looking a bit nasty out there. Lots of people are starting to get ill and I think they'll start to panic. If you left your house before I could get to your place and come in for work be sure to double check all the locks on the doors and shudders. Last thing we need is some scared nutcase stealing one of our guns and waving it around the emergency room. After you lock everything down go home to your family; you'll get a full day's pay. Stay safe.\\n-Bill",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_35_Title",
+    "original": "Crumpled Gun Store Note",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_36_Content",
+    "original": "Hey, Looter! I poisoned one of the cans in my kitchen! Have fun trying to figure out which one it is! Get bent!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_36_Title",
+    "original": "Don't Touch My Food!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_37_Content",
+    "original": "Name And Title:\\nPhilip Morison - IT Team Member\\n\\nRequested Day(s) Off:\\nJanuary 19th, 1994 - January 25th, 1994\\n\\nPaid or Unpaid Time Off:\\nPaid\\n\\nReason For Time Off:\\nI am putting in an advanced request for time off to take a trip to Irvine, CA to visit family. Jonathan has been well trained to handle day to day issues and I will make sure back up systems are in place for more serious issues.\\n\\nApproved: Y\\nApproved/Denied By: Pendle Higgins\\nNotes By Management:\\nDidn't know you had family out West. Be sure to add more than one backup before your trip (You know how Bob is with the copy machine). Make sure to take some photos while you're out there for us at the office to see!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_37_Title",
+    "original": "Time Off Request",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_38_Content",
+    "original": "Thursday 7/6/1993\\n4:32 PM\\n\\nTalon was supposed to get out of prison two days ago, and now it's going on day three. He was supposed to call me when he's ready to be picked up. This timing could not be any worse... I've been trying to get in touch with someone on the phone but nobody is answering. I'm terrified that the worst may have happened - that he was left to die in his cell or something. I have no way of getting over there with everything going on and even if I did, I doubt they would let me in. News says to stay indoors... I feel so helpless and angry. Everything that's going on would be a little easier if I were with him.\\n\\nThursday 7/6/1993\\n11 PM\\n\\nI can't sleep... the news hasn't changed since my last entry. I'm sitting here in the light of my TV and they just keep repeating the same stuff, so I'm starting to wonder if it's even live any more. This news lady on the screen could already be dead and here I've been, listening to her BS. I feel so guilty sitting here waiting for an update, so I've accepted that I have to take things in to my own hands. It's what you do for the people you love - even if you're scared. I am very scared, but that's my best friend and he may need my help. This will be my last entry before heading to the prison at dawn.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_38_Title",
+    "original": "Nobody Is Answering",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_39_Content",
+    "original": "November 17th, 1993\\nI'm Marcus, and this is my cabin. I live out in the wilderness of Kentucky with my trusty companion, Rust. He's a great dog. When I heard the chaos unfolding in Kentucky, I knew right away what I had to do. After all, I have no family or friends to worry about. As my job required me to keep an eye on wildlife and people. But, thanks to my training, I am able to fend for myself out here. As long as nature provides.\\n\\nNovember 19th, 1993\\nI was out foraging this morning when I noticed two of those things slowly making their way towards my cabin. What could have drawn them there? Perhaps Rust? I took them out quietly with a shovel, as I did not want to use my hunting rifle. In case there were more of them. Rust was nowhere near the cabin, but instead out in the forest hunting squirrels, it seems. Leaving the foraged food inside, I check the corpses for anything useful and bury them at least 30 feet away from here.\\n\\nNovember 28th, 1993\\nToday I scored a fair game. A deer. It'll be good to stock up on venison for the winter. However, I'll have an extra mouth to feed. I found this frightened little girl in the forest. This poor child was all alone, dirty, and in ragged clothing. How did she manage to survive all alone out here? It did not matter; I took her in and showed her where she could clean herself up. It's a good thing I had extra clothes lying around from campers who abandoned their belongings in the woods. I fed her soup and sat her by the antique stove to keep her warm. She told me she was only six years old. How cruel can the world get?\\n\\nDecember 13th, 1993\\nAlice-yes, that is her name. She told me a few days later, after she was able to speak properly. She looks healthier now, but her night terrors are still an occurrence. I do my best to take care of her. She keeps good company with Rust. At least I know I can count on him to keep her safe. Often, when I leave to forage or hunt, I remind Alice what to do in case of an emergency as well as to always stay near the cabin. We're short on salt, which is needed for meat preservation. A trip to nearby farm houses shouldn't be too dangerous, as they're far from any major city or town. Other than Ekron.\\n\\nDecember 14th, 1993\\nYesterday, after my trip to acquire some salt and other supplies, I arrived home to find Alice running away in fear from three of those things chasing after her. I quickly got rid of them with my hunting knife and proceeded to clam Alice down. After a few minutes, she explained where they came from. Evidently, some fools had camped up near a river, which makes noise. And since noise attracts these things, well, things did not end well for them, it seems. I think it's time for us to move deeper into the woods. I know of an abandoned cabin that hasn't been used by anyone for almost a decade. It will be far safer there than here. Today, I spent the day packing things up with Alice. Preparing for the journey ahead of us.\\n\\nDecember 15th, 1993\\nMe and Alice are now leaving this cabin. She's been my home for years due to my job. But things aren't the same anymore, and I need to keep this girl safe at all costs. It is my duty as a man and as a ranger.\\n\\nTo whomever finds this small log of notes: I left one of my hunting rifles under the bed with as little ammunition as I could leave behind. There is enough water in the well, and the antique stove should keep you warm during the winter.\\n\\nAlice and I will be living deep in the woods, away from all this. I hope that one day this horror goes away.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_39_Title",
+    "original": "A Ranger's Duty",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_3_Content",
+    "original": "Yesterday was the day he was gone from me, forever. It was supposed to be a pleasant and happy day of our wedding, however, it didn't end as it was intended. Things went crazy as \"Infected\" broke through and crashed the wedding. He was there to protect me and... he died for me. I still can't shake that feeling and sadness off. I ran away with tears running down from my eyes and a broken heart. I don't know what to do anymore but he died protecting me... Do I need to keep on living like this? Right? Just to make his sacrifice worth it. I need to stay alive...",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_3_Title",
+    "original": "Natalie's Journal - Act I: Broken Memory",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_40_Content",
+    "original": "Jim\\nNatalie, please remember to stack the sacks of potatoes in the storage room next to the washer. We don't want the rats to eat up our stock of food.\\n\\nNat\\nJimmy! I found us a cute puppy. I'm not sure how it survived, but we now have a cute pet!\\n\\nCharles\\nThere is no need to have an extra mouth around. We are short on food as it is. Jimmy, don't forget to lock up the house every night before you go to bed. The last thing we need is for one of those things to come in here and make us their dinner.\\n\\nNatalie\\nGuys, I managed to scavenge more food for us! I left a school backpack by the garage filled with canned food. And guess what? It was hope that found them. Yeah, his name is Hope, and he's a good boy!\\n\\nCharles\\nJim, I'm not sure if you read the note I left behind last night. But you forgot to lock the door again, please be careful!\\n\\nJim\\nSorry, man, I was busy listening to the HAM radio and thought I heard another group of survivors. I've been trying to communicate with them.\\n\\nJim\\nI will be out late tonight. I think I found a nice stash of food the previous day. It seems safe, as there aren't any biters there.\\n\\n*The bottom of this note seems to be covered in blood, most of the content is unreadable or ripped to shreds; however, one line is visible enough to read.*\\n\\nNa-*blood*\\nCharles! Oh god, please, if you read this, make sure to keep his bandages clean. Jim, that fool, came home last night bleeding all over the house with bite marks all over his left arm.\\nI managed to stop the blee-*blood*\\nI'm home right now. I left to get us more medical supplies. I'll meet you at th- (unreadable as the rest of this paper is missing).",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_40_Title",
+    "original": "Group Notes - Only The Important Stuff",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_41_Content",
+    "original": "To anyone who finds this sheet of paper. Know that I was not a bad person. I was just a survivor.\\n\\nIt has been almost a year since the outbreak occurred. I had to do things I'm not proud of to survive. Abandoned family, friends, and strangers of all kinds. Living in this apartment complex, I managed to stock up on supplies to the point that they are filling up my bedroom with things I've been collecting. Often, when I get out to scavenge at night, I can see those zombies just pacing about. I know, zombies-how cliche. But hey, this is the real deal. It has happened here in Kentucky, of all places! Why do I only go out at night? Because it seems to be safest from both people and zombies. As those things can't be clearly seen when it is completely dark. However, their sense of hearing is quite frightening.\\n\\nOften, I find groups of other survivors here in Louisville. All with the same goal in mind: to survive. Some are good, and some are just plain horrible.\\n\\nOne night, I had no choice. It wasn't my fault; I know I shouldn't have, but I had no choice! I was stupid enough to infiltrate another group's stash house. because I thought they weren't home. This group isn't the greatest of people or the brightest. They often harass or, on rare occasions, kill other survivors for their supplies. Anyway, here I was, inside, and I managed to picklock their backdoor with ease. It was dark; that's smart. They kept their lights off. However, my eyesight is fair in the dark. A few doors down, I found their stash, and I packed up what I could take with me. Make sure everything is as it should be. I lock the door as if no one has ever passed by. That was when I heard someone crying at the door next to their stash. I opened it, and inside was a woman who was chained to a pipe. She notices me and begins to panic. I do my best to calm her down. However, I heard gunshots downstairs and something along the lines of \\\"Shit, they're insidious, Carl, get the fucking guns, man!\\\", I knew then that the zombies had gotten inside their safe place. I couldn't free the woman. I had nothing on me, and I knew I had little time on my hands. With little to no choice, I chose to stay alive and safe. I apologized to her and closed the door, muffling her screams.\\n\\nI ran back home.\\n\\nNow, most of you will think of me as a suicidal monster. The world has gone to shit; everyone is out for themselves. Why should I care what others think? I want to survive. By any means necessary.\\n\\nA couple of days ago, I had to kill a teenage boy. Because he had spotted me looting a vehicle from another group. He was about to alarm his group when I stabbed him straight through his windpipe with my makeshift wooden spear. I did not hesitate, nor did I care. I needed to survive and wasn't going to let some little shit be the end of me. However, another set of eyes witnessed what I had done and screamed for help. A pack of wolves was soon upon me, a mere rat in their eyes. Luckily, I had some grenades I managed to snatch from a military vehicle a night ago. I removed the pins from a few of them and threatened to go with everyone. They couldn't see my face as It was covered with a bandana. So all they did was shout out names like \\\"Damn filthy rat!\\\". Let's just say I ended up leaving alive that day.\\n\\nLittle did I know that the boy's death would come back to haunt me.\\nLiterally.\\n\\n(Bloody footprints are covering some of the words but are still readable.)\\nbecause I sit here now. Writing this.\\nThis morning, I thought of looting in broad daylight. A huge mistake, I know. A rat going out in the morning instead of the night. That same group was looting one of my favorite hotels for supplies. I snuck up behind one of them and slit their throat. It was a young woman. The others had left already, it seemed to me. So I began to loot the place and her body. Who the fuck knew that these freaks would carry around their dead like pets? This undead motherfucker snuck up behind me, taking a chunk from my neck. It was the kid that I had killed days ago.\\n\\nShit luck, am I right? Well, I know I won't live long now. Well, at least the next set of survivors that find my place will have something. Leaving my stash behind.\\nDon't bother looking for me. I'll be long dead if I'm going to die. I'll die with those fuckers; I know where they eat and shit.\\n\\nTip to future survivors Don't get cocky like I did. It will cost you.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_41_Title",
+    "original": "The Rat of Louisville",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_42_Content",
+    "original": "Attention survivor,\\nIf you are reading this, it means you are still alive amidst this Hell. I write this note to warn you about the Knox Event and its sinister origins. SPIFFCO, the restaurant chain, is the root cause of this nightmare. Their establishments have been spreading a mysterious illness, turning people into the undead horrors that now roam the streets.\\n\\nI fear that I too have fallen victim to their vile scheme. The food they claim is beef seems far from it, and I suspect there's something much darker hidden within their meals. It is crucial to avoid consuming anything from SPIFFCO if you wish to stay alive and uninfected.\\n\\nStay vigilant and trust no one. The world we once knew has become a living nightmare, and the only way to survive is to remain cautious and resourceful. If you encounter others, be careful whom you trust, as the virus may have already taken hold of them.\\n\\nWe must find a way to fight back against this darkness and restore humanity. Share this warning with anyone you can, as information may be our greatest weapon against this zombie apocalypse.\\nStay strong and keep hope alive.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_42_Title",
+    "original": "Spiffo",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_43_Content",
+    "original": "Its been about 14 days in Rosewood, had to kill some infected just to be able to get me some cans of food and coffee, not looking too good in my end. Writing this helps me release myself and i hope that if i die, my canned goods can be used to help someone else.\\n\\n*The bottom part of the paper is heavily crumpled and the handwriting is messy, almost as if it was written on a rush*\\n\\nYou will not believe me what ive just seen, some guy was running out of this store laughing his ass off whilst he was throwing bananas at this one zombie. Bananas! Now I admit, it was funny as hell when the zombie just fell on its back and smashed its head against the wall faster than i could count, but i knew i couldnt stay out here for long-\\n\\n*The front side of the paper ran out of space, you flip the paper to the back and the handwriting is now relaxed and you wont have to squint to read it now. There is a slight banana smudge on the right side*\\n\\nMan, those bananas were pretty good to be honest. Guy sure knows his stuff!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_43_Title",
+    "original": "Slippery Story",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_44_Content",
+    "original": "Uncle Bob, the phone lines are still down, so it's just letters from me for the time being. Just wanted to let you know that I'm okay, despite everything that's been going down these past few days. I normally wouldn't have this much time to write, but our wing's on lockdown today. Can't separate the truth from the con talk these days, but what I do know is some sicko was caught eating his cellmate. We all saw the guy, covered in blood and grayer than the cold, hard concrete beneath our toes, getting wheeled out by the COs strapped to those chairs that they put Hannibal Lecter in. Yeah, straight out of the Silence of the Lambs movie, mask and all. I didn't know they actually had stuff like that! If he ever leaves the hole, which I sure as hell hope he doesn't, he'll be taking the nickname \\\"Hannibal the Cannibal\\\" to his grave. At least I have my trial date coming up this Friday; maybe the appeal will finally go through and you and I will get to hang out and go fishing again like the good old days. They keep delaying it, though, probably because of this new bug everyone's so afraid of now. I think it's another one of those bird flu things they sometimes talk about on TV; it's bad enough that they've\\neven got the army enforcing a quarantine around all of Knox County. Some cons in here are swearing on their own mothers that they knew so-and-so who caught this mystery bug, and that now they're in and out the infirmary running a really nasty fever. I wish they were lying, but more and more guys in here have been getting sick lately. Even a few COs are clocking out early saying they've got the \\\"Knox bug\\\". And you won't believe the kind of rumors this one nutjob is spreading around here about it. The guy's saying old Hannibal had the bug before anybody else, and that it's what caused him to lose his marbles and do what he did to his poor celly, like rabies or something. He rants on and on all night about how everyone who catches the bug is a ticking time bomb, and it's only a matter of time before we're all just like Hannibal the Cannibal. I told him he needed to stop taking everything he heard on KnoxTalk radio as the gospel of truth, and to zip it before someone less kind than myself landed him in the very same infirmary bed that all the sick folks are coughing, barfing, and vomiting all over. That sure as hell shut him up.\\n\\nIt's been four or five hours now, and the lockdown still hasn't been lifted. Apparently it's just our cell block anymore, but a total lockdown. Whatever's happening, I just hope the COs at least have the decency to serve us our lunches. Rumors are spreading wild now, and not just from the nutty guy. It seems everyone's got their own idea of why we're still on lockdown, and half of them are hiding under their pillows thinking that Hannibal broke loose and is coming back for seconds. You remember my cellmate, Hugh, the guy who does janitorial work around the jail? I've known Hugh going on for half a year, and he's not one to spout fairytales. He says he was mopping up when a CO, white like she'd seen the boogeyman, ran over and snatched the broomstick right out of his hands before hauling on back the way she came and jabbing it in between the handles of the canteen doors just before a whole lot of hands started banging on them from the other side. Hugh said that was about an hour before the lockdown started; he thinks somebody started a riot in there, and that's what's causing all this. Causing everybody else to miss their breakfast; selfish pricks. Poor Hugh's sick now, too; I just hope it's his seasonal allergies, and not that bug he's got. I'm going to try to get some shut eye. So damn anxious, though. This is going to be a long night. I hope this whole clusterfuck doesn't make me miss my court date.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_44_Title",
+    "original": "Crisis behind bars",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_45_Content",
+    "original": "*Most of the writing would be covered in tears*\\n\\nDear Johnny,\\n\\nIt's me, Evan. I am not sure what happened to you and Eli out there in West Point as only Eli has returned and he sadly passed away 4 days ago on July 13th due to gun wound infection without having the chance to tell us what happened to you, and now he's dead but he was my brother.\\nI will wait for your return one more day.\\n\\nJohhny, now I know why you haven't returned. Not because you're dead, not because you're infected, but because YOU KILLED MY BROTHER. The bullet we took out of him was YOUR GUN'S BULLET. You really thought WE were dead weight, SO YOU KILLED MY 14 YEARS OLD BROTHER.\\n\\nNow, I am a Christian man, but if I EVER find you, you will WISH you NEVER MET ME OR MY BROTHER. Pray, Johnny, because now you took away the only purpose I had. Now, IM COMING FOR YOU JOHNNY.\\n\\nYours HATEFULLY Evan\\n\\np.s. your wife's dead, Johnny.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_45_Title",
+    "original": "For Johnny",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_46_Content",
+    "original": "Amy, do you love me?\\n\\nYes []\\nNo [x]",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_46_Title",
+    "original": "To Amy",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_47_Content",
+    "original": "Louis took all the painkillers, don't bother searching here unless you really want to search deep in this place.\\n-Francis",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_47_Title",
+    "original": "Don't bother searching",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_48_Content",
+    "original": "Hey shit head. You know you who are. It's me, Bill Benson. Remember how we promised each other, that we'd ride this out together? That we'd have each other's backs no matter what, and we'd never abandon one another regardless of how fucking bad it got, no matter how terrifying the situation?\\n\\nYou lied.\\n\\nYou know exactly what you fucking did. You thought you could make off with ALL of our food, all of MY fucking ammo-- you didn't do ANY of the fucking preparation, \\\"roomie\\\". You always tried to poke fun at me, make me out like I was paranoid, even fucking called the cops because you were so fucking scared shitless that I was exercising my right to keep and bear arms. Lo and fucking behold, the dead walk the earth, yea the apocalypse is nigh, and you think you can just take all my shit, cut and run? After I taught you to shoot, after I bared my heart and soul to you, after the things we did together? You think you can just fucking GET AWAY with it?\\n\\nYou are unbelievably stupid. You fired off a shot, knowing damn well it'd bring a herd of those fuckers down onto the apartment, and you stole my god damn truck, and now I'm getting REALLY close to finding you. I will stop at absolutely nothing, I will hunt you to the end of the earth and make you walk with them. I'll blow your fucking guts out, and leave you to turn.\\n\\nKeep running, because that only makes this more fun.\\n\\nBill\\n\\nP.S. You clearly didn't know where I hid all of my gear. That was your biggest mistake, on top of not killing me in my sleep if you really wanted to get away.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_48_Title",
+    "original": "When I Find You, I'll Kill You",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_49_Content",
+    "original": "The nasty girls are shooting on sight now. They're not even bothering to hide it anymore, anyone trying to leave, or trying to enter, gets shot dead. Used to be they'd just arrest you, quarantine you then let you go into the city to evac, that's what my sister said on the radio before she and a few dozen others got ferried across the river into Indiana.\\n\\nI write this letter to anybody who might find it from my deathbed. Me and my cousin Jesse tried to approach the gate, wanting to get in, to evacuate like everyone else, but the moment we came into sight, they killed Jesse, blew his brains out all over the concrete with an M16, and then they popped me a few times.\\n\\nI managed to get away, to get back to my car, but I'm losing blood just steady enough that I've got maybe twenty minutes left as I write this. My last will and testament to whoever comes across this letter, praying it hasn't been soaked through:\\n\\nYou can have all my gear. I won't be needing it. If you're able and willing, try to get to Indianapolis, that's where they took my sister Vivian. Give her this note, so she's not left in the dark.\\n\\nI love you Viv.\\n\\nMitchell",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_49_Title",
+    "original": "Bloodstained Warning",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_4_Content",
+    "original": "It has been 6 days but it still feels like yesterday, the day you were gone forever from me. Whenever I woke up and open my eyes to see that you aren't on the bed with me like it used to anymore, it feels tiring, sorrowful, and hopeless... \\n\\nIt's like a piece of something deep inside my heart is missing that makes me so stressed... I haven't thought I would smoke or drink till it happens, am I this broken? Tsk, It's not like you or anyone gonna give me an answer anyway.\\n\\nThis new world without you is starting and the old world is ending, I am going go to live on to see and feel the sunlight of another day so that the life you had sacrificed for me would be worth something.\\n\\nI've missed you so much, Jim...\\nI will make it worth your life.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_4_Title",
+    "original": "Natalie's Journal - Act II: This New World without you",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_50_Content",
+    "original": "If I die, let it be from age.\\nLet me die doing what I love best,\\nWithout fear, without rage.\\n\\nIf I die, let my friends know their worth.\\nHow with them I am blessed,\\nas I'm buried in the Earth.\\n\\nIf I die, may my enemies live well.\\nIt's better for them to live without guilt,\\nThan have them ultimately dwell.\\n\\nIf I die, may I be free of illness.\\nRemember my childhood with no fail,\\nAnd laid to rest with no sickness.\\n\\nWhen I die, and it won't be long,\\nLet me die when I can see myself clearly;\\nWhen I come to terms with the concept of Death\\nWhen my legacy brought a change to someone who knew me.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_50_Title",
+    "original": "If I Die",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_51_Content",
+    "original": "To whoever finds this note, God help you. Your in a hell-scape forged by Satan himself and your still surviving, i've already been bit, but don't worry. I'll have already left the house before i succumb to the infection, as for you, take anything if not everything you want or need from my house. I hope i can at least help one more person after my passing, God knows you'll need it. Fight on, Survivor, Don't give up... please. -Your's Sincerely, Cathrine Types.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_51_Title",
+    "original": "Feel free, Survivor Of Hell.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_52_Content",
+    "original": "Don't accept any more clothes. They ain't selling, and the last lot of them smelled like someone died in them. Even the washing machine smells like a**.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_52_Title",
+    "original": "NO MORE CLOTHES",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_53_Content",
+    "original": "12 Plain\\n12 Plain w/ sprinkles\\n12 Strawberry w/ Pink frosting\\n24 Chocolate w/ sprinkles\\nDo another few boxes of mixed and use up whatever we have around, no delivery this morning.\\nMore cops from out the county. What the hell is even going on out there?",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_53_Title",
+    "original": "ORDER",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_54_Content",
+    "original": "Jamie,\\nIf you're reading this then I'm sorry, we waited as long as we could but your Dad heard at work that the Army are closing off the city. I know the hospital's got you working twelves. Do you remember the little lakeside camp we visited last summer? That's where we are. We think it should be quiet and your Dad has his fishing gear.\\nWe left you some chicken in the oven. Come as soon as you can.\\nGod bless.\\nMom",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_54_Title",
+    "original": "JAMIE",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_55_Content",
+    "original": "If I can get to work, you can get to work! If you dont get to work, you wont have a job!! NO EXCUSES!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_55_Title",
+    "original": "ATTENTION EMPLOYEES",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_56_Content",
+    "original": "Keith, I DON'T CARE if you've had that board since you were 8, it sounds like ass and we aren't recording ANYTHING with it! We blew 2K on the Sankio synth so that's what you're going to play, GOT IT?",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_56_Title",
+    "original": "POS ValuTech Keyboard",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_57_Content",
+    "original": "Moses $12\\nKyle $61\\nLou-Ann $7\\nJer $26\\nCharlise $43\\nEzzy $87\\nMikey $19\\nDad $72",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_57_Title",
+    "original": "Tabs",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_58_Content",
+    "original": "I can't believe you f!ckers left me here. I CAN'T BELIEVE I ever trusted you guys. What the hell did I do? You just TAKE OFF and don't even say \\\"bye Alice! have fun getting butchered like a hog! f!ck you!\\\" I didn't do ANYTHING to you assh!les. I was ready to sit in the car on lookout all night, I was up to driving all the way to God d!mn Ashland to wait this out at Liam's, I was even going to suggest eating Jezebel once the food ran out BUT YOU TOOK HER TOO! So, Tate and Kenny, thanks a lot. Atleast I KNOW I'm going to die. Seriously, f!ck you guys. F!ck you both.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_58_Title",
+    "original": "From Alice",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_59_Content",
+    "original": "7/1/93 3:54 AM\\nWas in Japan somewhere. It was beautiful. Nobody spoke English but that was OK. The sky was grey and blustery, trees everywhere blowing in the wind, rain was coming. I loved it. I was looking for somebody, I think a guy I'd read about once. Knew where he was supposed to live but nobody there knew his name. Maybe it was a penname. Maybe he wasn't even real. That'd be OK, too, because it was still so beautiful there. Wish I could go for real. Maybe I will someday. Hope I have the dream again.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_59_Title",
+    "original": "Dreaming",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_5_Content",
+    "original": "Two weeks passed on as the world goes by, surprisingly the water is still on and the power is still running.\\n\\nA few days ago, maybe on day 8 or 9, I noticed that the Government have been kicking around from time to time but was not here to save me or anyone who was still breathing. Instead, they dropped a supply for us... aren't they supposed to rescue us? Doesn't matter... At least I got some supplies to keep me going but helicopters are loud. Loud is bad and they draw more attention to those things.\\nI need to keep moving away from them...\\n\\nYesterday, I went on a run and found an annotated map in one of the vehicles. There's some writing there and it mentioned me, from the look of it. James seems to be the owner of the map, a friend of mine, and Jim... I know Daryl too.\\nThe map said Daryl is sick and James had been looking for me...\\nI don't see James anywhere, maybe he's dead...? Left a question in my mind with this map I decided to go and see If Daryl is still holding out there. I arrived in the evening, the house is mostly barricaded but left one window which I can get in, I checked inside but I don't see Daryl or any clue that he was still alive or not... On the bright side, their house is stacked with food and guns.\\n\\nJames and Daryl, wherever you are, alive or not. I hope you will find peace... like my husband.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_5_Title",
+    "original": "Natalie's Journal - Act III: They were after me?",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_60_Content",
+    "original": "DO NOT TOUCH THE RADIO. IT STAYS ON NNR OR ITS OFF! IF I CATCH IT ON HITZ AGAIN, IM SMASHING IT WITH A HAMMER, AND IF I CATCH ONE OF YOU MESSING WITH IT, IM SMASHING YOU WITH A HAMMER. DO NOT TOUCH THE RADIO.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_60_Title",
+    "original": "TO EVERYBODY",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_61_Content",
+    "original": "Sorry, folks, but we're not developing or selling right now. Deliveries can't get through and the guys in green probably would snatch a camera right out of your hands anyway.\\n\\nFor Al\\nHey, Steve and Jerry and I are beating it soon. Steve says he knows a guy who can get us across the river. You and Janet are welcome, too. Might have to convince him about James. We're meeting at the saloon, thinking we'll go to Nevada. Hope I see you there. Bill",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_61_Title",
+    "original": "Notice, For Al",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_62_Content",
+    "original": "It's a dog-eat-dog world. Literally. This stuff smells like wet dog because it is wet dog. Grind up all the bad puppies to feed the good doggies and vice versa. But now I guess we're not so different. Meat's meat, you are what you eat, so don't eat dog treats, 'cause I'd like you to taste sweet.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_62_Title",
+    "original": "You are what you eat",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_63_Content",
+    "original": "White male, average height, real skinny, sunken face, bags under eyes, bad teeth, short hair, smelled like the county fair, wearing dirty t-shirt and camo pants.\\n\\nMaybe a user? Or maybe nobody told the guy he'd already OD'd, haha.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_63_Title",
+    "original": "Shoplifter Description",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_64_Content",
+    "original": "7-6-93 15:43\\n\\n5 - 20ct Box of .50AE $125\\n2 - 6ct Box of Protein Oatmeal Bar $10\\n4 - 50ct Pack of AA Battery $40\\n1 - 2lt Potable Water Canteen $25\\n1 - A-M V Pistol $900\\nTOTAL+TAX $1220\\n\\nTHANK YOU and HAPPY HUNTING!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_64_Title",
+    "original": "Receipt",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_65_Content",
+    "original": "ffo's after the game, Dann\\nk up on mom if\\nbox for package fro\\nack tapes to libra\\nll Terry (place to sta",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_65_Title",
+    "original": "Crumpled and Smeared Note",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_66_Content",
+    "original": "Introduction\\n\\nThis chapter is designed to help the Home Mechanic maintain the Chevalier Primani for peak performance, economy, safety, and long life.\\n\\nAs you service your Primani, you will discover that many of the procedures can - and should - be grouped together because of the nature of the particular procedure you're performing or because of the close proximity of two otherwise unrelated components to one another.As you service your Primani, you will discover that many of the procedures can - and should - be grouped together because of the nature of the particular procedure you're performing or because of the close proximity of two otherwise unrelated components to one another.\\n\\nFor example, the vehicle is raised for chassis lubrication, you should inspect the exhaust, suspension, steering, and fuel systems while you're under the vehicle. When you're rotating the tires, it makes good sense to check the brakes and wheel bearings since the wheels are already removed.\\n\\nFinally - let's suppose you have to borrow or rent a wrench. Even if you only need to tighten the spark plugs, you might as well check the torque of as many critical fasteners as time allows.\\n\\nFinally - let's suppose you have to borrow or rent a wrench. Even if you only need to tighten the spark plugs, you might as well check the torque of as many critical fasteners as time allows.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_66_Title",
+    "original": "Laines Auto Manual: '86-92 Chevalier Primani, pg. 1-3",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_67_Content",
+    "original": "I should've stayed in Cincinnati. I should've, because it's hell here. I never thought it would ever get like this. It's worse than the Avondale riots, and I never believed I'd see anything like that again. Oh my God. I should've stayed. I should've. Louisville is falling apart. Lexington will be next. They're going to martial law. The roads are empty sometimes. I had to come down here, I had to, just to see if there was anything I could do, but I can't, for Lorna or anybody. I should've stayed in Cincinnati, because instead of watching the city light up the nightsky like we did all those years ago, this is how I'm spending my last day. I'm sorry.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_67_Title",
+    "original": "Last Day",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_68_Content",
+    "original": "4*0*7*7\\nSeason 10, Episode 11\\n\\\"Trapped Fools - Wandering Dead\\\"\\nAs Corporal Yossarian lies delirious from an extreme fever, a recently deceased soldier wanders the base, following the still-living officers in their daily lives as he ponders his own future as one of the dead. Writer Joey Jemaine was nominated for an award for this episode.\\n1982.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_68_Title",
+    "original": "Unglued VHS Label",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_69_Content",
+    "original": "I QUIT!!! PEOPLE ARE GETTING EATEN AND WE'RE SUPPOSED TO JUST STAND HERE AND SMILE AND PUT PILLS IN LITTLE BOTTLES AND SH!T?! I QUIT AND I TOOK ALL THE DEXIES!!!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_69_Title",
+    "original": "F!CK THIS SH!T I'M OUT!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_6_Content",
+    "original": "Day 28... It has been quiet since the end of the first week as the rotten walking corpse roams the earth. These things seem to appear more and more every day, bigger and bigger in number all around the place... I need to set up a perimeter around Riverside now.\\n\\nI have been outside of Riverside town to explore the region, and ran into a lot of what's left of the old world... It's just the same everywhere, no survivors, just the world and me and the undead.\\n\\nI also stopped by at the army quarter by South East of Rosewood as well and of course, nothing but one military personnel who got left behind. They seemed to be in a hurry and left their stuff behind including their vehicle and equipment that I can use... I'm going to need it.\\nWhen I was driving out to get back onto the highway I heard it, a military helicopter flying in a distance. I cried for help as I quickly reached out for a flare and pop it up but... It flew over me and eventually crashed down into the field not so far away.\\nI thought I was safe but nowhere is safe... I drove over just to see what's left of the crash site and the infected crew, airborne must have gotten into them and makes their bird lose their control...\\n\\nI started to question myself If he was still here with me, watching from above as I struggled and thrive to survive... Just a little hope that will make me make it to the next day.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_6_Title",
+    "original": "Natalie's Journal - Act IV: Little Hope",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_70_Content",
+    "original": "We recommend the all-natural way of eating your food - fresh! Enjoy life without refrigeration!\\nApples ~7/15\\nPeppers ~7/15\\nBroccoli ~7/12\\nCabbage ~7/10\\nCarrots ~7/15\\nCherries ~7/15\\nCorn ~7/15\\nAubergines ~7/15\\nLeeks ~7/15\\nLettuce ~7/10\\nOnions ~7/17\\nPeaches ~7/15\\nPotatoes ~8/5\\nRadishes ~7/12\\nStrawberries ~7/8 (Last day! Get 'em now!)\\nTomatoes ~7/12\\nWatermelon ~7/15",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_70_Title",
+    "original": "Best Before Dates",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_71_Content",
+    "original": "Girls, if anybody tries to get your number, I've got you. Give em one of these.\\n555-0136 (calls em nice)\\n555-0122 (calls em dirty)\\n555-0157 (calls em sweet)\\n555-0173 (calls my cousin in cincy! only for rough guys!!!)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_71_Title",
+    "original": "Rejection #s",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_72_Content",
+    "original": "What to do in an Emergency\\nStay calm! This is the best thing to do! Don't feel bad if you feel sad or mad, just think about it!\\nStay inside! Unless there's a flood, we should all stay inside unless we need to get some sun!\\nStay occupied! We can play board games, tell stories, dress up in silly costumes, and more!\\nStay fasting! Food might be hard to get. So let's only eat a little bit, like we're out camping!\\nStay safe! Strangers might come to the house. While some will be nice, we can't help everyone!\\nThank God for everything we have - our house, our lives, and most of all our family!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_72_Title",
+    "original": "Family Emergency Plan",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_73_Content",
+    "original": "hey highspeed\\nI'm gonna need 10 boxes of 223 before saturday. might also need a new upper reseever for my ar, the one wit the fulllength rail. blew it shootin in the mud at baloney's place last week haha. gotta have it back together fast, so i'm gonna need that done quick as you can, highspeed. I'll be back later wit it, so I hope you get this note first, haha.\\nBuddy",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_73_Title",
+    "original": "Order for highspeed",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_74_Content",
+    "original": "See doc about back. No chiropracter.\\nMarvin wanted to get together for drinks. Call him when phone works.\\nLucy needs stuff for school. Check thrifts. Doesn't want pink stuff.\\nGot to put new air filter in truck. Don't have any at Fix-Ation.\\nCall Sarah when phones work. 555-0157.\\nNeed new waders. Old ones rotted thru.\\nPay utility bill, due 7-16.\\nVisit dad. Bring Lucy? Might not remember her.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_74_Title",
+    "original": "Reminders",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_75_Content",
+    "original": "Do they still think about anything?\\nWill they get sunburn?\\nCan they communicate somehow?\\nAre they sweaty?\\nWhat happens when they go underwater?\\nWill they freeze solid in winter?\\nCan they get pregnant?\\nDoes their hair still grow?\\nHow do they feel?\\nDo they feel horny?\\nHave they forgotten who they were?\\nDid their souls go to heaven? Will they?\\nAm I one of them?",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_75_Title",
+    "original": "Questions Nobody Will Answer",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_76_Content",
+    "original": "We bomb the slow, the fast, the dead,\\nWe do our best to paint em red,\\nThen we take our breakfast in bed,\\nNapalm sticks to zeds.\\n\\nFlying low and looking mean,\\nPilots drinking gasoline,\\nLoose some juice and burn the scene,\\nNapalm sticks to zeds.\\n\\nSee that farmhouse over there,\\nWatch me tag it with a flare,\\nBlood and guts just ev'rywhere,\\nNapalm sticks to zeds.\\n\\nSee some walkers but ain't so sure,\\nCould be that they are survivors,\\nSky Chief says it ain't his or hers,\\nNapalm sticks to zeds.\\n\\nZeds all banging on a house,\\nMight just be after one mouse,\\nCrying bad into her blouse,\\nNapalm sticks to zeds.\\n\\nCatch some cars rolling all around,\\nThose ain't our boots down on the ground,\\nDrop about fifteen-thousand pounds,\\nNapalm sticks to zeds.\\n\\nDoing good for doing bad,\\nAin't nothing about it sad,\\nThink at all and you'll go mad,\\nNapalm sticks to zeds.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_76_Title",
+    "original": "NSTZ",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_77_Content",
+    "original": "Looters aren't going to come for us, Jenny. What the heck would they even want here? Markers and hole punchers? If it even gets that bad, the idiots who go out looting want expensive stuff, or stuff they can use. 32-inch TVs and CD changers and guns and stuff. We've got staplers and paperclips. Don't think we're going to get held up any time soon. If you're really worried, we can talk about changing the schedule tomorrow when I come in, OK? See you then.\\nDan",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_77_Title",
+    "original": "About Looters",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_78_Content",
+    "original": "GUYS! Stop leaving your cans all over the place! It's not so hard to just step outside and throw them in the can, is it? And whichever one of you is only drinking half and then letting it sit out, STOP IT! I've knocked two of them over already and there are ants everywhere! We're not made of money, either, so if you want to keep drinking all day, ACTUALLY DRINK IT ALL! Jeez!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_78_Title",
+    "original": "Cans",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_79_Content",
+    "original": "How t ke Blac sa For ake\\nOne 18.25 ou ate cake mix\\nFour ge eg One cu et colate chips\\nTwo cup rpose flo\\nFi ped candies\\nFis d ethy nzene\\nCandy co ut butt ces shaped lik sh\\nUnsatur ster resin\\nTwelv nthetic membr\\nAn en \\\"How ll someon are hands\\\"\\nThree tab arb, on fire\\nCordle tric nee jector\\nTh ill deodorize and preserve putrid tissue.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_79_Title",
+    "original": "Scribbled and Smudged Recipe",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_7_Content",
+    "original": "A month and week passed... In the evening summer as I was drinking to forget the reality I can't forget about that day on how it take his life forever, away from my life. It got me thinking and pushed myself to find him once again, it was the Riverside church... went back there and it was quiet and beautiful as usual apart from a wall of blood that I painted red.\\n\\nThat day, we fled out of the church and went into one of the houses, he was holding the door but then it broke down before... they mauled him alive, I could only run away and don't look back. Now I am here again in the house where I last saw him, there is a pile of blood, guts, and flesh all around but no sign of him but a trail of blood that leads to the backyard of the house. I followed the trail as what've his remains started to appear more and more and eventually, his hand with still a wedding ring on it... the same one as mine, as I was looking down at it I heard weird knocking sounds behind a woods and hoping to myself that it would be him and when I see it... I can't believe my own eyes.\\n\\nIt was my husband, Jim. With his half, the bottom of his body from his stomach was torn off, both of his hands as well, and one missing eyeball. Still in that black suit like on that wedding day, bloodied and muddied... beyond recognizable but I know it is him.\\nI- I can't hold myself back from this and not breaks into tears and collapse down, looking at him as he tried to reach out for me to take a bite but he was in a bad shape that he can't even crawl to me.\\nIn the end, I finished him and set him free from this pain... for ever.\\n\\nI brought what's left of his body back afterward to a proper burial, now his grave won't be empty anymore...\\nI've found you.\\n\\nAfter the burial that night, I even dreamed about him, about the world without the infection where we live happily but it was just a fantasy...",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_7_Title",
+    "original": "Natalie's Journal - Act V: I've found you",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_80_Content",
+    "original": "75,000\\nOil and filter.\\nA/C recharge.\\nAlignment.\\nNew tires all around.\\n\\n80,000\\nOil and coolant.\\n\\n85,000\\nOil and filter.\\n\\n87,256\\nNew FR tire.\\nAlingment.\\n\\n90,000\\nOil and coolant.\\nNew oil pan.\\n\\n94,673\\nOil and filter.\\nRadiator, fan, fan housing.\\nHood.\\nFront clip.\\nWindshield.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_80_Title",
+    "original": "Chevalier Cerise Maintenance Record",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_81_Content",
+    "original": "i dont no wear my mommy is she sed she wuld b bak but its jus me and miss clara now and its dark im wundering if shes ok i hop so bcus i miss her",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_81_Title",
+    "original": "Ezekiel's Note",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_82_Content",
+    "original": "WONDER\\nFully automatic two-slot toaster! Quick-action spring-loaded toasting sensation!\\nAll-new three-prong grounded cord design ensures safe operation in all situations!\\nInfinite potentiometer technology for infinite customization of your bread toasting desires!\\nSolid-state integrated circuit (IC) computerized microchip precisely controls toast temperature!\\nKeep children away from appliance. Surface may be hot.\\n1993 Wonder Industrial Inc.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_82_Title",
+    "original": "Wonder Toaster Label",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_83_Content",
+    "original": " I knew it, and nobody believed me. I told them all this would come. I didn't know what it would be, but I could sense it in the air. Ever since the commies gave up, I've known it was only a matter of time for something else to come along. Another joke on us. Something else to fight, something else to kill. And here it is. Inside us. Turning us on each other. Making US into THEM. Well I'm not going that way. I'm on my own road, I'm at the wheel of this life. I've got everything I need right here, and I'm going to need it all to get where I'm going. Anyone finds this, good luck to you if you're a red-blooded American survivor, but if you're one of them, Johnson Dukakis says f!ck you.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_83_Title",
+    "original": "I Knew It",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_84_Content",
+    "original": "If you're here for the same reason I am, don't f!cking bother. Some assh!le already took all the K. What the hell's that all about, man? That's not copascetic. Just leaving damn xyla for the rest of us. Stuff'll kill you and won't give you a good high no matter what you're jamming to. Just a douche move. I'm out and you probly should be, too. Place ain't safe. Peace.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_84_Title",
+    "original": "Who took the good stuff?",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_85_Content",
+    "original": "Milk (gallon)\\nEggs\\nPotatoes (6)\\nQuagga Cakes\\nCrackers\\nCanned Ravioli (any brand)\\nCanned Ham (any brand)\\nSardines (all they have!)\\nPop 2 liters (to hold gas!)\\nWATER!!!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_85_Title",
+    "original": "Wrinkled Shopping List",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_86_Content",
+    "original": "WANDERING UNDEAD\\nReptile Terminal\\n\\nMeasured Priest\\nStumblin' in the Road\\nParasite\\nAdam & Eve\\nSunset\\n___________\\nReptile Terminal Part 1\\nMan with a Gun\\nReptile Terminal\\nReptile\\nReptile Rolling\\nBy the Buffers\\nReptile Clipper\\nReprise\\n\\nSTARIA\\nCopyright 1977 Staria Records, Inc. New York, NY",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_86_Title",
+    "original": "Jewel Case Label",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_87_Content",
+    "original": "5x XXL TWELVE-TOPPING\\n1x Marinara\\n1x Cheese\\n1x Extra Cheese\\n2x Pepperoni\\n2x Sausage\\n1x Beef\\n2x Sardines\\n1x Mushrooms\\n1x Pineapple\\n1x Bell Peppers\\n\\nFOR Seymour Butts\\n58008 Dixie Hwy, Muldraugh, KY",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_87_Title",
+    "original": "Delivery Order",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_88_Content",
+    "original": "THE TRUTH OF THE MATTER\\nI, Mandy Potemkin, am going to kill all of my coworkers and then myself on 7/8/93. I do not intend to do this out of hatred for them, as they are my friends and have done no wrong but what they have been forced to, as I will now. I am not of unsound mind and do not do this out of something as foolish as momentary passion or as worthless as monetary debt. No, I do this to prove to the world the truth of the matter, that we are all victims of a system and government which do not care for us. Our lives have such little worth to our capitalist and authoritarian rulers that we might as well be mindless drones, marching ever onwards, only consuming, never creating. But I believe by killing myself and my friends, I may not only save us from suffering any longer into this worthless future, but too damage the machinations of our seemingly untouchable overlords and prove to others like us that we can make a difference if only we act and react with haste and with force. This is the truth of the matter, that violence must be done.\\n\\nI plan to enact my plan first by:",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_88_Title",
+    "original": "Unfinished Manifesto",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_89_Content",
+    "original": "*Two anime-style characters with swords stand in opposition, captioned.*\\n\\n\\\"This is the end for you Lucifer! I have the power of my forebears behind me and they have blessed my sword with power you could never comprehend! Surender now and I'll show you something you never could show my family. Mercy!\\\"\\n\\\"It ain't nothing personnal, Kriss-X, but as you are the daughter of the Gemstone King, I am sworn to fulfill my destiny and end your empire, freeing the people forever. Lay down the Lightblade and I will make it quick.\\\"",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_89_Title",
+    "original": "Amateur Drawing",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_8_Content",
+    "original": "3 Months later... How long can I keep going? I ask myself this question every dawn and sunset as I am uncertain about the current life I am having. I woke up, I go kill those rotten walking corpses, I live and repeat. It seems like I have no goals in my life but to keep living for him that... Does it still worth it? Do I make him proud of me? Or I should be the one who's up there instead... Maybe I died on the same day as you on our wedding day just so I can see and you stay with me forever. \\n\\nI am not sure but I started to hear some voices lately, but it was just me and no one else. Was that your voice calling me when I don't wanna keep going? Was that you that always calm me down when I want to end my own life?\\n*Am I going insane?*\\n\\nThe feelings of anxiety and loneliness are slowly breaking through the cracks like poison in my bone. Sometimes I am not sure which sounds is real anymore... but his voice always comforts me and it keeps me going, although how can I keep going like this?",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_8_Title",
+    "original": "Natalie's Journal - Act VI: Voices from you",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_90_Content",
+    "original": "There are better ways to kill yourself. Don't eat any of this stuff unless you want them to hear your colon exploding and come swarm you as the salmon takes its revenge. I know it looks good, but you're worth more than a bite of sushi. Try the river if you're really hurting for some fish and shrimp. Might see you there. Good luck.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_90_Title",
+    "original": "Temptation",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_91_Content",
+    "original": "Chris, we are NOT going to JPG! Even if we could get across the bridges (because not all of us can swim, Chris!) into Indiana, do you know how crazy it is to try to get into ANY military base? You should just try walking right into Fort Knox! I get that JPG seemed all nice and peaceful when we went there as kids, but this isn't a field trip, and nobody (not even the soldiers) know where not to step in that place to not get blown into tiny chunks. Hell, the entire range might be freaking radioactive! Listen, dude, we just need to find somewhere quiet to wait this whole thing out, and it doesn't need to be 100 miles away in an old bomb test site, alright? We're over at Michelle's if you want to hang out, but leave this at home, OK? Love you.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_91_Title",
+    "original": "No JPG",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_92_Content",
+    "original": "A farmer looked over his crops and saw they were wilting for there had been no rain for a week. He went to the hill and asked of the highest powers to bring rain so that those who depended on him would not know hunger. And the rains came and stayed for two weeks, tearing down an immense oak which grew over the farmer's home and smashed it all. He again went to the hill and cursed the rain, demanding for it to stop. And so the rain stopped and returned the sun, endless and blazing, for two months, burning the farmer's crop and stripping the whole land of life. He returned to the hill and with parched lips begged only for shade. And the sunset arrived only for sunrise to never come, leaving the world dark. Unable to see, the farmer could not find the hill again, and so all creation was plunged into lifeless darkness forever.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_92_Title",
+    "original": "Parable on the Advent of Misery",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_93_Content",
+    "original": "five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet five feet by four feet",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_93_Title",
+    "original": "5x4'",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_94_Content",
+    "original": " Liz, a guy came in with a freaky order that I need your help with, also figured you might get a kick out of it. So here this guy is, decked out in full hunting gear, like, y'know, camo everything, fake leaves, face paint that makes him look like a baby barfed on his face, and he asks for all the books and mags we can get on - wait for it - farming. Wants anything about digging in dirt and watering plants going all the way back to 1776. Said he knew everything he needed to about everything else - no sh!t - but couldn't tell a potato from a pumpkin except that one's served with your Spiffo's #1 and the other's in his nana's Thanksgiving pie. What a character, right?\\n\\nAnyway, I can get all that stuff for him. But then he asked for - and you knew it was coming - every issue of HottieZ going back to 1965. Said anything older makes him feel like he's perving on his mom. I figure your girl in Nashville's gotta have a supply of them, and I bet this guy isn't going to be picky if they're repros or microfiche dupes, so if you can work that angle, be my guest. Man, people are getting weird out there, huh?\\n\\nSee you Monday!\\nLarry",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_94_Title",
+    "original": "Weird Book Order",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_95_Content",
+    "original": "Burn everything. Evac AO. Liquidation beginning 03:00.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_95_Title",
+    "original": "Memo #617",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_96_Content",
+    "original": "7-8-93\\nGot back from a run to the farmer's market (almost got into a fight with some roadrager in a Rancher, people are starting to lose it) just to find the door busted open. Some jackass looter broke in and wrecked the place. But that's all it looks like he did, cause as far as I can tell nothing's missing. What the hell? Guess I know what I'm doing for the rest of the evening.\\n\\nOK. Strike that. The guy did take some stuff, but just my floppies. Pulled every one out of the bins and even the DOS copy out of the drive. Now if I could just figure out why. I guess some people do have weird klepto fetishes, but old disks never would cross my mind. Hope he likes playing GRIM and reading BBS convos from five years ago. Just strange.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_96_Title",
+    "original": "Pete's Journal Entry",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_97_Content",
+    "original": "I'm not making it down to the Lower Depths, looks like, so I'll just sit here and write. Put it out there into the night air. Conway better be taking care of Lysette, not that I don't expect him to. He's shaped up a lot since he quit the liquor, and she's needed him to since her mind's been going. Hardest thing he's ever done, I'd wager, sobering up just to sit and watch her slip into the dark. Might be a kindness on the part of God, honestly, her forgetting, ever since Charlie and Ira. Might be the wrath of Him that Conway's got to sit and be the only one to remember between the two. Can't ever repay that debt he thinks Lysette's owed. I pity the old guy.\\n\\nJunebug and Johnny came through a week or so before they put up the border. She seemed to know there was something coming, like she always does, seeing things before and after they've happened. Wish I'd gone with them, though it's not like I'd fit in the sidecar between Johnny, their gear, and that beautiful old dress. They were going to the bar for a gig and we'd all have been there days before the camo guys rolled in. Probably halfway to Santiago by now, riding hard through the nights, gas needle always on zero. Or maybe they're holding out in that old mine they used to hang around. Envy them that, being young and able. Suppose that's my late reflection, hah hah.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_97_Title",
+    "original": "Hard Times",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_98_Content",
+    "original": "Daryl,\\nSo here's what me and Marty figured out. The army's got all the airfields locked down but they ain't watching any of the dirt strips right? Well we're gonna get the old cropduster out of the barn and roll it down to Sally's to try and see if she'll help us get it flying again. Then we'll all jump in and take off for the Keys. How's that sound huh? It worked in Nam right? And it ain't like they'll scramble to shootdown some little duster flying around. So if you wanna join in we're gonna be starting the roll on Tueday and heading down Old Mill toward Lickskillet. We sure could use your help and I'd get Marty to let you set up front.\\nYour pal,\\nRonnie",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_98_Title",
+    "original": "The Cropduster Plan",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_99_Content",
+    "original": "July 7, 1993\\nSome f!cker BIT ME today! Like, what the sh!t, dude!? He came stumbling up like he was high or something, and when he was just standing there staring at me, I asked if he was OK, and then he, like, fell over on me and totally BIT ME! Rocky got him off me, and the guy was just flopping around on the sidewalk after that, so maybe he was totally high, but, like, dude!? He bit me so hard, and now I'm all messed up! Hope he liked the taste of f!cking silicone! So Rocky's taking me to the doc tomorrow to get some antibiotics or whatever, make sure it's not infected, and maybe fix the damage. He's so sweet. Maybe I'll pick out a new blouse, too! Tomorrow's going to be great!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_99_Title",
+    "original": "Take A Bite Outta This",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_9_Content",
+    "original": "I never thought I'd miss Mondays, but here we are, in the middle of the zombie apocalypse. It's strange how the little things we took for granted become the things we yearn for the most. I miss the sound of the alarm clock, the rush to get ready for work, and even the annoying morning traffic.\\n\\nThose mundane routines gave our lives a sense of purpose and normalcy. Now, every day feels like a battle for survival. But I hold onto the hope that one day, Mondays will return, and we'll complain about them just like we used to.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_ImmersiveLore_Story_9_Title",
+    "original": "Missing Mondays",
+    "translation": "",
+    "stage": 0
+  }
+]

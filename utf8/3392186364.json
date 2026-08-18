@@ -1,0 +1,50 @@
+[
+  {
+    "key": "ExtractIronFromUnusableMetal",
+    "original": "Smelt Scrap Metal",
+    "translation": "熔炼废金属",
+    "stage": 1
+  },
+  {
+    "key": "MakeScrapMetal",
+    "original": "Make Scrap Metal",
+    "translation": "制作废金属",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ExtractIronFromUnusableMetal",
+    "original": "Extract Iron From Unusable Metal",
+    "translation": "熔炼废金属",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeScrapMetal",
+    "original": "Make Scrap Metal",
+    "translation": "制作废金属",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ScrapMetaltoScrapSheetMetal",
+    "original": "Scrap Metalto Scrap Sheet Metal",
+    "translation": "将金属废料锻造成废金属",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SheetScrapMetaltoScrapMetal",
+    "original": "Sheet Scrap Metalto Scrap Metal",
+    "translation": "将废金属锻造成金属废料",
+    "stage": 1
+  },
+  {
+    "key": "ScrapMetaltoScrapSheetMetal",
+    "original": "Hammer Scrap Metal to Scrap Sheet Metal",
+    "translation": "将金属废料锻造成废金属",
+    "stage": 1
+  },
+  {
+    "key": "SheetScrapMetaltoScrapMetal",
+    "original": "Hammer Scrap Sheet Metal to Scrap Metal",
+    "translation": "将废金属锻造成金属废料",
+    "stage": 1
+  }
+]

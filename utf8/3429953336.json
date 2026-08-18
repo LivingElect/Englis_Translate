@@ -1,0 +1,686 @@
+[
+  {
+    "key": "ContextMenu_Gauss_ChargeBattery",
+    "original": "Charge Battery",
+    "translation": "充电电池",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Gauss_FullBattery",
+    "original": "Batteries full",
+    "translation": "电池已充满",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Gauss_NoBattery",
+    "original": "No Battery in inventory",
+    "translation": "物品栏中没有电池",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Gauss_NoCharger",
+    "original": "No Battery Charger in inventory",
+    "translation": "物品栏中没有电池充电器",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Gauss_Recharging",
+    "original": "Recharging Battery",
+    "translation": "正在充电中",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_GaussFirearms_NeedBattery",
+    "original": "I need a battery.",
+    "translation": "我需要一块电池。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_GaussFirearms_NoCharge",
+    "original": "There's no charge.",
+    "translation": "没有充能。",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GaussRifle.GaussPistol",
+    "original": "Gauss Pistol",
+    "translation": "高斯手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GaussRifle.GaussPistolMag",
+    "original": "Gauss Pistol Magazine",
+    "translation": "高斯手枪弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GaussRifle.GaussRedDot",
+    "original": "Red Dot (Gauss)",
+    "translation": "高斯红点瞄准镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GaussRifle.GaussRifle",
+    "original": "Gauss Rifle",
+    "translation": "高斯步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GaussRifle.GaussRifleBattery",
+    "original": "Battery (Gauss)",
+    "translation": "高斯步枪电池",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GaussRifle.GaussRiflesMag",
+    "original": "Gauss Rifles",
+    "translation": "高斯步枪系列",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GaussRifle.GaussSMG",
+    "original": "Gauss SMG",
+    "translation": "高斯冲锋枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GaussRifle.GaussSMGMag",
+    "original": "Gauss SMG Magazine",
+    "translation": "高斯冲锋枪弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GaussRifle.GaussSMGStock",
+    "original": "Gauss SMG Stock",
+    "translation": "高斯冲锋枪枪托",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GaussRifle.GaussShotgun",
+    "original": "Gauss Shotgun",
+    "translation": "高斯霰弹枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GaussRifle.Gaussx2Scope",
+    "original": "x2 Scope (Gauss)",
+    "translation": "高斯2倍镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GaussRifle.Gaussx4Scope",
+    "original": "x4 Scope (Gauss)",
+    "translation": "高斯4倍镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GaussRifle.Gaussx8Scope",
+    "original": "x8 Scope (Gauss)",
+    "translation": "高斯8倍镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GaussRifle.ImprovisedCapacitor",
+    "original": "Improvised Capacitor",
+    "translation": "简易电容器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GaussRifle.MagneticRound",
+    "original": "Magnetic Round",
+    "translation": "磁化弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GaussRifle.MagneticRoundBox",
+    "original": "Box of Magnetic Rounds",
+    "translation": "磁化弹盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GaussRifle.MagneticRoundCarton",
+    "original": "Carton of Magnetic Rounds",
+    "translation": "磁化弹箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GaussRifle.Magnetizer",
+    "original": "Round Magnetizer",
+    "translation": "子弹磁化器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GaussRifle.MagnetizerEmpty",
+    "original": "Round Magnetizer (Empty)",
+    "translation": "子弹磁化器 (空)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GaussRifle.ManualGaussBatteryCharger",
+    "original": "Manual Battery Charger",
+    "translation": "手动电池充电器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ConvertToBase",
+    "original": "Convert to Base",
+    "translation": "转换为基础",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ConvertToGauss",
+    "original": "Convert to Gauss",
+    "translation": "转换为高斯",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Convert_to_Base",
+    "original": "Convert to Base",
+    "translation": "转换为基础",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Convert_to_Gauss",
+    "original": "Convert to Gauss",
+    "translation": "转换为高斯",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_Manual_Battery_Charger",
+    "original": "Dismantle Manual Battery Charger",
+    "translation": "拆解手动电池充电器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_Round_Magnetizer",
+    "original": "Dismantle Round Magnetizer",
+    "translation": "拆解圆形充磁器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_InsertBatteryMagnetizer",
+    "original": "Insert Battery",
+    "translation": "插入电池",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Insert_Battery",
+    "original": "Insert Battery",
+    "translation": "插入电池",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeGaussBattery",
+    "original": "Make Battery (Gauss)",
+    "translation": "制作高斯电池",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeGaussPistol",
+    "original": "Make Gauss Pistol",
+    "translation": "制作高斯手枪",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeGaussPistolMag",
+    "original": "Make Gauss Pistol Magazine",
+    "translation": "制作高斯手枪弹匣",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeGaussRifle",
+    "original": "Make Gauss Rifle",
+    "translation": "制作高斯步枪",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeGaussSMG",
+    "original": "Make Gauss SMG",
+    "translation": "制作高斯冲锋枪",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeGaussSMGMag",
+    "original": "Make Gauss SMG Magazine",
+    "translation": "制作高斯冲锋枪弹匣",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeGaussSMGStock",
+    "original": "Make Gauss SMG Stock",
+    "translation": "制作高斯冲锋枪枪托",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeGaussShotgun",
+    "original": "Make Gauss Shotgun",
+    "translation": "制作高斯霰弹枪",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeImprovisedCapacitor",
+    "original": "Make Improvised Capacitor",
+    "translation": "制作简易电容器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeMagneticRounds",
+    "original": "Make Magnetic Rounds",
+    "translation": "制作磁性弹药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeManualBatteryChargerGauss",
+    "original": "Make Manual Battery Charger",
+    "translation": "制作手动电池充电器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeRoundMagnetizer",
+    "original": "Make Round Magnetizer (Empty)",
+    "translation": "制作圆形充磁器 (空)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Gauss_Battery",
+    "original": "Make Gauss Battery",
+    "translation": "制作高斯电池",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Gauss_Pistol",
+    "original": "Make Gauss Pistol",
+    "translation": "制作磁性弹药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Gauss_Pistol_Magazine",
+    "original": "Make Gauss Pistol Magazine",
+    "translation": "制作高斯手枪弹匣",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Gauss_Rifle",
+    "original": "Make Gauss Rifle",
+    "translation": "制作高斯步枪",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Gauss_SMG",
+    "original": "Make Gauss SMG",
+    "translation": "制作高斯冲锋枪",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Gauss_SMG_Magazine",
+    "original": "Make Gauss SMG Magazine",
+    "translation": "制作高斯冲锋枪弹匣",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Gauss_SMG_Stock",
+    "original": "Make Gauss SMG Stock",
+    "translation": "制作高斯冲锋枪枪托",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Gauss_Shotgun",
+    "original": "Make Gauss Shotgun",
+    "translation": "制作高斯霰弹枪",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Magnetic_Rounds",
+    "original": "Make Magnetic Rounds",
+    "translation": "制作磁性弹药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Manual_Battery_Charger",
+    "original": "Make Manual Battery Charger",
+    "translation": "制作手动电池充电器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Round_Magnetizer",
+    "original": "Make Round Magnetizer",
+    "translation": "制作圆形充磁器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenMagneticRoundBox",
+    "original": "Open Box of Magnetic Rounds",
+    "translation": "打开磁性弹药盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenMagneticRoundCarton",
+    "original": "Open Carton of Rounds (12 Boxes)",
+    "translation": "打开弹药箱 (12盒)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Open_Box_of_Magnetic_Rounds",
+    "original": "Open Box of Magnetic Rounds",
+    "translation": "打开磁性但要和",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PackMagneticRoundBoxInCarton",
+    "original": "Pack 12 Boxes of Magnetic Rounds in Carton",
+    "translation": "将12盒磁性弹药装箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PlaceMagneticRoundsInBox",
+    "original": "Place Magnetic Rounds in Box",
+    "translation": "将磁性弹药装入盒中",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Place_Magnetic_Rounds_in_Box",
+    "original": "Place Magnetic Rounds in Box",
+    "translation": "将磁性弹药装入盒中",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RemoveBatteryMagnetizer",
+    "original": "Remove Battery",
+    "translation": "取出电池",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle",
+    "original": "Gauss Firearms",
+    "translation": "高斯枪械",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_BatteryChargeMult",
+    "original": "Battery Charge Multiplier",
+    "translation": "电池容量倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_BatteryChargeMult_tooltip",
+    "original": "Multiplier for Battery (gauss) Max Charge",
+    "translation": "调整高斯电池的最大电量倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_BatteryChargingSpeedMult",
+    "original": "Battery Recharging Speed Multiplier",
+    "translation": "电池充电速率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_BatteryChargingSpeedMult_tooltip",
+    "original": "Battery (Gauss) Recharging Speed, decrease to make it slower, increase to make it faster",
+    "translation": "数值越大充能越快，越小则越慢",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_GaussBatterySpawnMult",
+    "original": "Battery (Gauss) Spawn Chance Multiplier",
+    "translation": "高斯电池生成倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_GaussBatterySpawnMult_tooltip",
+    "original": "Multiplier for Battery (Gauss) spawn chance in loot",
+    "translation": "调整高斯电池的刷新概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_GaussPistolBatteryMod",
+    "original": "Gauss Pistol charge per shot Modifier",
+    "translation": "高斯手枪单发耗能",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_GaussPistolBatteryMod_tooltip",
+    "original": "How much charge is used per shot in the Gauss Pistol",
+    "translation": "高斯手枪每次射击消耗的电量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_GaussPistolSpawnMult",
+    "original": "Gauss Pistol Spawn Chance Multiplier",
+    "translation": "高斯手枪生成概率倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_GaussPistolSpawnMult_tooltip",
+    "original": "Multiplier for Gauss Pistol spawn chance in loot",
+    "translation": "调整高斯手枪的刷新概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_GaussRifleBatteryMod",
+    "original": "Gauss Rifle charge per shot Modifier",
+    "translation": "高斯步枪单发耗能",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_GaussRifleBatteryMod_tooltip",
+    "original": "How much charge is used per shot in the Gauss Rifle",
+    "translation": "每次射击消耗的电量比例",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_GaussRifleSpawnMult",
+    "original": "Gauss Rifle Spawn Chance Multiplier",
+    "translation": "高斯步枪生成倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_GaussRifleSpawnMult_tooltip",
+    "original": "Multiplier for Gauss Rifle spawn chance in loot",
+    "translation": "调整高斯步枪的刷新概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_GaussSMGBatteryMod",
+    "original": "Gauss SMG charge per shot Modifier",
+    "translation": "高斯冲锋枪单发耗能",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_GaussSMGBatteryMod_tooltip",
+    "original": "How much charge is used per shot in the Gauss SMG",
+    "translation": "每次射击消耗的电量比例",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_GaussSMGSpawnMult",
+    "original": "Gauss SMG Spawn Chance Multiplier",
+    "translation": "高斯冲锋枪生成倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_GaussSMGSpawnMult_tooltip",
+    "original": "Multiplier for Gauss SMG spawn chance in loot",
+    "translation": "调整高斯冲锋枪的刷新概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_MagneticRoundsSpawnMult",
+    "original": "Magnetic Rounds Spawn Chance Multiplier",
+    "translation": "磁化弹生成倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_MagneticRoundsSpawnMult_tooltip",
+    "original": "Multiplier for Magnetic Rounds spawn chance in loot",
+    "translation": "调整磁化弹的刷新概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_ManualChargerSpawnMult",
+    "original": "Manual Battery Charger Spawn Chance Multiplier",
+    "translation": "手动充电器生成倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_ManualChargerSpawnMult_tooltip",
+    "original": "Multiplier for Manual Battery Charger spawn chance in loot",
+    "translation": "调整手动电池充电器的刷新概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_PlayerSpeak",
+    "original": "Toggle Character Lines",
+    "translation": "角色语音开关",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_PlayerSpeak_tooltip",
+    "original": "Your character will say if there's no charge left or no battery inserted on the guns",
+    "translation": "启用后角色会在没电/没装电池时发出语音提示",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_RangeChargeMod",
+    "original": "Range Modifier",
+    "translation": "射程修正值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_RangeChargeMod_tooltip",
+    "original": "How much range is added per charge level (in tiles)",
+    "translation": "每个充电等级增加的射程 (以格为单位)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_RecipeBookSpawnMult",
+    "original": "Gauss Rifles recipe magazine Spawn Chance Multiplier",
+    "translation": "配方杂志生成倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_RecipeBookSpawnMult_tooltip",
+    "original": "Multiplier for Gauss Rifles recipe magazine spawn chance in loot",
+    "translation": "调整高斯武器配方杂志的刷新概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_RoundMagnetizerSpawnMult",
+    "original": "Round Magnetizer Spawn Chance Multiplier",
+    "translation": "子弹磁化器生成倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GaussRifle_RoundMagnetizerSpawnMult_tooltip",
+    "original": "Multiplier for Round Magnetizer spawn chance in loot",
+    "translation": "调整子弹磁化器的刷新概率",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_GaussFirearms",
+    "original": "Gauss Firearms",
+    "translation": "高斯武器系统",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_GaussFirearms_InsertAndRemove",
+    "original": "Insert And Remove Battery In Gun",
+    "translation": "装填/取出电池",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_GaussFirearms_InsertOneRound",
+    "original": "Insert One Round In Gauss Shotgun",
+    "translation": "装填高斯霰弹枪单发弹药",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_GaussFirearms_SMGBurstDown",
+    "original": "Decrease rounds in SMG burst",
+    "translation": "减少冲锋枪连发弹量",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_GaussFirearms_SMGBurstUp",
+    "original": "Increase rounds in SMG burst",
+    "translation": "增加冲锋枪连发弹量",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_gaussTrait1",
+    "original": "Gauss Technician",
+    "translation": "高斯技术员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_gaussTrait1desc",
+    "original": "Knows how to make and operate gauss weaponry (20% less charge per shot when using a gauss weapon)",
+    "translation": "掌握高斯武器的制作与使用技巧 (使用高斯武器时单发耗能减少20%)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_gaussTrait2",
+    "original": "Gauss Specialist",
+    "translation": "高斯专家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_gaussTrait2desc",
+    "original": "Knows how to make and efficiently operate gauss weaponry (40% less charge per shot when using a gauss weapon)",
+    "translation": "精通高斯武器的制作与高效使用 (使用高斯武器时单发耗能减少40%)",
+    "stage": 1
+  },
+  {
+    "key": "Bag_Camelbak",
+    "original": "======Original Text Missing====",
+    "translation": "Camelbak三开背包",
+    "stage": 2
+  },
+  {
+    "key": "Bag_CamelbakLeftHand",
+    "original": "======Original Text Missing====",
+    "translation": "Camelbak背包 (左手)",
+    "stage": 2
+  },
+  {
+    "key": "Bag_CamelbakRightHand",
+    "original": "======Original Text Missing====",
+    "translation": "Camelbak背包 (右手)",
+    "stage": 2
+  },
+  {
+    "key": "Bag_Paratus",
+    "original": "======Original Text Missing====",
+    "translation": "3V Gear战备背包",
+    "stage": 2
+  },
+  {
+    "key": "Bag_ParatusRightHand",
+    "original": "======Original Text Missing====",
+    "translation": "3V背包 (右手)",
+    "stage": 2
+  },
+  {
+    "key": "Bag_Slingbag",
+    "original": "======Original Text Missing====",
+    "translation": "战术胸挂包",
+    "stage": 2
+  },
+  {
+    "key": "Bag_SlingbagFront",
+    "original": "======Original Text Missing====",
+    "translation": "前挂战术胸包",
+    "stage": 2
+  },
+  {
+    "key": "Bag_SlingbagLeftHand",
+    "original": "======Original Text Missing====",
+    "translation": "战术胸包 (左手)",
+    "stage": 2
+  },
+  {
+    "key": "Bag_SlingbagRightHand",
+    "original": "======Original Text Missing====",
+    "translation": "战术胸包 (右手)",
+    "stage": 2
+  }
+]

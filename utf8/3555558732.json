@@ -1,0 +1,338 @@
+[
+  {
+    "key": "Fluid_Container_BottleMachineOil",
+    "original": "Machine Oil Bottle",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Fluid_Name_MachineOil",
+    "original": "Machine Oil",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.MachineOilBottle",
+    "original": "Machine Oil Bottle",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_ActionTimeMultiplier_tooltip",
+    "original": "Scales the time to do actions using the machines.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_MachineOilFindMultiplier",
+    "original": "Machine Oil Find Multiplier",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_MachineOilFindMultiplier_tooltip",
+    "original": "Multiplies how often Machine Oil is found from loot and other sources.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_MachineUtils",
+    "original": "Machine Utils",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_MaintenanceXpMultiplier_tooltip",
+    "original": "Scales Maintenance experience gained from machines operations.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_ITEM_TAG_HAMMER_NAME",
+    "original": "Hammer",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_ITEM_TAG_HEAVY_THREAD_NAME",
+    "original": "Heavy Thread",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_ITEM_TAG_SCISSORS_NAME",
+    "original": "Scissors",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_ITEM_TAG_SCREWDRIVER_NAME",
+    "original": "Screwdriver",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_ITEM_TAG_SHARP_KNIFE_NAME",
+    "original": "Sharp Knife",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_ITEM_TAG_THREAD_NAME",
+    "original": "Thread",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_ITEM_TAG_TWEEZERS_NAME",
+    "original": "Tweezers",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_ITEM_TAG_TWINE_NAME",
+    "original": "Twine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_MENU_ENTRY_BLUNT_CHANCE_FMT",
+    "original": "[%.1f%% blunt chance] ",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_MENU_ENTRY_BREAK_CHANCE_FMT",
+    "original": "[%.1f%% break chance] ",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_MENU_ENTRY_CAN_BE_REPAIRED_FMT",
+    "original": "Can be repaired! [%.2f%%]",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_MENU_ENTRY_CAN_FIX_FMT",
+    "original": "Can fix %.2f [%.2f%%]! ",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_MENU_ENTRY_CAN_FIX_WITH_BONUS_FMT",
+    "original": "Can fix %.2f [%.2f%% + %.2f%%]! ",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_MENU_ENTRY_NEED_MIN_DAMAGE_FMT",
+    "original": "Need at least %.2f%% damaged to fix! ",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_MENU_ENTRY_NO_NEED_TO_REPAIR_100",
+    "original": "No need to repair! [100.00%]",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_MENU_ENTRY_REPAIR_WITH_FMT",
+    "original": "Repair with %s",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_MENU_ENTRY_REQUIRED_ITEM_QTY_FMT",
+    "original": "Required %s %d ",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_EQUIPPABLE_PART_EDITOR_ADD_EQUIPPABLE_PARTS_PROMPT",
+    "original": "Add %s to sewing machine!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_EQUIPPABLE_PART_EDITOR_EQUIPPABLE_PART_LABEL",
+    "original": "%s:",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_EQUIPPABLE_PART_EDITOR_NO_EQUIPPABLE_PART",
+    "original": "No %s",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_MSG_CANT_CRAFT_NOW",
+    "original": "Can't craft at the moment.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_MSG_CHANCE_DAMAGE_EQUIPPABLE_PARTS_FMT",
+    "original": "%.2f%% chance to damage a %s. ",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_MSG_CHANCE_DAMAGE_MACHINE_FMT",
+    "original": "%s%.2f%% chance to damage the machine.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_MSG_CURRENT_AMOUNT_FMT",
+    "original": "Current amount of %.5fml.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_MSG_EQUIPPABLE_PARTS_DAMAGED",
+    "original": "%s damaged!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_MSG_GAIN_XP_FMT",
+    "original": "Gain %.2f %s XP.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_MSG_HAS_OIL_NEEDS_FMT",
+    "original": "Has %.5fml oil, needs %.5fml.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_MSG_ITEM_BLUNTED_FMT",
+    "original": "%s blunted!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_MSG_ITEM_DAMAGED_FMT",
+    "original": "%s damaged!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_MSG_MACHINE_DAMAGED",
+    "original": "Sewing machine damaged!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_MSG_NEEDS_EQUIPPABLE_PARTS",
+    "original": "Machine needs a %s to operate!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_MSG_NEEDS_POWER",
+    "original": "Machine needs power to operate!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_MSG_NOT_ENOUGH_OIL_FMT",
+    "original": "Not enough machine oil. Has %.5fml, needs %.5fml.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_MSG_REQUIRES_LEVEL_FMT",
+    "original": "Need %s Level %d to operate!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_MSG_TOO_DAMAGED",
+    "original": "Machine too damaged to operate!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_MSG_WILL_CONSUME_OIL_FMT",
+    "original": "Will consume %.5fml of machine oil.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_STATUS_TAB_CANNOT_OPERATE_WITH_LEVEL_FMT",
+    "original": "Cannot operate with %s Level %d!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_STATUS_TAB_CAN_OPERATE_WITH_LEVEL_FMT",
+    "original": "Can operate with %s Level %d!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_STATUS_TAB_CONDITION_LABEL",
+    "original": "Condition:",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_STATUS_TAB_DOES_NOT_NEED_POWER",
+    "original": "Does not need power to operate!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_STATUS_TAB_GLOBAL_EFFICIENCY_LABEL",
+    "original": "Global Efficiency:",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_STATUS_TAB_HAS_POWER",
+    "original": "Has power to operate!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_STATUS_TAB_MACHINE_OIL_LABEL",
+    "original": "Machine Oil:",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_STATUS_TAB_NEED_POWER",
+    "original": "Need power to operate!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_STATUS_TAB_NOT_WORKING_TAG",
+    "original": "[Machine is not working]",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_STATUS_TAB_NO_SKILL_REQUIREMENT",
+    "original": "No skill requirement to operate!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_STATUS_TAB_POWER_AND_OPERATION_HEADER",
+    "original": "Power & Operation",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_OGRIMMACHINES_UI_WINDOW_TITLE",
+    "original": "Machine Info [%s]",
+    "translation": "",
+    "stage": 0
+  }
+]

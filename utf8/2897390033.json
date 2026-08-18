@@ -1,0 +1,458 @@
+[
+  {
+    "key": "IGUI_VehicleName97bushAmbulance",
+    "original": "'97 Bushmaster Ambulance",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehicleName97bushmaster",
+    "original": "'97 Bushmaster",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartBUSHAmmoCabinet",
+    "original": "Ammo Cabinet",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartBUSHBullbar",
+    "original": "Bullbar",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartBUSHCanFive",
+    "original": "Side Can 5",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartBUSHCanFour",
+    "original": "Side Can 4",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartBUSHCanOne",
+    "original": "Side Can 1",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartBUSHCanThree",
+    "original": "Side Can 3",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartBUSHCanTwo",
+    "original": "Side Can 2",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartBUSHFenderLeft",
+    "original": "Left Rear Fender",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartBUSHFenderRight",
+    "original": "Right Rear Fender",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartBUSHFloor",
+    "original": "Vehicle Floor",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartBUSHMedicCabinet",
+    "original": "Medicine Cabinet",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartBUSHRoofCrates",
+    "original": "Roof Storage",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartBUSHSpareRight",
+    "original": "Spare Tire Right",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartBUSHSpareRoof",
+    "original": "Spare Tire Roof",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartBUSHStorageLeft",
+    "original": "Left Side Storage",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartBUSHStorageRight",
+    "original": "Right Side Storage",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartBUSHStorageSpare",
+    "original": "Spare Tire Bottom",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartGunner",
+    "original": "Gunner Sling Seat",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartSeatCrew1",
+    "original": "Crew Seat 1",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartSeatCrew2",
+    "original": "Crew Seat 2",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartSeatCrew3",
+    "original": "Crew Seat 3",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartSeatCrew4",
+    "original": "Crew Seat 4",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartSeatCrew5",
+    "original": "Crew Seat 5",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartSeatCrew6",
+    "original": "Crew Seat 6",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartSeatCrew7",
+    "original": "Crew Seat 7",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartSeatCrew8",
+    "original": "Crew Seat 8",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartSeatDriver",
+    "original": "Driver Seat",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartSeatStretcher",
+    "original": "Stretcher",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartSeatSupport",
+    "original": "Support Seat",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartStorageLid1",
+    "original": "Left Fender Storage Lid",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartStorageLid2",
+    "original": "Right Fender Storage Lid",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartStorageLid3",
+    "original": "Right Side Storage Lid",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehiclePartTrunkHatch",
+    "original": "Roof Hatch",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.97BushBullbarSAS",
+    "original": "Bushmaster SAS Bullbar",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.97BushDoor2",
+    "original": "Bushmaster Door",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.97BushEngineDoor2",
+    "original": "Bushmaster Hood",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.97BushFrontSideWindow2",
+    "original": "Bushmaster Front Side Window",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.97BushGasTank2",
+    "original": "Bushmaster Gas Tank",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.97BushHatch2",
+    "original": "Bushmaster Hatch",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.97BushLeftFender0",
+    "original": "Bushmaster Left Fender",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.97BushLeftStorage0",
+    "original": "Bushmaster Left Storage",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.97BushMudflaps",
+    "original": "Bushmaster Mudflaps",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.97BushRightFender0",
+    "original": "Bushmaster Right Fender",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.97BushRightStorage0",
+    "original": "Bushmaster Right Storage",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.97BushRoofStorage0",
+    "original": "Bushmaster Roof Crates",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.97BushSideWindow2",
+    "original": "Bushmaster Side Window",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.97BushStorageLidLarge",
+    "original": "Bushmaster Large Storage Lid",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.97BushStorageLidSmall",
+    "original": "Bushmaster Small Storage Lid",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.97BushWindshield2",
+    "original": "Bushmaster Windshield",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.97BushWindshieldRear2",
+    "original": "Bushmaster Rear Windshield",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.97BushmasterGunnerSeat",
+    "original": "Bushmaster Gunner Sling Seat",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.97BushmasterMagazine",
+    "original": "Bushmaster Auto Manual",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.97BushmasterSeat",
+    "original": "Bushmaster Seat",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_97bushmaster.MakeDoor",
+    "original": "Make 97 Bushmaster Door",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_97bushmaster.MakeFrontBullbar",
+    "original": "Make 97 Bushmaster Front Bullbar",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_97bushmaster.MakeFrontSideWindow",
+    "original": "Make 97 Bushmaster Front Side Window",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_97bushmaster.MakeFrontWindshield",
+    "original": "Make 97 Bushmaster Front Windshield",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_97bushmaster.MakeGastank",
+    "original": "Make 97 Bushmaster Gastank",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_97bushmaster.MakeGunnerSeat",
+    "original": "Make 97 Bushmaster Gunner Seat",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_97bushmaster.MakeHatch",
+    "original": "Make 97 Bushmaster Hatch",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_97bushmaster.MakeHood",
+    "original": "Make 97 Bushmaster Hood",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_97bushmaster.MakeLargeStorageLid",
+    "original": "Make 97 Bushmaster Large Storage Lid",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_97bushmaster.MakeLeftFender",
+    "original": "Make 97 Bushmaster Left Fender",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_97bushmaster.MakeLeftStorage",
+    "original": "Make 97 Bushmaster Left Storage",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_97bushmaster.MakeMudflaps",
+    "original": "Make 97 Bushmaster Mudflaps",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_97bushmaster.MakeRearWindshield",
+    "original": "Make 97 Bushmaster Rear Windshield",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_97bushmaster.MakeRightFender",
+    "original": "Make 97 Bushmaster Right Fender",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_97bushmaster.MakeRightStorage",
+    "original": "Make 97 Bushmaster Right Storage",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_97bushmaster.MakeRoofCrates",
+    "original": "Make 97 Bushmaster Roof Crates",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_97bushmaster.MakeSeat",
+    "original": "Make 97 Bushmaster Seat",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_97bushmaster.MakeSideWindow",
+    "original": "Make 97 Bushmaster Side Window",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_97bushmaster.MakeSmallStorageLid",
+    "original": "Make 97 Bushmaster Small Storage Lid",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_DAMN_AllowBushmasterSpawns",
+    "original": "Enable preset '97 ADI Bushmaster spawns",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_CraftCat_Carpentry",
+    "original": "Carpentry",
+    "translation": "",
+    "stage": 0
+  }
+]

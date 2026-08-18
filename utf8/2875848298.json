@@ -1,0 +1,290 @@
+[
+  {
+    "key": "ContextMenu_CS_Equip",
+    "original": "Equip ",
+    "translation": "装备",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Pry_open",
+    "original": "Pry Open",
+    "translation": "撬开",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_WashEquippedOnly",
+    "original": "Equipped Only ",
+    "translation": "仅已装备",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_WashUnequippedOnly",
+    "original": "Unequipped Only ",
+    "translation": "仅未装备",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_WashWeaponsOnly",
+    "original": "Weapons Only ",
+    "translation": "仅武器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Pry_fail",
+    "original": "It won't give in. I can try again... ",
+    "translation": "它还是不动.我可以再试一次...",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CleanBandageWithAlcohol",
+    "original": "Clean Bandage With Alcohol",
+    "translation": "用酒精清洁绷带",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CutSheetWithClothes",
+    "original": "Cut Sheet With Clothes",
+    "translation": "将衣服切成布条",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Empty-Bag",
+    "original": "Pour on ground",
+    "translation": "倒在地上",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Empty-Sack",
+    "original": "Pour on ground",
+    "translation": "倒在地上",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense",
+    "original": "Common Sense",
+    "translation": "常识",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_ColorFilter",
+    "original": "Color Filter",
+    "translation": "颜色过滤器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_ColorFilter_tooltip",
+    "original": "Toggles friendly User Interface colors for those affected by color blindness. ",
+    "translation": "切换对色盲用户友好的用户界面颜色.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_GunStats",
+    "original": "Gun Stats",
+    "translation": "枪支状态",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_GunStats_tooltip",
+    "original": "Toggles a custom User Interface that displays a gun's ammunition type, current ammo, state, etc. when one is equipped. ",
+    "translation": "切换自定义用户界面,当装备枪支时显示其弹药类型、当前弹药、状态等信息.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_OC_DisableLoot",
+    "original": "Disable Loot (Obvious Collecting)",
+    "translation": "禁用战利品 (明显收集)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_OC_DisableLoot_tooltip",
+    "original": "Toggles whether removing obvious stuff off the ground such as twigs, rocks, weeds, bushes, etc. will grant the Player the item they just removed. ",
+    "translation": "切换从地上移除明显物品 (如树枝、石头、杂草、灌木等) 时是否会给予玩家该物品.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_OC_LootMultiplier",
+    "original": "Loot Multiplier (Obvious Collecting)",
+    "translation": "战利品倍数 (明显收集)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_OC_LootMultiplier_tooltip",
+    "original": "Multiplies the amount of loot the Player receives when picking obvious stuff off the ground.",
+    "translation": "乘以玩家从地上拾取明显物品时获得的战利品数量.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_ObviousCollecting",
+    "original": "Obvious Collecting",
+    "translation": "明显收集",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_ObviousCollecting_tooltip",
+    "original": "Toggles the ability to pick up obvious stuff off the ground, such as twigs, rocks, weeds, bushes, etc. ",
+    "translation": "切换玩家是否可以从地上拾取明显的物品,如树枝、石头、杂草、灌木等.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_PryAllDoors",
+    "original": "Pry All Doors",
+    "translation": "撬开所有门",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_PryAllDoors_tooltip",
+    "original": "Toggles whether all doors can be pried open or not.<br>By default, reinforced doors (Prison doors, metal grid doors, etc.) cannot be pried open up unless the Player has a Strength level equal to or higher than the Min. Reinforced Door Level. ",
+    "translation": "切换是否所有门都可以被撬开.<br>默认情况下,加固门 (如监狱门、金属栅栏门等) 无法被撬开,除非玩家的力量等级等于或高于最低加固门等级.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_PryBuildingDoors",
+    "original": "Pry Building Doors",
+    "translation": "撬开建筑门",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_PryBuildingDoors_tooltip",
+    "original": "Toggles whether Players can pry open building doors, such as doors on houses, apartments, etc. ",
+    "translation": "切换玩家是否可以撬开建筑门,如房屋、公寓等门的.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_PryGarageDoors",
+    "original": "Pry Garage Doors",
+    "translation": "撬开车库门",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_PryGarageDoors_tooltip",
+    "original": "Toggles whether Players can pry open garage doors. ",
+    "translation": "切换玩家是否可以撬开车库门.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_PrySafeDoors",
+    "original": "Pry Safe Doors",
+    "translation": "撬开保险门",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_PrySafeDoors_tooltip",
+    "original": "Toggles whether Players can pry open reinforced doors (Prison doors, metal grid doors, etc.)<br>These doors cannot be pried open unless the Player has a Strength level equal to or higher than the Min. Reinforced Door Level. ",
+    "translation": "切换玩家是否可以撬开加固门 (如监狱门、金属栅栏门等) .<br>这些门无法被撬开,除非玩家的力量等级等于或高于最低加固门等级.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_PryVehicleDoors",
+    "original": "Pry Vehicle Doors",
+    "translation": "撬开车辆门",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_PryVehicleDoors_tooltip",
+    "original": "Toggles whether Players can pry open vehicle doors. ",
+    "translation": "切换玩家是否可以撬开车辆门.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_PryWindows",
+    "original": "Pry Windows",
+    "translation": "撬开窗户",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_PryWindows_tooltip",
+    "original": "Toggles whether Players can pry open building windows, such as windows on houses, apartments, etc. ",
+    "translation": "切换玩家是否可以撬开建筑窗户,如房屋、公寓等窗户.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_PryingChanceMultiplier",
+    "original": "Prying Chance Multiplier",
+    "translation": "撬开几率倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_PryingChanceMultiplier_tooltip",
+    "original": "Determines the difficulty of prying open objects with a crowbar.<br>A higher multiplier makes it more difficult to pry open objects successfully, while a lower multiplier makes it easier.<br>0 = Always Succeed.<br>1 = Default Difficulty.<br>5 = Highest Difficulty.",
+    "translation": "确定使用撬棍撬开物体的难度.<br>较高的倍数会使得撬开物体更困难,较低的倍数则更容易.<br>0 = 总是成功.<br>1 = 默认难度.<br>5 = 最高难度.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_PryingMechanic",
+    "original": "Crowbar Mechanic",
+    "translation": "撬棍机制",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_PryingMechanic_tooltip",
+    "original": "Toggles whether Players can pry open doors, windows, etc. using a Crowbar. ",
+    "translation": "切换玩家是否可以使用撬棍撬开门窗等.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_ReinforcedDoorLevel",
+    "original": "Min. Reinforced Door Level",
+    "translation": "最低加固门等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_ReinforcedDoorLevel_tooltip",
+    "original": "Determines the Minimum level of Strength at which Players can pry open reinforced doors (Prison doors, metal grid doors, etc.)",
+    "translation": "确定玩家可以撬开加固门 (如监狱门、金属栅栏门等) 所需的最低力量等级.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_ShatterVehicleWindows",
+    "original": "Shatter Vehicle Windows",
+    "translation": "车辆窗户破碎",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_ShatterVehicleWindows_tooltip",
+    "original": "Determines whether Players can accidentally smash Vehicle door windows when failing to pry them open.<br>If enabled, this can happen at random (Based on the Window Shatter Chance setting). ",
+    "translation": "确定玩家在撬开车辆门失败时是否可能意外打碎车窗.<br>如果启用,这种情况可能会随机发生 (基于窗户破碎几率设置) .",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_WindowShatterChance",
+    "original": "Window Shatter Chance",
+    "translation": "窗户破碎几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CommonSense_WindowShatterChance_tooltip",
+    "original": "Determines the chance of breaking the glass of a window when a Player fails an attempt to pry it open. ",
+    "translation": "确定玩家试图撬开窗户失败时玻璃破碎的几率.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_CS_CantPryOpenRDoor",
+    "original": "This door is too tough for you to pry open. You require level %s Strength. ",
+    "translation": "这扇门对你来说太坚固了,无法撬开.你需要等级 %s 的力量.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_CS_CantPryOpenWindow",
+    "original": "This window must be barricaded or blocked. It'd be useless to try to force it open. ",
+    "translation": "这扇窗户可能被封锁或挡住了.强行打开是没用的.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_CS_PryOpenDoor",
+    "original": "Attempt to force this Door open. Burglars are great at this! ",
+    "translation": "尝试强制打开这扇门.盗贼擅长这个！",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_CS_PryOpenWindow",
+    "original": "Attempt to force this Window open. Keep in mind, there is a chance you will break the glass! ",
+    "translation": "尝试强制打开这扇窗户.请注意,有可能会打破玻璃！",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Medical",
+    "original": "Medical",
+    "translation": "",
+    "stage": 0
+  }
+]

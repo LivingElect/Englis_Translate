@@ -1,0 +1,440 @@
+[
+  {
+    "key": "ContextMenu_ElectricWeapon_ActivateMode",
+    "original": "Activate",
+    "translation": "开启电击模式",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ElectricWeapon_AddBattery",
+    "original": "Insert Battery",
+    "translation": "安装电池",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ElectricWeapon_DeactivateMode",
+    "original": "Deactivate",
+    "translation": "关闭电击模式",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ElectricWeapon_NoBattery",
+    "original": "No battery is available",
+    "translation": "没有电池可安装",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ElectricWeapon_RemoveBattery",
+    "original": "Remove Battery",
+    "translation": "取出电池",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ElectricWeapon_Repair",
+    "original": "Repair Circuit",
+    "translation": "电路维修",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ElectricWeapon_Circuit_Repairing",
+    "original": "Repairing Circuit",
+    "translation": "修复电路中",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ElectricWeapon_Inserting_Battery",
+    "original": "Inserting Battery",
+    "translation": "插入电池中",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ElectricWeapon_Lock",
+    "original": "Unlock",
+    "translation": "解锁位置",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ElectricWeapon_RemovingBattery",
+    "original": "Removing Battery",
+    "translation": "移除电池中",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ElectricWeapon_Unlock",
+    "original": "Lock",
+    "translation": "锁定位置",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Car_Battery_Sledge",
+    "original": "Car Battery Maul",
+    "translation": "汽车电池重锤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cleaver_Axe",
+    "original": "Cleaver Axe",
+    "translation": "砍肉刀斧头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Dagger_HandAxe",
+    "original": "Dagger Hatchet",
+    "translation": "匕首手斧",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Dagger_Trident",
+    "original": "Dagger Trident",
+    "translation": "匕首三叉戟",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Electric_Axe",
+    "original": "Electric Axe",
+    "translation": "电斧",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Electric_Baseball_Bat",
+    "original": "Electric Spiked Baseball Bat",
+    "translation": "电钉刺棒球棍",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Electric_Machete",
+    "original": "Electric Machete",
+    "translation": "电砍刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Electric_Mosquito_Swatter",
+    "original": "Electric Mosquito Swatter",
+    "translation": "电蚊拍",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Electric_RailSpike_Spear",
+    "original": "Electric RailSpike Spear",
+    "translation": "轨道钉电矛",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Electric_Shovel",
+    "original": "Electric Shovel",
+    "translation": "电铁铲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Electric_Sword",
+    "original": "Electric Sword",
+    "translation": "电剑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Fire_Extinguisher_Sledge",
+    "original": "Extinguisher Maul",
+    "translation": "灭火器重锤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Keychain_Screwdriver",
+    "original": "Keychain Screwdriver",
+    "translation": "钥匙扣螺丝刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MadEngineerMag",
+    "original": "Mad Engineer's Diary",
+    "translation": "电工狂人日记",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Nail_ShortSword",
+    "original": "Nail-Spiked ShortSword",
+    "translation": "钉刺短剑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pipe_Wrench_Axe",
+    "original": "Pipe Wrench Hatchet",
+    "translation": "管钳手斧",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RailSpike_Spear",
+    "original": "RailSpike Spear",
+    "translation": "轨道钉矛",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Saw_Blade_Claw",
+    "original": "Saw Blade Claw",
+    "translation": "锯片爪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Saw_Bolt_Cutters",
+    "original": "Saw Blade Bolt Cutters",
+    "translation": "锯片断线钳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WeaponsEncyclopediaMag",
+    "original": "Hollywood Weapons Encyclopedia",
+    "translation": "好莱坞武器百科",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Wrench_Knife",
+    "original": "Wrench Knife",
+    "translation": "扳手小刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Zulu_Short_Spear",
+    "original": "Zulu Short Spear",
+    "translation": "祖鲁短矛",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCarBatterySledge",
+    "original": "Craft Car Battery Maul",
+    "translation": "制作 汽车电池重锤",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCleaverAxe",
+    "original": "Craft Cleaver Axe",
+    "translation": "制作 砍肉刀斧头",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeDaggerHandAxe",
+    "original": "Craft Dagger Hatchet",
+    "translation": "制作 匕首手斧",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeDaggerTrident",
+    "original": "Craft Dagger Trident",
+    "translation": "制作 匕首三叉戟",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeElectricAxe",
+    "original": "Craft Electric Axe",
+    "translation": "制作 电斧",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeElectricBaseballBat",
+    "original": "Craft Electric Spiked Baseball Bat",
+    "translation": "制作 电钉刺棒球棍",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeElectricMachete",
+    "original": "Craft Electric Machete",
+    "translation": "制作 电砍刀",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeElectricMosquitoSwatter",
+    "original": "Craft Electric Mosquito Swatter",
+    "translation": "制作 电蚊拍",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeElectricRailSpikeSpear",
+    "original": "Craft Electric RailSpike Spear",
+    "translation": "制作 轨道钉电矛",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeElectricShovel",
+    "original": "Craft Electric Shovel",
+    "translation": "制作 电铁铲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeElectricSword",
+    "original": "Craft Electric Sword",
+    "translation": "制作 电剑",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeFireExtinguisherSledge",
+    "original": "Craft Extinguisher Maul",
+    "translation": "制作 灭火器重锤",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeKeychainScrewdriver",
+    "original": "Craft Keychain Screwdriver",
+    "translation": "制作 钥匙扣螺丝刀",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeNailShortSword",
+    "original": "Craft Nail-Spiked Shortsword",
+    "translation": "制作 钉刺短剑",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePipeWrenchAxe",
+    "original": "Craft Pipe Wrench Hatchet",
+    "translation": "制作 管钳手斧",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeRailSpikeSpear",
+    "original": "Craft RailSpike Spear",
+    "translation": "制作 轨道钉矛",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSawBladeClaw",
+    "original": "Craft Saw Blade Claw",
+    "translation": "制作 锯片爪",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSawBoltCutters",
+    "original": "Craft Saw Blade Bolt Cutters",
+    "translation": "制作 锯片断线钳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeWrenchKnife",
+    "original": "Craft Wrench Knife",
+    "translation": "制作 扳手小刀",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeZuluShortSpear",
+    "original": "Craft Zulu Short Spear",
+    "translation": "制作 祖鲁短矛",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ElectricWeapon",
+    "original": "MadCrafter Setting",
+    "translation": "电击武器与更多改装",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ElectricWeapon_MalfunctionFactor",
+    "original": "Malfunction Factor",
+    "translation": "电击武器故障系数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ElectricWeapon_MalfunctionFactor_tooltip",
+    "original": "Adjust the Malfunction Factor of Electrified Weapons.\\n Higher values increase malfunction chances.",
+    "translation": "调整电击武器故障系数。\\n数字越大越容易故障",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ElectricWeapon_PowerConsumptionFactor",
+    "original": "Battery Consumption Factor",
+    "translation": "电池消耗系数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ElectricWeapon_PowerConsumptionFactor_tooltip",
+    "original": "Adjust the battery consumption rate of electrified weapons.\\n The higher the number, the faster the power drains.",
+    "translation": "调整电击武器的电量消耗速度。\\n数字越大越耗电",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ElectricWeapon_Charge",
+    "original": "Power Level: ",
+    "translation": "电量: ",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ElectricWeapon_MalfunctionRisk",
+    "original": "Malfunction Risk: ",
+    "translation": "故障风险: ",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ElectricWeapon_NeedEquipped",
+    "original": "Danger! Can't activate in container.",
+    "translation": "危险!不能在容器内激活.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ElectricWeapon_Status_Malfunctioning",
+    "original": "The circuit has failed and needs repair.",
+    "translation": "电路已故障，需要维修！",
+    "stage": 1
+  },
+  {
+    "key": "UI_ElectricWeapon_BatteryInstalled_WithCharge",
+    "original": " installed! Current Charge: %1%",
+    "translation": "已安装！当前电量: %1%",
+    "stage": 1
+  },
+  {
+    "key": "UI_ElectricWeapon_BatteryRemoved_WithCharge",
+    "original": "Battery Removed.",
+    "translation": "电池已移除.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ElectricWeapon_Battery_Empty",
+    "original": "Battery is out of Charge.",
+    "translation": "电池耗尽！",
+    "stage": 1
+  },
+  {
+    "key": "UI_ElectricWeapon_Malfunction",
+    "original": "Circuit Fault.",
+    "translation": "电路已故障.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ElectricWeapon_Mode_Off",
+    "original": "Deactivated.",
+    "translation": "电击模式：关闭.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ElectricWeapon_Mode_On",
+    "original": "Activated.",
+    "translation": "电击模式：开启.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ElectricWeapon_Need_Repair",
+    "original": "Circuit needs repair.",
+    "translation": "需要修复电路.",
+    "stage": 1
+  },
+  {
+    "key": "UI_ElectricWeapon_No_Battery",
+    "original": "No Battery Available",
+    "translation": "没有电力供应！",
+    "stage": 1
+  },
+  {
+    "key": "UI_ElectricWeapon_Repaired",
+    "original": "Circuit has been restored.",
+    "translation": "电路已修复.",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_ElectricWeapon",
+    "original": "Mad Crafter",
+    "translation": "Mad Crafted",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_ElectricWeapon_ToggleMode",
+    "original": "Toggle Mode KeyBind",
+    "translation": "切换电击模式按键设置",
+    "stage": 1
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "key": "ClothesLine",
+    "original": "ClothesLine",
+    "translation": "晾衣绳",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_AddLine",
+    "original": "Add Wire",
+    "translation": "添加晾衣绳",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RemoveLine",
+    "original": "Remove Wire",
+    "translation": "移除晾衣绳",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_clothesHorse",
+    "original": "Clothes Horse",
+    "translation": "晾衣架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_clothesLineEnd",
+    "original": "Clothes Line End",
+    "translation": "晾衣绳末端",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_clothesLineMiddle",
+    "original": "Clothes Line Middle",
+    "translation": "晾衣绳中部",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CL_clothingHorse.closedClotheshorse",
+    "original": "Folded Clothes Horse",
+    "translation": "晾衣架 (折叠式)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CL_clothingHorse.openClotheshorse",
+    "original": "Clothes Horse",
+    "translation": "晾衣架",
+    "stage": 1
+  },
+  {
+    "key": "Metal_Clothesline",
+    "original": "ClothesLine",
+    "translation": "晾衣绳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_craft_clothes_horse",
+    "original": "craft clothes horse",
+    "translation": "制作晾衣架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_fold_clothes_horse",
+    "original": "fold clothes horse",
+    "translation": "折叠晾衣架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_unfold_clothes_horse",
+    "original": "unfold clothes horse",
+    "translation": "展开晾衣架",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_AddLine",
+    "original": "Not Enough Wire",
+    "translation": "晾衣绳不足",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BuildingMenuObj_ClothesHorse",
+    "original": "Clothes Horse",
+    "translation": "晾衣架",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BuildingMenuObj_ClothesLines",
+    "original": "Clothes Line",
+    "translation": "晾衣绳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ClothesHorse",
+    "original": "It's a horse, for clothes!",
+    "translation": "这是给衣服骑的马！",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ClothesLines",
+    "original": "Hang your clothes on it, or don't",
+    "translation": "可以把衣服晾在上面，或者不晾",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_craft_ClotheslineDesc",
+    "original": "For Drying Clothes",
+    "translation": "用于晾晒衣物",
+    "stage": 1
+  }
+]

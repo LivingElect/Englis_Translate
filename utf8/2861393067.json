@@ -1,0 +1,596 @@
+[
+  {
+    "key": "ItemName_INMS_CE.BandanaTopShort_Camo",
+    "original": "Short BandanaTop Camo",
+    "translation": "短款头巾上衣 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.BandanaTopShort_White",
+    "original": "Short BandanaTop",
+    "translation": "短款头巾上衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.BandanaTop_Camo",
+    "original": "BandanaTop Camo",
+    "translation": "头巾上衣 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.BandanaTop_White",
+    "original": "BandanaTop",
+    "translation": "头巾上衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.ChainTopLong_Trans_Black",
+    "original": "Top with Chain Trans.",
+    "translation": "长款链饰上衣 透明",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.ChainTopLong_Trans_Lace_Black",
+    "original": "Top with Chain Trans. Lace",
+    "translation": "长款链饰上衣 透明蕾丝",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.ChainTopNoArms_Camo",
+    "original": "Top with Chain Camo",
+    "translation": "无袖链饰上衣 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.ChainTopNoArms_White",
+    "original": "Top with Chain",
+    "translation": "无袖链饰上衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.CrissCrossTopNoArmsShort_Camo",
+    "original": "Short CrissCrossTop Camo",
+    "translation": "短款交叉带无袖上衣 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.CrissCrossTopNoArmsShort_White",
+    "original": "Short CrissCrossTop",
+    "translation": "短款交叉带无袖上衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.CrissCrossTopNoArms_Camo",
+    "original": "CrissCrossTop Camo",
+    "translation": "交叉带无袖上衣 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.CrissCrossTopNoArms_White",
+    "original": "CrissCrossTop",
+    "translation": "交叉带无袖上衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.CropTopNoArms_BigCutout_BoundF_Camo",
+    "original": "CropTop Bound Camo",
+    "translation": "露脐上衣 绑带 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.CropTopNoArms_BigCutout_BoundF_White",
+    "original": "CropTop Bound",
+    "translation": "露脐上衣 绑带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.CropTopNoArms_Camo",
+    "original": "Crop Top Camo",
+    "translation": "露脐上衣 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.CropTopNoArms_Camo_Skull",
+    "original": "Crop Top Skull",
+    "translation": "露脐上衣 骷髅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.CropTopNoArms_Cutout_BoundF_Camo",
+    "original": "CropTopCutout Bound Camo",
+    "translation": "露脐剪裁上衣 绑带 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.CropTopNoArms_Cutout_BoundF_White",
+    "original": "CropTopCutout Bound",
+    "translation": "露脐剪裁上衣 绑带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.CropTopNoArms_Cutout_Camo",
+    "original": "CropTopCutout Camo",
+    "translation": "露脐剪裁上衣 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.CropTopNoArms_Cutout_White",
+    "original": "CropTopCutout",
+    "translation": "露脐剪裁上衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.CropTopOneCarrier_Bound_Camo",
+    "original": "MonoStrapTop Bound Camo",
+    "translation": "单肩带露脐上衣 绑带 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.CropTopOneCarrier_Bound_White",
+    "original": "MonoStrapTop Bound",
+    "translation": "单肩带露脐上衣 绑带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.CropTopOneCarrier_Camo",
+    "original": "MonoStrapTop Camo",
+    "translation": "单肩带露脐上衣 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.CropTopOneCarrier_White",
+    "original": "MonoStrapTop",
+    "translation": "单肩带露脐上衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.CropTopRing_Camo",
+    "original": "O-RingTop Camo",
+    "translation": "环形带露脐上衣 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.CropTopRing_White",
+    "original": "O-RingTop",
+    "translation": "环形带露脐上衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.CropTop_BigCutout_BoundF_Camo",
+    "original": "Long CropTop Bound Camo",
+    "translation": "长款露脐上衣 绑带 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.CropTop_BigCutout_BoundF_White",
+    "original": "Long CropTop Bound",
+    "translation": "长款露脐上衣 绑带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.CropTop_Camo",
+    "original": "Long CropTop Camo",
+    "translation": "长款露脐上衣 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.CropTop_Camo_Skull",
+    "original": "Long CropTop Skull",
+    "translation": "长款露脐上衣 骷髅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.CropTop_Cutout_BoundF_Camo",
+    "original": "Long CropTopCutout Bound Camo",
+    "translation": "长款露脐剪裁上衣 绑带 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.CropTop_Cutout_BoundF_White",
+    "original": "Long CropTopCutout Bound",
+    "translation": "长款露脐剪裁上衣 绑带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.CropTop_Cutout_Camo",
+    "original": "Long CropTopCutout Camo",
+    "translation": "长款露脐剪裁上衣 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.CropTop_Cutout_White",
+    "original": "Long CropTopCutout",
+    "translation": "长款露脐剪裁上衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.DeepCutoutTop_Camo",
+    "original": "DeepCutoutTop Camo",
+    "translation": "深剪裁上衣 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.DeepCutoutTop_White",
+    "original": "DeepCutoutTop",
+    "translation": "深剪裁上衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.HighNeckTop_Camo",
+    "original": "HighNeckTop Camo",
+    "translation": "高领上衣 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.HighNeckTop_White",
+    "original": "HighNeckTop",
+    "translation": "高领上衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.JeansHPants_BoundS",
+    "original": "HotPants Bound",
+    "translation": "热裤 绑带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.JeansHPants_Normal",
+    "original": "HotPants",
+    "translation": "热裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.JeansHPants_Normal_Ripped",
+    "original": "HotPants Ripped",
+    "translation": "热裤 破洞",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.JeansHPants_Skull",
+    "original": "HotPantsSkull",
+    "translation": "热裤 骷髅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.JeansHPants_Skull_Ripped",
+    "original": "HotPantsSkull Ripped",
+    "translation": "热裤 骷髅 破洞",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.JeansHPants_Special_Skull",
+    "original": "HotPants Special",
+    "translation": "热裤 特别 骷髅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.JeansLong_BoundS",
+    "original": "Jeans Bound",
+    "translation": "长裤 绑带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.JeansLong_Normal",
+    "original": "JeansNormal",
+    "translation": "长裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.JeansLong_Normal_Ripped",
+    "original": "Jeans Ripped",
+    "translation": "长裤 破洞",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.JeansLong_Skull",
+    "original": "JeansSkull",
+    "translation": "长裤 骷髅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.JeansLong_Skull_Ripped",
+    "original": "JeansSkull Ripped",
+    "translation": "长裤 骷髅 破洞",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.JeansShorts_Normal",
+    "original": "JeansShortsNormal",
+    "translation": "短裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.JeansShorts_Normal_Ripped",
+    "original": "JeansShorts Ripped",
+    "translation": "短裤 破洞",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.JeansShorts_Skull",
+    "original": "JeansShortsSkull",
+    "translation": "短裤 骷髅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.JeansShorts_Skull_Ripped",
+    "original": "JeansShortsSkull Ripped",
+    "translation": "短裤 骷髅 破洞",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.NeckholderTankTopShort_Camo",
+    "original": "Short TankTop Neckh. Camo",
+    "translation": "短款挂脖背心 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.NeckholderTankTopShort_White",
+    "original": "Short TankTop Neckh.",
+    "translation": "短款挂脖背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.NeckholderTankTop_Camo",
+    "original": "TankTop Neckh. Camo",
+    "translation": "挂脖背心 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.NeckholderTankTop_White",
+    "original": "TankTop Neckh.",
+    "translation": "挂脖背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.NeckholderTopShort_Backstrap_Camo",
+    "original": "Short Top Neckh. Camo",
+    "translation": "短款挂脖上衣 背带 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.NeckholderTopShort_Backstrap_White",
+    "original": "Short Top Neckh.",
+    "translation": "短款挂脖上衣 背带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.NeckholderTop_Backstrap_Camo",
+    "original": "Top Neckh. Camo",
+    "translation": "挂脖上衣 背带 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.NeckholderTop_Backstrap_White",
+    "original": "Top Neckh.",
+    "translation": "挂脖上衣 背带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.NeckholderTop_Cutout_Camo",
+    "original": "TopCutout Neckh. Camo",
+    "translation": "挂脖剪裁上衣 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.NeckholderTop_Cutout_White",
+    "original": "TopCutout Neckh.",
+    "translation": "挂脖剪裁上衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.NeckholderTop_DoubleStrap_Camo",
+    "original": "TopDoubleStrap Neckh. Camo",
+    "translation": "双肩带挂脖上衣 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.NeckholderTop_DoubleStrap_White",
+    "original": "TopDoubleStrap Neckh.",
+    "translation": "双肩带挂脖上衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.OffShoulderTopShort_Camo",
+    "original": "Short OffShoulderTop Camo",
+    "translation": "短款露肩上衣 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.OffShoulderTopShort_White",
+    "original": "Short OffShoulderTop",
+    "translation": "短款露肩上衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.OffShoulderTop_Camo",
+    "original": "OffShoulderTop Camo",
+    "translation": "露肩上衣 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.OffShoulderTop_White",
+    "original": "OffShoulderTop",
+    "translation": "露肩上衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.Special_BR_Black_Red",
+    "original": "SpecialTopBound",
+    "translation": "特别上衣 绑带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.StripesTop_Camo",
+    "original": "StripesTop Camo",
+    "translation": "条纹上衣 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.StripesTop_White",
+    "original": "StripesTop",
+    "translation": "条纹上衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.TankTopShort_Camo",
+    "original": "Short TankTop Camo",
+    "translation": "短款背心 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.TankTopShort_White",
+    "original": "Short TankTop",
+    "translation": "短款背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.TankTop_BoundB_Camo",
+    "original": "TankTop Bound Camo",
+    "translation": "背心 绑带 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.TankTop_BoundB_White",
+    "original": "TankTop Bound",
+    "translation": "背心 绑带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.TankTop_Camo",
+    "original": "TankTop Camo",
+    "translation": "背心 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.TankTop_Trans_Black",
+    "original": "TankTop Trans.",
+    "translation": "背心 透明",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.TankTop_Trans_Lace_Black",
+    "original": "TankTop Trans. Lace",
+    "translation": "背心 透明蕾丝",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.TankTop_White",
+    "original": "TankTop",
+    "translation": "背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.TwistedTopNoArms_Cutout_Camo",
+    "original": "TwistedTop Camo",
+    "translation": "扭转剪裁上衣 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_INMS_CE.TwistedTopNoArms_Cutout_White",
+    "original": "TwistedTop",
+    "translation": "扭转剪裁上衣",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_INeedMoreStyle",
+    "original": "I Need More Style: Clothing Edition",
+    "translation": "我需要更多风格：服装版",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnPantsResidential",
+    "original": "Allow Pants to spawn:(Residential Buildings)",
+    "translation": "允许裤子生成： (住宅建筑)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnPantsResidential_tooltip",
+    "original": "Set this option to allow Pants spawning in Residential Buildings",
+    "translation": "设置此选项以允许裤子在住宅建筑中生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnPantsStores",
+    "original": "Allow Pants to spawn:(Clothing Stores)",
+    "translation": "允许裤子生成： (服装店)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnPantsStores_tooltip",
+    "original": "Set this option to allow Pants spawning in Clothing Stores",
+    "translation": "设置此选项以允许裤子在服装店中生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnRatePantsResidential",
+    "original": "Set the Spawnrate for the Pants in Residential Buildings",
+    "translation": "设置住宅建筑中裤子的生成率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnRatePantsResidential_tooltip",
+    "original": "Choose a number between 0 and 10 to configure the Spawnrate of the Pants. Default is: 0.01",
+    "translation": "选择一个介于0到10之间的数字来配置裤子的生成率.默认值为：0.01",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnRatePantsStores",
+    "original": "Set the Spawnrate for the Pants in ClothingStores",
+    "translation": "设置服装店中裤子的生成率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnRatePantsStores_tooltip",
+    "original": "Choose a number between 0 and 10 to configure the Spawnrate of the Pants. Default is: 0.01",
+    "translation": "选择一个介于0到10之间的数字来配置裤子的生成率.默认值为：0.01",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnRateShirtsResidential",
+    "original": "Set the Spawnrate for the Shirts in Residential Buildings",
+    "translation": "设置住宅建筑中衬衫的生成率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnRateShirtsResidential_tooltip",
+    "original": "Choose a number between 0 and 10 to configure the Spawnrate of the Shirts. Default is: 0.01",
+    "translation": "选择一个介于0到10之间的数字来配置衬衫的生成率.默认值为：0.01",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnRateShirtsStores",
+    "original": "Set the Spawnrate for the Shirts in ClothingStores",
+    "translation": "设置服装店中衬衫的生成率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnRateShirtsStores_tooltip",
+    "original": "Choose a number between 0 and 10 to configure the Spawnrate of the Shirts. Default is: 0.01",
+    "translation": "选择一个介于0到10之间的数字来配置衬衫的生成率.默认值为：0.01",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnShirtsResidential",
+    "original": "Allow Shirts to spawn:(Residential Buildings)",
+    "translation": "允许衬衫生成： (住宅建筑)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnShirtsResidential_tooltip",
+    "original": "Set this option to allow Shirts spawning in Residential Buildings",
+    "translation": "设置此选项以允许衬衫在住宅建筑中生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnShirtsStores",
+    "original": "Allow Shirts to spawn:(Clothing Stores)",
+    "translation": "允许衬衫生成： (服装店)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnShirtsStores_tooltip",
+    "original": "Set this option to allow Shirts spawning in Clothing Stores",
+    "translation": "设置此选项以允许衬衫在服装店中生成",
+    "stage": 1
+  }
+]

@@ -1,0 +1,176 @@
+[
+  {
+    "key": "AssembleLegendaryDuffelbag_Black",
+    "original": "Make Black Legendary Duffelbag",
+    "translation": "制作传奇帆布包 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "AssembleLegendaryDuffelbag_Brown",
+    "original": "Make Brown Legendary Duffelbag",
+    "translation": "制作传奇帆布包 (棕)",
+    "stage": 1
+  },
+  {
+    "key": "AssembleLegendaryDuffelbag_Green",
+    "original": "Make Green Legendary Duffelbag",
+    "translation": "制作传奇帆布包 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "AssembleLegendaryDuffelbag_Grey",
+    "original": "Make Grey Legendary Duffelbag",
+    "translation": "制作传奇帆布包 (灰)",
+    "stage": 1
+  },
+  {
+    "key": "AssembleLegendaryDuffelbag_Pink",
+    "original": "Make Pink Legendary Duffelbag",
+    "translation": "制作传奇帆布包 (粉)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LD.Bag_LegendaryDuffelbag_Black",
+    "original": "Legendary Duffel Bag (Black)",
+    "translation": "传奇帆布包 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LD.Bag_LegendaryDuffelbag_Black_LB",
+    "original": "Legendary Duffel Bag (Black)",
+    "translation": "传奇帆布包 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LD.Bag_LegendaryDuffelbag_Brown",
+    "original": "Legendary Duffel Bag (Brown)",
+    "translation": "传奇帆布包 (棕)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LD.Bag_LegendaryDuffelbag_Brown_LB",
+    "original": "Legendary Duffel Bag (Brown)",
+    "translation": "传奇帆布包 (棕)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LD.Bag_LegendaryDuffelbag_Green",
+    "original": "Legendary Duffel Bag (Green)",
+    "translation": "传奇帆布包 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LD.Bag_LegendaryDuffelbag_Green_LB",
+    "original": "Legendary Duffel Bag (Green)",
+    "translation": "传奇帆布包 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LD.Bag_LegendaryDuffelbag_Grey",
+    "original": "Legendary Duffel Bag (Grey)",
+    "translation": "传奇帆布包 (灰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LD.Bag_LegendaryDuffelbag_Grey_LB",
+    "original": "Legendary Duffel Bag (Grey)",
+    "translation": "传奇帆布包 (灰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LD.Bag_LegendaryDuffelbag_Pink",
+    "original": "Legendary Duffel Bag (Pink)",
+    "translation": "传奇帆布包 (粉)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LD.Bag_LegendaryDuffelbag_Pink_LB",
+    "original": "Legendary Duffel Bag (Pink)",
+    "translation": "传奇帆布包 (粉)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LD.LDMagLegendary",
+    "original": "How to Make a Legendary Duffel Bag",
+    "translation": "如何制作传奇帆布包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AssembleLegendaryDuffelbag_Black",
+    "original": "Assemble Legendary Duffelbag_Black",
+    "translation": "制作传奇帆布包 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AssembleLegendaryDuffelbag_Brown",
+    "original": "Assemble Legendary Duffelbag_Brown",
+    "translation": "制作传奇帆布包 (棕)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AssembleLegendaryDuffelbag_Green",
+    "original": "Assemble Legendary Duffelbag_Green",
+    "translation": "制作传奇帆布包 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AssembleLegendaryDuffelbag_Grey",
+    "original": "Assemble Legendary Duffelbag_Grey",
+    "translation": "制作传奇帆布包 (灰)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AssembleLegendaryDuffelbag_Pink",
+    "original": "Assemble Legendary Duffelbag_Pink",
+    "translation": "制作传奇帆布包 (粉)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LDO",
+    "original": "Legendary Duffel Bag",
+    "translation": "传奇帆布包",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LDO_BagCapacity",
+    "original": "Duffelbag capacity",
+    "translation": "帆布包容量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LDO_BagRunSpeedModifier",
+    "original": "Duffelbag run speed modifier",
+    "translation": "携带帆布包的速度修正",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LDO_DropLD",
+    "original": "Chance of finding Legendary Duffelbag",
+    "translation": "获得传奇帆布包的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LDO_DropLD_tooltip",
+    "original": "<RGB:0,1,0>Chance of finding Legendary Duffelbag, higher value higher probability",
+    "translation": "<RGB:0,1,0>获得传奇帆布包的概率，数值越高概率越大",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LDO_DropMLD",
+    "original": "Chance of finding Legendary Duffelbag Magazine",
+    "translation": "获得传奇帆布包手册的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LDO_DropMLD_tooltip",
+    "original": "<RGB:0,1,0>Chance of finding Legendary Duffelbag Magazine, higher value higher probability",
+    "translation": "<RGB:0,1,0>获得传奇帆布包手册的概率，数值越高概率越大",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LDO_WeightReduction",
+    "original": "Duffelbag Weight Reduction",
+    "translation": "帆布包减重",
+    "stage": 1
+  }
+]

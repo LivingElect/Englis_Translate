@@ -1,0 +1,44 @@
+[
+  {
+    "key": "ItemName_Base.SteelLadder",
+    "original": "Steel Ladder",
+    "translation": "钢制梯子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WoodenLadder",
+    "original": "Wooden Ladder",
+    "translation": "木制梯子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSteelLadder",
+    "original": "Make Steel Ladder",
+    "translation": "制作钢制梯子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeWoodenLadder",
+    "original": "Make Wooden Ladder",
+    "translation": "制作木制梯子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Steel_Ladder",
+    "original": "Make Steel Ladder",
+    "translation": "制作钢梯",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Wooden_Ladder",
+    "original": "Make Wooden Ladder",
+    "translation": "制作木梯",
+    "stage": 1
+  },
+  {
+    "key": "UI_Ladders_Climb",
+    "original": "Climb",
+    "translation": "攀爬",
+    "stage": 1
+  }
+]

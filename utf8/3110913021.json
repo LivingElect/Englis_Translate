@@ -1,0 +1,488 @@
+[
+  {
+    "key": "IGUI_VehicleName90bmwE30cabrio",
+    "original": "'90 BMW E30 Cabrio ",
+    "translation": "90款宝马E30敞篷版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90bmwE30m3",
+    "original": "'90 BMW E30 M3 ",
+    "translation": "90款宝马E30 M3运动版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90bmwE30sedan2",
+    "original": "'90 BMW E30 2-Door ",
+    "translation": "90款宝马E30双门版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90bmwE30sedan4",
+    "original": "'90 BMW E30 4-Door ",
+    "translation": "90款宝马E30四门版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90bmwE30touring",
+    "original": "'90 BMW E30 Touring ",
+    "translation": "90款宝马E30旅行版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBMWE30Roof",
+    "original": "Removable Roof",
+    "translation": "可拆卸车顶",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBMWE30RoofLid",
+    "original": "Removable Roof Lid",
+    "translation": "可拆卸车顶盖板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBMWE30RoofStorage",
+    "original": "Removable Roof Storage",
+    "translation": "可拆卸车顶储物空间",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBMWE30Roofrack",
+    "original": "Roofrack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBMWE30TrunkS",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBMWE30TrunkT",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30Bullbar",
+    "original": "90 BMW E30 Bullbar",
+    "translation": "90款宝马E30防撞杆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30BumperFront",
+    "original": "90 BMW E30 Front Bumper",
+    "translation": "90款宝马E30前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30BumperFrontA",
+    "original": "90 BMW E30 Reinforced Front Bumper",
+    "translation": "90款宝马E30加强型前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30BumperFrontM",
+    "original": "90 BMW E30 Front Bumper M",
+    "translation": "90款宝马E30 M款前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30BumperFrontMA",
+    "original": "90 BMW E30 Reinforced Front Bumper M",
+    "translation": "90款宝马E30 M款加强前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30BumperRear",
+    "original": "90 BMW E30 Rear Bumper",
+    "translation": "90款宝马E30后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30BumperRearM",
+    "original": "90 BMW E30 Rear Bumper M",
+    "translation": "90款宝马E30 M款后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30CabrioFrontDoor3",
+    "original": "90 BMW E30 Cabrio Front Door",
+    "translation": "90款宝马E30敞篷车前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30CabrioRoof3",
+    "original": "90 BMW E30 Cabrio Roof",
+    "translation": "90款宝马E30敞篷车顶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30CabrioRoofLid3",
+    "original": "90 BMW E30 Cabrio Roof Lid",
+    "translation": "90款宝马E30敞篷车顶盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30CabrioSideWindows3",
+    "original": "90 BMW E30 Cabrio Side Windows",
+    "translation": "90款宝马E30敞篷车侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30CabrioWindowArmor",
+    "original": "90 BMW E30 Cabrio Window Armor",
+    "translation": "90款宝马E30敞篷车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30EngineDoor3",
+    "original": "90 BMW E30 Hood",
+    "translation": "90款宝马E30引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30FrontSideWindow3",
+    "original": "90 BMW E30 Front Side Window",
+    "translation": "90款宝马E30前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30FrontWindowArmor",
+    "original": "90 BMW E30 Front Window Armor",
+    "translation": "90款宝马E30前车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30Magazine",
+    "original": "90 BMW E30 Auto Manual",
+    "translation": "90款宝马E30汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30RearWindshield3",
+    "original": "90 BMW E30 Rear Windshield",
+    "translation": "90款宝马E30后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30Roofrack3",
+    "original": "90 BMW Roofrack",
+    "translation": "90款宝马车顶架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30SeatFront3",
+    "original": "90 BMW E30 Front Seat",
+    "translation": "90款宝马E30前座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30SeatRear3",
+    "original": "90 BMW E30 Rear Seat",
+    "translation": "90款宝马E30后座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30SedanFrontDoor3",
+    "original": "90 BMW E30 Sedan Front Door",
+    "translation": "90款宝马E30轿车前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30SedanRearDoor3",
+    "original": "90 BMW E30 Sedan Rear Door",
+    "translation": "90款宝马E30轿车后车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30SedanRearSideWindow3",
+    "original": "90 BMW E30 Sedan Rear Side Window",
+    "translation": "90款宝马E30轿车后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30SedanRearWindowArmor",
+    "original": "90 BMW E30 Sedan Rear Window Armor",
+    "translation": "90款宝马E30轿车后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30SedanTrunkDoor3",
+    "original": "90 BMW E30 Sedan Trunk Lid",
+    "translation": "90款宝马E30轿车后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30Tire3",
+    "original": "90 BMW E30 Tire",
+    "translation": "90款宝马E30轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30TouringBackSideWindow3",
+    "original": "90 BMW E30 Touring Back Side Window",
+    "translation": "90款宝马E30旅行车尾部侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30TouringBackWindowArmor",
+    "original": "90 BMW E30 Touring Back Window Armor",
+    "translation": "90款宝马E30旅行车尾部侧窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30TouringRearDoor3",
+    "original": "90 BMW E30 Touring Rear Door",
+    "translation": "90款宝马E30旅行车后车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30TouringRearSideWindow3",
+    "original": "90 BMW E30 Touring Rear Side Window",
+    "translation": "90款宝马E30旅行车后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30TouringRearWindowArmor",
+    "original": "90 BMW E30 Touring Rear Window Armor",
+    "translation": "90款宝马E30旅行车后侧窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30TouringTrunkDoor3",
+    "original": "90 BMW E30 Touring Trunk Lid",
+    "translation": "90款宝马E30旅行车后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30Windshield3",
+    "original": "90 BMW E30 Windshield",
+    "translation": "90款宝马E30挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30WindshieldArmor",
+    "original": "90 BMW E30 Windshield Armor",
+    "translation": "90款宝马E30挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30WindshieldRearArmor",
+    "original": "90 BMW E30 Rear Windshield Armor",
+    "translation": "90款宝马E30后挡风装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30m3Spoiler3",
+    "original": "90 BMW E30 M3 Spoiler",
+    "translation": "90款宝马E30 M3尾翼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30m3TrunkDoor3",
+    "original": "90 BMW E30 M3 Trunk Lid",
+    "translation": "90款宝马E30 M3后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30mTire3",
+    "original": "90 BMW M Tire",
+    "translation": "90款宝马M系列轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30sedanSpoilerLip3",
+    "original": "90 BMW E30 Sedan Spoiler Lip",
+    "translation": "90款宝马E30轿车扰流板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90bmwE30sedanSpoilerMT3",
+    "original": "90 BMW E30 Sedan Spoiler MT2",
+    "translation": "90款宝马E30轿车MT2尾翼",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30.MakeFrontBullbar",
+    "original": "Make 90 BMW E30 Front Bullbar",
+    "translation": "制造90款宝马E30前防撞杆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30.MakeFrontSeat",
+    "original": "Make 90 BMW E30 Front Seat",
+    "translation": "制造90款宝马E30前座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30.MakeFrontSideWindow",
+    "original": "Make 90 BMW E30 Front Side Window",
+    "translation": "制造90款宝马E30前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30.MakeFrontWindowArmor",
+    "original": "Make 90 BMW E30 Front Window Armor",
+    "translation": "制造90款宝马E30前车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30.MakeFrontWindshield",
+    "original": "Make 90 BMW E30 Front Windshield",
+    "translation": "制造90款宝马E30前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30.MakeFrontWindshieldArmor",
+    "original": "Make 90 BMW E30 Front Windshield Armor",
+    "translation": "制造90款宝马E30前挡风装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30.MakeHood",
+    "original": "Make 90 BMW E30 Hood",
+    "translation": "制造90款宝马E30引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30.MakeRearSeat",
+    "original": "Make 90 BMW E30 Rear Seat",
+    "translation": "制造90款宝马E30后座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30.MakeRearWindshield",
+    "original": "Make 90 BMW E30 Rear Windshield",
+    "translation": "制造90款宝马E30后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30.MakeRearWindshieldArmor",
+    "original": "Make 90 BMW E30 Rear Windshield Armor",
+    "translation": "制造90款宝马E30后挡风装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30.MakeReinforcedBumper",
+    "original": "Make 90 BMW E30 Reinforced Bumper",
+    "translation": "制造90款宝马E30加强型保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30.MakeRoofrack",
+    "original": "Make 90 BMW E30 Roofrack",
+    "translation": "制造90款宝马E30车顶架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30.MakeTire",
+    "original": "Make 90 BMW E30 Tire",
+    "translation": "制造90款宝马E30轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30Cabrio.MakeFrontDoor",
+    "original": "Make 90 BMW E30 Cabrio Front Door",
+    "translation": "制造90款宝马E30敞篷车前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30Cabrio.MakeSideArmor",
+    "original": "Make 90 BMW E30 Cabrio Side Window Armor",
+    "translation": "制造90款宝马E30敞篷车侧窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30Cabrio.MakeSideWindows",
+    "original": "Make 90 BMW E30 Cabrio Side Windows",
+    "translation": "制造90款宝马E30敞篷车侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30Cabrio.RoofLid",
+    "original": "Make 90 BMW E30 Cabrio Roof Lid",
+    "translation": "制造90款宝马E30敞篷车顶盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30Sedan.MakeFrontDoor",
+    "original": "Make 90 BMW E30 Sedan Front Door",
+    "translation": "制造90款宝马E30轿车前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30Sedan.MakeRearDoor",
+    "original": "Make 90 BMW E30 Rear Door",
+    "translation": "制造90款宝马E30后车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30Sedan.MakeRearSideWindow",
+    "original": "Make 90 BMW E30 Sedan Rear Side Window",
+    "translation": "制造90款宝马E30轿车后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30Sedan.MakeRearWindowArmor",
+    "original": "Make 90 BMW E30 Rear Window Armor",
+    "translation": "制造90款宝马E30后车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30Sedan.MakeTrunkLid",
+    "original": "Make 90 BMW E30 Sedan Trunk Lid",
+    "translation": "制造90款宝马E30轿车后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30Touring.MakeBackSideWindow",
+    "original": "Make 90 BMW E30 Back Side Window",
+    "translation": "制造90款宝马E30旅行车尾部侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30Touring.MakeBackWindowArmor",
+    "original": "Make 90 BMW E30 Touring Back Window Armor",
+    "translation": "制造90款宝马E30旅行车尾部侧窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30Touring.MakeRearDoor",
+    "original": "Make 90 BMW E30 Touring Rear Door",
+    "translation": "制造90款宝马E30旅行车后车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30Touring.MakeRearSideWindow",
+    "original": "Make 90 BMW E30 Touring Rear Side Window",
+    "translation": "制造90款宝马E30旅行车后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30Touring.MakeRearWindowArmor",
+    "original": "Make 90 BMW E30 Touring Rear Window Armor",
+    "translation": "制造90款宝马E30旅行车后侧窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30Touring.MakeTrunkLid",
+    "original": "Make 90 BMW E30 Touring Trunk Lid",
+    "translation": "制造90款宝马E30旅行车后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30m3.MakeTire",
+    "original": "Make 90 BMW E30 Tire",
+    "translation": "制造90款宝马E30 M3轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90bmwE30m3.MakeTrunkLid",
+    "original": "Make 90 BMW E30 M3 Trunk Lid",
+    "translation": "制造90款宝马E30 M3后备箱盖",
+    "stage": 1
+  }
+]

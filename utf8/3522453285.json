@@ -1,0 +1,218 @@
+[
+  {
+    "key": "ItemName_Base.Spiffo",
+    "original": "Spiffo",
+    "translation": "斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SpiffoBig",
+    "original": "Big Spiffo",
+    "translation": "巨型斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.AlienSpiffo",
+    "original": "Alien Spiffo",
+    "translation": "外星斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.BanditSpiffo",
+    "original": "Bandit Spiffo",
+    "translation": "土匪斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.BatmanSpiffo",
+    "original": "BatSpiff",
+    "translation": "蝙蝠斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.BunyanSpiffo",
+    "original": "Paul Bunyan Spiffo",
+    "translation": "保罗班扬斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.DarthSpiffo",
+    "original": "Darth Spiffo",
+    "translation": "达斯·斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.DoctorSpiffo",
+    "original": "Doctor Spiffo",
+    "translation": "医生斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.EyepatchSpiffo",
+    "original": "Eyepatch Spiffo",
+    "translation": "独眼斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.FrankenSpiffo",
+    "original": "Franken Spiffo",
+    "translation": "科学怪人斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.FreddySpiffo",
+    "original": "Freddy Spiffo",
+    "translation": "弗莱迪斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.GeneSpiffo",
+    "original": "Gene Spiffo",
+    "translation": "吉恩斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.GoldenSpiffo",
+    "original": "Golden Spiffo",
+    "translation": "黄金斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.HazmatSpiffo",
+    "original": "Hazmat Spiffo",
+    "translation": "防化服斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.HeisenSpiffo",
+    "original": "HeisenSpiffo",
+    "translation": "海森堡斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.JasonSpiffo",
+    "original": "Jason Spiffo",
+    "translation": "杰森斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.KingSpiffo",
+    "original": "King Spiffo",
+    "translation": "国王斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.LincolnSpiffo",
+    "original": "Lincoln Spiffo",
+    "translation": "林肯斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.MummySpiffo",
+    "original": "Mummy Spiffo",
+    "translation": "木乃伊斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.NerdSpiffo",
+    "original": "Nerd Spiffo",
+    "translation": "书呆子斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.OktoberfestSpiffo",
+    "original": "Oktoberfest Spiffo",
+    "translation": "啤酒节斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.PirateSpiffo",
+    "original": "Pirate Spiffo",
+    "translation": "海盗斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.RichSpiffo",
+    "original": "Rich Spiffo",
+    "translation": "富豪斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.RippedSpiffo",
+    "original": "Ruined Spiffo",
+    "translation": "破损斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.SpiffoBox",
+    "original": "Spiffo Box",
+    "translation": "斯皮福盒子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.SpiffoBoxEmpty",
+    "original": "Empty Spiffo Box",
+    "translation": "空斯皮福盒子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.SwampSpiffo",
+    "original": "Swamp Spiffo",
+    "translation": "沼泽斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.TerminatorSpiffo",
+    "original": "Terminator Spiffo",
+    "translation": "终结者斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.UncleSpiffo",
+    "original": "Uncle Spiffo",
+    "translation": "斯皮福叔叔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.VampireSpiffo",
+    "original": "Vampire Spiffo",
+    "translation": "吸血鬼斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.WerewolfSpiffo",
+    "original": "Werewolf Spiffo",
+    "translation": "狼人斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.WorkerSpiffo",
+    "original": "Worker Spiffo",
+    "translation": "工人斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.WoundedSpiffo",
+    "original": "Wounded Spiffo",
+    "translation": "受伤斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SPF.ZombieSpiffo",
+    "original": "Zombie Spiffo",
+    "translation": "僵尸斯皮福",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenSpiffoBox",
+    "original": "Open Spiffo Box",
+    "translation": "打开斯皮福盒子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RepairSpiffo",
+    "original": "Repair Spiffo",
+    "translation": "修理斯皮福",
+    "stage": 1
+  }
+]

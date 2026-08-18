@@ -1,0 +1,56 @@
+[
+  {
+    "key": "UI_profession_Atleta",
+    "original": "Professional Athlete",
+    "translation": "职业运动员",
+    "stage": 1
+  },
+  {
+    "key": "UI_profession_Militar",
+    "original": "Army Soldier",
+    "translation": "现役军人",
+    "stage": 1
+  },
+  {
+    "key": "UI_profession_Sobrevivencialista",
+    "original": "Survivalist",
+    "translation": "生存专家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Atleta",
+    "original": "Athlete",
+    "translation": "运动员体魄",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_AtletaDesc",
+    "original": "Used to running, no longer fears or panics in crowds.",
+    "translation": "习惯高强度运动，在人群中不再恐慌。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Militar",
+    "original": "Militarism",
+    "translation": "军人作风",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_MilitarDesc",
+    "original": "A soldier at the peak of their duty, giving their all.",
+    "translation": "处于服役巅峰期的军人，随时准备全力以赴。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Sobrevivencialista",
+    "original": "Survivor",
+    "translation": "末世生存者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_SobrevivencialistaDesc",
+    "original": "Trained to survive in this broken world.",
+    "translation": "经受过专业训练，能在这个崩坏的世界生存。",
+    "stage": 1
+  }
+]

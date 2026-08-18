@@ -1,0 +1,392 @@
+[
+  {
+    "key": "ContextMenu_DownHoodieS",
+    "original": "Over Shoulder Hood Down",
+    "translation": "放下斗篷帽子",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UpHoodieS",
+    "original": "Over Shoulder Hood Up",
+    "translation": "拉起斗篷帽子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPoncho3CDDOWN",
+    "original": "Military Poncho - 3 Color Desert",
+    "translation": "军用斗篷-三色沙漠迷彩-放下",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPoncho3CDUP",
+    "original": "Military Poncho - 3 Color Desert",
+    "translation": "军用斗篷-三色沙漠迷彩-披上",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPoncho6CDDOWN",
+    "original": "Military Poncho - 6 Color Desert",
+    "translation": "军用斗篷-六色沙漠迷彩-放下",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPoncho6CDUP",
+    "original": "Military Poncho - 6 Color Desert",
+    "translation": "军用斗篷-六色沙漠迷彩-披上",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoBlackDOWN",
+    "original": "Military Poncho - Black",
+    "translation": "军用斗篷-黑色-放下",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoBlackUP",
+    "original": "Military Poncho - Black",
+    "translation": "军用斗篷 - 黑色-披上",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoBlueDOWN",
+    "original": "Military Poncho - Blue",
+    "translation": "军用斗篷-蓝色-放下",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoBlueUP",
+    "original": "Military Poncho - Blue",
+    "translation": "军用斗篷 - 蓝色-披上",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoFlecktarnDOWN",
+    "original": "Military Poncho - Flecktarn",
+    "translation": "军用斗篷-斑点迷彩-放下",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoFlecktarnUP",
+    "original": "Military Poncho - Flecktarn",
+    "translation": "军用斗篷 - 斑点迷彩-披上",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoGreenDOWN",
+    "original": "Military Poncho - Green",
+    "translation": "军用斗篷-绿色-放下",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoGreenUP",
+    "original": "Military Poncho - Green",
+    "translation": "军用斗篷 - 绿色-披上",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoPinkDOWN",
+    "original": "Military Poncho - Pink",
+    "translation": "军用斗篷-粉色-放下",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoPinkUP",
+    "original": "Military Poncho - Pink",
+    "translation": "军用斗篷 - 粉色-披上",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoPurpleDOWN",
+    "original": "Military Poncho - Purple",
+    "translation": "军用斗篷-紫色-放下",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoPurpleUP",
+    "original": "Military Poncho - Purple",
+    "translation": "军用斗篷 - 紫色-披上",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoRedDOWN",
+    "original": "Military Poncho - Red",
+    "translation": "军用斗篷-红色-放下",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoRedUP",
+    "original": "Military Poncho - Red",
+    "translation": "军用斗篷 - 红色-披上",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoShoulder",
+    "original": "Military Poncho - Green",
+    "translation": "军用斗篷-肩披式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoShoulder3CD",
+    "original": "Military Poncho - 3 Color Desert",
+    "translation": "军用斗篷-肩披式-三色沙漠迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoShoulder3CDdown",
+    "original": "Military Poncho - 3 Color Desert",
+    "translation": "军用斗篷-肩披式-三色沙漠迷彩-放下",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoShoulder6CD",
+    "original": "Military Poncho - 6 Color Desert",
+    "translation": "军用斗篷-肩披式-六色沙漠迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoShoulder6CDdown",
+    "original": "Military Poncho - 6 Color Desert",
+    "translation": "军用斗篷-肩披式-六色沙漠迷彩-放下",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoShoulderBLA",
+    "original": "Military Poncho - Black",
+    "translation": "军用斗篷-肩披式-黑色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoShoulderBLAdown",
+    "original": "Military Poncho - Black",
+    "translation": "军用斗篷-肩披式-黑色-放下",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoShoulderBlue",
+    "original": "Military Poncho - Blue",
+    "translation": "军用斗篷-肩披式-蓝色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoShoulderBluedown",
+    "original": "Military Poncho - Blue",
+    "translation": "军用斗篷-肩披式-蓝色-放下",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoShoulderDOWN",
+    "original": "Military Poncho - Green",
+    "translation": "军用斗篷-肩披式-放下",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoShoulderFlecktarn",
+    "original": "Military Poncho - Flecktarn",
+    "translation": "军用斗篷-肩披式-斑点迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoShoulderFlecktarndown",
+    "original": "Military Poncho - Flecktarn",
+    "translation": "军用斗篷-肩披式-斑点迷彩-放下",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoShoulderPink",
+    "original": "Military Poncho - Pink",
+    "translation": "军用斗篷-肩披式-粉色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoShoulderPinkdown",
+    "original": "Military Poncho - Pink",
+    "translation": "军用斗篷-肩披式-粉色-放下",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoShoulderPurple",
+    "original": "Military Poncho - Purple",
+    "translation": "军用斗篷-肩披式-紫色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoShoulderPurpledown",
+    "original": "Military Poncho - Purple",
+    "translation": "军用斗篷-肩披式-紫色-放下",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoShoulderRed",
+    "original": "Military Poncho - Red",
+    "translation": "军用斗篷-肩披式-红色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoShoulderReddown",
+    "original": "Military Poncho - Red",
+    "translation": "军用斗篷-肩披式-红色-放下",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoShoulderTigerstripe",
+    "original": "Military Poncho - Tigerstripe",
+    "translation": "军用斗篷-肩披式-虎纹迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoShoulderTigerstripedown",
+    "original": "Military Poncho - Tigerstripe",
+    "translation": "军用斗篷-肩披式-虎纹迷彩-放下",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoShoulderWhite",
+    "original": "Military Poncho - White",
+    "translation": "军用斗篷-肩披式-白色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoShoulderWhitedown",
+    "original": "Military Poncho - White",
+    "translation": "军用斗篷-肩披式-白色-放下",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoShoulderWoodland",
+    "original": "Military Poncho - M81 Woodland",
+    "translation": "军用斗篷-肩披式-林地迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoShoulderWoodlanddown",
+    "original": "Military Poncho - M81 Woodland",
+    "translation": "军用斗篷-肩披式-林地迷彩-放下",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoShoulderYEL",
+    "original": "Military Poncho - Yellow",
+    "translation": "军用斗篷-肩披式-黄色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoShoulderYELdown",
+    "original": "Military Poncho - Yellow",
+    "translation": "军用斗篷-肩披式-黄色-放下",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoTigerstripeDOWN",
+    "original": "Military Poncho - Tigerstripe",
+    "translation": "军用斗篷-虎纹迷彩-放下",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoTigerstripeUP",
+    "original": "Military Poncho - Tigerstripe",
+    "translation": "军用斗篷 - 虎纹迷彩-披上",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoWhiteDOWN",
+    "original": "Military Poncho - White",
+    "translation": "军用斗篷-白色-放下",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoWhiteUP",
+    "original": "Military Poncho - White",
+    "translation": "军用斗篷 - 白色-披上",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoWoodlandDOWN",
+    "original": "Military Poncho - M81 Woodland",
+    "translation": "军用斗篷-林地迷彩-放下",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoWoodlandUP",
+    "original": "Military Poncho - M81 Woodland",
+    "translation": "军用斗篷 - M81林地迷彩-披上",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoYellowDOWN",
+    "original": "Military Poncho - Yellow",
+    "translation": "军用斗篷-黄色-放下",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoYellowUP",
+    "original": "Military Poncho - Yellow",
+    "translation": "军用斗篷 - 黄色-披上",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MPonchoBlackUp",
+    "original": "======Original Text Missing====",
+    "translation": "军用斗篷-黑色-披上",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.MPonchoBlueUp",
+    "original": "======Original Text Missing====",
+    "translation": "军用斗篷-蓝色-披上",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.MPonchoFlecktarnUp",
+    "original": "======Original Text Missing====",
+    "translation": "军用斗篷-斑点迷彩-披上",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.MPonchoGreenUp",
+    "original": "======Original Text Missing====",
+    "translation": "军用斗篷-绿色-披上",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.MPonchoPinkUp",
+    "original": "======Original Text Missing====",
+    "translation": "军用斗篷-粉色-披上",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.MPonchoPurpleUp",
+    "original": "======Original Text Missing====",
+    "translation": "军用斗篷-紫色-披上",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.MPonchoRedUp",
+    "original": "======Original Text Missing====",
+    "translation": "军用斗篷-红色-披上",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.MPonchoTigerstripeUp",
+    "original": "======Original Text Missing====",
+    "translation": "军用斗篷-虎纹迷彩-披上",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.MPonchoWhiteUp",
+    "original": "======Original Text Missing====",
+    "translation": "军用斗篷-白色-披上",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.MPonchoWoodlandUp",
+    "original": "======Original Text Missing====",
+    "translation": "军用斗篷-林地迷彩-披上",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.MPonchoYellowUp",
+    "original": "======Original Text Missing====",
+    "translation": "军用斗篷-黄色-披上",
+    "stage": 2
+  }
+]

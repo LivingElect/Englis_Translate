@@ -1,0 +1,230 @@
+[
+  {
+    "key": "IGUI_VehicleName82jeepJ10",
+    "original": "'82 Jeep J10",
+    "translation": "82款吉普J10",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName82jeepJ10pd",
+    "original": "'82 Jeep J10 Police",
+    "translation": "82款吉普J10警用版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName82jeepJ10ranger",
+    "original": "'82 Jeep J10 Ranger",
+    "translation": "82款吉普J10巡逻版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName82jeepJ10t",
+    "original": "'82 Jeep J10 Mellow Yellow",
+    "translation": "82款吉普J10柔和黄特别版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartJP82BedCover",
+    "original": "Bed Cover",
+    "translation": "货斗盖",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartJP82Dorothy",
+    "original": "Dorothy",
+    "translation": "多萝西探测仪",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartJP82Rollbar",
+    "original": "Rollbar",
+    "translation": "防滚架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartJP82Roofrack",
+    "original": "Roofrack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartJP82Trunk",
+    "original": "Bed Storage",
+    "translation": "货斗储物区",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartJP82TrunkDoorTop",
+    "original": "Bed Cover Lid",
+    "translation": "货斗盖板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartJP82Trunkt",
+    "original": "Some Bed Storage",
+    "translation": "小型货斗储物区",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartJP82Windy",
+    "original": "Anemometer",
+    "translation": "风速计",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82JeepJ10BedCover",
+    "original": "82 Jeep J10 Bed Cover",
+    "translation": "82款吉普J10货斗盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82JeepJ10BullbarFront",
+    "original": "82 Jeep J10 Reinforced Front Bumper",
+    "translation": "82款吉普J10加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82JeepJ10BumperFront",
+    "original": "82 Jeep J10 Front Bumper",
+    "translation": "82款吉普J10前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82JeepJ10BumperRear",
+    "original": "82 Jeep J10 Rear Bumper",
+    "translation": "82款吉普J10后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82JeepJ10CarFrontDoor2",
+    "original": "82 Jeep J10 Door",
+    "translation": "82款吉普J10车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82JeepJ10Dorothy",
+    "original": "82 Jeep J10 Dorothy",
+    "translation": "82款吉普J10多萝西探测仪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82JeepJ10DorothyAnemometer",
+    "original": "82 Jeep J10 Dorothy Anemometer",
+    "translation": "82款吉普J10多萝西风速计",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82JeepJ10EngineDoor2",
+    "original": "82 Jeep J10 Hood",
+    "translation": "82款吉普J10引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82JeepJ10Magazine",
+    "original": "82 Jeep J10 Auto Manual",
+    "translation": "82款吉普J10汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82JeepJ10TrunkDoor2",
+    "original": "82 Jeep J10 Trunk Lid",
+    "translation": "82款吉普J10货斗尾门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82JeepJ10TrunkDoorTop2",
+    "original": "82 Jeep J10 Top Trunk Lid",
+    "translation": "82款吉普J10顶部货斗盖板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82JeepJ10WindowSide2",
+    "original": "82 Jeep J10 Side Window",
+    "translation": "82款吉普J10侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82JeepJ10Windshield2",
+    "original": "82 Jeep J10 Windshield",
+    "translation": "82款吉普J10前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82JeepJ10WindshieldRear2",
+    "original": "82 Jeep J10 Rear Windshield",
+    "translation": "82款吉普J10后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_80sPickup.MakeTire",
+    "original": "80s Pickup. Make Tire",
+    "translation": "制造80年代皮卡轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_82jeepJ10.MakeBedCap",
+    "original": "Make 82 Jeep J10 Bed Cap",
+    "translation": "制造82款吉普J10货斗防雨篷",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_82jeepJ10.MakeFrontBumper",
+    "original": "Make 82 Jeep J10 Front Bumper",
+    "translation": "制造82款吉普J10前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_82jeepJ10.MakeFrontDoor",
+    "original": "Make 82 Jeep J10 Front Door",
+    "translation": "制造82款吉普J10前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_82jeepJ10.MakeFrontSideWindow",
+    "original": "Make 82 Jeep J10 Front Side Window",
+    "translation": "制造82款吉普J10前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_82jeepJ10.MakeFrontWindshield",
+    "original": "Make 82 Jeep J10 Front Windshield",
+    "translation": "制造82款吉普J10前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_82jeepJ10.MakeHood",
+    "original": "Make 82 Jeep J10 Hood",
+    "translation": "制造82款吉普J10引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_82jeepJ10.MakeRearBumper",
+    "original": "Make 82 Jeep J10 Rear Bumper",
+    "translation": "制造82款吉普J10后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_82jeepJ10.MakeRearWindshield",
+    "original": "Make 82 Jeep J10 Rear Windshield",
+    "translation": "制造82款吉普J10后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_82jeepJ10.MakeReinforcedFrontBumper",
+    "original": "Make 82 Jeep J10 Reinforced Front Bumper",
+    "translation": "制造82款吉普J10加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_82jeepJ10.MakeTopTrunkLid",
+    "original": "Make 82 Jeep J10 Top Trunk Lid",
+    "translation": "制造82款吉普J10顶部货斗盖板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_82jeepJ10.MakeTrunkLid",
+    "original": "Make 82 Jeep J10 Trunk Lid",
+    "translation": "制造82款吉普J10货斗尾门",
+    "stage": 1
+  }
+]

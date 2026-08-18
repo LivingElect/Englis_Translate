@@ -1,0 +1,2420 @@
+[
+  {
+    "key": "Moodles_Anger_Bad_desc_lvl1",
+    "original": "A bit narked off",
+    "translation": "有点恼火。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Anger_Bad_desc_lvl2",
+    "original": "Seriously bad mood.",
+    "translation": "心情非常糟糕。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Anger_Bad_desc_lvl3",
+    "original": "A ball of rage.",
+    "translation": "一团怒火。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Anger_Bad_desc_lvl4",
+    "original": "Going to break something, or someone",
+    "translation": "想要破坏点什么，或者某人。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Anger_Bad_lvl1",
+    "original": "Irritated",
+    "translation": "烦躁",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Anger_Bad_lvl2",
+    "original": "Annoyed",
+    "translation": "恼怒",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Anger_Bad_lvl3",
+    "original": "Angry",
+    "translation": "愤怒",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Anger_Bad_lvl4",
+    "original": "Furious",
+    "translation": "暴怒",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Anger_Good_desc_lvl1",
+    "original": "Nothing to piss you off right now.",
+    "translation": "目前没有什么让你生气的事情。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Anger_Good_desc_lvl2",
+    "original": "Seems things are finally going your way.",
+    "translation": "事情似乎终于朝着你的方向发展了。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Anger_Good_desc_lvl3",
+    "original": "Feeling content.",
+    "translation": "感到满足。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Anger_Good_desc_lvl4",
+    "original": "It'd take alot to make you angry right now",
+    "translation": "现在需要很多才能让你生气。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Anger_Good_lvl1",
+    "original": "Unbothered",
+    "translation": "平静",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Anger_Good_lvl2",
+    "original": "At Ease",
+    "translation": "放松",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Anger_Good_lvl3",
+    "original": "Content",
+    "translation": "满足",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Anger_Good_lvl4",
+    "original": "In Peace",
+    "translation": "平和",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarOccupations",
+    "original": "Mar Occupations",
+    "translation": "Mar 职业",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits",
+    "original": "Mar Traits",
+    "translation": "Mar 特质",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_BrokeLegFractureTime",
+    "original": "Broke Leg Trait Fracture Time",
+    "translation": "骨折特质骨折时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_BrokeLegRightLeg",
+    "original": "Broke Leg Right Leg By Default",
+    "translation": "骨折默认右腿",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_CorpseFamiliarCorpseSicknessReduction",
+    "original": "Corpse Familiar Corpse Sickness Reduction",
+    "translation": "尸体熟悉者尸体病减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_FearfulMaximumKillsTillLose",
+    "original": "Fearful Maximum Kills Till Lose",
+    "translation": "胆小特质失去恐惧的最大击杀数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_FearfulMinimumKillsTillLose",
+    "original": "Fearful Minimum Kills Till Lose",
+    "translation": "胆小特质失去恐惧的最小击杀数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_LimpTraitsHealLimitReturnSpeed",
+    "original": "Limp Traits Fracture Strength Return Speed On Remove Splint",
+    "translation": "跛行特质移除夹板后骨折强度恢复速度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_LimpTraitsStartingSplintStrength",
+    "original": "Limp Traits Starting Splint Strength",
+    "translation": "跛行特质初始夹板强度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_LitheGainLevel",
+    "original": "Lithe Gain Level",
+    "translation": "灵活获得等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_LitheLumberingAreDynamic",
+    "original": "Lithe And Lumbering Can Be Gained/Lost",
+    "translation": "灵活与笨拙可动态获得/失去",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_LitheTurnSpeedPercentIncrease",
+    "original": "Lithe Turn Speed Percent Modifier",
+    "translation": "灵活转向速度百分比加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_LitheXPModifier",
+    "original": "Lithe XP Bonus",
+    "translation": "灵活经验值加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_LumberingLoseLevel",
+    "original": "Lithe Lose Level",
+    "translation": "灵活失去等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_LumberingTurnSpeedPercentDecrease",
+    "original": "Lumbering Turn Speed Percent Modifier",
+    "translation": "笨拙转向速度百分比惩罚",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_LumberingXPModifier",
+    "original": "Lumbering XP Penalty",
+    "translation": "笨拙经验值惩罚",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_MajorLimpFractureStrength",
+    "original": "Major Limp Default Fracture Strength",
+    "translation": "严重跛行默认骨折强度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_MajorLimpHealLimitIncreasePerSplintFactor",
+    "original": "Major Limp Splint Factor Impact Reduction",
+    "translation": "严重跛行夹板因子影响减少",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_MajorLimpNoInjuryDamageLossReduction",
+    "original": "Major Limp No Injury Damage Loss Reduction",
+    "translation": "严重跛行无伤害损失减少",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_MajorLimpRightLeg",
+    "original": "Major Limp Right Leg By Default",
+    "translation": "严重跛行默认右腿",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_MinorLimpFractureStrength",
+    "original": "Minor Limp Default Fracture Strength",
+    "translation": "轻微跛行默认骨折强度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_MinorLimpHealLimitIncreasePerSplintFactor",
+    "original": "Minor Limp Splint Factor Impact Reduction",
+    "translation": "轻微跛行夹板因子影响减少",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_MinorLimpNoInjuryDamageLossReduction",
+    "original": "Minor Limp No Injury Damage Loss Reduction",
+    "translation": "轻微跛行无伤害损失减少",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_MinorLimpRightLeg",
+    "original": "Major Limp Right Leg By Default",
+    "translation": "轻微跛行默认右腿",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_StompTraitBonus",
+    "original": "Stomp Trait Bonus",
+    "translation": "踩踏特质加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_StrongBackCarryWeightBonus",
+    "original": "Strong Back Carry Weight Bonus",
+    "translation": "强壮背部负重加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_ThickBloodedBleedLessModifier",
+    "original": "Thick Blooded Bleed Less Percentage",
+    "translation": "血液浓稠流血减少百分比",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_ThinBloodedBleedMoreModifier",
+    "original": "Thin Blooded Bleed More Percentage",
+    "translation": "血液稀薄流血增加百分比",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_WeakBackCarryWeightPenalty",
+    "original": "Weak Back Carry Weight Penalty",
+    "translation": "虚弱背部负重惩罚",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_mar_athlete",
+    "original": "Athlete",
+    "translation": "运动员",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_mar_butcher",
+    "original": "Butcher",
+    "translation": "屠夫",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_mar_cleaner",
+    "original": "Cleaner",
+    "translation": "清洁工",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_mar_deliverydriver",
+    "original": "Delivery Driver",
+    "translation": "送货司机",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_mar_demolitionworker",
+    "original": "Demolition Worker",
+    "translation": "拆迁工人",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_mar_federalofficer",
+    "original": "Federal Officer",
+    "translation": "联邦官员",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_mar_footballplayer",
+    "original": "Football Player",
+    "translation": "橄榄球运动员",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_mar_mason",
+    "original": "Mason",
+    "translation": "石匠",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_mar_miner",
+    "original": "Miner",
+    "translation": "矿工",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_mar_mortician",
+    "original": "Mortician",
+    "translation": "殡葬师",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_mar_privateinvestigator",
+    "original": "Private Investigator",
+    "translation": "私家侦探",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_mar_tailor",
+    "original": "Tailor",
+    "translation": "裁缝",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_mar_waiter",
+    "original": "Waiter",
+    "translation": "服务员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_Acrophobic",
+    "original": "Fear of Heights",
+    "translation": "恐高",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_AcrophobicDesc",
+    "original": "Panic while near large drops of elevation, at great heights, or while climbing ropes.<br>Chance to refuse to jump through windows depending on height.<br>Slower rope climbing speed, and more chance of falling.<br>Less likely to land safely after falls.",
+    "translation": "在高处或靠近大落差时会恐慌。<br>根据高度可能拒绝从窗户跳下。<br>爬绳速度更慢，且更容易坠落。<br>从高处坠落时安全着陆的几率降低。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_Alcoholic",
+    "original": "Alcoholic",
+    "translation": "酗酒者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_AlcoholicDesc",
+    "original": "Unhappiness rises when having not drank.<br>Stress decreased after drinking.",
+    "translation": "不饮酒时不满情绪上升。<br>饮酒后压力减少。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_AntiGun",
+    "original": "Anti-Gun",
+    "translation": "反枪",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_AntiGunDesc",
+    "original": "Starting to use guns induces sadness and slight panic, but goes away over time.<br>50% skill XP gain for guns.",
+    "translation": "开始使用枪支会引发悲伤和轻微恐慌，但会随时间消失。<br>枪械技能经验获取减少50%。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_Artist",
+    "original": "Artistic",
+    "translation": "艺术天赋",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_ArtistDesc",
+    "original": "Increased art related XP gains.",
+    "translation": "增加艺术相关经验获取。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_ArtistDescExplicit",
+    "original": "25% extra art related XP gains",
+    "translation": "艺术相关经验获取增加25%。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_BasketballPlayer",
+    "original": "Basketball Player",
+    "translation": "篮球运动员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_BasketballPlayerDesc",
+    "original": "+1 Nimble",
+    "translation": "+1 灵活",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_BrokeLeg",
+    "original": "Broken",
+    "translation": "骨折",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_BrokeLegDesc",
+    "original": "Start the game with a fractured leg.",
+    "translation": "游戏开始时腿部骨折。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_Butcher",
+    "original": "Butcher",
+    "translation": "屠夫",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_ButcherDesc",
+    "original": "Higher minimum damage with short blunt and short blade weapons.",
+    "translation": "使用短钝器和短刃武器时，造成更高的最低伤害。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_Cleaner",
+    "original": "Cleaner",
+    "translation": "清洁工",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_CleanerDesc",
+    "original": "Clean things faster.",
+    "translation": "清洁速度更快。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_ColdIntolerant",
+    "original": "Cold Intolerant",
+    "translation": "不耐寒",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_ColdIntolerantDesc",
+    "original": "Get cold more easy and take longer to warm up.",
+    "translation": "更容易感到寒冷，且需要更长时间暖和起来。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_ColdIntolerantDesc_fun",
+    "original": "<br><br>\\\"You never left home without a jacket.\\\"",
+    "translation": "<br><br>“你从不离开家时不穿外套。”",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_ColorBlind",
+    "original": "Color Blind",
+    "translation": "色盲",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_ColorBlindDesc",
+    "original": "Cannot see color.",
+    "translation": "无法看到颜色。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_CorpseFamiliar",
+    "original": "Corpse Familiar",
+    "translation": "尸体熟悉者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_CorpseFamiliarDesc",
+    "original": "Less prone to corpse sickness.",
+    "translation": "不易受到尸体病的影响。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_DefenseTactics",
+    "original": "Defense Tactics",
+    "translation": "防御战术",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_DefenseTacticsDesc",
+    "original": "Better chance to successfully defend against zombie attacks.",
+    "translation": "更有可能成功防御僵尸的攻击。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_Demoman",
+    "original": "Demolition Worker",
+    "translation": "拆迁工人",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_DemomanDesc",
+    "original": "Better at destructions.<br>Faster and more efficient sledgehammer swing.",
+    "translation": "更擅长破坏。<br>大锤挥动更快且更高效。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_Depressive",
+    "original": "Depressive",
+    "translation": "抑郁",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_DepressiveDesc",
+    "original": "Sadness increases over time and sadness increases are exponentially worse.<br>Can be negated with medication.",
+    "translation": "悲伤随时间增加，且悲伤增加的幅度呈指数增长。<br>可以通过药物缓解。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_ElectricalKnowledge",
+    "original": "Electrical Knowledge",
+    "translation": "电气知识",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_ElectricalKnowledgeDesc",
+    "original": "+1 Electrical<br>Has knowledge with the creation and methods of many electronic devices.<br>Can Operate Generators",
+    "translation": "+1 电气<br>了解多种电子设备的制作和方法。<br>可以操作发电机。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_ElectricalKnowledge_copy",
+    "original": "Electrical Knowledge",
+    "translation": "电气知识",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_ElectricalKnowledge_copyDesc",
+    "original": "Has knowledge with the creation and methods of many electronic devices.<br>Can Operate Generators",
+    "translation": "了解多种电子设备的制作和方法。<br>可以操作发电机。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_FastWorker",
+    "original": "Fast Worker",
+    "translation": "高效工作者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_FastWorkerDesc",
+    "original": "Take less time to get things done.<br>Perform timed actions faster.",
+    "translation": "完成任务所需时间更少。<br>执行定时动作更快。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_Fearful",
+    "original": "Fearful",
+    "translation": "胆小",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_FearfulDesc",
+    "original": "Audibly scared and likely to scream aloud when panicked.<br>Jumpscares and zombie attacks cause you to scream.<br>Can attempt to muffle screams by crouching.",
+    "translation": "恐慌时会大声尖叫。<br>惊吓和僵尸攻击会让你尖叫。<br>蹲下时可以尝试捂住尖叫。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_FootballPlayer",
+    "original": "Football Player",
+    "translation": "足球运动员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_FootballPlayerDesc",
+    "original": "+1 Strength<br>+1 Sprinting",
+    "translation": "+1 力量<br>+1 冲刺",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_Fragile",
+    "original": "Fragile",
+    "translation": "脆弱",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_FragileDesc",
+    "original": "Become injured easier and take more damage than most.<br>Being over encumbered damages your health.",
+    "translation": "更容易受伤，受到的伤害比大多数人更多。<br>超重会损害你的健康。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_GunKnowledge",
+    "original": "Gun Knowledge",
+    "translation": "枪械知识",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_GunKnowledgeDesc",
+    "original": "+1 Aiming<br>+1 Reloading",
+    "translation": "+1 瞄准<br>+1 装填",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_HeatIntolerant",
+    "original": "Heat Intolerant",
+    "translation": "不耐热",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_HeatIntolerantDesc",
+    "original": "Get hot more easy and take longer to cool down",
+    "translation": "更容易感到炎热，且需要更长时间降温。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_Inattentive",
+    "original": "Inattentive",
+    "translation": "粗心",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_InattentiveDesc",
+    "original": "Prone to tripping on objects and to accidental injury when performing dangerous actions.<br>More prone to accidents while the mind is distracted.<br>Moving slowly reduces chances of tripping.",
+    "translation": "容易被物体绊倒，执行危险动作时容易意外受伤。<br>分心时更容易发生意外。<br>缓慢移动可以减少绊倒的几率。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_Ingenuitive",
+    "original": "Ingenuitive",
+    "translation": "心灵手巧",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_IngenuitiveDesc",
+    "original": "Automatically know all recipes that would otherwise require a magazine or professional knowledge.<br>(This also includes recipes added by mods.)",
+    "translation": "自动掌握所有需要杂志或专业知识才能学会的配方。<br> (包括模组添加的配方。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_KeenDriver",
+    "original": "Keen Driver",
+    "translation": "熟练司机",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_KeenDriverDesc",
+    "original": "Vehicles move faster, make slightly less noise, and handle more efficiently.",
+    "translation": "车辆移动更快，噪音更小，操控更高效。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_Lithe",
+    "original": "Lithe",
+    "translation": "灵活",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_LitheDesc",
+    "original": "Faster turning speed.<br>Slightly faster nimble XP gains.",
+    "translation": "转身速度更快。<br>灵活经验获取速度略微增加。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_Lumbering",
+    "original": "Lumbering",
+    "translation": "笨拙",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_LumberingDesc",
+    "original": "Much slower turning speed.<br>Slightly slower nimble XP gains.",
+    "translation": "转身速度更慢。<br>灵活经验获取速度略微减少。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_MajorLimp",
+    "original": "Major Limp",
+    "translation": "严重跛行",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_MajorLimpDesc",
+    "original": "Suffer from a permanent major limp.",
+    "translation": "永久性严重跛行。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_MicrowaveSyndrome",
+    "original": "Electromagnetic Hypersensitivity",
+    "translation": "电磁过敏",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_MicrowaveSyndromeDesc",
+    "original": "Feel pain in the presence of electricity and immense pain using objects that emit it.<br>Unable to operate many electronic appliances.",
+    "translation": "在电力附近感到疼痛，使用电器时感到剧痛。<br>无法操作许多电子设备。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_MinorLimp",
+    "original": "Slight Limp",
+    "translation": "轻微跛行",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_MinorLimpDesc",
+    "original": "Suffer from a permanent minor limp.",
+    "translation": "永久性轻微跛行。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_NoEmotion",
+    "original": "Emotionally Numb",
+    "translation": "情感麻木",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_NoEmotionDesc",
+    "original": "Do not experience states of sadness, happiness, or panic.",
+    "translation": "不会感到悲伤、快乐或恐慌。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_Nyctophobic",
+    "original": "Fear of the Dark",
+    "translation": "恐黑",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_NyctophobicDesc",
+    "original": "Gets panicked in the dark.",
+    "translation": "在黑暗中会感到恐慌。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_NyctophobicDesc_fun",
+    "original": "<br><br>\\\"You never grew out of your nightlight.\\\"",
+    "translation": "<br><br>“你从未摆脱过夜灯。”",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_PickaxeMan",
+    "original": "Pick-ax-pert",
+    "translation": "镐子专家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_PickaxeManDesc",
+    "original": "Better at mining.<br>Faster pickaxe swing.",
+    "translation": "更擅长采矿。<br>镐子挥动更快。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_PoorDriver",
+    "original": "Poor Driver",
+    "translation": "糟糕司机",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_PoorDriverDesc",
+    "original": "Vehicles move slower, make slightly more noise, and handle less efficiently.",
+    "translation": "车辆移动更慢，噪音更大，操控更差。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_Quiet",
+    "original": "Quiet",
+    "translation": "安静",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_QuietDesc",
+    "original": "+1 Sneaking",
+    "translation": "+1 潜行",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_RacketPlayer",
+    "original": "Racket Player",
+    "translation": "球拍运动员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_RacketPlayerDesc",
+    "original": "+1 Short Blunt",
+    "translation": "+1 短钝器",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_RushHour",
+    "original": "Rush Hour",
+    "translation": "高峰期",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_RushHourDesc",
+    "original": "Enter cars, and move stuff around cars faster.",
+    "translation": "更快进入车辆，并在车辆周围移动物品。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_SlowWorker",
+    "original": "Slow Worker",
+    "translation": "低效工作者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_SlowWorkerDesc",
+    "original": "Take longer to get things done.<br>Perform timed actions slower.",
+    "translation": "完成任务所需时间更长。<br>执行定时动作更慢。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_Snorer",
+    "original": "Snorer",
+    "translation": "打鼾者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_SnorerDesc",
+    "original": "Snore when sleeping.<br>Snore louder when sick.",
+    "translation": "睡觉时打鼾。<br>生病时打鼾更响。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_SoccerPlayer",
+    "original": "Soccer Player",
+    "translation": "足球运动员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_SoccerPlayerDesc",
+    "original": "+1 Sprinting<br>+1 Nimble",
+    "translation": "+1 冲刺<br>+1 灵活",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_StrongBack",
+    "original": "Strong Back",
+    "translation": "强壮背部",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_StrongBackDesc",
+    "original": "+2 carry weight.<br>Strength affects carry weight slightly more.",
+    "translation": "+2 负重。<br>力量对负重的影响略微增加。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_ThickBlooded",
+    "original": "Thick Blooded",
+    "translation": "厚血",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_ThickBloodedDesc",
+    "original": "Bleed less from wounds.",
+    "translation": "伤口流血更少。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_ThinBlooded",
+    "original": "Thin Blooded",
+    "translation": "薄血",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_ThinBloodedDesc",
+    "original": "Bleed more from wounds.",
+    "translation": "伤口流血更多。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_Unwavering",
+    "original": "Unwavering",
+    "translation": "坚定不移",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_UnwaveringDesc",
+    "original": "Push away zombies faster.<br>Increased movement speed when limping.",
+    "translation": "更快推开僵尸。<br>跛行时移动速度增加。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_WarMonger",
+    "original": "Eager Fighter",
+    "translation": "好战者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_WarMongerDesc",
+    "original": "Increased combat XP gains.",
+    "translation": "增加战斗经验获取。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_WarMongerDescExplicit",
+    "original": "25% extra Weapon XP gains",
+    "translation": "武器经验获取增加25%。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_WeakBack",
+    "original": "Weak Back",
+    "translation": "虚弱背部",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_WeakBackDesc",
+    "original": "-2 carry weight.<br>Strength affects carry weight slightly less.",
+    "translation": "-2 负重。<br>力量对负重的影响略微减少。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_WeldingKnowledge",
+    "original": "Welding Knowledge",
+    "translation": "焊接知识",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_WeldingKnowledgeDesc",
+    "original": "+1 Welding<br>Familiar with many methods and constructions of welding.",
+    "translation": "+1 焊接<br>熟悉多种焊接方法和构造。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_WeldingKnowledge_copy",
+    "original": "Welding Knowledge",
+    "translation": "焊接知识",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mar_WeldingKnowledge_copyDesc",
+    "original": "Familiar with many methods and constructions of welding.",
+    "translation": "熟悉多种焊接方法和构造。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MarTraits_LitheTurnSpeed",
+    "original": "======Original Text Missing====",
+    "translation": "灵活特质转身速度",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_MarTraits_LumberingTurnSpeed",
+    "original": "======Original Text Missing====",
+    "translation": "笨拙特质转身速度",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_MarTraits_PackMouseCarryWeightPenalty",
+    "original": "======Original Text Missing====",
+    "translation": "小鼠特质负重惩罚",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_MarTraits_PackMuleCarryWeightBonus",
+    "original": "======Original Text Missing====",
+    "translation": "驮马特质负重加成",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_extremepanic1",
+    "original": "======Original Text Missing====",
+    "translation": "*绝望的尖叫*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_extremepanic10",
+    "original": "======Original Text Missing====",
+    "translation": "不，求求你！",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_extremepanic11",
+    "original": "======Original Text Missing====",
+    "translation": "不！",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_extremepanic12",
+    "original": "======Original Text Missing====",
+    "translation": "不不！",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_extremepanic13",
+    "original": "======Original Text Missing====",
+    "translation": "不不不！",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_extremepanic14",
+    "original": "======Original Text Missing====",
+    "translation": "不不不！",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_extremepanic15",
+    "original": "======Original Text Missing====",
+    "translation": "为什么是我为什么是我！？",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_extremepanic16",
+    "original": "======Original Text Missing====",
+    "translation": "为什么是我！？",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_extremepanic2",
+    "original": "======Original Text Missing====",
+    "translation": "*绝望的尖叫*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_extremepanic3",
+    "original": "======Original Text Missing====",
+    "translation": "救救我！",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_extremepanic4",
+    "original": "======Original Text Missing====",
+    "translation": "救-救救我！",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_extremepanic5",
+    "original": "======Original Text Missing====",
+    "translation": "救救我！",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_extremepanic6",
+    "original": "======Original Text Missing====",
+    "translation": "求求你！",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_extremepanic7",
+    "original": "======Original Text Missing====",
+    "translation": "求-求求你！",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_extremepanic8",
+    "original": "======Original Text Missing====",
+    "translation": "有人吗！？",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_extremepanic9",
+    "original": "======Original Text Missing====",
+    "translation": "有人吗-求求你！？",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_panic1",
+    "original": "======Original Text Missing====",
+    "translation": "*捂住的尖叫*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_panic2",
+    "original": "======Original Text Missing====",
+    "translation": "*大声呜咽*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_panic3",
+    "original": "======Original Text Missing====",
+    "translation": "不不不。",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_panic4",
+    "original": "======Original Text Missing====",
+    "translation": "为什么是我！？-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_panic5",
+    "original": "======Original Text Missing====",
+    "translation": "救命！",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_panicsneaking1",
+    "original": "======Original Text Missing====",
+    "translation": "*捂住的尖叫*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_panicsneaking2",
+    "original": "======Original Text Missing====",
+    "translation": "*大声呜咽*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_panicsneaking3",
+    "original": "======Original Text Missing====",
+    "translation": "不不不。",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_panicsneaking4",
+    "original": "======Original Text Missing====",
+    "translation": "为什么是我！？-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_panicsneaking5",
+    "original": "======Original Text Missing====",
+    "translation": "救-救命！",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_scream1",
+    "original": "======Original Text Missing====",
+    "translation": "*啊！*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_scream2",
+    "original": "======Original Text Missing====",
+    "translation": "*大声尖叫*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_scream3",
+    "original": "======Original Text Missing====",
+    "translation": "*大声尖叫*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_scream4",
+    "original": "======Original Text Missing====",
+    "translation": "啊！",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_scream5",
+    "original": "======Original Text Missing====",
+    "translation": "我的天-！",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_scream6",
+    "original": "======Original Text Missing====",
+    "translation": "不！",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanic1",
+    "original": "======Original Text Missing====",
+    "translation": "*轻声呜咽*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanic10",
+    "original": "======Original Text Missing====",
+    "translation": "求-求求你-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanic10_angry",
+    "original": "======Original Text Missing====",
+    "translation": "不你不准",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanic11",
+    "original": "======Original Text Missing====",
+    "translation": "哦求求你-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanic11_angry",
+    "original": "======Original Text Missing====",
+    "translation": "哦求求你-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanic12",
+    "original": "======Original Text Missing====",
+    "translation": "为-为什么是我-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanic12_angry",
+    "original": "======Original Text Missing====",
+    "translation": "该死的-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanic13",
+    "original": "======Original Text Missing====",
+    "translation": "为什么是我-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanic13_angry",
+    "original": "======Original Text Missing====",
+    "translation": "天啊，为什么是我-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanic1_angry",
+    "original": "======Original Text Missing====",
+    "translation": "该死-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanic2",
+    "original": "======Original Text Missing====",
+    "translation": "*轻声呜咽*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanic2_angry",
+    "original": "======Original Text Missing====",
+    "translation": "妈的-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanic3",
+    "original": "======Original Text Missing====",
+    "translation": "*沉重呼吸*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanic3_angry",
+    "original": "======Original Text Missing====",
+    "translation": "该死的-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanic4",
+    "original": "======Original Text Missing====",
+    "translation": "*快速喘息*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanic4_angry",
+    "original": "======Original Text Missing====",
+    "translation": "呃",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanic5",
+    "original": "======Original Text Missing====",
+    "translation": "不-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanic5_angry",
+    "original": "======Original Text Missing====",
+    "translation": "不",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanic6",
+    "original": "======Original Text Missing====",
+    "translation": "不-不-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanic6_angry",
+    "original": "======Original Text Missing====",
+    "translation": "该死",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanic7",
+    "original": "======Original Text Missing====",
+    "translation": "不不-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanic7_angry",
+    "original": "======Original Text Missing====",
+    "translation": "不不",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanic8",
+    "original": "======Original Text Missing====",
+    "translation": "不不不-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanic8_angry",
+    "original": "======Original Text Missing====",
+    "translation": "你敢-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanic9",
+    "original": "======Original Text Missing====",
+    "translation": "求求你-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanic9_angry",
+    "original": "======Original Text Missing====",
+    "translation": "我发誓-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanicsneaking1",
+    "original": "======Original Text Missing====",
+    "translation": "*捂住的呜咽*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanicsneaking10",
+    "original": "======Original Text Missing====",
+    "translation": "别听到我",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanicsneaking11",
+    "original": "======Original Text Missing====",
+    "translation": "别-别听到我",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanicsneaking12",
+    "original": "======Original Text Missing====",
+    "translation": "求求你-别听到我",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanicsneaking13",
+    "original": "======Original Text Missing====",
+    "translation": "求-求求你-别听到我",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanicsneaking14",
+    "original": "======Original Text Missing====",
+    "translation": "求-求求你-别听到我",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanicsneaking15",
+    "original": "======Original Text Missing====",
+    "translation": "求求你-别-别听到我",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanicsneaking16",
+    "original": "======Original Text Missing====",
+    "translation": "求-求求你-别-别听到我",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanicsneaking17",
+    "original": "======Original Text Missing====",
+    "translation": "为-为什么是我-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanicsneaking18",
+    "original": "======Original Text Missing====",
+    "translation": "为什么是我-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanicsneaking19",
+    "original": "======Original Text Missing====",
+    "translation": "为什么是-是我-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanicsneaking2",
+    "original": "======Original Text Missing====",
+    "translation": "*捂住的喘息*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanicsneaking3",
+    "original": "======Original Text Missing====",
+    "translation": "不-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanicsneaking4",
+    "original": "======Original Text Missing====",
+    "translation": "不-不-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanicsneaking5",
+    "original": "======Original Text Missing====",
+    "translation": "不不-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanicsneaking6",
+    "original": "======Original Text Missing====",
+    "translation": "不不不-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanicsneaking7",
+    "original": "======Original Text Missing====",
+    "translation": "求求你-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanicsneaking8",
+    "original": "======Original Text Missing====",
+    "translation": "求-求求你-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_slightpanicsneaking9",
+    "original": "======Original Text Missing====",
+    "translation": "哦求求你-",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_strongpanic1",
+    "original": "======Original Text Missing====",
+    "translation": "*尖叫*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_strongpanic2",
+    "original": "======Original Text Missing====",
+    "translation": "*恐慌的尖叫*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_strongpanic3",
+    "original": "======Original Text Missing====",
+    "translation": "*求求你！*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_strongpanic4",
+    "original": "======Original Text Missing====",
+    "translation": "*求-求求你！*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_strongpanic5",
+    "original": "======Original Text Missing====",
+    "translation": "*救命。*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_strongpanic6",
+    "original": "======Original Text Missing====",
+    "translation": "*救-救命！*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_strongpanic7",
+    "original": "======Original Text Missing====",
+    "translation": "*绝望的哭泣*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_strongpanicsneaking1",
+    "original": "======Original Text Missing====",
+    "translation": "*尖叫*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_strongpanicsneaking2",
+    "original": "======Original Text Missing====",
+    "translation": "*恐慌的尖叫*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_strongpanicsneaking3",
+    "original": "======Original Text Missing====",
+    "translation": "*求求你！*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_strongpanicsneaking4",
+    "original": "======Original Text Missing====",
+    "translation": "*求-求求你！*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_strongpanicsneaking5",
+    "original": "======Original Text Missing====",
+    "translation": "*救命。*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_strongpanicsneaking6",
+    "original": "======Original Text Missing====",
+    "translation": "*救-救命！*",
+    "stage": 2
+  },
+  {
+    "key": "UI_fearful_strongpanicsneaking7",
+    "original": "======Original Text Missing====",
+    "translation": "*绝望的哭泣*",
+    "stage": 2
+  },
+  {
+    "key": "UI_prof_athlete",
+    "original": "======Original Text Missing====",
+    "translation": "运动员",
+    "stage": 2
+  },
+  {
+    "key": "UI_prof_deliverydriver",
+    "original": "======Original Text Missing====",
+    "translation": "送货司机",
+    "stage": 2
+  },
+  {
+    "key": "UI_prof_demolitionworker",
+    "original": "======Original Text Missing====",
+    "translation": "拆迁工人",
+    "stage": 2
+  },
+  {
+    "key": "UI_prof_federalofficer",
+    "original": "======Original Text Missing====",
+    "translation": "联邦官员",
+    "stage": 2
+  },
+  {
+    "key": "UI_prof_footballplayer",
+    "original": "======Original Text Missing====",
+    "translation": "足球运动员",
+    "stage": 2
+  },
+  {
+    "key": "UI_prof_janitor",
+    "original": "======Original Text Missing====",
+    "translation": "清洁工",
+    "stage": 2
+  },
+  {
+    "key": "UI_prof_miner",
+    "original": "======Original Text Missing====",
+    "translation": "矿工",
+    "stage": 2
+  },
+  {
+    "key": "UI_prof_mortician",
+    "original": "======Original Text Missing====",
+    "translation": "殡葬师",
+    "stage": 2
+  },
+  {
+    "key": "UI_prof_waiter",
+    "original": "======Original Text Missing====",
+    "translation": "服务员",
+    "stage": 2
+  },
+  {
+    "key": "UI_profdesc_athlete",
+    "original": "======Original Text Missing====",
+    "translation": "",
+    "stage": 2
+  },
+  {
+    "key": "UI_profdesc_deliverydriver",
+    "original": "======Original Text Missing====",
+    "translation": "",
+    "stage": 2
+  },
+  {
+    "key": "UI_profdesc_demolitionworker",
+    "original": "======Original Text Missing====",
+    "translation": "",
+    "stage": 2
+  },
+  {
+    "key": "UI_profdesc_federalofficer",
+    "original": "======Original Text Missing====",
+    "translation": "",
+    "stage": 2
+  },
+  {
+    "key": "UI_profdesc_footballplayer",
+    "original": "======Original Text Missing====",
+    "translation": "",
+    "stage": 2
+  },
+  {
+    "key": "UI_profdesc_janitor",
+    "original": "======Original Text Missing====",
+    "translation": "",
+    "stage": 2
+  },
+  {
+    "key": "UI_profdesc_miner",
+    "original": "======Original Text Missing====",
+    "translation": "",
+    "stage": 2
+  },
+  {
+    "key": "UI_profdesc_mortician",
+    "original": "======Original Text Missing====",
+    "translation": "",
+    "stage": 2
+  },
+  {
+    "key": "UI_profdesc_waiter",
+    "original": "======Original Text Missing====",
+    "translation": "",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_Acrophobic",
+    "original": "======Original Text Missing====",
+    "translation": "恐高",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_AcrophobicDesc",
+    "original": "======Original Text Missing====",
+    "translation": "高海拔会导致压力。<br>目睹大落差会导致恐慌。<br>除非万不得已，否则拒绝从高处窗户跳下。<br>从高处坠落时安全着陆的几率降低。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_Allergic",
+    "original": "======Original Text Missing====",
+    "translation": "过敏",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_AllergicDesc",
+    "original": "======Original Text Missing====",
+    "translation": "空气中或身上的花粉可能导致打喷嚏。<br>可以用纸巾捂住喷嚏。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_AllergicDesc_fun",
+    "original": "======Original Text Missing====",
+    "translation": "<br><br>“阿嚏！”",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_AmateurWelder",
+    "original": "======Original Text Missing====",
+    "translation": "业余焊工",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_AmateurWelderDesc",
+    "original": "======Original Text Missing====",
+    "translation": "熟悉金属加工的多种方法和构造。<br>+1 金属加工",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_Angry",
+    "original": "======Original Text Missing====",
+    "translation": "愤怒问题",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_AngryDesc",
+    "original": "======Original Text Missing====",
+    "translation": "坏心情或事件会让你愤怒，变得极具破坏性。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_AngryDesc_explicit",
+    "original": "======Original Text Missing====",
+    "translation": "<br>破坏物品、撞车、枪械卡壳、受伤后会变得愤怒。<br>疼痛或无聊时会增加愤怒。<br>醉酒或压力大时更容易愤怒。<br>通过破坏物品或做让自己开心的事情来减少愤怒。<br>愤怒时更容易破坏物品、卡壳、从木工中获得无用材料，并更快损坏武器。<br>愤怒时更容易造成暴击。<br>完全愤怒时，很可能会毫无预警地破坏物品。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_AngryDesc_fun",
+    "original": "======Original Text Missing====",
+    "translation": "<br><br>“啊啊啊啊啊啊啊！”",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_AntiGun",
+    "original": "======Original Text Missing====",
+    "translation": "反枪",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_AntiGunDesc",
+    "original": "======Original Text Missing====",
+    "translation": "开始使用枪支会引发悲伤和轻微恐慌，但会随时间消失。<br>枪械技能经验获取减少50%。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_BasketballPlayer",
+    "original": "======Original Text Missing====",
+    "translation": "篮球运动员",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_BasketballPlayerDesc",
+    "original": "======Original Text Missing====",
+    "translation": "+1 灵活",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_BatteringRam",
+    "original": "======Original Text Missing====",
+    "translation": "破门者",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_BatteringRamDesc",
+    "original": "======Original Text Missing====",
+    "translation": "冲刺时 (非跑步) ，可以击倒僵尸，撞开未上锁的门，并有几率撞开上锁的门。<br>力量越强，冲刺时在人群中绊倒的几率越低。<br>力量达到10时自动获得此特质。<br>+2 力量",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_BatteringRamDesc_explicit",
+    "original": "======Original Text Missing====",
+    "translation": "<br>绊倒几率减少取决于力量。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_BatteringRamDesc_fun",
+    "original": "======Original Text Missing====",
+    "translation": "<br><br>“你知道如何击倒别人。”",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_Blind",
+    "original": "======Original Text Missing====",
+    "translation": "失明",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_BlindDesc",
+    "original": "======Original Text Missing====",
+    "translation": "使用回声定位来感知周围环境。<br>感知基于听力。<br>无法阅读。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_Broken",
+    "original": "======Original Text Missing====",
+    "translation": "骨折",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_BrokenDesc",
+    "original": "======Original Text Missing====",
+    "translation": "游戏开始时腿部骨折。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_Butcher",
+    "original": "======Original Text Missing====",
+    "translation": "屠夫",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_ButcherDesc",
+    "original": "======Original Text Missing====",
+    "translation": "使用短钝器和短刃武器时，造成更高的最低伤害。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_Cleaner",
+    "original": "======Original Text Missing====",
+    "translation": "清洁工",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_CleanerDesc",
+    "original": "======Original Text Missing====",
+    "translation": "清洁速度更快。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_ColdIntolerant",
+    "original": "======Original Text Missing====",
+    "translation": "不耐寒",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_ColdIntolerantDesc",
+    "original": "======Original Text Missing====",
+    "translation": "更容易感到寒冷，且需要更长时间暖和起来。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_ColdIntolerantDesc_fun",
+    "original": "======Original Text Missing====",
+    "translation": "<br><br>“你从不离开家时不穿外套。”",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_ColdTolerant",
+    "original": "======Original Text Missing====",
+    "translation": "耐寒",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_ColdTolerantDesc",
+    "original": "======Original Text Missing====",
+    "translation": "更容易保持温暖，且更快暖和起来。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_ColdTolerantDesc_fun",
+    "original": "======Original Text Missing====",
+    "translation": "<br><br>“寒冷从未困扰过你。”",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_ColorBlind",
+    "original": "======Original Text Missing====",
+    "translation": "色盲",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_ColorBlindDesc",
+    "original": "======Original Text Missing====",
+    "translation": "无法看到颜色。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_CorpseFamiliar",
+    "original": "======Original Text Missing====",
+    "translation": "尸体熟悉者",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_CorpseFamiliarDesc",
+    "original": "======Original Text Missing====",
+    "translation": "尸体病的影响减弱。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_Cruel",
+    "original": "======Original Text Missing====",
+    "translation": "残忍",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_CruelDesc",
+    "original": "======Original Text Missing====",
+    "translation": "武器经验获取增加25%。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_DefenseTactics",
+    "original": "======Original Text Missing====",
+    "translation": "防御战术",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_DefenseTacticsDesc",
+    "original": "======Original Text Missing====",
+    "translation": "更有可能防御僵尸的攻击。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_Demoman",
+    "original": "======Original Text Missing====",
+    "translation": "爆破专家",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_DemomanDesc",
+    "original": "======Original Text Missing====",
+    "translation": "更擅长拆除。<br>大锤挥动速度更快。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_Depressive",
+    "original": "======Original Text Missing====",
+    "translation": "抑郁",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_DepressiveDesc",
+    "original": "======Original Text Missing====",
+    "translation": "经常无缘无故感到悲伤。<br>可以通过药物缓解。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_Deprived",
+    "original": "======Original Text Missing====",
+    "translation": "一无所有",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_DeprivedDesc",
+    "original": "======Original Text Missing====",
+    "translation": "游戏开始时一无所有，被困在荒郊野外。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_Deprived_Fun",
+    "original": "======Original Text Missing====",
+    "translation": "<br><br>“一连串的坏运气。”",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_Disaster",
+    "original": "======Original Text Missing====",
+    "translation": "行走灾难",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_DisasterDesc",
+    "original": "======Original Text Missing====",
+    "translation": "“你能活到现在真是个奇迹。”<br>脚步声更大<br>跑步或冲刺时可能绊倒<br>可能被尸体和物品绊倒<br>下楼时总是绊倒<br>绊倒时会掉落手中的物品<br>转移物品时可能掉落<br>掉落的枪械有可能走火<br>尝试包扎时可能掉落绷带<br>处理伤口时可能使情况恶化<br>可能无意义地重复转移动作<br>更容易破坏物品<br>刮胡子时可能割伤脸",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_ExpertDriver",
+    "original": "======Original Text Missing====",
+    "translation": "驾驶专家",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_ExpertDriverDesc",
+    "original": "======Original Text Missing====",
+    "translation": "车辆移动更快，噪音更小，操控更高效。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_ExpertDriverDesc_fun",
+    "original": "======Original Text Missing====",
+    "translation": "<br>“你对车辆了如指掌。”",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_FastWorker",
+    "original": "======Original Text Missing====",
+    "translation": "高效工作者",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_FastWorkerDesc",
+    "original": "======Original Text Missing====",
+    "translation": "完成任务所需时间更少。<br>执行定时动作更快。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_Fearful",
+    "original": "======Original Text Missing====",
+    "translation": "胆小",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_FearfulDesc",
+    "original": "======Original Text Missing====",
+    "translation": "恐慌时会大声尖叫。<br>惊吓和僵尸攻击会让你尖叫。<br>蹲下时可以尝试捂住尖叫。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_FearfulDesc_fun",
+    "original": "======Original Text Missing====",
+    "translation": "<br><br>“胆小鬼。”",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_FootballPlayer",
+    "original": "======Original Text Missing====",
+    "translation": "足球运动员",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_FootballPlayerDesc",
+    "original": "======Original Text Missing====",
+    "translation": "+1 冲刺<br>+1 力量",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_Fragile",
+    "original": "======Original Text Missing====",
+    "translation": "脆弱",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_FragileDesc",
+    "original": "======Original Text Missing====",
+    "translation": "更容易受伤，受到的伤害比大多数人更多。<br>超重会损害你的健康。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_GunKnowledge",
+    "original": "======Original Text Missing====",
+    "translation": "枪械知识",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_GunKnowledgeDesc",
+    "original": "======Original Text Missing====",
+    "translation": "+1 瞄准<br>+1 装填",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_GunProficient",
+    "original": "======Original Text Missing====",
+    "translation": "枪械熟练",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_GunProficientDesc",
+    "original": "======Original Text Missing====",
+    "translation": "+2 瞄准<br>+2 装填",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_HeatIntolerant",
+    "original": "======Original Text Missing====",
+    "translation": "不耐热",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_HeatIntolerantDesc",
+    "original": "======Original Text Missing====",
+    "translation": "更容易感到炎热，且需要更长时间降温。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_HeatTolerant",
+    "original": "======Original Text Missing====",
+    "translation": "耐热",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_HeatTolerantDesc",
+    "original": "======Original Text Missing====",
+    "translation": "更容易保持凉爽，且更快降温。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_HeatTolerantDesc_fun",
+    "original": "======Original Text Missing====",
+    "translation": "<br><br>“阳光照在脸上的感觉总是温暖的。”",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_Inattentive",
+    "original": "======Original Text Missing====",
+    "translation": "粗心",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_InattentiveDesc",
+    "original": "======Original Text Missing====",
+    "translation": "可能会被物品、裂缝、路缘、垃圾和其他物体绊倒。<br>分心、醉酒或黑暗中更容易绊倒。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_InattentiveDesc_fun",
+    "original": "======Original Text Missing====",
+    "translation": "<br>“看路！”",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_Ingenuitive",
+    "original": "======Original Text Missing====",
+    "translation": "心灵手巧",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_IngenuitiveDesc",
+    "original": "======Original Text Missing====",
+    "translation": "自动掌握所有需要杂志或专业知识才能学会的配方。<br> (包括模组添加的配方。)",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_IngenuitiveDesc_fun",
+    "original": "======Original Text Missing====",
+    "translation": "<br>“你擅长解决问题。”",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_LeadFoot",
+    "original": "======Original Text Missing====",
+    "translation": "重脚",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_LeadFootDesc",
+    "original": "======Original Text Missing====",
+    "translation": "踩踏造成更多伤害。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_Lithe",
+    "original": "======Original Text Missing====",
+    "translation": "灵活",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_LitheDesc",
+    "original": "======Original Text Missing====",
+    "translation": "转身速度更快。<br>+1 灵活",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_LitheDesc_explicit",
+    "original": "======Original Text Missing====",
+    "translation": "<br>灵活达到7时自动获得此特质。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_Lumbering",
+    "original": "======Original Text Missing====",
+    "translation": "笨拙",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_LumberingDesc",
+    "original": "======Original Text Missing====",
+    "translation": "转身速度更慢。<br>灵活经验获取速度更慢。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_LumberingDesc_explicit",
+    "original": "======Original Text Missing====",
+    "translation": "<br>灵活达到3时自动失去此特质。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_LumberingDesc_fun",
+    "original": "======Original Text Missing====",
+    "translation": "<br><br>“你的动作像吱吱作响的门。”",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_MajorLimp",
+    "original": "======Original Text Missing====",
+    "translation": "严重跛行",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_MajorLimpDesc",
+    "original": "======Original Text Missing====",
+    "translation": "永久性严重跛行。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_MajorLimpDesc_fun",
+    "original": "======Original Text Missing====",
+    "translation": "<br><br>“行动总是很困难，尽管人们总是帮忙……如果他们不在了，那就太遗憾了。”",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_MicrowaveSyndrome",
+    "original": "======Original Text Missing====",
+    "translation": "电磁过敏",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_MicrowaveSyndromeDesc",
+    "original": "======Original Text Missing====",
+    "translation": "在电力附近感到疼痛，使用电器时感到剧痛。<br>无法操作许多电子设备。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_MicrowaveSyndromeDesc_fun",
+    "original": "======Original Text Missing====",
+    "translation": "<br><br>“我没有疯！”",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_MinorLimp",
+    "original": "======Original Text Missing====",
+    "translation": "轻微跛行",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_MinorLimpDesc",
+    "original": "======Original Text Missing====",
+    "translation": "永久性轻微跛行。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_MinorLimpDesc_fun",
+    "original": "======Original Text Missing====",
+    "translation": "<br><br>“你走路总是很奇怪，但你不需要经常跑步……对吧？”",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_Nyctophobic",
+    "original": "======Original Text Missing====",
+    "translation": "恐黑",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_NyctophobicDesc",
+    "original": "======Original Text Missing====",
+    "translation": "在黑暗中会感到恐慌。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_NyctophobicDesc_fun",
+    "original": "======Original Text Missing====",
+    "translation": "<br><br>“你从未摆脱过夜灯。”",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_PackMouse",
+    "original": "======Original Text Missing====",
+    "translation": "小鼠负重",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_PackMouseDesc",
+    "original": "======Original Text Missing====",
+    "translation": "力量对负重的影响略微减少。<br>-2 负重。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_PackMule",
+    "original": "======Original Text Missing====",
+    "translation": "驮马",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_PackMuleDesc",
+    "original": "======Original Text Missing====",
+    "translation": "力量对负重的影响略微增加。<br>+2 负重。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_PackMuleDesc_fun",
+    "original": "======Original Text Missing====",
+    "translation": "<br><br>“但我只有85个！”",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_PoorDriver",
+    "original": "======Original Text Missing====",
+    "translation": "糟糕司机",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_PoorDriverDesc",
+    "original": "======Original Text Missing====",
+    "translation": "车辆移动更慢，噪音更大，操控更差。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_PoorDriverDesc_fun",
+    "original": "======Original Text Missing====",
+    "translation": "<br><br>“也许你应该走路。”",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_RacketPlayer",
+    "original": "======Original Text Missing====",
+    "translation": "球拍运动员",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_RacketPlayerDesc",
+    "original": "======Original Text Missing====",
+    "translation": "+1 短钝器",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_RushHour",
+    "original": "======Original Text Missing====",
+    "translation": "高峰期",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_RushHourDesc",
+    "original": "======Original Text Missing====",
+    "translation": "更快地在车辆中转移物品，并更快地启动车辆。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_SlowWorker",
+    "original": "======Original Text Missing====",
+    "translation": "低效工作者",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_SlowWorkerDesc",
+    "original": "======Original Text Missing====",
+    "translation": "完成任务所需时间更长。<br>执行定时动作更慢。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_Snorer",
+    "original": "======Original Text Missing====",
+    "translation": "打鼾者",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_SnorerDesc",
+    "original": "======Original Text Missing====",
+    "translation": "睡觉时打鼾。<br>生病时打鼾更响。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_SnorerDesc_fun",
+    "original": "======Original Text Missing====",
+    "translation": "<br><br>“呼噜呼噜。”",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_SoccerPlayer",
+    "original": "======Original Text Missing====",
+    "translation": "足球运动员",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_SoccerPlayerDesc",
+    "original": "======Original Text Missing====",
+    "translation": "+1 冲刺<br>+1 轻步",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_ThickBlooded",
+    "original": "======Original Text Missing====",
+    "translation": "厚血",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_ThickBloodedDesc",
+    "original": "======Original Text Missing====",
+    "translation": "伤口流血更少。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_ThinBlooded",
+    "original": "======Original Text Missing====",
+    "translation": "薄血",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_ThinBloodedDesc",
+    "original": "======Original Text Missing====",
+    "translation": "伤口流血更多。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_Tinkerer",
+    "original": "======Original Text Missing====",
+    "translation": "修补匠",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_TinkererDesc",
+    "original": "======Original Text Missing====",
+    "translation": "对电子设备的制作和方法有深入了解。<br>可以操作发电机。<br>+1 电气",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_Unwavering",
+    "original": "======Original Text Missing====",
+    "translation": "坚定不移",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_UnwaveringDesc",
+    "original": "======Original Text Missing====",
+    "translation": "更快推开僵尸。<br>跛行时移动速度增加。",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_UnwaveringDesc_fun",
+    "original": "======Original Text Missing====",
+    "translation": "<br><br>“就是不知道什么时候放弃。”",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_Vegetable",
+    "original": "======Original Text Missing====",
+    "translation": "植物人",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_VegetableDesc",
+    "original": "======Original Text Missing====",
+    "translation": "在医院、诊所或救护车中生成<br>生成时带有随机包扎的伤口<br>总是生成时腿部骨折",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_VegetableDesc_fun",
+    "original": "======Original Text Missing====",
+    "translation": "<br><br>“护士救命……护士——救命！”",
+    "stage": 2
+  },
+  {
+    "key": "UI_trait_infinitePoint",
+    "original": "======Original Text Missing====",
+    "translation": "无限点数",
+    "stage": 2
+  },
+  {
+    "key": "UI_traitdesc_infinitePoint",
+    "original": "======Original Text Missing====",
+    "translation": "获得无限点数用于分配特质。\\n [不知道你为什么需要它]",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_MarTraits_",
+    "original": "======Original Text Missing====",
+    "translation": "笨拙特质转身速度",
+    "stage": 2
+  }
+]

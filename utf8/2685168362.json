@@ -1,0 +1,1238 @@
+[
+  {
+    "key": "IGUI_SearchMode_Categories_DeadAnimals",
+    "original": "Dead Animals",
+    "translation": "死亡动物",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SearchMode_Categories_FishBait",
+    "original": "Fish Baits",
+    "translation": "鱼饵",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SearchMode_Categories_ForestRarities",
+    "original": "Forest Rarities",
+    "translation": "森林稀有品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SearchMode_Categories_WildHerbs",
+    "original": "Wild Herbs",
+    "translation": "野生草药",
+    "stage": 1
+  },
+  {
+    "key": "UI_ShortSighted_Condition",
+    "original": "The malus can be canceled by wearing glasses",
+    "translation": "佩戴眼镜可消除负面效果",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_AdvancedMechanics",
+    "original": "Advanced Mechanics",
+    "translation": "高级机械学",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_AllExceptHemp",
+    "original": "all, except Hemp.",
+    "translation": "除大麻外所有作物",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_AndXMoreRecipes",
+    "original": "and %1 more %2 recipes",
+    "translation": "以及另外 %1 种%2配方",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Assemble",
+    "original": "Assemble",
+    "translation": "组装",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Assembling",
+    "original": "Assembling",
+    "translation": "组装",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_BasicMechanics",
+    "original": "Basic Mechanics",
+    "translation": "基础机械学",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Blade",
+    "original": "Blade",
+    "translation": "刀刃",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Blades",
+    "original": "Blades",
+    "translation": "刀刃",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Carpentry",
+    "original": "Carpentry",
+    "translation": "木工",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Carve",
+    "original": "Carve",
+    "translation": "雕刻",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Carving",
+    "original": "Carving",
+    "translation": "雕刻",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_CharcoalPit",
+    "original": "Charcoal Pit",
+    "translation": "木炭窑",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Construct",
+    "original": "Construct",
+    "translation": "建造",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Construction",
+    "original": "Construction",
+    "translation": "建筑",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Constructions",
+    "original": "Constructions",
+    "translation": "建筑结构",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Cooking",
+    "original": "Cooking",
+    "translation": "烹饪",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Cookware",
+    "original": "Cookware",
+    "translation": "厨具",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Craft",
+    "original": "Craft",
+    "translation": "制作",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_DomeKiln",
+    "original": "Dome Kiln",
+    "translation": "圆顶窑",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Electrical",
+    "original": "Electrical",
+    "translation": "电气",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Farming",
+    "original": "Farming",
+    "translation": "农耕",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Fishing",
+    "original": "Fishing",
+    "translation": "钓鱼",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Forge",
+    "original": "Forge",
+    "translation": "锻造炉",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Forging",
+    "original": "Forging",
+    "translation": "锻造",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_From",
+    "original": "from",
+    "translation": "来自",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_General",
+    "original": "General",
+    "translation": "综合",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_GrowingSeason",
+    "original": "Growing Season",
+    "translation": "生长季",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_GrowingSeasons",
+    "original": "Growing Seasons",
+    "translation": "生长季节",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_GrowingSeasonsTotal",
+    "original": "%1 growing seasons in total",
+    "translation": "总计 %1 个生长季节",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_IntermediateMechanics",
+    "original": "Intermediate Mechanics",
+    "translation": "中级机械学",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Knap",
+    "original": "Knap",
+    "translation": "敲制",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Knapping",
+    "original": "Knapping",
+    "translation": "敲制",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Knit",
+    "original": "Knit",
+    "translation": "编织物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Knitting",
+    "original": "Knitting",
+    "translation": "编织",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Knowledge",
+    "original": "Knowledge",
+    "translation": "知识",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Make",
+    "original": "Make",
+    "translation": "制作",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_MakeJarOf",
+    "original": "Make Jar of ",
+    "translation": "制作",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Medical",
+    "original": "Medical",
+    "translation": "医疗",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Metalworking",
+    "original": "Metalworking",
+    "translation": "金工",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Miscellaneous",
+    "original": "Miscellaneous",
+    "translation": "杂项",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_OBSOLETE",
+    "original": "OBSOLETE",
+    "translation": "已废弃",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Pickling",
+    "original": "Pickling",
+    "translation": "腌制",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Prepare",
+    "original": "Prepare",
+    "translation": "准备",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Sew",
+    "original": "Sew",
+    "translation": "缝合",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Sewing",
+    "original": "Sewing",
+    "translation": "缝纫",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Sharpen",
+    "original": "Sharpen",
+    "translation": "磨锐",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Sharpening",
+    "original": "Sharpening",
+    "translation": "磨锐",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Tailoring",
+    "original": "Tailoring",
+    "translation": "裁缝",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Trapping",
+    "original": "Trapping",
+    "translation": "陷阱",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_Weaponry",
+    "original": "Weaponry",
+    "translation": "武器",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_XRecipes",
+    "original": "%1 %2 recipes",
+    "translation": "%1 种%2配方",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_options_MoreDescriptionForTraits",
+    "original": "Mod More Description For Traits",
+    "translation": "更多特质描述模组",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_options_ShowForagingStats",
+    "original": "Show Foraging stats",
+    "translation": "显示搜寻技能数据",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_options_ShowFreeRecipes",
+    "original": "Show free recipes ",
+    "translation": "显示免费配方",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_options_ShowMoreDescription",
+    "original": "Show more description",
+    "translation": "显示更多描述",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_options_Tooltip_ShowForagingStats",
+    "original": "If checked, will add foraging stats to the traits and professions descriptions",
+    "translation": "勾选后将在特质和职业描述中添加搜寻技能数据",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_options_Tooltip_ShowFreeRecipes",
+    "original": "If checked, will add foraging free recipes to the traits and professions descriptions",
+    "translation": "勾选后将在特质和职业描述中添加可免费获得的配方",
+    "stage": 1
+  },
+  {
+    "key": "UI_moredesc_options_Tooltip_ShowMoreDescription",
+    "original": "If not checked , no extra description will be added after the vanilla description",
+    "translation": "取消勾选将不会在原版描述后添加额外信息",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_moredesc_movespeedintrees",
+    "original": "%1% move speed in trees",
+    "translation": "%1% 树林移动速度",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_moredesc_startingregularityexercise",
+    "original": "Starts with %1 % regularity in all fitness & strength exercises",
+    "translation": "初始健身训练完成度 %1%",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ThinSkinnedDesc",
+    "original": "Increased chance of scratches, lacerations, or bites breaking the skin.",
+    "translation": "增加皮肤被划伤、撕裂或咬破的几率",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_knownrecipes",
+    "original": "Free recipes :",
+    "translation": "已知配方：",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_Fasterbarricadingspeed",
+    "original": "Slightly increased barricading speed.",
+    "translation": "封堵速度小幅提升",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_Fasterbuildingspeed",
+    "original": "Increased building speed.",
+    "translation": "建筑速度提升",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_HPtoallconstructionsexceptwalls",
+    "original": "%1 HP to all constructions except walls",
+    "translation": "所有建筑 (除墙体外) +%1 耐久度",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_acceleration",
+    "original": "%1% acceleration",
+    "translation": "%1% 加速度",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_accuracywithguns",
+    "original": "%1% accuracy with guns",
+    "translation": "%1% 枪械精准度",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_aftercraftingdoesntreturnitems",
+    "original": "After crafting, doesn't return the used items to their original container",
+    "translation": "制作后不自动归还材料",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_aimingdelaywithguns",
+    "original": "%1% aiming delay with guns",
+    "translation": "%1% 枪械瞄准延迟",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_allwoundshealmuchfaster",
+    "original": "All other wounds heal much faster",
+    "translation": "所有伤口愈合加速",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_allwoundshealmuchslower",
+    "original": "All other wounds heal much slower",
+    "translation": "所有伤口愈合减缓",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_alsogivesblurryvision",
+    "original": "Gives blurry vision",
+    "translation": "附带视线模糊效果",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_athleticgaincondition",
+    "original": "Can be gained by training Fitness to level %1",
+    "translation": "健身等级%1时获得",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_athleticlosecondition",
+    "original": "Lost if Fitness is below %1",
+    "translation": "健身等级<%1时消失",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_axetreedamage",
+    "original": "%1 axe tree damage",
+    "translation": "%1 斧头伐木伤害",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_basespeedatextremepanic",
+    "original": "%1 base speed at Extreme Panic",
+    "translation": "极度恐慌时基础速度 %1",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_basespeedatstrongpanic",
+    "original": "%1 base speed at Strong Panic",
+    "translation": "强烈恐慌时基础速度 %1",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_betteraimingdelay",
+    "original": "Better aiming delay",
+    "translation": "瞄准准备时间缩短",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_canbegainedbytrainingstrengthtolevel",
+    "original": "Can be gained by training Strength to level %1",
+    "translation": "力量等级%1时获得",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_canbelostbytrainingstrengthtolevel5",
+    "original": "Can be lost by training Stength to level %1",
+    "translation": "力量等级%1时可消除",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_cannotgainfitnessxptowardslevel",
+    "original": "Cannot gain Fitness XP towards level %1",
+    "translation": "无法获得健身等级%1经验",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_cannotgainxptowardsfitnesslevel7orhigher",
+    "original": "Cannot gain Fitness XP towards levels 7 and higher",
+    "translation": "无法获得健身7级以上经验",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_canthearsound",
+    "original": "Can't hear sound. Radio chatter doesn't appear.",
+    "translation": "完全失聪 (包括无线电)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_chanceofbeingspottedbyazombie",
+    "original": "%1% chance of being spotted by a zombie",
+    "translation": "%1% 被丧尸发现几率",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_chanceofbreakingfirekindling",
+    "original": "%1% chance of breaking fire kindling",
+    "translation": "%1% 引火物损坏几率",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_chanceofcatchingacold",
+    "original": "%1% chance of catching a cold",
+    "translation": "%1% 感冒几率",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_chanceoffailingitemrepairs",
+    "original": "%1% chance of failing item repairs",
+    "translation": "%1% 物品维修失败率",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_chanceofgettingscratchedcutbytrees",
+    "original": "%1% chance of getting scratched/cut by trees",
+    "translation": "%1% 树木刮伤几率",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_chanceofnotbeinginjuredbyzombies",
+    "original": "%1% chance of not being injured by zombies",
+    "translation": "%1% 免伤几率",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_chancetotripfromlunge",
+    "original": "%1% chance to trip from getting attacked by lunging zombies",
+    "translation": "%1% 被飞扑摔倒几率",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_chancetotripvaultingfence",
+    "original": "%1% chance to trip when run/sprint vaulting a low fence or getting attacked by lunging zombies",
+    "translation": "%1% 翻越栅栏摔倒几率",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_chancetotripwhilerunvaulting",
+    "original": "%1% chance to trip while run/sprint vaulting a low fence",
+    "translation": "%1% 奔跑翻越摔倒几率",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_characterwillstartlosinglife",
+    "original": "Character will start losing life if weight is below %1",
+    "translation": "体重<%1时开始流失生命值",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_claustrophobic",
+    "original": "Doesn't get panicked in rooms of %1+ tiles. The smaller the room, the faster the panic increase.",
+    "translation": "幽闭恐惧 (%1格以上房间不恐慌，空间越小恐慌增长越快)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_coldprogressionspeed",
+    "original": "%1% cold progression speed",
+    "translation": "%1% 感冒恶化速度",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_coldstrength",
+    "original": "%1% cold strength",
+    "translation": "%1% 感冒强度",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_corpsesickness",
+    "original": "%1% corpse sickness",
+    "translation": "%1% 尸体不适感",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_critchancewithguns",
+    "original": "%1% crit chance with guns",
+    "translation": "%1% 枪械暴击率",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_currentlybugged",
+    "original": "(!!! CURRENTLY BUGGED !!!)",
+    "translation": " (!!! 当前存在BUG !!!)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_decreasedchanceoffailingatallfenceclimb",
+    "original": "Decreased chance to fail climbing a tall fence or wall",
+    "translation": "降低高墙翻越失败率",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_decreasedchanceoffallwhenbumping",
+    "original": "Decreased chance of falling when bumping into a zombie or survivor",
+    "translation": "碰撞摔倒几率降低",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_decreasedchanceofinjurywhenopeningcan",
+    "original": "Decreased chance of injury when opening a can without can opener",
+    "translation": "徒手开罐受伤几率降低",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_decreasedchanceofjammingguns",
+    "original": "Decreased chance of jamming guns",
+    "translation": "降低枪械卡壳几率",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_decreasedchancetotripfromlunge",
+    "original": "Decreased chance to trip from getting attacked by lunging zombies",
+    "translation": "降低被飞扑摔倒几率",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_decreasedchancewoundwhenopeningacan",
+    "original": "Decreased chance of inury when opening a can without a can opener",
+    "translation": "降低徒手开罐受伤几率",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_doesnotwakeupwhenreaching0tiredness",
+    "original": "But does not affect sleep time, so the character will stay asleep after reaching 0 tiredness",
+    "translation": "疲劳度归零后仍会继续睡眠",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_doesntpanicfromzombiereanimating",
+    "original": "Doesn't panic from zombies reanimating",
+    "translation": "无视丧尸复活恐慌",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_doubledendurancelosswhenrunning",
+    "original": "Doubled endurance loss when walking with heavy weight or running, sprinting, dragging corpses",
+    "translation": "负重/奔跑/拖尸时耐力消耗翻倍",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_endurancelosswhenrunningsprintingcarryingdragging",
+    "original": "%1% endurance loss when running , sprinting , carrying heavy load, or dragging corpses",
+    "translation": "%1% 奔跑/拖尸耐力消耗",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_endurancelosswhenswinging",
+    "original": "%1% endurance loss when swinging",
+    "translation": "%1% 挥动武器耐力消耗",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_enduranceregeneration",
+    "original": "%1% endurance regeneration",
+    "translation": "%1% 耐力恢复速度",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_engineloudnessreversing",
+    "original": "%1% engine loudness when reversing",
+    "translation": "倒车时引擎噪音 %1%",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_falldamage",
+    "original": "%1% fall damage. and slightly increased chance of fracture/deep wound from falling",
+    "translation": "%1% 跌落伤害 (骨折几率增加)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_fasteraxeswing",
+    "original": "Swings axes %1 faster",
+    "translation": "斧头挥动速度 %1",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_fitlosecondition",
+    "original": "Replaced by Athletic when reaching level %1 Fitness",
+    "translation": "健身等级%1时变为体格健壮",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_fitlosecondition2",
+    "original": "Lost if Fitness is below level %1",
+    "translation": "健身等级<%1时消失",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_foodillnesschance",
+    "original": "%1% food illness chance",
+    "translation": "%1% 食物中毒几率",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_foodillnessduration",
+    "original": "Food illness lasts ~ %1% on average",
+    "translation": "食物中毒平均持续 %1% 时长",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_footstepsoundradius",
+    "original": "%1% footstep radius sound",
+    "translation": "%1% 脚步声范围",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_fractureseverity",
+    "original": "%1% fracture severity",
+    "translation": "%1% 骨折严重程度",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_gearswitchingspeed",
+    "original": "%1% gear switching speed",
+    "translation": "%1% 换挡速度",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_grappleeffectiveness",
+    "original": "%1% Grapple Effectiveness",
+    "translation": "%1% 擒抱效率",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_greatlydecreasedchanceofscratchbytrees",
+    "original": "Greatly decreased chance of getting scratched/lacerated while walking or running through trees",
+    "translation": "大幅降低穿越树林受伤几率",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_greatlyincreasedchancetofailatallfenceclimb",
+    "original": "Greatly increased chance to fail a tall fence climb",
+    "translation": "高墙翻越失败率大幅增加",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_gunaimweatherpenalty",
+    "original": "%1% gun aim weather penalty",
+    "translation": "%1% 枪械瞄准天气影响",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_hardertostartsleeping",
+    "original": "Harder to fall asleep",
+    "translation": "更难入睡",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_highercalorythresholdtogainweight",
+    "original": "Higher calory threshold to gain weight , if current weight %1kg",
+    "translation": "增重热量阈值提升 (当前%1kg)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_hunger",
+    "original": "%1% hunger",
+    "translation": "%1% 饥饿速率",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_ifusingthenewstealthsystem",
+    "original": "If using the new stealth system :",
+    "translation": "新潜行系统下：",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_ifusingtheoldstealthsystem",
+    "original": "If using the old stealth system :",
+    "translation": "旧潜行系统下：",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_includingnonpackagedandcookedfood",
+    "original": "Including non-packaged food and cooked food.",
+    "translation": "包括非包装食品和熟食",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_includingtextonmapsandcaloryvaluesonfood",
+    "original": "Including text on maps or calory values on packaged food",
+    "translation": "包括地图文字和包装食品热量值",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_increasedchanceoffallwhenbumping",
+    "original": "Slightly increased chance of falling when bumping into a zombie or survivor",
+    "translation": "碰撞摔倒几率增加",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_increasedchanceofinjurywhenopeningcan",
+    "original": "Increased chance of injury when opening a can without can opener",
+    "translation": "徒手开罐受伤几率增加",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_increasedchanceofjammingguns",
+    "original": "Increased chance of jamming guns",
+    "translation": "增加枪械卡壳几率",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_increasedchancetofailatallfenceclimb",
+    "original": "Increased chance to fail a tall fence or wall climb",
+    "translation": "高墙翻越失败率增加",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_increasedchancewoundwhenopeningacan",
+    "original": "Increased chance of inury when opening a can without a can opener",
+    "translation": "增加徒手开罐受伤几率",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_increasedminimumanbiantlight",
+    "original": "Slightly increased minimum ambient light, except in closed rooms",
+    "translation": "环境光需求小幅提升 (封闭房间除外)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_increasedreversingspeed",
+    "original": "Increased reversing speed.",
+    "translation": "倒车速度提升",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_inventorytransferbloodyitemsfasterandstressfull",
+    "original": "Inventory transfer of bloody items is faster and causes stress",
+    "translation": "快速转移血渍物品 (会产生压力)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_inventorytransferringtime",
+    "original": "%1% inventory tranferring time",
+    "translation": "%1% 物品转移时间",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_knockbackpower",
+    "original": "%1% knockback power",
+    "translation": "%1% 击退力度",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_levellower",
+    "original": "(%1 level lower)",
+    "translation": " (低 %1 级)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_lightsfiresfaster",
+    "original": "Lights fires ~%1% faster",
+    "translation": "生火速度加快 ~%1%",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_loot",
+    "original": "%1% more loot",
+    "translation": "%1% 额外战利品",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_lostifweightgoesabove",
+    "original": "Lost if weight goes above %1",
+    "translation": "体重>%1时消失",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_lostifweightgoesbelow",
+    "original": "Lost if weight goes below %1",
+    "translation": "体重<%1时消失",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_maluscanberemovedbywearingglasses",
+    "original": "The maluses can be canceled by wearing glasses",
+    "translation": "戴眼镜可消除负面效果",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_maxrangemodifieronweaponsights",
+    "original": "%1% max range modifier on weapon sights",
+    "translation": "武器瞄准镜 %1% 最大射程修正",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_maxspeed",
+    "original": "Max speed of %1 MPH",
+    "translation": "最高时速 %1 英里",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_meleedamage",
+    "original": "%1% melee damage",
+    "translation": "%1% 近战伤害",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_motionsickness",
+    "original": "(Increases faster the faster the vehicle goes, up to %1% sickness maximum)",
+    "translation": "晕车症状 (随车速增加，最高 %1%)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_needtosetanalarmtotakefulladvantage",
+    "original": "Set an alarm every night to take full advantage of the trait",
+    "translation": "需设置闹钟才能充分利用",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_nochangetoengineloudness",
+    "original": "No change to engine loudness",
+    "translation": "引擎噪音不变",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_noeffectonexercisefatigue",
+    "original": "No effect on exercise fatigue",
+    "translation": "不影响锻炼疲劳度",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_nostressfromlootingzombies",
+    "original": "No stress or unhappiness from stripping items from corpses",
+    "translation": "搜刮丧尸无压力",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_outofshapegaincondition",
+    "original": "Gained if Fitness goes below level %1",
+    "translation": "健身等级<%1时获得",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_outofshapelosecondition",
+    "original": "Can be lost by training Fitness to level %1",
+    "translation": "健身等级%1时可消除",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_outofshapelosecondition2",
+    "original": "Replaced by Unfit if Fitness goes below level %1",
+    "translation": "健身等级<%1时变为体型走样",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_panicexceptnightterrors",
+    "original": "%1% panic, except for night terrors and phobias",
+    "translation": "%1% 恐慌 (夜惊症除外)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_percent",
+    "original": "(%1%)",
+    "translation": " (%1%)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_perceptionradius",
+    "original": "%1% perception radius",
+    "translation": "%1% 感知范围",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_raweggsnevercausefoodillness",
+    "original": "Raw eggs never cause food illness",
+    "translation": "生鸡蛋不会导致食物中毒",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_readingspeed",
+    "original": "%1% reading speed",
+    "translation": "%1% 阅读速度",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_reducedvisoinconemalusindarkness",
+    "original": "Reduced vision cone malus in the darkness",
+    "translation": "黑暗环境视野惩罚降低",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_replacedbyemaciatedifweightgoesbelow",
+    "original": "Replaced by Emaciated if weight goes below %1",
+    "translation": "体重<%1时变为消瘦",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_replacedbyfeebleatlevel2strength",
+    "original": "Replaced by Feeble when reaching level %1 Strength",
+    "translation": "力量等级%1时变为虚弱",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_replacedbyobeseifweightgoesabove",
+    "original": "Replaced by Obese if weight goes above %1",
+    "translation": "体重>%1时变为肥胖",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_replacedbyoverweightifweightgoesbelow",
+    "original": "Replaced by High Weight if weight goes below %1",
+    "translation": "体重<%1时变为超重",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_replacedbystrongatlevel9strength",
+    "original": "Replaced by Strong when reaching level %1 Strength",
+    "translation": "力量等级%1时变为强壮",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_replacedbyunderweightifweightgoesbelow",
+    "original": "Replaced by Low Weight if weight goes above %1",
+    "translation": "体重<%1时变为轻体重",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_replacedbyveruunderweightifweightgoesabove",
+    "original": "Replaced by Very Low Weight if weight goes above %1",
+    "translation": "体重>%1时变为极轻体重",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_replacedbyveryunderweightifweightgoesbelow",
+    "original": "Replaced by Very Low Weight if weight goes below %1",
+    "translation": "体重<%1时变为极轻体重",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_reverseacceleration",
+    "original": "%1% reverse acceleration",
+    "translation": "%1% 倒车加速度",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_runningsprintingenduranceloss",
+    "original": "%1% running/sprinting endurance loss from the trait itself",
+    "translation": "%1% 奔跑耐力消耗",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_runningsprintingspeed",
+    "original": "%1% running/sprinting speed",
+    "translation": "%1% 奔跑速度",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_severityofvehicleinjuries",
+    "original": "%1% severity of vehicle injuries",
+    "translation": "%1% 车辆事故伤害程度",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_sleepduration",
+    "original": "%1% sleep duration",
+    "translation": "%1% 睡眠时长",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_slightlyincreasedropclimbingspeed",
+    "original": "Slightly increased rope climbing speed",
+    "translation": "绳索攀爬速度小幅提升",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_slowerropeclimbingspeed",
+    "original": "Slower rope climbing speed",
+    "translation": "绳索攀爬速度下降",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_soundeffectsmuffled",
+    "original": "Some sound effects will be muffled.",
+    "translation": "部分音效减弱",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_speed",
+    "original": "%1% speed",
+    "translation": "%1% 移动速度",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_startingweight",
+    "original": "Starting weight is %1",
+    "translation": "初始体重 %1",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_stillabletowatchtv",
+    "original": "Still able to watch TV due to closed captions.",
+    "translation": "仍可观看带字幕电视",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_stillcantgoabovemovespeedcap",
+    "original": "(Still can't go above the move speed cap)",
+    "translation": " (仍不超过移动速度上限)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_stressfromlootingcorpses",
+    "original": "%1% stress and unhappiness from stripping items from corpses",
+    "translation": "搜刮尸体压力值 %1%",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_taintedwatermorepoisonous",
+    "original": "Tainted water is %1% poisonous",
+    "translation": "污水毒性 %1%",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_thirst",
+    "original": "%1% thirst",
+    "translation": "%1% 口渴速率",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_tirednesslossratewhileawake",
+    "original": "%1% tiredness loss rate while awake",
+    "translation": "%1% 清醒时疲劳增长速度",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_tirednessrecoveryratewhensleeping",
+    "original": "%1% tiredness recovery rate when sleeping",
+    "translation": "%1% 睡眠恢复效率",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_topspeed",
+    "original": "%1% top speed for all vehicles",
+    "translation": "所有车辆极速 %1%",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_unfitgaincondition",
+    "original": "Gained if Fitness is below level %1",
+    "translation": "健身等级<%1时获得",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_unfitlosecondition",
+    "original": "Can become Out of Shape by training Fitness to level %1",
+    "translation": "健身等级%1时变为体型走样",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_weaponsightsrangebonusatminimum",
+    "original": "Weapon sights' bonus range are always at minimum value",
+    "translation": "武器瞄准镜最小射程加成",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_widerfieldofview",
+    "original": "Wider field of view",
+    "translation": "视野范围扩大",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_windpenaltywhenaimingwithguns",
+    "original": "%1% wind penalty when aiming with guns",
+    "translation": "%1% 持枪瞄准风力影响",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_xpforallskillsexcept",
+    "original": "%1% xp for all skills, except Fitness and Strength",
+    "translation": "除力量/健身外 %1% 所有技能经验",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_xpforweaponskillsandaimingskill",
+    "original": "%1% XP for all weapon skills and Aiming skill",
+    "translation": "武器技能 %1% 经验加成",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_zombiesbehindvisibleearlier",
+    "original": "Zombies approaching from behind will be visible much earlier",
+    "translation": "后方丧尸提前可见",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_zombiesbehindvisiblelater",
+    "original": "Zombies approaching from behind will be visible later",
+    "translation": "后方丧尸可见延迟",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_moredesc_zombificationspeed",
+    "original": "%1% zombification speed",
+    "translation": "%1% 尸变速度",
+    "stage": 1
+  }
+]

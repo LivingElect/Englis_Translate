@@ -1,0 +1,170 @@
+[
+  {
+    "key": "Challenge_FallOutStart_desc",
+    "original": "War. War Never Changes. <LINE> <LINE> You Stand At A turning Point in Human History, Where once There Was Mankinds Strength in Manufacturing, Prosperity & Technological Innovation, Now What Remains Lies In Ruin <LINE> <LINE>  ...... <LINE> <LINE> This is yet Another Bloody Chapter Of Human History <LINE> <LINE> You Have 12 Hours. Seek Shelter. Or Persist No Longer In This Doomed Reality. The Choice, Dweller. Is Yours. <LINE> <LINE> Project Fallout Story ~ Mode Scenario <LINE> <LINE> [REQUIRED MODS] <LINE> [Project Fallout The Armory] <LINE> [Project Fallout: GunRunner] ",
+    "translation": "战争。战争从未改变。<LINE><LINE>你正站在人类历史的转折点上——这里曾是人类工业的脊梁，繁荣与科技创新的摇篮，如今只剩断壁残垣。<LINE><LINE>......<LINE><LINE>这不过是人类历史又一血腥篇章<LINE><LINE>你只有12小时。寻找避难所。或在这注定毁灭的现实中苟延残喘。选择权在你手中，避难所居民。<LINE><LINE>辐射计划剧情模式<LINE><LINE>[需加载：辐射计划-军械库]<LINE>[需加载：辐射计划-军火贩]",
+    "stage": 1
+  },
+  {
+    "key": "Challenge_FallOutStart_name",
+    "original": "Project Fallout: The Beginning",
+    "translation": "辐射计划：开端",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_PFO_VaultTec_Briefcase",
+    "original": "Close Vault-Tec Briefcase",
+    "translation": "关闭避难所科技公文包",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_PFO_VaultTec_Briefcase_Open",
+    "original": "Open Vault-Tec Briefcase",
+    "translation": "打开避难所科技手提箱",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_StartTriggerNuke",
+    "original": "Vault-Tec: Nuclear Strike Program",
+    "translation": "避难所科技：核打击程序",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_InitiatorUI_Close",
+    "original": " Disarm ",
+    "translation": "解除武装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Nuke_Arm_Desc",
+    "original": " Arm Vault-Tec Initiator",
+    "translation": "启动避难所科技起爆装置",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Nuke_Disarm_Desc",
+    "original": " Close Vault-Tec Initiator",
+    "translation": "关闭避难所科技起爆装置",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Nuke_Trigger_Desc",
+    "original": "EVACUATE: LOCAL AREA BLAST ZONE 【 WARNING 】",
+    "translation": "紧急疏散：本地区域已被划为核爆区[警告]",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RandomNews1",
+    "original": "【 NEWS: Reporter 】Good morning everyone, The Weather channel will Resume After this Short News Break 【 NEWS: Content 】",
+    "translation": "[新闻主播]各位早安，天气预报将在简讯后继续播报[新闻内容]",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TacticalNukeIncoming",
+    "original": "WARNING: LOCALISED NUCLEAR ORDINANCE ZONE. ESTABLISHED. SEEK SHELTER",
+    "translation": "警告：局部核打击区域已划定，立即寻找掩体",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TheFallOutBegaining1",
+    "original": "【 NEWS: Reporter 】Vault-Tec Reps Have been Sighted At Rural Homes For Unknown reasons",
+    "translation": "[新闻主播]避难所科技代表近期频繁现身偏远地区，动机不明",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TheFallOutBegaining2",
+    "original": "【 NEWS: Reporter 】 Deep in the state of Kentucky, an unknown Event has Afflicted Some of the Local population.. ",
+    "translation": "[新闻主播]肯塔基州腹地发生不明事件，已造成部分居民伤亡..",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TheFallOutBegaining3",
+    "original": "【 NEWS: Reporter 】It is Still Unknown the Original Causes for this Occurance",
+    "translation": "[新闻主播]事件起因仍未查明",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TheFallOutBegaining4",
+    "original": "【 NEWS: Reporter 】Panic In the Streets Has Erupted Across American Soil As Resource Scarcity Worsens! Rationing On OIL Products & Water Has Begun In Several States",
+    "translation": "[新闻主播]资源短缺加剧！全美多州爆发骚乱，石油与水配给制度已启动",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TheFallOutBegaining5",
+    "original": "【 NEWS: Reporter 】Tension Amidst the Chaos of Conflict zones across the globe are seemingly coming to a peak... Canada Has Been Annexed By American Military Personel",
+    "translation": "[新闻主播]全球冲突区紧张态势已达顶点...加拿大领土已被美军接管",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TheFallOutBegaining6",
+    "original": "【 You: 】 Time For Me to Leave. After that Vault-Tec Rep Came the Other Week Everythings Going Downhill All Over..",
+    "translation": "[你]该离开了。自从避难所科技的人上周来过，所有事情都在急转直下..",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TheFallOutBegaining7",
+    "original": "【 You: 】 I Should Grab What i can. I may not be able to return if we Go To War With China As Feared.........",
+    "translation": "[你]必须尽可能搜集物资。若中美开战恐无归途.........",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BioDetonator",
+    "original": "Nuclear Detonator Coded Signal Device",
+    "translation": "核爆密码信号装置",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DetonatorBatteryClip",
+    "original": "Bio Detonator Battery Clip",
+    "translation": "生物雷管电池夹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PFO_VaultTec_Briefcase",
+    "original": "Vault-Tec InConspicuous - Briefcase",
+    "translation": "避难所科技不起眼的手提箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.modFX_NUKE",
+    "original": "modFX_NUKE",
+    "translation": "核弹特效",
+    "stage": 1
+  },
+  {
+    "key": "UI_Intro1",
+    "original": "WAR. WAR NEVER CHANGES..",
+    "translation": "战争。战争从未改变..",
+    "stage": 1
+  },
+  {
+    "key": "UI_Intro2",
+    "original": "YOU STAND AT A TURNING POINT IN HUMAN HISTORY. THE CHOICES YOU NOW MAKE WILL DECIDE YOUR FATE TO COME",
+    "translation": "你正站在人类历史的转折点上。此刻的选择将决定你未来的命运",
+    "stage": 1
+  },
+  {
+    "key": "UI_Intro3",
+    "original": "THIS IS YET ANOTHER BLOODY CHAPTER OF HUMAN HISTORY",
+    "translation": "这不过是人类历史上又一血腥篇章",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MapUI_Cell",
+    "original": "======Original Text Missing====",
+    "translation": "区块",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_MapUI_Coords",
+    "original": "======Original Text Missing====",
+    "translation": "坐标",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ShowBaseMent",
+    "original": "======Original Text Missing====",
+    "translation": "Show Basement",
+    "stage": 2
+  }
+]

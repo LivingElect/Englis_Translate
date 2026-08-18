@@ -1,0 +1,944 @@
+[
+  {
+    "key": "ContextMenu_CheckBehindDoor",
+    "original": "Check behind the door",
+    "translation": "检查门后情况",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_CheckThroughWindow",
+    "original": "Check through the window",
+    "translation": "透过窗户查看",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_PeekDoor",
+    "original": "Peek behind the door",
+    "translation": "透过门窥视",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround",
+    "original": "Check Around",
+    "translation": "环顾四周",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_AButton",
+    "original": "AButton",
+    "translation": "A键",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_BButton",
+    "original": "BButton",
+    "translation": "B键",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_Back",
+    "original": "Back",
+    "translation": "返回键",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_BehindDoorNoZombies1",
+    "original": "I can't see any %s behind the door.",
+    "translation": "我没看到门后面有%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_BehindDoorNoZombies10",
+    "original": "The coast is clear behind the door.",
+    "translation": "门后安全无虞。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_BehindDoorNoZombies11",
+    "original": "I don't see any danger behind the door.",
+    "translation": "门后没有危险。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_BehindDoorNoZombies12",
+    "original": "Looks safe behind the door.",
+    "translation": "门后面看起来很安全。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_BehindDoorNoZombies2",
+    "original": "There isn't anything behind the door.",
+    "translation": "门后面什么都没有。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_BehindDoorNoZombies3",
+    "original": "Nothing behind the door.",
+    "translation": "门后区域安全。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_BehindDoorNoZombies4",
+    "original": "The door is clear.",
+    "translation": "门口很干净。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_BehindDoorNoZombies5",
+    "original": "No threats behind the door.",
+    "translation": "门后没有威胁。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_BehindDoorNoZombies6",
+    "original": "It's empty behind the door.",
+    "translation": "门后面是空的。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_BehindDoorNoZombies7",
+    "original": "Nothing suspicious behind the door.",
+    "translation": "门后没有可疑动静。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_BehindDoorNoZombies8",
+    "original": "All's clear behind the door.",
+    "translation": "门后一切正常。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_BehindDoorNoZombies9",
+    "original": "No movement behind the door.",
+    "translation": "门后没有活动迹象。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_BehindWindowsNoZombies1",
+    "original": "I can't see any %s behind the window.",
+    "translation": "我没看到窗户后面有%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_BehindWindowsNoZombies10",
+    "original": "The coast is clear behind the window.",
+    "translation": "窗户后安全无虞。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_BehindWindowsNoZombies11",
+    "original": "I don't see any danger behind the window.",
+    "translation": "窗户后没有危险。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_BehindWindowsNoZombies12",
+    "original": "Looks safe behind the window.",
+    "translation": "窗户后面看起来很安全。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_BehindWindowsNoZombies2",
+    "original": "There isn't anything behind the window.",
+    "translation": "窗户后面什么都没有。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_BehindWindowsNoZombies3",
+    "original": "Nothing behind the window.",
+    "translation": "窗户后面很安全。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_BehindWindowsNoZombies4",
+    "original": "The window is clear.",
+    "translation": "窗户区域安全。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_BehindWindowsNoZombies5",
+    "original": "No threats behind the glass.",
+    "translation": "玻璃后没有威胁。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_BehindWindowsNoZombies6",
+    "original": "It's empty behind the window.",
+    "translation": "窗户后面是空的。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_BehindWindowsNoZombies7",
+    "original": "Nothing suspicious behind the window.",
+    "translation": "窗户后没有可疑动静。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_BehindWindowsNoZombies8",
+    "original": "All's clear behind the window.",
+    "translation": "窗户后一切正常。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_BehindWindowsNoZombies9",
+    "original": "No movement behind the window.",
+    "translation": "窗户后没有活动迹象。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_CheckAroundNoZombies1",
+    "original": "I can't see any %s up there.",
+    "translation": "我没看到楼上有%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_CheckAroundNoZombies10",
+    "original": "I don't see any danger up there.",
+    "translation": "楼上没有危险。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_CheckAroundNoZombies11",
+    "original": "I can't spot any %s up there.",
+    "translation": "我没发现楼上有%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_CheckAroundNoZombies12",
+    "original": "Looks safe up top.",
+    "translation": "楼上看起来很安全。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_CheckAroundNoZombies2",
+    "original": "There seems to be nothing up there.",
+    "translation": "楼上似乎什么都没有。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_CheckAroundNoZombies3",
+    "original": "It should be safe to walk up there.",
+    "translation": "楼上应该很安全。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_CheckAroundNoZombies4",
+    "original": "Nothing suspicious up there.",
+    "translation": "楼上没有可疑动静。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_CheckAroundNoZombies5",
+    "original": "The upstairs is empty.",
+    "translation": "楼上是空的。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_CheckAroundNoZombies6",
+    "original": "No threats detected above.",
+    "translation": "楼上未检测到威胁。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_CheckAroundNoZombies7",
+    "original": "It's quiet up there.",
+    "translation": "楼上很安静。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_CheckAroundNoZombies8",
+    "original": "All's clear above.",
+    "translation": "楼上一切正常。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_CheckAroundNoZombies9",
+    "original": "No signs of movement upstairs.",
+    "translation": "楼上没有活动迹象。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_CheckDownstairsNoZombies1",
+    "original": "I can't see any %s down there.",
+    "translation": "我没看到楼下有%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_CheckDownstairsNoZombies10",
+    "original": "I don't see any danger down there.",
+    "translation": "楼下没有危险。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_CheckDownstairsNoZombies11",
+    "original": "I can't spot any %s down there.",
+    "translation": "我没发现楼下有%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_CheckDownstairsNoZombies12",
+    "original": "Looks safe below.",
+    "translation": "楼下看起来很安全。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_CheckDownstairsNoZombies2",
+    "original": "There seems to be nothing down there.",
+    "translation": "楼下似乎什么都没有。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_CheckDownstairsNoZombies3",
+    "original": "It looks clear downstairs.",
+    "translation": "楼下看起来很安全。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_CheckDownstairsNoZombies4",
+    "original": "Nothing suspicious below.",
+    "translation": "楼下没有可疑动静。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_CheckDownstairsNoZombies5",
+    "original": "The downstairs is empty.",
+    "translation": "楼下是空的。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_CheckDownstairsNoZombies6",
+    "original": "No threats detected below.",
+    "translation": "楼下未检测到威胁。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_CheckDownstairsNoZombies7",
+    "original": "It's quiet down there.",
+    "translation": "楼下很安静。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_CheckDownstairsNoZombies8",
+    "original": "All's clear below.",
+    "translation": "楼下一切正常。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_CheckDownstairsNoZombies9",
+    "original": "No signs of movement downstairs.",
+    "translation": "楼下没有活动迹象。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_DPadDown",
+    "original": "DPadDown",
+    "translation": "方向键下",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_DPadLeft",
+    "original": "DPadLeft",
+    "translation": "方向键左",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_DPadRight",
+    "original": "DPadRight",
+    "translation": "方向键右",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_DPadUp",
+    "original": "DPadUp",
+    "translation": "方向键上",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_LB",
+    "original": "LB",
+    "translation": "左肩键",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_LBumper",
+    "original": "LBumper",
+    "translation": "左肩键",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_LStickButton",
+    "original": "LStickButton",
+    "translation": "左摇杆按钮",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_LT",
+    "original": "LT",
+    "translation": "左扳机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_None",
+    "original": "None",
+    "translation": "无",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_Other",
+    "original": "Other",
+    "translation": "其他",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_RB",
+    "original": "RB",
+    "translation": "右肩键",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_RBumper",
+    "original": "RBumper",
+    "translation": "右肩键",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_RStickButton",
+    "original": "RStickButton",
+    "translation": "右摇杆按钮",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_RT",
+    "original": "RT",
+    "translation": "右扳机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_Start",
+    "original": "Start",
+    "translation": "开始键",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_XButton",
+    "original": "XButton",
+    "translation": "X键",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_YButton",
+    "original": "YButton",
+    "translation": "Y键",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_mainJoypad",
+    "original": "Main joypad control",
+    "translation": "手柄主按键",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_mainJoypad_tooltip",
+    "original": "Main button which will trigger the checking of upstairs or downstairs for joypad users.",
+    "translation": "手柄用户用于触发检查楼上/楼下功能的主按钮",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_secondaryJoypad",
+    "original": "Secondary joypad control",
+    "translation": "手柄副按键",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_secondaryJoypad_tooltip",
+    "original": "Secondary button which will need to be pressed alongside the main button for checking of upstairs or downstairs for joypad users.",
+    "translation": "手柄用户需要与主按钮同时按下的副按钮，用于检查楼上/楼下",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_sporeZone1",
+    "original": "There is a spore zone inside this building.",
+    "translation": "这栋建筑内有孢子区。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_sporeZone10",
+    "original": "Looks like there's a spore zone inside.",
+    "translation": "看起来里面有孢子区。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_sporeZone11",
+    "original": "I notice spores behind the window.",
+    "translation": "我注意到窗户后有孢子。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_sporeZone12",
+    "original": "Careful, there's a spore zone inside this place.",
+    "translation": "小心，这个地方里面有孢子区。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_sporeZone2",
+    "original": "I should put an airborne protection before entering.",
+    "translation": "进入前应该做好空气防护。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_sporeZone3",
+    "original": "I see a spore zone inside this building.",
+    "translation": "我看到这栋建筑内有孢子区。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_sporeZone4",
+    "original": "Spore zone spotted inside the building.",
+    "translation": "建筑内发现孢子区。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_sporeZone5",
+    "original": "There's a spore zone beyond the window.",
+    "translation": "窗户那边有孢子区。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_sporeZone6",
+    "original": "A spore zone is visible inside this building.",
+    "translation": "这栋建筑内可见孢子区。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_sporeZone7",
+    "original": "I can spot spores floating inside this building.",
+    "translation": "我能看到孢子在这栋建筑内漂浮。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_sporeZone8",
+    "original": "Better get my mask, there's a spore zone in there.",
+    "translation": "最好戴上口罩，里面有孢子区。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_sporeZone9",
+    "original": "The building contains a spore zone. Need to mask up.",
+    "translation": "建筑内有孢子区，需要戴口罩。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombieName",
+    "original": "zombie",
+    "translation": "丧尸",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesBehindDoor1",
+    "original": "I can see %d %s behind the door.",
+    "translation": "我看到门后有%d个%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesBehindDoor10",
+    "original": "I can see %d %s moving behind the door.",
+    "translation": "我看到%d个%s在门后移动。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesBehindDoor11",
+    "original": "There seems to be %d %s behind the door.",
+    "translation": "门后似乎有%d个%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesBehindDoor12",
+    "original": "I've spotted %d %s behind the door.",
+    "translation": "我发现了%d个%s在门后。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesBehindDoor2",
+    "original": "There are %d %s behind the door.",
+    "translation": "门后面有%d个%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesBehindDoor3",
+    "original": "%d %s are behind the door.",
+    "translation": "%d个%s正在门后徘徊。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesBehindDoor4",
+    "original": "I spot %d %s behind the door.",
+    "translation": "我发现门后有%d个%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesBehindDoor5",
+    "original": "%d %s are lurking behind the door.",
+    "translation": "%d个%s潜伏在门后。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesBehindDoor6",
+    "original": "There are %d %s waiting behind the door.",
+    "translation": "有%d个%s在门后等候。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesBehindDoor7",
+    "original": "Beware, %d %s behind the door.",
+    "translation": "小心，门后有%d个%s！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesBehindDoor8",
+    "original": "Looks like there are %d %s behind the door.",
+    "translation": "看起来门后有%d个%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesBehindDoor9",
+    "original": "%d %s are hiding behind the door.",
+    "translation": "%d个%s躲在门后面。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesBehindWindow1",
+    "original": "I can see %d %s behind the window.",
+    "translation": "我看到窗户后有%d个%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesBehindWindow10",
+    "original": "I can see %d %s moving behind the window.",
+    "translation": "我看到%d个%s在窗户后移动。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesBehindWindow11",
+    "original": "There seems to be %d %s behind the window.",
+    "translation": "窗户后似乎有%d个%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesBehindWindow12",
+    "original": "I've spotted %d %s behind the window.",
+    "translation": "我发现了%d个%s在窗户后。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesBehindWindow2",
+    "original": "There are %d %s behind the window.",
+    "translation": "窗户后面有%d个%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesBehindWindow3",
+    "original": "%d %s are behind the window.",
+    "translation": "%d个%s正在窗户后徘徊。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesBehindWindow4",
+    "original": "I spot %d %s behind the glass.",
+    "translation": "我发现玻璃后有%d个%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesBehindWindow5",
+    "original": "%d %s are lurking behind the window.",
+    "translation": "%d个%s潜伏在窗户后。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesBehindWindow6",
+    "original": "There are %d %s waiting behind the window.",
+    "translation": "有%d个%s在窗户后等候。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesBehindWindow7",
+    "original": "Beware, %d %s behind the window.",
+    "translation": "小心，窗户后有%d个%s！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesBehindWindow8",
+    "original": "Looks like there are %d %s behind the window.",
+    "translation": "看起来窗户后有%d个%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesBehindWindow9",
+    "original": "%d %s are hiding behind the window.",
+    "translation": "%d个%s躲在窗户后面。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesDownstairs1",
+    "original": "I can see %d %s downstairs.",
+    "translation": "我看到楼下有%d个%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesDownstairs10",
+    "original": "There are %d %s on the lower floor.",
+    "translation": "下层有%d个%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesDownstairs11",
+    "original": "I spot %d %s in the shadows below.",
+    "translation": "我发现阴影中有%d个%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesDownstairs12",
+    "original": "Beware, %d %s are down there!",
+    "translation": "小心，楼下有%d个%s！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesDownstairs2",
+    "original": "There seems to be %d %s downstairs.",
+    "translation": "楼下似乎有%d个%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesDownstairs3",
+    "original": "%d %s spotted downstairs.",
+    "translation": "楼下发现了%d个%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesDownstairs4",
+    "original": "I've spotted %d %s lurking downstairs.",
+    "translation": "我发现%d个%s在楼下徘徊。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesDownstairs5",
+    "original": "Looks like there are %d %s waiting down there.",
+    "translation": "看起来有%d个%s在楼下等着。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesDownstairs6",
+    "original": "I can count %d %s downstairs.",
+    "translation": "我数到楼下有%d个%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesDownstairs7",
+    "original": "%d %s are down there, be careful!",
+    "translation": "楼下有%d个%s，小心！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesDownstairs8",
+    "original": "There are %d %s hanging around downstairs.",
+    "translation": "有%d个%s在楼下徘徊。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesDownstairs9",
+    "original": "I see %d %s down below.",
+    "translation": "我看到下方有%d个%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesName",
+    "original": "zombies",
+    "translation": "群尸",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesUpstairs1",
+    "original": "I can see %d %s upstairs.",
+    "translation": "我看到楼上有%d个%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesUpstairs10",
+    "original": "There are %d %s on the upper floor.",
+    "translation": "上层有%d个%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesUpstairs11",
+    "original": "I spot %d %s in the shadows above.",
+    "translation": "我发现阴影中有%d个%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesUpstairs12",
+    "original": "Beware, %d %s are up there!",
+    "translation": "小心，楼上有%d个%s！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesUpstairs2",
+    "original": "There seems to be %d %s upstairs.",
+    "translation": "楼上似乎有%d个%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesUpstairs3",
+    "original": "%d %s spotted upstairs.",
+    "translation": "楼上发现了%d个%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesUpstairs4",
+    "original": "I've spotted %d %s lurking upstairs.",
+    "translation": "我发现%d个%s在楼上徘徊。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesUpstairs5",
+    "original": "Looks like there are %d %s waiting up there.",
+    "translation": "看起来有%d个%s在楼上等着。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesUpstairs6",
+    "original": "I can count %d %s upstairs.",
+    "translation": "我数到楼上有%d个%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesUpstairs7",
+    "original": "%d %s are up there, be careful!",
+    "translation": "楼上有%d个%s，小心！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesUpstairs8",
+    "original": "There are %d %s hanging around upstairs.",
+    "translation": "有%d个%s在楼上徘徊。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckAround_zombiesUpstairs9",
+    "original": "I see %d %s up ahead.",
+    "translation": "我看到前方有%d个%s。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckDoorWindow",
+    "original": "Check door/window",
+    "translation": "检查门/窗户",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CheckStairs",
+    "original": "Check stairs",
+    "translation": "检查椅子",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CheckAround",
+    "original": "Check Around",
+    "translation": "检查周围",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CheckAround_Radius",
+    "original": "Radius from top of stairs",
+    "translation": "楼梯顶部的检测半径",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CheckAround_Radius_tooltip",
+    "original": "Defines the radius in which the zombie needs to be around the square at the top of the stairs to be detected by the player.",
+    "translation": "定义僵尸需要在楼梯顶部方块周围多大半径内才能被玩家检测到。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CheckAround_ShowZombieNametag",
+    "original": "Show zombies position",
+    "translation": "显示僵尸位置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CheckAround_ShowZombieNametag_tooltip",
+    "original": "This will show the zombie position by showing its name above.",
+    "translation": "这将通过显示僵尸名称来显示其位置。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CheckAround_loreNamePlurial",
+    "original": "Lore zombie name plurial",
+    "translation": "僵尸名称 (复数)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CheckAround_loreNamePlurial_tooltip",
+    "original": "The name of the zombie, in plurial, that is referenced to in the voicelines or the nametag of the zombie. By default, it's 'zombies', keep it empty to have the default name.",
+    "translation": "在语音或僵尸名称标签中引用的僵尸名称 (复数) 。默认为“zombies”，留空以使用默认名称。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CheckAround_loreNameSingular",
+    "original": "Lore zombie name singular",
+    "translation": "僵尸名称 (单数)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_CheckAround_loreNameSingular_tooltip",
+    "original": "The name of the zombie, in singular, that is referenced to in the voicelines or the nametag of the zombie. By default, it's 'zombie', keep it empty to have the default name.",
+    "translation": "在语音或僵尸名称标签中引用的僵尸名称 (单数) 。默认为“zombie”，留空以使用默认名称。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_CantCheckThroughDoor_barricaded",
+    "original": "Can't check the door because it is barricaded.",
+    "translation": "无法检查门，因为门被堵住了。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_CantCheckThroughWindow_barricaded",
+    "original": "Can't check the window because it is barricaded.",
+    "translation": "无法检查窗户, 因为窗户已被加固.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_CantCheckThroughWindow_curtain",
+    "original": "Can't check through the window because of the curtains.",
+    "translation": "无法透过窗户检查，因为有窗帘遮挡。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_CantCheckThroughWindow_notOpen",
+    "original": "Can't check through the window because it is not open.",
+    "translation": "无法透过窗户检查，因为窗户没有打开。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_CantCheckThroughWindow_tooFar",
+    "original": "Can't check through the window because it is too far.",
+    "translation": "无法透过窗户检查，因为距离太远。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_PeekBehindDoor",
+    "original": "Peeking behind the door can make some noise based on your sneaking skills and your moodles. Crouching can help mitigate this.",
+    "translation": "偷看门后可能会发出声音，具体取决于你的潜行技能。",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_CheckAround",
+    "original": "Check Upstairs or downstairs",
+    "translation": "检查楼上或楼下",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_CantCheckThroughDoor_tooFar",
+    "original": "======Original Text Missing====",
+    "translation": "无法检查门，因为距离太远。",
+    "stage": 2
+  }
+]

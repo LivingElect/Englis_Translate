@@ -1,0 +1,224 @@
+[
+  {
+    "key": "Sandbox_LSMC",
+    "original": "Long-standing Metal Constructions",
+    "translation": "长效金属结构",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_AutomaticGateMotorsBigDoublePoleGate",
+    "original": "Big Double Pole Gate (mod)",
+    "translation": "大型双柱门 (改装)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_AutomaticGateMotorsBigDoublePoleGate_tooltip",
+    "original": "Minimum number of zombies before it can take damage.\\nIf 0, object will be completely invulnerable.",
+    "translation": "可造成伤害所需的最低僵尸数量。\\n若为0，则该物体完全无敌。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_AutomaticGateMotorsBigDoubleWiredFenceGate",
+    "original": "Big Double Wired Fence Gate (mod)",
+    "translation": "大型双开铁丝网门 (改装)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_AutomaticGateMotorsBigDoubleWiredFenceGate_tooltip",
+    "original": "Minimum number of zombies before it can take damage.\\nIf 0, object will be completely invulnerable.",
+    "translation": "可造成伤害所需的最低僵尸数量。\\n若为0，则该物体完全无敌。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_BarricadeMetal",
+    "original": "Barricade Metal",
+    "translation": "金属路障",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_BarricadeMetalBar",
+    "original": "Barricade Metal Bar",
+    "translation": "金属栏杆路障",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_BarricadeMetalBar_tooltip",
+    "original": "Minimum number of zombies before it can take damage.\\nIf 0, object will be completely invulnerable.",
+    "translation": "可造成伤害所需的最低僵尸数量。\\n若为0，则该物体完全无敌。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_BarricadeMetal_tooltip",
+    "original": "Minimum number of zombies before it can take damage.\\nIf 0, object will be completely invulnerable.",
+    "translation": "可造成伤害所需的最低僵尸数量。\\n若为0，则该物体完全无敌。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_BigDoublePoleGate",
+    "original": "Big Double Pole Gate",
+    "translation": "大型双柱门",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_BigDoublePoleGate_tooltip",
+    "original": "Minimum number of zombies before it can take damage.\\nIf 0, object will be completely invulnerable.",
+    "translation": "可造成伤害所需的最低僵尸数量。\\n若为0，则该物体完全无敌。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_BigPoleFence",
+    "original": "Big Pole Fence",
+    "translation": "大型立柱围栏",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_BigPoleFenceGate",
+    "original": "Big Pole Fence Gate",
+    "translation": "大型立柱围栏门",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_BigPoleFenceGate_tooltip",
+    "original": "Minimum number of zombies before it can take damage.\\nIf 0, object will be completely invulnerable.",
+    "translation": "可造成伤害所需的最低僵尸数量。\\n若为0，则该物体完全无敌。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_BigPoleFence_tooltip",
+    "original": "Minimum number of zombies before it can take damage.\\nIf 0, object will be completely invulnerable.",
+    "translation": "可造成伤害所需的最低僵尸数量。\\n若为0，则该物体完全无敌。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_BigWiredFence",
+    "original": "Big Wired Fence",
+    "translation": "大型铁丝网围栏",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_BigWiredFence_tooltip",
+    "original": "Minimum number of zombies before it can take damage.\\nIf 0, object will be completely invulnerable.",
+    "translation": "可造成伤害所需的最低僵尸数量。\\n若为0，则该物体完全无敌。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_ChainlinkAndRazorWireFence",
+    "original": "Chainlink and Razor Wire Fence",
+    "translation": "链环铁丝网带刺围栏",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_ChainlinkAndRazorWireFence_tooltip",
+    "original": "Minimum number of zombies before it can take damage.\\nIf 0, object will be completely invulnerable.",
+    "translation": "可造成伤害所需的最低僵尸数量。\\n若为0，则该物体完全无敌。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_DoubleWiredFenceGate",
+    "original": "Double Wired Fence Gate",
+    "translation": "双开铁丝网门",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_DoubleWiredFenceGate_tooltip",
+    "original": "Minimum number of zombies before it can take damage.\\nIf 0, object will be completely invulnerable.",
+    "translation": "可造成伤害所需的最低僵尸数量。\\n若为0，则该物体完全无敌。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_GarageDoor",
+    "original": "Garage Door",
+    "translation": "车库门",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_GarageDoor_tooltip",
+    "original": "Minimum number of zombies before it can take damage.\\nIf 0, object will be completely invulnerable.",
+    "translation": "可造成伤害所需的最低僵尸数量。\\n若为0，则该物体完全无敌。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_JailDoor",
+    "original": "Jail Door",
+    "translation": "监狱门",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_JailDoor_tooltip",
+    "original": "Minimum number of zombies before it can take damage.\\nIf 0, object will be completely invulnerable.",
+    "translation": "可造成伤害所需的最低僵尸数量。\\n若为0，则该物体完全无敌。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_JailWall",
+    "original": "Jail Wall",
+    "translation": "监狱墙",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_JailWall_tooltip",
+    "original": "Minimum number of zombies before it can take damage.\\nIf 0, object will be completely invulnerable.",
+    "translation": "可造成伤害所需的最低僵尸数量。\\n若为0，则该物体完全无敌。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_JaysBigBarbedWiredFence",
+    "original": "Big Barbed Wired Fence (mod)",
+    "translation": "大型带刺铁丝网 (改装)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_JaysBigBarbedWiredFence_tooltip",
+    "original": "Minimum number of zombies before it can take damage.\\nIf 0, object will be completely invulnerable.",
+    "translation": "可造成伤害所需的最低僵尸数量。\\n若为0，则该物体完全无敌。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_JaysBigWiredFenceGate",
+    "original": "Big Wired Fence Gate (mod)",
+    "translation": "大型铁丝网门 (改装)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_JaysBigWiredFenceGate_tooltip",
+    "original": "Minimum number of zombies before it can take damage.\\nIf 0, object will be completely invulnerable.",
+    "translation": "可造成伤害所需的最低僵尸数量。\\n若为0，则该物体完全无敌。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_MetalWall",
+    "original": "Metal Wall",
+    "translation": "金属墙",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_MetalWall_tooltip",
+    "original": "Minimum number of zombies before it can take damage.\\nIf 0, object will be completely invulnerable.",
+    "translation": "可造成伤害所需的最低僵尸数量。\\n若为0，则该物体完全无敌。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_WroughtIronFence",
+    "original": "Wrought Iron Fence",
+    "translation": "锻铁围栏",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_WroughtIronFenceGate",
+    "original": "Wrought Iron Fence Gate",
+    "translation": "锻铁围栏门",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_WroughtIronFenceGate_tooltip",
+    "original": "Minimum number of zombies before it can take damage.\\nIf 0, object will be completely invulnerable.",
+    "translation": "可造成伤害所需的最低僵尸数量。\\n若为0，则该物体完全无敌。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LSMC_WroughtIronFence_tooltip",
+    "original": "Minimum number of zombies before it can take damage.\\nIf 0, object will be completely invulnerable.",
+    "translation": "可造成伤害所需的最低僵尸数量。\\n若为0，则该物体完全无敌。",
+    "stage": 1
+  }
+]

@@ -1,0 +1,356 @@
+[
+  {
+    "key": "IGUI_VehicleName70dodgeBG",
+    "original": "'70 Dodge Challenger Black Ghost",
+    "translation": "'70款道奇挑战者黑色幽灵",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName70dodgeOP",
+    "original": "'70 Dodge Challenger O/P",
+    "translation": "'70款道奇挑战者O/P特别版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName70dodgePD",
+    "original": "'70 Dodge Challenger Police",
+    "translation": "'70款道奇挑战者警用版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName70dodgeRT",
+    "original": "'70 Dodge Challenger R/T",
+    "translation": "'70款道奇挑战者R/T",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName70dodgeTA",
+    "original": "'70 Dodge Challenger T/A",
+    "translation": "'70款道奇挑战者T/A",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDG70RTRoof",
+    "original": "Detachable Roof",
+    "translation": "可拆卸硬顶",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDG70Roofrack",
+    "original": "Roofrack Storage",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDG70Trunk",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DG70Door3",
+    "original": "70 Dodge Challenger Door",
+    "translation": "70款道奇挑战者车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DG70DoorArmor",
+    "original": "70 Dodge Challenger Door Armor",
+    "translation": "70款道奇挑战者车门装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DG70FrontBumper0",
+    "original": "70 Dodge Challenger Front Bumper",
+    "translation": "70款道奇挑战者前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DG70FrontBumperA",
+    "original": "70 Dodge Challenger Front Bullbar Type 1",
+    "translation": "70款道奇挑战者1型前防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DG70FrontBumperB",
+    "original": "70 Dodge Challenger Front Bullbar Type 2",
+    "translation": "70款道奇挑战者2型前防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DG70FrontBumperC",
+    "original": "70 Dodge Challenger Front Bullbar Type 3",
+    "translation": "70款道奇挑战者3型前防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DG70FrontSideWindow3",
+    "original": "70 Dodge Challenger Front Side Window",
+    "translation": "70款道奇挑战者前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DG70PDEngineDoor",
+    "original": "70 Dodge Challenger PD Hood",
+    "translation": "70款道奇挑战者警用引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DG70RTEngineDoor",
+    "original": "70 Dodge Challenger RT Hood",
+    "translation": "70款道奇挑战者RT引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DG70RTRoof0",
+    "original": "70 Dodge Challenger RT Roof",
+    "translation": "70款道奇挑战者RT车顶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DG70RearBumper0",
+    "original": "70 Dodge Challenger Rear Bumper",
+    "translation": "70款道奇挑战者后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DG70RearBumperA",
+    "original": "70 Dodge Challenger Rear Bullbar Type 1",
+    "translation": "70款道奇挑战者1型后防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DG70RearBumperB",
+    "original": "70 Dodge Challenger Rear Bullbar Type 2",
+    "translation": "70款道奇挑战者2型后防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DG70RearBumperC",
+    "original": "70 Dodge Challenger Rear Bullbar Type 3",
+    "translation": "70款道奇挑战者3型后防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DG70Spoiler0",
+    "original": "70 Dodge Challenger Spoiler Type 1",
+    "translation": "70款道奇挑战者1型扰流板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DG70Spoiler1",
+    "original": "70 Dodge Challenger Spoiler Type 2",
+    "translation": "70款道奇挑战者2型扰流板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DG70TAEngineDoor0",
+    "original": "Not in use",
+    "translation": "未使用",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DG70TAEngineDoor1",
+    "original": "70 Dodge Challenger TA Black Hood",
+    "translation": "70款道奇挑战者TA黑色引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DG70TrunkDoor3",
+    "original": "70 Dodge Challenger Trunk Lid",
+    "translation": "70款道奇挑战者后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DG70Windshield3",
+    "original": "70 Dodge Challenger Windshield",
+    "translation": "70款道奇挑战者挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DG70WindshieldArmor",
+    "original": "70 Dodge Challenger Windshield Armor Type 1",
+    "translation": "70款道奇挑战者1型挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DG70WindshieldArmorB",
+    "original": "70 Dodge Challenger Windshield Armor Type 2",
+    "translation": "70款道奇挑战者2型挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DG70WindshieldRear3",
+    "original": "70 Dodge Challenger Rear Windshield",
+    "translation": "70款道奇挑战者后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DG70WindshieldRearArmor",
+    "original": "70 Dodge Challenger Rear Windshield Armor",
+    "translation": "70款道奇挑战者后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DodgeFrontSeat3",
+    "original": "70 Dodge Challenger Front Seat",
+    "translation": "70款道奇挑战者前座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DodgeMagazine",
+    "original": "70 Dodge Challenger Auto Manual",
+    "translation": "70款道奇挑战者汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DodgeRearSeat3",
+    "original": "70 Dodge Challenger Rear Seat",
+    "translation": "70款道奇挑战者后座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_70dodge.MakeFrontBullbarA",
+    "original": "Make 70 Dodge Challenger Type 1 Front Bullbar A",
+    "translation": "制造70款道奇挑战者1型前防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_70dodge.MakeFrontBullbarB",
+    "original": "Make 70 Dodge Challenger Type 2 Front Bullbar B",
+    "translation": "制造70款道奇挑战者2型前防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_70dodge.MakeFrontBullbarC",
+    "original": "Make 70 Dodge Challenger Type 3 Front Bullbar C",
+    "translation": "制造70款道奇挑战者3型前防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_70dodge.MakeFrontBumper",
+    "original": "Make 70 Dodge Challenger Front Bumper",
+    "translation": "制造70款道奇挑战者前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_70dodge.MakeFrontDoor",
+    "original": "Make 70 Dodge Challenger Front Door",
+    "translation": "制造70款道奇挑战者前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_70dodge.MakeFrontSeat",
+    "original": "Make 70 Dodge Challenger Front Seat",
+    "translation": "制造70款道奇挑战者前座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_70dodge.MakeFrontSideWindow",
+    "original": "Make 70 Dodge Challenger Front Side Window",
+    "translation": "制造70款道奇挑战者前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_70dodge.MakeFrontWindowArmor",
+    "original": "Make 70 Dodge Challenger Front Window Armor",
+    "translation": "制造70款道奇挑战者前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_70dodge.MakeFrontWindshield",
+    "original": "Make 70 Dodge Challenger Front Windshield",
+    "translation": "制造70款道奇挑战者前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_70dodge.MakeFrontWindshieldArmor",
+    "original": "Make 70 Dodge Challenger Type 1 Front Windshield Armor",
+    "translation": "制造70款道奇挑战者1型前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_70dodge.MakeRearBullbarA",
+    "original": "Make 70 Dodge Challenger Type 1 Rear Bullbar A",
+    "translation": "制造70款道奇挑战者1型后防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_70dodge.MakeRearBullbarB",
+    "original": "Make 70 Dodge Challenger Type 2 Rear Bullbar B",
+    "translation": "制造70款道奇挑战者2型后防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_70dodge.MakeRearBullbarC",
+    "original": "Make 70 Dodge Challenger Type 3 Rear Bullbar C",
+    "translation": "制造70款道奇挑战者3型后防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_70dodge.MakeRearBumper",
+    "original": "Make 70 Dodge Challenger Rear Bumper",
+    "translation": "制造70款道奇挑战者后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_70dodge.MakeRearSeat",
+    "original": "Make 70 Dodge Challenger Rear Seat",
+    "translation": "制造70款道奇挑战者后座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_70dodge.MakeRearWindshield",
+    "original": "Make 70 Dodge Challenger Rear Windshield",
+    "translation": "制造70款道奇挑战者后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_70dodge.MakeRearWindshieldArmor",
+    "original": "Make 70 Dodge Challenger Rear Windshield Armor",
+    "translation": "制造70款道奇挑战者后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_70dodge.MakeRoofrack",
+    "original": "Make Small Vintage Roofrack",
+    "translation": "制造70款道奇挑战者小型复古车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_70dodge.MakeTire",
+    "original": "Make 70 Dodge Challenger Tire",
+    "translation": "制造70款道奇挑战者轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_70dodge.MakeTrunkLid",
+    "original": "Make 70 Dodge Challenger Trunk Lid",
+    "translation": "制造70款道奇挑战者后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_70dodgeB.MakeFrontWindshieldArmor",
+    "original": "Make 70 Dodge Challenger Type 2 Front Windshield Armor",
+    "translation": "制造70款道奇挑战者2型前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_70dodgePD.MakeHood",
+    "original": "Make 70 Dodge Challenger PD Hood",
+    "translation": "制造70款道奇挑战者警用引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_70dodgeRT.MakeHood",
+    "original": "Make 70 Dodge Challenger RT Hood",
+    "translation": "制造70款道奇挑战者RT引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_70dodgeTA.MakeHood",
+    "original": "Make 70 Dodge Challenger TA Hood",
+    "translation": "制造70款道奇挑战者TA引擎盖",
+    "stage": 1
+  }
+]

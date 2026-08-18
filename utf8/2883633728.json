@@ -1,0 +1,200 @@
+[
+  {
+    "key": "ContextMenu_CarLighter",
+    "original": "======Original Text Missing====",
+    "translation": "汽车打火机",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_CarLighterRepairNoSkill",
+    "original": "<br> needs repair",
+    "translation": "<br> needs repair",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_CarLighterRepairWithSkill",
+    "original": "<br> can be repaired",
+    "translation": "<br> can be repaired",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_CarNoBattery",
+    "original": "======Original Text Missing====",
+    "translation": "<br> 电池没电或丢失",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_CarNoKeyOrWire",
+    "original": "======Original Text Missing====",
+    "translation": "<br> 缺少钥匙或电线",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_CarOutOfCigarette",
+    "original": "======Original Text Missing====",
+    "translation": " <br> 没什么可抽烟的",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_InstallCarLighter",
+    "original": "Plug Car Lighter",
+    "translation": "Plug Car Lighter",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_NoCarLighter",
+    "original": "No Car Lighter",
+    "translation": "No Car Lighter",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UnInstallCarLighter",
+    "original": "Unplug Car Lighter",
+    "translation": "Unplug Car Lighter",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CarLighter",
+    "original": "Car Lighter",
+    "translation": "汽车打火机",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IMNAL_CarLighterChance",
+    "original": "Chance to spawn a car lighter",
+    "translation": "Chance to spawn a car lighter",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IMNAL_CarLighterSocketChance",
+    "original": "Chance to have to repair the car lighter socket first",
+    "translation": "Chance to have to repair the car lighter socket first",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IMNAL_allowBarbecue",
+    "original": "Allow the use of Barbecue",
+    "translation": "允许使用烧烤架点烟",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IMNAL_allowBump",
+    "original": "Allow the use of another player already smoking",
+    "translation": "允许借火点烟",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IMNAL_allowCampfire",
+    "original": "Allow the use of Camping Fire",
+    "translation": "允许使用营火点烟",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IMNAL_allowFire",
+    "original": "Allow the use of a burning tile",
+    "translation": "允许使用野火点烟",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IMNAL_allowFireplace",
+    "original": "Allow the use of Fireplace",
+    "translation": "允许使用壁炉点烟",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IMNAL_allowMicrowave",
+    "original": "Allow the use of microwave",
+    "translation": "Allow the use of microwave",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IMNAL_allowStove",
+    "original": "Allow the use of stoves",
+    "translation": "允许使用炉灶点烟",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IMNAL_barbecueBaseTimer",
+    "original": "Base timer for barbecues",
+    "translation": "Base timer for barbecues",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IMNAL_campingBaseTimer",
+    "original": "Base timer for camping fire",
+    "translation": "Base timer for camping fire",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IMNAL_carLighterBaseTimer",
+    "original": "Base timer for car lighters",
+    "translation": "Base timer for car lighters",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IMNAL_carSmokingLength",
+    "original": "Car smoking length, 460 is vanilla, less is faster",
+    "translation": "车辆吸烟时长, 460为原版默认值, 数值越小消失越快",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IMNAL_electricityReq",
+    "original": "Electricity requirement to repair a car lighter socket",
+    "translation": "电工等级要求 (修理点烟器插座)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IMNAL_fireBaseTimer",
+    "original": "Base timer for live fire",
+    "translation": "Base timer for live fire",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IMNAL_fireplaceBaseTimer",
+    "original": "Base timer for fireplaces",
+    "translation": "Base timer for fireplaces",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IMNAL_mechanicReq",
+    "original": "Mechanic requirement to repair a car lighter socket",
+    "translation": "技工等级要求 (修理点烟器插座)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IMNAL_microwaveBaseTimer",
+    "original": "Base timer for microwaves",
+    "translation": "Base timer for microwaves",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IMNAL_noStoveRisk",
+    "original": "WIP FEATURE - Disable all risks on stoves/fireplace/etc ",
+    "translation": "开发中功能 - 禁用炉灶/壁炉等的所有风险- 开发中功能",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IMNAL_playerBaseTimer",
+    "original": "Base timer to bump a light",
+    "translation": "Base timer for other player already smoking",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IMNAL_stoveBaseTimer",
+    "original": "Base timer for stoves",
+    "translation": "Base timer for stoves",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IMNAL_stoveSmokingLength",
+    "original": "Stove smoking length, 460 is vanilla, less is faster",
+    "translation": "炉灶吸烟时长, 460 为原版默认值, 数值越小消失越快",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_IMightNeedALighter",
+    "original": "I Might Need A Lighter",
+    "translation": "I Might Need A Lighter",
+    "stage": 1
+  }
+]

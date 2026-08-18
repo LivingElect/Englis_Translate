@@ -1,0 +1,824 @@
+[
+  {
+    "key": "Battery_Bank",
+    "original": "Battery Bank",
+    "translation": "电池组",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ISA_BatteryBank",
+    "original": "Battery Bank",
+    "translation": "电池组",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ISA_BatteryBankStatus",
+    "original": "Open Status Window",
+    "translation": "打开状态窗口",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ISA_ConnectPanels",
+    "original": "Connect Panels",
+    "translation": "连接面板",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ISA_Connect_Panel",
+    "original": "Connect to Battery Bank",
+    "translation": "连接到电池组",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ISA_Connect_Panel_NoPowerbank",
+    "original": "No nearby Battery Bank for this Solar Panel.",
+    "translation": "附近没有该太阳能电池板的电池组。",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ISA_Connect_Panel_toolTip",
+    "original": "   Battery Bank location in relation to the Solar Panel (x:y) ",
+    "translation": "电池组相对于太阳能电池板的位置 (x:y)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ISA_Connect_Panel_toolTip_isConnected",
+    "original": "Solar Panel is connected to this Battery Bank",
+    "translation": "太阳能电池板连接到该电池组",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ISA_Connect_Panel_toolTip_isConnected_false",
+    "original": "Solar Panel is not connected to this Battery Bank",
+    "translation": "太阳能电池板未连接到该电池组",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ISA_Connect_Panel_toolTip_isOutside",
+    "original": "Solar Panel needs to be outside",
+    "translation": "太阳能电池板需要放在室外",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ISA_SolarPanel",
+    "original": "Solar Panel",
+    "translation": "太阳能板",
+    "stage": 1
+  },
+  {
+    "key": "Failsafe_Trigger",
+    "original": "Failsafe Trigger",
+    "translation": "故障安全触发器",
+    "stage": 1
+  },
+  {
+    "key": "Floor_Mounted_Solar_Panel",
+    "original": "Floor-Mounted Solar Panel",
+    "translation": "落地式太阳能电池板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_BatteryBank",
+    "original": "Battery Bank",
+    "translation": "电池组",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_SolarBox",
+    "original": "Solar Box",
+    "translation": "太阳能箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAContainerNotBattery",
+    "original": "This seems like a good place to store my %1",
+    "translation": "这似乎是存放我的 %1 的好地方",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindow_Debug_HideBackup",
+    "original": "Hide Backup Area Details",
+    "translation": "隐藏备份区域详细信息",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindow_Debug_ShowBackup",
+    "original": "Show Backup Area Details",
+    "translation": "显示备份区域详细信息",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindow_Details_BackupDebugLowCondition",
+    "original": "This generator has low condition",
+    "translation": "该发电机状况不佳",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindow_Details_BackupDebugNoFailsafe",
+    "original": "This square has no failsafe",
+    "translation": "这个方块没有故障保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindow_Details_BackupDebugNoFuel",
+    "original": "This generator has no fuel",
+    "translation": "该发电机没有燃料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindow_Details_BackupDebugNoGenerator",
+    "original": "No generator on player's square",
+    "translation": "玩家方格上没有发电机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindow_Details_BackupDebugNoSquare",
+    "original": "No square",
+    "translation": "没有正方形",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindow_Details_BackupDebugNotBackup",
+    "original": "This square isn't set as backup",
+    "translation": "该方块未设置为备用方块",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindow_Details_BackupDebugNotConnected",
+    "original": "This generator is not connected",
+    "translation": "该发电机未连接",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindow_Details_BackupDebugOK",
+    "original": "This square has a valid backup",
+    "translation": "这个方块有一个有效的备份",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindow_Details_BackupDebugPowerbank",
+    "original": "This generator is a Powerbank",
+    "translation": "该发电机是一个移动电源",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindow_Details_CantSee",
+    "original": "Can not see the details",
+    "translation": "看不到详细信息",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindow_Details_ConnectedPanels",
+    "original": "Connected Panels: ",
+    "translation": "连接面板：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindow_Details_ElectricalDevices",
+    "original": "Electrical Devices",
+    "translation": "电气设备",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindow_Details_ElectricityExternal",
+    "original": "External Sources",
+    "translation": "外部来源",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindow_Details_Failsafe",
+    "original": "Backup Generator has failsafe: ",
+    "translation": "备份生成器具有故障保护功能：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindow_Details_GenInRange",
+    "original": "Generators in range: ",
+    "translation": "范围内的发电机：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindow_Details_MaxCapacity",
+    "original": "Maximum Capacity: ",
+    "translation": "最大容量：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindow_Details_MaxPanelOutput",
+    "original": "Maximum Panel Output: ",
+    "translation": "最大面板输出：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindow_Details_TabTitle",
+    "original": "Details",
+    "translation": "细节",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindow_Details_ValidAreaPlayer",
+    "original": "Player is in valid area: ",
+    "translation": "玩家在有效区域内：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindow_Details_conGenerator",
+    "original": "Backup Generator is connected: ",
+    "translation": "备用发电机已连接：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindowsStatus_Title",
+    "original": "Battery Bank Status",
+    "translation": "电池组状态",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindowsSumaryTab_BatteryLevel",
+    "original": "Battery Level",
+    "translation": "电池电量",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindowsSumaryTab_BatteryRemaining",
+    "original": "Battery Reserves:",
+    "translation": "电池储备：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindowsSumaryTab_BatteryStatus",
+    "original": "Battery Status",
+    "translation": "电池状态",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindowsSumaryTab_ChargedIn",
+    "original": "Charged in:",
+    "translation": "收费于：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindowsSumaryTab_DischargedIn",
+    "original": "Discharged in:",
+    "translation": "出院时间：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindowsSumaryTab_FullyCharged",
+    "original": "Fully charged",
+    "translation": "充满电",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindowsSumaryTab_FullyDischarged",
+    "original": "Fully discharged",
+    "translation": "完全放电",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindowsSumaryTab_InfoText",
+    "original": " <CENTRE> <SIZE:medium> Battery Bank Panel <LINE> <LINE> <LEFT> Summary Tab <LINE> <SIZE:small> Displays a visual summary of the Battery Bank, Solar Panels and Battery Status. <LINE> <SIZE:medium> Details Tab <LINE> <SIZE:small> Displays technical information about the Battery Bank and it's status. <LINE> <SIZE:medium> Debug Tab <LINE> <SIZE:small> Adds buttons for troubleshooting the Battery Bank. ",
+    "translation": "<CENTRE> <SIZE:medium> 电池组面板 <LINE> <LINE> <LEFT> 摘要选项卡 <LINE> <SIZE:small> 显示电池组的直观摘要电池组、太阳能电池板和电池状态。 <LINE> <SIZE:medium> 详细信息选项卡 <LINE> <SIZE:small> 显示有关电池组及其状态的技术信息。 <LINE> <SIZE:medium> 调试选项卡 <LINE> <SIZE:small> 添加用于对电池组进行故障排除的按钮。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindowsSumaryTab_NoBatteries",
+    "original": "No Batteries",
+    "translation": "无电池",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindowsSumaryTab_NoEnoughPanels",
+    "original": "Not enough panels",
+    "translation": "面板不足",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindowsSumaryTab_NoEnoughSun",
+    "original": "Not enough sunlight",
+    "translation": "阳光不够",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindowsSumaryTab_NotCharging",
+    "original": "Not Charging",
+    "translation": "不收费",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindowsSumaryTab_PanelsStatus",
+    "original": "Panels Status",
+    "translation": "面板状态",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindowsSumaryTab_TabTitle",
+    "original": "Summary",
+    "translation": "概括",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISAWindowsSumaryTab_Working",
+    "original": "Working OK",
+    "translation": "工作正常",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ISA_Update",
+    "original": "Update",
+    "translation": "更新",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ISA.DIYBattery",
+    "original": "DIY Deep Cycle Battery",
+    "translation": "DIY深循环电池",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ISA.DeepCycleBattery",
+    "original": "200Ah Deep Cycle Battery",
+    "translation": "200Ah深循环电池",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ISA.ISAInverter",
+    "original": "Inverter",
+    "translation": "逆变器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ISA.ISAMag1",
+    "original": "New Advancements: Energy From The Sun",
+    "translation": "新进展：来自太阳的能源",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ISA.PowerBank",
+    "original": "PowerBank",
+    "translation": "移动电源",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ISA.PowerBank_test",
+    "original": "PowerBank",
+    "translation": "移动电源",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ISA.SolarFailsafe",
+    "original": "Moveable",
+    "translation": "可移动式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ISA.SolarPanel",
+    "original": "Solar Panel (part)",
+    "translation": "太阳能电池板 (部分)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ISA.SolarPanelFlat",
+    "original": "Moveable",
+    "translation": "可移动式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ISA.SolarPanelMounted",
+    "original": "Moveable",
+    "translation": "可移动式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ISA.SolarPanelWall",
+    "original": "Moveable",
+    "translation": "可移动式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ISA.Stash_Louisville1",
+    "original": "Map",
+    "translation": "地图",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ISA.Stash_RiversideW1",
+    "original": "Map",
+    "translation": "地图",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ISA.Stash_RosewoodE1",
+    "original": "Map",
+    "translation": "地图",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ISA.SuperBattery",
+    "original": "400Ah Deep Cycle Battery",
+    "translation": "400Ah深循环电池",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ISA.WiredCarBattery",
+    "original": "Wired Car Battery",
+    "translation": "有线汽车电池",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Create_Battery_Bank",
+    "original": "Create Battery Bank",
+    "translation": "创建电池组",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Create_Solar_Failsafe",
+    "original": "Create Solar Failsafe",
+    "translation": "创建太阳能故障安全装置",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_DIY_Battery",
+    "original": "Make DIY Battery",
+    "translation": "DIY电池",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Floor-Mounted_Solar_Panel",
+    "original": "Make Floor-Mounted Solar Panel",
+    "translation": "制作落地式太阳能电池板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Inverter",
+    "original": "Make Inverter",
+    "translation": "制作逆变器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Solar_Panel",
+    "original": "Make Solar Panel (part)",
+    "translation": "制作太阳能电池板 (部分)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Solar_Roof_Tile",
+    "original": "Make Flat Solar Panel",
+    "translation": "制作平板太阳能电池板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Wall-Mounted_Solar_Panel",
+    "original": "Make Wall-Mounted Solar Panel",
+    "translation": "制作壁挂式太阳能电池板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Reverse_Solar_Panel",
+    "original": "Split Solar Panel to parts",
+    "translation": "将太阳能电池板拆分为多个部件",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnWireCarBattery",
+    "original": "Un Wire Car Battery",
+    "translation": "电池拆线",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnwireCarBattery",
+    "original": "Unwire Car Battery",
+    "translation": "无线汽车电池",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WireCarBattery",
+    "original": "Wire Car Battery",
+    "translation": "线控车电池",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA",
+    "original": "Immersive Solar Arrays",
+    "translation": "沉浸式太阳能电池阵",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_BatteryBankSpawn",
+    "original": "Battery Bank Spawn",
+    "translation": "电池组生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_BatteryBankSpawn_option1",
+    "original": "None",
+    "translation": "没有任何",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_BatteryBankSpawn_option2",
+    "original": "Very Rare",
+    "translation": "很稀少",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_BatteryBankSpawn_option3",
+    "original": "Rare",
+    "translation": "稀有的",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_BatteryBankSpawn_option4",
+    "original": "Uncommon",
+    "translation": "罕见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_BatteryBankSpawn_tooltip",
+    "original": "Rarity of Battery Bank spawning on the map.",
+    "translation": "电池组在地图上出现的稀有性。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_ChargeFreq",
+    "original": "Charge Frequency",
+    "translation": "充电频率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_ChargeFreq_option1",
+    "original": "Every Ten Minutes",
+    "translation": "每十分钟一班",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_ChargeFreq_option2",
+    "original": "Every Hour",
+    "translation": "每隔一小时",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_ChargeFreq_tooltip",
+    "original": "How often Battery Bank will charge",
+    "translation": "电池组多久充电一次",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_ConnectPanelMin",
+    "original": "Connect Panel Time",
+    "translation": "连接面板时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_ConnectPanelMin_tooltip",
+    "original": "Base number of in-game minutes it takes to connect one panel.",
+    "translation": "连接一个面板所需的游戏内基本分钟数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_DIYBatteryMultiplier",
+    "original": "DIY Battery Capacity",
+    "translation": "DIY电池容量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_DIYBatteryMultiplier_tooltip",
+    "original": "Crafted DIY battery capacity multiplier.",
+    "translation": "精心制作的DIY电池容量倍增器。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_DrainCalc",
+    "original": "Drain Calculation Method",
+    "translation": "排水量计算方法",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_DrainCalc_option1",
+    "original": "\\\"ISA\\\"",
+    "translation": "ISA",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_DrainCalc_option2",
+    "original": "Regular Generator",
+    "translation": "常规发电机",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_DrainCalc_tooltip",
+    "original": "Regular Generator calculation has less performance impact",
+    "translation": "常规生成器计算对性能影响较小",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_LRMBatteries",
+    "original": "Loot Rarity Multiplier - Batteries",
+    "translation": "战利品稀有倍数 - 电池",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_LRMBatteries_tooltip",
+    "original": "Batteries spawns in random containers and pre-placed crates multiplier",
+    "translation": "电池在随机容器和预先放置的板条箱倍增器中产生",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_LRMMisc",
+    "original": "Loot Rarity Multiplier - Misc",
+    "translation": "战利品稀有倍数 - 其他",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_LRMMisc_tooltip",
+    "original": "Magazine and inverter spawns in random containers and pre-placed crates multiplier",
+    "translation": "杂志和逆变器在随机容器和预先放置的板条箱乘数中产生",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_LRMSolarPanels",
+    "original": "Loot Rarity Multiplier - Solar panels",
+    "translation": "战利品稀有倍数 - 太阳能电池板",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_LRMSolarPanels_tooltip",
+    "original": "Solar panel spawns in random containers and pre-placed crates multiplier",
+    "translation": "太阳能电池板在随机容器和预先放置的板条箱乘数中生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_StashMode",
+    "original": "Stash Houses",
+    "translation": "藏匿屋",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_StashMode_option1",
+    "original": "Don't add",
+    "translation": "不要添加",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_StashMode_option2",
+    "original": "Add map items",
+    "translation": "添加地图项目",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_StashMode_option3",
+    "original": "Add map items and random initial",
+    "translation": "添加地图项目和随机初始值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_StashMode_option4",
+    "original": "Add random initial",
+    "translation": "添加随机首字母",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_StashMode_tooltip",
+    "original": "Choose mode for Stash Houses.<br>Change only on new game.",
+    "translation": "选择储藏室模式。<br>仅在新游戏中更改。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_batteryDegradeChance",
+    "original": "Battery Degrade Severity",
+    "translation": "电池退化严重程度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_batteryDegradeChance_tooltip",
+    "original": "Multiplier for the average degrade of batteries.\\nDecreasing this will dramatically increase battery life.",
+    "translation": "电池平均退化的乘数。\\n减少此值将显着延长电池寿命。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_enableExpandedRecipes",
+    "original": "Expanded Recipes",
+    "translation": "扩展食谱",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_enableExpandedRecipes_tooltip",
+    "original": "Allows to craft solar panels and inverters.",
+    "translation": "允许制作太阳能电池板和逆变器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_solarPanelEfficiency",
+    "original": "Solar Panel Efficiency",
+    "translation": "太阳能电池板效率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_solarPanelEfficiency_tooltip",
+    "original": "Solar panel power efficiency<br>12% is realistic for 1993<br>25% is modern solar<br>default is unrealistic",
+    "translation": "太阳能电池板功率<br>12%对于1993年来说是现实的<br>25%是现代太阳能<br>默认值是不现实的",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_solarPanelWorldSpawns",
+    "original": "Solar Panel / Crate World Spawns",
+    "translation": "太阳能电池板/板条箱世界生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ISA_solarPanelWorldSpawns_tooltip",
+    "original": "How likely pre-placed solar panels and crates are to spawn at a given spawn location.<br>Requires external API to work.",
+    "translation": "预先放置的太阳能电池板和板条箱在给定生成位置生成的可能性有多大。<br>需要外部 API 才能工作。",
+    "stage": 1
+  },
+  {
+    "key": "Solar_Box",
+    "original": "Solar Box",
+    "translation": "太阳能箱",
+    "stage": 1
+  },
+  {
+    "key": "Solar_Roof_Tile",
+    "original": "Flat Solar Panel",
+    "translation": "平板太阳能电池板",
+    "stage": 1
+  },
+  {
+    "key": "Stash_ISA_Stash_Louisville1_t1",
+    "original": "Tomorrow we loot the store",
+    "translation": "明天我们抢劫商店",
+    "stage": 1
+  },
+  {
+    "key": "Stash_ISA_Stash_Muldraugh1_t1",
+    "original": "Dead Inside",
+    "translation": "死在里面",
+    "stage": 1
+  },
+  {
+    "key": "Stash_ISA_Stash_Muldraugh1_t2",
+    "original": "Here was Peter",
+    "translation": "这是彼得",
+    "stage": 1
+  },
+  {
+    "key": "Stash_ISA_Stash_RiversideW1_t1",
+    "original": "saw truck leaving",
+    "translation": "看到卡车离开",
+    "stage": 1
+  },
+  {
+    "key": "Stash_ISA_Stash_RiversideW1_t2",
+    "original": "they must be staying in a farm nearby",
+    "translation": "他们一定住在附近的一个农场里",
+    "stage": 1
+  },
+  {
+    "key": "Stash_ISA_Stash_RosewoodE1_t1",
+    "original": "Danger: Survivors may be escaping inmates",
+    "translation": "危险：幸存者可能正在逃离囚犯",
+    "stage": 1
+  },
+  {
+    "key": "Stash_ISA_Stash_RosewoodE1_t2",
+    "original": "Neighbour's base is abandoned",
+    "translation": "邻居的基地被废弃",
+    "stage": 1
+  },
+  {
+    "key": "Stash_ISA_Stash_Westpoint1_t1",
+    "original": "Welcome to",
+    "translation": "欢迎来到",
+    "stage": 1
+  },
+  {
+    "key": "Stash_ISA_Stash_Westpoint1_t2",
+    "original": "Tasty Brains",
+    "translation": "美味的大脑",
+    "stage": 1
+  },
+  {
+    "key": "Stash_ISA_Stash_Westpoint1_t3",
+    "original": "Every town had a hoarder, I just need to find where they lived.",
+    "translation": "每个城镇都有一个囤积者，我只需要找到他们住的地方。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ISA_NoPanels",
+    "original": "No Panel",
+    "translation": "无面板",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ISA_PanelFar",
+    "original": "This panel is too far",
+    "translation": "这个面板太远了",
+    "stage": 1
+  },
+  {
+    "key": "Wall_Mounted_Solar_Panel",
+    "original": "Wall-Mounted Solar Panel",
+    "translation": "壁挂式太阳能电池板",
+    "stage": 1
+  }
+]

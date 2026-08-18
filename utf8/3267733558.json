@@ -1,0 +1,416 @@
+[
+  {
+    "key": "ContextMenu_SWRechargeable_DisableFancyBagSlots",
+    "original": "Disable Fancy Bag Slots",
+    "translation": "禁用华丽背包栏位",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SWRechargeable_DisableFancyBeltSlots",
+    "original": "Disable Fancy Belt Slots",
+    "translation": "禁用华丽腰带栏位",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SWRechargeable_EnableFancyBagSlots",
+    "original": "Enable Fancy Bag Slots",
+    "translation": "启用华丽背包栏位",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SWRechargeable_EnableFancyBeltSlots",
+    "original": "Enable Fancy Belt Slots",
+    "translation": "启用华丽腰带栏位",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SWRechargeable_Full",
+    "original": "Cannot charge a full battery",
+    "translation": "电池已充满",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SWRechargeable_Recharge",
+    "original": "Recharge",
+    "translation": "充电",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HotbarAttachment_FancyLanternsBagFront",
+    "original": "Fancy Bag Front",
+    "translation": "华丽包前面",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HotbarAttachment_FancyLanternsBeltLeft",
+    "original": "Fancy Belt Left",
+    "translation": "华丽腰带左侧",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HotbarAttachment_FancyLanternsBeltRight",
+    "original": "Fancy Belt Right",
+    "translation": "华丽腰带右侧",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWFancyLanterns.Black_Fancy_Lantern",
+    "original": "Black Fancy Lantern",
+    "translation": "黑色华丽灯笼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWFancyLanterns.Blue_Fancy_Lantern",
+    "original": "Blue Fancy Lantern",
+    "translation": "蓝色华丽灯笼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWFancyLanterns.Brown_Fancy_Lantern",
+    "original": "Brown Fancy Lantern",
+    "translation": "棕色华丽灯笼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWFancyLanterns.Cyan_Fancy_Lantern",
+    "original": "Cyan Fancy Lantern",
+    "translation": "青绿色华丽灯笼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWFancyLanterns.DarkRed_Fancy_Lantern",
+    "original": "Chili Fancy Lantern",
+    "translation": "深红色华丽灯笼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWFancyLanterns.Fancy_HandTorch",
+    "original": "Fancy Hand Torch",
+    "translation": "精致的手提灯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWFancyLanterns.Fancy_Torch",
+    "original": "Fancy Flashlight",
+    "translation": "精美的手电筒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWFancyLanterns.Green_Fancy_Lantern",
+    "original": "Green Fancy Lantern",
+    "translation": "绿色华丽灯笼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWFancyLanterns.Grey_Fancy_Lantern",
+    "original": "Grey Fancy Lantern",
+    "translation": "灰色华丽灯笼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWFancyLanterns.LightBlue_Fancy_Lantern",
+    "original": "Light Blue Fancy Lantern",
+    "translation": "浅蓝色华丽灯笼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWFancyLanterns.LightBrown_Fancy_Lantern",
+    "original": "Light Brown Fancy Lantern",
+    "translation": "浅棕色华丽灯笼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWFancyLanterns.LightGreen_Fancy_Lantern",
+    "original": "Pistachio Fancy Lantern",
+    "translation": "开心果色华丽灯笼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWFancyLanterns.LightPink_Fancy_Lantern",
+    "original": "Baby Pink Fancy Lantern",
+    "translation": "婴儿粉色华丽灯笼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWFancyLanterns.LightPurple_Fancy_Lantern",
+    "original": "Lilac Fancy Lantern",
+    "translation": "紫丁香色华丽灯笼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWFancyLanterns.LightRed_Fancy_Lantern",
+    "original": "Cappuccino Fancy Lantern",
+    "translation": "卡布奇诺色华丽灯笼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWFancyLanterns.Orange_Fancy_Lantern",
+    "original": "Orange Fancy Lantern",
+    "translation": "橙色华丽灯笼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWFancyLanterns.Pink_Fancy_Lantern",
+    "original": "Pink Fancy Lantern",
+    "translation": "粉色华丽灯笼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWFancyLanterns.Purple_Fancy_Lantern",
+    "original": "Purple Fancy Lantern",
+    "translation": "紫色华丽灯笼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWFancyLanterns.Red_Fancy_Lantern",
+    "original": "Red Fancy Lantern",
+    "translation": "红色华丽灯笼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWFancyLanterns.Turquoise_Fancy_Lantern",
+    "original": "Turquoise Fancy Lantern",
+    "translation": "天蓝色华丽灯笼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWFancyLanterns.White_Fancy_Lantern",
+    "original": "White Fancy Lantern",
+    "translation": "白色华丽灯笼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SWFancyLanterns.Yellow_Fancy_Lantern",
+    "original": "Yellow Fancy Lantern",
+    "translation": "黄色华丽灯笼",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DismantleFancyFlashlight",
+    "original": "Dismantle Fancy Flashlight",
+    "translation": "拆解精美的手电筒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DismantleGreyFancyLantern",
+    "original": "Dismantle Grey Fancy Lantern",
+    "translation": "拆解灰色华丽灯笼",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeFancyFlashlight",
+    "original": "Make Fancy Flashlight",
+    "translation": "制作精美的手电筒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeFancyHandTorch",
+    "original": "Make Fancy Hand Torch",
+    "translation": "制作精致的手提灯",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeGreyFancyLantern",
+    "original": "Make Grey Fancy Lantern",
+    "translation": "制作灰色华丽灯笼",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintLanternBabyPink",
+    "original": "Paint Lantern Baby Pink",
+    "translation": "给灯笼上色为婴儿粉",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintLanternBlack",
+    "original": "Paint Lantern Black",
+    "translation": "给灯笼上色为黑色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintLanternBlue",
+    "original": "Paint Lantern Blue",
+    "translation": "给灯笼上色为蓝色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintLanternBrown",
+    "original": "Paint Lantern Brown",
+    "translation": "给灯笼上色为棕色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintLanternCappuccino",
+    "original": "Paint Lantern Cappuccino",
+    "translation": "给灯笼上色为卡布奇诺色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintLanternChili",
+    "original": "Paint Lantern Chili",
+    "translation": "给灯笼上色为深红色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintLanternCyan",
+    "original": "Paint Lantern Cyan",
+    "translation": "给灯笼上色为青绿色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintLanternGreen",
+    "original": "Paint Lantern Green",
+    "translation": "给灯笼上色为绿色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintLanternLightBlue",
+    "original": "Paint Lantern Light Blue",
+    "translation": "给灯笼上色为浅蓝色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintLanternLightBrown",
+    "original": "Paint Lantern Light Brown",
+    "translation": "给灯笼上色为浅棕色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintLanternLilac",
+    "original": "Paint Lantern Lilac",
+    "translation": "给灯笼上色为紫丁香色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintLanternOrange",
+    "original": "Paint Lantern Orange",
+    "translation": "给灯笼上色为橙色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintLanternPink",
+    "original": "Paint Lantern Pink",
+    "translation": "给灯笼上色为粉红色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintLanternPistachio",
+    "original": "Paint Lantern Pistachio",
+    "translation": "给灯笼上色为杏仁色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintLanternPurple",
+    "original": "Paint Lantern Purple",
+    "translation": "给灯笼上色为紫色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintLanternRed",
+    "original": "Paint Lantern Red",
+    "translation": "给灯笼上色为红色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintLanternTurquoise",
+    "original": "Paint Lantern Turquoise",
+    "translation": "给灯笼上色为天蓝色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintLanternWhite",
+    "original": "Paint Lantern White",
+    "translation": "给灯笼上色为白色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PaintLanternYellow",
+    "original": "Paint Lantern Yellow",
+    "translation": "给灯笼上色为黄色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RemovePaintFromFancyLantern",
+    "original": "Remove Paint From Fancy Lantern",
+    "translation": "去除华丽灯笼上的油漆",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SWRechargeable",
+    "original": "swRechargeable",
+    "translation": "sw可充电",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SWRechargeable_MaxRecharge",
+    "original": "Maximum Allowed Recharge",
+    "translation": "最大允许充电量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SWRechargeable_MaxRecharge_tooltip",
+    "original": "At full charge Fancy Lantern lasts about 10 hours of ingame time",
+    "translation": "完全充电时，精致灯笼可持续约10小时的游戏时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SWRechargeable_RechargeSpeed",
+    "original": "Recharge Time",
+    "translation": "充电时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SWRechargeable_RechargeSpeed_tooltip",
+    "original": "Ingame minutes from empty to full",
+    "translation": "从空到满的游戏内分钟数",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_Unattached",
+    "original": "unattached",
+    "translation": "未连接",
+    "stage": 1
+  },
+  {
+    "key": "UI_FancyLanterns_enableBagSlots",
+    "original": "Bag Slots",
+    "translation": "背包槽",
+    "stage": 1
+  },
+  {
+    "key": "UI_FancyLanterns_enableBagSlots_tooltip",
+    "original": "To update Hotbar equip or unequip any clothing item",
+    "translation": "更新热键栏，装备或卸下任何服装物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_FancyLanterns_enableBeltSlots",
+    "original": "Belt Slots",
+    "translation": "腰带槽",
+    "stage": 1
+  },
+  {
+    "key": "UI_FancyLanterns_enableBeltSlots_tooltip",
+    "original": "To update Hotbar equip or unequip any clothing item",
+    "translation": "更新热键栏，装备或卸下任何服装物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_SWRechargeable",
+    "original": "Fancy Lanterns",
+    "translation": "精美灯笼",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_SWRechargeableOnOff",
+    "original": "On/Off",
+    "translation": "开/关",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_SWRechargeableRecharge",
+    "original": "Recharge",
+    "translation": "充能",
+    "stage": 1
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "key": "ItemName_Base.M113_EngineDoor2",
+    "original": "M113 Engine Door",
+    "translation": "M113引擎舱门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M113_FrontHatch2",
+    "original": "M113 Front Hatch",
+    "translation": "M113前舱门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M113_MiddleHatch2",
+    "original": "M113 Middle Hatch",
+    "translation": "M113中舱门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M113_Seat",
+    "original": "M113 Seat",
+    "translation": "M113座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M113_Seat1",
+    "original": "M113 Seat",
+    "translation": "M113座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M113_Seat2",
+    "original": "M113 Seat",
+    "translation": "M113座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M113_Track_Shoe",
+    "original": "M113 Track Shoe",
+    "translation": "M113履带板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M113_TrunkDoor2",
+    "original": "M113 Trunk Door",
+    "translation": "M113储物舱门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M113_TurrentHatch2",
+    "original": "M113 Turrent Hatch",
+    "translation": "M113炮塔舱门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M113_TurrentProtection",
+    "original": "M113 Turrent Protection",
+    "translation": "M113炮塔防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameM113_APC",
+    "original": "======Original Text Missing====",
+    "translation": "M113装甲运兵车",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehicleNameM113_Police",
+    "original": "======Original Text Missing====",
+    "translation": "M113装甲运兵车特警版",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehicleNameM113_Medic",
+    "original": "======Original Text Missing====",
+    "translation": "M113装甲运兵车医疗版",
+    "stage": 2
+  }
+]

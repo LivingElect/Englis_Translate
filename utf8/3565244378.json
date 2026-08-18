@@ -1,0 +1,80 @@
+[
+  {
+    "key": "UI_Briefing_Day",
+    "original": "%s Day",
+    "translation": "%s天",
+    "stage": 1
+  },
+  {
+    "key": "UI_Briefing_Days",
+    "original": "%s Days",
+    "translation": "%s天",
+    "stage": 1
+  },
+  {
+    "key": "UI_Briefing_DaysAfterOutbreak",
+    "original": "%s Days After Outbreak",
+    "translation": "大灾变后第%s天",
+    "stage": 1
+  },
+  {
+    "key": "UI_Map_Kentucky",
+    "original": "Kentucky, USA",
+    "translation": "美国, 肯塔基州",
+    "stage": 1
+  },
+  {
+    "key": "UI_Map_KnoxCounty",
+    "original": "Knox County",
+    "translation": "诺克斯县",
+    "stage": 1
+  },
+  {
+    "key": "UI_Map_Louisville",
+    "original": "Louisville",
+    "translation": "路易斯维尔",
+    "stage": 1
+  },
+  {
+    "key": "UI_Map_MarchRidge",
+    "original": "March Ridge",
+    "translation": "三月岭",
+    "stage": 1
+  },
+  {
+    "key": "UI_Map_Muldraugh",
+    "original": "Muldraugh",
+    "translation": "马尔德劳",
+    "stage": 1
+  },
+  {
+    "key": "UI_Map_Riverside",
+    "original": "Riverside",
+    "translation": "河畔镇",
+    "stage": 1
+  },
+  {
+    "key": "UI_Map_Rosewood",
+    "original": "Rosewood",
+    "translation": "罗斯伍德",
+    "stage": 1
+  },
+  {
+    "key": "UI_Map_Westpoint",
+    "original": "West Point",
+    "translation": "西点镇",
+    "stage": 1
+  },
+  {
+    "key": "UI_Time_AM",
+    "original": "AM",
+    "translation": "上午",
+    "stage": 1
+  },
+  {
+    "key": "UI_Time_PM",
+    "original": "PM",
+    "translation": "下午",
+    "stage": 1
+  }
+]

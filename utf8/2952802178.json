@@ -1,0 +1,302 @@
+[
+  {
+    "key": "IGUI_VehicleName90fordF350SWAT",
+    "original": "'90 Ford F350 S.W.A.T.",
+    "translation": "'90款福特F350特警版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName90fordF350ambulance",
+    "original": "'90 Ford F350 Ambulance",
+    "translation": "'90款福特F350救护车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF350InsideFrontStorage",
+    "original": "Interior Front Storage",
+    "translation": "驾驶舱前储物区",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF350InsideLeftStorage",
+    "original": "Interior Left Storage",
+    "translation": "驾驶舱左侧储物区",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF350InsideRightBottomStorage",
+    "original": "Interior Right Bottom Storage",
+    "translation": "驾驶舱右下方储物区",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF350InsideRightTopStorage",
+    "original": "Interior Right Top Storage",
+    "translation": "驾驶舱右上方储物区",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF350LowCornerStorage",
+    "original": "Corner Low Storage",
+    "translation": "转角低位储物区",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF350LowStorage",
+    "original": "Left Low Storage",
+    "translation": "左侧低位储物区",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF350RearStorage",
+    "original": "Corner Top Storage",
+    "translation": "转角顶部储物区",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF350RightStorage",
+    "original": "Right Storage",
+    "translation": "右侧储物区",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF350TallStorage",
+    "original": "Left Tall Storage",
+    "translation": "左侧高位储物区",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartTrunkDoorCorner",
+    "original": "Corner Storage Lids",
+    "translation": "转角储物舱门",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartTrunkDoorLeft",
+    "original": "Left Storage Lids",
+    "translation": "左侧储物舱门",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartTrunkDoorRightA",
+    "original": "Right Storage Lid",
+    "translation": "右侧储物舱门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90fordF350DoubleTires2",
+    "original": "90 Ford F350 Double Tires",
+    "translation": "90款福特F350双轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90fordF350Magazine",
+    "original": "90 Ford F350 Ambulance Auto Manual",
+    "translation": "90款福特F350救护车汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90fordF350Tire2",
+    "original": "90 Ford F350 Tire",
+    "translation": "90款福特F350轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90fordF350ambBackDoors2",
+    "original": "90 Ford F350 Ambulance Back Doors",
+    "translation": "90款福特F350救护车后双开门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90fordF350ambBullbarFront",
+    "original": "90 Ford F350 Ambulance Front Bullbar",
+    "translation": "90款福特F350救护车前防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90fordF350ambBumperFront",
+    "original": "90 Ford F350 Ambulance Front Bumper",
+    "translation": "90款福特F350救护车前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90fordF350ambBumperRear",
+    "original": "90 Ford F350 Ambulance Rear Bumper",
+    "translation": "90款福特F350救护车后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90fordF350ambCornerStorageLids2",
+    "original": "90 Ford F350 Ambulance Corner Storage Lids",
+    "translation": "90款福特F350救护车转角储物舱门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90fordF350ambLeftStorageLids2",
+    "original": "90 Ford F350 Ambulance Left Storage Lids",
+    "translation": "90款福特F350救护车左侧储物舱门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90fordF350ambRearDoor2",
+    "original": "90 Ford F350 Ambulance Rear Door",
+    "translation": "90款福特F350救护车后车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90fordF350ambReinforcedBumperFront",
+    "original": "90 Ford F350 Ambulance Reinforced Front Bumper",
+    "translation": "90款福特F350救护车加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90fordF350ambRightStorageLid2",
+    "original": "90 Ford F350 Ambulance Right Storage Lid",
+    "translation": "90款福特F350救护车右侧储物舱门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90fordF350ambSeatRear2",
+    "original": "Fake seat you should not spawn",
+    "translation": "不应生成的假座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90fordF350ambSidesteps2",
+    "original": "90 Ford F350 Ambulance Side Steps",
+    "translation": "90款福特F350救护车侧脚踏板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90fordF350ambWindowFrontArmor",
+    "original": "90 Ford F350 Ambulance Front Window Armor",
+    "translation": "90款福特F350救护车前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90fordF350ambWindowRearArmor",
+    "original": "90 Ford F350 Ambulance Rear Window Armor",
+    "translation": "90款福特F350救护车后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90fordF350ambWindowRearSide2",
+    "original": "90 Ford F350 Ambulance Rear Side Window",
+    "translation": "90款福特F350救护车后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90fordF350ambWindowsBack2",
+    "original": "90 Ford F350 Ambulance Back Windows",
+    "translation": "90款福特F350救护车后双窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90fordF350ambWindshieldArmor",
+    "original": "90 Ford F350 Ambulance Windshield Armor",
+    "translation": "90款福特F350救护车前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.90fordF350ambWindshieldRearArmor",
+    "original": "90 Ford F350 Ambulance Rear Windshield Armor",
+    "translation": "90款福特F350救护车后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90fordF350.DismantleDoubleTires",
+    "original": "Dismantle 90 Ford F350 Double Tires",
+    "translation": "拆卸90款福特F350双轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90fordF350.MakeBackDoors",
+    "original": "Make 90 Ford F350 Ambulance Back Doors",
+    "translation": "制造90款福特F350救护车后双开门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90fordF350.MakeBackWindows",
+    "original": "Make 90 Ford F350 Ambulance Back Windows",
+    "translation": "制造90款福特F350救护车后双窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90fordF350.MakeDoubleTires",
+    "original": "Make 90 Ford F350 Double Tires",
+    "translation": "制造90款福特F350双轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90fordF350.MakeFrontBullbar",
+    "original": "Make 90 Ford F350 Ambulance Front Bullbar",
+    "translation": "制造90款福特F350救护车前防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90fordF350.MakeFrontBumper",
+    "original": "Make 90 Ford F350 Ambulance Front Bumper",
+    "translation": "制造90款福特F350救护车前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90fordF350.MakeFrontWindowArmor",
+    "original": "Make 90 Ford F350 Ambulance Front Window Armor",
+    "translation": "制造90款福特F350救护车前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90fordF350.MakeFrontWindshieldArmor",
+    "original": "Make 90 Ford F350 Ambulance Front Windshield Armor",
+    "translation": "制造90款福特F350救护车前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90fordF350.MakeRearBumper",
+    "original": "Make 90 Ford F350 Ambulance Rear Bumper",
+    "translation": "制造90款福特F350救护车后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90fordF350.MakeRearDoor",
+    "original": "Make 90 Ford F350 Ambulance Rear Door",
+    "translation": "制造90款福特F350救护车后车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90fordF350.MakeRearSideWindow",
+    "original": "Make 90 Ford F350 Ambulance Rear Side Window",
+    "translation": "制造90款福特F350救护车后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90fordF350.MakeRearWindowArmor",
+    "original": "Make 90 Ford F350 Ambulance Rear Window Armor",
+    "translation": "制造90款福特F350救护车后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90fordF350.MakeRearWindshieldArmor",
+    "original": "Make 90 Ford F350 Ambulance Rear Windshield Armor",
+    "translation": "制造90款福特F350救护车后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90fordF350.MakeReinforcedBumper",
+    "original": "Make 90 Ford F350 Ambulance Reinforced Bumper",
+    "translation": "制造90款福特F350救护车加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90fordF350.MakeSidesteps",
+    "original": "Make 90 Ford F350 Ambulance Sidesteps",
+    "translation": "制造90款福特F350救护车侧脚踏板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_90fordF350.MakeTire",
+    "original": "Make 90 Ford F350 Tire",
+    "translation": "制造90款福特F350轮胎",
+    "stage": 1
+  }
+]

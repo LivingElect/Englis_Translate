@@ -1,0 +1,428 @@
+[
+  {
+    "key": "IGUI_VehicleName84mercLWB2",
+    "original": "'84 Mercedes-Benz W460 2-Door LWB",
+    "translation": "84款奔驰W460双门长轴版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName84mercLWB4",
+    "original": "'84 Mercedes-Benz W460 4-Door LWB",
+    "translation": "84款奔驰W460四门长轴版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName84mercLWB4M",
+    "original": "'84 Mercedes-Benz Military W460",
+    "translation": "84款军用奔驰W460",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName84mercSWB",
+    "original": "'84 Mercedes-Benz W460 SWB",
+    "translation": "84款奔驰W460短轴版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartW460Bodykit",
+    "original": "Bodykit",
+    "translation": "车身套件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartW460Guards",
+    "original": "Light Guards",
+    "translation": "灯护板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartW460Mudflaps",
+    "original": "Mudflaps",
+    "translation": "挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartW460Roofrack",
+    "original": "Roofrack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartW460Snorkel",
+    "original": "Snorkel",
+    "translation": "涉水喉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartW460Trunk",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460Bodykit1",
+    "original": "84 Mercedes Benz W460 Bodykit",
+    "translation": "84款奔驰W460民用车身套件",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460BodykitM",
+    "original": "84 Mercedes Benz W460 Military Bodykit",
+    "translation": "84款奔驰W460军用车身套件",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460Bullbar2",
+    "original": "84 Mercedes Benz W460 Bullbar",
+    "translation": "84款奔驰W460前防撞杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460Bullbar3",
+    "original": "84 Mercedes Benz W460 Reinforced Bumper",
+    "translation": "84款奔驰W460加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460BullbarM",
+    "original": "84 Mercedes Benz W460 Military Bullbar",
+    "translation": "84款奔驰W460军用防撞杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460Bumper1",
+    "original": "84 Mercedes Benz W460 Front Bumper",
+    "translation": "84款奔驰W460前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460BumperRear1",
+    "original": "84 Mercedes Benz W460 Rear Bumper",
+    "translation": "84款奔驰W460后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460CarBackWindowArmor1",
+    "original": "84 Mercedes Benz W460 Back Window Armor",
+    "translation": "84款奔驰W460后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460CarFrontDoor2",
+    "original": "84 Mercedes Benz W460 Front Door",
+    "translation": "84款奔驰W460前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460CarFrontDoorArmor1",
+    "original": "84 Mercedes Benz W460 Front Window Armor",
+    "translation": "84款奔驰W460前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460CarRearDoor2",
+    "original": "84 Mercedes Benz W460 Rear Door",
+    "translation": "84款奔驰W460后车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460CarRearDoorArmor1",
+    "original": "84 Mercedes Benz W460 Rear Window Armor",
+    "translation": "84款奔驰W460后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460CarSeatFront2",
+    "original": "84 Mercedes Benz W460 Front Seat",
+    "translation": "84款奔驰W460前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460CarSeatRear2",
+    "original": "84 Mercedes Benz W460 Rear Seat",
+    "translation": "84款奔驰W460后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460EngineDoor2",
+    "original": "84 Mercedes Benz W460 Hood",
+    "translation": "84款奔驰W460引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460Guards",
+    "original": "84 Mercedes Benz W460 Light Guards Armor",
+    "translation": "84款奔驰W460车灯护板装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460Magazine",
+    "original": "84 Mercedes Benz W460 Auto Manual",
+    "translation": "84款奔驰W460汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460MilitaryTire2",
+    "original": "84 Mercedes Benz W460 Military Tire",
+    "translation": "84款奔驰W460军用轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460ModernTire2",
+    "original": "84 Mercedes Benz W460 Modern Tire",
+    "translation": "84款奔驰W460现代轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460Mudflaps1",
+    "original": "84 Mercedes Benz W460 Mudflaps",
+    "translation": "84款奔驰W460挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460NormalTire2",
+    "original": "84 Mercedes Benz W460 Normal Tire",
+    "translation": "84款奔驰W460标准轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460RearSplitWindshield2",
+    "original": "84 Mercedes Benz W460 Rear Split Windshield",
+    "translation": "84款奔驰W460分体式后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460RearWindshield2",
+    "original": "84 Mercedes Benz W460 Rear Windshield",
+    "translation": "84款奔驰W460后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460Roofrack1",
+    "original": "84 Mercedes Benz W460 Roofrack",
+    "translation": "84款奔驰W460车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460RoofrackM",
+    "original": "84 Mercedes Benz W460 Military Roofrack",
+    "translation": "84款奔驰W460军用车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460SideWindow2",
+    "original": "84 Mercedes Benz W460 Side Window",
+    "translation": "84款奔驰W460侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460SnorkelM",
+    "original": "84 Mercedes Benz W460 Snorkel",
+    "translation": "84款奔驰W460军用涉水喉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460TrunkDoor2",
+    "original": "84 Mercedes Benz W460 Trunk Lid",
+    "translation": "84款奔驰W460后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460TrunkSplitDoor2",
+    "original": "84 Mercedes Benz W460 Split Trunk Lid",
+    "translation": "84款奔驰W460分体式后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460WideTire2",
+    "original": "84 Mercedes Benz W460 Wide Tire",
+    "translation": "84款奔驰W460宽轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460Windshield2",
+    "original": "84 Mercedes Benz W460 Windshield",
+    "translation": "84款奔驰W460前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460WindshieldArmor1",
+    "original": "84 Mercedes Benz W460 Windshield Armor",
+    "translation": "84款奔驰W460前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460WindshieldRearArmor1",
+    "original": "84 Mercedes Benz W460 Rear Windshield Armor",
+    "translation": "84款奔驰W460后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.W460WindshieldRearArmorM",
+    "original": "84 Mercedes Benz W460 Rear Split Windshield Armor",
+    "translation": "84款奔驰W460分体式后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84mercW460.MakeBackWindowArmor",
+    "original": "Make 84 Mercedes Benz W460 Back Window Armor",
+    "translation": "制造84款奔驰W460后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84mercW460.MakeFrontBullbar",
+    "original": "Make 84 Mercedes Benz W460 Front Bullbar",
+    "translation": "制造84款奔驰W460前防撞杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84mercW460.MakeFrontDoor",
+    "original": "Make 84 Mercedes Benz W460 Front Door",
+    "translation": "制造84款奔驰W460前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84mercW460.MakeFrontReinforcedBumper",
+    "original": "Make 84 Mercedes Benz W460 Front Reinforced Bumper",
+    "translation": "制造84款奔驰W460加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84mercW460.MakeFrontSeat",
+    "original": "Make 84 Mercedes Benz W460 Front Seat",
+    "translation": "制造84款奔驰W460前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84mercW460.MakeFrontWindowArmor",
+    "original": "Make 84 Mercedes Benz W460 Front Window Armor",
+    "translation": "制造84款奔驰W460前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84mercW460.MakeFrontWindshield",
+    "original": "Make 84 Mercedes Benz W460 Front Windshield",
+    "translation": "制造84款奔驰W460前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84mercW460.MakeFrontWindshieldArmor",
+    "original": "Make 84 Mercedes Benz W460 Front Windshield Armor",
+    "translation": "制造84款奔驰W460前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84mercW460.MakeHood",
+    "original": "Make 84 Mercedes Benz W460 Hood",
+    "translation": "制造84款奔驰W460引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84mercW460.MakeLightGuards",
+    "original": "Make 84 Mercedes Benz W460 Light Guards",
+    "translation": "制造84款奔驰W460车灯护板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84mercW460.MakeMilitaryRoofrack",
+    "original": "Make 84 Mercedes Benz W460 Military Roofrack",
+    "translation": "制造84款奔驰W460军用车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84mercW460.MakeMilitaryTire",
+    "original": "Make 84 Mercedes Benz W460 Military Tire",
+    "translation": "制造84款奔驰W460军用轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84mercW460.MakeModernTire",
+    "original": "Make 84 Mercedes Benz W460 Modern Tire",
+    "translation": "制造84款奔驰W460现代轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84mercW460.MakeMudflaps",
+    "original": "Make 84 Mercedes Benz W460 Mudflaps",
+    "translation": "制造84款奔驰W460挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84mercW460.MakeRearDoor",
+    "original": "Make 84 Mercedes Benz W460 Rear Door",
+    "translation": "制造84款奔驰W460后车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84mercW460.MakeRearSeat",
+    "original": "Make 84 Mercedes Benz W460 Rear Seat",
+    "translation": "制造84款奔驰W460后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84mercW460.MakeRearSplitWindshieldArmor",
+    "original": "Make 84 Mercedes Benz W460 Rear Split Windshield Armor",
+    "translation": "制造84款奔驰W460分体式后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84mercW460.MakeRearWindowArmor",
+    "original": "Make 84 Mercedes Benz W460 Rear Window Armor",
+    "translation": "制造84款奔驰W460后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84mercW460.MakeRearWindshield",
+    "original": "Make 84 Mercedes Benz W460 Rear Windshield",
+    "translation": "制造84款奔驰W460后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84mercW460.MakeRearWindshieldArmor",
+    "original": "Make 84 Mercedes Benz W460 Rear Windshield Armor",
+    "translation": "制造84款奔驰W460后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84mercW460.MakeRoofrack",
+    "original": "Make 84 Mercedes Benz W460 Roofrack",
+    "translation": "制造84款奔驰W460车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84mercW460.MakeSideWindow",
+    "original": "Make 84 Mercedes Benz W460 Side Window",
+    "translation": "制造84款奔驰W460侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84mercW460.MakeSplitTrunkLid",
+    "original": "Make 84 Mercedes Benz W460 Split Trunk Lid",
+    "translation": "制造84款奔驰W460分体式后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84mercW460.MakeTire",
+    "original": "Make 84 Mercedes Benz W460 Tire",
+    "translation": "制造84款奔驰W460轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84mercW460.MakeTrunkLid",
+    "original": "Make 84 Mercedes Benz W460 Trunk Lid",
+    "translation": "制造84款奔驰W460后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_84mercW460.MakeWideTire",
+    "original": "Make 84 Mercedes Benz W460 Wide Tire",
+    "translation": "制造84款奔驰W460宽轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_W460onlyMilitary",
+    "original": "This item can only be installed on the Military variant!",
+    "translation": "该配件仅可安装于军用型号！",
+    "stage": 1
+  }
+]

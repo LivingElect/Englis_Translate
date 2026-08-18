@@ -1,0 +1,764 @@
+[
+  {
+    "key": "IGUI_WQS_AntennaActivateRepeaterMode",
+    "original": "Activate repeater mode for this antenna",
+    "translation": "为此天线启用中继模式",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_AntennaDeactivateRepeaterMode",
+    "original": "Deactivate repeater mode for this antenna",
+    "translation": "为此天线停用中继模式",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_AntennaIsActiveInRepeaterMode",
+    "original": "This antenna has been activated in repeater mode, increasing the radio signal strength. If the signal is strong enough, you will also be able to communicate with headquarter.",
+    "translation": "此天线已启用中继模式，增强了无线电信号强度。如果信号足够强，您将能够与总部通信",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_AntennaIsNOTActiveInRepeaterMode",
+    "original": "This antenna has been switched out of repeater mode, decreasing the radio signal strength.",
+    "translation": "此天线已退出中继模式，降低了无线电信号强度",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_AntennaMainLabel",
+    "original": "Antenna",
+    "translation": "天线",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_AntennaMustBeOutsideTxt",
+    "original": "Antenna must be outside.",
+    "translation": "天线必须放置在室外",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_AntennaRepeater",
+    "original": "Repeater",
+    "translation": "中继器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_AntennaRepeaterActive",
+    "original": "Antenna Repeaters Currently Active",
+    "translation": "当前活跃的天线中继器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_AntennaRepeaterMode",
+    "original": "Repeater Operations",
+    "translation": "中继器操作",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_AntennaRepeatersNeedMore",
+    "original": "Radio signal is too weak, more antenna operating in repeater mode needed.",
+    "translation": "无线电信号太弱，需要更多天线运行于中继模式",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_AntennaRepeatersNeedMoreDet",
+    "original": "Radio signal is too weak, reach known repeater zones, build advanced antenna and activate it in repeater mode to increase signal strength",
+    "translation": "无线电信号太弱，请前往已知的中继区域，建造高级天线并启用其中继模式以增强信号",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_AntennaReqNewExtractionPoint",
+    "original": "Request new extraction zone",
+    "translation": "请求新的撤离点",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_AntennaTooCloseToExtrPointTxt",
+    "original": "Antenna too close to extraction zone.",
+    "translation": "天线距离撤离点太近",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_CanPlaceRepeater",
+    "original": "Repeater can be activated here.",
+    "translation": "可在此处激活中继器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_CloseLabel",
+    "original": "Close",
+    "translation": "关闭",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_CollectFragmentAdvice",
+    "original": "Collect more map fragments of repeater location to find out where you need to activate antenna in repeater mode.",
+    "translation": "收集更多中继器位置的地图碎片，以确定需要在何处启用天线中继模式",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_CompleteExtraction",
+    "original": "Complete Extraction",
+    "translation": "完成撤离",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_ContactHQ",
+    "original": "Headquarter Operations",
+    "translation": "总部行动",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_CurrentExtrZone",
+    "original": "Current Extraction Zone",
+    "translation": "当前撤离区",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_DeadLineLabel",
+    "original": "Deadline",
+    "translation": "截止时间",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_Distance",
+    "original": "Distance",
+    "translation": "距离",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_East",
+    "original": "East",
+    "translation": "东",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_EndModal",
+    "original": "<H1> So it ends? <LINE> <TEXT> <IMAGECENTRE:media/ui/img/final.png> <LINE> <LINE>  <SIZE:large> Just when you think all hope is lost, you see the helicopter hovering on you, closing the distance... you sprint towards it, dodging zombies left and right. <LINE> As you get closer, you can see the pilot waving frantically, urging you to hurry. <LINE> You jump and grab onto the landing skids, pulling yourself up just as the helicopter rises into the air. <LINE> The storm is fierce and the pilot struggles to keep it steady, suddenly, there's a loud bang, and the helicopter starts to spin out of control. <LINE> <LINE> <CENTRE> You brace for impact, unsure if you'll survive... <LINE> <CENTRE> <SIZE:large> <H1> ...is this gonna be how you died? <LINE> <LINE> ",
+    "translation": "<H1> 就这样结束了吗？ <LINE> <TEXT> <IMAGECENTRE:media/ui/img/final.png> <LINE> <LINE>  <SIZE:large> 就在你万念俱灰之际，你看到直升机在你头顶盘旋，越来越近....你朝它冲刺，左右躲闪着丧尸 <LINE>  当你靠近时，你看到飞行员疯狂地挥手，催促你快点 <LINE> 你纵身一跃，抓住了起落架，就在直升机升空的同时把自己拉了上去 <LINE> 风暴猛烈，飞行员艰难地保持平衡，突然，一声巨响，直升机开始失控旋转 <LINE> <LINE> <CENTRE> 你准备迎接冲击，不知自己能否幸存.... <LINE> <CENTRE> <SIZE:large> <H1> ....这会是你的结局吗？ <LINE> <LINE> ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_ExtrMapLabel",
+    "original": "Extraction Map",
+    "translation": "撤离区地图",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_ExtractionMapCraftInfo",
+    "original": "If you already have a map, it will be updated; otherwise, you can craft it using paper and a writing tool.",
+    "translation": "如果你已有地图，那么它将被更新；否则你可以用纸和书写工具绘制一张",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_GuiTitle",
+    "original": "Extraction Tracker",
+    "translation": "撤离追踪器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_HaveAllTargetAntennaRepeaterLocations",
+    "original": "All the antenna repeater locations are already known",
+    "translation": "所有天线中继器位置均已探明",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_HeadquarterMainLabel",
+    "original": "Headquarter",
+    "translation": "总部",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_Heli0",
+    "original": "..helicopter took off and on its way..",
+    "translation": "..直升机已起飞，正在途中..",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_Heli1",
+    "original": "..bad weather, helicopter can't fly down..",
+    "translation": "..天气恶劣，直升机无法降落..",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_Heli2",
+    "original": "..helicopter approaching now..",
+    "translation": "..直升机正在接近..",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_HoursLabel",
+    "original": "Hours",
+    "translation": "小时",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_HoursLeftLabel",
+    "original": "Hours left",
+    "translation": "剩余时间",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_KnownRepeaterLocations",
+    "original": "Known repeater zones",
+    "translation": "已知的中继区域",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_MainLabel",
+    "original": "Extraction",
+    "translation": "撤离行动",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_ManageAntenna",
+    "original": "Manage Antenna",
+    "translation": "管理天线",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_MissingExtractionItemTxt",
+    "original": "You need a military walkie talkie in inventory to establish contact.",
+    "translation": "你需要在物品栏中有一个军用对讲机才能建立联系",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_NeedAntennaToStartQuestTxt",
+    "original": "You must be near antenna to contact headquarter and request extraction.",
+    "translation": "你必须靠近天线才能联系总部并请求撤离",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_NeedContactHQToStartQuestTxt",
+    "original": "Contact headquarter to request extraction.",
+    "translation": "联系总部以请求撤离",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_North",
+    "original": "North",
+    "translation": "北",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_Northeast",
+    "original": "Northeast",
+    "translation": "东北",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_Northwest",
+    "original": "Northwest",
+    "translation": "西北",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_Out_Of_EZone",
+    "original": "You are too far from extraction point, signal lost",
+    "translation": "你离撤离点太远，信号丢失",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_RandomOpt1",
+    "original": "Pick randomly including all zones",
+    "translation": "随机选择 (包含所有区域)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_RandomOpt2",
+    "original": "Pick randomly including only Louisville zones",
+    "translation": "随机选择 (仅包含路易斯维尔区域)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_RandomOpt3",
+    "original": "Pick randomly excluding Louisville zones",
+    "translation": "随机选择 (排除路易斯维尔区域)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_RepeaterIsActive",
+    "original": "Repeater Active",
+    "translation": "中继器已激活",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_ReqExtraction",
+    "original": "Request Extraction",
+    "translation": "请求撤离",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_ReqNewExtractionPointDesc",
+    "original": "Request new extraction zone, you can ask for a fixed one or let the headquarter (randomly) assign one.",
+    "translation": "请求新的撤离区，你可以指定一个固定地点，或者让总部随机分配一个",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_ReqNewExtractionPointDone",
+    "original": "The new extraction zone has been successfully requested to",
+    "translation": "新的撤离区已成功请求至",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_SetExtractionToBut",
+    "original": "Request extraction to",
+    "translation": "请求撤离至",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_SignalNotActiveTxt",
+    "original": "Radio signal activation",
+    "translation": "无线电激活状态",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_SignalStrenghtLabel",
+    "original": "Signal strength",
+    "translation": "信号强度",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_South",
+    "original": "South",
+    "translation": "南",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_Southeast",
+    "original": "Southeast",
+    "translation": "东南",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_Southwest",
+    "original": "Southwest",
+    "translation": "西南",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_StartModal",
+    "original": "<H1> So it begins <LINE> <TEXT> <IMAGECENTRE:media/ui/img/start.png> <LINE> <LINE>  <SIZE:large> You stare at the map in your hands, tracing the lines with your finger... the dying man had pressed it into your palm, his last gift to you. <LINE> He had whispered about an extraction point, where a helicopter would come to save you. But you needed a military walkie talkie to call the pilot. <LINE> You feel a pang of sadness, knowing that the man who gave you the map would never see you make it to safety... but you steel yourself for the dangerous journey ahead. <LINE> You fold the map carefully and tuck it into your pocket, ready to begin. <LINE> <LINE> ",
+    "translation": "<H1> 就此开始 <LINE> <TEXT> <IMAGECENTRE:media/ui/img/start.png> <LINE> <LINE>  <SIZE:large> 你凝视着手中的地图，用手指描摹着上面的线条……那个垂死之人将它塞进你的手心，这是他最后的赠礼 <LINE> 他曾低声提及一个撤离点，会有直升机来救你。但你需要一个军用对讲机来呼叫飞行员 <LINE> 你感到一阵悲伤，知道给你地图的人永远无法看到你抵达安全之地……但你为前方危险的旅程坚定了决心 <LINE> 你仔细折好地图，收进口袋，准备开始 <LINE> <LINE> ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_StatusExtraction1",
+    "original": "Extraction zone not reached.",
+    "translation": "未抵达撤离区",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_StatusExtraction2",
+    "original": "Extraction can be requested!",
+    "translation": "可以请求撤离！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_StatusExtraction3",
+    "original": "Extraction in progress.",
+    "translation": "撤离进行中",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_StatusExtraction4",
+    "original": "Extraction can be completeted!",
+    "translation": "可以完成撤离！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_StatusExtraction5",
+    "original": "Extraction can be completeted, go to extraction zone!",
+    "translation": "可以完成撤离，请前往撤离区！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_StatusExtraction6",
+    "original": "Expected arrival in",
+    "translation": "预计抵达时间",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_StatusExtraction9",
+    "original": "Extraction completeted!!",
+    "translation": "撤离完成！！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_TargetAntennaRepeaterLocationAdded",
+    "original": "Antenna repeater location added to map",
+    "translation": "天线中继器位置已添加至地图",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_TooLateLabel",
+    "original": "Too late baby, too late.",
+    "translation": "太迟了，宝贝，太迟了",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_West",
+    "original": "West",
+    "translation": "西",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_ZlevelLabel",
+    "original": "Elevation",
+    "translation": "高度",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WQS_Zone",
+    "original": "Zone",
+    "translation": "区域",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WQS_item_list.wqs_map_dynamic",
+    "original": "Extraction Zone Map",
+    "translation": "撤离区地图",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WQS_item_list.wqs_map_louisville1",
+    "original": "Louisville Extraction point",
+    "translation": "路易斯维尔撤离点1",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WQS_item_list.wqs_map_louisville2",
+    "original": "Louisville Extraction point 2",
+    "translation": "路易斯维尔撤离点2",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WQS_item_list.wqs_map_louisville3",
+    "original": "Louisville Extraction point 3",
+    "translation": "路易斯维尔撤离点3",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WQS_item_list.wqs_map_louisville4",
+    "original": "Louisville Extraction point 4",
+    "translation": "路易斯维尔撤离点4",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WQS_item_list.wqs_map_louisville5",
+    "original": "Louisville Extraction point 5",
+    "translation": "路易斯维尔撤离点5",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WQS_item_list.wqs_map_louisville6",
+    "original": "Louisville Extraction point 6",
+    "translation": "路易斯维尔撤离点6",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WQS_item_list.wqs_map_march_ridge1",
+    "original": "March Ridge Extraction point 1",
+    "translation": "三月岭撤离点1",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WQS_item_list.wqs_map_muldraugh1",
+    "original": "Muldraugh Extraction point 1",
+    "translation": "马尔德劳撤离点1",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WQS_item_list.wqs_map_muldraugh2",
+    "original": "Muldraugh Extraction point 2",
+    "translation": "马尔德劳撤离点2",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WQS_item_list.wqs_map_rosewood1",
+    "original": "Rosewood Extraction point 1",
+    "translation": "罗斯伍德撤离点1",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WQS_item_list.wqs_radio_signal_amplifier",
+    "original": "Radio signal amplifier",
+    "translation": "无线电信号放大器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WQS_item_list.wqs_radioantenna",
+    "original": "Advanced Radio Antenna",
+    "translation": "高级无线电天线",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WQS_item_list.wqs_repeater_location_fragment",
+    "original": "Repeater location map fragment",
+    "translation": "中继器位置地图碎片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WQS_item_list.wqs_repeater_map_dynamic",
+    "original": "Repeater Zones Map",
+    "translation": "中继区域地图",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AssembleAndUpdateRepeaterMap",
+    "original": "Assemble and Update Repeater Map",
+    "translation": "拼接并更新中继器地图",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CraftAdvancedRadioAntenna",
+    "original": "Craft Advanced Radio Antenna",
+    "translation": "制作高级无线电天线",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Craft_Advanced_Antenna",
+    "original": "Craft Advanced Antenna",
+    "translation": "制作高级天线",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DrawExtractionZoneMap",
+    "original": "Draw Extraction Zone Map",
+    "translation": "绘制撤离区地图",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Draw_Extraction_Zone_Map",
+    "original": "Draw Extraction Zone Map",
+    "translation": "绘制撤离区地图",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS",
+    "original": "Wolf Extraction Quest",
+    "translation": "沃尔夫撤离任务",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_ConfinedMode_txt",
+    "original": "Confined Mode",
+    "translation": "限制模式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_ConfinedMode_txt_tooltip",
+    "original": "If selected you must stay near the extraction point during the entire duration of the extraction event.",
+    "translation": "如果选中，你必须在整个撤离时间期间停留在撤离点附近",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_DeadlineDays_txt",
+    "original": "Deadline days",
+    "translation": "截至天数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_DeadlineDays_txt_tooltip",
+    "original": "Maximum number of game days (after the radio becomes active) to reach the extraction point. \\n 0 to disable the deadline.",
+    "translation": "到达撤离点的最大游戏天数 (在无线电激活后) \\n 设置为0以禁用截至时间.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_ExtractionEventDifficulty_txt",
+    "original": "Extraction Event Difficulty Multiplier",
+    "translation": "撤离时间难度系数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_ExtractionEventDifficulty_txt_tooltip",
+    "original": "Governs the overall difficulty of the extraction event.",
+    "translation": "控制撤离时间的整体难度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_ExtractionEventHoursDuration_txt",
+    "original": "Extraction Event Duration",
+    "translation": "撤离事件持续时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_ExtractionEventHoursDuration_txt_tooltip",
+    "original": "Duration of the extraction event in game hours. \\n Recommended 3 or 4 hours",
+    "translation": "撤离事件的持续游戏小时数 \\n 推荐3或4个小时",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_GameModeExtended_txt",
+    "original": "Extended Quest Mode",
+    "translation": "扩展任务模式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_GameModeExtended_txt_tooltip",
+    "original": "If selected, the quest will NOT be active at the beginning and can only be started after crafting the antenna.",
+    "translation": "如果选中，任务开始时不会激活，只能在制作天线后启动",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_ItemInZombieLootMultiplier_txt",
+    "original": "Mod related item drop chance multiplier",
+    "translation": "模组相关物品掉落几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_ItemInZombieLootMultiplier_txt_tooltip",
+    "original": "Multiplier to the chance of finding mod related items in the loot of zombie bodies.(walkie talkie, map fragment of repeater location, etc.)",
+    "translation": "在僵尸尸体战利品栏中找到模组相关物品 (对讲机、中继器位置地图碎片等)几率的增倍系数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_RepeatersModeHowMany_txt",
+    "original": "Repeaters needed to get enough signal strength",
+    "translation": "需要多少中继器才能获得足够信号强度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_RepeatersModeHowMany_txt_tooltip",
+    "original": "How many repeater antennas you must build in various places of the map to get enough radio signal strength.\\n 0 to disable this option and have full signal strength from the start.",
+    "translation": "你需要在地图各处建造多少个中继天线才能获得足够的无线电信号强度 \\n 设置为0以禁用此选项，并从一开始就获得满的信号强度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_StartWithExtractionItem_txt",
+    "original": "Start with the item needed for extraction",
+    "translation": "开始时即拥有撤离所需物品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_StartWithExtractionItem_txt_tooltip",
+    "original": "Start with the item needed for extraction, you don't need to find it",
+    "translation": "开始时即拥有撤离所需的所有物品，不需要再去寻找",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_WaitForSignalDuration_txt",
+    "original": "Days to wait for the radio signal",
+    "translation": "等待无线电信号的天数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_WaitForSignalDuration_txt_tooltip",
+    "original": "Number of game days that must pass before the radio signal becomes active.\\n 0 to disable this option and have signal already active at start.",
+    "translation": "无线电信号激活前必须经过的游戏天数 \\n 设置为0以禁用此选项，并使信号在开始时就已激活",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_ZoneMap_optlist_option1",
+    "original": "Random",
+    "translation": "随机",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_ZoneMap_optlist_option10",
+    "original": "Rosewood Penitentiary",
+    "translation": "罗斯伍德监狱",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_ZoneMap_optlist_option11",
+    "original": "Louisville Bruiser",
+    "translation": "路易斯维尔 布鲁塞尔区",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_ZoneMap_optlist_option2",
+    "original": "Louisville Bridge Road",
+    "translation": "路易斯维尔 布里奇路",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_ZoneMap_optlist_option3",
+    "original": "Louisville Ohio Mall",
+    "translation": "路易斯维尔 俄亥俄商场",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_ZoneMap_optlist_option4",
+    "original": "Louisville Central Hospital",
+    "translation": "路易斯维尔 中心医院",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_ZoneMap_optlist_option5",
+    "original": "Louisville Fossoil Factory",
+    "translation": "路易斯维尔 福索伊尔工厂",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_ZoneMap_optlist_option6",
+    "original": "Louisville Orio Offices",
+    "translation": "路易斯维尔 奥里奥办公楼",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_ZoneMap_optlist_option7",
+    "original": "Muldraugh Mass-Genfac",
+    "translation": "马尔德劳 大众基因工厂",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_ZoneMap_optlist_option8",
+    "original": "Muldraugh Soccer Field",
+    "translation": "马尔德劳 足球场",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_ZoneMap_optlist_option9",
+    "original": "March Ridge Cinema",
+    "translation": "三月岭 电影院",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_ZoneMap_random_optlist_option1",
+    "original": "Random including all zones",
+    "translation": "随机 (包含所有区域)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_ZoneMap_random_optlist_option2",
+    "original": "Random only Louisville zones",
+    "translation": "随机 (仅路易斯维尔区域)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_ZoneMap_random_optlist_option3",
+    "original": "Random excluding Louisville zones",
+    "translation": "随机 (排除路易斯维尔区域)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_ZoneMap_random_txt",
+    "original": "Random extraction zone preferences",
+    "translation": "随机撤离区偏好",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_ZoneMap_random_txt_tooltip",
+    "original": "If a random extraction zone is chosen allows you to select which zones (even those of modded maps) include in the random pick list. \\n If a fixed extraction zone is selected this parameter is ignored.",
+    "translation": "如果选择随机撤离区，此选项允许你选择将哪些区域 (包括模组地图的区域)纳入随机选择列表 \\n 如果选择了固定撤离区，则忽略此参数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_ZoneMap_txt",
+    "original": "Extraction Zone",
+    "translation": "撤离区",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WQS_ZoneMap_txt_tooltip",
+    "original": "Select the extraction zone",
+    "translation": "选择撤离区",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Extraction",
+    "original": "Extraction",
+    "translation": "",
+    "stage": 0
+  }
+]

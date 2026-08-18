@@ -1,0 +1,50 @@
+[
+  {
+    "key": "ItemName_Tsarcraft.CassetteMainTheme",
+    "original": "Cassette Project Zomboid - Introduction",
+    "translation": "磁带 (僵尸毁灭工程)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Tsarcraft.TCBoombox",
+    "original": "Boombox",
+    "translation": "磁带播放器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Tsarcraft.TCVinylplayer",
+    "original": "Vinyl player",
+    "translation": "黑胶播放机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Tsarcraft.TCWalkman",
+    "original": "Portable player 'Sany Wutman'",
+    "translation": "随身听",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Tsarcraft.VinylMainTheme",
+    "original": "Vinyl Project Zomboid - Finally Calm",
+    "translation": "磁带 (最后的平静)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_TCWalkman",
+    "original": "Dismantle Music Player",
+    "translation": "拆解",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dismantle_TruePlayers",
+    "original": "Dismantle Music Player",
+    "translation": "拆解",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_Walkman",
+    "original": "The famous player from Sany.",
+    "translation": "三一的著名播放器",
+    "stage": 1
+  }
+]

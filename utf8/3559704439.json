@@ -1,0 +1,1088 @@
+[
+  {
+    "key": "ContextMenu_TAWInhaler",
+    "original": "Use Inhaler",
+    "translation": "使用吸入剂",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_TAWPills",
+    "original": "Take Pill",
+    "translation": "服用药片",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKETHUMPSQUEAK_1",
+    "original": "It's close... I can hear it!",
+    "translation": "很近…我能听到!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKETHUMPSQUEAK_2",
+    "original": "That noise is following me!",
+    "translation": "那声音在跟着我!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKETHUMPSQUEAK_3",
+    "original": "Something's sneaking around!",
+    "translation": "有东西在偷偷摸摸地移动!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKETHUMPSQUEAK_4",
+    "original": "I can't shake it!",
+    "translation": "我坚持不住了!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKETHUMPSQUEAK_5",
+    "original": "It won't stop squeaking...",
+    "translation": "它老是在吱吱响.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKETHUMP_1",
+    "original": "Did I hear that?",
+    "translation": "你听到了吗?",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKETHUMP_2",
+    "original": "Something moved nearby!",
+    "translation": "附近有东西在动!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKETHUMP_3",
+    "original": "I swear I just heard a thump!",
+    "translation": "我发誓刚刚听到了咣当的声音!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKETHUMP_4",
+    "original": "Is someone there?",
+    "translation": "有人吗?",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKETHUMP_5",
+    "original": "It came from behind me...",
+    "translation": "有声音从我身后传来…",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKE_BUSH_1",
+    "original": "Something rustled in the bushes!",
+    "translation": "灌木丛里有沙沙声!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKE_BUSH_2",
+    "original": "I hear movement outside!",
+    "translation": "我听到外面有动静!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKE_BUSH_3",
+    "original": "Is someone hiding there?",
+    "translation": "有人躲在那里吗?",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKE_BUSH_4",
+    "original": "The bushes moved!",
+    "translation": "灌木丛动了!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKE_BUSH_5",
+    "original": "I saw it!",
+    "translation": "我看到了!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKE_CRACKWOOD_1",
+    "original": "The wood cracked under weight!",
+    "translation": "木头在重压下裂开了!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKE_CRACKWOOD_2",
+    "original": "Someone's coming closer!",
+    "translation": "有人靠近!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKE_CRACKWOOD_3",
+    "original": "Footsteps in the trees!",
+    "translation": "有人在木头上走来走去!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKE_CRACKWOOD_4",
+    "original": "The sound is behind me!",
+    "translation": "声音在我身后!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKE_CRACKWOOD_5",
+    "original": "It came from the forest...",
+    "translation": "这声音来自森林之中…",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKE_DOOROPEN_1",
+    "original": "Did the door open on its own?",
+    "translation": "门是自己打开的吗?",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKE_DOOROPEN_2",
+    "original": "Someone's in the house!",
+    "translation": "有人在房子里!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKE_DOOROPEN_3",
+    "original": "I heard a creak...",
+    "translation": "我听到嘎吱嘎吱的声音…",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKE_DOOROPEN_4",
+    "original": "Is anyone there?",
+    "translation": "有人在吗?",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKE_DOOROPEN_5",
+    "original": "The door moves by itself!",
+    "translation": "门自己动了!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKE_WINDOWSMASH_1",
+    "original": "A window broke?!",
+    "translation": "窗户坏了?!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKE_WINDOWSMASH_2",
+    "original": "Glass shattered!",
+    "translation": "玻璃碎了!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKE_WINDOWSMASH_3",
+    "original": "Someone's outside!",
+    "translation": "外面有人!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKE_WINDOWSMASH_4",
+    "original": "It came from the window!",
+    "translation": "声音从窗户传来!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AUDIO_FAKE_WINDOWSMASH_5",
+    "original": "The sound of breaking glass...",
+    "translation": "玻璃被打碎的声音…",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_INSIDE_DAY_1",
+    "original": "I can't remember how I got here.",
+    "translation": "我不记得我是怎么到这里来的.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_INSIDE_DAY_10",
+    "original": "Time is off here.",
+    "translation": "时间出了问题.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_INSIDE_DAY_2",
+    "original": "The sunlight feels wrong.",
+    "translation": "阳光感觉不对劲.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_INSIDE_DAY_3",
+    "original": "I see things that shouldn't exist.",
+    "translation": "我看到了不该存在的东西.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_INSIDE_DAY_4",
+    "original": "Is anyone really here?",
+    "translation": "这里真的有人吗?",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_INSIDE_DAY_5",
+    "original": "The walls seem closer.",
+    "translation": "墙壁似乎更近了.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_INSIDE_DAY_6",
+    "original": "Something moves in the corner of my vision.",
+    "translation": "我的视野角落中有东西在动.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_INSIDE_DAY_7",
+    "original": "These rooms feel alive.",
+    "translation": "这些房间感觉是活着的.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_INSIDE_DAY_8",
+    "original": "I can't trust what I see.",
+    "translation": "我无法相信我所看到的一切.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_INSIDE_DAY_9",
+    "original": "Everything feels wrong.",
+    "translation": "一切都感觉不对劲.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_INSIDE_NIGHT_1",
+    "original": "I've been here before... shadows follow.",
+    "translation": "我以前来过这里…阴影一直跟着我.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_INSIDE_NIGHT_10",
+    "original": "Time is broken here.",
+    "translation": "时间在这里不再正常.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_INSIDE_NIGHT_2",
+    "original": "Everything feels wrong.",
+    "translation": "一切都感觉不对劲.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_INSIDE_NIGHT_3",
+    "original": "Voices whisper from the walls.",
+    "translation": "墙壁上传来低语.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_INSIDE_NIGHT_4",
+    "original": "I can't trust my eyes.",
+    "translation": "我不敢相信我的眼睛.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_INSIDE_NIGHT_5",
+    "original": "The furniture looks strange.",
+    "translation": "家具看起来很奇怪.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_INSIDE_NIGHT_6",
+    "original": "The walls are closing in.",
+    "translation": "墙壁正在逼近.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_INSIDE_NIGHT_7",
+    "original": "What's real anymore?",
+    "translation": "还有什么是真实的?",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_INSIDE_NIGHT_8",
+    "original": "This room feels endless.",
+    "translation": "这个房间感觉无边无际.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_INSIDE_NIGHT_9",
+    "original": "I hear footsteps in the walls.",
+    "translation": "墙壁里有脚步声.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_OUTSIDE_DAY_1",
+    "original": "I've seen this place before... or was it a dream?",
+    "translation": "我以前来过这儿…还是说这只是个梦?",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_OUTSIDE_DAY_10",
+    "original": "Nothing makes sense in the light.",
+    "translation": "光线下, 一切都变得毫无意义.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_OUTSIDE_DAY_2",
+    "original": "Everything feels off.",
+    "translation": "感觉一切都不对劲.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_OUTSIDE_DAY_3",
+    "original": "I can't remember how I got here.",
+    "translation": "我不记得我是怎么到这里来的.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_OUTSIDE_DAY_4",
+    "original": "It looks the same but different.",
+    "translation": "看起来一样，但又不一样.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_OUTSIDE_DAY_5",
+    "original": "The sunlight feels strange.",
+    "translation": "阳光, 感觉很奇怪.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_OUTSIDE_DAY_6",
+    "original": "I see things I shouldn't.",
+    "translation": "我看到了不该看到的东西.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_OUTSIDE_DAY_7",
+    "original": "Why is it so quiet?",
+    "translation": "为什么这么安静?",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_OUTSIDE_DAY_8",
+    "original": "I feel time slipping.",
+    "translation": "我感觉时间在流逝.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_OUTSIDE_DAY_9",
+    "original": "Is anyone really here?",
+    "translation": "这里真的有人吗?",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_OUTSIDE_NIGHT_1",
+    "original": "Where am I in this darkness?",
+    "translation": "在黑暗中, 我不知道自己身在何方.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_OUTSIDE_NIGHT_10",
+    "original": "The night is alive... it watches.",
+    "translation": "夜晚是一种活着的东西, 它在看着我.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_OUTSIDE_NIGHT_2",
+    "original": "Is this night even real?",
+    "translation": "夜晚是真实存在的吗?",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_OUTSIDE_NIGHT_3",
+    "original": "I've been here before... shadows follow me.",
+    "translation": "影子跟着我, 而这不是一次两次了.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_OUTSIDE_NIGHT_4",
+    "original": "Something's off... everything is dark.",
+    "translation": "缺了点什么…一切都如此阴暗.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_OUTSIDE_NIGHT_5",
+    "original": "The shadows move... or is it me?",
+    "translation": "影子在动, 还是我在动?",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_OUTSIDE_NIGHT_6",
+    "original": "Time feels frozen here.",
+    "translation": "时间似乎不再流逝.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_OUTSIDE_NIGHT_7",
+    "original": "Voices whisper from the corners.",
+    "translation": "在角落处, 传来窸窸窣窣的声音.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_OUTSIDE_NIGHT_8",
+    "original": "Nothing makes sense in the dark.",
+    "translation": "黑暗中毫无意义可言.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CONFUSING_OUTSIDE_NIGHT_9",
+    "original": "I can't trust my eyes.",
+    "translation": "我不能相信我的眼睛.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_INSIDE_DAY_1",
+    "original": "I feel trapped!",
+    "translation": "我感觉被困住了!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_INSIDE_DAY_10",
+    "original": "Can't escape!",
+    "translation": "无法逃脱!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_INSIDE_DAY_2",
+    "original": "Right behind me!",
+    "translation": "就在我身后!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_INSIDE_DAY_3",
+    "original": "I can't trust anyone!",
+    "translation": "我不能相信任何人!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_INSIDE_DAY_4",
+    "original": "I need to hide!",
+    "translation": "我需要躲起来!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_INSIDE_DAY_5",
+    "original": "I'm panicking!",
+    "translation": "我很恐慌!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_INSIDE_DAY_6",
+    "original": "Something's coming!",
+    "translation": "有什么东西来了!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_INSIDE_DAY_7",
+    "original": "I need out!",
+    "translation": "我需要出去!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_INSIDE_DAY_8",
+    "original": "I can't breathe!",
+    "translation": "我无法呼吸!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_INSIDE_DAY_9",
+    "original": "Losing control!",
+    "translation": "失去控制!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_INSIDE_NIGHT_1",
+    "original": "Hide... quickly!",
+    "translation": "躲起来, 快!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_INSIDE_NIGHT_10",
+    "original": "No... I can't!",
+    "translation": "不…我不能出去!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_INSIDE_NIGHT_2",
+    "original": "They're everywhere!",
+    "translation": "它们到处都是!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_INSIDE_NIGHT_3",
+    "original": "I'm trapped!",
+    "translation": "我被困住了!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_INSIDE_NIGHT_4",
+    "original": "I'm losing control...",
+    "translation": "我快要失控了…",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_INSIDE_NIGHT_5",
+    "original": "Something's coming!",
+    "translation": "有东西来了!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_INSIDE_NIGHT_6",
+    "original": "I can't breathe!",
+    "translation": "我快要窒息了!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_INSIDE_NIGHT_7",
+    "original": "I need out!",
+    "translation": "我需要出去!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_INSIDE_NIGHT_8",
+    "original": "Right behind me!",
+    "translation": "就在我身后!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_INSIDE_NIGHT_9",
+    "original": "Panic rising!",
+    "translation": "恐慌正不断滋生!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_OUTSIDE_DAY_1",
+    "original": "I need to get out!",
+    "translation": "我得出去!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_OUTSIDE_DAY_10",
+    "original": "Something's not right!",
+    "translation": "感觉不对劲儿!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_OUTSIDE_DAY_2",
+    "original": "Something's coming!",
+    "translation": "有东西来了!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_OUTSIDE_DAY_3",
+    "original": "I can't stay here!",
+    "translation": "我不能待在这里!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_OUTSIDE_DAY_4",
+    "original": "Why is it so quiet?",
+    "translation": "为什么这么安静?",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_OUTSIDE_DAY_5",
+    "original": "I feel trapped!",
+    "translation": "我感觉被困住了!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_OUTSIDE_DAY_6",
+    "original": "Right behind me!",
+    "translation": "就在我身后!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_OUTSIDE_DAY_7",
+    "original": "I can't trust anyone!",
+    "translation": "谁也不能相信!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_OUTSIDE_DAY_8",
+    "original": "I need to hide!",
+    "translation": "我需要躲起来!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_OUTSIDE_DAY_9",
+    "original": "Heart racing!",
+    "translation": "心跳加速!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_OUTSIDE_NIGHT_1",
+    "original": "No... not again!",
+    "translation": "不…不要这样了!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_OUTSIDE_NIGHT_10",
+    "original": "I'm losing control!",
+    "translation": "我快疯了!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_OUTSIDE_NIGHT_2",
+    "original": "Get away from me!",
+    "translation": "离我远点!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_OUTSIDE_NIGHT_3",
+    "original": "Something's coming from the dark!",
+    "translation": "有东西从黑暗中出现了!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_OUTSIDE_NIGHT_4",
+    "original": "I hear it moving in the shadows!",
+    "translation": "我听见了, 它在黑暗中动来动去!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_OUTSIDE_NIGHT_5",
+    "original": "Why won't it stop?",
+    "translation": "为什么停不下来?",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_OUTSIDE_NIGHT_6",
+    "original": "I need to hide, now!",
+    "translation": "我现在得赶紧躲起来!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_OUTSIDE_NIGHT_7",
+    "original": "They're everywhere!",
+    "translation": "它们无处不在!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_OUTSIDE_NIGHT_8",
+    "original": "I can't breathe...",
+    "translation": "我快要窒息了…",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PANIC_OUTSIDE_NIGHT_9",
+    "original": "I'm trapped in the dark!",
+    "translation": "我被困在黑暗中了!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VISUAL_FAKEZOMBIE_1",
+    "original": "It was here... where did it go?",
+    "translation": "它在这里…它去哪儿了?",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VISUAL_FAKEZOMBIE_10",
+    "original": "Something is out there... watching me, even now.",
+    "translation": "有东西在那儿…它现在就在看着我.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VISUAL_FAKEZOMBIE_2",
+    "original": "I swear I just saw it move!",
+    "translation": "我发誓我刚才看到它在动!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VISUAL_FAKEZOMBIE_3",
+    "original": "It vanished... but I still feel its eyes on me.",
+    "translation": "它消失了…但我仍能感觉到它的目光.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VISUAL_FAKEZOMBIE_4",
+    "original": "Gone? Or am I imagining things?",
+    "translation": "消失了? 还是说只是我的错觉?",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VISUAL_FAKEZOMBIE_5",
+    "original": "The shadow... it disappeared into thin air!",
+    "translation": "那个影子…它消失得无影无踪!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VISUAL_FAKEZOMBIE_6",
+    "original": "Was that real, or just my mind playing tricks?",
+    "translation": "那是真的，还是我的错觉?",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VISUAL_FAKEZOMBIE_7",
+    "original": "I can't stop looking... it might come back!",
+    "translation": "我得一直看着…它可能会回来!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VISUAL_FAKEZOMBIE_8",
+    "original": "It's not gone... I just can't see it now.",
+    "translation": "它并未消失…我只是暂时看不到它.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VISUAL_FAKEZOMBIE_9",
+    "original": "My heart... it's still racing from that thing!",
+    "translation": "我的心脏…仍然因此而怦怦乱跳!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_INSIDE_DAY_1",
+    "original": "Someone's in the room.",
+    "translation": "房间里有人.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_INSIDE_DAY_10",
+    "original": "I'm not alone.",
+    "translation": "我并不孤单.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_INSIDE_DAY_2",
+    "original": "I see you moving.",
+    "translation": "我看到你在动.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_INSIDE_DAY_3",
+    "original": "You shouldn't be here.",
+    "translation": "你不应该在这里.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_INSIDE_DAY_4",
+    "original": "The walls are watching.",
+    "translation": "墙壁在监视着你.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_INSIDE_DAY_5",
+    "original": "They track every step.",
+    "translation": "它们追踪着你的一举一动.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_INSIDE_DAY_6",
+    "original": "I can't hide from them.",
+    "translation": "我躲不开它们.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_INSIDE_DAY_7",
+    "original": "It's closer than I realize.",
+    "translation": "它比我想象的更近.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_INSIDE_DAY_8",
+    "original": "Something lurks in the corner.",
+    "translation": "有什么东西潜伏在角落里.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_INSIDE_DAY_9",
+    "original": "They know my thoughts.",
+    "translation": "它们知道我的想法.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_INSIDE_NIGHT_1",
+    "original": "The walls are listening.",
+    "translation": "墙在聆听.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_INSIDE_NIGHT_10",
+    "original": "It watches from the shadows.",
+    "translation": "它从阴影中向外窥伺.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_INSIDE_NIGHT_2",
+    "original": "Someone is here with me.",
+    "translation": "有人与我同行.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_INSIDE_NIGHT_3",
+    "original": "It's closer than I think.",
+    "translation": "比我想象中还要靠近.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_INSIDE_NIGHT_4",
+    "original": "Move carefully... it'll notice.",
+    "translation": "移动得小心点…不然它们会发现的.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_INSIDE_NIGHT_5",
+    "original": "I'm not alone in this room.",
+    "translation": "我不是唯一一个在房间中的人.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_INSIDE_NIGHT_6",
+    "original": "Eyes are everywhere in the dark.",
+    "translation": "黑暗中有无数只眼睛.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_INSIDE_NIGHT_7",
+    "original": "I shouldn't be here.",
+    "translation": "我不该在这里的.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_INSIDE_NIGHT_8",
+    "original": "I see everything you do.",
+    "translation": "我能看到你的一举一动.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_INSIDE_NIGHT_9",
+    "original": "The room is alive.",
+    "translation": "房间是活着的.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_OUTSIDE_DAY_1",
+    "original": "Someone's following me.",
+    "translation": "有人在跟踪我.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_OUTSIDE_DAY_10",
+    "original": "Someone's always watching.",
+    "translation": "总有人在监视.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_OUTSIDE_DAY_2",
+    "original": "I see you walking.",
+    "translation": "我看到你在走.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_OUTSIDE_DAY_3",
+    "original": "They know where I am.",
+    "translation": "它们知道我在哪里.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_OUTSIDE_DAY_4",
+    "original": "Keep moving... or they'll catch me.",
+    "translation": "不能停…否则它们会抓住我.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_OUTSIDE_DAY_5",
+    "original": "The world watches.",
+    "translation": "整个世界都在注视着我.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_OUTSIDE_DAY_6",
+    "original": "I can't hide in plain sight.",
+    "translation": "我无法藏身于众目睽睽之下.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_OUTSIDE_DAY_7",
+    "original": "They're waiting nearby.",
+    "translation": "它们就在附近等着.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_OUTSIDE_DAY_8",
+    "original": "I feel their eyes on me.",
+    "translation": "我感觉到它们的目光在注视着我.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPERS_OUTSIDE_DAY_9",
+    "original": "They're closer than I think.",
+    "translation": "它们比我想象的要近.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPER_OUTSIDE_NIGHT_1",
+    "original": "They're out there, I can feel it.",
+    "translation": "我能感觉到它们就在那里.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPER_OUTSIDE_NIGHT_10",
+    "original": "The night is listening.",
+    "translation": "夜晚正聆听着一切.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPER_OUTSIDE_NIGHT_2",
+    "original": "Someone's following me... I know it.",
+    "translation": "感觉有东西在跟着我…",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPER_OUTSIDE_NIGHT_3",
+    "original": "It moves when I look away.",
+    "translation": "当我移开视线时, 它们就开始动来动去.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPER_OUTSIDE_NIGHT_4",
+    "original": "I see you... I see everything.",
+    "translation": "我能看到你…我能看到万物.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPER_OUTSIDE_NIGHT_5",
+    "original": "The darkness knows me.",
+    "translation": "夜晚如友, 常伴吾身.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPER_OUTSIDE_NIGHT_6",
+    "original": "I can't hide in the shadows.",
+    "translation": "我不能躲在阴影中.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPER_OUTSIDE_NIGHT_7",
+    "original": "Move slowly... they notice.",
+    "translation": "移动得慢一些…不然它们会发现的.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPER_OUTSIDE_NIGHT_8",
+    "original": "I'm not alone.",
+    "translation": "我并不孤单.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WHISPER_OUTSIDE_NIGHT_9",
+    "original": "It's closer than I thought.",
+    "translation": "它们比我想象中的还要更近.",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TheyAreWatching.EmptyTAWInhaler",
+    "original": "Empty Inhaler",
+    "translation": "用尽的吸入剂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TheyAreWatching.EmptyTAWPills",
+    "original": "Empty Pill Box",
+    "translation": "空药盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TheyAreWatching.TAWInhaler",
+    "original": "Anti Pyschotic Inhaler",
+    "translation": "抗精神紊乱吸入剂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TheyAreWatching.TAWPills",
+    "original": "Anti Psychotic Pills",
+    "translation": "抗精神病药",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TAW_BaseHallucinationChanceMax",
+    "original": "Base Maximum Chance Hallucination",
+    "translation": "出现幻觉的最大概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TAW_BaseHallucinationChanceMax_tooltip",
+    "original": "(%) This affects the maximum likehood of a hallucination triggering",
+    "translation": "以百分比表示. 这会影响出现幻觉的最大概率.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TAW_BaseHallucinationChanceMin",
+    "original": "Base Minimum Chance Hallucination",
+    "translation": "出现幻觉的最小概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TAW_BaseHallucinationChanceMin_tooltip",
+    "original": "(%) This affects the minimum likehood of a hallucination triggering",
+    "translation": "以百分比表示. 这会影响出现幻觉的最小概率.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TAW_NightsAffectPlayer",
+    "original": "Do nights affect the player",
+    "translation": "夜晚是否对玩家有影响",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TAW_NightsAffectPlayer_tooltip",
+    "original": "Enable this to have nights be a multiplier too and affect the player",
+    "translation": "启用此选项后, 玩家在夜晚受到的影响翻倍.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TAW_SoundMultiplier",
+    "original": "Hallucinations Volume",
+    "translation": "吸入剂容量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TAW_SoundMultiplier_tooltip",
+    "original": "You can change this to your liking, or leave it default",
+    "translation": "你可以将此选项保持默认, 也可以按需调整.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TheyAreWatching",
+    "original": "They Are Watching",
+    "translation": "它们正看着你 (They Are Watching)",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_EmptyTAWInhaler",
+    "original": "Just an Empty Inhaler",
+    "translation": "只是个空的吸入剂瓶",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_EmptyTAWPills",
+    "original": "Just an Empty Box",
+    "translation": "只是一个空盒子",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_TAWInhaler",
+    "original": "Medical item that quickly and temporarily eases schizophrenia-related symptoms.",
+    "translation": "暂时缓解精神症状的吸入式治疗药剂.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_TAWPills",
+    "original": "Medical item that eases schizophrenia-related symptoms for longer.",
+    "translation": "可长期缓解精神分裂症相关症状的医疗物品。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Schizophrenic",
+    "original": "Schizophrenic",
+    "translation": "精神分裂症",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_SchizophrenicDesc",
+    "original": "You sometimes hear and see things that aren’t really there",
+    "translation": "你有时会听到或看到不真实的事物.",
+    "stage": 1
+  }
+]

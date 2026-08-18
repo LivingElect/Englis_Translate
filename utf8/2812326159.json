@@ -1,0 +1,1538 @@
+[
+  {
+    "key": "ContextMenu_CloseJacket",
+    "original": "Close",
+    "translation": "扣起衣服",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_OpenJacket",
+    "original": "Open",
+    "translation": "敞开衣服",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RollDown",
+    "original": "Roll Down",
+    "translation": "放下袖口",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RollUp",
+    "original": "Roll Up",
+    "translation": "卷起袖口",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_WearDown",
+    "original": "Wear Down",
+    "translation": "翻下",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_WearUp",
+    "original": "Wear Up",
+    "translation": "竖起",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BoilersuitOPEN",
+    "original": "Coveralls",
+    "translation": "连体工作服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BoilersuitTIED",
+    "original": "Coveralls",
+    "translation": "连体工作服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Boilersuit_BlueRedOPEN",
+    "original": "Coveralls",
+    "translation": "连体工作服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Boilersuit_BlueRedTIED",
+    "original": "Coveralls",
+    "translation": "连体工作服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Boilersuit_FlyingOPEN",
+    "original": "Air Force Coveralls",
+    "translation": "空军工作服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Boilersuit_FlyingTIED",
+    "original": "Air Force Coveralls",
+    "translation": "空军工作服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Boilersuit_PrisonerKhakiOPEN",
+    "original": "Prisoner Jumpsuit",
+    "translation": "囚犯连体服 (棕)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Boilersuit_PrisonerKhakiTIED",
+    "original": "Prisoner Jumpsuit",
+    "translation": "囚犯连体服 (棕)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Boilersuit_PrisonerOPEN",
+    "original": "Prisoner Jumpsuit",
+    "translation": "囚犯连体服 (棕)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Boilersuit_PrisonerTIED",
+    "original": "Prisoner Jumpsuit",
+    "translation": "囚犯连体服 (棕)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Boilersuit_SWATOPEN",
+    "original": "Coveralls",
+    "translation": "连体工作服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Boilersuit_SWATTIED",
+    "original": "Coveralls",
+    "translation": "连体工作服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Boilersuit_YellowOPEN",
+    "original": "Coveralls",
+    "translation": "连体工作服 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Boilersuit_YellowTIED",
+    "original": "Coveralls",
+    "translation": "连体工作服 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DungareesDOWN",
+    "original": "Overalls",
+    "translation": "工装裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HoodieDOWN_WhiteTINTOPEN",
+    "original": "Hoodie",
+    "translation": "卫衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HoodieUP_WhiteTINTOPEN",
+    "original": "Hoodie",
+    "translation": "卫衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hoodie_WhiteTINTTIED",
+    "original": "Hoodie",
+    "translation": "卫衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.JacketLong_DoctorOPEN",
+    "original": "Medical Coat",
+    "translation": "医用外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.JacketLong_DoctorOPENROLL",
+    "original": "Medical Coat",
+    "translation": "医用外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.JacketLong_DoctorROLL",
+    "original": "Medical Coat",
+    "translation": "医用外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.JacketLong_RandomOPEN",
+    "original": "Leather Jacket",
+    "translation": "皮质风衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.JacketLong_RandomOPENROLL",
+    "original": "Leather Jacket",
+    "translation": "皮质风衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.JacketLong_RandomROLL",
+    "original": "Leather Jacket",
+    "translation": "皮质风衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.JacketLong_SantaGreenOPEN",
+    "original": "Jacket - Green Santa Suit",
+    "translation": "圣诞服上衣 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.JacketLong_SantaGreenOPENROLL",
+    "original": "Jacket - Green Santa Suit",
+    "translation": "圣诞服上衣 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.JacketLong_SantaGreenROLL",
+    "original": "Jacket - Green Santa Suit",
+    "translation": "圣诞服上衣 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.JacketLong_SantaOPEN",
+    "original": "Jacket - Santa Suit",
+    "translation": "圣诞服上衣 (红)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.JacketLong_SantaOPENROLL",
+    "original": "Jacket - Santa Suit",
+    "translation": "圣诞服上衣 (红)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.JacketLong_SantaROLL",
+    "original": "Jacket - Santa Suit",
+    "translation": "圣诞服上衣 (红)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_ArmyCamoDesertOPEN",
+    "original": "Military Jacket - Desert Camo",
+    "translation": "军用沙漠迷彩夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_ArmyCamoDesertOPENROLL",
+    "original": "Military Jacket - Desert Camo",
+    "translation": "军用沙漠迷彩夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_ArmyCamoDesertROLL",
+    "original": "Military Jacket - Desert Camo",
+    "translation": "军用沙漠迷彩夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_ArmyCamoGreenOPEN",
+    "original": "Military Jacket - Green Camo",
+    "translation": "军用森林迷彩夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_ArmyCamoGreenOPENROLL",
+    "original": "Military Jacket - Green Camo",
+    "translation": "军用森林迷彩夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_ArmyCamoGreenROLL",
+    "original": "Military Jacket - Green Camo",
+    "translation": "军用森林迷彩夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_ArmyCamoUrbanOPEN",
+    "original": "Military Jacket - Urban Camo",
+    "translation": "军用城市迷彩夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_ArmyCamoUrbanOPENROLL",
+    "original": "Military Jacket - Urban Camo",
+    "translation": "军用城市迷彩夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_ArmyCamoUrbanROLL",
+    "original": "Military Jacket - Urban Camo",
+    "translation": "军用城市迷彩夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_BlackOPEN",
+    "original": "Leather Jacket",
+    "translation": "皮质风衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_BlackOPENROLL",
+    "original": "Leather Jacket",
+    "translation": "皮质风衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_BlackROLL",
+    "original": "Leather Jacket",
+    "translation": "皮质风衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_BlackVest",
+    "original": "Leather Vest",
+    "translation": "皮背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_BlackVestOPEN",
+    "original": "Leather Vest",
+    "translation": "皮背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_ChefOPEN",
+    "original": "Jacket - Chef",
+    "translation": "厨师夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_ChefOPENROLL",
+    "original": "Jacket - Chef",
+    "translation": "厨师夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_ChefROLL",
+    "original": "Jacket - Chef",
+    "translation": "厨师夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_CoatArmyOPEN",
+    "original": "Jacket - Military Officer",
+    "translation": "军大衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_CoatArmyOPENROLL",
+    "original": "Jacket - Military Officer",
+    "translation": "军大衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_CoatArmyROLL",
+    "original": "Jacket - Military Officer",
+    "translation": "军大衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_FiremanOPEN",
+    "original": "Jacket - Firefighter",
+    "translation": "消防员夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_FiremanOPENROLL",
+    "original": "Jacket - Firefighter",
+    "translation": "消防员夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_FiremanROLL",
+    "original": "Jacket - Firefighter",
+    "translation": "消防员夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_LeatherBarrelDogsOPEN",
+    "original": "Leather Jacket - Barrel Dogs",
+    "translation": "皮质风衣 (桶犬)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_LeatherBarrelDogsOPENROLL",
+    "original": "Leather Jacket - Barrel Dogs",
+    "translation": "皮质风衣 (桶犬)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_LeatherBarrelDogsROLL",
+    "original": "Leather Jacket - Barrel Dogs",
+    "translation": "皮质风衣 (桶犬)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_LeatherBarrelDogsVest",
+    "original": "Leather Vest - Barrel Dogs",
+    "translation": "皮背心 (桶犬)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_LeatherBarrelDogsVestOPEN",
+    "original": "Leather Vest - Barrel Dogs",
+    "translation": "皮背心 (桶犬)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_LeatherIronRodentOPEN",
+    "original": "Leather Jacket - Iron Rodent",
+    "translation": "皮质风衣 (铁鼠)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_LeatherIronRodentOPENROLL",
+    "original": "Leather Jacket - Iron Rodent",
+    "translation": "皮质风衣 (铁鼠)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_LeatherIronRodentROLL",
+    "original": "Leather Jacket - Iron Rodent",
+    "translation": "皮质风衣 (铁鼠)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_LeatherIronRodentVest",
+    "original": "Leather Vest - Iron Rodent",
+    "translation": "皮背心 (铁鼠)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_LeatherIronRodentVestOPEN",
+    "original": "Leather Vest - Iron Rodent",
+    "translation": "皮背心 (铁鼠)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_LeatherWildRacoonsOPEN",
+    "original": "Leather Jacket - Wild Racoons",
+    "translation": "皮质风衣 (野浣)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_LeatherWildRacoonsOPENROLL",
+    "original": "Leather Jacket - Wild Racoons",
+    "translation": "皮质风衣 (野浣)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_LeatherWildRacoonsROLL",
+    "original": "Leather Jacket - Wild Racoons",
+    "translation": "皮质风衣 (野浣)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_LeatherWildRacoonsVest",
+    "original": "Leather Vest - Wild Racoons",
+    "translation": "皮背心 (野浣)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_LeatherWildRacoonsVestOPEN",
+    "original": "Leather Vest - Wild Racoons",
+    "translation": "皮背心 (野浣)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_NavyBlueOPEN",
+    "original": "Jacket - Navy Blue",
+    "translation": "布制夹克 (深蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_NavyBlueOPENROLL",
+    "original": "Jacket - Navy Blue",
+    "translation": "布制夹克 (深蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_NavyBlueROLL",
+    "original": "Jacket - Navy Blue",
+    "translation": "布制夹克 (深蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_PoliceOPEN",
+    "original": "Jacket - Police Deputy",
+    "translation": "警察夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_PoliceOPENROLL",
+    "original": "Jacket - Police Deputy",
+    "translation": "警察夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_PoliceROLL",
+    "original": "Jacket - Police Deputy",
+    "translation": "警察夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_RangerOPEN",
+    "original": "Jacket - Ranger",
+    "translation": "护林员夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_RangerOPENROLL",
+    "original": "Jacket - Ranger",
+    "translation": "护林员夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_RangerROLL",
+    "original": "Jacket - Ranger",
+    "translation": "护林员夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Shellsuit_BlackOPEN",
+    "original": "Jacket - Shell Suit",
+    "translation": "休闲夹克 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Shellsuit_BlackOPENROLL",
+    "original": "Jacket - Shell Suit",
+    "translation": "休闲夹克 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Shellsuit_BlackROLL",
+    "original": "Jacket - Shell Suit",
+    "translation": "休闲夹克 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Shellsuit_BlueOPEN",
+    "original": "Jacket - Shell Suit",
+    "translation": "休闲夹克 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Shellsuit_BlueOPENROLL",
+    "original": "Jacket - Shell Suit",
+    "translation": "休闲夹克 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Shellsuit_BlueROLL",
+    "original": "Jacket - Shell Suit",
+    "translation": "休闲夹克 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Shellsuit_GreenOPEN",
+    "original": "Jacket - Shell Suit",
+    "translation": "休闲夹克 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Shellsuit_GreenOPENROLL",
+    "original": "Jacket - Shell Suit",
+    "translation": "休闲夹克 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Shellsuit_GreenROLL",
+    "original": "Jacket - Shell Suit",
+    "translation": "休闲夹克 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Shellsuit_PinkOPEN",
+    "original": "Jacket - Shell Suit",
+    "translation": "休闲夹克 (粉)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Shellsuit_PinkOPENROLL",
+    "original": "Jacket - Shell Suit",
+    "translation": "休闲夹克 (粉)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Shellsuit_PinkROLL",
+    "original": "Jacket - Shell Suit",
+    "translation": "休闲夹克 (粉)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Shellsuit_TINTOPEN",
+    "original": "Jacket - Shell Suit",
+    "translation": "休闲夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Shellsuit_TINTOPENROLL",
+    "original": "Jacket - Shell Suit",
+    "translation": "休闲夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Shellsuit_TINTROLL",
+    "original": "Jacket - Shell Suit",
+    "translation": "休闲夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Shellsuit_TealOPEN",
+    "original": "Jacket - Shell Suit",
+    "translation": "休闲夹克 (青)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Shellsuit_TealOPENROLL",
+    "original": "Jacket - Shell Suit",
+    "translation": "休闲夹克 (青)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Shellsuit_TealROLL",
+    "original": "Jacket - Shell Suit",
+    "translation": "休闲夹克 (青)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_VarsityOPEN",
+    "original": "Jacket - Varsity",
+    "translation": "校队夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_VarsityOPENROLL",
+    "original": "Jacket - Varsity",
+    "translation": "校队夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_VarsityROLL",
+    "original": "Jacket - Varsity",
+    "translation": "校队夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_WhiteOPEN",
+    "original": "Jacket",
+    "translation": "夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_WhiteTINTOPEN",
+    "original": "Jacket",
+    "translation": "布制夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_WhiteTINTOPENROLL",
+    "original": "Jacket",
+    "translation": "布制夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_WhiteTINTROLL",
+    "original": "Jacket",
+    "translation": "布制夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jumper_DiamondPatternTINTROLL",
+    "original": "Sweater",
+    "translation": "菱纹毛衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jumper_DiamondPatternTINTTIED",
+    "original": "Sweater",
+    "translation": "菱纹毛衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jumper_PoloNeckROLL",
+    "original": "Turtleneck",
+    "translation": "高领毛衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jumper_PoloNeckTIED",
+    "original": "Turtleneck",
+    "translation": "高领毛衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jumper_RoundNeckROLL",
+    "original": "Sweater - Round Neck",
+    "translation": "圆领毛衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jumper_RoundNeckTIED",
+    "original": "Sweater - Round Neck",
+    "translation": "圆领毛衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jumper_VNeckROLL",
+    "original": "Sweater - V-neck",
+    "translation": "V领毛衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jumper_VNeckTIED",
+    "original": "Sweater - V-neck",
+    "translation": "V领毛衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Baseball_KYOPEN",
+    "original": "Shirt - Kentucky Baseball",
+    "translation": "棒球衫 (KY)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Baseball_RangersOPEN",
+    "original": "Shirt - Riverside Rangers Baseball",
+    "translation": "棒球衫 (河畔游侠)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Baseball_ZOPEN",
+    "original": "Shirt - Z Hurricanes Baseball",
+    "translation": "棒球衫 (Z飓风)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Bowling_BlueOPEN",
+    "original": "Bowling Shirt - Blue",
+    "translation": "保龄球衫 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Bowling_BrownOPEN",
+    "original": "Bowling Shirt - Brown",
+    "translation": "保龄球衫 (棕)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Bowling_GreenOPEN",
+    "original": "Bowling Shirt - Green",
+    "translation": "保龄球衫 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Bowling_LimeGreenOPEN",
+    "original": "Bowling Shirt - Lime Green",
+    "translation": "保龄球衫 (酸橙绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Bowling_PinkOPEN",
+    "original": "Bowling Shirt - Pink",
+    "translation": "保龄球衫 (粉)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Bowling_WhiteOPEN",
+    "original": "Bowling Shirt - White",
+    "translation": "保龄球衫 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_CamoDesertOPEN",
+    "original": "Military Shirt - Desert Camo",
+    "translation": "军用沙漠迷彩衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_CamoDesertOPENROLL",
+    "original": "Military Shirt - Desert Camo",
+    "translation": "军用沙漠迷彩衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_CamoDesertROLL",
+    "original": "Military Shirt - Desert Camo",
+    "translation": "军用沙漠迷彩衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_CamoGreenOPEN",
+    "original": "Military Shirt - Green Camo",
+    "translation": "军用森林迷彩衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_CamoGreenOPENROLL",
+    "original": "Military Shirt - Green Camo",
+    "translation": "军用森林迷彩衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_CamoGreenROLL",
+    "original": "Military Shirt - Green Camo",
+    "translation": "军用森林迷彩衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_CamoUrbanOPEN",
+    "original": "Military Shirt - Urban Camo",
+    "translation": "军用城市迷彩衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_CamoUrbanOPENROLL",
+    "original": "Military Shirt - Urban Camo",
+    "translation": "军用城市迷彩衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_CamoUrbanROLL",
+    "original": "Military Shirt - Urban Camo",
+    "translation": "军用城市迷彩衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_DenimOPEN",
+    "original": "Shirt - Denim",
+    "translation": "牛仔衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_DenimOPENROLL",
+    "original": "Shirt - Denim",
+    "translation": "牛仔衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_DenimROLL",
+    "original": "Shirt - Denim",
+    "translation": "牛仔衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_DenimVest",
+    "original": "Vest - Denim",
+    "translation": "牛仔背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_DenimVestOPEN",
+    "original": "Vest - Denim",
+    "translation": "牛仔背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_FormalTINTOPEN",
+    "original": "Shirt - Formal",
+    "translation": "正装衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_FormalTINTOPENROLL",
+    "original": "Shirt - Formal",
+    "translation": "正装衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_FormalTINTROLL",
+    "original": "Shirt - Formal",
+    "translation": "正装衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_FormalWhiteOPEN",
+    "original": "Shirt - Formal",
+    "translation": "正装衬衫 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_FormalWhiteOPENROLL",
+    "original": "Shirt - Formal",
+    "translation": "正装衬衫 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_FormalWhiteROLL",
+    "original": "Shirt - Formal",
+    "translation": "正装衬衫 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_FormalWhite_ShortSleeveOPEN",
+    "original": "Short Sleeve Shirt",
+    "translation": "短袖衬衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_FormalWhite_ShortSleeveTINTOPEN",
+    "original": "Short Sleeve Shirt",
+    "translation": "短袖衬衣 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_HawaiianRedOPEN",
+    "original": "Shirt - Hawaiian",
+    "translation": "夏威夷衬衫 (红)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_HawaiianTINTOPEN",
+    "original": "Shirt - Hawaiian",
+    "translation": "夏威夷衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Jockey01OPEN",
+    "original": "Jockey Silks - No. 1",
+    "translation": "骑师服 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Jockey01OPENROLL",
+    "original": "Jockey Silks - No. 1",
+    "translation": "骑师服 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Jockey01ROLL",
+    "original": "Jockey Silks - No. 1",
+    "translation": "骑师服 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Jockey02OPEN",
+    "original": "Jockey Silks - No. 2",
+    "translation": "骑师服 (红)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Jockey02OPENROLL",
+    "original": "Jockey Silks - No. 2",
+    "translation": "骑师服 (红)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Jockey02ROLL",
+    "original": "Jockey Silks - No. 2",
+    "translation": "骑师服 (红)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Jockey03OPEN",
+    "original": "Jockey Silks - No. 3",
+    "translation": "骑师服 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Jockey03OPENROLL",
+    "original": "Jockey Silks - No. 3",
+    "translation": "骑师服 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Jockey03ROLL",
+    "original": "Jockey Silks - No. 3",
+    "translation": "骑师服 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Jockey04OPEN",
+    "original": "Jockey Silks - No. 4",
+    "translation": "骑师服 (紫)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Jockey04OPENROLL",
+    "original": "Jockey Silks - No. 4",
+    "translation": "骑师服 (紫)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Jockey04ROLL",
+    "original": "Jockey Silks - No. 4",
+    "translation": "骑师服 (紫)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Jockey05OPEN",
+    "original": "Jockey Silks - No. 5",
+    "translation": "骑师服 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Jockey05OPENROLL",
+    "original": "Jockey Silks - No. 5",
+    "translation": "骑师服 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Jockey05ROLL",
+    "original": "Jockey Silks - No. 5",
+    "translation": "骑师服 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Jockey06OPEN",
+    "original": "Jockey Silks - No. 6",
+    "translation": "骑师服 (橙)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Jockey06OPENROLL",
+    "original": "Jockey Silks - No. 6",
+    "translation": "骑师服 (橙)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Jockey06ROLL",
+    "original": "Jockey Silks - No. 6",
+    "translation": "骑师服 (橙)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_LumberjackOPEN",
+    "original": "Shirt - Lumberjack",
+    "translation": "伐木工衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_LumberjackOPENROLL",
+    "original": "Shirt - Lumberjack",
+    "translation": "伐木工衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_LumberjackROLL",
+    "original": "Shirt - Lumberjack",
+    "translation": "伐木工衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_LumberjackVest",
+    "original": "Vest - Lumberjack",
+    "translation": "伐木工背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_LumberjackVestOPEN",
+    "original": "Vest - Lumberjack",
+    "translation": "伐木工背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_OfficerWhiteOPEN",
+    "original": "Shirt - Police",
+    "translation": "警察衬衫 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_OfficerWhiteOPENROLL",
+    "original": "Shirt - Police",
+    "translation": "警察衬衫 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_OfficerWhiteROLL",
+    "original": "Shirt - Police",
+    "translation": "警察衬衫 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_PoliceBlueOPEN",
+    "original": "Shirt - Police Deputy",
+    "translation": "警察衬衫 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_PoliceBlueOPENROLL",
+    "original": "Shirt - Police Deputy",
+    "translation": "警察衬衫 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_PoliceBlueROLL",
+    "original": "Shirt - Police Deputy",
+    "translation": "警察衬衫 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_PoliceGreyOPEN",
+    "original": "Shirt - Police Trooper",
+    "translation": "警察衬衫 (灰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_PoliceGreyOPENROLL",
+    "original": "Shirt - Police Trooper",
+    "translation": "警察衬衫 (灰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_PoliceGreyROLL",
+    "original": "Shirt - Police Trooper",
+    "translation": "警察衬衫 (灰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_PriestOPEN",
+    "original": "Shirt - Priest",
+    "translation": "牧师衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_PriestOPENROLL",
+    "original": "Shirt - Priest",
+    "translation": "牧师衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_PriestROLL",
+    "original": "Shirt - Priest",
+    "translation": "牧师衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_PrisonGuardOPEN",
+    "original": "Shirt - Prison Guard",
+    "translation": "狱警衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_PrisonGuardOPENROLL",
+    "original": "Shirt - Prison Guard",
+    "translation": "狱警衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_PrisonGuardROLL",
+    "original": "Shirt - Prison Guard",
+    "translation": "狱警衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_RangerOPEN",
+    "original": "Shirt - Ranger",
+    "translation": "护林员衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_RangerOPENROLL",
+    "original": "Shirt - Ranger",
+    "translation": "护林员衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_RangerROLL",
+    "original": "Shirt - Ranger",
+    "translation": "护林员衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_ScrubsROLL",
+    "original": "Medical Scrubs",
+    "translation": "手术服上衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_WorkmanOPEN",
+    "original": "Shirt - Workman",
+    "translation": "工人衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_WorkmanOPENROLL",
+    "original": "Shirt - Workman",
+    "translation": "工人衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_WorkmanROLL",
+    "original": "Shirt - Workman",
+    "translation": "工人衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Suit_JacketOPEN",
+    "original": "Jacket - Suit",
+    "translation": "西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Suit_JacketOPENROLL",
+    "original": "Jacket - Suit",
+    "translation": "西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Suit_JacketROLL",
+    "original": "Jacket - Suit",
+    "translation": "西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Suit_JacketTINTOPEN",
+    "original": "Jacket - Suit",
+    "translation": "西装外套 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Suit_JacketTINTOPENROLL",
+    "original": "Jacket - Suit",
+    "translation": "西装外套 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Suit_JacketTINTROLL",
+    "original": "Jacket - Suit",
+    "translation": "西装外套 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TrousersMesh_DenimLightTUCK",
+    "original": "Jeans",
+    "translation": "牛仔裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TrousersMesh_LeatherTUCK",
+    "original": "Pants - Skinny Leather",
+    "translation": "皮裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TrousersTUCK",
+    "original": "Pants",
+    "translation": "长裤 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_ArmyServiceTUCK",
+    "original": "Pants - Army",
+    "translation": "军用长裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_BlackTUCK",
+    "original": "Pants - Black",
+    "translation": "长裤 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_CamoDesertTUCK",
+    "original": "Military Pants - Desert Camo",
+    "translation": "军用沙漠迷彩裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_CamoGreenTUCK",
+    "original": "Military Pants - Green Camo",
+    "translation": "军用森林迷彩裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_CamoUrbanTUCK",
+    "original": "Military Pants - Urban Camo",
+    "translation": "军用城市迷彩裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_ChefTUCK",
+    "original": "Pants - Chef",
+    "translation": "厨师裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_DenimTUCK",
+    "original": "Jeans",
+    "translation": "牛仔裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_FiremanTUCK",
+    "original": "Pants - Firefighter",
+    "translation": "消防员长裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_JeanBaggyTUCK",
+    "original": "Jeans - Baggy",
+    "translation": "宽松牛仔裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_LeatherBlackTUCK",
+    "original": "Pants - Leather",
+    "translation": "皮裤 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_NavyBlueTUCK",
+    "original": "Pants - Navy Blue",
+    "translation": "长裤 (深蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_PaddedTUCK",
+    "original": "Pants - Padded",
+    "translation": "棉裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_PoliceGreyTUCK",
+    "original": "Pants - Police Trooper",
+    "translation": "警察长裤 (灰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_PoliceTUCK",
+    "original": "Pants - Police Deputy",
+    "translation": "警察长裤 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_PrisonGuardTUCK",
+    "original": "Pants - Prison Guard",
+    "translation": "狱警长裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_RangerTUCK",
+    "original": "Pants - Ranger",
+    "translation": "护林员长裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_SantaGReenTUCK",
+    "original": "Pants - Green Santa Suit",
+    "translation": "圣诞服裤子 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_SantaTUCK",
+    "original": "Pants - Santa Suit",
+    "translation": "圣诞服裤子 (红)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_ScrubsTUCK",
+    "original": "Pants - Medical",
+    "translation": "手术服裤子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_Shellsuit_BlackTUCK",
+    "original": "Pants - Shell Suit",
+    "translation": "休闲夹克裤子 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_Shellsuit_BlueTUCK",
+    "original": "Pants - Shell Suit",
+    "translation": "休闲夹克裤子 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_Shellsuit_GreenTUCK",
+    "original": "Pants - Shell Suit",
+    "translation": "休闲夹克裤子 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_Shellsuit_PinkTUCK",
+    "original": "Pants - Shell Suit",
+    "translation": "休闲夹克裤子 (粉)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_Shellsuit_TINTTUCK",
+    "original": "Pants - Shell Suit",
+    "translation": "休闲夹克裤子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_Shellsuit_TealTUCK",
+    "original": "Pants - Shell Suit",
+    "translation": "休闲夹克裤子 (青)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_SuitTEXTURETUCK",
+    "original": "Pants - Suit",
+    "translation": "西装裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_SuitTUCK",
+    "original": "Pants - Suit",
+    "translation": "西装裤 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_SuitWhiteTUCK",
+    "original": "Pants - Suit",
+    "translation": "西装裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_WhiteTINTTUCK",
+    "original": "Pants",
+    "translation": "长裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Tshirt_PoliceBlueOPEN",
+    "original": "Police Trooper T-Shirt",
+    "translation": "警察T恤 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Tshirt_PoliceGreyOPEN",
+    "original": "Police Deputy T-Shirt",
+    "translation": "警察T恤 (灰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Tshirt_RangerOPEN",
+    "original": "Ranger T-Shirt",
+    "translation": "护林员T恤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Tshirt_WhiteLongSleeveROLL",
+    "original": "Long Sleeve T-shirt",
+    "translation": "长袖T恤 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Tshirt_WhiteLongSleeveTINTROLL",
+    "original": "Long Sleeve T-shirt",
+    "translation": "长袖T恤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Vest_ForemanOPEN",
+    "original": "Foreman Vest",
+    "translation": "领班背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Vest_HighVizOPEN",
+    "original": "High Visibility Vest",
+    "translation": "反光背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Vest_Hunting_CamoGreenOPEN",
+    "original": "Green Camo Hunting Vest",
+    "translation": "狩猎迷彩背心 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Vest_Hunting_CamoOPEN",
+    "original": "Camo Hunting Vest",
+    "translation": "狩猎迷彩背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Vest_Hunting_GreyOPEN",
+    "original": "Grey Hunting Vest",
+    "translation": "狩猎背心 (灰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Vest_Hunting_OrangeOPEN",
+    "original": "Orange Hunting Vest",
+    "translation": "狩猎背心 (橙)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Vest_WaistcoatOPEN",
+    "original": "Waistcoat",
+    "translation": "马甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Vest_WaistcoatTINTOPEN",
+    "original": "Waistcoat",
+    "translation": "马甲 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Vest_Waistcoat_GigaMartOPEN",
+    "original": "GigaMart Waistcoat",
+    "translation": "吉加超市马甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WeddingJacketOPEN",
+    "original": "Jacket - Formal",
+    "translation": "结婚礼服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WeddingJacketOPENROLL",
+    "original": "Jacket - Formal",
+    "translation": "结婚礼服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WeddingJacketROLL",
+    "original": "Jacket - Formal",
+    "translation": "结婚礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Jacket_BlackVest",
+    "original": "Remove Sleeves",
+    "translation": "移除袖子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Jacket_LeatherBarrelDogsVest",
+    "original": "Remove Sleeves",
+    "translation": "移除袖子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Jacket_LeatherIronRodentVest",
+    "original": "Remove Sleeves",
+    "translation": "移除袖子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Jacket_LeatherWildRacoonsVest",
+    "original": "Remove Sleeves",
+    "translation": "移除袖子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Shirt_DenimVest",
+    "original": "Remove Sleeves",
+    "translation": "移除袖子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Shirt_LumberjackVest",
+    "original": "Remove Sleeves",
+    "translation": "移除袖子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_SantaGreenTUCK",
+    "original": "======Original Text Missing====",
+    "translation": "圣诞服裤子 (绿)",
+    "stage": 2
+  }
+]

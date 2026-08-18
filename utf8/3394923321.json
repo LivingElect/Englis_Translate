@@ -1,0 +1,6458 @@
+[
+  {
+    "key": "ItemName_WU.Axe2",
+    "original": "Firefighter Axe II",
+    "translation": "消防斧 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Axe3",
+    "original": "Firefighter Axe III",
+    "translation": "消防斧 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Axe4",
+    "original": "Firefighter Axe IV",
+    "translation": "消防斧 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Axe5",
+    "original": "Firefighter Axe V",
+    "translation": "消防斧 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Axe6",
+    "original": "Firefighter Axe VI",
+    "translation": "消防斧 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.AxeMaterial",
+    "original": "Firefighter Axe (Material)",
+    "translation": "消防斧 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.AxeStone2",
+    "original": "Crude Stone Axe II",
+    "translation": "粗糙石斧 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.AxeStone3",
+    "original": "Crude Stone Axe III",
+    "translation": "粗糙石斧 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.AxeStone4",
+    "original": "Crude Stone Axe IV",
+    "translation": "粗糙石斧 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.AxeStone5",
+    "original": "Crude Stone Axe V",
+    "translation": "粗糙石斧 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.AxeStone6",
+    "original": "Crude Stone Axe VI",
+    "translation": "粗糙石斧 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.AxeStoneMaterial",
+    "original": "Crude Stone Axe (Material)",
+    "translation": "粗糙石斧 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Axe_Sawblade2",
+    "original": "Sawblade Axe II",
+    "translation": "锯片斧 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Axe_Sawblade3",
+    "original": "Sawblade Axe III",
+    "translation": "锯片斧 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Axe_Sawblade4",
+    "original": "Sawblade Axe IV",
+    "translation": "锯片斧 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Axe_Sawblade5",
+    "original": "Sawblade Axe V",
+    "translation": "锯片斧 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Axe_Sawblade6",
+    "original": "Sawblade Axe VI",
+    "translation": "锯片斧 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Axe_SawbladeMaterial",
+    "original": "Sawblade Axe (Material)",
+    "translation": "锯片斧 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Axe_Sawblade_Hatchet2",
+    "original": "Sawblade Hatchet II",
+    "translation": "锯片手斧 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Axe_Sawblade_Hatchet3",
+    "original": "Sawblade Hatchet III",
+    "translation": "锯片手斧 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Axe_Sawblade_Hatchet4",
+    "original": "Sawblade Hatchet IV",
+    "translation": "锯片手斧 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Axe_Sawblade_Hatchet5",
+    "original": "Sawblade Hatchet V",
+    "translation": "锯片手斧 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Axe_Sawblade_Hatchet6",
+    "original": "Sawblade Hatchet VI",
+    "translation": "锯片手斧 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Axe_Sawblade_HatchetMaterial",
+    "original": "Sawblade Hatchet (Material)",
+    "translation": "锯片手斧 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Axe_ScrapCleaver2",
+    "original": "Scrap Metal Cleaver-Axe II",
+    "translation": "废金属砍斧 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Axe_ScrapCleaver3",
+    "original": "Scrap Metal Cleaver-Axe III",
+    "translation": "废金属砍斧 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Axe_ScrapCleaver4",
+    "original": "Scrap Metal Cleaver-Axe IV",
+    "translation": "废金属砍斧 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Axe_ScrapCleaver5",
+    "original": "Scrap Metal Cleaver-Axe V",
+    "translation": "废金属砍斧 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Axe_ScrapCleaver6",
+    "original": "Scrap Metal Cleaver-Axe VI",
+    "translation": "废金属砍斧 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Axe_ScrapCleaverMaterial",
+    "original": "Scrap Metal Cleaver-Axe (Material)",
+    "translation": "废金属砍斧 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BadmintonRacket2",
+    "original": "Badminton Racket II",
+    "translation": "羽毛球拍 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BadmintonRacket3",
+    "original": "Badminton Racket III",
+    "translation": "羽毛球拍 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BadmintonRacket4",
+    "original": "Badminton Racket IV",
+    "translation": "羽毛球拍 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BadmintonRacket5",
+    "original": "Badminton Racket V",
+    "translation": "羽毛球拍 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BadmintonRacket6",
+    "original": "Badminton Racket VI",
+    "translation": "羽毛球拍 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BadmintonRacketMaterial",
+    "original": "Badminton Racket (Material)",
+    "translation": "羽毛球拍 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BallPeenHammer2",
+    "original": "Ball-peen Hammer II",
+    "translation": "圆头锤 II",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BallPeenHammer3",
+    "original": "Ball-peen Hammer III",
+    "translation": "圆头锤 III",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BallPeenHammer4",
+    "original": "Ball-peen Hammer IV",
+    "translation": "圆头锤 IV",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BallPeenHammer5",
+    "original": "Ball-peen Hammer V",
+    "translation": "圆头锤 V",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BallPeenHammer6",
+    "original": "Ball-peen Hammer VI",
+    "translation": "圆头锤 VI",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BallPeenHammerMaterial",
+    "original": "Ball-peen Hammer (Material)",
+    "translation": "圆头锤 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BarBell2",
+    "original": "Barbell II",
+    "translation": "杠铃 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BarBell3",
+    "original": "Barbell III",
+    "translation": "杠铃 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BarBell4",
+    "original": "Barbell IV",
+    "translation": "杠铃 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BarBell5",
+    "original": "Barbell V",
+    "translation": "杠铃 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BarBell6",
+    "original": "Barbell VI",
+    "translation": "杠铃 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BarBellMaterial",
+    "original": "Barbell (Material)",
+    "translation": "杠铃 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat2",
+    "original": "Baseball Bat II",
+    "translation": "棒球棒 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat3",
+    "original": "Baseball Bat III",
+    "translation": "棒球棒 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat4",
+    "original": "Baseball Bat IV",
+    "translation": "棒球棒 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat5",
+    "original": "Baseball Bat V",
+    "translation": "棒球棒 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat6",
+    "original": "Baseball Bat VI",
+    "translation": "棒球棒 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBatMaterial",
+    "original": "Baseball Bat (Material)",
+    "translation": "棒球棒 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Can2",
+    "original": "Baseball Bat - Can-Reinforced II",
+    "translation": "罐加固棒球棒 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Can3",
+    "original": "Baseball Bat - Can-Reinforced III",
+    "translation": "罐加固棒球棒 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Can4",
+    "original": "Baseball Bat - Can-Reinforced IV",
+    "translation": "罐加固棒球棒 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Can5",
+    "original": "Baseball Bat - Can-Reinforced V",
+    "translation": "罐加固棒球棒 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Can6",
+    "original": "Baseball Bat - Can-Reinforced VI",
+    "translation": "罐加固棒球棒 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_CanMaterial",
+    "original": "Baseball Bat - Can-Reinforced (Material)",
+    "translation": "棒球棒 - 罐加固 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_GardenForkHead2",
+    "original": "Baseball Bat - Garden Fork Head II",
+    "translation": "园艺叉头棒球棒 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_GardenForkHead3",
+    "original": "Baseball Bat - Garden Fork Head III",
+    "translation": "园艺叉头棒球棒 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_GardenForkHead4",
+    "original": "Baseball Bat - Garden Fork Head IV",
+    "translation": "园艺叉头棒球棒 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_GardenForkHead5",
+    "original": "Baseball Bat - Garden Fork Head V",
+    "translation": "园艺叉头棒球棒 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_GardenForkHead6",
+    "original": "Baseball Bat - Garden Fork Head VI",
+    "translation": "园艺叉头棒球棒 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_GardenForkHeadMaterial",
+    "original": "Baseball Bat - Garden Fork Head (Material)",
+    "translation": "棒球棒 - 园艺叉头 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Metal2",
+    "original": "Metal Baseball Bat II",
+    "translation": "金属棒球棒 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Metal3",
+    "original": "Metal Baseball Bat III",
+    "translation": "金属棒球棒 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Metal4",
+    "original": "Metal Baseball Bat IV",
+    "translation": "金属棒球棒 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Metal5",
+    "original": "Metal Baseball Bat V",
+    "translation": "金属棒球棒 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Metal6",
+    "original": "Metal Baseball Bat VI",
+    "translation": "金属棒球棒 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_MetalMaterial",
+    "original": "Metal Baseball Bat (Material)",
+    "translation": "金属棒球棒 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Metal_Bolts2",
+    "original": "Metal Baseball Bat - Bolts II",
+    "translation": "螺栓金属棒球棒 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Metal_Bolts3",
+    "original": "Metal Baseball Bat - Bolts III",
+    "translation": "螺栓金属棒球棒 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Metal_Bolts4",
+    "original": "Metal Baseball Bat - Bolts IV",
+    "translation": "螺栓金属棒球棒 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Metal_Bolts5",
+    "original": "Metal Baseball Bat - Bolts V",
+    "translation": "螺栓金属棒球棒 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Metal_Bolts6",
+    "original": "Metal Baseball Bat - Bolts VI",
+    "translation": "螺栓金属棒球棒 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Metal_BoltsMaterial",
+    "original": "Metal Baseball Bat - Bolts (Material)",
+    "translation": "金属棒球棒 - 螺栓 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Metal_Sawblade2",
+    "original": "Metal Baseball Bat - Sawblade II",
+    "translation": "金属棒球棒 - 锯片 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Metal_Sawblade3",
+    "original": "Metal Baseball Bat - Sawblade III",
+    "translation": "金属棒球棒 - 锯片 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Metal_Sawblade4",
+    "original": "Metal Baseball Bat - Sawblade IV",
+    "translation": "金属棒球棒 - 锯片 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Metal_Sawblade5",
+    "original": "Metal Baseball Bat - Sawblade V",
+    "translation": "金属棒球棒 - 锯片 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Metal_Sawblade6",
+    "original": "Metal Baseball Bat - Sawblade VI",
+    "translation": "金属棒球棒 - 锯片 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Metal_SawbladeMaterial",
+    "original": "Metal Baseball Bat - Sawblade (Material)",
+    "translation": "金属棒球棒 - 锯片 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Nails2",
+    "original": "Baseball Bat - Nail-Spiked II",
+    "translation": "钉刺棒球棒 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Nails3",
+    "original": "Baseball Bat - Nail-Spiked III",
+    "translation": "钉刺棒球棒 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Nails4",
+    "original": "Baseball Bat - Nail-Spiked IV",
+    "translation": "钉刺棒球棒 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Nails5",
+    "original": "Baseball Bat - Nail-Spiked V",
+    "translation": "钉刺棒球棒 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Nails6",
+    "original": "Baseball Bat - Nail-Spiked VI",
+    "translation": "钉刺棒球棒 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_NailsMaterial",
+    "original": "Baseball Bat - Nail-Spiked (Material)",
+    "translation": "棒球棒 - 钉子加固 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_RailSpike2",
+    "original": "Baseball Bat - Railspike II",
+    "translation": "棒球棒 - 道钉 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_RailSpike3",
+    "original": "Baseball Bat - Railspike III",
+    "translation": "棒球棒 - 道钉 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_RailSpike4",
+    "original": "Baseball Bat - Railspike IV",
+    "translation": "棒球棒 - 道钉 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_RailSpike5",
+    "original": "Baseball Bat - Railspike V",
+    "translation": "棒球棒 - 道钉 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_RailSpike6",
+    "original": "Baseball Bat - Railspike VI",
+    "translation": "棒球棒 - 道钉 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_RailSpikeMaterial",
+    "original": "Baseball Bat - Railspike (Material)",
+    "translation": "棒球棒 - 道钉 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_RakeHead2",
+    "original": "Baseball Bat - Rake-Head II",
+    "translation": "耙头棒球棒 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_RakeHead3",
+    "original": "Baseball Bat - Rake-Head III",
+    "translation": "耙头棒球棒 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_RakeHead4",
+    "original": "Baseball Bat - Rake-Head IV",
+    "translation": "耙头棒球棒 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_RakeHead5",
+    "original": "Baseball Bat - Rake-Head V",
+    "translation": "耙头棒球棒 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_RakeHead6",
+    "original": "Baseball Bat - Rake-Head VI",
+    "translation": "耙头棒球棒 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_RakeHeadMaterial",
+    "original": "Baseball Bat - Rake-Head (Material)",
+    "translation": "棒球棒 - 耙头 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Sawblade2",
+    "original": "Baseball Bat - Sawblade II",
+    "translation": "棒球棒 - 锯片 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Sawblade3",
+    "original": "Baseball Bat - Sawblade III",
+    "translation": "棒球棒 - 锯片 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Sawblade4",
+    "original": "Baseball Bat - Sawblade IV",
+    "translation": "棒球棒 - 锯片 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Sawblade5",
+    "original": "Baseball Bat - Sawblade V",
+    "translation": "棒球棒 - 锯片 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Sawblade6",
+    "original": "Baseball Bat - Sawblade VI",
+    "translation": "棒球棒 - 锯片 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_SawbladeMaterial",
+    "original": "Baseball Bat - Sawblade (Material)",
+    "translation": "棒球棒 - 锯片 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_ScrapSheet2",
+    "original": "Baseball Bat - Sheet Metal II",
+    "translation": "废料金属板棒球棒 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_ScrapSheet3",
+    "original": "Baseball Bat - Sheet Metal III",
+    "translation": "废料金属板棒球棒 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_ScrapSheet4",
+    "original": "Baseball Bat - Sheet Metal IV",
+    "translation": "废料金属板棒球棒 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_ScrapSheet5",
+    "original": "Baseball Bat - Sheet Metal V",
+    "translation": "废料金属板棒球棒 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_ScrapSheet6",
+    "original": "Baseball Bat - Sheet Metal VI",
+    "translation": "废料金属板棒球棒 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_ScrapSheetMaterial",
+    "original": "Baseball Bat - Sheet Metal (Material)",
+    "translation": "棒球棒 - 金属板 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Spiked2",
+    "original": "Baseball Bat - Spiked II",
+    "translation": "尖刺棒球棒 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Spiked3",
+    "original": "Baseball Bat - Spiked III",
+    "translation": "尖刺棒球棒 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Spiked4",
+    "original": "Baseball Bat - Spiked IV",
+    "translation": "尖刺棒球棒 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Spiked5",
+    "original": "Baseball Bat - Spiked V",
+    "translation": "尖刺棒球棒 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_Spiked6",
+    "original": "Baseball Bat - Spiked VI",
+    "translation": "尖刺棒球棒 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BaseballBat_SpikedMaterial",
+    "original": "Baseball Bat - Spiked (Material)",
+    "translation": "棒球棒 - 尖刺 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BlockMace2",
+    "original": "Block Mace II",
+    "translation": "方块锤 II",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BlockMace3",
+    "original": "Block Mace III",
+    "translation": "方块锤 III",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BlockMace4",
+    "original": "Block Mace IV",
+    "translation": "方块锤 IV",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BlockMace5",
+    "original": "Block Mace V",
+    "translation": "方块锤 V",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BlockMace6",
+    "original": "Block Mace VI",
+    "translation": "方块锤 VI",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BlockMaceMaterial",
+    "original": "Block Mace (Material)",
+    "translation": "块状钉头锤 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BlockMaul2",
+    "original": "Block Maul II",
+    "translation": "方块重锤 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BlockMaul3",
+    "original": "Block Maul III",
+    "translation": "方块重锤 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BlockMaul4",
+    "original": "Block Maul IV",
+    "translation": "方块重锤 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BlockMaul5",
+    "original": "Block Maul V",
+    "translation": "方块重锤 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BlockMaul6",
+    "original": "Block Maul VI",
+    "translation": "方块重锤 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BlockMaulMaterial",
+    "original": "Block Maul (Material)",
+    "translation": "块状大锤 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BoltCutters2",
+    "original": "Bolt Cutters II",
+    "translation": "断线钳 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BoltCutters3",
+    "original": "Bolt Cutters III",
+    "translation": "断线钳 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BoltCutters4",
+    "original": "Bolt Cutters IV",
+    "translation": "断线钳 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BoltCutters5",
+    "original": "Bolt Cutters V",
+    "translation": "断线钳 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BoltCutters6",
+    "original": "Bolt Cutters VI",
+    "translation": "断线钳 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BoltCuttersMaterial",
+    "original": "Bolt Cutters (Material)",
+    "translation": "断线钳 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BoneClub2",
+    "original": "Bone Club II",
+    "translation": "骨棒 II",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BoneClub3",
+    "original": "Bone Club III",
+    "translation": "骨棒 III",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BoneClub4",
+    "original": "Bone Club IV",
+    "translation": "骨棒 IV",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BoneClub5",
+    "original": "Bone Club V",
+    "translation": "骨棒 V",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BoneClub6",
+    "original": "Bone Club VI",
+    "translation": "骨棒 VI",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BoneClubMaterial",
+    "original": "Bone Club (Material)",
+    "translation": "骨棒 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BoneClub_Spiked2",
+    "original": "Bone Club - Spiked II",
+    "translation": "骨棒 - 尖刺 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BoneClub_Spiked3",
+    "original": "Bone Club - Spiked III",
+    "translation": "骨棒 - 尖刺 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BoneClub_Spiked4",
+    "original": "Bone Club - Spiked IV",
+    "translation": "骨棒 - 尖刺 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BoneClub_Spiked5",
+    "original": "Bone Club - Spiked V",
+    "translation": "骨棒 - 尖刺 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BoneClub_Spiked6",
+    "original": "Bone Club - Spiked VI",
+    "translation": "骨棒 - 尖刺 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BoneClub_SpikedMaterial",
+    "original": "Bone Club - Spiked (Material)",
+    "translation": "骨棒 - 尖刺 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Broom2",
+    "original": "Broom II",
+    "translation": "扫帚 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Broom3",
+    "original": "Broom III",
+    "translation": "扫帚 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Broom4",
+    "original": "Broom IV",
+    "translation": "扫帚 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Broom5",
+    "original": "Broom V",
+    "translation": "扫帚 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Broom6",
+    "original": "Broom VI",
+    "translation": "扫帚 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BroomMaterial",
+    "original": "Broom (Material)",
+    "translation": "扫帚 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Broom_BarbedWire2",
+    "original": "Broom - Barbed-Wire II",
+    "translation": "带刺铁丝扫帚 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Broom_BarbedWire3",
+    "original": "Broom - Barbed-Wire III",
+    "translation": "带刺铁丝扫帚 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Broom_BarbedWire4",
+    "original": "Broom - Barbed-Wire IV",
+    "translation": "带刺铁丝扫帚 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Broom_BarbedWire5",
+    "original": "Broom - Barbed-Wire V",
+    "translation": "带刺铁丝扫帚 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Broom_BarbedWire6",
+    "original": "Broom - Barbed-Wire VI",
+    "translation": "带刺铁丝扫帚 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Broom_BarbedWireMaterial",
+    "original": "Broom - Barbed-Wire (Material)",
+    "translation": "扫帚 - 带刺铁丝 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BucketMace_Metal2",
+    "original": "Bucket Maul - Metal Handle II",
+    "translation": "金属柄桶锤 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BucketMace_Metal3",
+    "original": "Bucket Maul - Metal Handle III",
+    "translation": "金属柄桶锤 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BucketMace_Metal4",
+    "original": "Bucket Maul - Metal Handle IV",
+    "translation": "金属柄桶锤 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BucketMace_Metal5",
+    "original": "Bucket Maul - Metal Handle V",
+    "translation": "金属柄桶锤 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BucketMace_Metal6",
+    "original": "Bucket Maul - Metal Handle VI",
+    "translation": "金属柄桶锤 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BucketMace_MetalMaterial",
+    "original": "Bucket Maul - Metal Handle (Material)",
+    "translation": "桶锤 - 金属柄 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BucketMace_Wood2",
+    "original": "Bucket Maul - Wood Handle II",
+    "translation": "木柄桶锤 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BucketMace_Wood3",
+    "original": "Bucket Maul - Wood Handle III",
+    "translation": "木柄桶锤 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BucketMace_Wood4",
+    "original": "Bucket Maul - Wood Handle IV",
+    "translation": "木柄桶锤 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BucketMace_Wood5",
+    "original": "Bucket Maul - Wood Handle V",
+    "translation": "木柄桶锤 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BucketMace_Wood6",
+    "original": "Bucket Maul - Wood Handle VI",
+    "translation": "木柄桶锤 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.BucketMace_WoodMaterial",
+    "original": "Bucket Maul - Wood Handle (Material)",
+    "translation": "桶锤 - 木柄 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.CanoePadel2",
+    "original": "Canoe Paddle II",
+    "translation": "独木舟桨 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.CanoePadel3",
+    "original": "Canoe Paddle III",
+    "translation": "独木舟桨 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.CanoePadel4",
+    "original": "Canoe Paddle IV",
+    "translation": "独木舟桨 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.CanoePadel5",
+    "original": "Canoe Paddle V",
+    "translation": "独木舟桨 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.CanoePadel6",
+    "original": "Canoe Paddle VI",
+    "translation": "独木舟桨 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.CanoePadelMaterial",
+    "original": "Canoe Paddle (Material)",
+    "translation": "独木舟桨 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.CanoePadelX22",
+    "original": "Canoe Paddle - Double-bladed II",
+    "translation": "双刃独木舟桨 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.CanoePadelX23",
+    "original": "Canoe Paddle - Double-bladed III",
+    "translation": "双刃独木舟桨 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.CanoePadelX24",
+    "original": "Canoe Paddle - Double-bladed IV",
+    "translation": "双刃独木舟桨 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.CanoePadelX25",
+    "original": "Canoe Paddle - Double-bladed V",
+    "translation": "双刃独木舟桨 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.CanoePadelX26",
+    "original": "Canoe Paddle - Double-bladed VI",
+    "translation": "双刃独木舟桨 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.CanoePadelX2Material",
+    "original": "Canoe Paddle - Double-bladed (Material)",
+    "translation": "独木舟桨 - 双刃 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ClubHammer2",
+    "original": "Club Hammer II",
+    "translation": "重锤 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ClubHammer3",
+    "original": "Club Hammer III",
+    "translation": "重锤 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ClubHammer4",
+    "original": "Club Hammer IV",
+    "translation": "重锤 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ClubHammer5",
+    "original": "Club Hammer V",
+    "translation": "重锤 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ClubHammer6",
+    "original": "Club Hammer VI",
+    "translation": "重锤 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ClubHammerMaterial",
+    "original": "Club Hammer (Material)",
+    "translation": "大锤 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Crowbar2",
+    "original": "Crowbar II",
+    "translation": "撬棍 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Crowbar3",
+    "original": "Crowbar III",
+    "translation": "撬棍 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Crowbar4",
+    "original": "Crowbar IV",
+    "translation": "撬棍 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Crowbar5",
+    "original": "Crowbar V",
+    "translation": "撬棍 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Crowbar6",
+    "original": "Crowbar VI",
+    "translation": "撬棍 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.CrowbarMaterial",
+    "original": "Crowbar (Material)",
+    "translation": "撬棍 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.CrudeShortSword2",
+    "original": "Crude Shortsword II",
+    "translation": "粗糙短剑 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.CrudeShortSword3",
+    "original": "Crude Shortsword III",
+    "translation": "粗糙短剑 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.CrudeShortSword4",
+    "original": "Crude Shortsword IV",
+    "translation": "粗糙短剑 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.CrudeShortSword5",
+    "original": "Crude Shortsword V",
+    "translation": "粗糙短剑 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.CrudeShortSword6",
+    "original": "Crude Shortsword VI",
+    "translation": "粗糙短剑 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.CrudeShortSwordMaterial",
+    "original": "Crude Shortsword (Material)",
+    "translation": "粗糙短剑 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.CrudeSword2",
+    "original": "Crude Sword II",
+    "translation": "粗糙长剑 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.CrudeSword3",
+    "original": "Crude Sword III",
+    "translation": "粗糙长剑 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.CrudeSword4",
+    "original": "Crude Sword IV",
+    "translation": "粗糙长剑 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.CrudeSword5",
+    "original": "Crude Sword V",
+    "translation": "粗糙长剑 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.CrudeSword6",
+    "original": "Crude Sword VI",
+    "translation": "粗糙长剑 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.CrudeSwordMaterial",
+    "original": "Crude Sword (Material)",
+    "translation": "粗糙剑 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Bone2",
+    "original": "Cudgel - Bone-Spiked II",
+    "translation": "棍棒 - 骨刺 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Bone3",
+    "original": "Cudgel - Bone-Spiked III",
+    "translation": "棍棒 - 骨刺 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Bone4",
+    "original": "Cudgel - Bone-Spiked IV",
+    "translation": "棍棒 - 骨刺 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Bone5",
+    "original": "Cudgel - Bone-Spiked V",
+    "translation": "棍棒 - 骨刺 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Bone6",
+    "original": "Cudgel - Bone-Spiked VI",
+    "translation": "棍棒 - 骨刺 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_BoneMaterial",
+    "original": "Cudgel - Bone-Spiked (Material)",
+    "translation": "棍棒 - 骨刺 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Brake2",
+    "original": "Cudgel - Brake Disk II",
+    "translation": "棍棒 - 刹车盘 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Brake3",
+    "original": "Cudgel - Brake Disk III",
+    "translation": "棍棒 - 刹车盘 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Brake4",
+    "original": "Cudgel - Brake Disk IV",
+    "translation": "棍棒 - 刹车盘 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Brake5",
+    "original": "Cudgel - Brake Disk V",
+    "translation": "棍棒 - 刹车盘 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Brake6",
+    "original": "Cudgel - Brake Disk VI",
+    "translation": "棍棒 - 刹车盘 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_BrakeMaterial",
+    "original": "Cudgel - Brake Disk (Material)",
+    "translation": "棍棒 - 刹车盘 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_GardenForkHead2",
+    "original": "Cudgel - Garden Fork Head II",
+    "translation": "园艺叉头棍棒 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_GardenForkHead3",
+    "original": "Cudgel - Garden Fork Head III",
+    "translation": "园艺叉头棍棒 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_GardenForkHead4",
+    "original": "Cudgel - Garden Fork Head IV",
+    "translation": "园艺叉头棍棒 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_GardenForkHead5",
+    "original": "Cudgel - Garden Fork Head V",
+    "translation": "园艺叉头棍棒 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_GardenForkHead6",
+    "original": "Cudgel - Garden Fork Head VI",
+    "translation": "园艺叉头棍棒 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_GardenForkHeadMaterial",
+    "original": "Cudgel - Garden Fork Head (Material)",
+    "translation": "棍棒 - 园艺叉头 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Nails2",
+    "original": "Cudgel - Nail-Spiked II",
+    "translation": "钉刺棍棒 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Nails3",
+    "original": "Cudgel - Nail-Spiked III",
+    "translation": "钉刺棍棒 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Nails4",
+    "original": "Cudgel - Nail-Spiked IV",
+    "translation": "钉刺棍棒 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Nails5",
+    "original": "Cudgel - Nail-Spiked V",
+    "translation": "钉刺棍棒 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Nails6",
+    "original": "Cudgel - Nail-Spiked VI",
+    "translation": "钉刺棍棒 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_NailsMaterial",
+    "original": "Cudgel - Nail-Spiked (Material)",
+    "translation": "棍棒 - 钉子加固 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Railspike2",
+    "original": "Cudgel - Railspike II",
+    "translation": "铁轨钉棍棒 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Railspike3",
+    "original": "Cudgel - Railspike III",
+    "translation": "铁轨钉棍棒 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Railspike4",
+    "original": "Cudgel - Railspike IV",
+    "translation": "铁轨钉棍棒 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Railspike5",
+    "original": "Cudgel - Railspike V",
+    "translation": "铁轨钉棍棒 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Railspike6",
+    "original": "Cudgel - Railspike VI",
+    "translation": "铁轨钉棍棒 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_RailspikeMaterial",
+    "original": "Cudgel - Railspike (Material)",
+    "translation": "棍棒 - 道钉 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Sawblade2",
+    "original": "Cudgel - Sawblade II",
+    "translation": "棍棒 - 锯片 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Sawblade3",
+    "original": "Cudgel - Sawblade III",
+    "translation": "棍棒 - 锯片 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Sawblade4",
+    "original": "Cudgel - Sawblade IV",
+    "translation": "棍棒 - 锯片 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Sawblade5",
+    "original": "Cudgel - Sawblade V",
+    "translation": "棍棒 - 锯片 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Sawblade6",
+    "original": "Cudgel - Sawblade VI",
+    "translation": "棍棒 - 锯片 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_SawbladeMaterial",
+    "original": "Cudgel - Sawblade (Material)",
+    "translation": "棍棒 - 锯片 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_SpadeHead2",
+    "original": "Cudgel - Spade Head II",
+    "translation": "棍棒 - 铲头 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_SpadeHead3",
+    "original": "Cudgel - Spade Head III",
+    "translation": "棍棒 - 铲头 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_SpadeHead4",
+    "original": "Cudgel - Spade Head IV",
+    "translation": "棍棒 - 铲头 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_SpadeHead5",
+    "original": "Cudgel - Spade Head V",
+    "translation": "棍棒 - 铲头 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_SpadeHead6",
+    "original": "Cudgel - Spade Head VI",
+    "translation": "棍棒 - 铲头 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_SpadeHeadMaterial",
+    "original": "Cudgel - Spade Head (Material)",
+    "translation": "棍棒 - 铲头 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Spike2",
+    "original": "Cudgel - Spiked II",
+    "translation": "尖刺棍棒 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Spike3",
+    "original": "Cudgel - Spiked III",
+    "translation": "尖刺棍棒 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Spike4",
+    "original": "Cudgel - Spiked IV",
+    "translation": "尖刺棍棒 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Spike5",
+    "original": "Cudgel - Spiked V",
+    "translation": "尖刺棍棒 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_Spike6",
+    "original": "Cudgel - Spiked VI",
+    "translation": "尖刺棍棒 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Cudgel_SpikeMaterial",
+    "original": "Cudgel - Spiked (Material)",
+    "translation": "棍棒 - 尖刺 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.DumbBell2",
+    "original": "Dumbbell II",
+    "translation": "哑铃 II",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.DumbBell3",
+    "original": "Dumbbell III",
+    "translation": "哑铃 III",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.DumbBell4",
+    "original": "Dumbbell IV",
+    "translation": "哑铃 IV",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.DumbBell5",
+    "original": "Dumbbell V",
+    "translation": "哑铃 V",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.DumbBell6",
+    "original": "Dumbbell VI",
+    "translation": "哑铃 VI",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.DumbBellMaterial",
+    "original": "Dumbbell (Material)",
+    "translation": "哑铃 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.EngineMaul2",
+    "original": "Engine Parts Maul II",
+    "translation": "引擎零件重锤 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.EngineMaul3",
+    "original": "Engine Parts Maul III",
+    "translation": "引擎零件重锤 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.EngineMaul4",
+    "original": "Engine Parts Maul IV",
+    "translation": "引擎零件重锤 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.EngineMaul5",
+    "original": "Engine Parts Maul V",
+    "translation": "引擎零件重锤 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.EngineMaul6",
+    "original": "Engine Parts Maul VI",
+    "translation": "引擎零件重锤 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.EngineMaulMaterial",
+    "original": "Engine Parts Maul (Material)",
+    "translation": "发动机零件锤 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.EntrenchingTool2",
+    "original": "Entrenching Tool II",
+    "translation": "工兵铲 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.EntrenchingTool3",
+    "original": "Entrenching Tool III",
+    "translation": "工兵铲 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.EntrenchingTool4",
+    "original": "Entrenching Tool IV",
+    "translation": "工兵铲 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.EntrenchingTool5",
+    "original": "Entrenching Tool V",
+    "translation": "工兵铲 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.EntrenchingTool6",
+    "original": "Entrenching Tool VI",
+    "translation": "工兵铲 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.EntrenchingToolMaterial",
+    "original": "Entrenching Tool (Material)",
+    "translation": "工兵铲 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.FieldHockeyStick2",
+    "original": "Field Hockey Stick II",
+    "translation": "曲棍球杆 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.FieldHockeyStick3",
+    "original": "Field Hockey Stick III",
+    "translation": "曲棍球杆 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.FieldHockeyStick4",
+    "original": "Field Hockey Stick IV",
+    "translation": "曲棍球杆 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.FieldHockeyStick5",
+    "original": "Field Hockey Stick V",
+    "translation": "曲棍球杆 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.FieldHockeyStick6",
+    "original": "Field Hockey Stick VI",
+    "translation": "曲棍球杆 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.FieldHockeyStickMaterial",
+    "original": "Field Hockey Stick (Material)",
+    "translation": "曲棍球棒 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.FieldHockeyStick_Nails2",
+    "original": "Field Hockey Stick - Nail-Spiked II",
+    "translation": "钉刺曲棍球杆 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.FieldHockeyStick_Nails3",
+    "original": "Field Hockey Stick - Nail-Spiked III",
+    "translation": "钉刺曲棍球杆 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.FieldHockeyStick_Nails4",
+    "original": "Field Hockey Stick - Nail-Spiked IV",
+    "translation": "钉刺曲棍球杆 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.FieldHockeyStick_Nails5",
+    "original": "Field Hockey Stick - Nail-Spiked V",
+    "translation": "钉刺曲棍球杆 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.FieldHockeyStick_Nails6",
+    "original": "Field Hockey Stick - Nail-Spiked VI",
+    "translation": "钉刺曲棍球杆 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.FieldHockeyStick_NailsMaterial",
+    "original": "Field Hockey Stick - Nail-Spiked (Material)",
+    "translation": "曲棍球棒 - 钉子加固 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.FieldHockeyStick_Sawblade2",
+    "original": "Field Hockey Stick - Sawblade II",
+    "translation": "曲棍球棒 - 锯片 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.FieldHockeyStick_Sawblade3",
+    "original": "Field Hockey Stick - Sawblade III",
+    "translation": "曲棍球棒 - 锯片 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.FieldHockeyStick_Sawblade4",
+    "original": "Field Hockey Stick - Sawblade IV",
+    "translation": "曲棍球棒 - 锯片 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.FieldHockeyStick_Sawblade5",
+    "original": "Field Hockey Stick - Sawblade V",
+    "translation": "曲棍球棒 - 锯片 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.FieldHockeyStick_Sawblade6",
+    "original": "Field Hockey Stick - Sawblade VI",
+    "translation": "曲棍球棒 - 锯片 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.FieldHockeyStick_SawbladeMaterial",
+    "original": "Field Hockey Stick - Sawblade (Material)",
+    "translation": "曲棍球棒 - 锯片 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.FightingKnife2",
+    "original": "Fighting Knife II",
+    "translation": "战斗刀 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.FightingKnife3",
+    "original": "Fighting Knife III",
+    "translation": "战斗刀 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.FightingKnife4",
+    "original": "Fighting Knife IV",
+    "translation": "战斗刀 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.FightingKnife5",
+    "original": "Fighting Knife V",
+    "translation": "战斗刀 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.FightingKnife6",
+    "original": "Fighting Knife VI",
+    "translation": "战斗刀 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.FightingKnifeMaterial",
+    "original": "Fighting Knife (Material)",
+    "translation": "战斗刀 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Gaffhook2",
+    "original": "Gaff Hook II",
+    "translation": "钩竿 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Gaffhook3",
+    "original": "Gaff Hook III",
+    "translation": "钩竿 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Gaffhook4",
+    "original": "Gaff Hook IV",
+    "translation": "钩竿 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Gaffhook5",
+    "original": "Gaff Hook V",
+    "translation": "钩竿 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Gaffhook6",
+    "original": "Gaff Hook VI",
+    "translation": "钩竿 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.GaffhookMaterial",
+    "original": "Gaff Hook (Material)",
+    "translation": "钩竿 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.GardenFork2",
+    "original": "Garden Fork II",
+    "translation": "园艺叉 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.GardenFork3",
+    "original": "Garden Fork III",
+    "translation": "园艺叉 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.GardenFork4",
+    "original": "Garden Fork IV",
+    "translation": "园艺叉 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.GardenFork5",
+    "original": "Garden Fork V",
+    "translation": "园艺叉 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.GardenFork6",
+    "original": "Garden Fork VI",
+    "translation": "园艺叉 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.GardenForkMaterial",
+    "original": "Garden Fork (Material)",
+    "translation": "园艺叉 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.GardenHoe2",
+    "original": "Garden Hoe II",
+    "translation": "园艺锄 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.GardenHoe3",
+    "original": "Garden Hoe III",
+    "translation": "园艺锄 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.GardenHoe4",
+    "original": "Garden Hoe IV",
+    "translation": "园艺锄 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.GardenHoe5",
+    "original": "Garden Hoe V",
+    "translation": "园艺锄 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.GardenHoe6",
+    "original": "Garden Hoe VI",
+    "translation": "园艺锄 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.GardenHoeMaterial",
+    "original": "Garden Hoe (Material)",
+    "translation": "园艺锄 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Golfclub2",
+    "original": "Golf Club II",
+    "translation": "高尔夫球杆 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Golfclub3",
+    "original": "Golf Club III",
+    "translation": "高尔夫球杆 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Golfclub4",
+    "original": "Golf Club IV",
+    "translation": "高尔夫球杆 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Golfclub5",
+    "original": "Golf Club V",
+    "translation": "高尔夫球杆 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Golfclub6",
+    "original": "Golf Club VI",
+    "translation": "高尔夫球杆 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.GolfclubMaterial",
+    "original": "Golf Club (Material)",
+    "translation": "高尔夫球杆 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Hammer2",
+    "original": "Clawhammer II",
+    "translation": "羊角锤 II",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Hammer3",
+    "original": "Clawhammer III",
+    "translation": "羊角锤 III",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Hammer4",
+    "original": "Clawhammer IV",
+    "translation": "羊角锤 IV",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Hammer5",
+    "original": "Clawhammer V",
+    "translation": "羊角锤 V",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Hammer6",
+    "original": "Clawhammer VI",
+    "translation": "羊角锤 VI",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HammerMaterial",
+    "original": "Clawhammer (Material)",
+    "translation": "羊角锤 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HammerStone2",
+    "original": "Stone Hammer II",
+    "translation": "石锤 II",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HammerStone3",
+    "original": "Stone Hammer III",
+    "translation": "石锤 III",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HammerStone4",
+    "original": "Stone Hammer IV",
+    "translation": "石锤 IV",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HammerStone5",
+    "original": "Stone Hammer V",
+    "translation": "石锤 V",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HammerStone6",
+    "original": "Stone Hammer VI",
+    "translation": "石锤 VI",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HammerStoneMaterial",
+    "original": "Stone Hammer (Material)",
+    "translation": "石锤 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HandAxe2",
+    "original": "Hatchet II",
+    "translation": "手斧 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HandAxe3",
+    "original": "Hatchet III",
+    "translation": "手斧 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HandAxe4",
+    "original": "Hatchet IV",
+    "translation": "手斧 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HandAxe5",
+    "original": "Hatchet V",
+    "translation": "手斧 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HandAxe6",
+    "original": "Hatchet VI",
+    "translation": "手斧 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HandAxeMaterial",
+    "original": "Hatchet (Material)",
+    "translation": "手斧 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HandScythe2",
+    "original": "Hand Scythe II",
+    "translation": "手镰 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HandScythe3",
+    "original": "Hand Scythe III",
+    "translation": "手镰 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HandScythe4",
+    "original": "Hand Scythe IV",
+    "translation": "手镰 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HandScythe5",
+    "original": "Hand Scythe V",
+    "translation": "手镰 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HandScythe6",
+    "original": "Hand Scythe VI",
+    "translation": "手镰 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HandScytheMaterial",
+    "original": "Hand Scythe (Material)",
+    "translation": "手镰 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HandShovel2",
+    "original": "Gardening Trowel II",
+    "translation": "园艺铲 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HandShovel3",
+    "original": "Gardening Trowel III",
+    "translation": "园艺铲 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HandShovel4",
+    "original": "Gardening Trowel IV",
+    "translation": "园艺铲 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HandShovel5",
+    "original": "Gardening Trowel V",
+    "translation": "园艺铲 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HandShovel6",
+    "original": "Gardening Trowel VI",
+    "translation": "园艺铲 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HandShovelMaterial",
+    "original": "Gardening Trowel (Material)",
+    "translation": "园艺铲 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HandguardDagger2",
+    "original": "Handguard Dagger II",
+    "translation": "护手匕首 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HandguardDagger3",
+    "original": "Handguard Dagger III",
+    "translation": "护手匕首 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HandguardDagger4",
+    "original": "Handguard Dagger IV",
+    "translation": "护手匕首 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HandguardDagger5",
+    "original": "Handguard Dagger V",
+    "translation": "护手匕首 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HandguardDagger6",
+    "original": "Handguard Dagger VI",
+    "translation": "护手匕首 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HandguardDaggerMaterial",
+    "original": "Handguard Dagger (Material)",
+    "translation": "护手匕首 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Handiknife2",
+    "original": "Handiknife II",
+    "translation": "手工刀 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Handiknife3",
+    "original": "Handiknife III",
+    "translation": "手工刀 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Handiknife4",
+    "original": "Handiknife IV",
+    "translation": "手工刀 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Handiknife5",
+    "original": "Handiknife V",
+    "translation": "手工刀 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Handiknife6",
+    "original": "Handiknife VI",
+    "translation": "手工刀 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HandiknifeMaterial",
+    "original": "Handiknife (Material)",
+    "translation": "手工刀 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Hatchet_Bone2",
+    "original": "Bone War Hatchet II",
+    "translation": "骨战斧 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Hatchet_Bone3",
+    "original": "Bone War Hatchet III",
+    "translation": "骨战斧 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Hatchet_Bone4",
+    "original": "Bone War Hatchet IV",
+    "translation": "骨战斧 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Hatchet_Bone5",
+    "original": "Bone War Hatchet V",
+    "translation": "骨战斧 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Hatchet_Bone6",
+    "original": "Bone War Hatchet VI",
+    "translation": "骨战斧 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Hatchet_BoneMaterial",
+    "original": "Bone War Hatchet (Material)",
+    "translation": "骨战斧 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HuntingKnife2",
+    "original": "Hunting Knife II",
+    "translation": "猎刀 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HuntingKnife3",
+    "original": "Hunting Knife III",
+    "translation": "猎刀 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HuntingKnife4",
+    "original": "Hunting Knife IV",
+    "translation": "猎刀 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HuntingKnife5",
+    "original": "Hunting Knife V",
+    "translation": "猎刀 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HuntingKnife6",
+    "original": "Hunting Knife VI",
+    "translation": "猎刀 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.HuntingKnifeMaterial",
+    "original": "Hunting Knife (Material)",
+    "translation": "猎刀 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.IceAxe2",
+    "original": "Ice Axe II",
+    "translation": "冰斧 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.IceAxe3",
+    "original": "Ice Axe III",
+    "translation": "冰斧 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.IceAxe4",
+    "original": "Ice Axe IV",
+    "translation": "冰斧 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.IceAxe5",
+    "original": "Ice Axe V",
+    "translation": "冰斧 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.IceAxe6",
+    "original": "Ice Axe VI",
+    "translation": "冰斧 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.IceAxeMaterial",
+    "original": "Ice Axe (Material)",
+    "translation": "冰斧 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.IceHockeyStick2",
+    "original": "Ice Hockey Stick II",
+    "translation": "冰球杆 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.IceHockeyStick3",
+    "original": "Ice Hockey Stick III",
+    "translation": "冰球杆 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.IceHockeyStick4",
+    "original": "Ice Hockey Stick IV",
+    "translation": "冰球杆 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.IceHockeyStick5",
+    "original": "Ice Hockey Stick V",
+    "translation": "冰球杆 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.IceHockeyStick6",
+    "original": "Ice Hockey Stick VI",
+    "translation": "冰球杆 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.IceHockeyStickMaterial",
+    "original": "Ice Hockey Stick (Material)",
+    "translation": "冰球棒 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.IceHockeyStick_BarbedWire2",
+    "original": "Ice Hockey Stick - Barbed Wire II",
+    "translation": "带刺铁丝冰球杆 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.IceHockeyStick_BarbedWire3",
+    "original": "Ice Hockey Stick - Barbed Wire III",
+    "translation": "带刺铁丝冰球杆 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.IceHockeyStick_BarbedWire4",
+    "original": "Ice Hockey Stick - Barbed Wire IV",
+    "translation": "带刺铁丝冰球杆 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.IceHockeyStick_BarbedWire5",
+    "original": "Ice Hockey Stick - Barbed Wire V",
+    "translation": "带刺铁丝冰球杆 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.IceHockeyStick_BarbedWire6",
+    "original": "Ice Hockey Stick - Barbed Wire VI",
+    "translation": "带刺铁丝冰球杆 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.IceHockeyStick_BarbedWireMaterial",
+    "original": "Ice Hockey Stick - Barbed Wire (Material)",
+    "translation": "冰球棒 - 带刺铁丝 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.JawboneBovide2",
+    "original": "Jawbone II",
+    "translation": "颌骨 II",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.JawboneBovide3",
+    "original": "Jawbone III",
+    "translation": "颌骨 III",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.JawboneBovide4",
+    "original": "Jawbone IV",
+    "translation": "颌骨 IV",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.JawboneBovide5",
+    "original": "Jawbone V",
+    "translation": "颌骨 V",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.JawboneBovide6",
+    "original": "Jawbone VI",
+    "translation": "颌骨 VI",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.JawboneBovideMaterial",
+    "original": "Jawbone (Material)",
+    "translation": "颚骨 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.JawboneBovide_Axe2",
+    "original": "Jawbone War Axe II",
+    "translation": "颚骨战斧 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.JawboneBovide_Axe3",
+    "original": "Jawbone War Axe III",
+    "translation": "颚骨战斧 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.JawboneBovide_Axe4",
+    "original": "Jawbone War Axe IV",
+    "translation": "颚骨战斧 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.JawboneBovide_Axe5",
+    "original": "Jawbone War Axe V",
+    "translation": "颚骨战斧 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.JawboneBovide_Axe6",
+    "original": "Jawbone War Axe VI",
+    "translation": "颚骨战斧 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.JawboneBovide_AxeMaterial",
+    "original": "Jawbone War Axe (Material)",
+    "translation": "颚骨战斧 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.JawboneBovide_Club2",
+    "original": "Jawbone Club II",
+    "translation": "颌骨棒 II",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.JawboneBovide_Club3",
+    "original": "Jawbone Club III",
+    "translation": "颌骨棒 III",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.JawboneBovide_Club4",
+    "original": "Jawbone Club IV",
+    "translation": "颌骨棒 IV",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.JawboneBovide_Club5",
+    "original": "Jawbone Club V",
+    "translation": "颌骨棒 V",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.JawboneBovide_Club6",
+    "original": "Jawbone Club VI",
+    "translation": "颌骨棒 VI",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.JawboneBovide_ClubMaterial",
+    "original": "Jawbone Club (Material)",
+    "translation": "颚骨棒 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.JawboneBovide_Morningstar2",
+    "original": "Jawbone Morningstar II",
+    "translation": "颚骨晨星锤 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.JawboneBovide_Morningstar3",
+    "original": "Jawbone Morningstar III",
+    "translation": "颚骨晨星锤 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.JawboneBovide_Morningstar4",
+    "original": "Jawbone Morningstar IV",
+    "translation": "颚骨晨星锤 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.JawboneBovide_Morningstar5",
+    "original": "Jawbone Morningstar V",
+    "translation": "颚骨晨星锤 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.JawboneBovide_Morningstar6",
+    "original": "Jawbone Morningstar VI",
+    "translation": "颚骨晨星锤 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.JawboneBovide_MorningstarMaterial",
+    "original": "Jawbone Morningstar (Material)",
+    "translation": "颚骨钉头锤 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Katana2",
+    "original": "Katana II",
+    "translation": "武士刀 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Katana3",
+    "original": "Katana III",
+    "translation": "武士刀 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Katana4",
+    "original": "Katana IV",
+    "translation": "武士刀 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Katana5",
+    "original": "Katana V",
+    "translation": "武士刀 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Katana6",
+    "original": "Katana VI",
+    "translation": "武士刀 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KatanaMaterial",
+    "original": "Katana (Material)",
+    "translation": "武士刀 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KettleMace_Metal2",
+    "original": "Kettle Maul - Metal Handle II",
+    "translation": "金属柄壶锤 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KettleMace_Metal3",
+    "original": "Kettle Maul - Metal Handle III",
+    "translation": "金属柄壶锤 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KettleMace_Metal4",
+    "original": "Kettle Maul - Metal Handle IV",
+    "translation": "金属柄壶锤 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KettleMace_Metal5",
+    "original": "Kettle Maul - Metal Handle V",
+    "translation": "金属柄壶锤 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KettleMace_Metal6",
+    "original": "Kettle Maul - Metal Handle VI",
+    "translation": "金属柄壶锤 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KettleMace_MetalMaterial",
+    "original": "Kettle Maul - Metal Handle (Material)",
+    "translation": "壶锤 - 金属柄 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KettleMace_Wood2",
+    "original": "Kettle Maul - Wood Handle II",
+    "translation": "木柄壶锤 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KettleMace_Wood3",
+    "original": "Kettle Maul - Wood Handle III",
+    "translation": "木柄壶锤 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KettleMace_Wood4",
+    "original": "Kettle Maul - Wood Handle IV",
+    "translation": "木柄壶锤 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KettleMace_Wood5",
+    "original": "Kettle Maul - Wood Handle V",
+    "translation": "木柄壶锤 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KettleMace_Wood6",
+    "original": "Kettle Maul - Wood Handle VI",
+    "translation": "木柄壶锤 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KettleMace_WoodMaterial",
+    "original": "Kettle Maul - Wood Handle (Material)",
+    "translation": "壶锤 - 木柄 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KitchenKnife2",
+    "original": "Kitchen Knife II",
+    "translation": "厨房刀 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KitchenKnife3",
+    "original": "Kitchen Knife III",
+    "translation": "厨房刀 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KitchenKnife4",
+    "original": "Kitchen Knife IV",
+    "translation": "厨房刀 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KitchenKnife5",
+    "original": "Kitchen Knife V",
+    "translation": "厨房刀 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KitchenKnife6",
+    "original": "Kitchen Knife VI",
+    "translation": "厨房刀 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KitchenKnifeMaterial",
+    "original": "Kitchen Knife (Material)",
+    "translation": "厨房刀 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KnifeButterfly2",
+    "original": "Butterfly Knife II",
+    "translation": "蝴蝶刀 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KnifeButterfly3",
+    "original": "Butterfly Knife III",
+    "translation": "蝴蝶刀 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KnifeButterfly4",
+    "original": "Butterfly Knife IV",
+    "translation": "蝴蝶刀 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KnifeButterfly5",
+    "original": "Butterfly Knife V",
+    "translation": "蝴蝶刀 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KnifeButterfly6",
+    "original": "Butterfly Knife VI",
+    "translation": "蝴蝶刀 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KnifeButterflyMaterial",
+    "original": "Butterfly Knife (Material)",
+    "translation": "蝴蝶刀 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KnifePocket2",
+    "original": "Pocket Knife II",
+    "translation": "折叠刀 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KnifePocket3",
+    "original": "Pocket Knife III",
+    "translation": "折叠刀 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KnifePocket4",
+    "original": "Pocket Knife IV",
+    "translation": "折叠刀 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KnifePocket5",
+    "original": "Pocket Knife V",
+    "translation": "折叠刀 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KnifePocket6",
+    "original": "Pocket Knife VI",
+    "translation": "折叠刀 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KnifePocketMaterial",
+    "original": "Pocket Knife (Material)",
+    "translation": "折叠刀 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KnifeSushi2",
+    "original": "Sushi Knife II",
+    "translation": "寿司刀 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KnifeSushi3",
+    "original": "Sushi Knife III",
+    "translation": "寿司刀 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KnifeSushi4",
+    "original": "Sushi Knife IV",
+    "translation": "寿司刀 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KnifeSushi5",
+    "original": "Sushi Knife V",
+    "translation": "寿司刀 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KnifeSushi6",
+    "original": "Sushi Knife VI",
+    "translation": "寿司刀 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.KnifeSushiMaterial",
+    "original": "Sushi Knife (Material)",
+    "translation": "寿司刀 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LaCrosseStick2",
+    "original": "Lacrosse Stick II",
+    "translation": "长曲棍球杆 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LaCrosseStick3",
+    "original": "Lacrosse Stick III",
+    "translation": "长曲棍球杆 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LaCrosseStick4",
+    "original": "Lacrosse Stick IV",
+    "translation": "长曲棍球杆 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LaCrosseStick5",
+    "original": "Lacrosse Stick V",
+    "translation": "长曲棍球杆 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LaCrosseStick6",
+    "original": "Lacrosse Stick VI",
+    "translation": "长曲棍球杆 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LaCrosseStickMaterial",
+    "original": "Lacrosse Stick (Material)",
+    "translation": "长曲棍球棒 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LargeBoneClub2",
+    "original": "Large Bone Club II",
+    "translation": "大骨棒 II",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LargeBoneClub3",
+    "original": "Large Bone Club III",
+    "translation": "大骨棒 III",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LargeBoneClub4",
+    "original": "Large Bone Club IV",
+    "translation": "大骨棒 IV",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LargeBoneClub5",
+    "original": "Large Bone Club V",
+    "translation": "大骨棒 V",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LargeBoneClub6",
+    "original": "Large Bone Club VI",
+    "translation": "大骨棒 VI",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LargeBoneClubMaterial",
+    "original": "Large Bone Club (Material)",
+    "translation": "大型骨棒 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LargeBoneClub_Spiked2",
+    "original": "Large Bone Club - Spiked II",
+    "translation": "大型骨棒 - 尖刺 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LargeBoneClub_Spiked3",
+    "original": "Large Bone Club - Spiked III",
+    "translation": "大型骨棒 - 尖刺 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LargeBoneClub_Spiked4",
+    "original": "Large Bone Club - Spiked IV",
+    "translation": "大型骨棒 - 尖刺 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LargeBoneClub_Spiked5",
+    "original": "Large Bone Club - Spiked V",
+    "translation": "大型骨棒 - 尖刺 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LargeBoneClub_Spiked6",
+    "original": "Large Bone Club - Spiked VI",
+    "translation": "大型骨棒 - 尖刺 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LargeBoneClub_SpikedMaterial",
+    "original": "Large Bone Club - Spiked (Material)",
+    "translation": "大型骨棒 - 尖刺 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LargeKnife2",
+    "original": "Large Knife II",
+    "translation": "大刀 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LargeKnife3",
+    "original": "Large Knife III",
+    "translation": "大刀 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LargeKnife4",
+    "original": "Large Knife IV",
+    "translation": "大刀 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LargeKnife5",
+    "original": "Large Knife V",
+    "translation": "大刀 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LargeKnife6",
+    "original": "Large Knife VI",
+    "translation": "大刀 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LargeKnifeMaterial",
+    "original": "Large Knife (Material)",
+    "translation": "大刀 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LargeKnife_Scrap2",
+    "original": "Scrap Metal Large Knife II",
+    "translation": "废料大刀 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LargeKnife_Scrap3",
+    "original": "Scrap Metal Large Knife III",
+    "translation": "废料大刀 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LargeKnife_Scrap4",
+    "original": "Scrap Metal Large Knife IV",
+    "translation": "废料大刀 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LargeKnife_Scrap5",
+    "original": "Scrap Metal Large Knife V",
+    "translation": "废料大刀 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LargeKnife_Scrap6",
+    "original": "Scrap Metal Large Knife VI",
+    "translation": "废料大刀 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LargeKnife_ScrapMaterial",
+    "original": "Scrap Metal Large Knife (Material)",
+    "translation": "废金属大刀 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LeadPipe2",
+    "original": "Lead Pipe II",
+    "translation": "铅管 II",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LeadPipe3",
+    "original": "Lead Pipe III",
+    "translation": "铅管 III",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LeadPipe4",
+    "original": "Lead Pipe IV",
+    "translation": "铅管 IV",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LeadPipe5",
+    "original": "Lead Pipe V",
+    "translation": "铅管 V",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LeadPipe6",
+    "original": "Lead Pipe VI",
+    "translation": "铅管 VI",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LeadPipeMaterial",
+    "original": "Lead Pipe (Material)",
+    "translation": "铅管 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LongHandle_Railspike2",
+    "original": "Long Handle - Railspike II",
+    "translation": "长柄 - 道钉 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LongHandle_Railspike3",
+    "original": "Long Handle - Railspike III",
+    "translation": "长柄 - 道钉 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LongHandle_Railspike4",
+    "original": "Long Handle - Railspike IV",
+    "translation": "长柄 - 道钉 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LongHandle_Railspike5",
+    "original": "Long Handle - Railspike V",
+    "translation": "长柄 - 道钉 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LongHandle_Railspike6",
+    "original": "Long Handle - Railspike VI",
+    "translation": "长柄 - 道钉 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LongHandle_RailspikeMaterial",
+    "original": "Long Handle - Railspike (Material)",
+    "translation": "长柄 - 道钉 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LongHandle_Sawblade2",
+    "original": "Long Handle - Sawblade II",
+    "translation": "长柄 - 锯片 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LongHandle_Sawblade3",
+    "original": "Long Handle - Sawblade III",
+    "translation": "长柄 - 锯片 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LongHandle_Sawblade4",
+    "original": "Long Handle - Sawblade IV",
+    "translation": "长柄 - 锯片 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LongHandle_Sawblade5",
+    "original": "Long Handle - Sawblade V",
+    "translation": "长柄 - 锯片 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LongHandle_Sawblade6",
+    "original": "Long Handle - Sawblade VI",
+    "translation": "长柄 - 锯片 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LongHandle_SawbladeMaterial",
+    "original": "Long Handle - Sawblade (Material)",
+    "translation": "长柄 - 锯片 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LongMace2",
+    "original": "Long Mace II",
+    "translation": "长柄锤 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LongMace3",
+    "original": "Long Mace III",
+    "translation": "长柄锤 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LongMace4",
+    "original": "Long Mace IV",
+    "translation": "长柄锤 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LongMace5",
+    "original": "Long Mace V",
+    "translation": "长柄锤 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LongMace6",
+    "original": "Long Mace VI",
+    "translation": "长柄锤 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LongMaceMaterial",
+    "original": "Long Mace (Material)",
+    "translation": "长钉头锤 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LongSpikedClub2",
+    "original": "Long Spiked Club II",
+    "translation": "长柄尖刺棍棒 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LongSpikedClub3",
+    "original": "Long Spiked Club III",
+    "translation": "长柄尖刺棍棒 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LongSpikedClub4",
+    "original": "Long Spiked Club IV",
+    "translation": "长柄尖刺棍棒 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LongSpikedClub5",
+    "original": "Long Spiked Club V",
+    "translation": "长柄尖刺棍棒 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LongSpikedClub6",
+    "original": "Long Spiked Club VI",
+    "translation": "长柄尖刺棍棒 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.LongSpikedClubMaterial",
+    "original": "Long Spiked Club (Material)",
+    "translation": "长尖刺棒 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Mace2",
+    "original": "Mace II",
+    "translation": "钉头锤 II",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Mace3",
+    "original": "Mace III",
+    "translation": "钉头锤 III",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Mace4",
+    "original": "Mace IV",
+    "translation": "钉头锤 IV",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Mace5",
+    "original": "Mace V",
+    "translation": "钉头锤 V",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Mace6",
+    "original": "Mace VI",
+    "translation": "钉头锤 VI",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.MaceMaterial",
+    "original": "Mace (Material)",
+    "translation": "钉头锤 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Mace_Stone2",
+    "original": "Stone Mace II",
+    "translation": "石制钉头锤 II",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Mace_Stone3",
+    "original": "Stone Mace III",
+    "translation": "石制钉头锤 III",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Mace_Stone4",
+    "original": "Stone Mace IV",
+    "translation": "石制钉头锤 IV",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Mace_Stone5",
+    "original": "Stone Mace V",
+    "translation": "石制钉头锤 V",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Mace_Stone6",
+    "original": "Stone Mace VI",
+    "translation": "石制钉头锤 VI",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Mace_StoneMaterial",
+    "original": "Stone Mace (Material)",
+    "translation": "石制钉头锤 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Machete2",
+    "original": "Machete II",
+    "translation": "砍刀 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Machete3",
+    "original": "Machete III",
+    "translation": "砍刀 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Machete4",
+    "original": "Machete IV",
+    "translation": "砍刀 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Machete5",
+    "original": "Machete V",
+    "translation": "砍刀 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Machete6",
+    "original": "Machete VI",
+    "translation": "砍刀 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.MacheteKnife2",
+    "original": "Machete Blade Knife II",
+    "translation": "砍刀 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.MacheteKnife3",
+    "original": "Machete Blade Knife III",
+    "translation": "砍刀 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.MacheteKnife4",
+    "original": "Machete Blade Knife IV",
+    "translation": "砍刀 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.MacheteKnife5",
+    "original": "Machete Blade Knife V",
+    "translation": "砍刀 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.MacheteKnife6",
+    "original": "Machete Blade Knife VI",
+    "translation": "砍刀 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.MacheteKnifeMaterial",
+    "original": "Machete Blade Knife (Material)",
+    "translation": "砍刀刀片 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.MacheteMaterial",
+    "original": "Machete (Material)",
+    "translation": "砍刀 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Machete_Crude2",
+    "original": "Scrap Metal Chopper II",
+    "translation": "废料砍刀 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Machete_Crude3",
+    "original": "Scrap Metal Chopper III",
+    "translation": "废料砍刀 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Machete_Crude4",
+    "original": "Scrap Metal Chopper IV",
+    "translation": "废料砍刀 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Machete_Crude5",
+    "original": "Scrap Metal Chopper V",
+    "translation": "废料砍刀 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Machete_Crude6",
+    "original": "Scrap Metal Chopper VI",
+    "translation": "废料砍刀 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Machete_CrudeMaterial",
+    "original": "Scrap Metal Chopper (Material)",
+    "translation": "废金属砍刀 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.MeatCleaver2",
+    "original": "Meat Cleaver II",
+    "translation": "切肉刀 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.MeatCleaver3",
+    "original": "Meat Cleaver III",
+    "translation": "切肉刀 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.MeatCleaver4",
+    "original": "Meat Cleaver IV",
+    "translation": "切肉刀 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.MeatCleaver5",
+    "original": "Meat Cleaver V",
+    "translation": "切肉刀 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.MeatCleaver6",
+    "original": "Meat Cleaver VI",
+    "translation": "切肉刀 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.MeatCleaverMaterial",
+    "original": "Meat Cleaver (Material)",
+    "translation": "切肉刀 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.MetalPipe_Railspike2",
+    "original": "Iron Pipe - Railspike II",
+    "translation": "铁路钉金属管 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.MetalPipe_Railspike3",
+    "original": "Iron Pipe - Railspike III",
+    "translation": "铁路钉金属管 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.MetalPipe_Railspike4",
+    "original": "Iron Pipe - Railspike IV",
+    "translation": "铁路钉金属管 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.MetalPipe_Railspike5",
+    "original": "Iron Pipe - Railspike V",
+    "translation": "铁路钉金属管 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.MetalPipe_Railspike6",
+    "original": "Iron Pipe - Railspike VI",
+    "translation": "铁路钉金属管 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.MetalPipe_RailspikeMaterial",
+    "original": "Iron Pipe - Railspike (Material)",
+    "translation": "铁管 - 道钉 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Mop2",
+    "original": "Mop II",
+    "translation": "拖把 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Mop3",
+    "original": "Mop III",
+    "translation": "拖把 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Mop4",
+    "original": "Mop IV",
+    "translation": "拖把 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Mop5",
+    "original": "Mop V",
+    "translation": "拖把 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Mop6",
+    "original": "Mop VI",
+    "translation": "拖把 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.MopMaterial",
+    "original": "Mop (Material)",
+    "translation": "拖把 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Morningstar_Scrap2",
+    "original": "Scrap Metal Morningstar II",
+    "translation": "废料晨星锤 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Morningstar_Scrap3",
+    "original": "Scrap Metal Morningstar III",
+    "translation": "废料晨星锤 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Morningstar_Scrap4",
+    "original": "Scrap Metal Morningstar IV",
+    "translation": "废料晨星锤 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Morningstar_Scrap5",
+    "original": "Scrap Metal Morningstar V",
+    "translation": "废料晨星锤 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Morningstar_Scrap6",
+    "original": "Scrap Metal Morningstar VI",
+    "translation": "废料晨星锤 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Morningstar_ScrapMaterial",
+    "original": "Scrap Metal Morningstar (Material)",
+    "translation": "废金属钉头锤 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Morningstar_Scrap_Short2",
+    "original": "Scrap Metal Morningstar - Short II",
+    "translation": "废金属短钉头锤 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Morningstar_Scrap_Short3",
+    "original": "Scrap Metal Morningstar - Short III",
+    "translation": "废金属短钉头锤 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Morningstar_Scrap_Short4",
+    "original": "Scrap Metal Morningstar - Short IV",
+    "translation": "废金属短钉头锤 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Morningstar_Scrap_Short5",
+    "original": "Scrap Metal Morningstar - Short V",
+    "translation": "废金属短钉头锤 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Morningstar_Scrap_Short6",
+    "original": "Scrap Metal Morningstar - Short VI",
+    "translation": "废金属短钉头锤 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Morningstar_Scrap_ShortMaterial",
+    "original": "Scrap Metal Morningstar - Short (Material)",
+    "translation": "废金属短钉头锤 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Multitool2",
+    "original": "Multitool II",
+    "translation": "多功能工具 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Multitool3",
+    "original": "Multitool III",
+    "translation": "多功能工具 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Multitool4",
+    "original": "Multitool IV",
+    "translation": "多功能工具 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Multitool5",
+    "original": "Multitool V",
+    "translation": "多功能工具 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Multitool6",
+    "original": "Multitool VI",
+    "translation": "多功能工具 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.MultitoolMaterial",
+    "original": "Multitool (Material)",
+    "translation": "多功能工具 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Nightstick2",
+    "original": "Nightstick II",
+    "translation": "警棍 II",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Nightstick3",
+    "original": "Nightstick III",
+    "translation": "警棍 III",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Nightstick4",
+    "original": "Nightstick IV",
+    "translation": "警棍 IV",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Nightstick5",
+    "original": "Nightstick V",
+    "translation": "警棍 V",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Nightstick6",
+    "original": "Nightstick VI",
+    "translation": "警棍 VI",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.NightstickMaterial",
+    "original": "Nightstick (Material)",
+    "translation": "警棍 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.PickAxe2",
+    "original": "Pickaxe II",
+    "translation": "镐 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.PickAxe3",
+    "original": "Pickaxe III",
+    "translation": "镐 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.PickAxe4",
+    "original": "Pickaxe IV",
+    "translation": "镐 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.PickAxe5",
+    "original": "Pickaxe V",
+    "translation": "镐 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.PickAxe6",
+    "original": "Pickaxe VI",
+    "translation": "镐 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.PickAxeMaterial",
+    "original": "Pickaxe (Material)",
+    "translation": "镐 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.PipeWrench2",
+    "original": "Pipe Wrench II",
+    "translation": "管钳 II",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.PipeWrench3",
+    "original": "Pipe Wrench III",
+    "translation": "管钳 III",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.PipeWrench4",
+    "original": "Pipe Wrench IV",
+    "translation": "管钳 IV",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.PipeWrench5",
+    "original": "Pipe Wrench V",
+    "translation": "管钳 V",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.PipeWrench6",
+    "original": "Pipe Wrench VI",
+    "translation": "管钳 VI",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.PipeWrenchMaterial",
+    "original": "Pipe Wrench (Material)",
+    "translation": "管钳 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Plank_Brake2",
+    "original": "Plank - Brake Disc II",
+    "translation": "木板 - 刹车盘 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Plank_Brake3",
+    "original": "Plank - Brake Disc III",
+    "translation": "木板 - 刹车盘 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Plank_Brake4",
+    "original": "Plank - Brake Disc IV",
+    "translation": "木板 - 刹车盘 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Plank_Brake5",
+    "original": "Plank - Brake Disc V",
+    "translation": "木板 - 刹车盘 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Plank_Brake6",
+    "original": "Plank - Brake Disc VI",
+    "translation": "木板 - 刹车盘 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Plank_BrakeMaterial",
+    "original": "Plank - Brake Disc (Material)",
+    "translation": "木板 - 刹车盘 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Plank_Sawblade2",
+    "original": "Plank - Sawblade II",
+    "translation": "木板 - 锯片 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Plank_Sawblade3",
+    "original": "Plank - Sawblade III",
+    "translation": "木板 - 锯片 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Plank_Sawblade4",
+    "original": "Plank - Sawblade IV",
+    "translation": "木板 - 锯片 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Plank_Sawblade5",
+    "original": "Plank - Sawblade V",
+    "translation": "木板 - 锯片 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Plank_Sawblade6",
+    "original": "Plank - Sawblade VI",
+    "translation": "木板 - 锯片 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Plank_SawbladeMaterial",
+    "original": "Plank - Sawblade (Material)",
+    "translation": "木板 - 锯片 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Plunger2",
+    "original": "Plunger II",
+    "translation": "皮搋子 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Plunger3",
+    "original": "Plunger III",
+    "translation": "皮搋子 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Plunger4",
+    "original": "Plunger IV",
+    "translation": "皮搋子 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Plunger5",
+    "original": "Plunger V",
+    "translation": "皮搋子 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Plunger6",
+    "original": "Plunger VI",
+    "translation": "皮搋子 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.PlungerMaterial",
+    "original": "Plunger (Material)",
+    "translation": "皮搋子 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Plunger_BarbedWire2",
+    "original": "Plunger - Barbed Wire II",
+    "translation": "带刺铁丝皮搋子 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Plunger_BarbedWire3",
+    "original": "Plunger - Barbed Wire III",
+    "translation": "带刺铁丝皮搋子 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Plunger_BarbedWire4",
+    "original": "Plunger - Barbed Wire IV",
+    "translation": "带刺铁丝皮搋子 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Plunger_BarbedWire5",
+    "original": "Plunger - Barbed Wire V",
+    "translation": "带刺铁丝皮搋子 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Plunger_BarbedWire6",
+    "original": "Plunger - Barbed Wire VI",
+    "translation": "带刺铁丝皮搋子 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Plunger_BarbedWireMaterial",
+    "original": "Plunger - Barbed Wire (Material)",
+    "translation": "皮搋子 - 带刺铁丝 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Poolcue2",
+    "original": "Pool Cue II",
+    "translation": "台球杆 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Poolcue3",
+    "original": "Pool Cue III",
+    "translation": "台球杆 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Poolcue4",
+    "original": "Pool Cue IV",
+    "translation": "台球杆 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Poolcue5",
+    "original": "Pool Cue V",
+    "translation": "台球杆 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Poolcue6",
+    "original": "Pool Cue VI",
+    "translation": "台球杆 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.PoolcueMaterial",
+    "original": "Pool Cue (Material)",
+    "translation": "台球杆 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.PrimitiveScythe2",
+    "original": "Stone-Blade Scythe II",
+    "translation": "石刃镰刀 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.PrimitiveScythe3",
+    "original": "Stone-Blade Scythe III",
+    "translation": "石刃镰刀 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.PrimitiveScythe4",
+    "original": "Stone-Blade Scythe IV",
+    "translation": "石刃镰刀 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.PrimitiveScythe5",
+    "original": "Stone-Blade Scythe V",
+    "translation": "石刃镰刀 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.PrimitiveScythe6",
+    "original": "Stone-Blade Scythe VI",
+    "translation": "石刃镰刀 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.PrimitiveScytheMaterial",
+    "original": "Stone-Blade Scythe (Material)",
+    "translation": "石刃镰刀 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.RailroadSpikeKnife2",
+    "original": "Railroad Spike Knife II",
+    "translation": "铁轨钉刀 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.RailroadSpikeKnife3",
+    "original": "Railroad Spike Knife III",
+    "translation": "铁轨钉刀 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.RailroadSpikeKnife4",
+    "original": "Railroad Spike Knife IV",
+    "translation": "铁轨钉刀 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.RailroadSpikeKnife5",
+    "original": "Railroad Spike Knife V",
+    "translation": "铁轨钉刀 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.RailroadSpikeKnife6",
+    "original": "Railroad Spike Knife VI",
+    "translation": "铁轨钉刀 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.RailroadSpikeKnifeMaterial",
+    "original": "Railroad Spike Knife (Material)",
+    "translation": "铁路道钉刀 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Ratchet2",
+    "original": "Ratchet Wrench II",
+    "translation": "棘轮扳手 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Ratchet3",
+    "original": "Ratchet Wrench III",
+    "translation": "棘轮扳手 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Ratchet4",
+    "original": "Ratchet Wrench IV",
+    "translation": "棘轮扳手 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Ratchet5",
+    "original": "Ratchet Wrench V",
+    "translation": "棘轮扳手 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Ratchet6",
+    "original": "Ratchet Wrench VI",
+    "translation": "棘轮扳手 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.RatchetMaterial",
+    "original": "Ratchet Wrench (Material)",
+    "translation": "棘轮扳手 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Scalpel2",
+    "original": "Scalpel II",
+    "translation": "手术刀 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Scalpel3",
+    "original": "Scalpel III",
+    "translation": "手术刀 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Scalpel4",
+    "original": "Scalpel IV",
+    "translation": "手术刀 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Scalpel5",
+    "original": "Scalpel V",
+    "translation": "手术刀 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Scalpel6",
+    "original": "Scalpel VI",
+    "translation": "手术刀 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScalpelMaterial",
+    "original": "Scalpel (Material)",
+    "translation": "手术刀 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Scissors2",
+    "original": "Scissors II",
+    "translation": "剪刀 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Scissors3",
+    "original": "Scissors III",
+    "translation": "剪刀 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Scissors4",
+    "original": "Scissors IV",
+    "translation": "剪刀 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Scissors5",
+    "original": "Scissors V",
+    "translation": "剪刀 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Scissors6",
+    "original": "Scissors VI",
+    "translation": "剪刀 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScissorsMaterial",
+    "original": "Scissors (Material)",
+    "translation": "剪刀 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapMaul2",
+    "original": "Scrap Metal Maul II",
+    "translation": "废料重锤 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapMaul3",
+    "original": "Scrap Metal Maul III",
+    "translation": "废料重锤 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapMaul4",
+    "original": "Scrap Metal Maul IV",
+    "translation": "废料重锤 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapMaul5",
+    "original": "Scrap Metal Maul V",
+    "translation": "废料重锤 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapMaul6",
+    "original": "Scrap Metal Maul VI",
+    "translation": "废料重锤 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapMaulMaterial",
+    "original": "Scrap Metal Maul (Material)",
+    "translation": "废金属大锤 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapWeaponGardenFork2",
+    "original": "Garden Fork Scrap Metal Weapon II",
+    "translation": "废金属园艺叉武器 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapWeaponGardenFork3",
+    "original": "Garden Fork Scrap Metal Weapon III",
+    "translation": "废金属园艺叉武器 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapWeaponGardenFork4",
+    "original": "Garden Fork Scrap Metal Weapon IV",
+    "translation": "废金属园艺叉武器 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapWeaponGardenFork5",
+    "original": "Garden Fork Scrap Metal Weapon V",
+    "translation": "废金属园艺叉武器 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapWeaponGardenFork6",
+    "original": "Garden Fork Scrap Metal Weapon VI",
+    "translation": "废金属园艺叉武器 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapWeaponGardenForkMaterial",
+    "original": "Garden Fork Scrap Metal Weapon (Material)",
+    "translation": "废金属园艺叉武器 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapWeaponRakeHead2",
+    "original": "Rake-Head Scrap Metal Weapon II",
+    "translation": "废料耙头武器 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapWeaponRakeHead3",
+    "original": "Rake-Head Scrap Metal Weapon III",
+    "translation": "废料耙头武器 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapWeaponRakeHead4",
+    "original": "Rake-Head Scrap Metal Weapon IV",
+    "translation": "废料耙头武器 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapWeaponRakeHead5",
+    "original": "Rake-Head Scrap Metal Weapon V",
+    "translation": "废料耙头武器 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapWeaponRakeHead6",
+    "original": "Rake-Head Scrap Metal Weapon VI",
+    "translation": "废料耙头武器 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapWeaponRakeHeadMaterial",
+    "original": "Rake-Head Scrap Metal Weapon (Material)",
+    "translation": "废金属耙头武器 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapWeaponSpade2",
+    "original": "Spade Scrap Metal Weapon II",
+    "translation": "废金属铲武器 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapWeaponSpade3",
+    "original": "Spade Scrap Metal Weapon III",
+    "translation": "废金属铲武器 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapWeaponSpade4",
+    "original": "Spade Scrap Metal Weapon IV",
+    "translation": "废金属铲武器 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapWeaponSpade5",
+    "original": "Spade Scrap Metal Weapon V",
+    "translation": "废金属铲武器 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapWeaponSpade6",
+    "original": "Spade Scrap Metal Weapon VI",
+    "translation": "废金属铲武器 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapWeaponSpadeMaterial",
+    "original": "Spade Scrap Metal Weapon (Material)",
+    "translation": "废金属铲武器 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapWeapon_Brake2",
+    "original": "Brake Disk Scrap Metal Weapon II",
+    "translation": "废金属刹车盘武器 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapWeapon_Brake3",
+    "original": "Brake Disk Scrap Metal Weapon III",
+    "translation": "废金属刹车盘武器 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapWeapon_Brake4",
+    "original": "Brake Disk Scrap Metal Weapon IV",
+    "translation": "废金属刹车盘武器 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapWeapon_Brake5",
+    "original": "Brake Disk Scrap Metal Weapon V",
+    "translation": "废金属刹车盘武器 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapWeapon_Brake6",
+    "original": "Brake Disk Scrap Metal Weapon VI",
+    "translation": "废金属刹车盘武器 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrapWeapon_BrakeMaterial",
+    "original": "Brake Disk Scrap Metal Weapon (Material)",
+    "translation": "废金属刹车盘武器 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Screwdriver2",
+    "original": "Screwdriver II",
+    "translation": "螺丝刀 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Screwdriver3",
+    "original": "Screwdriver III",
+    "translation": "螺丝刀 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Screwdriver4",
+    "original": "Screwdriver IV",
+    "translation": "螺丝刀 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Screwdriver5",
+    "original": "Screwdriver V",
+    "translation": "螺丝刀 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Screwdriver6",
+    "original": "Screwdriver VI",
+    "translation": "螺丝刀 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ScrewdriverMaterial",
+    "original": "Screwdriver (Material)",
+    "translation": "螺丝刀 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat2",
+    "original": "Short Bat II",
+    "translation": "短棒 II",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat3",
+    "original": "Short Bat III",
+    "translation": "短棒 III",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat4",
+    "original": "Short Bat IV",
+    "translation": "短棒 IV",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat5",
+    "original": "Short Bat V",
+    "translation": "短棒 V",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat6",
+    "original": "Short Bat VI",
+    "translation": "短棒 VI",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBatMaterial",
+    "original": "Short Bat (Material)",
+    "translation": "短棒 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_Can2",
+    "original": "Short Bat - Can-Reinforced II",
+    "translation": "短棒 - 罐头加固 II",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_Can3",
+    "original": "Short Bat - Can-Reinforced III",
+    "translation": "短棒 - 罐头加固 III",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_Can4",
+    "original": "Short Bat - Can-Reinforced IV",
+    "translation": "短棒 - 罐头加固 IV",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_Can5",
+    "original": "Short Bat - Can-Reinforced V",
+    "translation": "短棒 - 罐头加固 V",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_Can6",
+    "original": "Short Bat - Can-Reinforced VI",
+    "translation": "短棒 - 罐头加固 VI",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_CanMaterial",
+    "original": "Short Bat - Can-Reinforced (Material)",
+    "translation": "短棒 - 罐加固 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_Nails2",
+    "original": "Short Bat - Nail-Spiked II",
+    "translation": "短棒 - 钉刺 II",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_Nails3",
+    "original": "Short Bat - Nail-Spiked III",
+    "translation": "短棒 - 钉刺 III",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_Nails4",
+    "original": "Short Bat - Nail-Spiked IV",
+    "translation": "短棒 - 钉刺 IV",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_Nails5",
+    "original": "Short Bat - Nail-Spiked V",
+    "translation": "短棒 - 钉刺 V",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_Nails6",
+    "original": "Short Bat - Nail-Spiked VI",
+    "translation": "短棒 - 钉刺 VI",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_NailsMaterial",
+    "original": "Short Bat - Nail-Spiked (Material)",
+    "translation": "短棒 - 钉子加固 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_RailSpike2",
+    "original": "Railspike Short Bat II",
+    "translation": "短棒 - 道钉 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_RailSpike3",
+    "original": "Railspike Short Bat III",
+    "translation": "短棒 - 道钉 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_RailSpike4",
+    "original": "Railspike Short Bat IV",
+    "translation": "短棒 - 道钉 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_RailSpike5",
+    "original": "Railspike Short Bat V",
+    "translation": "短棒 - 道钉 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_RailSpike6",
+    "original": "Railspike Short Bat VI",
+    "translation": "短棒 - 道钉 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_RailSpikeMaterial",
+    "original": "Railspike Short Bat (Material)",
+    "translation": "短棒 - 道钉 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_RakeHead2",
+    "original": "Short Bat - Rake-Head II",
+    "translation": "短棒 - 耙头加固 II",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_RakeHead3",
+    "original": "Short Bat - Rake-Head III",
+    "translation": "短棒 - 耙头加固 III",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_RakeHead4",
+    "original": "Short Bat - Rake-Head IV",
+    "translation": "短棒 - 耙头加固 IV",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_RakeHead5",
+    "original": "Short Bat - Rake-Head V",
+    "translation": "短棒 - 耙头加固 V",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_RakeHead6",
+    "original": "Short Bat - Rake-Head VI",
+    "translation": "短棒 - 耙头加固 VI",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_RakeHeadMaterial",
+    "original": "Short Bat - Rake-Head (Material)",
+    "translation": "短棒 - 耙头 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_Sawblade2",
+    "original": "Sawblade Short Bat II",
+    "translation": "短棒 - 锯片 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_Sawblade3",
+    "original": "Sawblade Short Bat III",
+    "translation": "短棒 - 锯片 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_Sawblade4",
+    "original": "Sawblade Short Bat IV",
+    "translation": "短棒 - 锯片 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_Sawblade5",
+    "original": "Sawblade Short Bat V",
+    "translation": "短棒 - 锯片 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_Sawblade6",
+    "original": "Sawblade Short Bat VI",
+    "translation": "短棒 - 锯片 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortBat_SawbladeMaterial",
+    "original": "Sawblade Short Bat (Material)",
+    "translation": "短棒 - 锯片 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortSword2",
+    "original": "Shortsword II",
+    "translation": "短剑 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortSword3",
+    "original": "Shortsword III",
+    "translation": "短剑 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortSword4",
+    "original": "Shortsword IV",
+    "translation": "短剑 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortSword5",
+    "original": "Shortsword V",
+    "translation": "短剑 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortSword6",
+    "original": "Shortsword VI",
+    "translation": "短剑 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortSwordMaterial",
+    "original": "Shortsword (Material)",
+    "translation": "短剑 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortSword_Scrap2",
+    "original": "Scrap Metal Shortsword II",
+    "translation": "废料短剑 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortSword_Scrap3",
+    "original": "Scrap Metal Shortsword III",
+    "translation": "废料短剑 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortSword_Scrap4",
+    "original": "Scrap Metal Shortsword IV",
+    "translation": "废料短剑 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortSword_Scrap5",
+    "original": "Scrap Metal Shortsword V",
+    "translation": "废料短剑 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortSword_Scrap6",
+    "original": "Scrap Metal Shortsword VI",
+    "translation": "废料短剑 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShortSword_ScrapMaterial",
+    "original": "Scrap Metal Shortsword (Material)",
+    "translation": "废金属短剑 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Shovel2",
+    "original": "Spade II",
+    "translation": "铲子 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Shovel3",
+    "original": "Spade III",
+    "translation": "铲子 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Shovel4",
+    "original": "Spade IV",
+    "translation": "铲子 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Shovel5",
+    "original": "Spade V",
+    "translation": "铲子 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Shovel6",
+    "original": "Spade VI",
+    "translation": "铲子 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.ShovelMaterial",
+    "original": "Spade (Material)",
+    "translation": "铲子 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Sledgehammer2",
+    "original": "Sledgehammer II",
+    "translation": "大锤 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Sledgehammer3",
+    "original": "Sledgehammer III",
+    "translation": "大锤 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Sledgehammer4",
+    "original": "Sledgehammer IV",
+    "translation": "大锤 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Sledgehammer5",
+    "original": "Sledgehammer V",
+    "translation": "大锤 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Sledgehammer6",
+    "original": "Sledgehammer VI",
+    "translation": "大锤 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SledgehammerMaterial",
+    "original": "Sledgehammer (Material)",
+    "translation": "大锤 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SmallKnife2",
+    "original": "Small Knife II",
+    "translation": "小刀 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SmallKnife3",
+    "original": "Small Knife III",
+    "translation": "小刀 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SmallKnife4",
+    "original": "Small Knife IV",
+    "translation": "小刀 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SmallKnife5",
+    "original": "Small Knife V",
+    "translation": "小刀 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SmallKnife6",
+    "original": "Small Knife VI",
+    "translation": "小刀 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SmallKnifeMaterial",
+    "original": "Small Knife (Material)",
+    "translation": "小刀 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SmithingHammer2",
+    "original": "Smithing Hammer II",
+    "translation": "钉刺短棒 II",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SmithingHammer3",
+    "original": "Smithing Hammer III",
+    "translation": "钉刺短棒 III",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SmithingHammer4",
+    "original": "Smithing Hammer IV",
+    "translation": "钉刺短棒 IV",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SmithingHammer5",
+    "original": "Smithing Hammer V",
+    "translation": "钉刺短棒 V",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SmithingHammer6",
+    "original": "Smithing Hammer VI",
+    "translation": "钉刺短棒 VI",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SmithingHammerMaterial",
+    "original": "Smithing Hammer (Material)",
+    "translation": "锻造锤 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SnowShovel2",
+    "original": "Snow Shovel II",
+    "translation": "雪铲 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SnowShovel3",
+    "original": "Snow Shovel III",
+    "translation": "雪铲 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SnowShovel4",
+    "original": "Snow Shovel IV",
+    "translation": "雪铲 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SnowShovel5",
+    "original": "Snow Shovel V",
+    "translation": "雪铲 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SnowShovel6",
+    "original": "Snow Shovel VI",
+    "translation": "雪铲 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SnowShovelMaterial",
+    "original": "Snow Shovel (Material)",
+    "translation": "雪铲 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpadeWood2",
+    "original": "Wooden Spade II",
+    "translation": "木铲 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpadeWood3",
+    "original": "Wooden Spade III",
+    "translation": "木铲 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpadeWood4",
+    "original": "Wooden Spade IV",
+    "translation": "木铲 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpadeWood5",
+    "original": "Wooden Spade V",
+    "translation": "木铲 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpadeWood6",
+    "original": "Wooden Spade VI",
+    "translation": "木铲 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpadeWoodMaterial",
+    "original": "Wooden Spade (Material)",
+    "translation": "木铲 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearCrafted2",
+    "original": "Wooden Spear II",
+    "translation": "木制长矛 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearCrafted3",
+    "original": "Wooden Spear III",
+    "translation": "木制长矛 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearCrafted4",
+    "original": "Wooden Spear IV",
+    "translation": "木制长矛 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearCrafted5",
+    "original": "Wooden Spear V",
+    "translation": "木制长矛 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearCrafted6",
+    "original": "Wooden Spear VI",
+    "translation": "木制长矛 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearCraftedFireHardened2",
+    "original": "Fire Hardened Wooden Spear II",
+    "translation": "火硬化木制长矛 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearCraftedFireHardened3",
+    "original": "Fire Hardened Wooden Spear III",
+    "translation": "火硬化木制长矛 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearCraftedFireHardened4",
+    "original": "Fire Hardened Wooden Spear IV",
+    "translation": "火硬化木制长矛 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearCraftedFireHardened5",
+    "original": "Fire Hardened Wooden Spear V",
+    "translation": "火硬化木制长矛 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearCraftedFireHardened6",
+    "original": "Fire Hardened Wooden Spear VI",
+    "translation": "火硬化木制长矛 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearCraftedFireHardenedMaterial",
+    "original": "Fire Hardened Wooden Spear (Material)",
+    "translation": "火硬化木矛 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearCraftedMaterial",
+    "original": "Wooden Spear (Material)",
+    "translation": "木矛 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearCrude2",
+    "original": "Crude Spear II",
+    "translation": "粗糙长矛 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearCrude3",
+    "original": "Crude Spear III",
+    "translation": "粗糙长矛 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearCrude4",
+    "original": "Crude Spear IV",
+    "translation": "粗糙长矛 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearCrude5",
+    "original": "Crude Spear V",
+    "translation": "粗糙长矛 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearCrude6",
+    "original": "Crude Spear VI",
+    "translation": "粗糙长矛 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearCrudeLong2",
+    "original": "Long Crude Spear II",
+    "translation": "长柄粗糙长矛 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearCrudeLong3",
+    "original": "Long Crude Spear III",
+    "translation": "长柄粗糙长矛 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearCrudeLong4",
+    "original": "Long Crude Spear IV",
+    "translation": "长柄粗糙长矛 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearCrudeLong5",
+    "original": "Long Crude Spear V",
+    "translation": "长柄粗糙长矛 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearCrudeLong6",
+    "original": "Long Crude Spear VI",
+    "translation": "长柄粗糙长矛 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearCrudeLongMaterial",
+    "original": "Long Crude Spear (Material)",
+    "translation": "长粗糙矛 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearCrudeMaterial",
+    "original": "Crude Spear (Material)",
+    "translation": "粗糙矛 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearFightingKnife2",
+    "original": "Spear with Fighting Knife II",
+    "translation": "战斗刀长矛 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearFightingKnife3",
+    "original": "Spear with Fighting Knife III",
+    "translation": "战斗刀长矛 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearFightingKnife4",
+    "original": "Spear with Fighting Knife IV",
+    "translation": "战斗刀长矛 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearFightingKnife5",
+    "original": "Spear with Fighting Knife V",
+    "translation": "战斗刀长矛 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearFightingKnife6",
+    "original": "Spear with Fighting Knife VI",
+    "translation": "战斗刀长矛 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearFightingKnifeMaterial",
+    "original": "Spear with Fighting Knife (Material)",
+    "translation": "带战斗刀的矛 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearGlass2",
+    "original": "Glass Spear II",
+    "translation": "玻璃长矛 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearGlass3",
+    "original": "Glass Spear III",
+    "translation": "玻璃长矛 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearGlass4",
+    "original": "Glass Spear IV",
+    "translation": "玻璃长矛 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearGlass5",
+    "original": "Glass Spear V",
+    "translation": "玻璃长矛 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearGlass6",
+    "original": "Glass Spear VI",
+    "translation": "玻璃长矛 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearGlassMaterial",
+    "original": "Glass Spear (Material)",
+    "translation": "玻璃矛 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearHandFork2",
+    "original": "Spear with Hand Fork II",
+    "translation": "手叉长矛 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearHandFork3",
+    "original": "Spear with Hand Fork III",
+    "translation": "手叉长矛 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearHandFork4",
+    "original": "Spear with Hand Fork IV",
+    "translation": "手叉长矛 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearHandFork5",
+    "original": "Spear with Hand Fork V",
+    "translation": "手叉长矛 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearHandFork6",
+    "original": "Spear with Hand Fork VI",
+    "translation": "手叉长矛 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearHandForkMaterial",
+    "original": "Spear with Hand Fork (Material)",
+    "translation": "带手叉的矛 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearHuntingKnife2",
+    "original": "Spear with Hunting Knife II",
+    "translation": "猎刀长矛 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearHuntingKnife3",
+    "original": "Spear with Hunting Knife III",
+    "translation": "猎刀长矛 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearHuntingKnife4",
+    "original": "Spear with Hunting Knife IV",
+    "translation": "猎刀长矛 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearHuntingKnife5",
+    "original": "Spear with Hunting Knife V",
+    "translation": "猎刀长矛 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearHuntingKnife6",
+    "original": "Spear with Hunting Knife VI",
+    "translation": "猎刀长矛 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearHuntingKnifeMaterial",
+    "original": "Spear with Hunting Knife (Material)",
+    "translation": "带猎刀的矛 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearKnife2",
+    "original": "Spear with Kitchen Knife II",
+    "translation": "厨房刀长矛 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearKnife3",
+    "original": "Spear with Kitchen Knife III",
+    "translation": "厨房刀长矛 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearKnife4",
+    "original": "Spear with Kitchen Knife IV",
+    "translation": "厨房刀长矛 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearKnife5",
+    "original": "Spear with Kitchen Knife V",
+    "translation": "厨房刀长矛 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearKnife6",
+    "original": "Spear with Kitchen Knife VI",
+    "translation": "厨房刀长矛 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearKnifeMaterial",
+    "original": "Spear with Kitchen Knife (Material)",
+    "translation": "带厨房刀的矛 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearKnifeSmall2",
+    "original": "Spear with Small Knife II",
+    "translation": "小刀长矛 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearKnifeSmall3",
+    "original": "Spear with Small Knife III",
+    "translation": "小刀长矛 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearKnifeSmall4",
+    "original": "Spear with Small Knife IV",
+    "translation": "小刀长矛 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearKnifeSmall5",
+    "original": "Spear with Small Knife V",
+    "translation": "小刀长矛 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearKnifeSmall6",
+    "original": "Spear with Small Knife VI",
+    "translation": "小刀长矛 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearKnifeSmallMaterial",
+    "original": "Spear with Small Knife (Material)",
+    "translation": "带小刀的矛 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearLargeKnife2",
+    "original": "Spear with Large Knife II",
+    "translation": "大刀长矛 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearLargeKnife3",
+    "original": "Spear with Large Knife III",
+    "translation": "大刀长矛 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearLargeKnife4",
+    "original": "Spear with Large Knife IV",
+    "translation": "大刀长矛 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearLargeKnife5",
+    "original": "Spear with Large Knife V",
+    "translation": "大刀长矛 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearLargeKnife6",
+    "original": "Spear with Large Knife VI",
+    "translation": "大刀长矛 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearLargeKnifeMaterial",
+    "original": "Spear with Large Knife (Material)",
+    "translation": "带大刀的矛 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearLong2",
+    "original": "Long Spear II",
+    "translation": "长柄长矛 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearLong3",
+    "original": "Long Spear III",
+    "translation": "长柄长矛 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearLong4",
+    "original": "Long Spear IV",
+    "translation": "长柄长矛 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearLong5",
+    "original": "Long Spear V",
+    "translation": "长柄长矛 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearLong6",
+    "original": "Long Spear VI",
+    "translation": "长柄长矛 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearLongMaterial",
+    "original": "Long Spear (Material)",
+    "translation": "长矛 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearScissors2",
+    "original": "Spear with Scissors II",
+    "translation": "剪刀长矛 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearScissors3",
+    "original": "Spear with Scissors III",
+    "translation": "剪刀长矛 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearScissors4",
+    "original": "Spear with Scissors IV",
+    "translation": "剪刀长矛 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearScissors5",
+    "original": "Spear with Scissors V",
+    "translation": "剪刀长矛 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearScissors6",
+    "original": "Spear with Scissors VI",
+    "translation": "剪刀长矛 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearScissorsMaterial",
+    "original": "Spear with Scissors (Material)",
+    "translation": "带剪刀的矛 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearScrapKnife2",
+    "original": "Spear with Scrap Knife II",
+    "translation": "废料刀长矛 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearScrapKnife3",
+    "original": "Spear with Scrap Knife III",
+    "translation": "废料刀长矛 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearScrapKnife4",
+    "original": "Spear with Scrap Knife IV",
+    "translation": "废料刀长矛 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearScrapKnife5",
+    "original": "Spear with Scrap Knife V",
+    "translation": "废料刀长矛 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearScrapKnife6",
+    "original": "Spear with Scrap Knife VI",
+    "translation": "废料刀长矛 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearScrapKnifeMaterial",
+    "original": "Spear with Scrap Knife (Material)",
+    "translation": "带废金属刀的矛 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearScrewdriver2",
+    "original": "Spear with Screwdriver II",
+    "translation": "螺丝刀长矛 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearScrewdriver3",
+    "original": "Spear with Screwdriver III",
+    "translation": "螺丝刀长矛 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearScrewdriver4",
+    "original": "Spear with Screwdriver IV",
+    "translation": "螺丝刀长矛 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearScrewdriver5",
+    "original": "Spear with Screwdriver V",
+    "translation": "螺丝刀长矛 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearScrewdriver6",
+    "original": "Spear with Screwdriver VI",
+    "translation": "螺丝刀长矛 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearScrewdriverMaterial",
+    "original": "Spear with Screwdriver (Material)",
+    "translation": "带螺丝刀的矛 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearShort2",
+    "original": "Spear II",
+    "translation": "短柄长矛 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearShort3",
+    "original": "Spear III",
+    "translation": "短柄长矛 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearShort4",
+    "original": "Spear IV",
+    "translation": "短柄长矛 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearShort5",
+    "original": "Spear V",
+    "translation": "短柄长矛 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearShort6",
+    "original": "Spear VI",
+    "translation": "短柄长矛 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearShortMaterial",
+    "original": "Spear (Material)",
+    "translation": "短矛 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearSteakKnife2",
+    "original": "Spear with Steak Knife II",
+    "translation": "牛排刀长矛 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearSteakKnife3",
+    "original": "Spear with Steak Knife III",
+    "translation": "牛排刀长矛 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearSteakKnife4",
+    "original": "Spear with Steak Knife IV",
+    "translation": "牛排刀长矛 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearSteakKnife5",
+    "original": "Spear with Steak Knife V",
+    "translation": "牛排刀长矛 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearSteakKnife6",
+    "original": "Spear with Steak Knife VI",
+    "translation": "牛排刀长矛 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearSteakKnifeMaterial",
+    "original": "Spear with Steak Knife (Material)",
+    "translation": "带牛排刀的矛 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearStone2",
+    "original": "Stone Spear II",
+    "translation": "石制长矛 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearStone3",
+    "original": "Stone Spear III",
+    "translation": "石制长矛 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearStone4",
+    "original": "Stone Spear IV",
+    "translation": "石制长矛 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearStone5",
+    "original": "Stone Spear V",
+    "translation": "石制长矛 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearStone6",
+    "original": "Stone Spear VI",
+    "translation": "石制长矛 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearStoneLong2",
+    "original": "Long Stone Spear II",
+    "translation": "长柄石制长矛 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearStoneLong3",
+    "original": "Long Stone Spear III",
+    "translation": "长柄石制长矛 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearStoneLong4",
+    "original": "Long Stone Spear IV",
+    "translation": "长柄石制长矛 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearStoneLong5",
+    "original": "Long Stone Spear V",
+    "translation": "长柄石制长矛 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearStoneLong6",
+    "original": "Long Stone Spear VI",
+    "translation": "长柄石制长矛 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearStoneLongMaterial",
+    "original": "Long Stone Spear (Material)",
+    "translation": "长石矛 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpearStoneMaterial",
+    "original": "Stone Spear (Material)",
+    "translation": "石矛 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Spear_Bone2",
+    "original": "Bone Spear II",
+    "translation": "骨制长矛 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Spear_Bone3",
+    "original": "Bone Spear III",
+    "translation": "骨制长矛 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Spear_Bone4",
+    "original": "Bone Spear IV",
+    "translation": "骨制长矛 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Spear_Bone5",
+    "original": "Bone Spear V",
+    "translation": "骨制长矛 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Spear_Bone6",
+    "original": "Bone Spear VI",
+    "translation": "骨制长矛 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Spear_BoneLong2",
+    "original": "Long Bone Spear II",
+    "translation": "长柄骨制长矛 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Spear_BoneLong3",
+    "original": "Long Bone Spear III",
+    "translation": "长柄骨制长矛 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Spear_BoneLong4",
+    "original": "Long Bone Spear IV",
+    "translation": "长柄骨制长矛 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Spear_BoneLong5",
+    "original": "Long Bone Spear V",
+    "translation": "长柄骨制长矛 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Spear_BoneLong6",
+    "original": "Long Bone Spear VI",
+    "translation": "长柄骨制长矛 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Spear_BoneLongMaterial",
+    "original": "Long Bone Spear (Material)",
+    "translation": "长骨矛 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Spear_BoneMaterial",
+    "original": "Bone Spear (Material)",
+    "translation": "骨矛 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Spear_Plunger2",
+    "original": "Plunger Spear II",
+    "translation": "皮搋子长矛 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Spear_Plunger3",
+    "original": "Plunger Spear III",
+    "translation": "皮搋子长矛 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Spear_Plunger4",
+    "original": "Plunger Spear IV",
+    "translation": "皮搋子长矛 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Spear_Plunger5",
+    "original": "Plunger Spear V",
+    "translation": "皮搋子长矛 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Spear_Plunger6",
+    "original": "Plunger Spear VI",
+    "translation": "皮搋子长矛 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Spear_PlungerMaterial",
+    "original": "Plunger Spear (Material)",
+    "translation": "皮搋子矛 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpikedShortBat2",
+    "original": "Spiked Short Bat II",
+    "translation": "锻造锤 II",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpikedShortBat3",
+    "original": "Spiked Short Bat III",
+    "translation": "锻造锤 III",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpikedShortBat4",
+    "original": "Spiked Short Bat IV",
+    "translation": "锻造锤 IV",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpikedShortBat5",
+    "original": "Spiked Short Bat V",
+    "translation": "锻造锤 V",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpikedShortBat6",
+    "original": "Spiked Short Bat VI",
+    "translation": "锻造锤 VI",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SpikedShortBatMaterial",
+    "original": "Spiked Short Bat (Material)",
+    "translation": "尖刺短棒 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SteakKnife2",
+    "original": "Steak Knife II",
+    "translation": "牛排刀 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SteakKnife3",
+    "original": "Steak Knife III",
+    "translation": "牛排刀 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SteakKnife4",
+    "original": "Steak Knife IV",
+    "translation": "牛排刀 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SteakKnife5",
+    "original": "Steak Knife V",
+    "translation": "牛排刀 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SteakKnife6",
+    "original": "Steak Knife VI",
+    "translation": "牛排刀 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SteakKnifeMaterial",
+    "original": "Steak Knife (Material)",
+    "translation": "牛排刀 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.StoneAxeLarge2",
+    "original": "Large Stone Axe II",
+    "translation": "大型石斧 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.StoneAxeLarge3",
+    "original": "Large Stone Axe III",
+    "translation": "大型石斧 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.StoneAxeLarge4",
+    "original": "Large Stone Axe IV",
+    "translation": "大型石斧 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.StoneAxeLarge5",
+    "original": "Large Stone Axe V",
+    "translation": "大型石斧 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.StoneAxeLarge6",
+    "original": "Large Stone Axe VI",
+    "translation": "大型石斧 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.StoneAxeLargeMaterial",
+    "original": "Large Stone Axe (Material)",
+    "translation": "大型石斧 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.StoneMaul2",
+    "original": "Stone Maul II",
+    "translation": "石锤 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.StoneMaul3",
+    "original": "Stone Maul III",
+    "translation": "石锤 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.StoneMaul4",
+    "original": "Stone Maul IV",
+    "translation": "石锤 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.StoneMaul5",
+    "original": "Stone Maul V",
+    "translation": "石锤 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.StoneMaul6",
+    "original": "Stone Maul VI",
+    "translation": "石锤 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.StoneMaulMaterial",
+    "original": "Stone Maul (Material)",
+    "translation": "石锤 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SwitchKnife2",
+    "original": "Switchblade II",
+    "translation": "弹簧刀 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SwitchKnife3",
+    "original": "Switchblade III",
+    "translation": "弹簧刀 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SwitchKnife4",
+    "original": "Switchblade IV",
+    "translation": "弹簧刀 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SwitchKnife5",
+    "original": "Switchblade V",
+    "translation": "弹簧刀 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SwitchKnife6",
+    "original": "Switchblade VI",
+    "translation": "弹簧刀 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SwitchKnifeMaterial",
+    "original": "Switchblade (Material)",
+    "translation": "弹簧刀 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Sword2",
+    "original": "Sword II",
+    "translation": "长剑 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Sword3",
+    "original": "Sword III",
+    "translation": "长剑 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Sword4",
+    "original": "Sword IV",
+    "translation": "长剑 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Sword5",
+    "original": "Sword V",
+    "translation": "长剑 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Sword6",
+    "original": "Sword VI",
+    "translation": "长剑 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.SwordMaterial",
+    "original": "Sword (Material)",
+    "translation": "剑 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Sword_Scrap2",
+    "original": "Scrap Metal Sword II",
+    "translation": "废料长剑 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Sword_Scrap3",
+    "original": "Scrap Metal Sword III",
+    "translation": "废料长剑 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Sword_Scrap4",
+    "original": "Scrap Metal Sword IV",
+    "translation": "废料长剑 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Sword_Scrap5",
+    "original": "Scrap Metal Sword V",
+    "translation": "废料长剑 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Sword_Scrap6",
+    "original": "Scrap Metal Sword VI",
+    "translation": "废料长剑 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Sword_ScrapMaterial",
+    "original": "Scrap Metal Sword (Material)",
+    "translation": "废金属剑 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.TennisRacket2",
+    "original": "Tennis Racke II",
+    "translation": "网球拍 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.TennisRacket3",
+    "original": "Tennis Racke III",
+    "translation": "网球拍 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.TennisRacket4",
+    "original": "Tennis Racke IV",
+    "translation": "网球拍 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.TennisRacket5",
+    "original": "Tennis Racke V",
+    "translation": "网球拍 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.TennisRacket6",
+    "original": "Tennis Racke VI",
+    "translation": "网球拍 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.TennisRacketMaterial",
+    "original": "Tennis Racke (Material)",
+    "translation": "网球拍 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.TreeBranch_Bone2",
+    "original": "Tree Branch - Bone-Spiked II",
+    "translation": "树枝 - 骨刺 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.TreeBranch_Bone3",
+    "original": "Tree Branch - Bone-Spiked III",
+    "translation": "树枝 - 骨刺 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.TreeBranch_Bone4",
+    "original": "Tree Branch - Bone-Spiked IV",
+    "translation": "树枝 - 骨刺 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.TreeBranch_Bone5",
+    "original": "Tree Branch - Bone-Spiked V",
+    "translation": "树枝 - 骨刺 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.TreeBranch_Bone6",
+    "original": "Tree Branch - Bone-Spiked VI",
+    "translation": "树枝 - 骨刺 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.TreeBranch_BoneMaterial",
+    "original": "Tree Branch - Bone-Spiked (Material)",
+    "translation": "树枝 - 骨刺 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.TreeBranch_Railspike2",
+    "original": "Tree Branch - Railspike II",
+    "translation": "树枝 - 道钉 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.TreeBranch_Railspike3",
+    "original": "Tree Branch - Railspike III",
+    "translation": "树枝 - 道钉 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.TreeBranch_Railspike4",
+    "original": "Tree Branch - Railspike IV",
+    "translation": "树枝 - 道钉 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.TreeBranch_Railspike5",
+    "original": "Tree Branch - Railspike V",
+    "translation": "树枝 - 道钉 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.TreeBranch_Railspike6",
+    "original": "Tree Branch - Railspike VI",
+    "translation": "树枝 - 道钉 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.TreeBranch_RailspikeMaterial",
+    "original": "Tree Branch - Railspike (Material)",
+    "translation": "树枝 - 道钉 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.WoodAxe2",
+    "original": "Wood Axe II",
+    "translation": "木斧 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.WoodAxe3",
+    "original": "Wood Axe III",
+    "translation": "木斧 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.WoodAxe4",
+    "original": "Wood Axe IV",
+    "translation": "木斧 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.WoodAxe5",
+    "original": "Wood Axe V",
+    "translation": "木斧 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.WoodAxe6",
+    "original": "Wood Axe VI",
+    "translation": "木斧 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.WoodAxeMaterial",
+    "original": "Wood Axe (Material)",
+    "translation": "木斧 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.WoodenMallet2",
+    "original": "Wooden Mallet II",
+    "translation": "木槌 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.WoodenMallet3",
+    "original": "Wooden Mallet III",
+    "translation": "木槌 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.WoodenMallet4",
+    "original": "Wooden Mallet IV",
+    "translation": "木槌 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.WoodenMallet5",
+    "original": "Wooden Mallet V",
+    "translation": "木槌 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.WoodenMallet6",
+    "original": "Wooden Mallet VI",
+    "translation": "木槌 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.WoodenMalletMaterial",
+    "original": "Wooden Mallet (Material)",
+    "translation": "木槌 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Wrench2",
+    "original": "Wrench II",
+    "translation": "扳手 II",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Wrench3",
+    "original": "Wrench III",
+    "translation": "扳手 III",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Wrench4",
+    "original": "Wrench IV",
+    "translation": "扳手 IV",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Wrench5",
+    "original": "Wrench V",
+    "translation": "扳手 V",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.Wrench6",
+    "original": "Wrench VI",
+    "translation": "扳手 VI",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WU.WrenchMaterial",
+    "original": "Wrench (Material)",
+    "translation": "扳手 (材料)",
+    "stage": 1
+  },
+  {
+    "key": "MakeAxeII",
+    "original": "Make Axe II",
+    "translation": "制作斧头 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "MakeAxeIII",
+    "original": "Make Axe III",
+    "translation": "制作斧头 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "MakeAxeIV",
+    "original": "Make Axe IV",
+    "translation": "制作斧头 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "MakeAxeV",
+    "original": "Make Axe V",
+    "translation": "制作斧头 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "MakeAxeVI",
+    "original": "Make Axe VI",
+    "translation": "制作斧头 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "MakeBluntII",
+    "original": "Make Blunt II",
+    "translation": "制作钝器 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "MakeBluntIII",
+    "original": "Make Blunt III",
+    "translation": "制作钝器 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "MakeBluntIV",
+    "original": "Make Blunt IV",
+    "translation": "制作钝器 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "MakeBluntV",
+    "original": "Make Blunt V",
+    "translation": "制作钝器 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "MakeBluntVI",
+    "original": "Make Blunt VI",
+    "translation": "制作钝器 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "MakeHammerII",
+    "original": "Make Hammer II",
+    "translation": "制作锤子 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "MakeHammerIII",
+    "original": "Make Hammer III",
+    "translation": "制作锤子 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "MakeHammerIV",
+    "original": "Make Hammer IV",
+    "translation": "制作锤子 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "MakeHammerV",
+    "original": "Make Hammer V",
+    "translation": "制作锤子 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "MakeHammerVI",
+    "original": "Make Hammer VI",
+    "translation": "制作锤子 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "MakeLongBladeII",
+    "original": "Make Long Blade II",
+    "translation": "制作长刃 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "MakeLongBladeIII",
+    "original": "Make Long Blade III",
+    "translation": "制作长刃 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "MakeLongBladeIV",
+    "original": "Make Long Blade IV",
+    "translation": "制作长刃 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "MakeLongBladeV",
+    "original": "Make Long Blade V",
+    "translation": "制作长刃 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "MakeLongBladeVI",
+    "original": "Make Long Blade VI",
+    "translation": "制作长刃 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "MakeMaterial",
+    "original": "Make Material",
+    "translation": "制作材料",
+    "stage": 1
+  },
+  {
+    "key": "MakeSmallBladeII",
+    "original": "Make Short Blade II",
+    "translation": "制作短刃 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "MakeSmallBladeIII",
+    "original": "Make Short Blade III",
+    "translation": "制作短刃 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "MakeSmallBladeIV",
+    "original": "Make Short Blade IV",
+    "translation": "制作短刃 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "MakeSmallBladeV",
+    "original": "Make Short Blade V",
+    "translation": "制作短刃 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "MakeSmallBladeVI",
+    "original": "Make Short Blade VI",
+    "translation": "制作短刃 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "MakeSmallBluntII",
+    "original": "Make Short Blunt II",
+    "translation": "制作短钝器 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "MakeSmallBluntIII",
+    "original": "Make Short Blunt III",
+    "translation": "制作短钝器 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "MakeSmallBluntIV",
+    "original": "Make Short Blunt IV",
+    "translation": "制作短钝器 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "MakeSmallBluntV",
+    "original": "Make Short Blunt V",
+    "translation": "制作短钝器 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "MakeSmallBluntVI",
+    "original": "Make Short Blunt VI",
+    "translation": "制作短钝器 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "MakeSpearII",
+    "original": "Make Spear II",
+    "translation": "制作长矛 II (2)",
+    "stage": 1
+  },
+  {
+    "key": "MakeSpearIII",
+    "original": "Make Spear III",
+    "translation": "制作长矛 III (3)",
+    "stage": 1
+  },
+  {
+    "key": "MakeSpearIV",
+    "original": "Make Spear IV",
+    "translation": "制作长矛 IV (4)",
+    "stage": 1
+  },
+  {
+    "key": "MakeSpearV",
+    "original": "Make Spear V",
+    "translation": "制作长矛 V (5)",
+    "stage": 1
+  },
+  {
+    "key": "MakeSpearVI",
+    "original": "Make Spear VI",
+    "translation": "制作长矛 VI (6)",
+    "stage": 1
+  },
+  {
+    "key": "MakeTierMaterial",
+    "original": "Convert Upgraded Weapons to Materials",
+    "translation": "将升级武器转换为材料",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeAxeII",
+    "original": "Make Axe II",
+    "translation": "制作斧 II",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeAxeIII",
+    "original": "Make Axe III",
+    "translation": "制作斧 III",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeAxeIV",
+    "original": "Make Axe IV",
+    "translation": "制作斧 IV",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeAxeV",
+    "original": "Make Axe V",
+    "translation": "制作斧 V",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeAxeVI",
+    "original": "Make Axe VI",
+    "translation": "制作斧 VI",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBluntII",
+    "original": "Make Blunt II",
+    "translation": "制作钝器 II",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBluntIII",
+    "original": "Make Blunt III",
+    "translation": "制作钝器 III",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBluntIV",
+    "original": "Make Blunt IV",
+    "translation": "制作钝器 IV",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBluntV",
+    "original": "Make Blunt V",
+    "translation": "制作钝器 V",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBluntVI",
+    "original": "Make Blunt VI",
+    "translation": "制作钝器 VI",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeHammerII",
+    "original": "Make Hammer II",
+    "translation": "制作锤 II",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeHammerIII",
+    "original": "Make Hammer III",
+    "translation": "制作锤 III",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeHammerIV",
+    "original": "Make Hammer IV",
+    "translation": "制作锤 IV",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeHammerV",
+    "original": "Make Hammer V",
+    "translation": "制作锤 V",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeHammerVI",
+    "original": "Make Hammer VI",
+    "translation": "制作锤 VI",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeLongBladeII",
+    "original": "Make Long Blade II",
+    "translation": "制作长刃武器 II",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeLongBladeIII",
+    "original": "Make Long Blade III",
+    "translation": "制作长刃武器 III",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeLongBladeIV",
+    "original": "Make Long Blade IV",
+    "translation": "制作长刃武器 IV",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeLongBladeV",
+    "original": "Make Long Blade V",
+    "translation": "制作长刃武器 V",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeLongBladeVI",
+    "original": "Make Long Blade VI",
+    "translation": "制作长刃武器 VI",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeMaterial",
+    "original": "Make Material",
+    "translation": "制作材料",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSmallBladeII",
+    "original": "Make Small Blade II",
+    "translation": "制作短刃武器 II",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSmallBladeIII",
+    "original": "Make Small Blade III",
+    "translation": "制作短刃武器 III",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSmallBladeIV",
+    "original": "Make Small Blade IV",
+    "translation": "制作短刃武器 IV",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSmallBladeV",
+    "original": "Make Small Blade V",
+    "translation": "制作短刃武器 V",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSmallBladeVI",
+    "original": "Make Small Blade VI",
+    "translation": "制作短刃武器 VI",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSmallBluntII",
+    "original": "Make Small Blunt II",
+    "translation": "制作小型钝器 II",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSmallBluntIII",
+    "original": "Make Small Blunt III",
+    "translation": "制作小型钝器 III",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSmallBluntIV",
+    "original": "Make Small Blunt IV",
+    "translation": "制作小型钝器 IV",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSmallBluntV",
+    "original": "Make Small Blunt V",
+    "translation": "制作小型钝器 V",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSmallBluntVI",
+    "original": "Make Small Blunt VI",
+    "translation": "制作小型钝器 VI",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSpearII",
+    "original": "Make Spear II",
+    "translation": "制作长矛 II",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSpearIII",
+    "original": "Make Spear III",
+    "translation": "制作长矛 III",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSpearIV",
+    "original": "Make Spear IV",
+    "translation": "制作长矛 IV",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSpearV",
+    "original": "Make Spear V",
+    "translation": "制作长矛 V",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSpearVI",
+    "original": "Make Spear VI",
+    "translation": "制作长矛 VI",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeTierMaterial",
+    "original": "Make Tier Material",
+    "translation": "制作升级材料",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MeleeWeaponUpgrade",
+    "original": "Melee Weapon Upgrade",
+    "translation": "近战武器升级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MeleeWeaponUpgrade_VICondition",
+    "original": "VI Tier Weapon Durability Modification",
+    "translation": "VI 级武器耐久度调整",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MeleeWeaponUpgrade_VIConditionValue",
+    "original": "VI Tier Weapon Durability Value",
+    "translation": "VI 级武器耐久度值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MeleeWeaponUpgrade_VICondition_tooltip",
+    "original": "When enabled, it changes the durability of VI-tier weapons.",
+    "translation": "启用后，将调整 VI 级武器的耐久度。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_TierMaterial",
+    "original": "Converts used upgrade materials back into resources.",
+    "translation": "将使用过的升级材料转换回资源。",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_MeleeWeaponUpgrade",
+    "original": "MeleeWeaponUpgrade",
+    "translation": "",
+    "stage": 0
+  }
+]

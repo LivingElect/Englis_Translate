@@ -1,0 +1,62 @@
+[
+  {
+    "key": "Sandbox_UndyingZombies_MaxRezTime",
+    "original": "Max Revival time(hours)",
+    "translation": "最大复活时间 (小时)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UndyingZombies_MaxRezTime_tooltip",
+    "original": "THE MAXIMUM NUMBER OF IN-GAME HOURS THAT CAN PASS BEFORE A ZOMBIE REVIVES. \\nFOR EXAMPLE, IF MIN REVIVAL TIME IS 5 AND MAX REVIVAL TIME IS 20, THE ZOMBIE WILL REVIVE BETWEEN 5 AND 20 HOURS.\\n !!!!THIS VALUE ONLY WORKS IF RANDOM MODE ENABLED!!!!",
+    "translation": "僵尸复活前可能经过的最大游戏内小时数. <br> 例如, 如果最小复活时间为 5, 最大复活时间为 20, 僵尸将在 5 到 20 小时之间复活. <br> !!!!此设置仅在启用随机模式时生效!!!!",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UndyingZombies_MinRezTime",
+    "original": "Min Revival time(hours)",
+    "translation": "最小复活时间 (小时)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UndyingZombies_MinRezTime_tooltip",
+    "original": "THE MINIMUM NUMBER OF IN-GAME HOURS THAT MUST PASS BEFORE A ZOMBIE CAN REVIVE. \\nFOR EXAMPLE, IF SET TO 5, AND MAX REVIVAL TIME IS 20, THE ZOMBIE WILL REVIVE BETWEEN 5 AND 20 HOURS.\\n !!!!THIS VALUE ONLY WORKS IF RANDOM MODE ENABLED!!!!",
+    "translation": "僵尸复活前必须经过的最小游戏内小时数. <br> 例如, 如果设置为 5, 最大复活时间为 20, 僵尸将在 5 到 20 小时之间复活. <br> !!!!此设置仅在启用随机模式时生效!!!!",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UndyingZombies_RandomMode",
+    "original": "Random Mode",
+    "translation": "随机模式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UndyingZombies_RandomMode_tooltip",
+    "original": "IF ENABLED, THE VALUE OF FIXED REVIVAL TIME IS IGNORED AND INSTEAD MIN/MAX REVIVAL TIME SETTINGS ARE USED.",
+    "translation": "如果启用, 固定复活时间的设置将被忽略, 转而使用最小 / 最大复活时间设置.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UndyingZombies_ReanimateChance",
+    "original": "Revival Chance (%)",
+    "translation": "复活几率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UndyingZombies_ReanimateChance_tooltip",
+    "original": "THE CHANCE THAT A ZOMBIE WILL REVIVE. \\nFOR EXAMPLE, IF SET TO 40%, THERE IS A 40% CHANCE THE ZOMBIE WILL REVIVE AND A 60% CHANCE IT WILL REMAIN DEAD.",
+    "translation": "僵尸复活的概率. <br> 例如, 如果设置为 40%, 僵尸有 40% 的几率复活, 60% 的几率保持死亡状态.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UndyingZombies_RezSpeed",
+    "original": "Fixed Revival Time(hours)",
+    "translation": "固定复活时间 (小时)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UndyingZombies_RezSpeed_tooltip",
+    "original": "Set the number of in-game hours before a zombie revives. \\n****IF RANDOM MODE IS ENABLED, THIS VALUE IS IGNORED**** \\n!!!!AND ONLY MIN/MAX REVIVAL TIME SETTINGS WILL BE USED.!!!!",
+    "translation": "设置僵尸复活所需的游戏内小时数. <br> ****如果启用随机模式, 此设置将被忽略**** <br> !!!!届时将仅使用最小 / 最大复活时间设置!!!!",
+    "stage": 1
+  }
+]

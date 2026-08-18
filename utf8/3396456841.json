@@ -1,0 +1,2012 @@
+[
+  {
+    "key": "ContextMenu_BodilyFunctions",
+    "original": "Bodily Functions",
+    "translation": "身体机能",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Defecate",
+    "original": "Defecate",
+    "translation": "排便",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_DontWipe",
+    "original": "Don't Wipe",
+    "translation": "不擦拭",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FlushToilet",
+    "original": "Flush Toilet",
+    "translation": "冲马桶",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Pee",
+    "original": "Pee",
+    "translation": "排尿",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Peed",
+    "original": "Peed",
+    "translation": "已排尿",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Poop",
+    "original": "Poop",
+    "translation": "排便",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Pooped",
+    "original": "Pooped",
+    "translation": "已排便",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Take_AntiDiarrhealPill",
+    "original": "Take Anti-Diarrheal Pill",
+    "translation": "服用止泻药",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Take_AnticholinergicPill",
+    "original": "Take Anticholinergic Pill",
+    "translation": "服用抗胆碱药",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Take_DiureticPill",
+    "original": "Take Diuretic",
+    "translation": "服用利尿剂",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Take_LaxativePill",
+    "original": "Take Laxative",
+    "translation": "服用泻药",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Urinate",
+    "original": "Urinate",
+    "translation": "排尿",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UseContainer",
+    "original": "In Container",
+    "translation": "在容器中",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UseGround",
+    "original": "On Ground",
+    "translation": "在地面上",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UseOuthouse",
+    "original": "In Outhouse",
+    "translation": "在户外厕所",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UseSelf",
+    "original": "On Self",
+    "translation": "排在身上",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UseShower",
+    "original": "In Shower / Tub",
+    "translation": "在淋浴间/浴缸",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UseSink",
+    "original": "In Sink",
+    "translation": "在水槽中",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UseToilet",
+    "original": "In Toilet",
+    "translation": "在马桶中",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UseUrinal",
+    "original": "In Urinal",
+    "translation": "在小便池中",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_WashSoiled",
+    "original": "Wash Soiled Clothing",
+    "translation": "清洗脏污衣物",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_WipeSelf",
+    "original": "Wipe Self",
+    "translation": "擦拭身体",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_WipeWith",
+    "original": "Wipe With: ",
+    "translation": "使用以下物品擦拭：",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_tooltip_WipeClothing",
+    "original": "Using a clothing item will dirty it.",
+    "translation": "使用衣物擦拭会弄脏该衣物。",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_tooltip_WipeDrainable",
+    "original": "Using a drainable item will decrease its uses by 1.",
+    "translation": "使用可消耗物品擦拭会减少1点耐久。",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_tooltip_WipeOther",
+    "original": "Using a random paper item will give you a junk equivilant.",
+    "translation": "使用任意纸质物品擦拭会生成对应垃圾。",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_FilteredUrine",
+    "original": "Filtered Urine",
+    "translation": "过滤尿液",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_LiquidDiuretic",
+    "original": "Diuretic",
+    "translation": "液体利尿剂",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_LiquidLaxative",
+    "original": "Laxative",
+    "translation": "液体泻药",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Urine",
+    "original": "Urine",
+    "translation": "尿液",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_announce_CantPickUpPee",
+    "original": "I'll need to clean this up.",
+    "translation": "我得把这个清理掉。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_announce_IPeedMyself",
+    "original": "I pissed myself...",
+    "translation": "我尿裤子了……",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_announce_IPoopedMyself",
+    "original": "I shit myself...",
+    "translation": "我拉裤子了……",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_announce_SilentOops",
+    "original": "Oh no...",
+    "translation": "糟糕……",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_announce_UrgeHiccup",
+    "original": "Oh no, I can't hold it!",
+    "translation": "完了，我忍不住了！",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BF.AntiDiarrhealPill",
+    "original": "Anti-Diarrheal Pill",
+    "translation": "止泻药片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BF.AntiDiarrhealPillBox",
+    "original": "Box of Anti-Diarrheal Pills",
+    "translation": "止泻药盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BF.AnticholinergicPill",
+    "original": "Anticholinergic Pill",
+    "translation": "抗胆碱药片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BF.AnticholinergicPillBox",
+    "original": "Box of Anticholinergic Pills",
+    "translation": "抗胆碱药盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BF.DiureticPill",
+    "original": "Diuretic Pill",
+    "translation": "利尿药片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BF.DiureticPillBox",
+    "original": "Box of Diuretics",
+    "translation": "利尿剂药盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BF.GraphPaperPooped",
+    "original": "Graph Paper (Wiped)",
+    "translation": "坐标纸 (已用于擦拭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BF.GrassTuftPooped",
+    "original": "Grass Tuft (Wiped)",
+    "translation": "草丛 (已用于擦拭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BF.HottieZPooped",
+    "original": "Magazine: HottieZ (Wiped)",
+    "translation": "杂志：《辣妹Z》 (已用于擦拭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BF.HumanFeces",
+    "original": "Human Feces",
+    "translation": "人类粪便",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BF.HumanFeces_Throwable",
+    "original": "Throwable Human Feces",
+    "translation": "可投掷人类粪便",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BF.HunkZPooped",
+    "original": "Magazine: HunkZ (Wiped)",
+    "translation": "杂志：《猛男Z》 (已用于擦拭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BF.LaxativePill",
+    "original": "Laxative Pill",
+    "translation": "泻药片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BF.LaxativePillBox",
+    "original": "Box of Laxatives",
+    "translation": "泻药药盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BF.MagazinePooped",
+    "original": "Magazine (Wiped)",
+    "translation": "杂志 (已用于擦拭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BF.NewspaperPooped",
+    "original": "Newspaper (Wiped)",
+    "translation": "报纸 (已用于擦拭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BF.PaperNapkins2Pooped",
+    "original": "Paper Napkins (Wiped)",
+    "translation": "纸巾 (已用于擦拭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BF.PaperworkPooped",
+    "original": "Paperwork (Wiped)",
+    "translation": "文件 (已用于擦拭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BF.PulledDown_Trousers",
+    "original": "PulledDown_Trousers",
+    "translation": "下拉状态的裤子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BF.ReceiptPooped",
+    "original": "Receipt (Wiped)",
+    "translation": "收据 (已用于擦拭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BF.RippedSheetsPooped",
+    "original": "Rag (Wiped)",
+    "translation": "破布 (已用于擦拭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BF.SheetPaper2Pooped",
+    "original": "Sheet of Paper (Wiped)",
+    "translation": "纸张 (已用于擦拭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BF.TissuePooped",
+    "original": "Tissue (Wiped)",
+    "translation": "面巾纸 (已用于擦拭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BathroomFunctions.AntiDiarrhealPill",
+    "original": "Anti-Diarrheal Pill",
+    "translation": "止泻药片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BathroomFunctions.AntiDiarrhealPillBox",
+    "original": "Box of Anti-Diarrheal Pills",
+    "translation": "止泻药盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BathroomFunctions.AnticholinergicPill",
+    "original": "Anticholinergic Pill",
+    "translation": "抗胆碱药片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BathroomFunctions.AnticholinergicPillBox",
+    "original": "Box of Anticholinergic Pills",
+    "translation": "抗胆碱药盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BathroomFunctions.DiureticPill",
+    "original": "Diuretic Pill",
+    "translation": "利尿药片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BathroomFunctions.DiureticPillBox",
+    "original": "Box of Diuretics",
+    "translation": "利尿剂药盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BathroomFunctions.GraphPaperPooped",
+    "original": "Graph Paper (Wiped)",
+    "translation": "坐标纸 (已用于擦拭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BathroomFunctions.HottieZPooped",
+    "original": "Magazine: HottieZ (Wiped)",
+    "translation": "杂志：《辣妹Z》 (已用于擦拭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BathroomFunctions.HumanFeces",
+    "original": "Human Feces",
+    "translation": "人类粪便",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BathroomFunctions.HunkZPooped",
+    "original": "Magazine: HunkZ (Wiped)",
+    "translation": "杂志：《猛男Z》 (已用于擦拭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BathroomFunctions.LaxativePill",
+    "original": "Laxative Pill",
+    "translation": "泻药片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BathroomFunctions.LaxativePillBox",
+    "original": "Box of Laxatives",
+    "translation": "泻药药盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BathroomFunctions.MagazinePooped",
+    "original": "Magazine (Wiped)",
+    "translation": "杂志 (已用于擦拭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BathroomFunctions.NewspaperPooped",
+    "original": "Newspaper (Wiped)",
+    "translation": "报纸 (已用于擦拭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BathroomFunctions.PaperNapkins2Pooped",
+    "original": "Paper Napkins (Wiped)",
+    "translation": "纸巾 (已用于擦拭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BathroomFunctions.PaperworkPooped",
+    "original": "Paperwork (Wiped)",
+    "translation": "文件 (已用于擦拭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BathroomFunctions.PulledDown_Trousers",
+    "original": "PulledDown_Trousers",
+    "translation": "下拉状态的裤子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BathroomFunctions.ReceiptPooped",
+    "original": "Receipt (Wiped)",
+    "translation": "收据 (已用于擦拭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BathroomFunctions.RippedSheetsPooped",
+    "original": "Rag (Wiped)",
+    "translation": "破布 (已用于擦拭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BathroomFunctions.SheetPaper2Pooped",
+    "original": "Sheet of Paper (Wiped)",
+    "translation": "纸张 (已用于擦拭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BathroomFunctions.TissuePooped",
+    "original": "Tissue (Wiped)",
+    "translation": "面巾纸 (已用于擦拭)",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_BodilyFumes_Bad_desc_lvl1",
+    "original": "A faint, unpleasant whiff of something human lingers nearby.",
+    "translation": "附近萦绕着微弱的、令人不适的人体异味。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_BodilyFumes_Bad_desc_lvl2",
+    "original": "A strong stench of gas or fluids hits your nose. Someone definitely let loose.",
+    "translation": "浓烈的气体或体液臭味直冲鼻腔，肯定有人失禁了。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_BodilyFumes_Bad_desc_lvl3",
+    "original": "The air reeks of expelled gas or fluids. You can almost taste it.",
+    "translation": "空气中弥漫着排泄物的臭味，几乎能尝出味道。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_BodilyFumes_Bad_desc_lvl4",
+    "original": "The air's thick with the stench of expelled bodily fluids. You might hurl.",
+    "translation": "空气中满是浓稠的人体体液臭味，你都要吐了。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_BodilyFumes_Bad_lvl1",
+    "original": "Bodily Fumes",
+    "translation": "身体异味",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_BodilyFumes_Bad_lvl2",
+    "original": "Noticeable Smell",
+    "translation": "明显异味",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_BodilyFumes_Bad_lvl3",
+    "original": "Airborne Discharge",
+    "translation": "悬浮排泄物",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_BodilyFumes_Bad_lvl4",
+    "original": "Overwhelming Human Waste",
+    "translation": "刺鼻排泄物",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Defecation_Bad_desc_lvl1",
+    "original": "Your stomach feels uneasy.",
+    "translation": "你感觉肚子不太舒服。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Defecation_Bad_desc_lvl2",
+    "original": "Your bowels are making their presence known.",
+    "translation": "你的肠道在发出信号，该排便了。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Defecation_Bad_desc_lvl3",
+    "original": "The need to go is becoming unbearable.",
+    "translation": "排便的需求变得难以忍受。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Defecation_Bad_desc_lvl4",
+    "original": "Toilet. NOW!",
+    "translation": "必须马上找厕所！",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Defecation_Bad_lvl1",
+    "original": "Mild Pressure",
+    "translation": "轻微便意",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Defecation_Bad_lvl2",
+    "original": "Rumbling Gut",
+    "translation": "肠道蠕动",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Defecation_Bad_lvl3",
+    "original": "Heavy Load",
+    "translation": "强烈便意",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Defecation_Bad_lvl4",
+    "original": "About to Blow",
+    "translation": "即将失禁",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_PeedSelf_Bad_desc_lvl1",
+    "original": "It’s uncomfortable, but you can still manage.",
+    "translation": "虽然不舒服，但还能忍受。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_PeedSelf_Bad_desc_lvl2",
+    "original": "You've officially wet yourself.",
+    "translation": "你已经尿裤子了。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_PeedSelf_Bad_desc_lvl3",
+    "original": "Can't blame it on spilled water.",
+    "translation": "这没法用“洒到水”来掩饰。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_PeedSelf_Bad_desc_lvl4",
+    "original": "Time to do laundry.",
+    "translation": "该去洗衣服了。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_PeedSelf_Bad_lvl1",
+    "original": "Small Leak",
+    "translation": "轻微漏尿",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_PeedSelf_Bad_lvl2",
+    "original": "Accident Occurred",
+    "translation": "尿裤子了",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_PeedSelf_Bad_lvl3",
+    "original": "Fully Soaked",
+    "translation": "完全湿透",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_PeedSelf_Bad_lvl4",
+    "original": "Catastrophic Leak",
+    "translation": "严重漏尿",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_PoopedSelf_Bad_desc_lvl1",
+    "original": "It's not horrible, but it's definitely noticeable.",
+    "translation": "不算太糟，但确实能看出来。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_PoopedSelf_Bad_desc_lvl2",
+    "original": "You've officially soiled yourself.",
+    "translation": "你已经拉裤子了。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_PoopedSelf_Bad_desc_lvl3",
+    "original": "Your pants will not forgive you.",
+    "translation": "你的裤子肯定不会原谅你。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_PoopedSelf_Bad_desc_lvl4",
+    "original": "Never let this happen again.",
+    "translation": "再也别让这种事发生了。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_PoopedSelf_Bad_lvl1",
+    "original": "Small Accident",
+    "translation": "轻微失禁",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_PoopedSelf_Bad_lvl2",
+    "original": "Unpleasant Situation",
+    "translation": "排便失禁",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_PoopedSelf_Bad_lvl3",
+    "original": "Serious Mess",
+    "translation": "严重脏污",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_PoopedSelf_Bad_lvl4",
+    "original": "Disastrous Accident",
+    "translation": "彻底失禁",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Urination_Bad_desc_lvl1",
+    "original": "Faint need to pee.",
+    "translation": "有点想上厕所。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Urination_Bad_desc_lvl2",
+    "original": "Your bladder is bothering you.",
+    "translation": "膀胱开始让你觉得难受。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Urination_Bad_desc_lvl3",
+    "original": "The need to go is impossible to ignore.",
+    "translation": "排尿的需求已经无法忽视。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Urination_Bad_desc_lvl4",
+    "original": "About to burst!",
+    "translation": "马上要憋不住了！",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Urination_Bad_lvl1",
+    "original": "Slight Urge",
+    "translation": "轻微尿意",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Urination_Bad_lvl2",
+    "original": "Building Pressure",
+    "translation": "尿意渐强",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Urination_Bad_lvl3",
+    "original": "Full Bladder",
+    "translation": "膀胱饱满",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Urination_Bad_lvl4",
+    "original": "On the Verge",
+    "translation": "即将漏尿",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenAntiDiarrhealPillBox",
+    "original": "Open Box of Anti-Diarrheal Pills",
+    "translation": "打开止泻药盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenAnticholinergicPillBox",
+    "original": "Open Box of Anticholinergic Pills",
+    "translation": "打开抗胆碱药盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenDiureticPillBox",
+    "original": "Open Box of Diuretic Pills",
+    "translation": "打开利尿剂药盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenLaxativePillBox",
+    "original": "Open Box of Laxative Pills",
+    "translation": "打开泻药药盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PrepareThrowableHumanWaste",
+    "original": "Prepare Feces For Throwing",
+    "translation": "准备可投掷粪便",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_BladderIncreaseMultiplier",
+    "original": "Bladder Fill Rate Multiplier",
+    "translation": "膀胱填充速度倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_BladderIncreaseMultiplier_tooltip",
+    "original": "Bladder meter increase per 10 minutes.",
+    "translation": "每10分钟膀胱数值的增加量。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_BladderMaxValue",
+    "original": "Max Bladder Capacity",
+    "translation": "最大膀胱容量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_BladderMaxValue_tooltip",
+    "original": "Maximum bladder fullness.",
+    "translation": "膀胱可容纳的最大尿量。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_BowelsIncreaseMultiplier",
+    "original": "Bowels Fill Rate Multiplier",
+    "translation": "肠道填充速度倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_BowelsIncreaseMultiplier_tooltip",
+    "original": "Bowel meter increase per 10 minutes.",
+    "translation": "每10分钟肠道数值的增加量。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_BowelsMaxValue",
+    "original": "Max Bowels Capacity",
+    "translation": "最大肠道容量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_BowelsMaxValue_tooltip",
+    "original": "Maximum bowel fullness.",
+    "translation": "肠道可容纳的最大粪便量。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_CanHavePeeAccident",
+    "original": "Enable Accidental Pee (WIP)",
+    "translation": "启用意外漏尿 (开发中)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_CanHavePeeAccident_tooltip",
+    "original": "Allow accidental self-urination.",
+    "translation": "允许出现意外尿裤子的情况。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_CanHavePoopAccident",
+    "original": "Enable Accidental Poop (WIP)",
+    "translation": "启用意外排便失禁 (开发中)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_CanHavePoopAccident_tooltip",
+    "original": "Allow accidental self-defecation.",
+    "translation": "允许出现意外拉裤子的情况。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_CreatePeeObject",
+    "original": "Create Urine Puddles",
+    "translation": "生成尿液小水坑",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_CreatePeeObject_tooltip",
+    "original": "Enable urine objects on ground/self.",
+    "translation": "启用在地面/身上排尿时生成尿液实体。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_CreatePoopObject",
+    "original": "Create Poop Piles",
+    "translation": "生成粪便堆",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_CreatePoopObject_tooltip",
+    "original": "Enable poop objects on ground/self.",
+    "translation": "启用在地面/身上排便时生成粪便实体。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_DefecateSpeedMultiplier",
+    "original": "Time It Takes To Poop (WIP)",
+    "translation": "排便所需时间 (开发中)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_DefecateSpeedMultiplier_tooltip",
+    "original": "Time taken to defecate.",
+    "translation": "完成排便动作需要的时间。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_DoMoodles",
+    "original": "Show Moodles (WIP)",
+    "translation": "显示状态图标 (开发中)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_DoMoodles_tooltip",
+    "original": "Enable/disable pee/poop moodles.",
+    "translation": "启用/禁用排尿/排便相关的状态图标。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableBurping",
+    "original": "[Burping] Eructation Enabled (WIP)",
+    "translation": "[打嗝] 嗳气功能启用 (开发中)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableBurping_tooltip",
+    "original": "Enable/disable burping mechanics.",
+    "translation": "启用/禁用打嗝机制。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableCoughing",
+    "original": "[Coughing] Tussis (Expanded) Enabled (WIP)",
+    "translation": "[咳嗽] 扩展咳嗽功能启用 (开发中)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableCoughing_tooltip",
+    "original": "Enable/disable coughing mechanics.",
+    "translation": "启用/禁用咳嗽机制。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableDefecation",
+    "original": "[Pooping] Defecation Enabled (WIP)",
+    "translation": "[排便] 排便功能启用 (开发中)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableDefecationTraits",
+    "original": "Enable Defecation Traits (WIP)",
+    "translation": "启用排便相关特质 (开发中)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableDefecationTraits_tooltip",
+    "original": "Toggle whether this save permits defecation related traits.",
+    "translation": "切换此存档是否允许使用排便相关的角色特质。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableDefecation_tooltip",
+    "original": "Enable/disable defecation mechanics.",
+    "translation": "启用/禁用排便机制。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableDiarrhea",
+    "original": "Enable Diarrhea (WIP)",
+    "translation": "启用腹泻功能 (开发中)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableDiarrhea_tooltip",
+    "original": "Enable/disable diarrhea mechanics.",
+    "translation": "启用/禁用腹泻机制。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableFarting",
+    "original": "[Farting] Flatulence Enabled (WIP)",
+    "translation": "[放屁] 排气功能启用 (开发中)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableFarting_tooltip",
+    "original": "Enable/disable flatulence mechanics.",
+    "translation": "启用/禁用放屁机制。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableFecalFootprints",
+    "original": "Footprints When Stepping On Poop",
+    "translation": "踩在粪便上会留下脚印",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableFecalFootprints_option1",
+    "original": "No Footprints",
+    "translation": "无脚印",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableFecalFootprints_option1_tooltip",
+    "original": "Neither players nor zombies can track poop when walking on poop.",
+    "translation": "玩家和僵尸踩在粪便上都不会留下追踪痕迹。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableFecalFootprints_option2",
+    "original": "Players Only",
+    "translation": "仅玩家",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableFecalFootprints_option2_tooltip",
+    "original": "Players (no zombies) can track poop if they stand on it. Should be optimized.",
+    "translation": "只有玩家踩在粪便上会留下痕迹，僵尸不会 (已优化) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableFecalFootprints_option3",
+    "original": "Players And Zombies",
+    "translation": "玩家和僵尸",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableFecalFootprints_option3_tooltip",
+    "original": "Both players and zombies can track poop if they stand on it. May be unoptimized.",
+    "translation": "玩家和僵尸踩在粪便上都会留下痕迹 (可能未优化) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableSneezing",
+    "original": "[Sneezing] Sternuation (Expanded) Enabled (WIP)",
+    "translation": "[打喷嚏] 喷嚏功能启用 (开发中)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableSneezing_tooltip",
+    "original": "Enable/disable sneezing mechanics.",
+    "translation": "启用/禁用打喷嚏机制。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableUrination",
+    "original": "[Peeing] Urination Enabled (WIP)",
+    "translation": "[排尿] 排尿功能启用 (开发中)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableUrinationTraits",
+    "original": "Enable Urination Traits (WIP)",
+    "translation": "启用排尿相关特质 (开发中)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableUrinationTraits_tooltip",
+    "original": "Toggle whether this save permits urination related traits.",
+    "translation": "切换此存档是否允许使用排尿相关的角色特质。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableUrination_tooltip",
+    "original": "Enable/disable urination mechanics.",
+    "translation": "启用/禁用排尿机制。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableVomiting",
+    "original": "[Vomiting] Emesis Enabled (WIP)",
+    "translation": "[呕吐] 呕吐功能启用 (开发中)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_EnableVomiting_tooltip",
+    "original": "Enable/disable vomiting mechanics.",
+    "translation": "启用/禁用呕吐机制。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_FliesOnPoop",
+    "original": "Flies Around Poop (WIP)",
+    "translation": "粪便周围有苍蝇 (开发中)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_FliesOnPoop_tooltip",
+    "original": "Enable fly particles around feces.",
+    "translation": "启用粪便周围的苍蝇粒子效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_NightPeeAccidents",
+    "original": "Enable Bed Wetting (WIP)",
+    "translation": "启用夜间漏尿 (开发中)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_NightPeeAccidents_tooltip",
+    "original": "Allow urination during sleep.",
+    "translation": "允许在睡眠中出现漏尿情况。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_NightPoopAccidents",
+    "original": "Enable Bed Pooping (WIP)",
+    "translation": "启用夜间排便失禁 (开发中)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_NightPoopAccidents_tooltip",
+    "original": "Allow defecation during sleep.",
+    "translation": "允许在睡眠中出现排便失禁情况。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_PEEEXTRAHeader",
+    "original": "Extra Settings",
+    "translation": "额外设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_PEEEXTRAHeader_tooltip",
+    "original": "Additional urination settings.",
+    "translation": "排尿相关的额外设置。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_PEEREQUIREMENTSHeader",
+    "original": "Voluntary Urination",
+    "translation": "主动排尿设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_PEEREQUIREMENTSHeader_tooltip",
+    "original": "Bladder fullness thresholds for actions.",
+    "translation": "执行排尿动作所需的膀胱充盈阈值。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_PEESELFHeader",
+    "original": "Involuntary Urination",
+    "translation": "被动漏尿设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_PEESELFHeader_tooltip",
+    "original": "Involuntary urination options.",
+    "translation": "被动漏尿相关选项。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_POOPEXTRAHeader",
+    "original": "Extra Settings",
+    "translation": "额外设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_POOPEXTRAHeader_tooltip",
+    "original": "Additional defecation settings.",
+    "translation": "排便相关的额外设置。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_POOPREQUIREMENTSHeader",
+    "original": "Voluntary Defecation",
+    "translation": "主动排便设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_POOPREQUIREMENTSHeader_tooltip",
+    "original": "Bowel fullness thresholds for actions.",
+    "translation": "执行排便动作所需的肠道充盈阈值。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_POOPSELFHeader",
+    "original": "Involuntary Defecation",
+    "translation": "被动排便失禁设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_POOPSELFHeader_tooltip",
+    "original": "Involuntary defecation options.",
+    "translation": "被动排便失禁相关选项。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_PeeInContainerRequirement",
+    "original": "Percent to Pee in Container",
+    "translation": "容器排尿充盈阈值 (百分比)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_PeeInContainerRequirement_tooltip",
+    "original": "Bladder fullness to pee in container.",
+    "translation": "使用容器排尿时所需的膀胱充盈百分比。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_PeeInToiletRequirement",
+    "original": "Percent to Pee in Toilet",
+    "translation": "马桶排尿充盈阈值 (百分比)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_PeeInToiletRequirement_tooltip",
+    "original": "Bladder fullness to pee in toilet.",
+    "translation": "使用马桶排尿时所需的膀胱充盈百分比。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_PeeOnGroundRequirement",
+    "original": "Percent to Pee on Ground",
+    "translation": "地面排尿充盈阈值 (百分比)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_PeeOnGroundRequirement_tooltip",
+    "original": "Bladder fullness to pee on ground.",
+    "translation": "在地面排尿时所需的膀胱充盈百分比。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_PeeOnSelfRequirement",
+    "original": "Percent to Intentionally Self-Pee",
+    "translation": "主动尿裤子充盈阈值 (百分比)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_PeeOnSelfRequirement_tooltip",
+    "original": "Bladder fullness to intentionally pee self.",
+    "translation": "主动选择尿在身上时所需的膀胱充盈百分比。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_PoopInToiletRequirement",
+    "original": "Percent to Poop in Toilet",
+    "translation": "马桶排便充盈阈值 (百分比)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_PoopInToiletRequirement_tooltip",
+    "original": "Bowel fullness to poop in toilet.",
+    "translation": "使用马桶排便时所需的肠道充盈百分比。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_PoopOnGroundRequirement",
+    "original": "Percent to Poop on Ground",
+    "translation": "地面排便充盈阈值 (百分比)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_PoopOnGroundRequirement_tooltip",
+    "original": "Bowel fullness to poop on ground.",
+    "translation": "在地面排便时所需的肠道充盈百分比。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_PoopOnSelfRequirement",
+    "original": "Percent to Intentionally Self-Poop",
+    "translation": "主动拉裤子充盈阈值 (百分比)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_PoopOnSelfRequirement_tooltip",
+    "original": "Bowel fullness to intentionally poop self.",
+    "translation": "主动选择拉在身上时所需的肠道充盈百分比。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_RequireWipe",
+    "original": "Require Wiping (WIP)",
+    "translation": "启用擦拭机制 (开发中)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_RequireWipe_tooltip",
+    "original": "Enable wiping mechanic.",
+    "translation": "启用便后擦拭的交互机制。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_UNIMPLEMENTEDHeader",
+    "original": "Features Coming Soon!",
+    "translation": "即将推出的功能！",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_UNIMPLEMENTEDHeader_tooltip",
+    "original": "These are features that don't currently exist, but are planned.",
+    "translation": "以下功能目前尚未实装，属于规划中内容。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_UrinateSpeedMultiplier",
+    "original": "Time It Takes To Pee (WIP)",
+    "translation": "排尿所需时间 (开发中)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_UrinateSpeedMultiplier_tooltip",
+    "original": "Time taken to urinate.",
+    "translation": "完成排尿动作需要的时间。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_VisiblePeeStain",
+    "original": "Show Wet Spot",
+    "translation": "显示尿渍",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_VisiblePeeStain_tooltip",
+    "original": "Show urine stain on wet clothing.",
+    "translation": "在浸湿的衣物上显示尿渍效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_VisiblePoopStain",
+    "original": "Show Poop Stain",
+    "translation": "显示粪便污渍",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BF_VisiblePoopStain_tooltip",
+    "original": "Show fecal stain on soiled clothing.",
+    "translation": "在脏污的衣物上显示粪便污渍效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Bathroom",
+    "original": "Bodily Functions",
+    "translation": "身体机能",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_BladderIncreaseMultiplier",
+    "original": "Bladder Raise Multiplier",
+    "translation": "膀胱填充速度倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_BladderIncreaseMultiplier_tooltip",
+    "original": "How much the urination meter increases every ten minutes.",
+    "translation": "每十分钟排尿计量表的增加幅度。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_BladderMaxValue",
+    "original": "Bladder Max Value",
+    "translation": "膀胱最大容量值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_BladderMaxValue_tooltip",
+    "original": "The maximum your bladder can fill to.",
+    "translation": "膀胱可容纳的最大尿量上限。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_BowelsIncreaseMultiplier",
+    "original": "Bowels Raise Multiplier",
+    "translation": "肠道填充速度倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_BowelsIncreaseMultiplier_tooltip",
+    "original": "How much the defecation meter increases every ten minutes.",
+    "translation": "每十分钟排便计量表的增加幅度。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_BowelsMaxValue",
+    "original": "Bowels Max Value",
+    "translation": "肠道最大容量值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_BowelsMaxValue_tooltip",
+    "original": "The maximum your bowels can fill to.",
+    "translation": "肠道可容纳的最大粪便量上限。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_CanHavePeeAccident",
+    "original": "Can Accidentally Pee Self*",
+    "translation": "可能意外尿裤子*",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_CanHavePeeAccident_tooltip",
+    "original": "Whether or not you can pee yourself.",
+    "translation": "是否允许角色出现意外尿裤子的情况。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_CanHavePoopAccident",
+    "original": "Can Accidentally Poop Self*",
+    "translation": "可能意外拉裤子*",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_CanHavePoopAccident_tooltip",
+    "original": "Whether or not you can poop yourself.",
+    "translation": "是否允许角色出现意外拉裤子的情况。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_CreatePeeObject",
+    "original": "Create Urine Objects*",
+    "translation": "生成尿液实体*",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_CreatePeeObject_tooltip",
+    "original": "Enables urine objects when peeing on the ground or yourself.",
+    "translation": "启用在地面或身上排尿时生成尿液实体的功能。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_CreatePoopObject",
+    "original": "Create Poop Objects*",
+    "translation": "生成粪便实体*",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_CreatePoopObject_tooltip",
+    "original": "Enables poop objects when pooping on the ground or yourself.",
+    "translation": "启用在地面或身上排便时生成粪便实体的功能。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_DefecateSpeedMultiplier",
+    "original": "Defecate Speed Multiplier*",
+    "translation": "排便速度倍率*",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_DefecateSpeedMultiplier_tooltip",
+    "original": "How long it takes you to defecate.",
+    "translation": "角色完成排便动作所需的时间长短。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_DoMoodles",
+    "original": "Do Moodles*",
+    "translation": "显示状态图标*",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_DoMoodles_tooltip",
+    "original": "Enable or disable moodles for pee/poop meters.",
+    "translation": "启用或禁用排尿/排便计量表对应的状态图标。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_EnableDefecation",
+    "original": "Enable Defecation*",
+    "translation": "启用排便功能*",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_EnableDefecation_tooltip",
+    "original": "Enable or disable everything defecation related.",
+    "translation": "启用或禁用所有与排便相关的功能。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_EnableDiarrhea",
+    "original": "Enable Diarrhea*",
+    "translation": "启用腹泻功能*",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_EnableDiarrhea_tooltip",
+    "original": "Enable or disable everything diarrhea related.",
+    "translation": "启用或禁用所有与腹泻相关的功能。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_EnableUrination",
+    "original": "Enable Urination*",
+    "translation": "启用排尿功能*",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_EnableUrination_tooltip",
+    "original": "Enable or disable everything urination related.",
+    "translation": "启用或禁用所有与排尿相关的功能。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_FliesOnPoop",
+    "original": "Flies Around Poop*",
+    "translation": "粪便周围有苍蝇*",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_FliesOnPoop_tooltip",
+    "original": "Fly particles will fly around feces piles.",
+    "translation": "在粪便堆周围生成苍蝇粒子特效。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_LegacyPoopStain",
+    "original": "Legacy Poop Stain*",
+    "translation": "传统粪便污渍效果*",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_LegacyPoopStain_tooltip",
+    "original": "Creates the dirt effect on your clothes rather than retextured clothing.",
+    "translation": "在衣物上显示污垢效果，而非使用重新绘制的脏污衣物纹理。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_NightPeeAccidents",
+    "original": "Can Wet The Bed*",
+    "translation": "可能夜间尿床*",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_NightPeeAccidents_tooltip",
+    "original": "Whether or not you can pee yourself while asleep.",
+    "translation": "是否允许角色在睡眠中出现尿床情况。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_NightPoopAccidents",
+    "original": "Can Poop The Bed*",
+    "translation": "可能夜间尿床 (排便) *",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_NightPoopAccidents_tooltip",
+    "original": "Whether or not you can poop yourself while asleep.",
+    "translation": "是否允许角色在睡眠中出现排便失禁情况。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_PEEEXTRAHeader",
+    "original": "<=== PEE EXTRAS ===>",
+    "translation": "<=== 排尿额外设置 ===>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_PEEEXTRAHeader_tooltip",
+    "original": "Extra settings for urination.",
+    "translation": "与排尿相关的额外设置选项。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_PEEREQUIREMENTSHeader",
+    "original": "<=== ACTION REQUIREMENTS ===>",
+    "translation": "<=== 动作触发阈值 ===>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_PEEREQUIREMENTSHeader_tooltip",
+    "original": "Percentage requirements for different actions.",
+    "translation": "执行不同排尿动作所需的膀胱充盈百分比阈值。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_PEESELFHeader",
+    "original": "<=== INVOLUNTARY URINATION ===>",
+    "translation": "<=== 被动尿裤子设置 ===>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_PEESELFHeader_tooltip",
+    "original": "Options for self urination.",
+    "translation": "与被动尿裤子相关的功能选项。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_POOPEXTRAHeader",
+    "original": "<=== POOP EXTRAS ===>",
+    "translation": "<=== 排便额外设置 ===>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_POOPEXTRAHeader_tooltip",
+    "original": "Extra settings for defecation.",
+    "translation": "与排便相关的额外设置选项。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_POOPREQUIREMENTSHeader",
+    "original": "<=== ACTION REQUIREMENTS ===>",
+    "translation": "<=== 动作触发阈值 ===>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_POOPREQUIREMENTSHeader_tooltip",
+    "original": "Percentage requirements for different actions.",
+    "translation": "执行不同排便动作所需的肠道充盈百分比阈值。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_POOPSELFHeader",
+    "original": "<=== INVOLUNTARY DEFECATION ===>",
+    "translation": "<=== 被动拉裤子设置 ===>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_POOPSELFHeader_tooltip",
+    "original": "Options for self defecation.",
+    "translation": "与被动拉裤子相关的功能选项。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_PeeAccidentRequirement",
+    "original": "Pee Accident Requirement*",
+    "translation": "意外尿裤子阈值*",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_PeeAccidentRequirement_tooltip",
+    "original": "The percentage fullness of your bladder required to accidentally pee yourself.",
+    "translation": "角色出现意外尿裤子情况所需的膀胱充盈百分比。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_PeeInToiletRequirement",
+    "original": "'Pee In Toilet' Requirement",
+    "translation": "马桶排尿阈值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_PeeInToiletRequirement_tooltip",
+    "original": "The percentage fullness of your bladder required to pee in a toilet.",
+    "translation": "角色使用马桶排尿所需的膀胱充盈百分比。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_PeeOnGroundRequirement",
+    "original": "'Pee On Ground' Requirement",
+    "translation": "地面排尿阈值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_PeeOnGroundRequirement_tooltip",
+    "original": "The percentage fullness of your bladder required to pee on the ground.",
+    "translation": "角色在地面排尿所需的膀胱充盈百分比。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_PeeOnSelfRequirement",
+    "original": "'Pee On Self' Requirement",
+    "translation": "主动尿裤子阈值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_PeeOnSelfRequirement_tooltip",
+    "original": "The percentage fullness of your bladder required to intentionally pee yourself.",
+    "translation": "角色主动选择尿在身上所需的膀胱充盈百分比。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_PoopAccidentRequirement",
+    "original": "Poop Accident Requirement*",
+    "translation": "意外拉裤子阈值*",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_PoopAccidentRequirement_tooltip",
+    "original": "The percentage fullness of your bowels required to accidentally poop yourself.",
+    "translation": "角色出现意外拉裤子情况所需的肠道充盈百分比。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_PoopInToiletRequirement",
+    "original": "'Poop In Toilet' Requirement",
+    "translation": "马桶排便阈值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_PoopInToiletRequirement_tooltip",
+    "original": "The percentage fullness of your bowels required to poop in a toilet.",
+    "translation": "角色使用马桶排便所需的肠道充盈百分比。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_PoopOnGroundRequirement",
+    "original": "'Poop On Ground' Requirement",
+    "translation": "地面排便阈值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_PoopOnGroundRequirement_tooltip",
+    "original": "The percentage fullness of your bowels required to poop on the ground.",
+    "translation": "角色在地面排便所需的肠道充盈百分比。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_PoopOnSelfRequirement",
+    "original": "'Poop On Self' Requirement",
+    "translation": "主动拉裤子阈值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_PoopOnSelfRequirement_tooltip",
+    "original": "The percentage fullness of your bowels required to intentionally poop yourself.",
+    "translation": "角色主动选择拉在身上所需的肠道充盈百分比。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_RequireOutfitUnequip",
+    "original": "Require Full-Body Unequip*",
+    "translation": "需脱下全身装备*",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_RequireOutfitUnequip_tooltip",
+    "original": "Enable for consequences when using the bathroom without unequipping full-body outfits (ex. Spiffo Suit).",
+    "translation": "启用后，穿着全身装备 (如史必福玩偶服) 上厕所会触发负面后果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_RequirePantsDown",
+    "original": "Require Pants Down*",
+    "translation": "需拉下裤子*",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_RequirePantsDown_tooltip",
+    "original": "Enable for consequences when using the bathroom without pulling down your pants.",
+    "translation": "启用后，未拉下裤子上厕所会触发负面后果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_RequirePantsUnzipped",
+    "original": "Require Pants Unzipped*",
+    "translation": "需拉开裤子拉链*",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_RequirePantsUnzipped_tooltip",
+    "original": "Enable for consequences when using the bathroom without unzipping your pants.",
+    "translation": "启用后，未拉开裤子拉链上厕所会触发负面后果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_RequireWipe",
+    "original": "Require Wiping*",
+    "translation": "需擦拭清洁*",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_RequireWipe_tooltip",
+    "original": "Enable for the wiping mechanic to exist.",
+    "translation": "启用后，将激活便后擦拭的交互机制。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_UrinateSpeedMultiplier",
+    "original": "Urinate Speed Multiplier*",
+    "translation": "排尿速度倍率*",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_UrinateSpeedMultiplier_tooltip",
+    "original": "How long it takes you to urinate.",
+    "translation": "角色完成排尿动作所需的时间长短。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_VisiblePeeStain",
+    "original": "Show Wet Spot",
+    "translation": "显示尿渍",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_VisiblePeeStain_tooltip",
+    "original": "Whether or not to show a urine stain on wet bottoms.",
+    "translation": "是否在浸湿的下装衣物上显示尿渍效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_VisiblePoopStain",
+    "original": "(Testing) Show Poop Stain",
+    "translation": " (测试中) 显示粪便污渍",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BathroomFunctions_VisiblePoopStain_tooltip",
+    "original": "Whether or not to show a fecal stain on soiled bottoms. (Warning: May be unoptimized.)",
+    "translation": "是否在脏污的下装衣物上显示粪便污渍效果 (警告：可能存在性能问题) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Defecation",
+    "original": "Bodily Functions - Defecation",
+    "translation": "身体机能 - 排便",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Urination",
+    "original": "Bodily Functions - Urination",
+    "translation": "身体机能 - 排尿",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_AntiDiarrhealPill",
+    "original": "Reduce bowel value by 10% of max per pill.",
+    "translation": "每片减少最大肠道容量的10%粪便量。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_AnticholinergicPill",
+    "original": "Reduce bladder value by 10% of max per pill.",
+    "translation": "每片减少最大膀胱容量的10%尿量。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_DiureticPill",
+    "original": "Increase bladder value by 20% of max per pill.",
+    "translation": "每片增加最大膀胱容量的20%尿量。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_LaxativePill",
+    "original": "Increase bowel value by 20% of max per pill.",
+    "translation": "每片增加最大肠道容量的20%粪便量。",
+    "stage": 1
+  },
+  {
+    "key": "Traits_StrongBladder",
+    "original": "Strong Bladder",
+    "translation": "强韧膀胱",
+    "stage": 1
+  },
+  {
+    "key": "Traits_StrongBladder_description",
+    "original": "Less prone to peeing yourself.",
+    "translation": "尿裤子的概率更低。",
+    "stage": 1
+  },
+  {
+    "key": "Traits_WeakBladder",
+    "original": "Weak Bladder",
+    "translation": "虚弱膀胱",
+    "stage": 1
+  },
+  {
+    "key": "Traits_WeakBladder_description",
+    "original": "More prone to peeing from yourself.",
+    "translation": "更容易出现尿裤子的情况。",
+    "stage": 1
+  },
+  {
+    "key": "UI_BF_options_MoodleType",
+    "original": "Bladder / Bowel Moodle Type (unimplemented)",
+    "translation": "膀胱/肠道状态图标类型 (未实装)",
+    "stage": 1
+  },
+  {
+    "key": "UI_BF_options_MoodleType_1",
+    "original": "Fullness Based",
+    "translation": "基于充盈度",
+    "stage": 1
+  },
+  {
+    "key": "UI_BF_options_MoodleType_2",
+    "original": "Urge Based",
+    "translation": "基于需求感",
+    "stage": 1
+  },
+  {
+    "key": "UI_BF_options_MoodleType_tooltip",
+    "original": "What you want the bladder / bowel moodle types to be based on.",
+    "translation": "设定膀胱/肠道状态图标显示的判定依据。",
+    "stage": 1
+  },
+  {
+    "key": "UI_BF_options_PeeInContainersOption",
+    "original": "Pee In Containers Option",
+    "translation": "容器排尿选项",
+    "stage": 1
+  },
+  {
+    "key": "UI_BF_options_PeeInContainersOption_tooltip",
+    "original": "Show options for peeing in containers in the context menu.",
+    "translation": "在右键菜单中显示“在容器中排尿”的选项。",
+    "stage": 1
+  },
+  {
+    "key": "UI_BF_options_PeeSelfOption",
+    "original": "Pee Self Option",
+    "translation": "主动尿裤子选项",
+    "stage": 1
+  },
+  {
+    "key": "UI_BF_options_PeeSelfOption_tooltip",
+    "original": "Show option for peeing yourself in the context menu.",
+    "translation": "在右键菜单中显示“尿在身上”的选项。",
+    "stage": 1
+  },
+  {
+    "key": "UI_BF_options_PlayerSayStatus",
+    "original": "'Say' Status",
+    "translation": "角色状态喊话",
+    "stage": 1
+  },
+  {
+    "key": "UI_BF_options_PlayerSayStatus_tooltip",
+    "original": "Whether to announce player status above their head (ex. 'I've peed myself.').",
+    "translation": "是否让角色在头顶显示状态提示 (如“我尿裤子了”) 。",
+    "stage": 1
+  },
+  {
+    "key": "UI_BF_options_PoopSelfOption",
+    "original": "Poop Self Option",
+    "translation": "主动拉裤子选项",
+    "stage": 1
+  },
+  {
+    "key": "UI_BF_options_PoopSelfOption_tooltip",
+    "original": "Show option for pooping yourself in the context menu.",
+    "translation": "在右键菜单中显示“拉在身上”的选项。",
+    "stage": 1
+  },
+  {
+    "key": "UI_BF_options_ShowMoodles",
+    "original": "Show Bladder / Bowel Moodles",
+    "translation": "显示膀胱/肠道状态图标",
+    "stage": 1
+  },
+  {
+    "key": "UI_BF_options_ShowMoodles_tooltip",
+    "original": "Whether to show basic peeing and pooping moodles.",
+    "translation": "是否显示基础的排尿/排便状态图标。",
+    "stage": 1
+  },
+  {
+    "key": "UI_BF_options_ShowSoiledMoodles",
+    "original": "Show Peed / Pooped Self Moodles",
+    "translation": "显示尿裤子/拉裤子状态图标",
+    "stage": 1
+  },
+  {
+    "key": "UI_BF_options_ShowSoiledMoodles_tooltip",
+    "original": "Whether to show peed and pooped self moodles.",
+    "translation": "是否显示尿裤子/拉裤子对应的状态图标。",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathroomFunctions_options_MoodleType",
+    "original": "Bladder / Bowel Moodle Type (unimplemented)",
+    "translation": "膀胱/肠道状态图标类型 (未实装)",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathroomFunctions_options_MoodleType_1",
+    "original": "Fullness Based",
+    "translation": "基于充盈度",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathroomFunctions_options_MoodleType_2",
+    "original": "Urge Based",
+    "translation": "基于需求感",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathroomFunctions_options_MoodleType_tooltip",
+    "original": "What you want the bladder / bowel moodle types to be based on.",
+    "translation": "设定膀胱/肠道状态图标显示的判定依据。",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathroomFunctions_options_PeeInContainersOption",
+    "original": "Pee In Containers Option",
+    "translation": "容器排尿选项",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathroomFunctions_options_PeeInContainersOption_tooltip",
+    "original": "Show options for peeing in containers in the context menu.",
+    "translation": "在右键菜单中显示“在容器中排尿”的选项。",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathroomFunctions_options_PeeSelfOption",
+    "original": "Pee Self Option",
+    "translation": "主动尿裤子选项",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathroomFunctions_options_PeeSelfOption_tooltip",
+    "original": "Show option for peeing yourself in the context menu.",
+    "translation": "在右键菜单中显示“尿在身上”的选项。",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathroomFunctions_options_PlayerSayStatus",
+    "original": "'Say' Status",
+    "translation": "角色状态喊话",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathroomFunctions_options_PlayerSayStatus_tooltip",
+    "original": "Whether to announce player status above their head (ex. 'I've peed myself.').",
+    "translation": "是否让角色在头顶显示状态提示 (如“我尿裤子了”) 。",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathroomFunctions_options_PoopSelfOption",
+    "original": "Poop Self Option",
+    "translation": "主动拉裤子选项",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathroomFunctions_options_PoopSelfOption_tooltip",
+    "original": "Show option for pooping yourself in the context menu.",
+    "translation": "在右键菜单中显示“拉在身上”的选项。",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathroomFunctions_options_ShowMoodles",
+    "original": "Show Bladder / Bowel Moodles",
+    "translation": "显示膀胱/肠道状态图标",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathroomFunctions_options_ShowMoodles_tooltip",
+    "original": "Whether to show basic peeing and pooping moodles.",
+    "translation": "是否显示基础的排尿/排便状态图标。",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathroomFunctions_options_ShowSoiledMoodles",
+    "original": "Show Peed / Pooped Self Moodles",
+    "translation": "显示尿裤子/拉裤子状态图标",
+    "stage": 1
+  },
+  {
+    "key": "UI_BathroomFunctions_options_ShowSoiledMoodles_tooltip",
+    "original": "Whether to show peed and pooped self moodles.",
+    "translation": "是否显示尿裤子/拉裤子对应的状态图标。",
+    "stage": 1
+  },
+  {
+    "key": "UI_BodilyFunctions",
+    "original": "Excretion",
+    "translation": "排泄功能",
+    "stage": 1
+  },
+  {
+    "key": "UI_BodilyFunctionsPanel",
+    "original": "Bodily functions panel with all detailed values available.",
+    "translation": "身体机能面板，可查看所有详细数值。",
+    "stage": 1
+  }
+]

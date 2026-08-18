@@ -1,0 +1,260 @@
+[
+  {
+    "key": "ItemName_Zombaroid.PolaroidCamera",
+    "original": "Polaroid Camera",
+    "translation": "拍立得相机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Zombaroid.PolaroidFilm",
+    "original": "Polaroid Film",
+    "translation": "拍立得相纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Zombaroid.PolaroidFilm10",
+    "original": "10 Pack of Polaroid Film",
+    "translation": "拍立得相纸 (10张装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Zombaroid.PolaroidFilm20",
+    "original": "20 Pack of Polaroid Film",
+    "translation": "拍立得相纸 (20张装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Zombaroid.PolaroidFilm50",
+    "original": "50 Pack of Polaroid Film",
+    "translation": "拍立得相纸 (50张装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Zombaroid.PolaroidPhoto",
+    "original": "Polaroid Photo",
+    "translation": "拍立得照片",
+    "stage": 1
+  },
+  {
+    "key": "OpenBoxPolaroidFilm10",
+    "original": "Open Box of Polaroid Film",
+    "translation": "拆封拍立得相纸 (10张装)",
+    "stage": 1
+  },
+  {
+    "key": "OpenBoxPolaroidFilm20",
+    "original": "Open Box of Polaroid Film",
+    "translation": "打开拍立得胶卷盒",
+    "stage": 1
+  },
+  {
+    "key": "OpenBoxPolaroidFilm50",
+    "original": "Open Box of Polaroid Film",
+    "translation": "拆封拍立得相纸 (50张装)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenBoxPolaroidFilm10",
+    "original": "Open Box Polaroid Film10",
+    "translation": "打开拍立得胶卷盒 (10张装)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenBoxPolaroidFilm20",
+    "original": "Open Box Polaroid Film20",
+    "translation": "打开拍立得胶卷盒 (20张装)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenBoxPolaroidFilm50",
+    "original": "Open Box Polaroid Film50",
+    "translation": "打开拍立得胶卷盒 (50张装)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Zombaroid",
+    "original": "Zombaroid",
+    "translation": "拍立得",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Zombaroid_UnlimitedFilm",
+    "original": "Unlimited Film",
+    "translation": "无限相纸",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Zombaroid_UnlimitedFilm _tooltip",
+    "original": "Play with unlimited film for your polaroid cameras.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_LoadFilm",
+    "original": "Load Film",
+    "translation": "装入相纸",
+    "stage": 1
+  },
+  {
+    "key": "UI_Month_April",
+    "original": "April",
+    "translation": "4月",
+    "stage": 1
+  },
+  {
+    "key": "UI_Month_August",
+    "original": "August",
+    "translation": "8月",
+    "stage": 1
+  },
+  {
+    "key": "UI_Month_December",
+    "original": "December",
+    "translation": "12月",
+    "stage": 1
+  },
+  {
+    "key": "UI_Month_February",
+    "original": "February",
+    "translation": "2月",
+    "stage": 1
+  },
+  {
+    "key": "UI_Month_January",
+    "original": "January",
+    "translation": "1月",
+    "stage": 1
+  },
+  {
+    "key": "UI_Month_July",
+    "original": "July",
+    "translation": "7月",
+    "stage": 1
+  },
+  {
+    "key": "UI_Month_June",
+    "original": "June",
+    "translation": "6月",
+    "stage": 1
+  },
+  {
+    "key": "UI_Month_March",
+    "original": "March",
+    "translation": "3月",
+    "stage": 1
+  },
+  {
+    "key": "UI_Month_May",
+    "original": "May",
+    "translation": "5月",
+    "stage": 1
+  },
+  {
+    "key": "UI_Month_November",
+    "original": "November",
+    "translation": "11月",
+    "stage": 1
+  },
+  {
+    "key": "UI_Month_October",
+    "original": "October",
+    "translation": "10月",
+    "stage": 1
+  },
+  {
+    "key": "UI_Month_September",
+    "original": "September",
+    "translation": "9月",
+    "stage": 1
+  },
+  {
+    "key": "UI_NeedFilm",
+    "original": "My Polaroid camera needs film to take a photo.",
+    "translation": "我的拍立得相机需要相纸才能拍照。",
+    "stage": 1
+  },
+  {
+    "key": "UI_NeedPolaroidCamera",
+    "original": "I need a Polaroid camera to take a photo!",
+    "translation": "我需要一台拍立得相机才能拍照!",
+    "stage": 1
+  },
+  {
+    "key": "UI_Ok",
+    "original": "Ok",
+    "translation": "确定",
+    "stage": 1
+  },
+  {
+    "key": "UI_PolaroidPhoto",
+    "original": "Polaroid Photo",
+    "translation": "拍立得照片",
+    "stage": 1
+  },
+  {
+    "key": "UI_RenamePolaroid",
+    "original": "Rename Polaroid",
+    "translation": "重命名拍立得",
+    "stage": 1
+  },
+  {
+    "key": "UI_TakePolaroidPhoto",
+    "original": "Take Polaroid Photo",
+    "translation": "拍摄拍立得照片",
+    "stage": 1
+  },
+  {
+    "key": "UI_TakenBy",
+    "original": "Taken by",
+    "translation": "拍摄者:",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_PolaroidEnthusiast",
+    "original": "Polaroid Enthusiast",
+    "translation": "拍立得爱好者",
+    "stage": 1
+  },
+  {
+    "key": "UI_Trait_PolaroidEnthusiastDescription",
+    "original": "Starts with a Polaroid camera and film (only if you're playing with limited film). Sometimes, the smallest moments are worth capturing.",
+    "translation": "开局自带一台拍立得相机和相纸 (仅在有限相纸模式下)。有时候，最微小的瞬间也值得被记录。",
+    "stage": 1
+  },
+  {
+    "key": "UI_Unknown",
+    "original": "Unknown",
+    "translation": "未知",
+    "stage": 1
+  },
+  {
+    "key": "UI_UnknownDate",
+    "original": "Unknown Date",
+    "translation": "日期未知",
+    "stage": 1
+  },
+  {
+    "key": "UI_UnloadFilm",
+    "original": "Unload Film",
+    "translation": "取出胶卷",
+    "stage": 1
+  },
+  {
+    "key": "UI_ViewPoalroid",
+    "original": "View Polaroid",
+    "translation": "查看拍立得",
+    "stage": 1
+  },
+  {
+    "key": "UI_WriteNote",
+    "original": "Write Note",
+    "translation": "添加备注",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Zombaroid_UnlimitedFilm_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "为你的拍立得相机提供无限相纸。",
+    "stage": 2
+  }
+]

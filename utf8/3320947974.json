@@ -1,0 +1,320 @@
+[
+  {
+    "key": "IGUI_VehicleName82firebird",
+    "original": "'82 Pontiac Firebird",
+    "translation": "'82款庞蒂亚克火鸟",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName82firebirdKARR",
+    "original": "KARR",
+    "translation": "82款庞蒂亚克火鸟KARR版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName82firebirdKITT",
+    "original": "KITT",
+    "translation": "82款庞蒂亚克火鸟KITT版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName82firebirdSE",
+    "original": "'82 Pontiac Firebird S/E",
+    "translation": "'82款庞蒂亚克火鸟S/E版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName82firebirdTA",
+    "original": "'82 Pontiac Firebird Trans Am",
+    "translation": "'82款庞蒂亚克火鸟Trans Am版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB82BumperFront",
+    "original": "Front Bumper",
+    "translation": "前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB82BumperRear",
+    "original": "Rear Bumper",
+    "translation": "后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB82FrontLeftArmor",
+    "original": "Front Left Window Armor",
+    "translation": "前左窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB82FrontRightArmor",
+    "original": "Front Right Window Armor",
+    "translation": "前右窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB82PopupLights",
+    "original": "Popup Lights",
+    "translation": "弹出式车灯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB82RoofPanels",
+    "original": "Roof Panels",
+    "translation": "车顶面板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB82Roofrack",
+    "original": "Roofrack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB82SpareTire",
+    "original": "Spare Tire",
+    "translation": "备胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB82Spoiler",
+    "original": "Spoiler",
+    "translation": "扰流板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB82Trunk",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB82WindshieldArmor",
+    "original": "Windshield Armor",
+    "translation": "前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB82WindshieldRearArmor",
+    "original": "Rear Windshield Armor",
+    "translation": "后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82firebirdBumperFront0",
+    "original": "82 Pontiac Firebird Front Bumper",
+    "translation": "82款庞蒂亚克火鸟前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82firebirdBumperFront1",
+    "original": "KITT Front Bumper",
+    "translation": "82款庞蒂亚克火鸟KITT前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82firebirdBumperFrontA",
+    "original": "82 Pontiac Firebird Bullbar",
+    "translation": "82款庞蒂亚克火鸟前防撞杆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82firebirdBumperRear",
+    "original": "82 Pontiac Firebird Rear Bumper",
+    "translation": "82款庞蒂亚克火鸟后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82firebirdEngineDoor3",
+    "original": "82 Pontiac Firebird Hood",
+    "translation": "82款庞蒂亚克火鸟引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82firebirdFrontDoor3",
+    "original": "82 Pontiac Firebird Front Door",
+    "translation": "82款庞蒂亚克火鸟前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82firebirdFrontSideWindow3",
+    "original": "82 Pontiac Firebird Front Side Window",
+    "translation": "82款庞蒂亚克火鸟前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82firebirdFrontWindowArmor",
+    "original": "82 Pontiac Firebird Front Window Armor",
+    "translation": "82款庞蒂亚克火鸟前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82firebirdMagazine",
+    "original": "82 Pontiac Firebird Auto Manual",
+    "translation": "82款庞蒂亚克火鸟汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82firebirdPopupLights3",
+    "original": "82 Pontiac Firebird Popup Lights",
+    "translation": "82款庞蒂亚克火鸟弹出式车灯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82firebirdRearRoofPanels3",
+    "original": "82 Pontiac Firebird Roof Panels",
+    "translation": "82款庞蒂亚克火鸟车顶面板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82firebirdRearWindshield3",
+    "original": "82 Pontiac Firebird Rear Windshield",
+    "translation": "82款庞蒂亚克火鸟后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82firebirdSeatFront3",
+    "original": "82 Pontiac Firebird Front Seat",
+    "translation": "82款庞蒂亚克火鸟前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82firebirdSeatRear3",
+    "original": "82 Pontiac Firebird Rear Seat",
+    "translation": "82款庞蒂亚克火鸟后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82firebirdSpoilerA",
+    "original": "82 Pontiac Firebird Spoiler A",
+    "translation": "82款庞蒂亚克火鸟A型扰流板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82firebirdSpoilerB",
+    "original": "82 Pontiac Firebird Spoiler B",
+    "translation": "82款庞蒂亚克火鸟B型扰流板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82firebirdTire3",
+    "original": "82 Pontiac Firebird Tire",
+    "translation": "82款庞蒂亚克火鸟轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82firebirdTrunkDoor3",
+    "original": "82 Pontiac Firebird Trunk Lid",
+    "translation": "82款庞蒂亚克火鸟后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82firebirdWindshield3",
+    "original": "82 Pontiac Firebird Windshield",
+    "translation": "82款庞蒂亚克火鸟前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82firebirdWindshieldArmor",
+    "original": "82 Pontiac Firebird Windshield Armor",
+    "translation": "82款庞蒂亚克火鸟前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.82firebirdWindshieldRearArmor",
+    "original": "82 Pontiac Firebird Rear Windshield Armor",
+    "translation": "82款庞蒂亚克火鸟后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_82firebird.MakeFrontBullbar",
+    "original": "Make 82 Pontiac Firebird Front Bullbar",
+    "translation": "制造82款庞蒂亚克火鸟前防撞杆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_82firebird.MakeFrontDoor",
+    "original": "Make 82 Pontiac Firebird Front Door",
+    "translation": "制造82款庞蒂亚克火鸟前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_82firebird.MakeFrontSeat",
+    "original": "Make 82 Pontiac Firebird Front Seat",
+    "translation": "制造82款庞蒂亚克火鸟前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_82firebird.MakeFrontSideWindow",
+    "original": "Make 82 Pontiac Firebird Front Side Window",
+    "translation": "制造82款庞蒂亚克火鸟前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_82firebird.MakeFrontWindowArmor",
+    "original": "Make 82 Pontiac Firebird Front Window Armor",
+    "translation": "制造82款庞蒂亚克火鸟前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_82firebird.MakeFrontWindshield",
+    "original": "Make 82 Pontiac Firebird Front Windshield",
+    "translation": "制造82款庞蒂亚克火鸟前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_82firebird.MakeFrontWindshieldArmor",
+    "original": "Make 82 Pontiac Firebird Front Windshield Armor",
+    "translation": "制造82款庞蒂亚克火鸟前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_82firebird.MakeHood1",
+    "original": "Make 82 Pontiac Firebird Hood",
+    "translation": "制造82款庞蒂亚克火鸟引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_82firebird.MakeRearSeat",
+    "original": "Make 82 Pontiac Firebird Rear Seat",
+    "translation": "制造82款庞蒂亚克火鸟后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_82firebird.MakeRearWindshield",
+    "original": "Make 82 Pontiac Firebird Rear Windshield",
+    "translation": "制造82款庞蒂亚克火鸟后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_82firebird.MakeRearWindshieldArmor",
+    "original": "Make 82 Pontiac Firebird Rear Windshield Armor",
+    "translation": "制造82款庞蒂亚克火鸟后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_82firebird.MakeRoofPanels",
+    "original": "Make 82 Pontiac Firebird Roof Panels",
+    "translation": "制造82款庞蒂亚克火鸟车顶面板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_82firebird.MakeSmallVintageRoofrack",
+    "original": "Make Small Vintage Roofrack",
+    "translation": "制造82款庞蒂亚克火鸟小型复古车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_82firebird.MakeTire",
+    "original": "Make 82 Pontiac Firebird Tire",
+    "translation": "制造82款庞蒂亚克火鸟轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_82firebird.MakeTrunkLid",
+    "original": "Make 82 Pontiac Firebird Trunk Lid",
+    "translation": "制造82款庞蒂亚克火鸟后备箱盖",
+    "stage": 1
+  }
+]

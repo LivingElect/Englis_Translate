@@ -1,0 +1,356 @@
+[
+  {
+    "key": "ContextMenu_InventoryFull",
+    "original": "Inventory full",
+    "translation": "背包已满",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SpearBigFishCaught",
+    "original": "Caught a big fish",
+    "translation": "捕到一条大鱼",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SpearBroke",
+    "original": "My spear broke!",
+    "translation": "鱼叉断了！",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SpearBroken",
+    "original": "My spear is broken!",
+    "translation": "我的鱼叉断了！",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SpearFishCaught",
+    "original": "Caught a fish",
+    "translation": "捕到一条鱼",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SpearFishingAction",
+    "original": "Spear Fishing",
+    "translation": "鱼叉捕鱼",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SpearFishingDepleted",
+    "original": "Fish are temporarily absent from the reservoir",
+    "translation": "这片水域没鱼了",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SpearFishingDepletedTooltip",
+    "original": "This location is temporarily depleted of fish. Come back in a day.<br>Or find a location further away from here.",
+    "translation": "这里的鱼群暂时枯竭了。改天再来吧。<br>或者去更远的地方试试。",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SpearFishingFishOut",
+    "original": "We're out of fish, I guess I should come back tomorrow",
+    "translation": "鱼都被捕光了，明天再来吧",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SpearNothing",
+    "original": "Caught nothing",
+    "translation": "一无所获",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SpearTrashCaught",
+    "original": "Trash...",
+    "translation": "捞到垃圾...",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SpearWear",
+    "original": "The spear is a little damaged",
+    "translation": "鱼叉有些损坏",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing",
+    "original": "Spear Fishing",
+    "translation": "鱼叉捕鱼",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_AnglerBonus",
+    "original": "Angler Bonus",
+    "translation": "垂钓者特质加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_AnglerBonus_tooltip",
+    "original": "Catch chance bonus for 'Angler' trait",
+    "translation": "'垂钓者'特质带来的捕获概率加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_BaseCatchChance",
+    "original": "Base Catch Chance",
+    "translation": "基础捕获概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_BaseCatchChance_tooltip",
+    "original": "Base chance to catch something when spear fishing",
+    "translation": "使用鱼叉捕鱼时的基础捕获概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_BigFishChance",
+    "original": "Big Fish Chance",
+    "translation": "大鱼捕获概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_BigFishChance_tooltip",
+    "original": "Probability of catching big fish on successful attempt",
+    "translation": "成功捕获时获得大鱼的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_CatchChancePerLevel",
+    "original": "Catch Chance Per Level",
+    "translation": "每级捕获概率加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_CatchChancePerLevel_tooltip",
+    "original": "Catch chance increases per fishing skill level",
+    "translation": "每级钓鱼技能提升的捕获概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_ClumsyPenalty",
+    "original": "Clumsy Penalty",
+    "translation": "笨拙特质惩罚",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_ClumsyPenalty_tooltip",
+    "original": "Catch chance penalty for 'Clumsy' trait",
+    "translation": "'笨拙'特质带来的捕获概率惩罚",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_EagleEyedBonus",
+    "original": "Eagle Eyed Bonus",
+    "translation": "鹰眼特质加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_EagleEyedBonus_tooltip",
+    "original": "Catch chance bonus for 'Eagle Eyed' trait",
+    "translation": "'鹰眼'特质带来的捕获概率加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_EnableFishDepletion",
+    "original": "Enable Fish Depletion",
+    "translation": "启用鱼类枯竭机制",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_EnableFishDepletion_tooltip",
+    "original": "Enable fish depletion in water bodies from intensive fishing",
+    "translation": "启用因密集捕鱼导致的水域鱼类枯竭机制",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_RainModifier",
+    "original": "Rain Modifier",
+    "translation": "雨天加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_RainModifier_tooltip",
+    "original": "When raining, increases the chance of catching fish",
+    "translation": "雨天会增加捕鱼成功率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_RecoveryHours",
+    "original": "Fish Recovery Hours",
+    "translation": "鱼类恢复时间 (小时)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_RecoveryHours_tooltip",
+    "original": "How many hours does it take for fish to recover in a depleted area of a reservoir",
+    "translation": "枯竭水域中的鱼类需要多少小时才能恢复",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_SeasonWinterModifier",
+    "original": "Winter Season Modifier",
+    "translation": "冬季季节修正",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_SeasonWinterModifier_tooltip",
+    "original": "Winter season effect on catch chance",
+    "translation": "冬季季节对捕获概率的影响",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_ShortSightedPenalty",
+    "original": "Short Sighted Penalty",
+    "translation": "近视特质惩罚",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_ShortSightedPenalty_tooltip",
+    "original": "Catch chance penalty for 'Short Sighted' trait (without glasses)",
+    "translation": "'近视'特质带来的捕获概率惩罚 (未佩戴眼镜时)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_SmallFishChance",
+    "original": "Small Fish Chance",
+    "translation": "小鱼捕获概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_SmallFishChance_tooltip",
+    "original": "Probability of catching small fish on successful attempt",
+    "translation": "成功捕获时获得小鱼的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_TimeDawnDuskModifier",
+    "original": "Dawn/Dusk Time Modifier",
+    "translation": "黎明/黄昏时段修正",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_TimeDawnDuskModifier_tooltip",
+    "original": "Catch chance bonus during dawn and dusk hours",
+    "translation": "黎明和黄昏时段的捕获概率加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_TrashBaseChance",
+    "original": "Base Trash Chance",
+    "translation": "基础垃圾概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_TrashBaseChance_tooltip",
+    "original": "Initial chance to catch trash instead of fish",
+    "translation": "捕获垃圾而非鱼类的初始概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_TrashReductionPerLevel",
+    "original": "Trash Reduction Per Level",
+    "translation": "每级垃圾概率减少",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_TrashReductionPerLevel_tooltip",
+    "original": "Reduction in trash chance per fishing level",
+    "translation": "每级钓鱼技能减少的垃圾概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_WearBigChance",
+    "original": "Spear Wear Chance (Big Fish)",
+    "translation": "鱼叉损耗概率 (大鱼)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_WearBigChance_tooltip",
+    "original": "Chance of spear damage when catching big fish",
+    "translation": "捕获大鱼时鱼叉损坏的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_WearReductionPerLevel",
+    "original": "Wear Reduction Per Level",
+    "translation": "每级损耗概率减少",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_WearReductionPerLevel_tooltip",
+    "original": "Reduction in spear wear chance per fishing level",
+    "translation": "每级钓鱼技能减少的鱼叉损耗概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_WearSmallChance",
+    "original": "Spear Wear Chance (Small Fish)",
+    "translation": "鱼叉损耗概率 (小鱼)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_WearSmallChance_tooltip",
+    "original": "Chance of spear damage when catching small fish",
+    "translation": "捕获小鱼时鱼叉损坏的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_WindHighPenalty",
+    "original": "Strong Wind Penalty",
+    "translation": "强风惩罚",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_WindHighPenalty_tooltip",
+    "original": "Strong wind effect on catch chance (decreases)",
+    "translation": "强风对捕获概率的负面影响",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_WindMediumPenalty",
+    "original": "Medium Wind Penalty",
+    "translation": "中风惩罚",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_WindMediumPenalty_tooltip",
+    "original": "Medium wind effect on catch chance (decreases)",
+    "translation": "中风对捕获概率的负面影响",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_XPBigFish",
+    "original": "XP for Big Fish",
+    "translation": "大鱼经验值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_XPBigFish_tooltip",
+    "original": "Experience gained when catching big fish",
+    "translation": "捕获大鱼获得的经验值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_XPSmallFish",
+    "original": "XP for Small Fish",
+    "translation": "小鱼经验值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_XPSmallFish_tooltip",
+    "original": "Experience gained when catching small fish",
+    "translation": "捕获小鱼获得的经验值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_XPTrash",
+    "original": "XP for Trash",
+    "translation": "垃圾经验值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpearFishing_XPTrash_tooltip",
+    "original": "Experience gained when catching trash",
+    "translation": "捕获垃圾获得的经验值",
+    "stage": 1
+  }
+]

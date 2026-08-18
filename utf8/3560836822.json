@@ -1,0 +1,74 @@
+[
+  {
+    "key": "ItemName_Base.IPJarringPastaJar",
+    "original": "Jar of Pasta",
+    "translation": "意面罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.IPJarringPastaJar_Open",
+    "original": "Jar of Pasta - Open",
+    "translation": "意面罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.IPJarringRiceJar",
+    "original": "Jar of Rice",
+    "translation": "米饭罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.IPJarringRiceJar_Open",
+    "original": "Jar of Rice - Open",
+    "translation": "米饭罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.IPJarringSoupJar",
+    "original": "Jar of Soup",
+    "translation": "浓汤罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.IPJarringSoupJar_Open",
+    "original": "Jar of Soup - Open",
+    "translation": "浓汤罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.IPJarringStewJar",
+    "original": "Jar of Stew",
+    "translation": "炖菜罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.IPJarringStewJar_Open",
+    "original": "Jar of Stew - Open",
+    "translation": "炖菜罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_IPJarringMake2BowlsOfJars",
+    "original": "Divide Food into 2 Bowls",
+    "translation": "将食物分装成 2 碗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_IPJarringMake4BowlsOfJars",
+    "original": "Divide Food into 4 Bowls",
+    "translation": "将食物分装成 4 碗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_IPJarringMakeJar",
+    "original": "Make Jar of Food",
+    "translation": "制作食品罐头",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_IPJarringOpenJarOfFood",
+    "original": "Open Jar of Food",
+    "translation": "开启食品罐头",
+    "stage": 1
+  }
+]

@@ -1,0 +1,104 @@
+[
+  {
+    "key": "ContextMenu_GetInToRV",
+    "original": "Get In To RV",
+    "translation": "上车",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_GetOutFromRV",
+    "original": "Get Out From RV",
+    "translation": "下车",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RVAddon",
+    "original": "Project RV - Vehicles",
+    "translation": "Project RV - 车辆",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RVAddon_Custom3x2Caravan",
+    "original": "Extra 3x2 caravans",
+    "translation": "额外 3x2 房车",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RVAddon_Custom3x2Caravan_tooltip",
+    "original": "Comma-separated list of 3x2 caravan/trailer script names.",
+    "translation": "以逗号分隔的 3x2 大篷车/拖车列表。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RVAddon_Custom3x6Caravan",
+    "original": "Extra 3x6 caravans",
+    "translation": "额外 3x6 房车",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RVAddon_Custom3x6Caravan_tooltip",
+    "original": "Comma-separated list of 3x6 caravan/trailer script names.",
+    "translation": "以逗号分隔的 3x6 大篷车/拖车列表。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RVAddon_Custom3x7Empty",
+    "original": "Extra 3x7 empty trailers",
+    "translation": "额外的空3x7拖车",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RVAddon_Custom3x7Empty_tooltip",
+    "original": "Comma-separated list of 3x7 empty trailer script names.",
+    "translation": "以逗号分隔的空 3x7 拖车列表。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RVAddon_Custom4x12colossal",
+    "original": "Extra 4x12 colossal vehicles",
+    "translation": "额外的 4x12 巨型车辆",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RVAddon_Custom4x12colossal_tooltip",
+    "original": "Comma-separated list of 4x12 colossal vehicle script names.",
+    "translation": "以逗号分隔的 4x12 巨型车辆脚本名称列表。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RVAddon_CustomBusVehicles",
+    "original": "Extra buses",
+    "translation": "加开巴士",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RVAddon_CustomBusVehicles_tooltip",
+    "original": "Comma-separated list of bus vehicle script names.",
+    "translation": "以逗号分隔的总线列表。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RVAddon_CustomNormalVehicles",
+    "original": "Extra vehicles (normal)",
+    "translation": "额外 (普通)车辆",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RVAddon_CustomNormalVehicles_tooltip",
+    "original": "Comma-separated list of vehicle script names (e.g., Base.Van,Base.StepVan,Base.VanSpiffo).",
+    "translation": "以逗号分隔的脚本名称列表 (例如，Base.Van,Base.StepVan,Base.VanSpiffo)。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RVAddon_CustomSmallVehicles",
+    "original": "Extra small vehicles",
+    "translation": "超小型车辆",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RVAddon_CustomSmallVehicles_tooltip",
+    "original": "Comma-separated list of small vehicle script names.",
+    "translation": "以逗号分隔的小型车辆列表。",
+    "stage": 1
+  }
+]

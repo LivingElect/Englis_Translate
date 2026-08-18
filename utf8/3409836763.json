@@ -1,0 +1,3626 @@
+[
+  {
+    "key": "CampingShower",
+    "original": "Camping Shower",
+    "translation": "露营淋浴器",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Left",
+    "original": "Left Arm",
+    "translation": "左臂",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Right",
+    "original": "Right Arm",
+    "translation": "右臂",
+    "stage": 1
+  },
+  {
+    "key": "FuelLantern",
+    "original": "Fuel Lantern",
+    "translation": "燃油提灯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ActivatedCharcoalPills",
+    "original": "Box of Charcoal Pills",
+    "translation": "活性炭药片 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArmyHelmet_CamoBlack",
+    "original": "Military Helmet - Black Camo",
+    "translation": "军用头盔 (黑色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArmyHelmet_CamoDesert",
+    "original": "Military Helmet - Desert Camo",
+    "translation": "军用头盔 (沙漠迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArmyHelmet_CamoForeign",
+    "original": "Military Helmet - Foreign Camo",
+    "translation": "军用头盔 (外军迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArmyHelmet_CamoGreen",
+    "original": "Military Helmet - Green Camo",
+    "translation": "军用头盔 (绿色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArmyHelmet_CamoHunting",
+    "original": "Military Helmet - Hunting Camo",
+    "translation": "军用头盔 (狩猎迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArmyHelmet_CamoSnow",
+    "original": "Military Helmet - Snow Camo",
+    "translation": "军用头盔 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArmyHelmet_CamoTigerStripe",
+    "original": "Military Helmet - Tiger Stripe Camo",
+    "translation": "军用头盔 (虎纹迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArmyHelmet_CamoUrban",
+    "original": "Military Helmet - Urban Camo",
+    "translation": "军用头盔 (城市迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArmyHelmet_MilGreen",
+    "original": "Military Helmet - Military Green",
+    "translation": "军用头盔 (军绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArmyHelmet_None",
+    "original": "Military Helmet - None,",
+    "translation": "军用头盔 (无)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BBQCoal",
+    "original": "BBQ Coal",
+    "translation": "烧烤木碳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BBQCoalPack",
+    "original": "BBQ Coal Pack",
+    "translation": "烧烤木碳 (袋装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BlackHelmetCover",
+    "original": "Black Camo Helmet Cover",
+    "translation": "头盔罩 (黑色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BlackVestCover",
+    "original": "Black Camo Vest Cover",
+    "translation": "背心罩 (黑色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_BoxersPack",
+    "original": "Pack of Boxers",
+    "translation": "四角裤 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CBRNSuit",
+    "original": "CBRN Suit",
+    "translation": "CBRN防护服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CanOfCarrots_Ground",
+    "original": "Can of Carrot Bait (Rabbit)",
+    "translation": "诱饵罐头 (胡萝卜, 兔子用)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CanOfPeanuts_Ground",
+    "original": "Can of Peanut Bait (Squirrel)",
+    "translation": "诱饵罐头 (花生, 松鼠用)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CanOfWorms",
+    "original": "Can of Worms",
+    "translation": "蚯蚓 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CarrierVestBlack",
+    "original": "Carrier Vest (Black)",
+    "translation": "携行背心 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CarrierVestDesert",
+    "original": "Carrier Vest (Desert)",
+    "translation": "携行背心 (沙漠)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CarrierVestForeign",
+    "original": "Carrier Vest (Foreign)",
+    "translation": "携行背心 (外军)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CarrierVestGreen",
+    "original": "Carrier Vest (Green)",
+    "translation": "携行背心 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CarrierVestHunting",
+    "original": "Carrier Vest (Hunting)",
+    "translation": "携行背心 (狩猎)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CarrierVestMilGreen",
+    "original": "Carrier Vest (Military Green)",
+    "translation": "携行背心 (军绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CarrierVestNone",
+    "original": "Carrier Vest (None)",
+    "translation": "携行背心 (无)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CarrierVestSnow",
+    "original": "Carrier Vest (Snow)",
+    "translation": "携行背心 (雪地)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CarrierVestTigerStripe",
+    "original": "Carrier Vest (Tiger Stripe)",
+    "translation": "携行背心 (虎纹)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CarrierVestUrban",
+    "original": "Carrier Vest (Urban)",
+    "translation": "携行背心 (城市)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_CoffeePack",
+    "original": "Pack of Instant Coffee",
+    "translation": "速溶咖啡 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ColaPack",
+    "original": "Cola Can Pack",
+    "translation": "可乐包 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ColdaFluPills",
+    "original": "Cold & Flu Pills",
+    "translation": "感冒药",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ColdaFluPillsBox",
+    "original": "Box of Cold & Flu Pills",
+    "translation": "感冒药 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DesertHelmetCover",
+    "original": "Desert Camo Helmet Cover",
+    "translation": "头盔罩 (沙漠迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DesertVestCover",
+    "original": "Desert Camo Vest Cover",
+    "translation": "背心罩 (沙漠迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DietColaPack",
+    "original": "Diet Cola Can Pack",
+    "translation": "无糖可乐包 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DismantledGunCase",
+    "original": "Dismantled Gun Case",
+    "translation": "已拆解的枪箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_EngineerArmband",
+    "original": "Military Engineer Armband",
+    "translation": "军事工程臂带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FabricRoll_DesertCamo",
+    "original": "Desert Camo Fabric Roll",
+    "translation": "布料卷 (沙漠迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FabricRoll_ForeignCamo",
+    "original": "Foreign Camo Fabric Roll",
+    "translation": "布料卷 (外军迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FabricRoll_GreenCamo",
+    "original": "Green Camo Fabric Roll",
+    "translation": "布料卷 (绿色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FabricRoll_HuntingCamo",
+    "original": "Hunting Camo Fabric Roll",
+    "translation": "布料卷 (狩猎迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FabricRoll_MilGreen",
+    "original": "Military Green Fabric Roll",
+    "translation": "布料卷 (军绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FabricRoll_SnowCamo",
+    "original": "Snow Camo Fabric Roll",
+    "translation": "布料卷 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FabricRoll_TigerStripeCamo",
+    "original": "Tiger Stripe Camo Fabric Roll",
+    "translation": "布料卷 (虎纹迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FabricRoll_UrbanCamo",
+    "original": "Urban Camo Fabric Roll",
+    "translation": "布料卷 (城市迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FallSeedPack",
+    "original": "Pack of Seeds (Fall Season)",
+    "translation": "种子包 (秋季)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FarmKit",
+    "original": "Gardening Starting Kit",
+    "translation": "园艺入门工具包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FertilizerPack",
+    "original": "Pack of Fertilizer",
+    "translation": "肥料 (袋装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FirstStrikeBar",
+    "original": "First Strike Protein Bar",
+    "translation": "首战蛋白质棒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FirstStrikeBarBox_Ground",
+    "original": "Box of First Strike Bars",
+    "translation": "首战蛋白质棒 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FirstStrikeBarEmpty",
+    "original": "Protein Bar Package",
+    "translation": "蛋白质棒包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FishermanBox_Ground",
+    "original": "Fisherman's Kit Box",
+    "translation": "渔夫工具箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FlourPack",
+    "original": "Pack of Flour",
+    "translation": "面粉 (袋装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FoldedChair",
+    "original": "Folded-up Chair",
+    "translation": "折叠椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ForeignHelmetCover",
+    "original": "Foreign Camo Helmet Cover",
+    "translation": "头盔罩 (外军迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ForeignVestCover",
+    "original": "Foreign Camo Vest Cover",
+    "translation": "背心罩 (外军迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FurBlanketDOWN",
+    "original": "Fur Blanket",
+    "translation": "毛毯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FurBlanketShoulderDOWN",
+    "original": "Fur Blanket",
+    "translation": "毛毯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FurBlanketShoulderUP",
+    "original": "Fur Blanket",
+    "translation": "毛毯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FurBlanketUP",
+    "original": "Fur Blanket",
+    "translation": "毛毯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Gloves_BlackCamo",
+    "original": "Gloves - Black Camo",
+    "translation": "手套 (黑色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Gloves_DesertCamo",
+    "original": "Gloves - Desert Camo",
+    "translation": "手套 (沙漠迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Gloves_ForeignCamo",
+    "original": "Gloves - Foreign Camo",
+    "translation": "手套 (外军迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Gloves_GreenCamo",
+    "original": "Gloves - Green Camo",
+    "translation": "手套 (绿色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Gloves_MilGreen",
+    "original": "Gloves - Military Green",
+    "translation": "手套 (军绿色)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Gloves_SnowCamo",
+    "original": "Gloves - Snow Camo",
+    "translation": "手套 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Gloves_TigerStripeCamo",
+    "original": "Gloves - Tiger Stripe Camo",
+    "translation": "手套 (虎纹迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Gloves_UrbanCamo",
+    "original": "Gloves - Urban Camo",
+    "translation": "手套 (城市迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GoPills",
+    "original": "Airforce Issue GoPills",
+    "translation": "兴奋剂 (空军专用)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GreenHelmetCover",
+    "original": "Green Camo Helmet Cover",
+    "translation": "头盔罩 (绿色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_GreenVestCover",
+    "original": "Green Camo Vest Cover",
+    "translation": "背心罩 (绿色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hat_BeanyBlackCamo",
+    "original": "Hat - Black Camo Beanie",
+    "translation": "无檐便帽 - 黑色迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hat_BeanyDesertCamo",
+    "original": "Hat - Desert Camo Beanie",
+    "translation": "无檐便帽 - 沙漠迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hat_BeanyForeignCamo",
+    "original": "Hat - Foreign Camo Beanie",
+    "translation": "无檐便帽 - 外军迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hat_BeanyGreenCamo",
+    "original": "Hat - Green Camo Beanie",
+    "translation": "无檐便帽 - 绿色迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hat_BeanyHuntingCamo",
+    "original": "Hat - Hunting Camo Beanie",
+    "translation": "无檐便帽 - 狩猎迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hat_BeanyMilGreen",
+    "original": "Hat - Military Green Beanie",
+    "translation": "无檐便帽 - 军绿色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hat_BeanySnowCamo",
+    "original": "Hat - Snow Camo Beanie",
+    "translation": "无檐便帽 - 雪地迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hat_BeanyTigerStripeCamo",
+    "original": "Hat - Tiger Stripe Camo Beanie",
+    "translation": "无檐便帽 - 虎纹迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hat_BeanyUrbanCamo",
+    "original": "Hat - Urban Camo Beanie",
+    "translation": "无檐便帽 - 城市迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hoodie_BlackCamo_DOWN",
+    "original": "Hoodie - Black Camo",
+    "translation": "连帽衫 (黑色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hoodie_BlackCamo_UP",
+    "original": "Hoodie - Black Camo",
+    "translation": "连帽衫 (黑色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hoodie_DesertCamo_DOWN",
+    "original": "Hoodie - Desert Camo",
+    "translation": "连帽衫 (沙漠迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hoodie_DesertCamo_UP",
+    "original": "Hoodie - Desert Camo",
+    "translation": "连帽衫 (沙漠迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hoodie_ForeignCamo_DOWN",
+    "original": "Hoodie - Foreign Camo",
+    "translation": "连帽衫 (外军迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hoodie_ForeignCamo_UP",
+    "original": "Hoodie - Foreign Camo",
+    "translation": "连帽衫 (外军迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hoodie_GreenCamo_DOWN",
+    "original": "Hoodie - Green Camo",
+    "translation": "连帽衫 (绿色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hoodie_GreenCamo_UP",
+    "original": "Hoodie - Green Camo",
+    "translation": "连帽衫 (绿色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hoodie_MilGreen_DOWN",
+    "original": "Hoodie - Military Green",
+    "translation": "连帽衫 (军绿色)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hoodie_MilGreen_UP",
+    "original": "Hoodie - Military Green",
+    "translation": "连帽衫 (军绿色)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hoodie_SnowCamo_DOWN",
+    "original": "Hoodie - Snow Camo",
+    "translation": "连帽衫 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hoodie_SnowCamo_UP",
+    "original": "Hoodie - Snow Camo",
+    "translation": "连帽衫 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hoodie_TigerStripeCamo_DOWN",
+    "original": "Hoodie - Tiger Stripe Camo",
+    "translation": "连帽衫 (虎纹迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hoodie_TigerStripeCamo_UP",
+    "original": "Hoodie - Tiger Stripe Camo",
+    "translation": "连帽衫 (虎纹迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hoodie_UrbanCamo_DOWN",
+    "original": "Hoodie - Urban Camo",
+    "translation": "连帽衫 (城市迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Hoodie_UrbanCamo_UP",
+    "original": "Hoodie - Urban Camo",
+    "translation": "连帽衫 (城市迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HunterBox",
+    "original": "Hunter's Kit Box",
+    "translation": "猎人工具箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HuntingHelmetCover",
+    "original": "Hunting Camo Helmet Cover",
+    "translation": "头盔罩 (狩猎迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HuntingVestCover",
+    "original": "Hunting Camo Vest Cover",
+    "translation": "背心罩 (狩猎迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IcedCoffee",
+    "original": "Iced Coffee Can",
+    "translation": "冰咖啡 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_IcedCoffeePack",
+    "original": "Iced Coffee Can Pack",
+    "translation": "冰咖啡包 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Infantry_Backpack",
+    "original": "Tactical Infantry Backpack",
+    "translation": "战术步兵背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_InflateMattress",
+    "original": "Inflatable Mattress",
+    "translation": "充气床垫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_InstantJuiceBox_Ground",
+    "original": "Box of Instant Juice",
+    "translation": "速溶果汁 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_InstantJuicePacketPackage_Ground",
+    "original": "Instant Juice Packet Package",
+    "translation": "速溶果汁包包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_InstantJuicePacket_Ground",
+    "original": "Instant Juice Packet",
+    "translation": "速溶果汁包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Jacket_ArmyCamoBlack",
+    "original": "Military Jacket - Black Camo",
+    "translation": "军用夹克 (黑色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Jacket_ArmyCamoSnow",
+    "original": "Military Jacket - Snow Camo",
+    "translation": "军用夹克 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LanternElectric",
+    "original": "Electric Lantern",
+    "translation": "电提灯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LanternElectricEmpty",
+    "original": "Electric Lantern (Empty)",
+    "translation": "电提灯 (空)  ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LanternFuel",
+    "original": "Fuel Lantern",
+    "translation": "燃油提灯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LanternFuelEmpty",
+    "original": "Fuel Lantern (Empty)",
+    "translation": "燃油提灯 (空)  ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MEDIC_Pack_Black",
+    "original": "Combat Medic Backpack (Alpine)",
+    "translation": "战地医疗背包 (雪地)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MEDIC_Pack_Camo",
+    "original": "Combat Medic Backpack (Camo)",
+    "translation": "战地医疗背包 (迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MEDIC_Pack_Desert",
+    "original": "Combat Medic Backpack (Desert)",
+    "translation": "战地医疗背包 (沙漠)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MEDIC_Pack_Green",
+    "original": "Combat Medic Backpack (Green)",
+    "translation": "战地医疗背包 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MPArmband",
+    "original": "Military Police Armband",
+    "translation": "宪兵臂带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MPBrassardLeft",
+    "original": "Military Police Brassard (Left)",
+    "translation": "宪兵臂章 (左)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MPBrassardRight",
+    "original": "Military Police Brassard (Right)",
+    "translation": "宪兵臂章 (右)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MPVest",
+    "original": "Military Police Vest",
+    "translation": "宪兵背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MedicArmband",
+    "original": "Medic Armband",
+    "translation": "医疗臂带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MedicBrassardLeft",
+    "original": "Medic Brassard (Left)",
+    "translation": "医疗臂章 (左)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MedicBrassardRight",
+    "original": "Medic Brassard (Right)",
+    "translation": "医疗臂章 (右)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MedicVest",
+    "original": "Combat Medic Vest",
+    "translation": "战地医疗背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MedicVestAlpine",
+    "original": "Combat Medic Vest (Alpine)",
+    "translation": "战地医疗背心 (雪地)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MedicalScrubsCamo",
+    "original": "Military Scrubs (Camo)",
+    "translation": "军用手术服 (迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MedicalScrubsGreen",
+    "original": "Military Scrubs (Green)",
+    "translation": "军用手术服 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MedicalScrubsPantsCamo",
+    "original": "Military Scrubs Pants (Camo)",
+    "translation": "军用手术裤 (迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MedicalScrubsPantsGreen",
+    "original": "Military Scrubs Pants (Green)",
+    "translation": "军用手术裤 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MessKitBox_Ground",
+    "original": "Camping Mess Kit Box",
+    "translation": "露营餐具箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MilGreenHelmetCover",
+    "original": "Military Green Helmet Cover",
+    "translation": "头盔罩 (军绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MilGreenVestCover",
+    "original": "Military Green Vest Cover",
+    "translation": "背心罩 (军绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MilitaryEngineerBox_Ground",
+    "original": "Box of Engineer Equipment",
+    "translation": "工程设备箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MilitaryIssueBoxers",
+    "original": "Military Issue Boxers",
+    "translation": "军用四角裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MilitaryIssueBra",
+    "original": "Military Issue Bra",
+    "translation": "军用文胸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MilitaryIssueSocks",
+    "original": "Military Issue Socks",
+    "translation": "军用袜子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MilitaryIssueUnderpants",
+    "original": "Military Issue Underpants",
+    "translation": "军用内裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MilitaryWelderMask",
+    "original": "Military Welder Mask",
+    "translation": "军用焊工面罩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MilkPack",
+    "original": "Pack of Milk Cartoons",
+    "translation": "牛奶包 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_MrSmoker",
+    "original": "Mr.Smoker Joint Rolling Papers",
+    "translation": "Mr.Smoker 大麻卷纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_OrthopedicCast",
+    "original": "Orthopedic Cast Roll",
+    "translation": "矫形石膏卷",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PainkillersBox",
+    "original": "Box of Painkillers",
+    "translation": "止痛药 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Parka_BlackCamoDOWN",
+    "original": "Parka - Black Camo",
+    "translation": "派克大衣 (黑色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Parka_BlackCamoUP",
+    "original": "Parka - Black Camo",
+    "translation": "派克大衣 (黑色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Parka_DesertCamoDOWN",
+    "original": "Parka - Desert Camo",
+    "translation": "派克大衣 (沙漠迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Parka_DesertCamoUP",
+    "original": "Parka - Desert Camo",
+    "translation": "派克大衣 (沙漠迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Parka_ForeignCamoDOWN",
+    "original": "Parka - Foreign Camo",
+    "translation": "派克大衣 (外军迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Parka_ForeignCamoUP",
+    "original": "Parka - Foreign Camo",
+    "translation": "派克大衣 (外军迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Parka_GreenCamoDOWN",
+    "original": "Parka - Green Camo",
+    "translation": "派克大衣 (绿色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Parka_GreenCamoUP",
+    "original": "Parka - Green Camo",
+    "translation": "派克大衣 (绿色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Parka_HuntingCamoDOWN",
+    "original": "Parka - Hunting Camo",
+    "translation": "派克大衣 (狩猎迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Parka_HuntingCamoUP",
+    "original": "Parka - Hunting Camo",
+    "translation": "派克大衣 (狩猎迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Parka_MilGreenDOWN",
+    "original": "Parka - Military Green",
+    "translation": "派克大衣 (军绿色)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Parka_MilGreenUP",
+    "original": "Parka - Military Green",
+    "translation": "派克大衣 (军绿色)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Parka_SnowCamoDOWN",
+    "original": "Parka - Snow Camo",
+    "translation": "派克大衣 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Parka_SnowCamoUP",
+    "original": "Parka - Snow Camo",
+    "translation": "派克大衣 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Parka_TigerStripeCamoDOWN",
+    "original": "Parka - Tiger Stripe Camo",
+    "translation": "派克大衣 (虎纹迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Parka_TigerStripeCamoUP",
+    "original": "Parka - Tiger Stripe Camo",
+    "translation": "派克大衣 (虎纹迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Parka_UrbanCamoDOWN",
+    "original": "Parka - Urban Camo",
+    "translation": "派克大衣 (城市迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Parka_UrbanCamoUP",
+    "original": "Parka - Urban Camo",
+    "translation": "派克大衣 (城市迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PepperPack",
+    "original": "Pepper Pack",
+    "translation": "胡椒包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PowderedMilk",
+    "original": "Can of Powdered Milk",
+    "translation": "奶粉 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PropanePack",
+    "original": "Pack of Propane Cannisters",
+    "translation": "丙烷罐 (袋装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RationFAR",
+    "original": "First Aid Ration",
+    "translation": "急救口粮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RationFARBox_Ground",
+    "original": "Box of First Aid Rations",
+    "translation": "急救口粮 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RationFARPackage",
+    "original": "First Aid Ration (Opened)",
+    "translation": "急救口粮 (已开封)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RationMRECIV",
+    "original": "MRE (Civilian)",
+    "translation": "民用即食餐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RationMRECIV_Box",
+    "original": "Box of MRE (Civilian) Rations",
+    "translation": "民用即食餐 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RationMRECIV_Open",
+    "original": "Opened MRE (Civilian) Ration",
+    "translation": "民用即食餐 (已开封)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RationMRECIV_Package",
+    "original": "Ration Package",
+    "translation": "口粮包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RationMRECamping",
+    "original": "Camping Meal (Ready-to-Eat)",
+    "translation": "露营即食餐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RationMRECampingPackage",
+    "original": "Box of Camping Meals",
+    "translation": "露营即食餐 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RationMRECamping_Box",
+    "original": "Ration Package",
+    "translation": "口粮包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RationMRECamping_Open",
+    "original": "Opened Camping Meal (Ready-to-Eat)",
+    "translation": "露营即食餐 (已开封)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RationMREFSR",
+    "original": "MRE (First Strike)",
+    "translation": "军用即食餐 (首战)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RationMREFSRPackage",
+    "original": "Ration Package",
+    "translation": "口粮包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RationMREFSR_Box",
+    "original": "Box of MRE (Cold Weather) Rations",
+    "translation": "军用即食餐 (寒冷天气) (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RationMREFSR_Open",
+    "original": "Opened MRE (First Strike) Ration",
+    "translation": "军用即食餐 (首战) (已开封)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RationMREMCW",
+    "original": "MRE (Cold Weather)",
+    "translation": "军用即食餐 (寒冷天气)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RationMREMCWPackage",
+    "original": "Ration Package",
+    "translation": "口粮包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RationMREMCW_Box",
+    "original": "Box of MRE (Cold Weather) Rations",
+    "translation": "军用即食餐 (寒冷天气) (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RationMREMCW_Open",
+    "original": "Opened MRE (Cold Weather) Ration",
+    "translation": "军用即食餐 (寒冷天气) (已开封)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RationMRERelief",
+    "original": "Humanitarian Relief Meal (Ready-to-Eat)",
+    "translation": "人道主义救援即食餐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RationMREReliefPackage",
+    "original": "Ration Package",
+    "translation": "口粮包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RationMRERelief_Open",
+    "original": "Opened Humanitarian Relief Meal (Ready-to-Eat)",
+    "translation": "人道主义救援即食餐 (已开封)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ReliefAirdrop",
+    "original": "Government Relief Airdrop",
+    "translation": "政府救援空投",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RoadsideKit",
+    "original": "Roadside Kit",
+    "translation": "路边工具包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SaltPack",
+    "original": "Salt Pack",
+    "translation": "盐包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SatellitePhone",
+    "original": "Satellite Phone",
+    "translation": "卫星电话",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ScoopOfMilk",
+    "original": "Scoop of Milk",
+    "translation": "一勺奶粉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ScoutHandbook",
+    "original": "Field Guide for Scouts",
+    "translation": "侦察兵野外手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SewingMachine",
+    "original": "Sewing Machine",
+    "translation": "缝纫机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Shoes_ArmyBoots_Hunting",
+    "original": "Military Boots - Hunting,",
+    "translation": "军用靴 (狩猎)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Shoes_ArmyBoots_MilGreen",
+    "original": "Military Boots - Military Green",
+    "translation": "军用靴 (军绿色)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Shoes_ArmyBoots_SnowCamo",
+    "original": "Military Boots - Snow Camo",
+    "translation": "军用靴 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Shoes_ArmyBoots_TigerCamo",
+    "original": "Military Boots - Tiger Camo",
+    "translation": "军用靴 (虎纹迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Shoes_ArmyBoots_Urban",
+    "original": "Military Boots - Urban",
+    "translation": "军用靴 (城市)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Shorts_CargoShorts",
+    "original": "Cargo Shorts",
+    "translation": "工装短裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SleepingPillsBox",
+    "original": "Box of Sleeping Pills",
+    "translation": "安眠药 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SnowHelmetCover",
+    "original": "Snow Camo Helmet Cover",
+    "translation": "头盔罩 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SnowVestCover",
+    "original": "Snow Camo Vest Cover",
+    "translation": "背心罩 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SoapPack",
+    "original": "Pack of Soap",
+    "translation": "肥皂 (袋装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SocksPack",
+    "original": "Pack of Socks",
+    "translation": "袜子 (袋装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SpringSeedPack",
+    "original": "Pack of Seeds (Spring Season)",
+    "translation": "种子包 (春季)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_StreetJointRolled",
+    "original": "Rolled Joint",
+    "translation": "大麻烟卷",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_StreetWeed",
+    "original": "Weed Bud - Street",
+    "translation": "大麻花蕾 - 街头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_StreetWeedBaggie",
+    "original": "Weed Baggie - Street",
+    "translation": "大麻 - 街头 (袋装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SummerSeedPack",
+    "original": "Pack of Seeds (Summer Season)",
+    "translation": "种子包 (夏季)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.ActivatedCharcoalPills",
+    "original": "Box of Charcoal Pills",
+    "translation": "活性炭药片 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.ArmyHelmet_CamoBlack",
+    "original": "Military Helmet - Black Camo",
+    "translation": "军用头盔 (黑色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.ArmyHelmet_CamoDesert",
+    "original": "Military Helmet - Desert Camo",
+    "translation": "军用头盔 (沙漠迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.ArmyHelmet_CamoForeign",
+    "original": "Military Helmet - Foreign Camo",
+    "translation": "军用头盔 (外军迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.ArmyHelmet_CamoGreen",
+    "original": "Military Helmet - Green Camo",
+    "translation": "军用头盔 (绿色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.ArmyHelmet_CamoHunting",
+    "original": "Military Helmet - Hunting Camo",
+    "translation": "军用头盔 (狩猎迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.ArmyHelmet_CamoSnow",
+    "original": "Military Helmet - Snow Camo",
+    "translation": "军用头盔 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.ArmyHelmet_CamoTigerStripe",
+    "original": "Military Helmet - Tiger Stripe Camo",
+    "translation": "军用头盔 (虎纹迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.ArmyHelmet_CamoUrban",
+    "original": "Military Helmet - Urban Camo",
+    "translation": "军用头盔 (城市迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.ArmyHelmet_MilGreen",
+    "original": "Military Helmet - Military Green",
+    "translation": "军用头盔 (军绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.ArmyHelmet_None",
+    "original": "Military Helmet - None",
+    "translation": "军用头盔 (无)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.BBQCoal",
+    "original": "BBQ Coal",
+    "translation": "烧烤木碳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.BBQCoalPack",
+    "original": "BBQ Coal Pack",
+    "translation": "烧烤木碳 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.BlackHelmetCover",
+    "original": "Black Camo Helmet Cover",
+    "translation": "头盔罩 (黑色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.BlackVestCover",
+    "original": "Black Camo Vest Cover",
+    "translation": "头盔罩 (黑色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.BoxersPack",
+    "original": "Pack of Boxers",
+    "translation": "四角裤 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.CBRNSuit",
+    "original": "CBRN Suit",
+    "translation": "CBRN防护服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.CampingHeater",
+    "original": "Camping Heater",
+    "translation": "露营加热器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.CanOfCarrots_Ground",
+    "original": "Can of Carrot Bait (Rabbit)",
+    "translation": "诱饵罐头 (胡萝卜, 兔子用)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.CanOfPeanuts_Ground",
+    "original": "Can of Peanut Bait (Squirrel)",
+    "translation": "诱饵罐头 (花生, 松鼠用)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.CanOfWorms_Ground",
+    "original": "Can of Worms",
+    "translation": "蚯蚓 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.CarrierVestBlack",
+    "original": "Carrier Vest (Black)",
+    "translation": "携行背心 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.CarrierVestDesert",
+    "original": "Carrier Vest (Desert)",
+    "translation": "携行背心 (沙漠)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.CarrierVestForeign",
+    "original": "Carrier Vest (Foreign)",
+    "translation": "携行背心 (外军)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.CarrierVestGreen",
+    "original": "Carrier Vest (Green)",
+    "translation": "携行背心 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.CarrierVestHunting",
+    "original": "Carrier Vest (Hunting)",
+    "translation": "携行背心 (狩猎)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.CarrierVestMilGreen",
+    "original": "Carrier Vest (Military Green)",
+    "translation": "携行背心 (军绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.CarrierVestNone",
+    "original": "Carrier Vest (No Cover)",
+    "translation": "携行背心 (无)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.CarrierVestSnow",
+    "original": "Carrier Vest (Snow)",
+    "translation": "携行背心 (雪地)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.CarrierVestTigerStripe",
+    "original": "Carrier Vest (Tiger Stripe)",
+    "translation": "携行背心 (虎纹)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.CarrierVestUrban",
+    "original": "Carrier Vest (Urban)",
+    "translation": "携行背心 (城市)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.CoffeePack",
+    "original": "Pack of Instant Coffee",
+    "translation": "速溶咖啡 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.ColaPack",
+    "original": "Cola Can Pack",
+    "translation": "可乐 (罐装, 整箱)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.ColdaFluPills",
+    "original": "Cold & Flu Pills",
+    "translation": "感冒药",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.ColdaFluPillsBox",
+    "original": "Box of Cold & Flu Pills",
+    "translation": "感冒药 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.DesertHelmetCover",
+    "original": "Desert Camo Helmet Cover",
+    "translation": "头盔罩 (沙漠迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.DesertVestCover",
+    "original": "Desert Camo Vest Cover",
+    "translation": "头盔罩 (沙漠迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.DietColaPack",
+    "original": "Diet Cola Can Pack",
+    "translation": "无糖可乐 (罐装, 整箱)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.DismantledGunCase",
+    "original": "Dismantled Gun Case",
+    "translation": "拆卸枪支",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.EngineerArmband",
+    "original": "Engineer Armband",
+    "translation": "军事工程臂带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.FabricRoll_BlackCamo",
+    "original": "Black Camo Fabric Roll",
+    "translation": "布料卷 (黑色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.FabricRoll_DesertCamo",
+    "original": "Desert Camo Fabric Roll",
+    "translation": "布料卷 (沙漠迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.FabricRoll_ForeignCamo",
+    "original": "Foreign Camo Fabric Roll",
+    "translation": "布料卷 (外军迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.FabricRoll_GreenCamo",
+    "original": "Green Camo Fabric Roll",
+    "translation": "布料卷 (绿色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.FabricRoll_HuntingCamo",
+    "original": "Hunting Camo Fabric Roll",
+    "translation": "布料卷 (狩猎迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.FabricRoll_MilGreen",
+    "original": "Military Green Fabric Roll",
+    "translation": "布料卷 (军绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.FabricRoll_SnowCamo",
+    "original": "Snow Camo Fabric Roll",
+    "translation": "布料卷 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.FabricRoll_TigerStripeCamo",
+    "original": "Tiger Stripe Camo Fabric Roll",
+    "translation": "布料卷 (虎纹迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.FabricRoll_UrbanCamo",
+    "original": "Urban Camo Fabric Roll",
+    "translation": "布料卷 (城市迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.FallSeedPack",
+    "original": "Pack of Seeds (Fall Season)",
+    "translation": "秋季种子 (秋季) (袋装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.FarmKit",
+    "original": "Gardening Starting Kit",
+    "translation": "园艺入门工具包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.FertilizerPack",
+    "original": "Pack of Fertilizer",
+    "translation": "肥料 (袋装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.FirstStrikeBar",
+    "original": "First Strike Protein Bar",
+    "translation": "首战蛋白质棒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.FirstStrikeBarBox_Ground",
+    "original": "Box of First Strike Bars",
+    "translation": "首战蛋白质棒 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.FirstStrikeBarEmpty",
+    "original": "Protein Bar Package",
+    "translation": "首战蛋白质棒包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.FishermanBox_Ground",
+    "original": "Fisherman's Kit Box",
+    "translation": "渔夫工具箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.FlourPack",
+    "original": "Pack of Flour",
+    "translation": "面粉 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.FoldedChair",
+    "original": "Folded-up Chair",
+    "translation": "折叠椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.ForeignHelmetCover",
+    "original": "Foreign Camo Helmet Cover",
+    "translation": "头盔罩 (外军迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.ForeignVestCover",
+    "original": "Foreign Camo Vest Cover",
+    "translation": "头盔罩 (外军迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.FurBlanketDOWN",
+    "original": "Fur Blanket",
+    "translation": "毛毯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.FurBlanketShoulderDOWN",
+    "original": "Fur Blanket",
+    "translation": "毛毯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.FurBlanketShoulderUP",
+    "original": "FurBlanket",
+    "translation": "毛毯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.FurBlanketUP",
+    "original": "Fur Blanket",
+    "translation": "毛毯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Gloves_BlackCamo",
+    "original": "Gloves - Black Camo",
+    "translation": "手套 (黑色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Gloves_DesertCamo",
+    "original": "Gloves - Desert Camo",
+    "translation": "手套 (沙漠迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Gloves_ForeignCamo",
+    "original": "Gloves - Foreign Camo",
+    "translation": "手套 (外军迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Gloves_GreenCamo",
+    "original": "Gloves - Green Camo",
+    "translation": "手套 (绿色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Gloves_MilGreen",
+    "original": "Gloves - Military Green Camo",
+    "translation": "手套 (军绿色)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Gloves_SnowCamo",
+    "original": "Gloves - Snow Camo",
+    "translation": "手套 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Gloves_TigerStripeCamo",
+    "original": "Gloves - Tiger Stripe Camo",
+    "translation": "手套 (虎纹迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Gloves_UrbanCamo",
+    "original": "Gloves - Urban Camo",
+    "translation": "手套 (城市迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.GoPills",
+    "original": "Airforce Issue GoPills",
+    "translation": "兴奋剂 (空军专用)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.GreenHelmetCover",
+    "original": "Green Camo Helmet Cover",
+    "translation": "头盔罩 (绿色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.GreenVestCover",
+    "original": "Green Camo Vest Cover",
+    "translation": "头盔罩 (绿色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Hat_BeanyBlackCamo",
+    "original": "Hat - Black Camo Beanie",
+    "translation": "帽子 (黑色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Hat_BeanyDesertCamo",
+    "original": "Hat - Desert Camo Beanie",
+    "translation": "帽子 (沙漠迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Hat_BeanyForeignCamo",
+    "original": "Hat - Foreign Camo Beanie",
+    "translation": "帽子 (外军迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Hat_BeanyGreenCamo",
+    "original": "Hat - Green Camo Beanie",
+    "translation": "帽子 (绿色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Hat_BeanyHuntingCamo",
+    "original": "Hat - Hunting Camo Beanie",
+    "translation": "帽子 (狩猎迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Hat_BeanyMilGreen",
+    "original": "Hat - Military Green Beanie",
+    "translation": "帽子 (军绿色)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Hat_BeanySnowCamo",
+    "original": "Hat - Snow Camo Beanie",
+    "translation": "帽子 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Hat_BeanyTigerStripeCamo",
+    "original": "Hat - Tiger Stripe Camo Beanie",
+    "translation": "帽子 (虎纹迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Hat_BeanyUrbanCamo",
+    "original": "Hat - Urban Camo Beanie",
+    "translation": "帽子 (城市迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Hoodie_BlackCamo_DOWN",
+    "original": "Hoodie - Black Camo",
+    "translation": "连帽衫 (黑色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Hoodie_BlackCamo_UP",
+    "original": "Hoodie - Black Camo",
+    "translation": "连帽衫 (黑色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Hoodie_DesertCamo_DOWN",
+    "original": "Hoodie - Desert Camo",
+    "translation": "连帽衫 (沙漠迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Hoodie_DesertCamo_UP",
+    "original": "Hoodie - Desert Camo",
+    "translation": "连帽衫 (沙漠迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Hoodie_ForeignCamo_DOWN",
+    "original": "Hoodie - Foreign Camo",
+    "translation": "连帽衫 (外军迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Hoodie_ForeignCamo_UP",
+    "original": "Hoodie - Foreign Camo",
+    "translation": "连帽衫 (外军迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Hoodie_GreenCamo_DOWN",
+    "original": "Hoodie - Green Camo",
+    "translation": "连帽衫 (绿色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Hoodie_GreenCamo_UP",
+    "original": "Hoodie - Green Camo",
+    "translation": "连帽衫 (绿色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Hoodie_MilGreen_DOWN",
+    "original": "Hoodie - Military Green",
+    "translation": "连帽衫 (军绿色)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Hoodie_MilGreen_UP",
+    "original": "Hoodie - Military Green",
+    "translation": "连帽衫 (军绿色)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Hoodie_SnowCamo_DOWN",
+    "original": "Hoodie - Snow Camo",
+    "translation": "连帽衫 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Hoodie_SnowCamo_UP",
+    "original": "Hoodie - Snow Camo",
+    "translation": "连帽衫 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Hoodie_TigerStripeCamo_DOWN",
+    "original": "Hoodie - Tiger Stripe Camo",
+    "translation": "连帽衫 (虎纹迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Hoodie_TigerStripeCamo_UP",
+    "original": "Hoodie - Tiger Stripe Camo",
+    "translation": "连帽衫 (虎纹迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Hoodie_UrbanCamo_DOWN",
+    "original": "Hoodie - Urban Camo",
+    "translation": "连帽衫 (城市迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Hoodie_UrbanCamo_UP",
+    "original": "Hoodie - Urban Camo",
+    "translation": "连帽衫 (城市迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.HunterBox",
+    "original": "Hunter's Kit Box",
+    "translation": "猎人工具箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.HuntingHelmetCover",
+    "original": "Hunting Camo Helmet Cover",
+    "translation": "头盔罩 (狩猎迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.HuntingVestCover",
+    "original": "Hunting Camo Vest Cover",
+    "translation": "头盔罩 (狩猎迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.IcedCoffee",
+    "original": "Iced Coffee Can",
+    "translation": "冰咖啡 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.IcedCoffeePack",
+    "original": "Iced Coffee Can Pack",
+    "translation": "冰咖啡 (罐装, 整箱)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Infantry_Backpack",
+    "original": "Tactical Infantry Backpack",
+    "translation": "战术步兵背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.InflateMattress",
+    "original": "Inflatable Mattress",
+    "translation": "充气床垫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.InstantJuiceBox_Ground",
+    "original": "Box of Instant Juice",
+    "translation": "速溶果汁包 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.InstantJuicePacketPackage_Ground",
+    "original": "Instant Juice Packet Package",
+    "translation": "速溶果汁包包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.InstantJuicePacket_Ground",
+    "original": "Instant Juice Packet",
+    "translation": "速溶果汁包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Jacket_ArmyCamoBlack",
+    "original": "Military Jacket - Black Camo",
+    "translation": "军用夹克 (黑色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Jacket_ArmyCamoSnow",
+    "original": "Military Jacket - Snow Camo",
+    "translation": "军用夹克 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.LanternElectric",
+    "original": "Electric Lantern",
+    "translation": "电灯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.LanternElectricEmpty",
+    "original": "Electric Lantern (Empty)",
+    "translation": "电灯 (空)  ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.LanternFuel",
+    "original": "Fuel Lantern (Hand)",
+    "translation": "燃油提灯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.LanternFuelEmpty",
+    "original": "Fuel Lantern (Empty)",
+    "translation": "燃油提灯 (空)  ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MEDIC_pack_Alpine",
+    "original": "Combat Medic Backpack (Alpine)",
+    "translation": "战地医疗背包 (雪地)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MEDIC_pack_Black",
+    "original": "Combat Medic Backpack (Black)",
+    "translation": "战地医疗背包 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MEDIC_pack_Camo",
+    "original": "Combat Medic Backpack (Camo)",
+    "translation": "战地医疗背包 (迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MEDIC_pack_DesertCamo",
+    "original": "Combat Medic Backpack (Desert)",
+    "translation": "战地医疗背包 (沙漠)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MEDIC_pack_Green",
+    "original": "Combat Medic Backpack (Green)",
+    "translation": "战地医疗背包 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MPArmband",
+    "original": "Military Police Armband",
+    "translation": "宪兵臂带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MPBrassardLeft",
+    "original": "Military Police Brassard (Left)",
+    "translation": "宪兵臂章 (左)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MPBrassardRight",
+    "original": "Military Police Brassard (Right)",
+    "translation": "宪兵臂章 (右)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MPVest",
+    "original": "Military Police Vest",
+    "translation": "宪兵背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MedicArmband",
+    "original": "Medic Armband",
+    "translation": "医疗臂带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MedicBrassardLeft",
+    "original": "Medic Brassard (Left)",
+    "translation": "医疗臂章 (左)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MedicBrassardRight",
+    "original": "Medic Brassard (Right)",
+    "translation": "医疗臂章 (右)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MedicVest",
+    "original": "Combat Medic Vest",
+    "translation": "战地医疗背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MedicVestAlpine",
+    "original": "Combat Medic Vest (Alpine)",
+    "translation": "战地医疗背心 (雪地)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MedicalScrubsCamo",
+    "original": "Military Scrubs (Camo)",
+    "translation": "军用手术服 (迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MedicalScrubsGreen",
+    "original": "Military Scrubs (Green)",
+    "translation": "军用手术服 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MedicalScrubsPantsCamo",
+    "original": "Military Scrubs Pants (Camo)",
+    "translation": "军用手术裤 (迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MedicalScrubsPantsGreen",
+    "original": "Military Scrubs Pants (Green)",
+    "translation": "军用手术裤 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MessKitBox_Ground",
+    "original": "Camping Mess Kit Box",
+    "translation": "露营餐具箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MilGreenHelmetCover",
+    "original": "Military Green Helmet Cover",
+    "translation": "头盔罩 (军绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MilGreenVestCover",
+    "original": "Military Green Vest Cover",
+    "translation": "头盔罩 (军绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MilitaryEngineerBox_Ground",
+    "original": "Box of Engineer Equipment",
+    "translation": "军用工程设备箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MilitaryIssueBoxers",
+    "original": "Military Issue Boxers",
+    "translation": "军用四角裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MilitaryIssueBra",
+    "original": "Military Issue Bra",
+    "translation": "军用文胸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MilitaryIssueSocks",
+    "original": "Military Issue Socks",
+    "translation": "军用袜子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MilitaryIssueUnderpants",
+    "original": "Military Issue Underpants",
+    "translation": "军用内裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MilitaryWelderMask",
+    "original": "Military Welder Mask",
+    "translation": "军用焊工面罩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MilkPack",
+    "original": "Pack of Milk Cartoons",
+    "translation": "牛奶 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Mov_CampShower",
+    "original": "Camp Shower",
+    "translation": "露营淋浴器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Mov_FuelLantern",
+    "original": "Fuel Lantern (Ground)",
+    "translation": "燃油提灯 (放置)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Mov_PortableElectricStove",
+    "original": "Portable Electric Stove",
+    "translation": "便携式电炉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Mov_PortableFuelStove",
+    "original": "Portable Fuel Stove",
+    "translation": "便携式燃料炉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MrSmoker",
+    "original": "Mr.Smoker Joint Rolling Papers",
+    "translation": "Mr.Smoker 大麻卷纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.OrthopedicCast",
+    "original": "Orthopedic Cast Roll",
+    "translation": "矫形石膏卷",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.PainkillersBox",
+    "original": "Box of Painkillers",
+    "translation": "止痛药 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Parka_BlackCamoDOWN",
+    "original": "Parka - Black Camo",
+    "translation": "派克大衣 (黑色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Parka_BlackCamoUP",
+    "original": "Parka - Black Camo",
+    "translation": "派克大衣 (黑色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Parka_DesertCamoDOWN",
+    "original": "Parka - Desert Camo",
+    "translation": "派克大衣 (沙漠迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Parka_DesertCamoUP",
+    "original": "Parka - Desert Camo",
+    "translation": "派克大衣 (沙漠迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Parka_ForeignCamoDOWN",
+    "original": "Parka - Foreign Camo",
+    "translation": "派克大衣 (外军迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Parka_ForeignCamoUP",
+    "original": "Parka - Foreign Camo",
+    "translation": "派克大衣 (外军迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Parka_GreenCamoDOWN",
+    "original": "Parka - Green Camo",
+    "translation": "派克大衣 (绿色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Parka_GreenCamoUP",
+    "original": "Parka - Green Camo",
+    "translation": "派克大衣 (绿色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Parka_HuntingCamoDOWN",
+    "original": "Parka - Hunting Camo",
+    "translation": "派克大衣 (狩猎迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Parka_HuntingCamoUP",
+    "original": "Parka - Hunting Camo",
+    "translation": "派克大衣 (狩猎迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Parka_MilGreenDOWN",
+    "original": "Parka - Military Green",
+    "translation": "派克大衣 (军绿色)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Parka_MilGreenUP",
+    "original": "Parka - Military Green",
+    "translation": "派克大衣 (军绿色)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Parka_SnowCamoDOWN",
+    "original": "Parka - Snow Camo",
+    "translation": "派克大衣 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Parka_SnowCamoUP",
+    "original": "Parka - Snow Camo",
+    "translation": "派克大衣 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Parka_TigerStripeCamoDOWN",
+    "original": "Parka - Tiger Stripe Camo",
+    "translation": "派克大衣 (虎纹迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Parka_TigerStripeCamoUP",
+    "original": "Parka - Tiger Stripe Camo",
+    "translation": "派克大衣 (虎纹迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Parka_UrbanCamoDOWN",
+    "original": "Parka - Urban Camo",
+    "translation": "派克大衣 (城市迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Parka_UrbanCamoUP",
+    "original": "Parka - Urban Camo",
+    "translation": "派克大衣 (城市迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.PepperPack",
+    "original": "Pepper Pack",
+    "translation": "胡椒包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.PortableGenerator",
+    "original": "Portable Generator",
+    "translation": "便携式发电机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.PowderedMilk",
+    "original": "Can of Powdered Milk",
+    "translation": "奶粉 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.PropanePack",
+    "original": "Pack of Propane Cannisters",
+    "translation": "丙烷罐 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.RationFAR",
+    "original": "First Aid Ration",
+    "translation": "急救用品包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.RationFARBox_Ground",
+    "original": "Box of First Aid Rations",
+    "translation": "急救用品包 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.RationFARPackage",
+    "original": "First Aid Ration (Opened)",
+    "translation": "急救用品包 (已开封)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.RationMRECIV",
+    "original": "MRE (Civilian)",
+    "translation": "民用即食餐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.RationMRECIV_Box",
+    "original": "Box of MRE (Civilian) Rations",
+    "translation": "民用即食餐箱 (已开封)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.RationMRECIV_Open",
+    "original": "Opened MRE (Civilian) Ration",
+    "translation": "民用即食餐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.RationMRECIV_Package",
+    "original": "Ration Package",
+    "translation": "即食餐包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.RationMRECamping",
+    "original": "Camping Meal (Ready-to-Eat)",
+    "translation": "露营即食餐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.RationMRECampingPackage",
+    "original": "Ration Package",
+    "translation": "露营即食餐 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.RationMRECamping_Box",
+    "original": "Box of Camping Meals",
+    "translation": "即食餐包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.RationMRECamping_Open",
+    "original": "Opened Camping Meal (Ready-to-Eat)",
+    "translation": "露营即食餐 (已开封)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.RationMREFSR",
+    "original": "MRE (First Strike)",
+    "translation": "军用即食餐 (首战)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.RationMREFSRPackage",
+    "original": "Ration Package",
+    "translation": "即食餐包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.RationMREFSR_Box",
+    "original": "Box of MRE (First Strike) Rations",
+    "translation": "军用即食餐 (寒冷天气) (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.RationMREFSR_Open",
+    "original": "Opened MRE (First Strike) Ration",
+    "translation": "军用即食餐 (首战) (已开封)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.RationMREMCW",
+    "original": "MRE (Cold Weather)",
+    "translation": "军用即食餐 (寒冷天气)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.RationMREMCWPackage",
+    "original": "Ration Package",
+    "translation": "即食餐包装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.RationMREMCW_Box",
+    "original": "Box of MRE (Cold Weather) Rations",
+    "translation": "军用即食餐 (寒冷天气) (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.RationMREMCW_Open",
+    "original": "Opened MRE (Cold Weather) Ration",
+    "translation": "军用即食餐 (寒冷天气) (已开封)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.RationMRERelief",
+    "original": "Humanitarian Relief Meal (Ready-to-Eat)",
+    "translation": "人道主义救援即食餐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.RationMREReliefPackage",
+    "original": "Ration Package",
+    "translation": "人道主义救援即食餐 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.RationMRERelief_Open",
+    "original": "Opened Humanitarian Relief Meal (Ready-to-Eat)",
+    "translation": "人道主义救援即食餐 (已开封)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.ReliefAirdrop",
+    "original": "Government Relief Airdrop",
+    "translation": "政府救援空投",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.RoadsideKit",
+    "original": "Roadside Kit",
+    "translation": "路边工具包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.SaltPack",
+    "original": "Salt Pack",
+    "translation": "盐包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.SatellitePhone",
+    "original": "Satellite Phone",
+    "translation": "卫星电话",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.ScoopOfMilk",
+    "original": "Scoop of Milk",
+    "translation": "勺子 (奶粉)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.ScoutHandbook",
+    "original": "Field Guide for Scouts",
+    "translation": "侦察兵野外手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.SewingMachine",
+    "original": "Portable Sewing Machine",
+    "translation": "缝纫机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Shoes_ArmyBoots_Hunting",
+    "original": "Military Boots - Hunting",
+    "translation": "军用靴 (狩猎)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Shoes_ArmyBoots_MilGreen",
+    "original": "Military Boots - Military Green",
+    "translation": "军用靴 (军绿色)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Shoes_ArmyBoots_SnowCamo",
+    "original": "Military Boots - Snow Camo",
+    "translation": "军用靴 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Shoes_ArmyBoots_TigerCamo",
+    "original": "Military Boots - Tiger Camo",
+    "translation": "军用靴 (虎纹迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Shoes_ArmyBoots_Urban",
+    "original": "Military Boots - Urban",
+    "translation": "军用靴 (城市)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Shorts_CargoShorts",
+    "original": "Cargo Shorts",
+    "translation": "工装短裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.SleepingPillsBox",
+    "original": "Box of Sleeping Pills",
+    "translation": "安眠药 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.SnowHelmetCover",
+    "original": "Snow Camo Helmet Cover",
+    "translation": "头盔罩 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.SnowVestCover",
+    "original": "Snow Camo Vest Cover",
+    "translation": "头盔罩 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.SoapPack",
+    "original": "Pack of Soap",
+    "translation": "肥皂 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.SocksPack",
+    "original": "Pack of Socks",
+    "translation": "袜子包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.SpringSeedPack",
+    "original": "Pack of Seeds (Spring Season)",
+    "translation": "种子包 (春季) (袋装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.StreetJointRolled",
+    "original": "Rolled Joint",
+    "translation": "大麻烟卷",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.StreetWeed",
+    "original": "Weed Bud - Street",
+    "translation": "大麻花蕾 - 街头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.StreetWeedBaggie",
+    "original": "Weed Baggie - Street",
+    "translation": "大麻 - 街头 (袋装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.SummerSeedPack",
+    "original": "Pack of Seeds (Summer Season)",
+    "translation": "种子包 (夏季) (袋装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.SurvivalRifle",
+    "original": "M16 Survival Rifle",
+    "translation": "M16 生存步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.TeaBox",
+    "original": "Tea Bag Box",
+    "translation": "茶包 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.ThreadPack",
+    "original": "Pack of Thread Rolls",
+    "translation": "线卷 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.ThreadRoll",
+    "original": "Thread Roll",
+    "translation": "线卷",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.TigerStripeHelmetCover",
+    "original": "Tiger Stripe Camo Helmet Cover",
+    "translation": "头盔罩 (虎纹迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.TigerStripeVestCover",
+    "original": "Tiger Stripe Camo Vest Cover",
+    "translation": "背心罩 (虎纹迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.ToothpastePack",
+    "original": "Pack of Toothpaste (With gift)",
+    "translation": "牙膏 (含赠品) (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Trousers_CamoBlack",
+    "original": "Military Pants - Black Camo",
+    "translation": "军用长裤 (黑色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Trousers_CamoSnow",
+    "original": "Military Pants - Snow Camo",
+    "translation": "军用长裤 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Trousers_CargoPants",
+    "original": "Cargo Pants",
+    "translation": "工装裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Tshirt_CamoBlack",
+    "original": "Military T-shirt - Black Camo",
+    "translation": "军用T恤 (黑色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Tshirt_CamoSnow",
+    "original": "Military T-shirt - Snow Camo",
+    "translation": "军用T恤 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Tshirt_LongSleeve_BlackCamo",
+    "original": "Long Sleeve T-shirt - Black Camo",
+    "translation": "长袖T恤 (黑色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Tshirt_LongSleeve_SnowCamo",
+    "original": "Long Sleeve T-shirt - Snow Camo",
+    "translation": "长袖T恤 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.UnderwearPack",
+    "original": "Pack of Women's Underwear",
+    "translation": "女式内衣 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.UrbanHelmetCover",
+    "original": "Urban Camo Helmet Cover",
+    "translation": "头盔罩 (城市迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.UrbanVestCover",
+    "original": "Urban Camo Vest Cover",
+    "translation": "背心罩 (城市迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.Vicodin",
+    "original": "Vicodin",
+    "translation": "止痛药 (维柯丁)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.WaterPack",
+    "original": "Pack of Water Bottles",
+    "translation": "瓶装水 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.WaterPurificationBox",
+    "original": "Box of Water Purification Tablets",
+    "translation": "净水药片 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.WeedGrinder",
+    "original": "Weed Grinder",
+    "translation": "大麻研磨器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.YeastPack",
+    "original": "Yeast Pack",
+    "translation": "酵母包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SurvivalRifle",
+    "original": "M16 Survival Rifle",
+    "translation": "M16 生存步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TeaBox",
+    "original": "Tea Bag Box",
+    "translation": "茶包盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ThreadPack",
+    "original": "Pack of Thread Rolls",
+    "translation": "线卷 (袋装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ThreadRoll",
+    "original": "Thread Roll",
+    "translation": "线卷",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TigerStripeHelmetCover",
+    "original": "Tiger Stripe Camo Helmet Cover",
+    "translation": "头盔罩 (虎纹迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TigerStripeVestCover",
+    "original": "Tiger Stripe Camo Vest Cover",
+    "translation": "背心罩 ( (虎纹迷彩))",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ToothpastePack",
+    "original": "Pack of Toothpaste (With gift)",
+    "translation": "牙膏 (附赠品) (袋装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Trousers_CamoBlack",
+    "original": "Military Pants - Black Camo",
+    "translation": "军用长裤 (黑色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Trousers_CamoSnow",
+    "original": "Military Pants - Snow Camo",
+    "translation": "军用长裤 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Trousers_CargoPants",
+    "original": "Cargo Pants",
+    "translation": "工装裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Tshirt_CamoBlack",
+    "original": "Military T-shirt - Black Camo",
+    "translation": "军用T恤 (黑色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Tshirt_CamoSnow",
+    "original": "Military T-shirt - Snow Camo",
+    "translation": "军用T恤 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Tshirt_LongSleeve_BlackCamo",
+    "original": "Long Sleeve T-shirt - Black Camo",
+    "translation": "长袖T恤 (黑色迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Tshirt_LongSleeve_SnowCamo",
+    "original": "Long Sleeve T-shirt - Snow Camo",
+    "translation": "长袖T恤 (雪地迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_UnderwearPack",
+    "original": "Pack of Women's Underwear",
+    "translation": "女式内衣 (袋装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_UrbanHelmetCover",
+    "original": "Urban Camo Helmet Cover",
+    "translation": "头盔罩 (城市迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_UrbanVestCover",
+    "original": "Urban Camo Vest Cover",
+    "translation": "背心罩 (城市迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Vicodin",
+    "original": "Vicodin",
+    "translation": "止痛药 (维柯丁)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WaterPack",
+    "original": "Pack of Water Bottles",
+    "translation": "瓶装水 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WaterPurificationBox",
+    "original": "Box of Water Purification Tablets",
+    "translation": "净水片 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WeedGrinder",
+    "original": "Weed Grinder",
+    "translation": "大麻研磨器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_YeastPack",
+    "original": "Yeast Pack",
+    "translation": "酵母包",
+    "stage": 1
+  },
+  {
+    "key": "PortableElectricStove",
+    "original": "Portable Electric Stove",
+    "translation": "便携式电炉",
+    "stage": 1
+  },
+  {
+    "key": "PortableFuelStove",
+    "original": "Portable Fuel Stove",
+    "translation": "便携式燃料炉",
+    "stage": 1
+  },
+  {
+    "key": "PortableGenerator",
+    "original": "Portable Generator",
+    "translation": "便携式发电机",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AddHelmetCover",
+    "original": "Add Helmet Cover",
+    "translation": "添加头盔罩",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AddVestCover",
+    "original": "Add Vest Cover",
+    "translation": "添加背心罩",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AssembleSurvivalGun",
+    "original": "Assemble Survival Rifle",
+    "translation": "组装生存步枪",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ConvertToElectric",
+    "original": "Add bulb",
+    "translation": "安装灯泡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ConvertToFuel",
+    "original": "Remove bulb",
+    "translation": "移除灯泡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ConvertToGround",
+    "original": "Put on ground",
+    "translation": "放置在地面",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ConvertToHand",
+    "original": "Hold in hand",
+    "translation": "拿在手中",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DeflateMattress",
+    "original": "Deflate Mattress",
+    "translation": "放气床垫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DisassembleSurvivalGun",
+    "original": "Disassemble Survival Gun",
+    "translation": "拆解生存步枪",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ELInsertBattery",
+    "original": "Insert Lantern Battery",
+    "translation": "插入电池",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ELRemoveBattery",
+    "original": "Remove Lantern Battery",
+    "translation": "移除电池",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_FLAddCandle",
+    "original": "Insert Lantern Candle",
+    "translation": "插入蜡烛",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_FLRemoveCandle",
+    "original": "Remove Lantern Candle",
+    "translation": "移除蜡烛",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_FoldChair",
+    "original": "Fold Chair",
+    "translation": "折叠椅子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_InflateMattress",
+    "original": "Inflate Mattress",
+    "translation": "充气床垫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeScoopOfMilk",
+    "original": "Make Milk in Scoop Cup",
+    "translation": "制作奶粉勺",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenAirdrop",
+    "original": "Open Airdrop",
+    "translation": "打开空投箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenBBQCoalPack",
+    "original": "Open BBQ Coal Pack",
+    "translation": "打开箱装烧烤木碳",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenBoxOfColdaFluPills",
+    "original": "Open Box Of Cold & Flu Pills",
+    "translation": "打开盒装感冒药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenBoxOfFARRations",
+    "original": "Open Box Of Rations",
+    "translation": "打开箱装口粮",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenBoxOfInstantCoffee",
+    "original": "Open Box Of Instant Juice",
+    "translation": "打开箱装速溶果汁",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenBoxOfInstantJuice",
+    "original": "Open Box Of Instant Juice",
+    "translation": "打开箱装速溶果汁",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenBoxOfPainkillers",
+    "original": "Open Box Of Painkillers",
+    "translation": "打开盒装止痛药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenBoxOfRations",
+    "original": "Open Box Of Rations",
+    "translation": "打开箱装口粮",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenBoxOfSleepingPills",
+    "original": "Open Box Of Sleeping Pills",
+    "translation": "打开盒装安眠药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenBoxersPack",
+    "original": "Open Boxers Pack",
+    "translation": "打开箱装四角裤",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenCanOfCarrots",
+    "original": "Open Can Of Carrots",
+    "translation": "打开胡萝卜罐头",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenCanOfPeanuts",
+    "original": "Open Can Of Peanuts",
+    "translation": "打开花生罐头",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenCanOfWorms",
+    "original": "Open Can",
+    "translation": "打开罐装蚯蚓",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenCoffeePack",
+    "original": "Open Coffee Pack",
+    "translation": "打开箱装咖啡",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenColaPack",
+    "original": "Open Cola Pack",
+    "translation": "打开可乐包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenDietColaPack",
+    "original": "Open Diet Cola Pack",
+    "translation": "打开罐装无糖可乐 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenEngineerBox",
+    "original": "Open Engineer Equipment Box",
+    "translation": "打开工程师工具箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenFARRation",
+    "original": "Open Ration",
+    "translation": "打开口粮",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenFallSeedPack",
+    "original": "Open Fall Seeds Pack",
+    "translation": "打开袋装秋季种子包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenFarmKit",
+    "original": "Open Gardening Kit",
+    "translation": "打开园艺入门工具包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenFertilizerPack",
+    "original": "Open Fertilizer Pack",
+    "translation": "打开袋装肥料 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenFirstStrikeBox",
+    "original": "Open First Strike Box",
+    "translation": "打开先遣箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenFishermanBox",
+    "original": "Open Fisherman's Kit",
+    "translation": "打开渔具箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenFlourPack",
+    "original": "Open Flour Pack",
+    "translation": "打开箱装面粉",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenHunterBox",
+    "original": "Open Hunter's Kit Box",
+    "translation": "打开猎人工具箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenIcedCoffeePack",
+    "original": "Open Iced Coffee Pack",
+    "translation": "打开罐装冰咖啡 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenMessKit",
+    "original": "Open Camping Mess Kit",
+    "translation": "打开露营餐具包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenMilkPack",
+    "original": "Open Milk Pack",
+    "translation": "打开盒装牛奶 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPepperPack",
+    "original": "Open Pepper Pack",
+    "translation": "打开胡椒包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPropanePack",
+    "original": "Open Propane Cannisters Pack",
+    "translation": "打开箱装丙烷罐",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenRoadsideKit",
+    "original": "Open Roadside Kit",
+    "translation": "打开路边工具包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenSaltPack",
+    "original": "Open Salt Pack",
+    "translation": "打开盐包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenSoapPack",
+    "original": "Open Soap Pack",
+    "translation": "打开箱装肥皂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenSocksPack",
+    "original": "Open Socks Pack",
+    "translation": "打开箱装袜子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenSpringSeedPack",
+    "original": "Open Spring Seeds Pack",
+    "translation": "打开春季袋装种子包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenSummerSeedPack",
+    "original": "Open Summer Seeds Pack",
+    "translation": "打开夏季袋装种子包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenTeaBox",
+    "original": "Open Tea Box",
+    "translation": "打开箱装茶包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenThreadPack",
+    "original": "Open Thread Pack",
+    "translation": "打开箱装线卷",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenToothpastePack",
+    "original": "Open Toothpaste Pack",
+    "translation": "打开箱装牙膏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenUnderwearPack",
+    "original": "Open Womens' Underwear Pack",
+    "translation": "打开箱装女式内衣",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenWaterPack",
+    "original": "Open Water Pack",
+    "translation": "打开瓶装水 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenWaterPurificationBox",
+    "original": "Open Water Purification Tablets Box",
+    "translation": "打开箱装净水片",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenYeastPack",
+    "original": "Open Yeast Pack",
+    "translation": "打开酵母包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OrthopedicCast",
+    "original": "Use Cast - Turns to splint [TEMPORARY FIX TILL DEBUGGED]",
+    "translation": "使用石膏夹 (临时修复直到调试完成)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PackBoxOfColdaFluPills",
+    "original": "Pack Box Of Cold & Flu Pills",
+    "translation": "打包感冒药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PackBoxOfFARRations",
+    "original": "Pack Box Of Rations ",
+    "translation": "打包口粮",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PackBoxOfPainkillers",
+    "original": "Pack Box Of Painkillers",
+    "translation": "打包止痛药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PackBoxOfRations",
+    "original": "Pack Box Of Rations ",
+    "translation": "打包口粮",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PackBoxOfSleepingPills",
+    "original": "Pack Box Of Sleeping Pills",
+    "translation": "打包安眠药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PackFirstStrikeBox",
+    "original": "Pack First Strike Box",
+    "translation": "打包先遣箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PrepareFirstStrikeRation",
+    "original": "Prepare First Strike Ration",
+    "translation": "打开首战蛋白棒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PrepareRation",
+    "original": "Prepare Ration",
+    "translation": "准备口粮",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RemoveHelmetCover",
+    "original": "Remove Helmet Cover",
+    "translation": "移除头盔罩",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RemoveVestCover",
+    "original": "Remove Vest Cover",
+    "translation": "移除背心罩",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RollStreetWeedJoint",
+    "original": "Roll Weed Joint",
+    "translation": "卷大麻烟",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewCamoBeanie",
+    "original": "Sew Camo Beanie",
+    "translation": "缝制 迷彩无檐帽",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewCamoGloves",
+    "original": "Sew Camo Gloves",
+    "translation": "缝制 迷彩手套",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewCamoHoodie",
+    "original": "SewCamoHoodie",
+    "translation": "缝制 迷彩连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewCamoJacket",
+    "original": "Sew Camo Jacket",
+    "translation": "缝制 迷彩夹克",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewCamoLongTShirt",
+    "original": "Sew Camo Long T-Shirt",
+    "translation": "缝制 迷彩长袖T恤",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewCamoParka",
+    "original": "Sew Camo Parka",
+    "translation": "缝制 迷彩大衣",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewCamoShirt",
+    "original": "Sew Camo Shirt",
+    "translation": "缝制 迷彩衬衫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewCamoShorts",
+    "original": "Sew Camo Shorts",
+    "translation": "缝制 迷彩短裤",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewCamoTShirt",
+    "original": "Sew Camo T-Shirt",
+    "translation": "缝制 迷彩T恤",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewHelmetCover",
+    "original": "Sew Helmet Cover",
+    "translation": "缝制 头盔罩",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewMilitaryBoxer",
+    "original": "Sew Military Boxer",
+    "translation": "缝制 军用四角裤",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewMilitarySocks",
+    "original": "Sew Military Socks",
+    "translation": "缝制 军用袜子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewMilitaryUnderwear",
+    "original": "Sew Military Underwear",
+    "translation": "缝制 军用内衣",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewVestCover",
+    "original": "Sew Vest Cover",
+    "translation": "缝制 背心罩",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SupportCorps.RationMRECIV_Open",
+    "original": "Support Corps. Ration MRECIV_Open",
+    "translation": "打开 后勤部队单兵即食口粮",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SupportCorps.RationMRECamping_Open",
+    "original": "Support Corps. Ration MRE Camping_Open",
+    "translation": "打开 后勤部队露营即食口粮",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SupportCorps.RationMREFSR_Open",
+    "original": "Support Corps. Ration MREFSR_Open",
+    "translation": "打开 后勤部队特种即食口粮",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_TakeWeedBud",
+    "original": "Take Weed Bud from Baggie",
+    "translation": "从袋子中取出大麻花蕾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnfoldChair",
+    "original": "Unfold Chair",
+    "translation": "展开折叠椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnrollThread",
+    "original": "Unroll Thread Roll",
+    "translation": "展开线卷",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Heater.Multiplier",
+    "original": "Heater Tempreture",
+    "translation": "加热器温度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MRE.ReplaceOnUse_Package",
+    "original": "Ration Packages ReplaceOnUse",
+    "translation": "口粮包使用后替换",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MRE.UnhappyChange",
+    "original": "Random UnhappyChange",
+    "translation": "随机情绪变化",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MRE.UnhappyChange_Max",
+    "original": "Random Max",
+    "translation": "随机最大值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MRE.UnhappyChange_Min",
+    "original": "Random Min",
+    "translation": "随机最小值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MRE.UnhappyChange_tooltip",
+    "original": "If true, When preparing a Ration a Random UnhappyChange between Min and Max Will be applied, Remember - Values Make you happy and + Values Unhappy.",
+    "translation": "如果开启,准备口粮时会随机应用最小值和最大值之间的情绪变化.记住：负值使你开心,正值使你难过.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnClothes",
+    "original": "Clothes Spawn Rate (1 = Normal, 0 = None)",
+    "translation": "衣物生成率 (1=正常,0=无)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnDrugs",
+    "original": "Drugs Spawn Rate (1 = Normal, 0 = None)",
+    "translation": "药品生成率 (1=正常,0=无)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnFabricRoll",
+    "original": "Fabric Rolls Spawn Rate (1 = Normal, 0 = None)",
+    "translation": "布料卷生成率 (1=正常,0=无)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnGroceries",
+    "original": "Groceries Spawn Rate (1 = Normal, 0 = None)",
+    "translation": "杂货生成率 (1=正常,0=无)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnMRE",
+    "original": "MRE Spawn Rate (1 = Normal, 0 = None)",
+    "translation": "MRE生成率 (1=正常,0=无)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SupportCorps",
+    "original": "SupporCorps Settings",
+    "translation": "支援军团设置",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ActivatedCharcoalPills",
+    "original": "Treats food poisioning and reduces it's symptoms.",
+    "translation": "治疗食物中毒并减轻其症状.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_CampingHeater",
+    "original": "Warms you when equipped in your hands. Place in tent to improve comfort.",
+    "translation": "握在手中时为你提供温暖.放置在帐篷内以提高舒适度.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_CarrierVest",
+    "original": "EMPTY FIRST BEFORE REMOVING COVER.YOU WILL LOSE WHATEVER IS IN IT IF YOU DON'T.",
+    "translation": "在移除罩子前请先清空！如果不清空,其中的物品将会丢失.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ColdaFluPills",
+    "original": "Reduces the symptoms of Flu and Cold and aids in recovery.",
+    "translation": "减轻流感和感冒症状并辅助康复.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ElectricLantern",
+    "original": "Three in one; electric, fuel, and a placeable lantern. Remove fuel/battery to convert.",
+    "translation": "三合一：电灯、油灯和可放置的灯.移除燃料/电池以转换.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FabricTip",
+    "original": "Camoflage fabric roll, contains both light, heavy, and elastic materials of this pattern.",
+    "translation": "迷彩布料卷,包含轻质、重质和弹性材料的该图案布料.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FishermanBox_Ground",
+    "original": "Fishing Rod, Premium Fishing Line, Fishing Hook Box, Fishing Net, Jig Lure, Bobber, Knife Fillet, Can Of Worms.",
+    "translation": "包含：钓鱼竿、高级鱼线、盒装鱼钩、渔网、鱼饵、浮标、剖鱼刀、罐装蚯蚓.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FurBlanket",
+    "original": "Can be wrapped around shoulders and cover head. Can be placed in tent to increase comfort.",
+    "translation": "可以披在肩上并覆盖头部.可放置在帐篷内以提高舒适度.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_GoPills",
+    "original": "An Amphetamine used by Airforce pilots to stay awake during long flights.",
+    "translation": "空军飞行员使用的安非他命,用于在长途飞行中保持清醒.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_InflateMattress",
+    "original": "Place in a tent in its current state (do not inflate) to increase comfort in tent.",
+    "translation": "以当前状态放置在帐篷内 (无需充气) 以提高帐篷内舒适度.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Left",
+    "original": "Left sided\\\".",
+    "translation": "左侧",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MessKitBox_Ground",
+    "original": "Bowl, Plate, Mug, Pot, Metal Cup, Roasting Pan, Kettle, Mortar Pestle, Pan, Saucepan, Kitchen Knife, Wooden Spoon, Plastic Fork, Plastic Knife, Plastic Spoon, Drinking Glass.",
+    "translation": "包含：碗、盘子、杯子、锅、金属杯、烤盘、水壶、研磨钵和杵、煎锅、炖锅、厨房刀、木勺、塑料叉、塑料刀、塑料勺、玻璃杯.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_MilitaryEngineerBox_Ground",
+    "original": "Blow Torch, Welding Rods, Saw, Ball Peen Hammer, Hammer, Pipe Wrench, Wrench, Screwdriver, Military Welder Mask, Vest High Viz, Hat Ear Muff Protectors, Hat Hard Hat, Nails Box, Screws Box, Sledgehammer.",
+    "translation": "包含：喷灯、焊条、手锯、圆头锤、锤子、管钳、扳手、螺丝刀、军用焊接面罩、反光背心、护耳帽、安全帽、盒装钉子、盒装、大锤.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Right",
+    "original": "Right sided",
+    "translation": "右侧",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_RoadsideKit_Ground",
+    "original": "Contains: Jack, Lug Wrench, Tire Pump, Car Battery Charger, Screwdriver, Petrol Can, Road Cone, High-Visibility Vest, First Aid Ration, Ratchet, Wrench, Flashlight, Batteries.",
+    "translation": "包含：千斤顶、十字扳手、轮胎泵、汽车电池充电器、螺丝刀、汽油罐、路锥、高可见度背心、急救口粮、扳手、手电筒、电池.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SatellitePhone",
+    "original": "Equip in hand to use. Allows communication using Satellite. Has a built in antenna to work as a radio.",
+    "translation": "装备在手中使用.允许通过卫星进行通信.内置天线可作为收音机使用.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SewingMachine",
+    "original": "Use with thread, scissors/medical shears, and fabric to produce any type of camoflage clothes.",
+    "translation": "使用线、剪刀/医用剪刀和布料来制作任何类型的迷彩服装.",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_SupportCorps.MEDIC_Pack_Green",
+    "original": "======Original Text Missing====",
+    "translation": "战地医疗背包 (绿)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_SupportCorps.MEDIC_Pack_Camo",
+    "original": "======Original Text Missing====",
+    "translation": "战地医疗背包 (迷彩)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_SupportCorps.MEDIC_Pack_Desert",
+    "original": "======Original Text Missing====",
+    "translation": "战地医疗背包 (沙漠)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_SupportCorps.MEDIC_Pack_Black",
+    "original": "======Original Text Missing====",
+    "translation": "战地医疗背包 (雪地)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_SupportCorps.CanOfWorms",
+    "original": "======Original Text Missing====",
+    "translation": "蚯蚓 (罐装)",
+    "stage": 2
+  }
+]

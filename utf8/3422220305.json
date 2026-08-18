@@ -1,0 +1,158 @@
+[
+  {
+    "key": "ContextMenu_P4PickingMeister_GrabAll",
+    "original": "Grab all",
+    "translation": "拿取全部",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4PickingMeister_GrabAllSelected",
+    "original": "Grab all selected",
+    "translation": "拿取所有选中物品",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4PickingMeister_GrabContents",
+    "original": "Grab Contents",
+    "translation": "拿取内容物",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4PickingMeister_GrabHalf",
+    "original": "Grab half",
+    "translation": "拿取一半",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4PickingMeister_GrabOne",
+    "original": "Grab one",
+    "translation": "拿取一个",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4PickingMeister_OpenBottleOfBeerAndDrink",
+    "original": "Open Bottle of Beer and Drink",
+    "translation": "打开一瓶啤酒并饮用",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4PickingMeister_OpenBottleOfChampagneAndDrink",
+    "original": "Open Bottle of Champagne and Drink",
+    "translation": "打开一瓶香槟并饮用",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4PickingMeister_OpenBottleOfWineAndDrink",
+    "original": "Open Bottle of Wine and Drink",
+    "translation": "打开一瓶葡萄酒并饮用",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4PickingMeister_OpenCanOfBeverageAndDrink",
+    "original": "Open Beverage Can and Drink",
+    "translation": "打开一罐饮料并饮用",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4PickingMeister_OpenCannedFoodAndEat",
+    "original": "Open Canned Food and Eat",
+    "translation": "打开罐头并食用",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4PickingMeister_OpenCannedFoodWithBladeAndEat",
+    "original": "Open Canned Food with Blade and Eat",
+    "translation": "用刀打开罐头并食用",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4PickingMeister_OpenRingpullCannedFoodAndEat",
+    "original": "Open Ring-Pull Canned Food and Eat",
+    "translation": "打开拉环罐头食品并食用",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4PickingMeister_RetrieveAllAmmo",
+    "original": "Retrieve All Ammo",
+    "translation": "取出所有弹药",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4PickingMeister_TakeCigaretteAndSmoke",
+    "original": "Take Cigarette and Smoke",
+    "translation": "拿一根香烟抽",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4PickingMeister_UnpackAll",
+    "original": "Unpack all",
+    "translation": "全部打开",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4PickingMeister_UnpackHalf",
+    "original": "Unpack half",
+    "translation": "打开一半",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4PickingMeister_UnpackOne",
+    "original": "Unpack one",
+    "translation": "打开一个",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4PickingMeister_Options_ShowIcon_Name",
+    "original": "Show Icon",
+    "translation": "显示图标",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4PickingMeister_Options_ShowIcon_Tooltip",
+    "original": "Shows an icon in the menu.",
+    "translation": "在菜单中显示图标。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4PickingMeister_Options_ShowInactiveMenu_Name",
+    "original": "Show Inactive Menu",
+    "translation": "显示无效菜单",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4PickingMeister_Options_ShowInactiveMenu_Tooltip",
+    "original": "Shows the menu even when the contents are empty.",
+    "translation": "即使内容物为空也显示菜单。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4PickingMeister_Tooltip_AlreadyInProgress",
+    "original": "Already in progress.",
+    "translation": "正在进行中",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4PickingMeister_Tooltip_CantDrinkMore",
+    "original": "Too full to drink more.",
+    "translation": "喝不下更多了。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4PickingMeister_Tooltip_Empty",
+    "original": "The contents are empty.",
+    "translation": "内容物为空。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4PickingMeister_Tooltip_NotSelected",
+    "original": "Right-click to select items.",
+    "translation": "右键点击选择物品。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4PickingMeister_Tooltip_NotSelectedJoypad",
+    "original": "Y-button to select items.",
+    "translation": "按Y键选择物品。",
+    "stage": 1
+  }
+]

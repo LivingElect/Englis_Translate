@@ -1,0 +1,140 @@
+[
+  {
+    "key": "EC_Entity_BuildDescription_ES_AmmoReloadingToolset",
+    "original": "Allows to press and reload ammo.",
+    "translation": "可用于压装并复装弹药。",
+    "stage": 1
+  },
+  {
+    "key": "EC_Entity_DisplayName_ES_AmmoReloadingToolset",
+    "original": "Ammo Reloading Toolset",
+    "translation": "弹药复装工具套件",
+    "stage": 1
+  },
+  {
+    "key": "ES_AmmoReloadingToolset",
+    "original": "Ammo Reloading Toolset",
+    "translation": "弹药复装工具套件",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Reload_223",
+    "original": "Reload_223",
+    "translation": "复装 .223 弹药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Reload_308",
+    "original": "Reload_308",
+    "translation": "复装 .308 弹药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Reload_38",
+    "original": "Reload_38",
+    "translation": "复装 .38 弹药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Reload_44",
+    "original": "Reload_44",
+    "translation": "复装 .44 弹药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Reload_45",
+    "original": "Reload_45",
+    "translation": "复装 .45 弹药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Reload_556",
+    "original": "Reload_556",
+    "translation": "复装 5.56mm 弹药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Reload_762",
+    "original": "Reload_762",
+    "translation": "复装 7.62mm 弹药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Reload_762x39",
+    "original": "Reload_762x39",
+    "translation": "复装 7.62x39mm 弹药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Reload_9mm",
+    "original": "Reload_9mm",
+    "translation": "复装 9mm 弹药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Reload_Shells",
+    "original": "Reload_Shells",
+    "translation": "复装 霰弹",
+    "stage": 1
+  },
+  {
+    "key": "Reload_223",
+    "original": "Make .223 ammo",
+    "translation": "复装 .223 弹药",
+    "stage": 1
+  },
+  {
+    "key": "Reload_308",
+    "original": "Make .308 ammo",
+    "translation": "复装 .308 弹药",
+    "stage": 1
+  },
+  {
+    "key": "Reload_38",
+    "original": "Make .38 Special ammo",
+    "translation": "复装 .38 弹药",
+    "stage": 1
+  },
+  {
+    "key": "Reload_44",
+    "original": "Make .44 magnum ammo",
+    "translation": "复装 .44 弹药",
+    "stage": 1
+  },
+  {
+    "key": "Reload_45",
+    "original": "Make .45 Auto ammo",
+    "translation": "复装 .45 弹药",
+    "stage": 1
+  },
+  {
+    "key": "Reload_556",
+    "original": "Make .556 ammo",
+    "translation": "复装 5.56mm 弹药",
+    "stage": 1
+  },
+  {
+    "key": "Reload_762",
+    "original": "Make 7.62 ammo",
+    "translation": "复装 7.62mm 弹药",
+    "stage": 1
+  },
+  {
+    "key": "Reload_762x39",
+    "original": "Make 7.62x39 ammo",
+    "translation": "复装 7.62x39mm 弹药",
+    "stage": 1
+  },
+  {
+    "key": "Reload_9mm",
+    "original": "Make 9mm ammo",
+    "translation": "复装 9mm 弹药",
+    "stage": 1
+  },
+  {
+    "key": "Reload_Shells",
+    "original": "Make Shells",
+    "translation": "复装 霰弹",
+    "stage": 1
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "key": "ItemName_DrawOnTheMap.SheetPaperMap",
+    "original": "Drawing Paper",
+    "translation": "绘图纸",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DrawingPaper",
+    "original": "Drawing Paper",
+    "translation": "制作绘图纸",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Misc",
+    "original": "Misc",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_DrawOnMap_Draw",
+    "original": "Draw",
+    "translation": "绘制",
+    "stage": 1
+  },
+  {
+    "key": "UI_DrawOnMap_Erase",
+    "original": "Erase",
+    "translation": "擦除",
+    "stage": 1
+  },
+  {
+    "key": "UI_DrawOnMap_Fill",
+    "original": "Fill",
+    "translation": "填充",
+    "stage": 1
+  },
+  {
+    "key": "UI_DrawOnMap_Line",
+    "original": "Line",
+    "translation": "线条",
+    "stage": 1
+  },
+  {
+    "key": "UI_DrawOnMap_Thickness",
+    "original": "Thickness",
+    "translation": "粗细",
+    "stage": 1
+  }
+]

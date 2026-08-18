@@ -1,0 +1,230 @@
+[
+  {
+    "key": "IGUI_VehicleName89fordBronco",
+    "original": "'89 Ford Bronco",
+    "translation": "89款福特Bronco",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89fordBroncoPD",
+    "original": "'89 Ford Bronco Police",
+    "translation": "89款福特Bronco警用版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName89fordBroncoRanger",
+    "original": "'89 Ford Bronco Ranger",
+    "translation": "89款福特Bronco巡逻版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBR89Barrier",
+    "original": "Bed Barrier",
+    "translation": "货斗隔离栏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBR89BedCover",
+    "original": "Bed Cover",
+    "translation": "货斗盖",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBR89FrontBumper",
+    "original": "Front Bumper",
+    "translation": "前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBR89RearBumper",
+    "original": "Rear Bumper",
+    "translation": "后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBR89Rollbar",
+    "original": "Rollbar",
+    "translation": "防滚架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBR89Roofrack",
+    "original": "Roofrack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBR89SpareTireRear",
+    "original": "Rear Spare Tire",
+    "translation": "后部备胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBR89SpareTireRoof",
+    "original": "Roof Spare Tire",
+    "translation": "车顶备胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBR89Trunk",
+    "original": "Bed Storage",
+    "translation": "货斗储物区",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBR89WindowFrontLeftArmor",
+    "original": "Front Left Window Armor",
+    "translation": "左前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBR89WindowFrontRightArmor",
+    "original": "Front Right Window Armor",
+    "translation": "右前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBR89WindowRearLeftArmor",
+    "original": "Rear Left Window Armor",
+    "translation": "左后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBR89WindowRearRightArmor",
+    "original": "Rear Right Window Armor",
+    "translation": "右后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBR89WindshieldArmor",
+    "original": "Windshield Armor",
+    "translation": "前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89BroncoBarrier",
+    "original": "89 Ford Bronco Bed Barrier",
+    "translation": "89款福特Bronco货斗隔离栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89BroncoBedCover",
+    "original": "89 Ford Bronco Bed Cover",
+    "translation": "89款福特Bronco货斗盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89BroncoBullbarFront",
+    "original": "89 Ford Bronco Front Bullbar",
+    "translation": "89款福特Bronco加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89BroncoBumperFront",
+    "original": "89 Ford Bronco Front Bumper",
+    "translation": "89款福特Bronco前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89BroncoBumperRear",
+    "original": "89 Ford Bronco Rear Bumper",
+    "translation": "89款福特Bronco后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89BroncoMagazine",
+    "original": "89 Ford Bronco Auto Manual",
+    "translation": "89款福特Bronco汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89BroncoTrunkDoor2",
+    "original": "89 Ford Bronco Trunk Lid",
+    "translation": "89款福特Bronco货斗尾门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89BroncoWindowSideRear2",
+    "original": "89 Ford Bronco Rear Side Window",
+    "translation": "89款福特Bronco后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.89BroncoWindshieldRear2",
+    "original": "89 Ford Bronco Rear Windshield",
+    "translation": "89款福特Bronco后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89Bronco.MakeBedBarrier",
+    "original": "Make 89 Ford Bronco Bed Barrier",
+    "translation": "制造89款福特Bronco货斗隔离栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89Bronco.MakeBedCap",
+    "original": "Make 89 Ford Bronco Bed Cap",
+    "translation": "制造89款福特Bronco货斗防雨篷",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89Bronco.MakeFrontBumper",
+    "original": "Make 89 Ford Bronco Front Bumper",
+    "translation": "制造89款福特Bronco前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89Bronco.MakeFrontDoor",
+    "original": "Make 89 Ford Bronco Front Door",
+    "translation": "制造89款福特Bronco前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89Bronco.MakeFrontSideWindow",
+    "original": "Make 89 Ford Bronco Front Side Window",
+    "translation": "制造89款福特Bronco前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89Bronco.MakeFrontWindshield",
+    "original": "Make 89 Ford Bronco Front Windshield",
+    "translation": "制造89款福特Bronco前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89Bronco.MakeHood",
+    "original": "Make 89 Ford Bronco Hood",
+    "translation": "制造89款福特Bronco引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89Bronco.MakeRearBumper",
+    "original": "Make 89 Ford Bronco Rear Bumper",
+    "translation": "制造89款福特Bronco后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89Bronco.MakeRearSideWindow",
+    "original": "Make 89 Ford Bronco Rear Side Window",
+    "translation": "制造89款福特Bronco后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89Bronco.MakeRearWindshield",
+    "original": "Make 89 Ford Bronco Rear Windshield",
+    "translation": "制造89款福特Bronco后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89Bronco.MakeReinforcedFrontBumper",
+    "original": "Make 89 Ford Bronco Reinforced Front Bumper",
+    "translation": "制造89款福特Bronco加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_89Bronco.MakeTrunkLid",
+    "original": "Make 89 Ford Bronco Trunk Lid",
+    "translation": "制造89款福特Bronco货斗尾门",
+    "stage": 1
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "key": "Sandbox_VehicleClassOverhaul",
+    "original": "======Original Text Missing====",
+    "translation": "车辆类别大修",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_VehicleClassOverhaul_Toggle",
+    "original": "======Original Text Missing====",
+    "translation": "车辆类别大修",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_VehicleClassOverhaul_Toggle_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "启用车辆调整",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_VehicleClassOverhaul_QuietVehicles",
+    "original": "======Original Text Missing====",
+    "translation": "自定义静音车辆",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_VehicleClassOverhaul_QuietVehicles_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "指定车辆名称,使用;作为分隔符",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_VehicleClassOverhaul_StrongVehicles",
+    "original": "======Original Text Missing====",
+    "translation": "自定义强力车辆",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_VehicleClassOverhaul_StrongVehicles_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "指定车辆名称,使用;作为分隔符",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_VehicleClassOverhaul_FastVehicles",
+    "original": "======Original Text Missing====",
+    "translation": "自定义快速车辆",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_VehicleClassOverhaul_FastVehicles_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "指定车辆名称,使用;作为分隔符",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_VehicleClassOverhaul_PercentReduction",
+    "original": "======Original Text Missing====",
+    "translation": "百分比减少",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_VehicleClassOverhaul_PercentReduction_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "减少效果,30%将马力设置接近原版",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_VehicleClassOverhaul_Debug",
+    "original": "======Original Text Missing====",
+    "translation": "调试",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_VehicleClassOverhaul_Debug_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "打印调试信息",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_VehicleClassOverhaul_Testing",
+    "original": "======Original Text Missing====",
+    "translation": "测试",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_VehicleClassOverhaul_Testing_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "禁用动态调整",
+    "stage": 2
+  }
+]

@@ -1,0 +1,614 @@
+[
+  {
+    "key": "ContextMenu_P4MySoCalledToy_LookCapsuleToy",
+    "original": "Look Capsule Toy",
+    "translation": "查看胶囊玩具",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4MySoCalledToy_LookMiniBook",
+    "original": "Look",
+    "translation": "查看",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4MySoCalledToy_PlaySlidingPuzzle",
+    "original": "Play",
+    "translation": "玩",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4MySoCalledToy_SpinCapsuleToy",
+    "original": "Spin Capsule Toy",
+    "translation": "旋转胶囊玩具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4Capsule01",
+    "original": "Capsule (Spiffo's Sliding Puzzle)",
+    "translation": "胶囊 (斯皮福的滑动拼图)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4Capsule02",
+    "original": "Capsule (Pump Pury Vol.1)",
+    "translation": "胶囊 (Pump Pury系列 Vol.1)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4Capsule03",
+    "original": "Capsule (Pump Pury Vol.2)",
+    "translation": "胶囊 (Pump Pury系列 Vol.2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4Capsule04",
+    "original": "Capsule (Plushie Balloons)",
+    "translation": "胶囊 (毛绒气球)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4Capsule05",
+    "original": "Capsule (Spiffo's Carabiner)",
+    "translation": "胶囊 (斯皮福的登山扣)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4Capsule06",
+    "original": "Capsule (TERU TERU BOZU)",
+    "translation": "胶囊 (晴天娃娃)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4Carabiner",
+    "original": "Carabiner (Spiffo)",
+    "translation": "登山扣 (斯皮福)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4CarabinerBadger",
+    "original": "Boris The Badger With Carabiner",
+    "translation": "獾鲍里斯带登山扣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4CarabinerBeaver",
+    "original": "Jacques The Beaver With Carabiner",
+    "translation": "河狸雅克带登山扣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4CarabinerBunny",
+    "original": "Fluffyfoot The Bunny With Carabiner",
+    "translation": "兔子绒毛脚带登山扣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4CarabinerFox",
+    "original": "Freddy The Fox With Carabiner",
+    "translation": "狐狸弗雷迪带登山扣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4CarabinerHedgehog",
+    "original": "Pancake The Hedgehog With Carabiner",
+    "translation": "刺猬煎饼带登山扣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4CarabinerMole",
+    "original": "Moley The Mole With Carabiner",
+    "translation": "鼹鼠莫利带登山扣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4CarabinerPancho",
+    "original": "Pancho The Dog With Carabiner",
+    "translation": "狗潘乔带登山扣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4CarabinerPlumpabug",
+    "original": "Plumpabug The Aphid With Carabiner",
+    "translation": "蚜虫胖虫带登山扣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4CarabinerSpiffo",
+    "original": "Spiffo With Carabiner",
+    "translation": "斯皮福带登山扣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4CarabinerSquirrel",
+    "original": "Furbert The Squirrel With Carabiner",
+    "translation": "松鼠弗伯特带登山扣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4FloatingBalloonBadger",
+    "original": "Floating Balloon (Boris The Badger)",
+    "translation": "漂浮气球 (獾鲍里斯)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4FloatingBalloonBeaver",
+    "original": "Floating Balloon (Jacques The Beaver)",
+    "translation": "漂浮气球 (河狸雅克)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4FloatingBalloonBunny",
+    "original": "Floating Balloon (Fluffyfoot The Bunny)",
+    "translation": "漂浮气球 (兔子绒毛脚)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4FloatingBalloonFox",
+    "original": "Floating Balloon (Freddy The Fox)",
+    "translation": "漂浮气球 (狐狸弗雷迪)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4FloatingBalloonHedgehog",
+    "original": "Floating Balloon (Pancake The Hedgehog)",
+    "translation": "漂浮气球 (刺猬煎饼)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4FloatingBalloonMole",
+    "original": "Floating Balloon (Moley The Mole)",
+    "translation": "漂浮气球 (鼹鼠莫利)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4FloatingBalloonPancho",
+    "original": "Floating Balloon (Pancho The Dog)",
+    "translation": "漂浮气球 (狗潘乔)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4FloatingBalloonPlumpabug",
+    "original": "Floating Balloon (Plumpabug The Aphid)",
+    "translation": "漂浮气球 (蚜虫胖虫)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4FloatingBalloonRaccoon",
+    "original": "Floating Balloon (Spiffo The Raccoon)",
+    "translation": "漂浮气球 (浣熊斯皮福)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4FloatingBalloonSpiffo",
+    "original": "Floating Balloon (Spiffo's)",
+    "translation": "漂浮气球 (斯皮福)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4FloatingBalloonSpiffoBig",
+    "original": "Floating Balloon (Big Spiffo's)",
+    "translation": "漂浮气球 (大型斯皮福的)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4FloatingBalloonSquirrel",
+    "original": "Floating Balloon (Furbert The Squirrel)",
+    "translation": "漂浮气球 (松鼠弗伯特)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4MiniBook01",
+    "original": "Mini Book (Spiffo's Sliding Puzzle)",
+    "translation": "小册子 (斯皮福的滑动拼图)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4MiniBook02",
+    "original": "Mini Book (Pump Pury Vol.1)",
+    "translation": "小册子 (Pump Pury系列 Vol.1)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4MiniBook03",
+    "original": "Mini Book (Pump Pury Vol.2)",
+    "translation": "小册子 (Pump Pury系列 Vol.2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4MiniBook04",
+    "original": "Mini Book (Plushie Balloons)",
+    "translation": "小册子 (毛绒气球)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4MiniBook05",
+    "original": "Mini Book (Spiffo's Carabiner)",
+    "translation": "小册子 (斯皮福的登山扣)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4MiniBook06",
+    "original": "Mini Book (TERU TERU BOZU)",
+    "translation": "小册子 (晴天娃娃)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4MiniaturePumpPuryNormal",
+    "original": "Miniature (Pump Pury)",
+    "translation": "微缩模型 (Pump Pury)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4MiniaturePumpPuryRare",
+    "original": "Miniature (Pump Pury)",
+    "translation": "微缩模型 (Pump Pury)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4MiniatureSneakerBox",
+    "original": "Miniature (Sneaker Box)",
+    "translation": "微缩模型 (运动鞋盒)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4MovCapsuleToy01",
+    "original": "Capsule Toy (Spiffo's Sliding Puzzle)",
+    "translation": "胶囊玩具 (斯皮福的滑动拼图)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4MovCapsuleToy02",
+    "original": "Capsule Toy (Pump Pury Vol.1)",
+    "translation": "胶囊玩具 (Pump Pury系列 Vol.1)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4MovCapsuleToy03",
+    "original": "Capsule Toy (Pump Pury Vol.2)",
+    "translation": "胶囊玩具 (Pump Pury系列 Vol.2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4MovCapsuleToy04",
+    "original": "Capsule Toy (Plushie Balloons)",
+    "translation": "胶囊玩具 (毛绒气球)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4MovCapsuleToy05",
+    "original": "Capsule Toy (Spiffo's Carabiner)",
+    "translation": "胶囊玩具 (斯皮福的登山扣)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4MovCapsuleToy06",
+    "original": "Capsule Toy (TERU TERU BOZU)",
+    "translation": "胶囊玩具 (晴天娃娃)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4MovFureFureBoy",
+    "original": "FURE FURE BOY",
+    "translation": "福瑞男孩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4MovFureFureBozu",
+    "original": "FURE FURE BOZU",
+    "translation": "福瑞娃娃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4MovFureFureFallenAngel",
+    "original": "FURE FURE FALLEN ANGEL",
+    "translation": "福瑞堕落天使",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4MovFureFureMeister",
+    "original": "FURE FURE MEISTER",
+    "translation": "福瑞大师",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4MovTeruTeruAngel",
+    "original": "TERU TERU ANGEL",
+    "translation": "晴天天使",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4MovTeruTeruBoy",
+    "original": "TERU TERU BOY",
+    "translation": "晴天男孩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4MovTeruTeruBozu",
+    "original": "TERU TERU BOZU",
+    "translation": "晴天娃娃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4MovTeruTeruMeister",
+    "original": "TERU TERU MEISTER",
+    "translation": "晴天大师",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4SlidingPuzzle01",
+    "original": "Spiffo's Sliding Puzzle (TIP.1)",
+    "translation": "斯皮福的滑动拼图 (TIP.1)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4SlidingPuzzle02",
+    "original": "Spiffo's Sliding Puzzle (TIP.2)",
+    "translation": "斯皮福的滑动拼图 (TIP.2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4SlidingPuzzle03",
+    "original": "Spiffo's Sliding Puzzle (TIP.3)",
+    "translation": "斯皮福的滑动拼图 (TIP.3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4SlidingPuzzle04",
+    "original": "Spiffo's Sliding Puzzle (TIP.4)",
+    "translation": "斯皮福的滑动拼图 (TIP.4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4SlidingPuzzle05",
+    "original": "Spiffo's Sliding Puzzle (TIP.5)",
+    "translation": "斯皮福的滑动拼图 (TIP.5)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4SlidingPuzzle06",
+    "original": "Spiffo's Sliding Puzzle (TIP.6)",
+    "translation": "斯皮福的滑动拼图 (TIP.6)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4SlidingPuzzleSP01",
+    "original": "Spiffo's Sliding Puzzle (SP.1)",
+    "translation": "斯皮福的滑动拼图 (SP.1)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4SlidingPuzzleSP02",
+    "original": "Spiffo's Sliding Puzzle (SP.2)",
+    "translation": "斯皮福的滑动拼图 (SP.2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4SlidingPuzzleSP03",
+    "original": "Spiffo's Sliding Puzzle (SP.3)",
+    "translation": "斯皮福的滑动拼图 (SP.3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4SlidingPuzzleSP04",
+    "original": "Spiffo's Sliding Puzzle (SP.4)",
+    "translation": "斯皮福的滑动拼图 (SP.4)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4UninflatedBalloonBadger",
+    "original": "Uninflated Balloon (Boris The Badger)",
+    "translation": "未充气的气球 (獾鲍里斯)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4UninflatedBalloonBeaver",
+    "original": "Uninflated Balloon (Jacques The Beaver)",
+    "translation": "未充气的气球 (河狸雅克)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4UninflatedBalloonBunny",
+    "original": "Uninflated Balloon (Fluffyfoot The Bunny)",
+    "translation": "未充气的气球 (兔子绒毛脚)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4UninflatedBalloonFox",
+    "original": "Uninflated Balloon (Freddy The Fox)",
+    "translation": "未充气的气球 (狐狸弗雷迪)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4UninflatedBalloonHedgehog",
+    "original": "Uninflated Balloon (Pancake The Hedgehog)",
+    "translation": "未充气的气球 (刺猬煎饼)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4UninflatedBalloonMole",
+    "original": "Uninflated Balloon (Moley The Mole)",
+    "translation": "未充气的气球 (鼹鼠莫利)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4UninflatedBalloonPancho",
+    "original": "Uninflated Balloon (Pancho The Dog)",
+    "translation": "未充气的气球 (狗潘乔)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4UninflatedBalloonPlumpabug",
+    "original": "Uninflated Balloon (Plumpabug The Aphid)",
+    "translation": "未充气的气球 (蚜虫胖虫)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4UninflatedBalloonRaccoon",
+    "original": "Uninflated Balloon (Spiffo The Raccoon)",
+    "translation": "未充气的气球 (浣熊斯皮福)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4UninflatedBalloonSpiffo",
+    "original": "Uninflated Balloon (Spiffo's)",
+    "translation": "未充气的气球 (斯皮福)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4MySoCalledToy.P4UninflatedBalloonSquirrel",
+    "original": "Uninflated Balloon (Furbert The Squirrel)",
+    "translation": "未充气的气球 (松鼠弗伯特)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4AttachCarabiner",
+    "original": "Attach to Carabiner",
+    "translation": "连接到登山扣",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4DetachCarabiner",
+    "original": "Detach from Carabiner",
+    "translation": "从登山扣上拆卸",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4FurtherInflateBalloon",
+    "original": "Further Inflate Balloon",
+    "translation": "进一步给气球充气",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4InflateBalloon",
+    "original": "Inflate Balloon",
+    "translation": "给气球充气",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4OpenCapsule",
+    "original": "Open",
+    "translation": "打开",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4ShuffleSlidingPuzzleSP01",
+    "original": "Mix and Shuffle Pieces",
+    "translation": "混合并打乱拼图块",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4ShuffleSlidingPuzzleSP02",
+    "original": "Mix and Shuffle Pieces",
+    "translation": "混合并打乱拼图块",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4ShuffleSlidingPuzzleSP03",
+    "original": "Mix and Shuffle Pieces",
+    "translation": "混合并打乱拼图块",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4ShuffleSlidingPuzzleSP04",
+    "original": "Mix and Shuffle Pieces",
+    "translation": "混合并打乱拼图块",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_P4MySoCalledToy_NeedMoney",
+    "original": "To spin a capsule toy machine, money is required.",
+    "translation": "旋转胶囊玩具机需要金钱。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_P4MySoCalledToy_SoldOut",
+    "original": "Sold Out",
+    "translation": "售罄",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_P4AttachCarabiner",
+    "original": "After attaching to a carabiner, it can be attached to your belt.",
+    "translation": "连接到登山扣后，可以将其系在腰带上。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_P4FurtherInflateBalloon",
+    "original": "The balloon may burst.",
+    "translation": "气球可能会爆裂。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_P4ShuffleSlidingPuzzle",
+    "original": "To proceed, a completed sliding puzzle is required.",
+    "translation": "需要完成滑动拼图才能继续。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MySoCalledToy_ExtraCapsule",
+    "original": "Huh...? Two capsules came out!",
+    "translation": "咦...？出来两个胶囊！",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MySoCalledToy_FurtherInflateFail",
+    "original": "Oh no! It burst!!",
+    "translation": "哦不！它爆了！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MySoCalledToy_FurtherInflateSuccess",
+    "original": "Wow! It got even bigger!!",
+    "translation": "哇！它变得更大了！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MySoCalledToy_MissingCapsule",
+    "original": "Huh...? The capsule isn't coming out...",
+    "translation": "咦...？胶囊没出来...",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MySoCalledToy_NewRecord",
+    "original": "It's a New Record!",
+    "translation": "新纪录！",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MySoCalledToy_Title_P4MovCapsuleToy01",
+    "original": "Capsule Toy (Spiffo's Sliding Puzzle)",
+    "translation": "胶囊玩具 (斯皮福的滑动拼图)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MySoCalledToy_Title_P4MovCapsuleToy02",
+    "original": "Capsule Toy (Pump Pury Vol.1)",
+    "translation": "胶囊玩具 (Pump Pury Vol.1)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MySoCalledToy_Title_P4MovCapsuleToy03",
+    "original": "Capsule Toy (Pump Pury Vol.2)",
+    "translation": "胶囊玩具 (Pump Pury Vol.2)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MySoCalledToy_Title_P4MovCapsuleToy04",
+    "original": "Capsule Toy (Plushie Balloons)",
+    "translation": "胶囊玩具 (毛绒气球)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MySoCalledToy_Title_P4MovCapsuleToy05",
+    "original": "Capsule Toy (Spiffo's Carabiner)",
+    "translation": "胶囊玩具 (斯皮福的登山扣)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4MySoCalledToy_Title_P4MovCapsuleToy06",
+    "original": "Capsule Toy (TERU TERU BOZU)",
+    "translation": "胶囊玩具 (晴天娃娃)",
+    "stage": 1
+  }
+]

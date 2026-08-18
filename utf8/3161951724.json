@@ -1,0 +1,698 @@
+[
+  {
+    "key": "IGUI_VehicleName76chevyC30CCwrecker",
+    "original": "'76 Chevrolet C30 Crew Cab Wrecker",
+    "translation": "76款雪佛兰C30双排座清障车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName76chevyC30SCwrecker",
+    "original": "'76 Chevrolet C30 Single Cab Wrecker",
+    "translation": "76款雪佛兰C30单排座清障车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName76chevyK10",
+    "original": "'76 Chevrolet K10",
+    "translation": "'76款雪佛兰K10",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName76chevyK10fd",
+    "original": "'76 Chevrolet K10 Fire Dept",
+    "translation": "'76款雪佛兰K10消防版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName76chevyK10spirit",
+    "original": "'76 Chevrolet K10 Spirit of 76",
+    "translation": "'76款雪佛兰K10 76精神版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName76chevyK20",
+    "original": "'76 Chevrolet K20",
+    "translation": "'76款雪佛兰K20",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName76chevyK20BigRed",
+    "original": "'76 Chevrolet K20 Big Red",
+    "translation": "'76款雪佛兰K20大红版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName76chevyK20fd",
+    "original": "'76 Chevrolet K30 Single Cab Fire Dept",
+    "translation": "'76款雪佛兰K30单排座消防版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName76chevyK20utility",
+    "original": "'76 Chevrolet K20 Single Cab Utility Truck",
+    "translation": "'76款雪佛兰K20单排座工具卡车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName76chevyK30CC",
+    "original": "'76 Chevrolet K30 Crew Cab",
+    "translation": "'76款雪佛兰K30双排座",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName76chevyK30CCdually",
+    "original": "'76 Chevrolet K30 Crew Cab Dually",
+    "translation": "'76款雪佛兰K30双排座双后轮版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName76chevyK30CCfd",
+    "original": "'76 Chevrolet K30 Crew Cab Fire Dept",
+    "translation": "'76款雪佛兰K30双排座消防版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName76chevyK30CCutility",
+    "original": "'76 Chevrolet K30 Crew Cab Utility Truck",
+    "translation": "'76款雪佛兰K30双排座工具卡车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName76chevyK30SCdually",
+    "original": "'76 Chevrolet K30 Single Cab Dually",
+    "translation": "'76款雪佛兰K30单排座双后轮版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCH76FDSideStorageLF",
+    "original": "Left Front Storage",
+    "translation": "左前储物区",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCH76FDSideStorageLR",
+    "original": "Left Rear Storage",
+    "translation": "左后储物区",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCH76FDSideStorageRF",
+    "original": "Right Front Storage",
+    "translation": "右前储物区",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCH76FDSideStorageRR",
+    "original": "Right Rear Storage",
+    "translation": "右后储物区",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCH76FDTrunk",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCH76Hoses",
+    "original": "Fire Hoses",
+    "translation": "消防水带",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCH76LeftMounts",
+    "original": "Left Mounts",
+    "translation": "左侧支架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCH76Mudflaps",
+    "original": "Mudflaps",
+    "translation": "挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCH76RightMounts",
+    "original": "Right Storage and Mounts",
+    "translation": "右侧储物箱及支架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCH76RoofLights",
+    "original": "Roof Lights",
+    "translation": "车顶灯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCH76Roofrack",
+    "original": "Roofrack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCH76SideStorageLF",
+    "original": "Left Front Utility Storage",
+    "translation": "左前工具存储",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCH76SideStorageLM",
+    "original": "Left Middle Utility Storage",
+    "translation": "左中工具存储",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCH76SideStorageLR",
+    "original": "Left Rear Utility Storage",
+    "translation": "左后工具存储",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCH76SideStorageLT",
+    "original": "Left Top Utility Storage",
+    "translation": "左上工具存储",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCH76SideStorageRF",
+    "original": "Right Front Utility Storage",
+    "translation": "右前工具存储",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCH76SideStorageRM",
+    "original": "Right Middle Utility Storage",
+    "translation": "右中工具存储",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCH76SideStorageRR",
+    "original": "Right Rear Utility Storage",
+    "translation": "右后工具存储",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCH76SideStorageRT",
+    "original": "Right Top Utility Storage",
+    "translation": "右上工具存储",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCH76TruckBedCover",
+    "original": "TruckBed Cap",
+    "translation": "卡车货斗盖",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCH76TruckBedExtras",
+    "original": "TruckBed Addon",
+    "translation": "卡车货斗附加件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCH76Trunk",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCH76TrunkDoorLeft",
+    "original": "Left Storage Lids",
+    "translation": "左侧储物箱盖",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCH76TrunkDoorRight",
+    "original": "Right Storage Lids",
+    "translation": "右侧储物箱盖",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCH76TrunkW",
+    "original": "Rear Storage",
+    "translation": "后部储物箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCH76wreckerSideStorage",
+    "original": "Left Storage",
+    "translation": "左侧储物箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyCseriesBullbarFrontC",
+    "original": "76 Chevrolet C Series Wrecker Bullbar",
+    "translation": "76款雪佛兰C系列清障车前防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyCseriesRoofrack2",
+    "original": "76 Chevrolet C Series Roofrack",
+    "translation": "76款雪佛兰C系列车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyCseriesSidesteps0",
+    "original": "76 Chevrolet C/K Series Short Sidesteps",
+    "translation": "76款雪佛兰C/K系列短款侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyCseriesSidesteps1",
+    "original": "76 Chevrolet C/K Series Long Sidesteps",
+    "translation": "76款雪佛兰C/K系列长款侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyCseriesVisor",
+    "original": "76 Chevrolet C Series Wrecker Visor",
+    "translation": "76款雪佛兰C系列遮阳板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyCseriesWreckerLid2",
+    "original": "76 Chevrolet C Series Wrecker Side Lid",
+    "translation": "76款雪佛兰C系列清障车侧面盖板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyCseriesWreckerMountLeft",
+    "original": "76 Chevrolet C Series Wrecker Left Storage",
+    "translation": "76款雪佛兰C系列清障车左侧储物箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyCseriesWreckerMountRight",
+    "original": "76 Chevrolet C Series Wrecker Right Storage",
+    "translation": "76款雪佛兰C系列清障车右侧储物箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyCseriesWreckerMudflaps",
+    "original": "76 Chevrolet C Series Wrecker Mudflaps",
+    "translation": "76款雪佛兰C系列清障车挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyCseriesWreckerTrunkDoor2",
+    "original": "76 Chevrolet C Series Wrecker Trunk Lid",
+    "translation": "76款雪佛兰C系列清障车后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyK10BedCap2",
+    "original": "76 Chevrolet K10 Bed Cap",
+    "translation": "76款雪佛兰K10货斗盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyK10OpenBedCap2",
+    "original": "76 Chevrolet K10 Open Bed Cap",
+    "translation": "76款雪佛兰K10开放式货斗盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyK20BedCap2",
+    "original": "76 Chevrolet K20/K30 Bed Cap",
+    "translation": "76款雪佛兰K20货斗盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyK20OpenBedCap2",
+    "original": "76 Chevrolet K20/K30 Open Bed Cap",
+    "translation": "76款雪佛兰K20/K30开放式货斗盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesBullbarFrontA",
+    "original": "76 Chevrolet C/K Series Bullbar",
+    "translation": "76款雪佛兰K系列防撞杆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesBullbarFrontB",
+    "original": "76 Chevrolet C/K Series Sport Guard",
+    "translation": "76款雪佛兰K系列运动防护杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesBumperRearA",
+    "original": "76 Chevrolet K Series Reinforced Rear Bumper",
+    "translation": "76款雪佛兰K系列加强型后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesDoubleTires2",
+    "original": "76 Chevrolet C/K Series Double Tires",
+    "translation": "76款雪佛兰K系列双后轮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesEngineDoor2",
+    "original": "76 Chevrolet C/K Series Hood",
+    "translation": "76款雪佛兰K系列引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesFDMudflaps",
+    "original": "76 Chevrolet K Series Fire Truck Mudflaps",
+    "translation": "76款雪佛兰K系列消防卡车挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesFrontWindowArmor",
+    "original": "76 Chevrolet C/K Series Front Window Armor",
+    "translation": "76款雪佛兰K系列前车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesLidsFD2",
+    "original": "76 Chevrolet K Series Fire Truck Side Lids",
+    "translation": "76款雪佛兰K系列消防卡车侧盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesMagazine",
+    "original": "76 Chevrolet K Series Auto Manual",
+    "translation": "76款雪佛兰K系列汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesRearWindowArmor",
+    "original": "76 Chevrolet C/K Series Rear Window Armor",
+    "translation": "76款雪佛兰K系列后车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesRollbar2",
+    "original": "76 Chevrolet K Series Rollbar T1",
+    "translation": "76款雪佛兰K系列防滚架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesRollbarSpec2",
+    "original": "76 Chevrolet K Series Rollbar T2",
+    "translation": "76款雪佛兰K系列T2型防滚架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesRoofLights2",
+    "original": "76 Chevrolet C/K Series Roof Lights",
+    "translation": "76款雪佛兰K系列车顶灯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesRoofrack2",
+    "original": "76 Chevrolet K Series Roofrack",
+    "translation": "76款雪佛兰K系列车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesSeatFront2",
+    "original": "76 Chevrolet C/K Series Front Seat",
+    "translation": "76款雪佛兰K系列前座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesSeatRear2",
+    "original": "76 Chevrolet C/K Series Rear Seat",
+    "translation": "76款雪佛兰K系列后座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesToolbox2",
+    "original": "76 Chevrolet K Series Toolbox",
+    "translation": "76款雪佛兰K系列工具箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesTrunkDoor2",
+    "original": "76 Chevrolet K Series Trunk Lid",
+    "translation": "76款雪佛兰K系列后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesTrunkDoorFD2",
+    "original": "76 Chevrolet K Series Fire Truck Trunk Lid",
+    "translation": "76款雪佛兰K系列消防卡车后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesWindshieldArmor",
+    "original": "76 Chevrolet C/K Series Windshield Armor",
+    "translation": "76款雪佛兰K系列挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FireDeptHosesMedium",
+    "original": "Fire Dept Medium Hoses",
+    "translation": "消防部门中型水带",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyCK.MakeSidesteps",
+    "original": "Make 76 Chevrolet C/K Sidesteps",
+    "translation": "制造76款雪佛兰C/K系列侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyCK.MakeSidestepsLong",
+    "original": "Make 76 Chevrolet C/K Sidesteps Long",
+    "translation": "制造76款雪佛兰C/K系列加长侧踏板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyCseries.MakeFrontBullbar",
+    "original": "Make 76 Chevrolet C Series Wrecker Front Bullbar",
+    "translation": "制造76款雪佛兰C系列清障车前防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyCseries.MakeLeftMount",
+    "original": "Make 76 Chevrolet C Series Wrecker Left Mount",
+    "translation": "制造76款雪佛兰C系列清障车左支架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyCseries.MakeMudflaps",
+    "original": "Make 76 Chevrolet C Series Wrecker Mudflaps",
+    "translation": "制造76款雪佛兰C系列清障车挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyCseries.MakeRightMount",
+    "original": "Make 76 Chevrolet C Series Wrecker Right Mount",
+    "translation": "制造76款雪佛兰C系列清障车右支架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyCseries.MakeRoofrack",
+    "original": "Make 76 Chevrolet C Series Roofrack",
+    "translation": "制造76款雪佛兰C系列车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyCseries.MakeStorageLid",
+    "original": "Make 76 Chevrolet C Series Wrecker Storage Lid",
+    "translation": "制造76款雪佛兰C系列清障车储物箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyCseries.MakeTrunkLid",
+    "original": "Make 76 Chevrolet C Series Wrecker Trunk Lid",
+    "translation": "制造76款雪佛兰C系列清障车后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyCseries.MakeVisor",
+    "original": "Make 76 Chevrolet C Series Visor",
+    "translation": "制造76款雪佛兰C系列遮阳板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyK10.MakeBedCover",
+    "original": "Make 76 Chevrolet K10 Bed Cover",
+    "translation": "制造76款雪佛兰K10货厢盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyK10.MakeBedOpenCover",
+    "original": "Make 76 Chevrolet K10 Bed Open Cover",
+    "translation": "制造76款雪佛兰K10可开启货厢盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyK20.MakeBedCover",
+    "original": "Make 76 Chevrolet K20/K30 Bed Cover",
+    "translation": "制造76款雪佛兰K20/K30货厢盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyK20.MakeBedOpenCover",
+    "original": "Make 76 Chevrolet K20/K30 Bed Open Cover",
+    "translation": "制造76款雪佛兰K20/K30可开启货厢盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyKseries.DismantleDoubleTires",
+    "original": "Dismantle 76 Chevrolet C/K Series Double Tires",
+    "translation": "拆卸76款雪佛兰K系列双轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyKseries.MakeDoubleTires",
+    "original": "Make 76 Chevrolet C/K Series Double Tires",
+    "translation": "制造76款雪佛兰K系列双轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyKseries.MakeFrontBullbar",
+    "original": "Make 76 Chevrolet C/K Front Bullbar",
+    "translation": "制造76款雪佛兰K系列前牛栏杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyKseries.MakeFrontSeat",
+    "original": "Make 76 Chevrolet C/K Front Seat",
+    "translation": "制造76款雪佛兰K系列前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyKseries.MakeFrontSportGuard",
+    "original": "Make 76 Chevrolet C/K Front Sport Guard",
+    "translation": "制造76款雪佛兰K系列前运动护杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyKseries.MakeFrontWindowArmor",
+    "original": "Make 76 Chevrolet C/K Series Front Window Armor",
+    "translation": "制造76款雪佛兰K系列前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyKseries.MakeFrontWindshieldArmor",
+    "original": "Make 76 Chevrolet C/K Series Front Windshield Armor",
+    "translation": "制造76款雪佛兰K系列前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyKseries.MakeHood",
+    "original": "Make 76 Chevrolet C/K Series Hood",
+    "translation": "制造76款雪佛兰K系列发动机盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyKseries.MakeRearSeat",
+    "original": "Make 76 Chevrolet C/K Rear Seat",
+    "translation": "制造76款雪佛兰K系列后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyKseries.MakeRearWindowArmor",
+    "original": "Make 76 Chevrolet C/K Series Rear Window Armor",
+    "translation": "制造76款雪佛兰K系列后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyKseries.MakeReinforcedRearBumper",
+    "original": "Make 76 Chevrolet K Series Reinforced Rear Bumper",
+    "translation": "制造76款雪佛兰K系列加固后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyKseries.MakeRollbar",
+    "original": "Make 76 Chevrolet K Series Rollbar T1",
+    "translation": "制造76款雪佛兰K系列防滚架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyKseries.MakeRollbarT2",
+    "original": "Make 76 Chevrolet K Series Rollbar T2",
+    "translation": "制造76款雪佛兰K系列T2防滚架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyKseries.MakeRoofrack",
+    "original": "Make 76 Chevrolet K Series Roofrack",
+    "translation": "制造76款雪佛兰K系列车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyKseries.MakeTire",
+    "original": "Make 76 Chevrolet C/K Series Tire",
+    "translation": "制造76款雪佛兰K系列轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyKseries.MakeToolbox",
+    "original": "Make 76 Chevrolet K Series Toolbox",
+    "translation": "制造76款雪佛兰K系列工具箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyKseries.MakeTrunkLid",
+    "original": "Make 76 Chevrolet K Series Trunk Lid",
+    "translation": "制造76款雪佛兰K系列后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyKseriesFD.MakeMudflaps",
+    "original": "Make 76 Chevrolet K Series Fire Truck Mudflaps",
+    "translation": "制造76款雪佛兰消防局挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyKseriesFD.MakeStorageLids",
+    "original": "Make 76 Chevrolet K Series Fire Storage Lids",
+    "translation": "制造76款雪佛兰K系列消防车储物箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_76chevyKseriesFD.MakeTrunkLid",
+    "original": "Make 76 Chevrolet K Series Fire Trunk Lid",
+    "translation": "制造76款雪佛兰K系列消防局后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DAMN_AllowWreckyMcChevySpawns",
+    "original": "Enable preset '76 Chevrolet C30 Wrecker Al's Auto spawns",
+    "translation": "启用预设的76款雪佛兰C30清障车刷新点",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesFrontDoor2",
+    "original": "======Original Text Missing====",
+    "translation": "76款雪佛兰K系列前车门 (停产)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesBumperFront0",
+    "original": "======Original Text Missing====",
+    "translation": "76款雪佛兰K系列前保险杠 (停产)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesBumperRear0",
+    "original": "======Original Text Missing====",
+    "translation": "76款雪佛兰K系列后保险杠 (停产)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesWindshield2",
+    "original": "======Original Text Missing====",
+    "translation": "76款雪佛兰K系列挡风玻璃 (停产)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesFrontSideWindow2",
+    "original": "======Original Text Missing====",
+    "translation": "76款雪佛兰K系列前侧窗 (停产)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.76chevyKseriesRearWindshield2",
+    "original": "======Original Text Missing====",
+    "translation": "76款雪佛兰K系列后挡风玻璃 (停产)",
+    "stage": 2
+  }
+]

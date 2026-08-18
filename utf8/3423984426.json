@@ -1,0 +1,1208 @@
+[
+  {
+    "key": "IGUI_TRUESMOKING_ALWAYS_SHOW_MOODLE",
+    "original": "Always Show Addiction Moodle",
+    "translation": "始终显示成瘾状态图标",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_ALWAYS_SHOW_MOODLE_DESC",
+    "original": "Always show the addiction moodle",
+    "translation": "始终显示成瘾状态图标",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_AUTO_PUT_OUT",
+    "original": "Automatically Put Out Smoke",
+    "translation": "自动熄灭香烟",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_AUTO_PUT_OUT_DESC",
+    "original": "Automatically put out the smoke when finished",
+    "translation": "吸完后自动熄灭香烟",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_CAN_HK",
+    "original": "Can",
+    "translation": "烟草 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_CIGARILLO_HK",
+    "original": "Cigarillo",
+    "translation": "小雪茄",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_CIGAR_HK",
+    "original": "Cigar",
+    "translation": "雪茄",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_CIG_HK",
+    "original": "Cigarette",
+    "translation": "香烟",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_DEBUG_MOODLES",
+    "original": "Debug Info",
+    "translation": "调试信息",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_DEBUG_MOODLES_DESC",
+    "original": "Shows Debug information on the moodle tooltips",
+    "translation": "在状态图标提示中显示调试信息",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_FIND_SMOKE",
+    "original": "Unpack/Light Smoke",
+    "translation": "拆包/点燃香烟",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_FIND_SMOKE_DESC",
+    "original": "Enable or disable the feature to find and light a smoke automatically",
+    "translation": "启用或禁用自动寻找和点燃香烟的功能",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_HIDE_ADDICTION_MOODLE",
+    "original": "Hide Addiction Moodle",
+    "translation": "隐藏成瘾状态",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_HIDE_ADDICTION_MOODLE_DESC",
+    "original": "Hides the addiction moodle",
+    "translation": "隐藏成瘾相关的心情状态",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_HIDE_ALL_ACTION_BARS",
+    "original": "Hides all actions bars",
+    "translation": "隐藏所有动作条",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_HIDE_ALL_ACTION_BARS_DESC",
+    "original": "Hide all action bars related to smoking",
+    "translation": "隐藏所有与吸烟相关的动作条",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_HIDE_MOODLES",
+    "original": "Hide Moodles",
+    "translation": "隐藏状态图标",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_HIDE_MOODLES_DESC",
+    "original": "Hides the moodles",
+    "translation": "隐藏状态图标",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_HIDE_PUFF_ACTION_BAR",
+    "original": "Hide puffing action bar",
+    "translation": "隐藏吸烟动作条",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_HIDE_PUFF_ACTION_BAR_DESC",
+    "original": "Hide the action bar that appears during puffing",
+    "translation": "隐藏吸烟过程中出现的动作条",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_KEEP_LIT",
+    "original": "Keep Smoke Lit",
+    "translation": "保持香烟点燃",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_KEEP_LIT_DESC",
+    "original": "Automatically puff when the smoke is about to go out",
+    "translation": "当香烟即将熄灭时自动吸一口",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_KEY_SMOKE",
+    "original": "Puff/Relight/Find Smoke",
+    "translation": "吸一口/重新点燃/寻找烟",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_KEY_SMOKE_DESC",
+    "original": "Take a puff or relight a cigarette, find a cigarette if not smoking",
+    "translation": "吸一口或重新点燃香烟，如果没有在吸烟则寻找香烟",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_KEY_STOP_SMOKE",
+    "original": "Stop Smoking",
+    "translation": "停止吸烟",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_KEY_STOP_SMOKE_DESC",
+    "original": "Put out the smoke",
+    "translation": "熄灭香烟",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_PASSIVE_MAX_TIME",
+    "original": "Passive Puffing Max Time",
+    "translation": "被动吸烟最大时间间隔",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_PASSIVE_MAX_TIME_DESC",
+    "original": "Set the maximum time interval for passive puffing",
+    "translation": "设置被动吸烟的最大时间间隔",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_PASSIVE_MIN_TIME",
+    "original": "Passive Puffing Min Time",
+    "translation": "被动吸烟最小时间间隔",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_PASSIVE_MIN_TIME_DESC",
+    "original": "Set the minimum time interval for passive puffing",
+    "translation": "设置被动吸烟的最小时间间隔",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_PASSIVE_SMOKING",
+    "original": "Passive Puffing",
+    "translation": "被动吸烟",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_PASSIVE_SMOKING_DESC",
+    "original": "Enable automatic passive puffing while holding a cigarette",
+    "translation": "启用持有香烟时自动被动吸烟",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_PIPE_HK",
+    "original": "Smoking Pipe",
+    "translation": "烟斗",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_ROLLED_HK",
+    "original": "Rolled Cigarette",
+    "translation": "手卷烟",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_SHOW_DAYS_REMAINING",
+    "original": "Show Days Remaining",
+    "translation": "显示剩余天数",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_SHOW_DAYS_REMAINING_DESC",
+    "original": "Show the number of days remaining until recovery from addiction",
+    "translation": "显示戒除烟瘾所需的剩余天数",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_SHOW_SMOKE_PERCENT",
+    "original": "Show Smoke Percent Remaining",
+    "translation": "显示香烟剩余百分比",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_SHOW_SMOKE_PERCENT_DESC",
+    "original": "Show the remianing percentage of the smoke",
+    "translation": "显示香烟的剩余百分比",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_SMOKE_KEYS",
+    "original": "Hotkeys For Smokes",
+    "translation": "烟草热键",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_WITHDRAWAL_TEXT",
+    "original": "Withdrawal Symptom Text",
+    "translation": "戒断症状文本",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TRUESMOKING_WITHDRAWAL_TEXT_DESC",
+    "original": "Display text above the players head for withdrawal symptoms",
+    "translation": "在玩家头顶显示戒断症状文本",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mask_Cigar",
+    "original": "Cigar",
+    "translation": "雪茄",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mask_Cigarette",
+    "original": "Cigarette",
+    "translation": "香烟",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mask_Cigarillo",
+    "original": "Cheroot",
+    "translation": "小雪茄",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mask_Pipe",
+    "original": "Smoking Pipe",
+    "translation": "烟斗",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_nicotine_Bad_lvl1",
+    "original": "Strongly Addicted",
+    "translation": "强烈成瘾",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_nicotine_Bad_lvl2",
+    "original": "Heavily Addicted",
+    "translation": "严重成瘾",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_nicotine_Bad_lvl3",
+    "original": "Severely Addicted",
+    "translation": "极度成瘾",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_nicotine_Bad_lvl4",
+    "original": "Extremely Addicted",
+    "translation": "极端成瘾",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_nicotine_Good_lvl1",
+    "original": "Moderately Addicted",
+    "translation": "中度成瘾",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_nicotine_Good_lvl2",
+    "original": "Mild Addiction",
+    "translation": "轻度成瘾",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_nicotine_Good_lvl3",
+    "original": "Slightly Addicted",
+    "translation": "轻微成瘾",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_nicotine_Good_lvl4",
+    "original": "No Addiction",
+    "translation": "无成瘾",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_nicotine_addiction",
+    "original": "You have a nicotine addiction, you need ~%1 to recover.",
+    "translation": "你有尼古丁成瘾，需要约~%1才能康复。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_nicotine_no_addiction",
+    "original": "No nicotine addiction.",
+    "translation": "无尼古丁成瘾。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_nicotine_withdrawal_0",
+    "original": "You are content.",
+    "translation": "你感到满足。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_nicotine_withdrawal_1",
+    "original": "You are thinking about smoking.",
+    "translation": "你在想吸烟。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_nicotine_withdrawal_2",
+    "original": "You are craving a smoke.",
+    "translation": "你渴望吸烟。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_nicotine_withdrawal_3",
+    "original": "You are desperate for a smoke.",
+    "translation": "你迫切需要吸烟。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_nicotine_withdrawal_4",
+    "original": "You are in withdrawal, you need a smoke.",
+    "translation": "你正处于戒断状态，需要吸烟。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_smoking_Custom",
+    "original": "Smoke is currently %1, there is %2 left",
+    "translation": "香烟现在%1，还剩%2",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_smoking_new_Bad_lvl1",
+    "original": "About Halfway",
+    "translation": "大约一半",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_smoking_new_Bad_lvl2",
+    "original": "Less Than Half",
+    "translation": "不到一半",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_smoking_new_Bad_lvl3",
+    "original": "Almost Finished",
+    "translation": "几乎吸完",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_smoking_new_Bad_lvl4",
+    "original": "One Last Puff",
+    "translation": "最后一口",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_smoking_new_Good_lvl1",
+    "original": "About Halfway",
+    "translation": "大约一半",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_smoking_new_Good_lvl2",
+    "original": "More Than Half",
+    "translation": "超过一半",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_smoking_new_Good_lvl3",
+    "original": "Just Lit",
+    "translation": "刚点燃",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_smoking_new_Good_lvl4",
+    "original": "A Fresh Smoke",
+    "translation": "全新香烟",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_smoking_old_Bad_lvl1",
+    "original": "About Halfway",
+    "translation": "大约一半",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_smoking_old_Bad_lvl2",
+    "original": "Less Than Half",
+    "translation": "不到一半",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_smoking_old_Bad_lvl3",
+    "original": "Almost Finished",
+    "translation": "几乎吸完",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_smoking_old_Bad_lvl4",
+    "original": "One Last Puff",
+    "translation": "最后一口",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_smoking_old_Good_lvl1",
+    "original": "About Halfway",
+    "translation": "大约一半",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_smoking_old_Good_lvl2",
+    "original": "More Than Half",
+    "translation": "超过一半",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_smoking_old_Good_lvl3",
+    "original": "Just Lit",
+    "translation": "刚点燃",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_smoking_old_Good_lvl4",
+    "original": "A Fresh Smoke",
+    "translation": "全新香烟",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AddACigarette",
+    "original": "Add A Cigarette",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_TakeACigarette",
+    "original": "Take A Cigarette",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_TrueSmoking",
+    "original": "True Smoking - Options",
+    "translation": "真实吸烟 - 选项",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmokingNicotine",
+    "original": "True Smoking - Nicotine System",
+    "translation": "真实吸烟 - 尼古丁系统",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmokingSmokables",
+    "original": "True Smoking - Smokables",
+    "translation": "真实吸烟 - 可吸烟物品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_AddictionActiveSmoking",
+    "original": "Active Smoking Addiction Bonus",
+    "translation": "主动吸烟成瘾加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_AddictionActiveSmoking_tooltip",
+    "original": "Bonus addiction when actively smoking",
+    "translation": "主动吸烟时的成瘾加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_AddictionCap",
+    "original": "Addiction Cap",
+    "translation": "成瘾上限",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_AddictionCap_tooltip",
+    "original": "Maximum addiction level",
+    "translation": "最大成瘾水平",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_AddictionCureThreshold",
+    "original": "Addiction Cure Threshold",
+    "translation": "成瘾治愈阈值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_AddictionCureThreshold_tooltip",
+    "original": "Addiction level below which 'Smoker' trait is removed",
+    "translation": "低于此成瘾水平时\\\"吸烟者\\\"特质被移除",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_AddictionCurveExponent",
+    "original": "Addiction Curve Exponent",
+    "translation": "成瘾曲线指数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_AddictionCurveExponent_tooltip",
+    "original": "Controls the shape of the addiction growth curve",
+    "translation": "控制成瘾增长曲线的形状",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_AddictionCurveMultiplier",
+    "original": "Addiction Curve Multiplier",
+    "translation": "成瘾曲线乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_AddictionCurveMultiplier_tooltip",
+    "original": "Multiplier for the addiction growth curve",
+    "translation": "成瘾增长曲线的乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_AddictionDecayRate",
+    "original": "Addiction Decay Rate",
+    "translation": "成瘾衰减率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_AddictionDecayRate_tooltip",
+    "original": "How slowly addiction decreases with low nicotine levels (higher = slower decay)",
+    "translation": "低尼古丁水平时成瘾减少的速度 (数值越高 = 衰减越慢)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_AddictionGainRate",
+    "original": "Addiction Gain Rate",
+    "translation": "成瘾增长率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_AddictionGainRate_tooltip",
+    "original": "How quickly addiction increases with high nicotine levels",
+    "translation": "高尼古丁水平时成瘾增长的速度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_AddictionGrowthThreshold",
+    "original": "Addiction Growth Threshold",
+    "translation": "成瘾增长阈值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_AddictionGrowthThreshold_tooltip",
+    "original": "Minimum nicotine level required to increase addiction",
+    "translation": "增加成瘾所需的最低尼古丁水平",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_AddictionIntakeConversion",
+    "original": "Nicotine to Addiction Conversion",
+    "translation": "尼古丁转化为成瘾",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_AddictionIntakeConversion_tooltip",
+    "original": "% of nicotine directly converted to addiction",
+    "translation": "直接转化为成瘾的尼古丁百分比",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_AddictionMinDecay",
+    "original": "Minimum Addiction Decay",
+    "translation": "最小成瘾衰减",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_AddictionMinDecay_tooltip",
+    "original": "Minimum addiction decay per hour",
+    "translation": "每小时最小成瘾衰减",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_AddictionTraitThreshold",
+    "original": "Smoker Trait Threshold",
+    "translation": "吸烟者特质阈值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_AddictionTraitThreshold_tooltip",
+    "original": "Addiction level at which player becomes a 'Smoker'",
+    "translation": "玩家成为\\\"吸烟者\\\"的成瘾水平",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_BoredomGain",
+    "original": "Boredom Gain",
+    "translation": "无聊增加",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_BoredomGain_tooltip",
+    "original": "How much boredom is gained from Withdrawal",
+    "translation": "戒断症状增加的无聊程度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_BoredomMax",
+    "original": "Boredom Max",
+    "translation": "最大无聊",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_BoredomMax_tooltip",
+    "original": "Maximum boredom from Withdrawal",
+    "translation": "戒断症状导致的最大无聊",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_BurnMax",
+    "original": "Maximum Burn Rate",
+    "translation": "最大燃烧率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_BurnMax_tooltip",
+    "original": "The maximum burn rate the smoke should try to stay at while puffing",
+    "translation": "吸烟时香烟应尝试保持的最大燃烧率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_BurnMin",
+    "original": "Minimum Burn Rate",
+    "translation": "最小燃烧率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_BurnMin_tooltip",
+    "original": "The minimum burn rate the smoke should try to stay at while walking/running/sprinting",
+    "translation": "行走/跑步/冲刺时香烟应尝试保持的最小燃烧率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_BurnSpeed",
+    "original": "Burn Speed",
+    "translation": "燃烧速度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_BurnSpeedDecay",
+    "original": "Burn Speed Decay",
+    "translation": "燃烧速度衰减",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_BurnSpeedDecay_tooltip",
+    "original": "How much the burn rate should slow down after reaching the maximum (diminishing returns)",
+    "translation": "达到最大值后燃烧率应减慢的程度 (递减回报)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_BurnSpeed_tooltip",
+    "original": "How fast the the smoke should increase the burn rate towards maximum while puffing (acceleration)",
+    "translation": "吸烟时燃烧率向最大值增加的速度 (加速度)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_CanSettings",
+    "original": "Can Settings",
+    "translation": "烟草设置 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_CanSettings_tooltip",
+    "original": "Can Settings",
+    "translation": "烟草设置 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_CigarSettings",
+    "original": "Cigar Settings",
+    "translation": "雪茄设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_CigarSettings_tooltip",
+    "original": "Cigar Settings",
+    "translation": "雪茄设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_CigaretteSettings",
+    "original": "Cigarette Settings",
+    "translation": "香烟设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_CigaretteSettings_tooltip",
+    "original": "Cigarette Settings",
+    "translation": "香烟设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_CigarilloSettings",
+    "original": "Cigarillo Settings",
+    "translation": "小雪茄设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_CigarilloSettings_tooltip",
+    "original": "Cigarillo Settings",
+    "translation": "小雪茄设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_Coughing",
+    "original": "Coughing from smoking",
+    "translation": "吸烟引起咳嗽",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_CoughingChanceNonSmoker",
+    "original": "Coughing Chance % for Non-Smokers",
+    "translation": "非吸烟者咳嗽几率%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_CoughingChanceNonSmoker_tooltip",
+    "original": "The % chance of coughing when taking a puff for non-smokers",
+    "translation": "非吸烟者吸一口时咳嗽的百分比几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_CoughingChanceSmoker",
+    "original": "Coughing Chance % for Smokers",
+    "translation": "吸烟者咳嗽几率%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_CoughingChanceSmoker_tooltip",
+    "original": "The % chance of coughing when taking a puff for smokers",
+    "translation": "吸烟者吸一口时咳嗽的百分比几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_Coughing_tooltip",
+    "original": "Enable/disable the mechanic for a chance at coughing when taking a puff",
+    "translation": "启用/禁用吸一口时有几率咳嗽的机制",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_DecayRate",
+    "original": "Decay Rate",
+    "translation": "衰减率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_DecayRate_tooltip",
+    "original": "How fast the smoke should go out when idle and not moving (Multiplies the burn rate every tick)",
+    "translation": "闲置且不移动时香烟熄灭的速度 (每tick将燃烧率相乘)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_Dropping",
+    "original": "Dropping Smoke",
+    "translation": "掉落香烟",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_DroppingChanceNonSmoker",
+    "original": "Dropping Chance % for Non-Smokers",
+    "translation": "非吸烟者掉落几率%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_DroppingChanceNonSmoker_tooltip",
+    "original": "The % chance of dropping the smoke when falling",
+    "translation": "非吸烟者摔倒时掉落香烟的百分比几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_DroppingChanceSmoker",
+    "original": "Dropping Chance % for Smokers",
+    "translation": "吸烟者掉落几率%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_DroppingChanceSmoker_tooltip",
+    "original": "The % chance of dropping the smoke when falling",
+    "translation": "吸烟者摔倒时掉落香烟的百分比几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_Dropping_tooltip",
+    "original": "Enable/disable the chance to drop your smoke when falling",
+    "translation": "启用/禁用摔倒时有几率掉落香烟",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_DynamicSmokerTrait",
+    "original": "Dynamic Smoker Trait",
+    "translation": "动态吸烟者特质",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_DynamicSmokerTrait_tooltip",
+    "original": "Allows the player to gain/lose the Smoker trait",
+    "translation": "允许玩家获得/失去吸烟者特质",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_EffectMultiplier",
+    "original": "Effect Multiplier",
+    "translation": "效果乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_EffectMultiplier_tooltip",
+    "original": "Multiplies the effectiveness of the smoke for reducing stress and other smoker stats",
+    "translation": "乘以烟草减轻压力和其他吸烟者状态的有效性",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_FatigueReduction",
+    "original": "Fatigue Reduction",
+    "translation": "疲劳减少",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_FatigueReduction_tooltip",
+    "original": "How much fatigue is reduced when smoking",
+    "translation": "吸烟时减少的疲劳程度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_HungerReduction",
+    "original": "Hunger Reduction",
+    "translation": "饥饿减少",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_HungerReduction_tooltip",
+    "original": "How much hunger is reduced when smoking",
+    "translation": "吸烟时减少的饥饿程度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_Length",
+    "original": "Smoke Length",
+    "translation": "香烟长度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_Length_tooltip",
+    "original": "Defines the 'amount' of the smokable",
+    "translation": "定义可吸烟物品的\\\"量\\\"",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_ManageHeadGear",
+    "original": "Manage Headgear",
+    "translation": "管理头部装备",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_ManageHeadGear_tooltip",
+    "original": "When enabled headgear that restricts smoking will need to be removed to display the smoke",
+    "translation": "启用后，限制吸烟的头部装备需要被移除才能显示香烟",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_MetabolismBaseDecayRate",
+    "original": "Nicotine Base Decay Rate",
+    "translation": "尼古丁基础衰减率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_MetabolismBaseDecayRate_tooltip",
+    "original": "How fast nicotine leaves the system (higher = slower decay)",
+    "translation": "尼古丁离开系统的速度 (数值越高 = 衰减越慢)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_OverrideSmokeLength",
+    "original": "Override ALL Smoke Length",
+    "translation": "覆盖所有香烟长度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_OverrideSmokeLength_tooltip",
+    "original": "Overrides ALL smoke lengths to the set value",
+    "translation": "将所有香烟长度覆盖为设定值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_PipeSettings",
+    "original": "Pipe Settings",
+    "translation": "烟斗设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_PipeSettings_tooltip",
+    "original": "Pipe Settings",
+    "translation": "烟斗设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_PuffFactor",
+    "original": "Burn rate increase while puffing",
+    "translation": "吸烟时燃烧率增加",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_PuffFactor_tooltip",
+    "original": "How much the burn rate increases when puffing",
+    "translation": "吸烟时燃烧率增加的程度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_RolledCigaretteSettings",
+    "original": "Rolled Cigarette Settings",
+    "translation": "手卷烟设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_RolledCigaretteSettings_tooltip",
+    "original": "Rolled Cigarette Settings",
+    "translation": "手卷烟设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_RunningFactor",
+    "original": "Burn rate increase while running",
+    "translation": "跑步时燃烧率增加",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_RunningFactor_tooltip",
+    "original": "How much the burn rate increases when running",
+    "translation": "跑步时燃烧率增加的程度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_SmokeLength",
+    "original": "Default/Override Smoke Length Value",
+    "translation": "默认/覆盖香烟长度值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_SmokeLength_tooltip",
+    "original": "The default smoke length value to use when the item does not contain one (Higher = longer)",
+    "translation": "当物品不包含长度值时使用的默认香烟长度值 (数值越高 = 持续时间越长)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_SmokeRelighting",
+    "original": "Smoke Relighting",
+    "translation": "香烟重新点燃",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_SmokeRelighting_tooltip",
+    "original": "Option to enable relighting of the smoke if it drops below 'Minimum burn limit'",
+    "translation": "启用后，当香烟燃烧低于'最小燃烧限制'时可以重新点燃",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_SprintingFactor",
+    "original": "Burn rate increase while sprinting",
+    "translation": "冲刺时燃烧率增加",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_SprintingFactor_tooltip",
+    "original": "How much the burn rate increases when sprinting",
+    "translation": "冲刺时燃烧率增加的程度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_StressGain",
+    "original": "Stress Gain",
+    "translation": "压力增加",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_StressGain_tooltip",
+    "original": "How much stress is gained from Withdrawal",
+    "translation": "戒断症状增加的压力程度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_StressMax",
+    "original": "Stress Max",
+    "translation": "最大压力",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_StressMax_tooltip",
+    "original": "Maximum stress from Withdrawal",
+    "translation": "戒断症状导致的最大压力",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_UnhappinessGain",
+    "original": "Unhappiness Gain",
+    "translation": "不快乐增加",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_UnhappinessGain_tooltip",
+    "original": "How much unhappiness is gained from Withdrawal",
+    "translation": "戒断症状增加的不快乐程度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_UnhappinessMax",
+    "original": "Unhappiness Max",
+    "translation": "最大不快乐",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_UnhappinessMax_tooltip",
+    "original": "Maximum unhappiness from Withdrawal",
+    "translation": "戒断症状导致的最大不快乐",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_UseMoodle",
+    "original": "Use Moodle",
+    "translation": "使用状态图标",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_UseMoodle_tooltip",
+    "original": "Toggles the Moodle on/off",
+    "translation": "开启/关闭状态图标",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_UseNewMoodle",
+    "original": "Use The New Moodle (B42 Style)",
+    "translation": "使用新状态图标 (B42风格)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_UseNewMoodle_tooltip",
+    "original": "Disable to use the older B41 style moodle icon",
+    "translation": "禁用则使用较旧的B41风格状态图标",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_UseNicotineSystem",
+    "original": "Use Nicotine System",
+    "translation": "使用尼古丁系统",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_UseNicotineSystem_tooltip",
+    "original": "Enable the nicotine addiction and withdrawal system",
+    "translation": "启用尼古丁成瘾和戒断系统",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_WalkingFactor",
+    "original": "Burn rate increase while walking",
+    "translation": "行走时燃烧率增加",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TrueSmoking_WalkingFactor_tooltip",
+    "original": "How much the burn rate increases when walking",
+    "translation": "行走时燃烧率增加的程度",
+    "stage": 1
+  },
+  {
+    "key": "UI_TRUESMOKING_BECAME_SMOKER",
+    "original": "I've become dependent on nicotine",
+    "translation": "我已经对尼古丁产生依赖",
+    "stage": 1
+  },
+  {
+    "key": "UI_TRUESMOKING_GET_SMOKE",
+    "original": "Get/Light Smoke",
+    "translation": "获取/点燃香烟",
+    "stage": 1
+  },
+  {
+    "key": "UI_TRUESMOKING_PUFF",
+    "original": "Take Puff",
+    "translation": "吸一口",
+    "stage": 1
+  },
+  {
+    "key": "UI_TRUESMOKING_PUT_OUT",
+    "original": "Put Out Smoke",
+    "translation": "熄灭香烟",
+    "stage": 1
+  },
+  {
+    "key": "UI_TRUESMOKING_QUIT_SMOKING",
+    "original": "I've overcome my nicotine addiction",
+    "translation": "我已经戒除了尼古丁成瘾",
+    "stage": 1
+  },
+  {
+    "key": "UI_TRUESMOKING_RELIGHT",
+    "original": "Relight Smoke",
+    "translation": "重新点燃香烟",
+    "stage": 1
+  },
+  {
+    "key": "UI_TRUESMOKING_WITHDRAWAL_SYMPTOM_1",
+    "original": "*irritated*",
+    "translation": "*烦躁*",
+    "stage": 1
+  },
+  {
+    "key": "UI_TRUESMOKING_WITHDRAWAL_SYMPTOM_10",
+    "original": "*difficulty concentrating*",
+    "translation": "*难以集中注意力*",
+    "stage": 1
+  },
+  {
+    "key": "UI_TRUESMOKING_WITHDRAWAL_SYMPTOM_2",
+    "original": "*fidgeting*",
+    "translation": "*坐立不安*",
+    "stage": 1
+  },
+  {
+    "key": "UI_TRUESMOKING_WITHDRAWAL_SYMPTOM_3",
+    "original": "*hands trembling*",
+    "translation": "*双手颤抖*",
+    "stage": 1
+  },
+  {
+    "key": "UI_TRUESMOKING_WITHDRAWAL_SYMPTOM_4",
+    "original": "*anxious*",
+    "translation": "*焦虑*",
+    "stage": 1
+  },
+  {
+    "key": "UI_TRUESMOKING_WITHDRAWAL_SYMPTOM_5",
+    "original": "*headache*",
+    "translation": "*头痛*",
+    "stage": 1
+  },
+  {
+    "key": "UI_TRUESMOKING_WITHDRAWAL_SYMPTOM_6",
+    "original": "*can't focus*",
+    "translation": "*无法集中*",
+    "stage": 1
+  },
+  {
+    "key": "UI_TRUESMOKING_WITHDRAWAL_SYMPTOM_7",
+    "original": "*feeling restless*",
+    "translation": "*感到不安*",
+    "stage": 1
+  },
+  {
+    "key": "UI_TRUESMOKING_WITHDRAWAL_SYMPTOM_8",
+    "original": "*craving cigarettes*",
+    "translation": "*渴望香烟*",
+    "stage": 1
+  },
+  {
+    "key": "UI_TRUESMOKING_WITHDRAWAL_SYMPTOM_9",
+    "original": "*mouth feels dry*",
+    "translation": "*口干*",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mask_RolledCigarette",
+    "original": "======Original Text Missing====",
+    "translation": "手卷烟",
+    "stage": 2
+  }
+]

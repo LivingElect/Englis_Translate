@@ -1,0 +1,680 @@
+[
+  {
+    "key": "ContextMenu_OtherSide",
+    "original": "Switch Side",
+    "translation": "穿到另一边",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_FrockinFootwear",
+    "original": "Frockin Footwear",
+    "translation": "Frockin鞋履",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_FrockinLeather",
+    "original": "Frockin Leather",
+    "translation": "Frockin皮革装",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClothingType_LeftLeg",
+    "original": "Leg Left*",
+    "translation": "左腿",
+    "stage": 1
+  },
+  {
+    "key": "UI_ClothingType_RightLeg",
+    "original": "Leg Right*",
+    "translation": "右腿",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bag_Courier_Leather",
+    "original": "======Original Text Missing====",
+    "translation": "皮革邮差包",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_FrockinSplendor3_ToyBox",
+    "original": "======Original Text Missing====",
+    "translation": "华丽玩具盒",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_FrockinSplendor3_GiftBag",
+    "original": "======Original Text Missing====",
+    "translation": "华丽礼品袋",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_FrockinSplendor_TasterBag",
+    "original": "======Original Text Missing====",
+    "translation": "华丽礼品盒",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.KIU_Heels",
+    "original": "======Original Text Missing====",
+    "translation": "时尚高跟鞋2号",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.KIU_Heels_High",
+    "original": "======Original Text Missing====",
+    "translation": "时尚高跟鞋3号",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.KIU_Heels_Low",
+    "original": "======Original Text Missing====",
+    "translation": "时尚高跟鞋1号",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.KIU_Boots",
+    "original": "======Original Text Missing====",
+    "translation": "时尚靴子",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.KIU_LongBoots",
+    "original": "======Original Text Missing====",
+    "translation": "时尚长靴",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.KIU_THBoots",
+    "original": "======Original Text Missing====",
+    "translation": "时尚过膝靴",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.KIUx_HeeledBoots_Platform",
+    "original": "======Original Text Missing====",
+    "translation": "时尚厚底短靴",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.KIUx_Woman_Shoe",
+    "original": "======Original Text Missing====",
+    "translation": "时尚女鞋",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Sleeves_L",
+    "original": "======Original Text Missing====",
+    "translation": "皮革袖套 (左)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Sleeves_R",
+    "original": "======Original Text Missing====",
+    "translation": "皮革袖套 (右)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_SleevesLeg_L",
+    "original": "======Original Text Missing====",
+    "translation": "皮革腿套 (左)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_SleevesLeg_R",
+    "original": "======Original Text Missing====",
+    "translation": "皮革腿套 (右)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cuffs_Collar",
+    "original": "======Original Text Missing====",
+    "translation": "衣领",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cuffs_Collar_Spiked",
+    "original": "======Original Text Missing====",
+    "translation": "衣领 (带刺款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Latex_Micro_Shorts",
+    "original": "======Original Text Missing====",
+    "translation": "皮革新奇热裤",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Harness_Bra",
+    "original": "======Original Text Missing====",
+    "translation": "背带胸罩",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Harness_Panties",
+    "original": "======Original Text Missing====",
+    "translation": "背带内裤",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Harness",
+    "original": "======Original Text Missing====",
+    "translation": "皮革背带",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Harness_Designer",
+    "original": "======Original Text Missing====",
+    "translation": "设计师皮革背带",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Jacket_Cropped",
+    "original": "======Original Text Missing====",
+    "translation": "皮革短夹克",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Jacket_Cropped_Open",
+    "original": "======Original Text Missing====",
+    "translation": "皮革短夹克",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Jacket_Cropped_1",
+    "original": "======Original Text Missing====",
+    "translation": "皮革短夹克",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_miniSkirt",
+    "original": "======Original Text Missing====",
+    "translation": "皮革迷你裙 (较高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_miniSkirt_HW",
+    "original": "======Original Text Missing====",
+    "translation": "皮革迷你裙 (高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_miniSkirt2",
+    "original": "======Original Text Missing====",
+    "translation": "皮革迷你裙",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_PleatedSkirt",
+    "original": "======Original Text Missing====",
+    "translation": "皮革百褶迷你裙",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Skirt_HW",
+    "original": "======Original Text Missing====",
+    "translation": "皮革裙子 (高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Skirt",
+    "original": "======Original Text Missing====",
+    "translation": "皮革裙子",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Garter",
+    "original": "======Original Text Missing====",
+    "translation": "皮革袜带",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Garter_Double",
+    "original": "======Original Text Missing====",
+    "translation": "皮革袜带",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Armband",
+    "original": "======Original Text Missing====",
+    "translation": "皮革臂章",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Armband_Double",
+    "original": "======Original Text Missing====",
+    "translation": "皮革臂章",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.HarnessBelt",
+    "original": "======Original Text Missing====",
+    "translation": "背带腰带",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Bandeau",
+    "original": "======Original Text Missing====",
+    "translation": "皮革抹胸上衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_TrenchCoat_Short",
+    "original": "======Original Text Missing====",
+    "translation": "短款皮革风衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_TrenchCoat_Long",
+    "original": "======Original Text Missing====",
+    "translation": "长款皮革风衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Bodysuit",
+    "original": "======Original Text Missing====",
+    "translation": "皮革紧身衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Bodysuit_Down1",
+    "original": "======Original Text Missing====",
+    "translation": "皮革紧身衣 (下拉款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Bodysuit_Down2",
+    "original": "======Original Text Missing====",
+    "translation": "皮革紧身衣 (露肤款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Bodysuit_Down3",
+    "original": "======Original Text Missing====",
+    "translation": "皮革紧身衣 (大胆款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Bolero",
+    "original": "======Original Text Missing====",
+    "translation": "皮革波列罗上衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Bolero_Short",
+    "original": "======Original Text Missing====",
+    "translation": "皮革波列罗上衣 (短袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Bolero_Shorter",
+    "original": "======Original Text Missing====",
+    "translation": "皮革波列罗上衣 (较短袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Leotard",
+    "original": "======Original Text Missing====",
+    "translation": "皮革连体紧身衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Leotard_MC",
+    "original": "======Original Text Missing====",
+    "translation": "皮革连体紧身衣 (中腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Leotard_HC",
+    "original": "======Original Text Missing====",
+    "translation": "皮革连体紧身衣 (高腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Leotard_Novelty",
+    "original": "======Original Text Missing====",
+    "translation": "皮革新奇连体紧身衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Leotard_Novelty_MC",
+    "original": "======Original Text Missing====",
+    "translation": "皮革新奇连体紧身衣 (中腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Leotard_Novelty_HC",
+    "original": "======Original Text Missing====",
+    "translation": "皮革新奇连体紧身衣 (高腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Leotard_HC_Designer",
+    "original": "======Original Text Missing====",
+    "translation": "设计师皮革连体紧身衣 (高腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Leotard_MC_Designer",
+    "original": "======Original Text Missing====",
+    "translation": "设计师皮革连体紧身衣 (中腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Leotard_Sleeves",
+    "original": "======Original Text Missing====",
+    "translation": "皮革连体紧身衣 (长袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Leotard_Sleeves_MC",
+    "original": "======Original Text Missing====",
+    "translation": "皮革连体紧身衣 (长袖中腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Leotard_Sleeves_HC",
+    "original": "======Original Text Missing====",
+    "translation": "皮革连体紧身衣 (长袖高腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Leotard_SleevesSrt",
+    "original": "======Original Text Missing====",
+    "translation": "皮革连体紧身衣 (短袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Leotard_SleevesSrt_MC",
+    "original": "======Original Text Missing====",
+    "translation": "皮革连体紧身衣 (短袖中腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Leotard_SleevesSrt_HC",
+    "original": "======Original Text Missing====",
+    "translation": "皮革连体紧身衣 (短袖高腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Leotard_SleevesSrter",
+    "original": "======Original Text Missing====",
+    "translation": "皮革连体紧身衣 (较短袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Leotard_SleevesSrter_MC",
+    "original": "======Original Text Missing====",
+    "translation": "皮革连体紧身衣 (较短袖中腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Leotard_SleevesSrter_HC",
+    "original": "======Original Text Missing====",
+    "translation": "皮革连体紧身衣 (较短袖高腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Long_Gloves",
+    "original": "======Original Text Missing====",
+    "translation": "皮革长手套",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Short_Gloves",
+    "original": "======Original Text Missing====",
+    "translation": "皮革短手套",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Pants_Higher",
+    "original": "======Original Text Missing====",
+    "translation": "皮革长裤 (较高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Pants_High",
+    "original": "======Original Text Missing====",
+    "translation": "皮革长裤 (高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Pants",
+    "original": "======Original Text Missing====",
+    "translation": "皮革长裤",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Pants_Low",
+    "original": "======Original Text Missing====",
+    "translation": "皮革长裤 (低腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Pants_Lower",
+    "original": "======Original Text Missing====",
+    "translation": "皮革长裤 (较低腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Novelty_Pants_Higher",
+    "original": "======Original Text Missing====",
+    "translation": "皮革新奇长裤 (较高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Novelty_Pants_High",
+    "original": "======Original Text Missing====",
+    "translation": "皮革新奇长裤 (高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Novelty_Pants",
+    "original": "======Original Text Missing====",
+    "translation": "皮革新奇长裤",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Novelty_Pants_Low",
+    "original": "======Original Text Missing====",
+    "translation": "皮革新奇长裤 (低腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Novelty_Pants_Lower",
+    "original": "======Original Text Missing====",
+    "translation": "皮革新奇长裤 (较低腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Pants_Designer",
+    "original": "======Original Text Missing====",
+    "translation": "设计师皮革长裤",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Shorts_Higher",
+    "original": "======Original Text Missing====",
+    "translation": "皮革短裤 (较高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Shorts_High",
+    "original": "======Original Text Missing====",
+    "translation": "皮革短裤 (高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Shorts",
+    "original": "======Original Text Missing====",
+    "translation": "皮革短裤",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Shorts_Low",
+    "original": "======Original Text Missing====",
+    "translation": "皮革短裤 (低腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Shorts_Lower",
+    "original": "======Original Text Missing====",
+    "translation": "皮革短裤 (较低腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_MicroShorts_High",
+    "original": "======Original Text Missing====",
+    "translation": "皮革超短裤 (高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_MicroShorts",
+    "original": "======Original Text Missing====",
+    "translation": "皮革超短裤",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_MicroShorts_Low",
+    "original": "======Original Text Missing====",
+    "translation": "皮革超短裤 (低腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_MicroShorts_Lower",
+    "original": "======Original Text Missing====",
+    "translation": "皮革超短裤 (较低腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Stockings",
+    "original": "======Original Text Missing====",
+    "translation": "皮革长袜",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Stockings_Belt",
+    "original": "======Original Text Missing====",
+    "translation": "皮革长袜 (带袜带)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_SupLongGloves",
+    "original": "======Original Text Missing====",
+    "translation": "超长皮革手套",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_SupStockings",
+    "original": "======Original Text Missing====",
+    "translation": "超长皮革袜",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Top",
+    "original": "======Original Text Missing====",
+    "translation": "皮革上衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_CropTop",
+    "original": "======Original Text Missing====",
+    "translation": "皮革露脐上衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_CropTop_TINY",
+    "original": "======Original Text Missing====",
+    "translation": "皮革露脐上衣 (超短款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_CropTop_Sleeves",
+    "original": "======Original Text Missing====",
+    "translation": "皮革露脐上衣 (长袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_CropTop_Sleeves_TINY",
+    "original": "======Original Text Missing====",
+    "translation": "皮革露脐上衣 (长袖超短款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_CropTop_SleevesSrt",
+    "original": "======Original Text Missing====",
+    "translation": "皮革露脐上衣 (短袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_CropTop_SleevesSrt_TINY",
+    "original": "======Original Text Missing====",
+    "translation": "皮革露脐上衣 (短袖超短款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_CropTop_SleevesSrter",
+    "original": "======Original Text Missing====",
+    "translation": "皮革露脐上衣 (较短袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_CropTop_SleevesSrter_TINY",
+    "original": "======Original Text Missing====",
+    "translation": "皮革露脐上衣 (较短袖超短款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_UBCorset",
+    "original": "======Original Text Missing====",
+    "translation": "皮革低胸紧身胸衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_UBCorset_OuterLayer",
+    "original": "======Original Text Missing====",
+    "translation": "皮革低胸紧身胸衣 (外层)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Corset",
+    "original": "======Original Text Missing====",
+    "translation": "皮革紧身胸衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Corset_OuterLayer",
+    "original": "======Original Text Missing====",
+    "translation": "皮革紧身胸衣 (外层)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Stirrup_Stockings1",
+    "original": "======Original Text Missing====",
+    "translation": "皮革马镫袜1号",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Stirrup_Stockings2",
+    "original": "======Original Text Missing====",
+    "translation": "皮革马镫袜2号",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Stirrup_Stockings3",
+    "original": "======Original Text Missing====",
+    "translation": "皮革马镫袜3号",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Stirrup_Stockings4",
+    "original": "======Original Text Missing====",
+    "translation": "皮革马镫袜4号",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Leather_Stirrup_Stockings5",
+    "original": "======Original Text Missing====",
+    "translation": "皮革马镫袜5号",
+    "stage": 2
+  }
+]

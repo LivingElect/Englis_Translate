@@ -1,0 +1,560 @@
+[
+  {
+    "key": "ContextMenu_FlipThatShit",
+    "original": "Flip That Shit",
+    "translation": "翻转那玩意儿",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FlipVehiclePlusTrailer",
+    "original": "FlipVehiclePlusTrailer",
+    "translation": "翻转车辆及拖车",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FlipVehiclePlusTrailer_AllowFlipInside",
+    "original": "Allow Flipping While Inside",
+    "translation": "允许在车内翻转",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FlipVehiclePlusTrailer_AllowFlipInside_tooltip",
+    "original": "If enabled, players can flip vehicles while inside. Must be on driver seat. <br><br>Default: Off.",
+    "translation": "如果启用,玩家可以在车内翻转车辆.必须在驾驶座上. <br><br>默认：关闭.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FlipVehiclePlusTrailer_DisableFatigue",
+    "original": "Disable Fatigue",
+    "translation": "禁用疲劳",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FlipVehiclePlusTrailer_DisableFatigue_tooltip",
+    "original": "If enabled, flipping a vehicle will not cause fatigue (endurance drain). <br><br>Default: Off.",
+    "translation": "如果启用,翻转车辆不会导致疲劳 (耐力消耗) . <br><br>默认：关闭.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FlipVehiclePlusTrailer_DisableStrain",
+    "original": "Disable Muscle Strain",
+    "translation": "禁用肌肉拉伤",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FlipVehiclePlusTrailer_DisableStrain_tooltip",
+    "original": "If enabled, flipping a vehicle will not cause muscle strain. <br><br>Default: Off.",
+    "translation": "如果启用,翻转车辆不会导致肌肉拉伤. <br><br>默认：关闭.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FlipVehiclePlusTrailer_FlipSpeed",
+    "original": "Flip Speed Modifier (Experimental)",
+    "translation": "翻转速度调整 (实验性)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FlipVehiclePlusTrailer_FlipSpeed_option1",
+    "original": "Very Slow",
+    "translation": "非常慢",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FlipVehiclePlusTrailer_FlipSpeed_option2",
+    "original": "Slow",
+    "translation": "慢",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FlipVehiclePlusTrailer_FlipSpeed_option3",
+    "original": "Normal",
+    "translation": "正常",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FlipVehiclePlusTrailer_FlipSpeed_option4",
+    "original": "Fast",
+    "translation": "快",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FlipVehiclePlusTrailer_FlipSpeed_option5",
+    "original": "Very Fast",
+    "translation": "非常快",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FlipVehiclePlusTrailer_FlipSpeed_tooltip",
+    "original": "Adjusts the speed at which vehicles flip. <br>",
+    "translation": "调整车辆翻转的速度. <br>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FlipVehiclePlusTrailer_RequireDetach",
+    "original": "Require Detaching First",
+    "translation": "需要先拆开",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FlipVehiclePlusTrailer_RequireDetach_tooltip",
+    "original": "If enabled, trailers must be detached before flipping. <br><br>Default: On.",
+    "translation": "如果启用,翻转前必须先将拖车拆开. <br><br>默认：开启.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FlipVehiclePlusTrailer_RequireJack",
+    "original": "Require Jack",
+    "translation": "需要千斤顶",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FlipVehiclePlusTrailer_RequireJack_tooltip",
+    "original": "If enabled, a jack is required to flip a vehicle. <br><br>Default: On.",
+    "translation": "如果启用,翻转车辆需要千斤顶. <br><br>默认：开启.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FlipVehiclePlusTrailer_RequireStrength",
+    "original": "Require Strength",
+    "translation": "需要力量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FlipVehiclePlusTrailer_RequireStrength_tooltip",
+    "original": "If enabled, a minimum Strength level is required to flip a vehicle. <br><br>Default: On.",
+    "translation": "如果启用,翻转车辆需要最低力量等级. <br><br>默认：开启.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_DetachFirst",
+    "original": "Gotta unhook it first...",
+    "translation": "得先拆开...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_DetachFirst2",
+    "original": "Still latched. I ain’t a magician.",
+    "translation": "还挂着呢.我又不是魔术师.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_DetachFirst3",
+    "original": "Ain’t flippin’ nothin’ that’s still stuck.",
+    "translation": "还连着的东西我可翻不动.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_DetachFirst4",
+    "original": "Unhook first. Flip later.",
+    "translation": "先拆开,再翻转.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_DetachFirst5",
+    "original": "Ain’t no shortcut, gotta do it right.",
+    "translation": "没捷径,得一步一步来.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_DetachFirst6",
+    "original": "If I yank it, I’ll just break somethin’ else...",
+    "translation": "要是硬拉,估计别的啥也得坏...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_DetachFirst7",
+    "original": "Still stuck. Just my luck.",
+    "translation": "还连着.我运气真差.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_DetachFirst8",
+    "original": "Maybe I oughta use my brain for once.",
+    "translation": "也许我该动动脑子了.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_DetachFirst9",
+    "original": "Step one: don’t be an idiot.",
+    "translation": "第一步：别犯傻.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_ExitVehicle",
+    "original": "Yeah, maybe I oughta get out first...",
+    "translation": "对啊,也许我该先出来...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_ExitVehicle2",
+    "original": "Flippin’ a car while sittin’ in it? Real smart...",
+    "translation": "坐在车里翻转它？真聪明...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_ExitVehicle3",
+    "original": "Step one: don’t be inside when I do this.",
+    "translation": "第一步：干这事的时候别在车里.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_ExitVehicle4",
+    "original": "Yeah, lemme just get crushed real quick...",
+    "translation": "是啊,让我快点被压扁吧...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_ExitVehicle5",
+    "original": "Could stay in, but that’s a quick way to die.",
+    "translation": "可以呆在车里,但那简直是找死.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_ExitVehicle6",
+    "original": "Ain’t dyin’ inside this tin can.",
+    "translation": "我可不想死在这铁罐头里.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_ExitVehicle7",
+    "original": "Maybe if I had a death wish...",
+    "translation": "要是我想找死,也许可以...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_ExitVehicle8",
+    "original": "I ain’t tryin’ to be a pancake.",
+    "translation": "我可不想变成煎饼.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_ExitVehicle9",
+    "original": "This ain’t NASCAR. Time to step out.",
+    "translation": "这不是赛车,该下车了.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_FlipStart",
+    "original": "Alright, let’s get this done...",
+    "translation": "好吧,开始干活吧...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_FlipStart2",
+    "original": "C’mon now, work with me...",
+    "translation": "来吧,帮帮我...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_FlipStart3",
+    "original": "This is gonna suck...",
+    "translation": "这活儿真够呛...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_FlipStart4",
+    "original": "Time for some real work.",
+    "translation": "该干点正事了.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_FlipStart5",
+    "original": "Hope my back don’t give out...",
+    "translation": "希望别把我要闪着了...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_FlipStart6",
+    "original": "Gotta flip this hunk of junk...",
+    "translation": "得把这废铁翻过来...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_FlipStart7",
+    "original": "No pain, no gain, right?",
+    "translation": "没有痛苦的付出,就没有收获,对吧？",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_FlipStart8",
+    "original": "If this crushes me, I swear...",
+    "translation": "如果这车压扁我,我发誓...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_FlipStart9",
+    "original": "One, two... here goes nothin’.",
+    "translation": "一、二...走你.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_FlipSuccess",
+    "original": "There we go. Good as new... sorta.",
+    "translation": "搞定.看起来还行...勉强吧.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_FlipSuccess2",
+    "original": "And they said I couldn’t do it...",
+    "translation": "他们还说我干不了呢...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_FlipSuccess3",
+    "original": "Flipped it like a damn pancake.",
+    "translation": "像翻煎饼一样搞定了它.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_FlipSuccess4",
+    "original": "Ha! Take that, gravity.",
+    "translation": "哈！重力,见鬼去吧.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_FlipSuccess5",
+    "original": "Took some doin’, but it’s up.",
+    "translation": "费了点劲,但它总算起来了.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_FlipSuccess6",
+    "original": "That’s how it’s done.",
+    "translation": "这就是成功的滋味.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_FlipSuccess7",
+    "original": "Not bad for a day’s work.",
+    "translation": "一天的活儿也不算白干.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_FlipSuccess8",
+    "original": "Boom. Problem solved.",
+    "translation": "砰.问题解决了.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_FlipSuccess9",
+    "original": "Hope it stays that way...",
+    "translation": "希望它别又倒下了...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_Grunt",
+    "original": "Nngh...",
+    "translation": "呃...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_Grunt2",
+    "original": "Hhhrgh...",
+    "translation": "嗯...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_Grunt3",
+    "original": "C’mon... move...",
+    "translation": "来吧...动一下...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_Grunt4",
+    "original": "Puttin’ my back into it...",
+    "translation": "使劲儿...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_Grunt5",
+    "original": "Dammit, this is heavy...",
+    "translation": "该死,这太重了...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_Grunt6",
+    "original": "Just... a little... more...",
+    "translation": "还差...一点儿...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_Grunt7",
+    "original": "Ain’t givin’ up yet...",
+    "translation": "还没撂挑子呢...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_Grunt8",
+    "original": "Son of a...",
+    "translation": "这鬼东西...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_Grunt9",
+    "original": "Huff... almost there...",
+    "translation": "呼...快好了...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_NoJack",
+    "original": "Need a jack for this...",
+    "translation": "需要千斤顶才行...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_NoJack2",
+    "original": "Yeah, ‘cause I just got a jack sittin’ in my pocket...",
+    "translation": "哎呦喂,就好像我口袋里刚好有个千斤顶似的...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_NoJack3",
+    "original": "Unless I sprout super strength, this ain’t happenin’.",
+    "translation": "除非我突然有了超能力,否则这根本不可能.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_NoJack4",
+    "original": "Ain’t flippin’ nothin’ without a jack.",
+    "translation": "没有千斤顶,啥也翻不了.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_NoJack5",
+    "original": "Breakin’ my damn hands tryin’ to lift this...",
+    "translation": "我这双手都快累断了...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_NoJack6",
+    "original": "What, I’m supposed to deadlift a whole car?",
+    "translation": "啥,难道要我徒手举起整辆车？",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_NoJack7",
+    "original": "No jack, no flip. Simple as that.",
+    "translation": "没有千斤顶,就别想翻了.就这么简单.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_NoJack8",
+    "original": "Might as well try liftin’ a barn...",
+    "translation": "还不如试试抬起一座谷仓...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_NoJack9",
+    "original": "If wishin’ worked, I’d have a jack by now.",
+    "translation": "要是愿望能成真,我现在就有千斤顶了.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_NoNeedToFlip",
+    "original": "Looks fine to me. Ain’t messin’ with it.",
+    "translation": "看起来挺好的.不用折腾了.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_NoNeedToFlip2",
+    "original": "If it ain’t broke, I ain’t fixin’ it.",
+    "translation": "没坏就别修.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_NoNeedToFlip3",
+    "original": "Flippin’ it just ‘cause I can? Nah.",
+    "translation": "翻转它难道就是因为我行？算了吧.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_NoNeedToFlip4",
+    "original": "Put it on its side, it stays there.",
+    "translation": "放倒它,它就呆那儿吧.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_NoNeedToFlip5",
+    "original": "Ain’t wastin’ my breath on this.",
+    "translation": "懒得费这劲.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_NoNeedToFlip6",
+    "original": "I ain’t in the mood for circus tricks.",
+    "translation": "我可没心情表演杂技.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_NoNeedToFlip7",
+    "original": "Looks steady enough.",
+    "translation": "看起来挺稳的.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_NoNeedToFlip8",
+    "original": "Flippin’ it won’t bring it back to life.",
+    "translation": "翻转它可救不活它.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_NoNeedToFlip9",
+    "original": "I got better things to do.",
+    "translation": "我还有更重要的事要做.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_TooWeak",
+    "original": "Damn thing’s too heavy...",
+    "translation": "这东西太沉了...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_TooWeak2",
+    "original": "If I was any stronger, I wouldn’t be in this mess...",
+    "translation": "要是再强壮点,我也不会这么狼狈...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_TooWeak3",
+    "original": "Hell, I can barely flip a pancake.",
+    "translation": "嘿,我连煎饼都翻不好.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_TooWeak4",
+    "original": "Nope. Ain’t budgin’.",
+    "translation": "不行,纹丝不动.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_TooWeak5",
+    "original": "All I’d flip is my damn spine...",
+    "translation": "再使劲估计要断腰了...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_TooWeak6",
+    "original": "Shoulda lifted more, drank less...",
+    "translation": "当初真该少喝酒,多锻炼...",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_TooWeak7",
+    "original": "I got better odds wrestlin’ a bear.",
+    "translation": "我跟熊搏斗的胜算都比这大.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_TooWeak8",
+    "original": "It ain’t movin’. Not one bit.",
+    "translation": "它纹丝不动.一点都没动.",
+    "stage": 1
+  },
+  {
+    "key": "UI_FVPT_TooWeak9",
+    "original": "If I had arms like tree trunks, maybe...",
+    "translation": "要是手臂像树干那么粗,也许还行...",
+    "stage": 1
+  }
+]

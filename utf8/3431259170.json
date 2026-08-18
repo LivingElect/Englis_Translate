@@ -1,0 +1,1856 @@
+[
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_1",
+    "original": "My day is great, thanks for asking.",
+    "translation": "我今天过得很棒，谢谢你的关心。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_10",
+    "original": "I'm having a very happy day.",
+    "translation": "我今天过得很开心。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_11",
+    "original": "Today has been excellent.",
+    "translation": "今天过得超棒。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_12",
+    "original": "I'm enjoying every moment of the day.",
+    "translation": "我在享受今天的每一刻。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_13",
+    "original": "My day has been very positive.",
+    "translation": "我今天的状态非常积极。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_14",
+    "original": "I'm having a really good day.",
+    "translation": "我今天过得很不错。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_15",
+    "original": "Today has been very special.",
+    "translation": "今天是很特别的一天。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_2",
+    "original": "I'm having a very productive day.",
+    "translation": "我今天效率很高，做了不少事。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_3",
+    "original": "Today is a calm day.",
+    "translation": "今天很平静。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_4",
+    "original": "I'm making the most of my day.",
+    "translation": "我在充分利用今天的时间。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_5",
+    "original": "My day is full of good surprises.",
+    "translation": "我今天遇到了不少惊喜的好事。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_6",
+    "original": "I'm feeling really good today.",
+    "translation": "我今天心情特别好。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_7",
+    "original": "Today has been wonderful.",
+    "translation": "今天过得非常愉快。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_8",
+    "original": "I'm having a very pleasant day.",
+    "translation": "我今天心情很舒畅。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_9",
+    "original": "My day is going really well.",
+    "translation": "我今天一切都很顺利。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Bad_1",
+    "original": "My day is really bad, to be honest.",
+    "translation": "说实话，我今天过得很不好。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Bad_10",
+    "original": "My day is a nightmare.",
+    "translation": "我今天像在噩梦裡。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Bad_11",
+    "original": "Today is extremely stressful.",
+    "translation": "今天压力大到不行。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Bad_12",
+    "original": "I'm feeling really bad today.",
+    "translation": "我今天感觉很不好。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Bad_13",
+    "original": "My day is chaotic.",
+    "translation": "我今天一片混乱。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Bad_14",
+    "original": "Today is really bad.",
+    "translation": "今天真的太倒霉了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Bad_15",
+    "original": "I'm having a terrible day.",
+    "translation": "我今天过得一团糟。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Bad_2",
+    "original": "Today is horrible.",
+    "translation": "今天太糟糕了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Bad_3",
+    "original": "I'm having a very bad day.",
+    "translation": "我今天过得特别差。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Bad_4",
+    "original": "My day is full of problems.",
+    "translation": "我今天麻烦不断。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Bad_5",
+    "original": "Today is terrible.",
+    "translation": "今天简直倒霉透顶。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Bad_6",
+    "original": "I'm feeling really down today.",
+    "translation": "我今天心情很低落。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Bad_7",
+    "original": "My day is a disaster.",
+    "translation": "我今天就是一场灾难。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Bad_8",
+    "original": "Today is a crappy day.",
+    "translation": "今天真的太烂了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Bad_9",
+    "original": "I'm having a very tough day.",
+    "translation": "我今天过得特别难熬。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Boring_1",
+    "original": "My day is very boring.",
+    "translation": "我今天过得特别无聊。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Boring_10",
+    "original": "My day has no news, quite dull.",
+    "translation": "我今天没什么新鲜事，特别枯燥。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Boring_11",
+    "original": "Today is really uninteresting.",
+    "translation": "今天真的没什么意思。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Boring_12",
+    "original": "I'm going through a very monotonous day.",
+    "translation": "我今天过得特别单调。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Boring_13",
+    "original": "My day is really tedious.",
+    "translation": "我今天过得特别乏味。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Boring_14",
+    "original": "Today is extremely slow.",
+    "translation": "今天时间过得超慢。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Boring_15",
+    "original": "I'm bored, nothing new here.",
+    "translation": "我好无聊，这儿没什么新鲜事。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Boring_2",
+    "original": "Today is quite monotonous.",
+    "translation": "今天特别单调。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Boring_3",
+    "original": "I'm bored, nothing new happening.",
+    "translation": "我好无聊，没什么新鲜事。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Boring_4",
+    "original": "My day is dull, nothing interesting.",
+    "translation": "我今天过得很枯燥，没什么有意思的事。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Boring_5",
+    "original": "Today is really boring.",
+    "translation": "今天真的太无聊了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Boring_6",
+    "original": "I'm going through a very tedious day.",
+    "translation": "我今天过得特别乏味。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Boring_7",
+    "original": "My day is very slow.",
+    "translation": "我今天过得特别慢。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Boring_8",
+    "original": "Today is crawling by.",
+    "translation": "今天时间过得太慢了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Boring_9",
+    "original": "I'm bored, nothing exciting going on.",
+    "translation": "我好无聊，没什么让人兴奋的事。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Normal_1",
+    "original": "My day is normal, nothing special.",
+    "translation": "我今天过得很平常，没什么特别的。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Normal_10",
+    "original": "My day is going as usual.",
+    "translation": "我今天和往常一样。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Normal_11",
+    "original": "Today is an ordinary day.",
+    "translation": "今天就是普通的一天。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Normal_12",
+    "original": "I'm having a habitual day.",
+    "translation": "我今天过得很日常。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Normal_13",
+    "original": "My day is calm, nothing out of the ordinary.",
+    "translation": "我今天很平静，没什么不寻常的。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Normal_14",
+    "original": "Today is quite routine.",
+    "translation": "今天挺按部就班的。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Normal_15",
+    "original": "It's just a standard day for me.",
+    "translation": "对我来说就是很平常的一天。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Normal_2",
+    "original": "Today is just an ordinary day.",
+    "translation": "今天就是普通的一天。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Normal_3",
+    "original": "I'm having a normal day.",
+    "translation": "我今天过得很平常。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Normal_4",
+    "original": "My day is going fine, nothing unusual.",
+    "translation": "我今天一切顺利，没什么特别的。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Normal_5",
+    "original": "Today is a typical day.",
+    "translation": "今天就是很典型的一天。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Normal_6",
+    "original": "I'm having a regular day.",
+    "translation": "我今天过得很普通。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Normal_7",
+    "original": "My day is calm, nothing new.",
+    "translation": "我今天很平静，没什么新鲜事。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Normal_8",
+    "original": "Today is pretty normal.",
+    "translation": "今天挺平常的。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Normal_9",
+    "original": "Not much news, it's a regular day.",
+    "translation": "没什么新鲜事，就是普通的一天。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Shit_1",
+    "original": "My day is crap, to be honest.",
+    "translation": "说实话，我今天糟透了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Shit_10",
+    "original": "My day is a nightmare.",
+    "translation": "我今天像在做噩梦。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Shit_11",
+    "original": "Today is a crappy day.",
+    "translation": "今天真是烂透了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Shit_12",
+    "original": "I'm feeling horrible today.",
+    "translation": "我今天感觉糟透了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Shit_13",
+    "original": "My day is chaos.",
+    "translation": "我今天一团混乱。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Shit_14",
+    "original": "Today is extremely stressful.",
+    "translation": "今天压力大到爆炸。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Shit_15",
+    "original": "I'm having a really bad day.",
+    "translation": "我今天过得太不顺了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Shit_2",
+    "original": "Today is being horrible.",
+    "translation": "今天简直太糟糕了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Shit_3",
+    "original": "I'm having a terrible day.",
+    "translation": "我今天过得一团糟。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Shit_4",
+    "original": "My day is full of problems.",
+    "translation": "我今天麻烦事不断。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Shit_5",
+    "original": "Today is really bad.",
+    "translation": "今天真的太倒霉了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Shit_6",
+    "original": "I'm feeling really awful today.",
+    "translation": "我今天感觉特别不舒服。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Shit_7",
+    "original": "My day is a disaster.",
+    "translation": "我今天就是一场灾难。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Shit_8",
+    "original": "Today is being terrible.",
+    "translation": "今天太煎熬了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Shit_9",
+    "original": "I'm having a very difficult day.",
+    "translation": "我今天过得特别艰难。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Sucks_1",
+    "original": "My day is lousy, to be honest.",
+    "translation": "说实话，我今天糟透了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Sucks_10",
+    "original": "My day is a nightmare.",
+    "translation": "我今天像在做噩梦。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Sucks_11",
+    "original": "Today is a crappy day.",
+    "translation": "今天真的烂透了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Sucks_12",
+    "original": "I'm feeling awful today.",
+    "translation": "我今天感觉糟透了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Sucks_13",
+    "original": "My day is chaos.",
+    "translation": "我今天一片混乱。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Sucks_14",
+    "original": "Today is extremely stressful.",
+    "translation": "今天压力大到爆炸。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Sucks_15",
+    "original": "I'm having a terrible day.",
+    "translation": "我今天过得一团糟。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Sucks_2",
+    "original": "Today is awful.",
+    "translation": "今天太难受了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Sucks_3",
+    "original": "I'm having a horrible day.",
+    "translation": "我今天过得太糟糕了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Sucks_4",
+    "original": "My day is full of problems.",
+    "translation": "我今天麻烦事一堆。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Sucks_5",
+    "original": "Today is really bad.",
+    "translation": "今天真的太倒霉了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Sucks_6",
+    "original": "I'm feeling really bad today.",
+    "translation": "我今天感觉很不好。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Sucks_7",
+    "original": "My day is a disaster.",
+    "translation": "我今天就是一场灾难。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Sucks_8",
+    "original": "Today is terrible.",
+    "translation": "今天太煎熬了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Sucks_9",
+    "original": "I'm having a really tough day.",
+    "translation": "我今天过得特别难。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Wonderful_1",
+    "original": "My day is wonderful, thanks for asking.",
+    "translation": "我今天过得特别好，谢谢你的关心。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Wonderful_10",
+    "original": "I'm making the most of today.",
+    "translation": "我在好好享受今天。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Wonderful_11",
+    "original": "Today is fantastic.",
+    "translation": "今天简直太精彩了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Wonderful_12",
+    "original": "I'm having a very special day.",
+    "translation": "我今天过得很特别。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Wonderful_13",
+    "original": "My day is very positive.",
+    "translation": "我今天状态特别积极。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Wonderful_14",
+    "original": "I'm feeling really good today.",
+    "translation": "我今天心情特别好。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Wonderful_15",
+    "original": "Today is absolutely wonderful.",
+    "translation": "今天真的太美好了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Wonderful_2",
+    "original": "I'm having an amazing day.",
+    "translation": "我今天过得超棒。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Wonderful_3",
+    "original": "Today is spectacular.",
+    "translation": "今天简直太完美了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Wonderful_4",
+    "original": "I'm enjoying every moment of the day.",
+    "translation": "我在享受今天的每一刻。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Wonderful_5",
+    "original": "My day is full of good things.",
+    "translation": "我今天全是开心事。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Wonderful_6",
+    "original": "I'm feeling great today.",
+    "translation": "我今天心情好极了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Wonderful_7",
+    "original": "Today is perfect.",
+    "translation": "今天太完美了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Wonderful_8",
+    "original": "I'm having a very happy day.",
+    "translation": "我今天过得特别开心。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AboutDay_Wonderful_9",
+    "original": "My day is wonderful.",
+    "translation": "我今天过得太棒了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Afraid",
+    "original": "I'm scared, but I'll keep fighting.",
+    "translation": "我很害怕，但会继续坚持。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Anxious",
+    "original": "I'm feeling a bit anxious.",
+    "translation": "我有点焦虑。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_1",
+    "original": "Always have an escape plan.",
+    "translation": "永远要有逃生计划。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_10",
+    "original": "Save ammo; use melee weapons when possible.",
+    "translation": "省着点用弹药，能近战就近战。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_11",
+    "original": "Always have a secure hideout.",
+    "translation": "永远要有安全的藏身处。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_12",
+    "original": "Avoid densely populated areas.",
+    "translation": "避开人口密集的区域。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_13",
+    "original": "Stay hydrated, water is essential.",
+    "translation": "保持水分，水是必需品。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_14",
+    "original": "Learn to start a fire without matches.",
+    "translation": "学会不用火柴生火。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_15",
+    "original": "Always keep a map of the region.",
+    "translation": "永远带一张区域地图。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_16",
+    "original": "Avoid unnecessary confrontations.",
+    "translation": "避免不必要的冲突。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_17",
+    "original": "Stay calm in dangerous situations.",
+    "translation": "遇到危险要冷静。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_18",
+    "original": "Learn to identify edible plants.",
+    "translation": "学会识别可食用的植物。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_19",
+    "original": "Always have a light source.",
+    "translation": "永远要有光源。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_2",
+    "original": "Never trust strangers.",
+    "translation": "别相信陌生人。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_20",
+    "original": "Avoid traveling alone.",
+    "translation": "别单独行动。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_21",
+    "original": "Keep your tools sharp.",
+    "translation": "把工具磨锋利。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_22",
+    "original": "Learn to build improvised shelters.",
+    "translation": "学会搭建临时避难所。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_23",
+    "original": "Always have a plan B.",
+    "translation": "永远要有备选方案。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_24",
+    "original": "Avoid eating spoiled food.",
+    "translation": "别吃变质的食物。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_25",
+    "original": "Stay warm in cold climates.",
+    "translation": "寒冷天气要注意保暖。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_26",
+    "original": "Learn to fish and hunt.",
+    "translation": "学会钓鱼和打猎。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_27",
+    "original": "Always have an emergency flare.",
+    "translation": "永远要有应急信号弹。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_28",
+    "original": "Avoid drinking untreated water.",
+    "translation": "别喝未经处理的水。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_29",
+    "original": "Keep informed about the weather.",
+    "translation": "关注天气情况。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_3",
+    "original": "Keep your supplies organized.",
+    "translation": "把物资整理好。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_30",
+    "original": "Learn to sew and repair clothes.",
+    "translation": "学会缝补衣物。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_31",
+    "original": "Always have a whistle for signaling.",
+    "translation": "永远带个哨子用来求救。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_32",
+    "original": "Avoid areas with too many zombies.",
+    "translation": "避开僵尸多的区域。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_33",
+    "original": "Stay quiet to avoid attention.",
+    "translation": "保持安静，别引人注目。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_34",
+    "original": "Learn how to make traps.",
+    "translation": "学会制作陷阱。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_35",
+    "original": "Always have a radio for communication.",
+    "translation": "永远带个收音机保持通讯。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_36",
+    "original": "Avoid open areas during storms.",
+    "translation": "暴风雨时别待在空旷地带。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_37",
+    "original": "Stay alert to any movement.",
+    "translation": "留意周围的动静。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_38",
+    "original": "Learn to swim.",
+    "translation": "学会游泳。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_39",
+    "original": "Always carry a multifunction knife.",
+    "translation": "永远带一把多功能刀。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_4",
+    "original": "Avoid making unnecessary noise.",
+    "translation": "别制造不必要的噪音。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_40",
+    "original": "Avoid drinking salt water.",
+    "translation": "别喝海水。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_5",
+    "original": "Always have a backup weapon.",
+    "translation": "永远要有备用武器。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_6",
+    "original": "Learn to cook with simple ingredients.",
+    "translation": "学会用简单食材做饭。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_7",
+    "original": "Stay in shape; you might need to run.",
+    "translation": "保持体力，说不定什么时候就要跑。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_8",
+    "original": "Know the area around your shelter well.",
+    "translation": "熟悉避难所周围的环境。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_AnySurviveHint_9",
+    "original": "Always have a first aid kit.",
+    "translation": "永远要有急救包。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_BetterThisWay",
+    "original": "No... and maybe that's for the best.",
+    "translation": "没有……或许这样反而更好。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_BlueDot",
+    "original": "What's black and white and red all over?",
+    "translation": "什么东西又黑又白又红？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Calm",
+    "original": "I'm feeling somewhat calm.",
+    "translation": "我还算平静。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Chicken",
+    "original": "Why did the chicken cross the road?",
+    "translation": "鸡为什么要过马路？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Confused",
+    "original": "I'm feeling a bit confused.",
+    "translation": "我有点困惑。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_DontBelieve",
+    "original": "Seriously? You still believe in that?",
+    "translation": "说真的？你还相信这种事？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_DontWantToDie",
+    "original": "Just not wanting to die.",
+    "translation": "只是不想死而已。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_DontWantToTalk",
+    "original": "Yes... I'd rather not talk about it.",
+    "translation": "失去过……我不想聊这个话题。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Down",
+    "original": "I'm feeling a bit down.",
+    "translation": "我心情有点低落。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Duck",
+    "original": "What did the drake say to the duck?",
+    "translation": "公鸭对母鸭说了什么？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_FightingForFood",
+    "original": "Not having to fight for every meal.",
+    "translation": "不用为了一口吃的争得头破血流。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Frustrated",
+    "original": "I'm feeling a bit frustrated.",
+    "translation": "我有点烦躁。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Good",
+    "original": "I'm fine, thanks for asking.",
+    "translation": "我挺好的，谢谢你的关心。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_GoodSleep",
+    "original": "A good night's sleep.",
+    "translation": "一夜安稳的睡眠。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Great",
+    "original": "I'm great, thanks for asking.",
+    "translation": "我很好，谢谢你的关心。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_HatedAdmit",
+    "original": "I hate to admit it, but yes... and now none of it matters.",
+    "translation": "我不愿承认，但确实喜欢……可现在那些都不重要了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_HistoryBook",
+    "original": "Why was the history book always depressed?",
+    "translation": "为什么历史书总是闷闷不乐的？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_HopeDoesntFeed",
+    "original": "Hope doesn't fill your stomach.",
+    "translation": "希望填不饱肚子。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Hopeful",
+    "original": "I'm feeling hopeful today.",
+    "translation": "我今天感觉有希望。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_HopefulAgain",
+    "original": "I'm feeling somewhat hopeful.",
+    "translation": "我又有点希望了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_HumansWorse",
+    "original": "People... zombies are more predictable.",
+    "translation": "是人……僵尸都比人好预测多了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_HumansWorseThanZombies_1",
+    "original": "Many times. Humans can be far worse.",
+    "translation": "遇到过很多次。人可比僵尸可怕多了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_HumansWorseThanZombies_2",
+    "original": "My mother-in-law was way worse.",
+    "translation": "我丈母娘就比僵尸可怕多了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Hungry",
+    "original": "I'm hungry, but I'm okay.",
+    "translation": "我很饿，但还能忍。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_JustTired",
+    "original": "I'm okay, just tired.",
+    "translation": "我没事，就是累了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_LearnedShooting",
+    "original": "I guess I learned to shoot... on the fly.",
+    "translation": "我想我学会了开枪……赶鸭子上架学的。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Lonely",
+    "original": "I'm feeling a bit lonely.",
+    "translation": "我有点孤单。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_LookWhereItLed",
+    "original": "Yes... and look where it got me.",
+    "translation": "是啊……你看我现在这样就知道了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Lost",
+    "original": "I'm feeling a bit lost.",
+    "translation": "我有点迷茫。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_LuckFood",
+    "original": "If believing in it brought food, I would believe.",
+    "translation": "如果相信运气能变出吃的，我倒愿意信。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_MathBook",
+    "original": "Why did the math book kill itself?",
+    "translation": "为什么数学书自杀了？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Nervous",
+    "original": "I'm feeling a bit nervous.",
+    "translation": "我有点紧张。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_NeverReachUs",
+    "original": "If it exists, it'll never reach us.",
+    "translation": "就算真的有，也轮不到我们。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_NeverSawAgain",
+    "original": "Yes... and I never saw him again.",
+    "translation": "遇到过……之后就再也没见过他了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_NoSafePlace",
+    "original": "A safe place? That doesn't exist anymore.",
+    "translation": "安全的地方？早就不存在了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_NotGreat",
+    "original": "Not so good, but I'll be okay.",
+    "translation": "不怎么好，但会没事的。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_OnlyIfFood",
+    "original": "Depends... do you have food?",
+    "translation": "那得看情况……你有吃的吗？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Optimistic",
+    "original": "I'm feeling somewhat optimistic.",
+    "translation": "我有点乐观了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Pessimistic",
+    "original": "I'm feeling a bit pessimistic.",
+    "translation": "我有点悲观。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Poker",
+    "original": "I used to play poker... now I gamble with luck.",
+    "translation": "我以前常玩扑克……现在却在拿运气赌命。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Relaxed",
+    "original": "I'm feeling somewhat relaxed.",
+    "translation": "我还算放松。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Relieved",
+    "original": "I'm feeling somewhat relieved.",
+    "translation": "我总算松了口气。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_RepeatCycle",
+    "original": "Wake up, hunt, try not to die... repeat.",
+    "translation": "醒来、搜寻物资、挣扎着活下去……日复一日。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Sad",
+    "original": "I'm feeling a bit sad.",
+    "translation": "我有点难过。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_SleepingSafe",
+    "original": "Sleeping without fear of not waking up.",
+    "translation": "能安心睡觉，不用怕一睡不醒。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_SmallApartment",
+    "original": "In a cramped apartment... I even miss it now.",
+    "translation": "一间狭小的公寓里……现在居然还会想念它。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Survive",
+    "original": "Future? My plan is to get through today.",
+    "translation": "未来？我的计划就是撑过今天。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Surviving",
+    "original": "I've been better, but I'm surviving.",
+    "translation": "以前比现在好，但至少还活着。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Tense",
+    "original": "I'm feeling a bit tense.",
+    "translation": "我有点紧张。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Tired",
+    "original": "I'm tired, but still on my feet.",
+    "translation": "我很累，但还能撑着。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Tomato",
+    "original": "Why does a tomato always run away from the ATM?",
+    "translation": "为什么番茄总是躲着自动取款机 (ATM) ？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_TooGoodToBeTrue",
+    "original": "I'd be suspicious. Places that good are traps.",
+    "translation": "我会怀疑。好得不像话的地方，都是陷阱。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Traffic",
+    "original": "Stuck in traffic, as always.",
+    "translation": "和往常一样，堵在半路上。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_TrappedForDays",
+    "original": "Being trapped in a store surrounded by zombies for 3 days.",
+    "translation": "被困在一家商店里，周围全是僵尸，整整三天。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_WhatsYourProfession",
+    "original": "I used to be ",
+    "translation": "我以前是一名",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_Worried",
+    "original": "I'm a bit worried about the future.",
+    "translation": "我有点担心未来。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_YellowDot",
+    "original": "What's a zombie's favorite bean?",
+    "translation": "僵尸最喜欢什么脑子？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Answer_ZombieDoor",
+    "original": "I once saw a zombie trying to open a door for hours...",
+    "translation": "我曾经见过一只僵尸，对着一扇门试了好几个小时想打开……",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Category_Friendly",
+    "original": "Friendly",
+    "translation": "友好交流",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Category_Jokes",
+    "original": "Jokes",
+    "translation": "笑话相关",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Category_Know",
+    "original": "Learn more",
+    "translation": "深入了解",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Category_KnowNew",
+    "original": "Get to know",
+    "translation": "初步了解",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Category_Survive",
+    "original": "Survival",
+    "translation": "生存相关",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Joke_Bluebluereta",
+    "original": "A newspaper!",
+    "translation": "报纸啊！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Joke_CrossRoad",
+    "original": "To get to the other side.",
+    "translation": "为了到马路对面去啊。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Joke_Fandangos",
+    "original": "A 'human bean'!",
+    "translation": "“人类的脑”呀！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Joke_MathProblems",
+    "original": "Because it had too many problems.",
+    "translation": "因为它的问题 (习题) 太多了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Joke_Quack",
+    "original": "Come quack here!",
+    "translation": "过来“嘎嘎”呀！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Joke_SadChapters",
+    "original": "Because it had so many sad chapters.",
+    "translation": "因为它有太多悲伤的章节 (历史事件) 。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Joke_Treat",
+    "original": "So it won't become 'tomato extract'.",
+    "translation": "因为它不想变成“番茄提取液”",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Option_AskLife",
+    "original": "Ask something about life",
+    "translation": "聊聊生活上的事",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Option_AskProfession",
+    "original": "What was your profession?",
+    "translation": "你以前是做什么工作的？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Option_HowAreYou",
+    "original": "How are you?",
+    "translation": "你还好吗？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Option_TellJoke",
+    "original": "Tell me a joke",
+    "translation": "给我讲个笑话吧",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_AboutDay",
+    "original": "How is your day?",
+    "translation": "你今天过得怎么样？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_AnySurviveHint",
+    "original": "Do you have any survival tips?",
+    "translation": "你有什么生存技巧可以分享吗？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_BackToNormal",
+    "original": "Do you think things will ever go back to normal?",
+    "translation": "你觉得一切还能恢复正常吗？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_BelieveLuck",
+    "original": "Do you believe in luck?",
+    "translation": "你相信运气吗？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_Cure",
+    "original": "Do you believe there's a cure?",
+    "translation": "你相信会有解药吗？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_FoundSafePlace",
+    "original": "Have you found a safe place yet?",
+    "translation": "你找到安全的地方了吗？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_FuturePlans",
+    "original": "Any plans for the future?",
+    "translation": "你对未来有什么计划吗？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_HopefulPeople",
+    "original": "Have you met anyone hopeful about rebuilding everything?",
+    "translation": "你遇到过对重建世界抱有希望的人吗？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_HowAreYou",
+    "original": "How are you?",
+    "translation": "你还好吗？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_IntactCity",
+    "original": "What would you do if you found an intact city?",
+    "translation": "如果找到一座完好无损的城市，你会怎么做？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_LikedJob",
+    "original": "Did you like what you did?",
+    "translation": "你以前喜欢自己的工作吗？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_LivedBefore",
+    "original": "Where did you live before all this?",
+    "translation": "灾难发生前你住在哪儿？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_LostSomeone",
+    "original": "Have you lost anyone close?",
+    "translation": "你失去过亲近的人吗？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_MetSomeone",
+    "original": "Have you met anyone you knew before?",
+    "translation": "你遇到过以前认识的人吗？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_MetWorseThanZombies",
+    "original": "Have you met someone worse than zombies?",
+    "translation": "你遇到过比僵尸还可怕的人吗？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_MissSomething",
+    "original": "What do you miss from the old world?",
+    "translation": "你最怀念以前世界的什么？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_MostAnnoying",
+    "original": "What annoys you the most in this new world?",
+    "translation": "这个新世界里，最让你烦的是什么？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_MostMissed",
+    "original": "What do you miss the most from before?",
+    "translation": "你最怀念以前的什么？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_OneThingBack",
+    "original": "If you could have one thing from the old world, what would it be?",
+    "translation": "如果能把以前世界的一样东西带回来，你会选什么？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_OptimistBefore",
+    "original": "Were you an optimist before?",
+    "translation": "你以前是个乐观的人吗？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_Routine",
+    "original": "What's your routine like these days?",
+    "translation": "你最近的日常是什么样的？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_Skills",
+    "original": "Do you have any useful talents?",
+    "translation": "你有什么实用的技能吗？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_StayAlive",
+    "original": "What keeps you alive?",
+    "translation": "是什么支撑你活下去的？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_StillHope",
+    "original": "Do you still have hope?",
+    "translation": "你现在还抱有希望吗？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_TellAnotherJoke",
+    "original": "Tell me a joke.",
+    "translation": "再给我讲个笑话吧。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_TellDoctorJoke",
+    "original": "Tell me a doctor joke.",
+    "translation": "给我讲个和医生有关的笑话吧。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_TellFunnyJoke",
+    "original": "Tell me a funny joke.",
+    "translation": "给我讲个好笑的笑话吧。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_TellJoke",
+    "original": "Tell me a joke.",
+    "translation": "给我讲个笑话吧。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_TellSchoolJoke",
+    "original": "Tell me a school joke.",
+    "translation": "给我讲个和学校有关的笑话吧。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_TellShortJoke",
+    "original": "Tell me a joke.",
+    "translation": "给我讲个短笑话吧。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_TellSillyJoke",
+    "original": "Tell me a joke.",
+    "translation": "给我讲个傻气的笑话吧。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_TrustPeople",
+    "original": "Do you trust people?",
+    "translation": "你相信别人吗？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_WeirdExperience",
+    "original": "Have you had any bizarre experiences?",
+    "translation": "你有没有遇到过奇怪的事？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_WhatForFun",
+    "original": "What did you do for fun?",
+    "translation": "你以前喜欢做什么消遣？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_WhatsYourProfession",
+    "original": "What was your profession?",
+    "translation": "你以前是做什么工作的？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_WhereWereYou",
+    "original": "Where were you when it all started?",
+    "translation": "灾难发生时你在哪里？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_Question_WorstExperience",
+    "original": "What's your worst experience since the apocalypse began?",
+    "translation": "灾难开始后，你最糟糕的经历是什么？",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BanditDialog_SpeakWith",
+    "original": "Speak with",
+    "translation": "与……交谈",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Actor",
+    "original": "Actor",
+    "translation": "演员",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Architect",
+    "original": "Architect",
+    "translation": "建筑师",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Artist",
+    "original": "Artist",
+    "translation": "艺术家",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Astronomer",
+    "original": "Astronomer",
+    "translation": "天文学家",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Banker",
+    "original": "Banker",
+    "translation": "银行家",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Barista",
+    "original": "Barman",
+    "translation": "酒吧招待",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Biologist",
+    "original": "Biologist",
+    "translation": "生物学家",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Carpenter",
+    "original": "Carpenter",
+    "translation": "木匠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Cashier",
+    "original": "Cashier",
+    "translation": "收银员",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Chemist",
+    "original": "Chemist",
+    "translation": "化学家",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Clerk",
+    "original": "Clerk",
+    "translation": "职员",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Cook",
+    "original": "Cook",
+    "translation": "厨师",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Dancer",
+    "original": "Dancer",
+    "translation": "舞者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Dentist",
+    "original": "Dentist",
+    "translation": "牙医",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Designer",
+    "original": "Designer",
+    "translation": "设计师",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Doctor",
+    "original": "Doctor",
+    "translation": "医生",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Driver",
+    "original": "Driver",
+    "translation": "司机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Economist",
+    "original": "Economist",
+    "translation": "经济学家",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Engineer",
+    "original": "Engineer",
+    "translation": "工程师",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Farmer",
+    "original": "Farmer",
+    "translation": "农民",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Firefighter",
+    "original": "Firefighter",
+    "translation": "消防员",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Geologist",
+    "original": "Geologist",
+    "translation": "地质学家",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Historian",
+    "original": "Historian",
+    "translation": "历史学家",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Journalist",
+    "original": "Journalist",
+    "translation": "记者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Lawyer",
+    "original": "Lawyer",
+    "translation": "律师",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Librarian",
+    "original": "Librarian",
+    "translation": "图书管理员",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Mathematician",
+    "original": "Mathematician",
+    "translation": "数学家",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Mechanic",
+    "original": "Mechanic",
+    "translation": "机械师",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Musician",
+    "original": "Musician",
+    "translation": "音乐家",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Nurse",
+    "original": "Nurse",
+    "translation": "护士",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Pharmacist",
+    "original": "Pharmacist",
+    "translation": "药剂师",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Photographer",
+    "original": "Photographer",
+    "translation": "摄影师",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Physicist",
+    "original": "Physicist",
+    "translation": "物理学家",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Pilot",
+    "original": "Pilot",
+    "translation": "飞行员",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Police",
+    "original": "Police Officer",
+    "translation": "警察",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Programmer",
+    "original": "Programmer",
+    "translation": "程序员",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Psychologist",
+    "original": "Psychologist",
+    "translation": "心理学家",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Scientist",
+    "original": "Scientist",
+    "translation": "科学家",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Sociologist",
+    "original": "Sociologist",
+    "translation": "社会学家",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Soldier",
+    "original": "Soldier",
+    "translation": "士兵",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Student",
+    "original": "Student",
+    "translation": "学生",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Teacher",
+    "original": "Teacher",
+    "translation": "教师",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Veterinarian",
+    "original": "Veterinarian",
+    "translation": "兽医",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Profession_Writer",
+    "original": "Writer",
+    "translation": "作家",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditDeialogue_OptionsMenu_RelationshipMenutitle",
+    "original": "Acquaintances List",
+    "translation": "相识者列表",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditDeialogue_OptionsMenu_RelationshipRemove",
+    "original": "Remove",
+    "translation": "移除",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditDeialogue_OptionsMenu_Relationships",
+    "original": "Acquaintances",
+    "translation": "相识者",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditDeialogue_OptionsMenu_RelationshipsTitle",
+    "original": "Acquaintances",
+    "translation": "相识者",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditDeialogue_OptionsMenu_keybing",
+    "original": "View acquaintances list",
+    "translation": "查看相识者列表",
+    "stage": 1
+  },
+  {
+    "key": "UI_BanditDeialogue_OptionsMenu_title",
+    "original": "Bandit Dialogues",
+    "translation": "匪徒对话",
+    "stage": 1
+  }
+]

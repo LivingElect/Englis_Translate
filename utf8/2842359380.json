@@ -1,0 +1,128 @@
+[
+  {
+    "key": "ContextMenu_P4LoveAndPerfume_FragranceCheck",
+    "original": "Check the fragrance",
+    "translation": "检查香味",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4LoveAndPerfume_UseCologne",
+    "original": "Apply cologne to the skin",
+    "translation": "使用古龙水",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4LoveAndPerfume_UsePerfume",
+    "original": "Apply perfume to the skin",
+    "translation": "使用香水",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4LoveAndPerfume_Messages_LastNote",
+    "original": "Last notes smell faintly.",
+    "translation": "后调隐约飘散着余香。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4LoveAndPerfume_Messages_MiddleNote",
+    "original": "Middle notes smell mellow.",
+    "translation": "中调的香气十分醇厚.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4LoveAndPerfume_Messages_TopNote",
+    "original": "Top notes smell fresh.",
+    "translation": "前调散发着清新的香气。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4LoveAndPerfume_Options_SoundVolumeUse_Name",
+    "original": "Sound Volume (Use)",
+    "translation": "音效音量 (使用时)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4LoveAndPerfume_Options_SoundVolumeUse_Tooltip",
+    "original": "You can adjust the sound volume when using perfume or cologne.",
+    "translation": "可调整使用香水/古龙水时的音效音量。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4LoveAndPerfume_Options_SoundVolume_ListItem1",
+    "original": "Off",
+    "translation": "关闭",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4LoveAndPerfume_Options_SoundVolume_ListItem10",
+    "original": "90%",
+    "translation": "90%",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4LoveAndPerfume_Options_SoundVolume_ListItem11",
+    "original": "100%",
+    "translation": "100%",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4LoveAndPerfume_Options_SoundVolume_ListItem2",
+    "original": "10%",
+    "translation": "10%",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4LoveAndPerfume_Options_SoundVolume_ListItem3",
+    "original": "20%",
+    "translation": "20%",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4LoveAndPerfume_Options_SoundVolume_ListItem4",
+    "original": "30%",
+    "translation": "30%",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4LoveAndPerfume_Options_SoundVolume_ListItem5",
+    "original": "40%",
+    "translation": "40%",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4LoveAndPerfume_Options_SoundVolume_ListItem6",
+    "original": "50%",
+    "translation": "50%",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4LoveAndPerfume_Options_SoundVolume_ListItem7",
+    "original": "60%",
+    "translation": "60%",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4LoveAndPerfume_Options_SoundVolume_ListItem8",
+    "original": "70%",
+    "translation": "70%",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4LoveAndPerfume_Options_SoundVolume_ListItem9",
+    "original": "80%",
+    "translation": "80%",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4LoveAndPerfume_Options_UseContextMenu_Name",
+    "original": "Use Context Menu",
+    "translation": "右键菜单确认",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4LoveAndPerfume_Options_UseContextMenu_Tooltip",
+    "original": "Allow the context menu to check the fragrance.",
+    "translation": "启用通过右键菜单切换是否检查香味的功能。",
+    "stage": 1
+  }
+]

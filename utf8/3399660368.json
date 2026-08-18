@@ -1,0 +1,1748 @@
+[
+  {
+    "key": "DrivePanzer",
+    "original": "驾驶坦克",
+    "translation": "驾驶坦克",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ABFP",
+    "original": "Ammunition Fabricator",
+    "translation": "弹药制造机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ABFP_Buy",
+    "original": "Purchase",
+    "translation": "购买",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ABFP_BuyItem",
+    "original": "Purchase Item",
+    "translation": "购买物品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ABFP_NoEnoughMoney",
+    "original": "Insufficient Funds",
+    "translation": "金钱不足",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ABFP_NoItemSelected",
+    "original": "No Item Selected",
+    "translation": "未选择物品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ABFP_NoMoney",
+    "original": "Insufficient Funds",
+    "translation": "金钱不足",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ABFP_WrongNumber",
+    "original": "Incorrect Input",
+    "translation": "输入错误",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ABFP_YourPoint",
+    "original": "Ether Essence Points",
+    "translation": "以太精华点",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ABFP_toolip",
+    "original": "These points are interchangeable with the Automatic Turret Module points",
+    "translation": "此点数与自动炮塔模组点数通用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Active",
+    "original": "Active",
+    "translation": "激活",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ActiveTigetEngine",
+    "original": "Activate Engine",
+    "translation": "激活引擎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AlreadyLoaded",
+    "original": "Main Gun Loaded",
+    "translation": "主炮已装填",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AnTiPersonnelMine",
+    "original": "Anti-Personnel Bouncing Mine",
+    "translation": "反步兵跳雷",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AnTiPersonnelMine_Tooltip",
+    "original": "Anti-Personnel Bouncing Mine, deploy pre-installed anti-personnel bouncing mines",
+    "translation": "反步兵跳雷，启用后弹出事先安装好的反步兵跳雷",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AnotherMachineGunner",
+    "original": "Additional Machine Gunner",
+    "translation": "额外机枪手",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AnotherMachineGunner_Tooltip",
+    "original": "Additional Machine Gunner, adds an MG42 on the vehicle top, used by the vehicle's third crew member",
+    "translation": "额外机枪手，为车辆顶部增加一部MG42,在车辆三号位使用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AutoBalance",
+    "original": "Auto-Leveling",
+    "translation": "自动回正",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AutoBalanceOff",
+    "original": "Auto-Leveling: Off",
+    "translation": "自动回正: 关",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AutoBalanceOn",
+    "original": "Auto-Leveling: On",
+    "translation": "自动回正: 开",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Avaiable",
+    "original": "Available",
+    "translation": "可用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BetterHUD",
+    "original": "Improved HUD",
+    "translation": "改进观喵设备",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BetterHUD_Tooltip",
+    "original": "Improved HUD, adds data display to the HUD",
+    "translation": "改进观喵设备，改进后为HUD增添数据显示",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BlackZoneWarn",
+    "original": "Warning: Nearby Zone Not Loaded",
+    "translation": "警告：附近区块未加载",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BrakeUpdate",
+    "original": "Brake Upgrade",
+    "translation": "制动器改装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BrakeUpdate_Tooltip",
+    "original": "Brake Upgrade, research to improve vehicle braking effect",
+    "translation": "制动器改装，研究后提高车辆刹车效果",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ChronoSphere",
+    "original": "Chrono Sphere",
+    "translation": "超时空传送",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ChronoSphere_Tooltip",
+    "original": "Technology from another timeline, research to access the RV space",
+    "translation": "来自另一个时间线的科技，研究后可以进入房车空间",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CrewLeaderShutUp",
+    "original": "Commander, shut up!",
+    "translation": "指挥官，闭嘴！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Disable",
+    "original": "Disabled",
+    "translation": "停用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_EnableGunLight",
+    "original": "Enable Turret Spotlight",
+    "translation": "启用炮塔探照灯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_EngineUpdate",
+    "original": "Engine Upgrade",
+    "translation": "引擎改装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_EngineUpdate_Tooltip",
+    "original": "Engine Upgrade, research to increase vehicle acceleration",
+    "translation": "引擎改装，研究后提高车辆发动速度",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FilterUpdate",
+    "original": "Air Filter",
+    "translation": "滤清器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FilterUpdate_Tooltip",
+    "original": "Air Filter, research to improve fuel efficiency",
+    "translation": "滤清器，研究后提高燃油效率",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Heli_HUD_Heading",
+    "original": "Heading",
+    "translation": "航向",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Heli_HUD_Height",
+    "original": "Altitude",
+    "translation": "高度",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Heli_HUD_Speed",
+    "original": "Speed",
+    "translation": "速度",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_LightOff",
+    "original": "Night Light Off",
+    "translation": "夜航灯关闭",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_LightOn",
+    "original": "Night Light On",
+    "translation": "夜航灯开启",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun",
+    "original": "Main Weapon List",
+    "translation": "主武器列表",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun120mm",
+    "original": "120mm Gun",
+    "translation": "120mm 火炮",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun120mm_Tooltip",
+    "original": "120mm Gun, extremely effective against hard targets",
+    "translation": "120mm 火炮，对硬目标效果极佳",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun125mm",
+    "original": "125mm Gun",
+    "translation": "125 毫米火炮",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun125mm_Tooltip",
+    "original": "125mm Gun, extremely effective against hard targets",
+    "translation": "125 毫米火炮，对硬目标效果极佳",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun30mmM230E",
+    "original": "30mm M230E Cannon",
+    "translation": "30mm M230E 机炮",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun30mmM230E_Tooltip",
+    "original": "30mm M230E Cannon, effective against armored targets",
+    "translation": "30mm M230E 机炮，对装甲目标有较好的杀伤效果",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun762mm",
+    "original": "7.62mm Machine Gun",
+    "translation": "7.62 毫米机枪",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun762mm_Tooltip",
+    "original": "7.62mm Machine Gun, extremely effective against infantry units",
+    "translation": "7.62 毫米机枪，对步兵单位效果极佳",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun792mm",
+    "original": "7.92mm Machine Gun",
+    "translation": "7.92 毫米机枪",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun792mm_Tooltip",
+    "original": "7.92mm Machine Gun, extremely effective against infantry units",
+    "translation": "7.92 毫米机枪，对步兵单位效果极佳",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGunAnTiGroundGun",
+    "original": "23mm Cannon",
+    "translation": "23mm机炮",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun_30mmAP",
+    "original": "AP (Armor-Piercing) Chain",
+    "translation": "穿甲弹链",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun_30mmAP_Tooltip",
+    "original": "AP Chain, effective against armored targets",
+    "translation": "穿甲弹链，对装甲目标有较好的杀伤效果",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun_30mmHE",
+    "original": "HE (High-Explosive) Chain",
+    "translation": "高爆弹链",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun_30mmHE_Tooltip",
+    "original": "HE Chain, effective against personnel and light armored targets",
+    "translation": "高爆弹链，对人员和轻装甲目标有较好的杀伤效果",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun_APFSDS",
+    "original": "APFSDS (Armor-Piercing Fin-Stabilized Discarding-Sabot)",
+    "translation": "尾翼稳定脱壳穿甲弹",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun_APFSDS_Tooltip",
+    "original": "Extremely effective against armor",
+    "translation": "对装甲效果极好",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun_AnTiTankMissile",
+    "original": "Anti-Tank Missile",
+    "translation": "反坦克导弹",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun_AnTiTankMissile_Tooltip",
+    "original": "Anti-Tank Missile, effective against armored targets",
+    "translation": "反坦克导弹，对装甲目标有较好的杀伤效果",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun_M830A1",
+    "original": "M830A1",
+    "translation": "M830A1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun_M830A1_Tooltip",
+    "original": "M830A1 is the main gun of the M1A1, its rate of fire is 1.5 times that of the M1A1, but its range is only half of the M1A1",
+    "translation": "M830A1是M1A1的主炮,它的射速是M1A1的1.5倍,但是它的射程只有M1A1的一半",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun_MachineGunTable",
+    "original": ".50 Cal Machine Gun Mount",
+    "translation": ".50机枪挂载",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun_MachineGunTable_Tooltip",
+    "original": "Improves infantry capabilities, the more mounts the higher the damage",
+    "translation": "提高对步兵能力，挂载越多伤害越高",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun_Rocket",
+    "original": "Rocket",
+    "translation": "火箭弹",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun_RocketNest",
+    "original": "Rocket Nest",
+    "translation": "火箭巢",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun_RocketNest_Tooltip",
+    "original": "Many rockets, effective against personnel and light armored targets",
+    "translation": "很多火箭弹，对人员和轻装甲目标有较好的杀伤效果",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun_Rocket_Tooltip",
+    "original": "Rocket, effective against personnel and light armored targets",
+    "translation": "火箭弹，对人员和轻装甲目标有较好的杀伤效果",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun_SprgrL_45",
+    "original": "Sprgr.L/4.5 High Explosive Shell",
+    "translation": "Sprgr.L/4.5 高爆弹",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MainGun_SprgrL_45_Tooltip",
+    "original": "Sprgr.L/4.5 High Explosive Shell, causes large area damage, less effective against buildings",
+    "translation": "Sprgr.L/4.5 高爆弹，造成大范围伤害，对建筑效果较差",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MissileTable",
+    "original": "Mounts",
+    "translation": "挂载",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_NeedCrowbar",
+    "original": "Crowbar Required",
+    "translation": "需要撬棍",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_NightLight",
+    "original": "Night Light",
+    "translation": "夜航灯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_NightLight_Tooltip",
+    "original": "Night Light, provides illumination at night",
+    "translation": "夜航灯，在夜间提供照明",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_NoAmmo",
+    "original": "Main Gun Ammunition Low",
+    "translation": "主炮弹药不足",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_NoAmmoSelected",
+    "original": "No Ammunition Selected",
+    "translation": "未选择弹药",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_NoDrivePanzer",
+    "original": "I need to learn how to drive a tank",
+    "translation": "我需要学习如何驾驶坦克",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_NotInstall",
+    "original": "Not Installed",
+    "translation": "未安装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_OpenPanzerCrewPanel",
+    "original": "Open Crew Panel",
+    "translation": "打开成员组面板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_OpenReacherPanel",
+    "original": "Open Research Panel",
+    "translation": "打开研究面板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Open_ABFP",
+    "original": "Open Ammunition Fabricator",
+    "translation": "打开弹药制造机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PanzerCrew",
+    "original": "Crew",
+    "translation": "成员组",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PanzerCrewCommander",
+    "original": "Commander",
+    "translation": "指挥官",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PanzerCrewDriver",
+    "original": "Driver",
+    "translation": "驾驶员",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PanzerCrewGunner",
+    "original": "Gunner",
+    "translation": "炮手",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PanzerCrewLoader",
+    "original": "Loader",
+    "translation": "装填手",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PanzerCrewMachineGunner",
+    "original": "Machine Gunner",
+    "translation": "机枪手",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PanzerCrew_Aim",
+    "original": "Precise Aim",
+    "translation": "精准瞄准",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PanzerCrew_Aim_Desc",
+    "original": "Precise Aim, increases damage",
+    "translation": "精准瞄准，提高伤害",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PanzerCrew_BattleRepair",
+    "original": "Battle Repair",
+    "translation": "战场维修",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PanzerCrew_BattleRepair_Desc",
+    "original": "Increases repair speed during maintenance<br>At max level, allows repair while moving",
+    "translation": "提高检修时的维修速度<br>满级后可以在移动时维修",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PanzerCrew_BattleRepair_Stop",
+    "original": "Cannot repair while moving",
+    "translation": "无法维修移动的载具",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PanzerCrew_DamageControl",
+    "original": "Damage Control",
+    "translation": "伤害控制",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PanzerCrew_DamageControl_Desc",
+    "original": "Damage Control, reduces damage taken",
+    "translation": "伤害控制，减少受到的伤害",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PanzerCrew_FastLoad",
+    "original": "Quick Load",
+    "translation": "快速装填",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PanzerCrew_FastLoad_Desc",
+    "original": "Quick Load, reduces loading time",
+    "translation": "快速装填，减少装填时间",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PanzerCrew_FastShootMG",
+    "original": "Quick Fire (Machine Gun)",
+    "translation": "快速射击 (机枪)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PanzerCrew_FastShootMG_Desc",
+    "original": "Quick Fire, reduces machine gun firing interval",
+    "translation": "快速射击，减少机枪射击间隔",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PanzerCrew_FreePoint",
+    "original": "Available Points",
+    "translation": "可用点数",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PanzerCrew_Level",
+    "original": "Level",
+    "translation": "等级",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PanzerCrew_Now",
+    "original": "Current Crew",
+    "translation": "当前成员",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Research",
+    "original": "Research",
+    "translation": "研究",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ResearchBefore",
+    "original": "You must research the upper-level technology",
+    "translation": "你必须研究上层的科技",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ResearchPoint",
+    "original": "Research Points",
+    "translation": "研究点数",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Researched",
+    "original": "Researched",
+    "translation": "已研究",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RocketNestPlace",
+    "original": "Mount Position *2",
+    "translation": "挂载位置*2",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_StartRepairAction",
+    "original": "Initiate Repair Operation",
+    "translation": "开始进行维修作业",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SwitchLight",
+    "original": "Toggle Night Light",
+    "translation": "切换夜航灯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TigerShovel",
+    "original": "Dozer Blade",
+    "translation": "推土铲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TigerShovel_Tooltip",
+    "original": "Dozer Blade, research to improve vehicle obstacle crossing ability",
+    "translation": "推土铲，研究后提高车辆通过障碍物的能力",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TrackUpdate",
+    "original": "Track Upgrade",
+    "translation": "履带改装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TrackUpdate_Tooltip",
+    "original": "Track Upgrade, research to increase resistance to infantry units",
+    "translation": "履带改装，研究后提高对步兵单位的抗性",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleAtkUpdate",
+    "original": "Weapon Upgrades",
+    "translation": "武器改装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleDefUpdate",
+    "original": "Defense Upgrades",
+    "translation": "防御改装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameAH64A",
+    "original": "AH-64A",
+    "translation": "AH-64A",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameEC665",
+    "original": "EC665 Tiger Support Attack Helicopter",
+    "translation": "EC665 虎式支援攻击直升机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameM1A1",
+    "original": "M1A1",
+    "translation": "M1A1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameM1A1_Tooltip",
+    "original": "U.S. Army Main Battle Tank<br>Devastating to zombies, but you still need to pay attention to the track condition<br>M1A1 has a minimum of 50 status protection<br>To repair to 100, you must issue orders to your crew inside the vehicle",
+    "translation": "美军主战坦克<br>对于僵尸来说是毁灭性打击,但是你还是需要注意履带状态<br>M1A1最低拥有50的状态防护<br>要想修理至100,你必须在车内向你的成员组下达指令",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameMi24",
+    "original": "Mi24 Transport Attack Helicopter",
+    "translation": "Mi24 运输攻击直升机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameWZ10",
+    "original": "WZ-10 Attack Helicopter",
+    "translation": "WZ-10 武装直升机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartAH64A_AmmoCache",
+    "original": "Ammunition Rack",
+    "translation": "弹药架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartAH64A_Gun",
+    "original": "Cannon",
+    "translation": "机炮",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartAH64A_RocketTable1",
+    "original": "Launcher 1",
+    "translation": "发射架1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartAH64A_RocketTable2",
+    "original": "Launcher 2",
+    "translation": "发射架2",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartAH64A_RocketTable3",
+    "original": "Launcher 3",
+    "translation": "发射架3",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartAH64A_RocketTable4",
+    "original": "Launcher 4",
+    "translation": "发射架4",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartAmmoBuilderForPanzer",
+    "original": "Ammunition Fabricator",
+    "translation": "弹药制造机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartAmmoCache",
+    "original": "Ammunition Rack",
+    "translation": "弹药架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartAmmoCacheBig",
+    "original": "Extended Ammunition Rack",
+    "translation": "扩展弹药架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartAmmoCacheBig_Tooltip",
+    "original": "Extended Ammunition Rack, allows you to carry more ammunition",
+    "translation": "扩展弹药架，允许你携带更多的弹药",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBigGasTankForPanzer",
+    "original": "Military Large Fuel Tank",
+    "translation": "军用大油箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCatfoot",
+    "original": "Tracks",
+    "translation": "履带",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCatweaponpart",
+    "original": "Body Mounts",
+    "translation": "机身挂载",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartEC665_AmmoCache",
+    "original": "Cannon Ammunition",
+    "translation": "机炮弹药",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartEC665_Turret_RocketTable1",
+    "original": "Launcher 1",
+    "translation": "发射架1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartEC665_Turret_RocketTable2",
+    "original": "Launcher 2",
+    "translation": "发射架2",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM1A1_AmmoCache",
+    "original": "Ammunition Rack",
+    "translation": "弹药架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM1A1_AmmoCacheBig",
+    "original": "Extended Ammunition Rack",
+    "translation": "扩展弹药架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartM1A2Track",
+    "original": "Tracks",
+    "translation": "履带",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatFrontLeft",
+    "original": "Driver's Seat",
+    "translation": "驾驶座",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatFrontRight",
+    "original": "Front Right Seat",
+    "translation": "右前座",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatMiddleLeft",
+    "original": "Middle Left Seat",
+    "translation": "左中座",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatMiddleRight",
+    "original": "Middle Right Seat",
+    "translation": "右中座",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatRearLeft",
+    "original": "Rear Left Seat",
+    "translation": "左后座",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatRearRight",
+    "original": "Rear Right Seat",
+    "translation": "右后座",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartT80Hang",
+    "original": "Suspension",
+    "translation": "悬挂",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartT80Track",
+    "original": "Tracks",
+    "translation": "履带",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartT80_AmmoCache",
+    "original": "Ammunition Rack",
+    "translation": "弹药架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartT80_AmmoCacheBig",
+    "original": "Extended Ammunition Rack",
+    "translation": "扩展弹药架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartT80_Shovel",
+    "original": "Dozer Blade",
+    "translation": "推土铲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartWZ10_AmmoCache",
+    "original": "Cannon Ammunition",
+    "translation": "机炮弹药",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartWZ10_Turret_RocketTable1",
+    "original": "Launcher 1",
+    "translation": "发射架1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartWZ10_Turret_RocketTable2",
+    "original": "Launcher 2",
+    "translation": "发射架2",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartWZ10_Turret_RocketTable3",
+    "original": "Launcher 3",
+    "translation": "发射架3",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartWZ10_Turret_RocketTable4",
+    "original": "Launcher 4",
+    "translation": "发射架4",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleParttankfoot",
+    "original": "Tracks",
+    "translation": "履带",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleType_10",
+    "original": "Special Military Vehicles",
+    "translation": "特殊军用车辆",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleUpdate",
+    "original": "Vehicle Upgrades",
+    "translation": "机动改装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_AirSupport",
+    "original": "Air Support",
+    "translation": "空中支援",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_AirSupport_Tooltip",
+    "original": "Air Support, call in nearby available air support units for support, research to gain one use",
+    "translation": "空中支援，呼叫附近可用的空中支援单元支援,研究完成后获得一次使用次数",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_Body",
+    "original": "Body",
+    "translation": "机身",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_Body_Tooltip",
+    "original": "Provides flight performance",
+    "translation": "提供飞行性能",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_Compressor",
+    "original": "Compressor",
+    "translation": "压缩机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_Compressor_Tooltip",
+    "original": "Test and calibrate the compressor to enhance engine performance",
+    "translation": "测试并调校压缩机,从而提升发动机的性能",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_Detail_Attackhelicopter",
+    "original": "Attack Helicopter",
+    "translation": "攻击直升机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_Detail_BattleRating",
+    "original": "Battle Rating",
+    "translation": "战斗权重",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_Detail_BattleRating_AB",
+    "original": "Arcade",
+    "translation": "街机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_Detail_BattleRating_RB",
+    "original": "Historical",
+    "translation": "历史",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_Detail_BattleRating_SB",
+    "original": "Realistic",
+    "translation": "拟真",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_Detail_Faction",
+    "original": "Faction",
+    "translation": "阵营",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_Detail_MainRole",
+    "original": "Primary Role",
+    "translation": "主要角色",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_Detail_MediumTank",
+    "original": "Medium Tank",
+    "translation": "中型坦克",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_Detail_Purchase",
+    "original": "Purchase Price",
+    "translation": "购买价格",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_Detail_Rank",
+    "original": "Rank",
+    "translation": "等级",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_Detail_Research",
+    "original": "Research Cost",
+    "translation": "研究费用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_Engine",
+    "original": "Engine",
+    "translation": "发动机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_Engine_Tooltip",
+    "original": "Install a new engine to reduce noise",
+    "translation": "换装发动机,降低噪音",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_MoreArmor",
+    "original": "Additional Armor",
+    "translation": "附加装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_MoreArmor_Tooltip",
+    "original": "Additional Armor, add armor plates to both sides of the vehicle",
+    "translation": "附加装甲，在车体两侧增加护甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_NightVersion",
+    "original": "Night Vision",
+    "translation": "夜视仪",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_NightVersion_Tooltip",
+    "original": "Night Vision, increases night target acquisition capability when activated",
+    "translation": "夜视仪，启用后增加夜间索敌能力",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_Rotorblade",
+    "original": "Rotor Blade",
+    "translation": "旋翼",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_Rotorblade_Tooltip",
+    "original": "Test and calibrate the rotor blade to enhance flight performance",
+    "translation": "测试并调校旋翼,从而提升飞行性能",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_TurretLight",
+    "original": "Turret Spotlight",
+    "translation": "炮塔探照灯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_TurretLight_Tooltip",
+    "original": "Turret Spotlight, provides illumination when aiming, press V to activate",
+    "translation": "炮塔探照灯，在瞄准时提供照明，按V启用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_art_support",
+    "original": "Artillery Support",
+    "translation": "火炮支援",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_art_support_Tooltip",
+    "original": "Artillery Support, call in nearby available artillery units for support, research to gain one use",
+    "translation": "火炮支援，呼叫附近可用的火炮单元支援,研究完成后获得一次使用次数",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WarnSystem",
+    "original": "Warning System",
+    "translation": "警告系统",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WarnSystem_Tooltip",
+    "original": "Warning System, issues an alarm when the vehicle encounters danger",
+    "translation": "警告系统，可以在机体遇到危险时发出警报",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.30mmAP",
+    "original": "30mm Armor-Piercing Ammunition",
+    "translation": "通用穿甲机炮弹药",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.30mmHE",
+    "original": "30mm High-Explosive Ammunition",
+    "translation": "通用高爆机炮弹药",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.792Box",
+    "original": "7.92mm Box",
+    "translation": "7.92mm盒装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.792Bullets",
+    "original": "7.92mm Bullets",
+    "translation": "7.92mm子弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.APAmmo",
+    "original": "Armor-Piercing Ammunition",
+    "translation": "通用穿甲弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.APFSDSAmmo",
+    "original": "Armor-Piercing Fin-Stabilized Discarding Sabot Ammunition",
+    "translation": "通用尾翼稳定脱壳穿甲弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AnTiTankMissile10",
+    "original": "General Anti-Tank Missile",
+    "translation": "通用反坦克导弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BigGasTank10",
+    "original": "Big Gas Tank",
+    "translation": "大型油箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BigGasTankForPanzer10",
+    "original": "Large Gas Tank for Panzer 10",
+    "translation": "大号装甲车汽油箱10",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BigTrunk10",
+    "original": "Large Trunk 10",
+    "translation": "大号后备箱10",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CarBattery10",
+    "original": "Car Battery 10",
+    "translation": "汽车电池10",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.EngineDoor10",
+    "original": "Engine Door 10",
+    "translation": "引擎钢门10",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FrontCarDoor10",
+    "original": "Front Car Door 10",
+    "translation": "前车门10",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FrontWindow10",
+    "original": "Front Window 10",
+    "translation": "前车窗10",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GloveBox10",
+    "original": "Glove Box",
+    "translation": "手套箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HEATAmmo",
+    "original": "High-Explosive Armor-Piercing Ammunition",
+    "translation": "通用尾翼高爆穿甲弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HEAmmo",
+    "original": "High-Explosive Ammunition",
+    "translation": "通用高爆弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HeliGun",
+    "original": "Attack Helicopter MainGun",
+    "translation": "机炮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HeliGun10",
+    "original": "HeliGun",
+    "translation": "直升机机枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MachineGun10",
+    "original": "机枪挂载",
+    "translation": "机枪挂载",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ModernBrake10",
+    "original": "Modern Brake 10",
+    "translation": "现代刹车10",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ModernCarMuffler10",
+    "original": "Modern Car Muffler 10",
+    "translation": "现代汽车消声器10",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ModernSuspension10",
+    "original": "Modern Suspension 10",
+    "translation": "现代悬挂系统10",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ModernTire10",
+    "original": "Modern Tire 10",
+    "translation": "现代轮胎10",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.NormalBrake10",
+    "original": "Normal Brake 10",
+    "translation": "普通刹车10",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.NormalCarMuffler10",
+    "original": "Normal Car Muffler 10",
+    "translation": "普通汽车消声器10",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.NormalCarSeat10",
+    "original": "Normal Car Seat 10",
+    "translation": "普通汽车座椅10",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.NormalGasTank10",
+    "original": "Standard Gas Tank",
+    "translation": "标准油箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.NormalSuspension10",
+    "original": "Normal Suspension 10",
+    "translation": "普通悬挂系统10",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.NormalTire10",
+    "original": "Normal Tire 10",
+    "translation": "普通轮胎10",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.OldBrake10",
+    "original": "Old Brake 10",
+    "translation": "老旧刹车10",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.OldCarMuffler10",
+    "original": "Old Car Muffler 10",
+    "translation": "老旧汽车消声器10",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.OldTire10",
+    "original": "Old Tire 10",
+    "translation": "老旧轮胎10",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PanzerBook",
+    "original": "How to Become an Armored Trooper!",
+    "translation": "如何成为一名装甲兵!",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RearCarDoor10",
+    "original": "Rear Door",
+    "translation": "后车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RearWindow10",
+    "original": "Rear Window 10",
+    "translation": "后车窗10",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RearWindshield10",
+    "original": "Rear Windshield 10",
+    "translation": "后挡风玻璃10",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Rocket10",
+    "original": "General Rocket Pod",
+    "translation": "通用导弹挂载",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RocketNest10",
+    "original": "火箭巢",
+    "translation": "火箭巢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SmallGasTank10",
+    "original": "Small Gas Tank",
+    "translation": "小型油箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TrunkDoor10",
+    "original": "Trunk Lid",
+    "translation": "后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Windshield10",
+    "original": "Windshield 10",
+    "translation": "挡风玻璃10",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.theTigerSFX1",
+    "original": "theTigerSFX",
+    "translation": "theTigerSFX",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.theTigerSFX10",
+    "original": "theTigerSFX",
+    "translation": "theTigerSFX",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.theTigerSFX11",
+    "original": "theTigerSFX",
+    "translation": "theTigerSFX",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.theTigerSFX12",
+    "original": "theTigerSFX",
+    "translation": "theTigerSFX",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.theTigerSFX2",
+    "original": "theTigerSFX",
+    "translation": "theTigerSFX",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.theTigerSFX3",
+    "original": "theTigerSFX",
+    "translation": "theTigerSFX",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.theTigerSFX4",
+    "original": "theTigerSFX",
+    "translation": "theTigerSFX",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.theTigerSFX5",
+    "original": "theTigerSFX",
+    "translation": "theTigerSFX",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.theTigerSFX6",
+    "original": "theTigerSFX",
+    "translation": "theTigerSFX",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.theTigerSFX7",
+    "original": "theTigerSFX",
+    "translation": "theTigerSFX",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.theTigerSFX8",
+    "original": "theTigerSFX",
+    "translation": "theTigerSFX",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.theTigerSFX9",
+    "original": "theTigerSFX",
+    "translation": "theTigerSFX",
+    "stage": 1
+  },
+  {
+    "key": "OpenBoxof792Ammo",
+    "original": "打开一盒7.92mm子弹",
+    "translation": "打开一盒7.92mm子弹",
+    "stage": 1
+  },
+  {
+    "key": "Place792AmmoinBox",
+    "original": "打包7.92mm子弹在盒子里",
+    "translation": "打包7.92mm子弹在盒子里",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenBoxof792Ammo",
+    "original": "Open Boxof792 Ammo",
+    "translation": "打开盒装7.92mm子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Place792AmmoinBox",
+    "original": "Place792 Ammoin Box",
+    "translation": "打包7.92mm子弹在盒子里",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AmmoPrice",
+    "original": "Ammunition Price",
+    "translation": "弹药价格",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AmmoPrice_tooltip",
+    "original": "The price of turret ammunition (multiplier)",
+    "translation": "炮塔弹药的价格 (倍率)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DestoryStartAsh",
+    "original": "Tank/Heli and Artillery Create Ash",
+    "translation": "坦克/直升机和炮击产生灰烬",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DestoryStartAsh_Tooltip",
+    "original": "When enabled, buildings and vehicles destroyed by tanks and artillery will produce ash<br>This option also affects artillery support",
+    "translation": "启用后，被坦克和火炮摧毁的建筑和车辆会产生灰烬<br>此选项同样会影响炮火支援",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DisableAmmoBuy",
+    "original": "Disable Ammo Purchase",
+    "translation": "禁止购买弹药",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DisableAmmoBuy_tooltip",
+    "original": "When enabled, ammo cannot be purchased",
+    "translation": "开启后弹药无法购买",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FloorHit",
+    "original": "Helicopter Wall Hit",
+    "translation": "直升机撞击损害",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FloorHit_tooltip",
+    "original": "When enabled, helicopters will reduce part condtions when they hit the wall",
+    "translation": "开启后，如果直升机撞击到房屋，会造成耐久下降",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HeliGasMultiples",
+    "original": "Helicopter Gas Multiples",
+    "translation": "直升机燃料倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_HeliGasMultiples_tooltip",
+    "original": "helicopter gas will be multiplied by the number , the bigger the number, the faster the fuel will be consumed",
+    "translation": "直升机消耗的燃料倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RepairWhenSpawn",
+    "original": "Tank/Heli RepairWhenSpawn",
+    "translation": "坦克/直升机生成时自动修理",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RepairWhenSpawn_tooltip",
+    "original": "When enabled, tanks/helicopters will be repaired when spawned",
+    "translation": "开启后坦克/直升机生成时自动修理",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnAmmoIntheWorld",
+    "original": "Spawn Ammunition in the World",
+    "translation": "在世界中生成弹药",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnAmmoIntheWorld_Percent",
+    "original": "Percentage of Ammo Spawned in the World",
+    "translation": "在世界中生成弹药的比例",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnAmmoIntheWorld_Percent_tooltip",
+    "original": "Multiplier for the chance of ammo spawning in the world",
+    "translation": "在世界中生成弹药几率的倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnAmmoIntheWorld_tooltip",
+    "original": "When enabled, ammunition will spawn in the world",
+    "translation": "开启后会在世界中生成弹药",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnBurned",
+    "original": "Spawn Burned Vehicles",
+    "translation": "可能生成烧毁的车辆",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnBurned_tooltip",
+    "original": "When enabled, vehicles will spawn with a burned state(if the spawn point don't have chance to spawn a vehicle)",
+    "translation": "开启后坦克/直升机生成点 可能生成烧毁的车辆 (如果没有载具占据这个生成点的话)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnTigerInWorld",
+    "original": "Spawn Tank/Heli in the World",
+    "translation": "坦克/直升机在世界中生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SpawnTigerInWorld_Tooltip",
+    "original": "When enabled, tanks will spawn in the world",
+    "translation": "启用后，坦克将在世界中生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TigerDestoryBuilding",
+    "original": "Tank/Heli and Artillery Destroy Buildings",
+    "translation": "坦克/直升机和炮击摧毁建筑",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TigerDestoryBuilding_Tooltip",
+    "original": "When enabled, tanks will destroy buildings in the world<br>This option also affects artillery support",
+    "translation": "启用后，坦克将会摧毁世界中的建筑<br>此选项同样会影响炮火支援",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TigerDestoryBurnedCarOnly",
+    "original": "Tank/Heli and Artillery Only Destroy Burned and Wrecked Vehicles",
+    "translation": "坦克/直升机和炮击只摧毁烧毁和撞毁的车辆",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TigerDestoryBurnedCarOnly_Tooltip",
+    "original": "When enabled, tanks will only destroy burned vehicles; requires the above option to be turned off<br>This option also affects artillery support",
+    "translation": "启用后，坦克将只会摧毁烧毁的车辆；需要关闭以上选项<br>此选项同样会影响炮火支援",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TigerDestoryNormalCar",
+    "original": "Tank/Heli and Artillery Destroy Vehicles",
+    "translation": "坦克/直升机和炮击摧毁车辆",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TigerDestoryNormalCar_Tooltip",
+    "original": "When enabled, tanks will destroy vehicles in the world<br>This option also affects artillery support",
+    "translation": "启用后，坦克将会摧毁世界中的车辆<br>此选项同样会影响炮火支援",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TigerDestorySafeHouse",
+    "original": "Tank/Heli and Artillery Destroy Safe Houses",
+    "translation": "坦克/直升机和炮击摧毁安全屋",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TigerDestorySafeHouse_Tooltip",
+    "original": "When enabled, tanks will destroy safe houses in the world; if building destruction is turned off, this option becomes ineffective<br>This option also affects artillery support",
+    "translation": "启用后，坦克将会摧毁世界中的安全屋；如果关闭了建筑摧毁，此选项将失效<br>此选项同样会影响炮火支援",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TigerNeedShovel",
+    "original": "Tank/Heli Require a Dozer Blade to Push Through Zombies and Trees",
+    "translation": "坦克/直升机需要车铲来撞开僵尸和树木",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TigerNeedShovel_Tooltip",
+    "original": "When enabled, tanks require a dozer blade to push through zombies and trees",
+    "translation": "启用后，坦克需要推土铲才能推开丧尸和树木",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UnlockAllRearch",
+    "original": "Unlock All Research",
+    "translation": "解锁所有研究",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UnlockAllRearch_tooltip",
+    "original": "When enabled, all research is unlocked upon entering the research interface<br>Not recommended",
+    "translation": "开启后所有进入研究界面来解锁所有研究<br>不建议开启",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WTTiger",
+    "original": "Tank/Heli Settings",
+    "translation": "坦克/直升机设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WarThunder",
+    "original": "War Thunder Vehicle Settings",
+    "translation": "战争雷霆载具设置",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_OpenThermalPanzer",
+    "original": "Toggle Thermal Imaging",
+    "translation": "打开热成像",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_PanzerKey",
+    "original": "Tank Key Bindings",
+    "translation": "坦克按键设置",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_ShootMG",
+    "original": "Machine Gun Fire",
+    "translation": "机枪开火",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DestoryStartAsh_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "开启后坦克/直升机和炮击摧毁的建筑和车辆会产生灰烬<br>此选项也影响火炮支援",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_SpawnTigerInWorld_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "开启后坦克/直升机会在世界中生成",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_TigerDestoryBuilding_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "开启后坦克/直升机会摧毁世界上的建筑<br>此选项也影响火炮支援",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_TigerDestoryBurnedCarOnly_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "开启后坦克/直升机只会摧毁烧毁的车辆,需要关闭上面的选项<br>此选项也影响火炮支援",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_TigerDestoryNormalCar_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "开启后坦克/直升机会摧毁世界上的车辆<br>此选项也影响火炮支援",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_TigerDestorySafeHouse_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "开启后坦克/直升机会摧毁世界上的安全屋,如果摧毁建筑被关闭，则此选项失效<br>此选项也影响火炮支援",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_TigerNeedShovel_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "开启后坦克/直升机需要车铲来撞开僵尸和树木",
+    "stage": 2
+  }
+]

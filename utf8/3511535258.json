@@ -1,0 +1,116 @@
+[
+  {
+    "key": "Sandbox_AlwaysKnowRoads",
+    "original": "Start Knowing Roads",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_AlwaysKnowRoads_tooltip",
+    "original": "New Characters start with knowledge of their immediate location and Kentucky's Roads.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_NLKAddToExistingChars",
+    "original": "Add to Existing Characters",
+    "translation": "应用于已存在角色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NLKAddToExistingChars_tooltip",
+    "original": "Adds road knowledge to existing characters (once only).",
+    "translation": "为已存在角色添加道路知识 (仅生效一次) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NLKDebugMode",
+    "original": "Debug Mode",
+    "translation": "调试模式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NLKDebugMode_tooltip",
+    "original": "Prints additional info to the logs",
+    "translation": "在日志中输出额外调试信息",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NLKMinWidth",
+    "original": "Minimum Width",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_NLKMinWidth_tooltip",
+    "original": "Avoids revealing map sections for smaller roads.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_NLKNRoadAtlas",
+    "original": "Road Atlas NOT IMPLEMENTED",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_NLKNRoadAtlas_tooltip",
+    "original": "Adds a road atlas that reveals all roads when read.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_NLKPercentRevealed",
+    "original": "Percentage Revealed",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_NLKPercentRevealed_tooltip",
+    "original": "Percent of map cells to reveal. Looks best at 50 IMO.",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_NLKRoadRadius",
+    "original": "Road radius",
+    "translation": "道路范围半径",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NLKRoadRadius_tooltip",
+    "original": "I know the roads wihing this range of my starting position",
+    "translation": "我知晓出生点周围此范围内的道路信息。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NLKStartRadius",
+    "original": "Home radius",
+    "translation": "家园范围半径",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NLKStartRadius_tooltip",
+    "original": "I know all the stuff within this range of my starting position.",
+    "translation": "我知晓出生点周围此范围内的所有信息。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NepLocalKnow",
+    "original": "Local Knowledge",
+    "translation": "本地知识",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NLKAlwaysKnowRoads",
+    "original": "======Original Text Missing====",
+    "translation": "初始知晓道路",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_NLKAlwaysKnowRoads_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "新生成角色将自动知晓出生地周边及肯塔基州道路信息。",
+    "stage": 2
+  }
+]

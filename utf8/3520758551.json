@@ -1,0 +1,122 @@
+[
+  {
+    "key": "Sandbox_GamestaBaseVehicleQuality",
+    "original": "Base Vehicle Quality",
+    "translation": "车辆初始状态",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GamestaBaseVehicleQuality_tooltip",
+    "original": "Controls how good condition vehicle parts are. -0.1 = disabled, 1.0 = perfect (higher for guaranteed), lower = worse.",
+    "translation": "控制车辆部件的初始完好程度.-0.1=不启用,1.0=完美,越高越好.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GamestaChanceToPartDamage",
+    "original": "Chance to Part Damage (%)",
+    "translation": "部件损坏概率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GamestaChanceToPartDamage_tooltip",
+    "original": "Chance that spawned vehicle parts are damaged. -1 means disabled, 100% means every part is always damaged.",
+    "translation": "生成车辆的部件损坏概率.-1=不启用,100=所有部件都损坏.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GamestaClimbVehicles",
+    "original": "Enable Climb Vehicles Addon",
+    "translation": "启用车辆攀爬功能",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GamestaClimbVehicles_tooltip",
+    "original": "Whether or not the player can climb vehicles (true = climbable cars).",
+    "translation": "玩家是否可以攀爬车辆 (启用后可攀爬车辆).",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GamestaCorpseDistribution",
+    "original": "Use Corpses Spawning in Vehicles",
+    "translation": "启用车辆内生成尸体",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GamestaCorpseDistribution_tooltip",
+    "original": "Whether corpses appear in Vehicles (true = corpses in cars).",
+    "translation": "车辆内是否会生成尸体 (启用后车辆内会出现尸体).",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GamestaRandomAngle",
+    "original": "Use Random Vehicle Angles",
+    "translation": "启用车辆随机朝向",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GamestaRandomAngle_tooltip",
+    "original": "Whether cars appear with random orientation (true = scattered cars).",
+    "translation": "车辆生成时呈现随机朝向 (启用后车辆朝向随机).",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GamestaSpawnRate",
+    "original": "Spawn Rate (%)",
+    "translation": "刷新率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GamestaSpawnRateBurnt",
+    "original": "Spawn Rate (%) to Modify ALL Vehicles into Burnt Vehicles",
+    "translation": "所有车辆修改为烧毁状态的生成概率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GamestaSpawnRateBurnt_tooltip",
+    "original": "Base chance to spawn a burnt vehicle in a zone. Default is -1 (uses vanilla by default). Spawn rate is slightly influenced by the vanilla Vehicle Spawn Rate setting.",
+    "translation": "在某一区域生成烧毁车辆的基础概率.默认值=-1 (默认为原版概率).生成概率会受游戏原版“车辆生成概率”设置的轻微影响.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GamestaSpawnRateModifiedTrafficJams",
+    "original": "Spawn Rate (%) for Modified Traffic Jams",
+    "translation": "模组交通堵塞场景生成概率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GamestaSpawnRateModifiedTrafficJams_tooltip",
+    "original": "Base chance to spawn a vehicle in the modded type traffic jam zones. Default is -1 (uses default of 100%). Spawn rate is slightly influenced by the vanilla Vehicle Spawn Rate setting.",
+    "translation": "在模组交通拥堵场景区域生成车辆的基础概率.默认值=-1 (默认为100%).生成概率会受游戏原版“车辆生成概率”设置的轻微影响.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GamestaSpawnRate_tooltip",
+    "original": "Base chance to spawn a vehicle in a zone. Default is -1 (uses vanilla by default). Spawn rate is slightly influenced by the vanilla Vehicle Spawn Rate setting.",
+    "translation": "在某一区域生成车辆的基础概率.默认值=-1 (默认为原版概率).生成概率会受游戏原版“车辆生成概率”设置的轻微影响.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GamestaTrafficJamsLV",
+    "original": "Use Extra Traffic Jams Spawning in LV",
+    "translation": "启用路易斯维尔地区额外交通拥堵生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GamestaTrafficJamsLV_tooltip",
+    "original": "Whether new traffic jams spawn in Louisville (true = more traffic jams).",
+    "translation": "是否会有新的交通拥堵出现在路易斯维尔 (启用后会出现更多的交通拥堵).",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_WayMoreCars",
+    "original": "More Car Features + Spawn Zones Expansion",
+    "translation": "更多车辆功能+刷新区域扩展",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Gamesta_NewCondition",
+    "original": "New Condition",
+    "translation": "新状态",
+    "stage": 1
+  }
+]

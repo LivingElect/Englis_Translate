@@ -1,0 +1,3398 @@
+[
+  {
+    "key": "ContextMenu_FireMode_Safe",
+    "original": "Safe",
+    "translation": "保险模式",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ExtendStock",
+    "original": "Extend Stock",
+    "translation": "展开枪托",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FR_EjectMag",
+    "original": "Eject",
+    "translation": "退弹匣",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FR_FirearmRadialAlmostEmpty",
+    "original": "Almost Empty",
+    "translation": "即将空仓",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FR_FirearmRadialAlmostFull",
+    "original": "Almost Full",
+    "translation": "即将满仓",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FR_FirearmRadialEmpty",
+    "original": "Empty",
+    "translation": "空仓",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FR_FirearmRadialFull",
+    "original": "Full",
+    "translation": "满仓",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FR_FirearmRadialHalf",
+    "original": "Half Full",
+    "translation": "半满",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FR_FirearmRadialMostlyFull",
+    "original": "Mostly Full",
+    "translation": "基本满仓",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FR_FirearmRadialQuarterFull",
+    "original": "Quarter Full",
+    "translation": "四分之一",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FR_InsertMag",
+    "original": "Insert",
+    "translation": "装填弹匣",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FR_RoundMag",
+    "original": " round mag",
+    "translation": " 发弹匣",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FireModeAuto",
+    "original": "Full",
+    "translation": "全自动",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FireModeDefault",
+    "original": "Default",
+    "translation": "默认模式",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FireModeSafe",
+    "original": "Safe",
+    "translation": "保险模式",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_FireModeSingle",
+    "original": "Semi",
+    "translation": "半自动",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RetractStock",
+    "original": "Retract Stock",
+    "translation": "收起枪托",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SwitchFiremodeTo",
+    "original": "Switch to ",
+    "translation": "切换到",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ThereHasBeenAMistake",
+    "original": "There has been a mistake.",
+    "translation": "出现了一个错误。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ac556",
+    "original": "Ruger AC556",
+    "translation": "鲁格 AC556",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ar15_bushmaster",
+    "original": "Bushmaster XM15",
+    "translation": "大毒蛇 XM15",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ar15_colt",
+    "original": "Colt AR-15 SP1",
+    "translation": "柯尔特 AR-15 SP1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ar15_remington",
+    "original": "Remington R15",
+    "translation": "雷明顿 R15",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_car15",
+    "original": "Colt Car15",
+    "translation": "柯尔特 Car15",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_deagle_1",
+    "original": "IMI Desert Eagle Mark I",
+    "translation": "IMI 沙漠之鹰 Mark I",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_deagle_7",
+    "original": "IMI Desert Eagle Mark VII",
+    "translation": "IMI 沙漠之鹰 Mark VII",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_lr300",
+    "original": "Custom LR300",
+    "translation": "定制 LR300",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_m14",
+    "original": "M14",
+    "translation": "M14",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_m16a1",
+    "original": "Colt M16A1",
+    "translation": "柯尔特 M16A1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_m16a2",
+    "original": "Colt M16A2",
+    "translation": "柯尔特 M16A2",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_m1911_amt_hardballer",
+    "original": "AMT Hardballer",
+    "translation": "AMT 硬球手",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_m1911_amt_longslide",
+    "original": "AMT Longslide",
+    "translation": "AMT 长套筒型",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_m1911_ao",
+    "original": "Auto Ordnance 1911",
+    "translation": "自动军械 1911",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_m1911_c_91",
+    "original": "Colt 1991A1",
+    "translation": "柯尔特 1991A1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_m1911_c_a1",
+    "original": "Colt M1911A1",
+    "translation": "柯尔特 M1911A1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_m1911_c_com",
+    "original": "Colt Commander",
+    "translation": "柯尔特 指挥官型",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_m1911_c_gov",
+    "original": "Colt Government Model",
+    "translation": "柯尔特 政府型",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_m1911_cc",
+    "original": "Clark Custom 1911 Longslide",
+    "translation": "克拉克定制 1911 长套筒型",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_m1911_cd",
+    "original": "Charles Daly Field Enhanced 1911",
+    "translation": "查尔斯·戴利 战场增强型 1911",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_m1911_d_scoremaster",
+    "original": "Detonics Scoremaster",
+    "translation": "迪通尼克 记分大师",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_m1911_ri",
+    "original": "Rock Island M1911A1",
+    "translation": "岩岛 M1911A1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_m1911_sa",
+    "original": "Springfield Armory M1911A1",
+    "translation": "斯普林菲尔德兵工厂 M1911A1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_m1a",
+    "original": "Springfield Armory M1A",
+    "translation": "斯普林菲尔德兵工厂 M1A",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_m21",
+    "original": "M21",
+    "translation": "M21",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_m9_92f",
+    "original": "Beretta 92F",
+    "translation": "伯莱塔 92F",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_m9_92fs",
+    "original": "Beretta 92FS",
+    "translation": "伯莱塔 92FS",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_m9_92fs_inox",
+    "original": "Beretta 92FS Inox",
+    "translation": "伯莱塔 92FS 不锈钢型",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_m9_93r",
+    "original": "Beretta 93R",
+    "translation": "伯莱塔 93R",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_m9_auto9",
+    "original": "Auto 9",
+    "translation": "自动9型",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_m9_mil",
+    "original": "Beretta M9",
+    "translation": "伯莱塔 M9",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_m9_pt917",
+    "original": "Taurus PT917",
+    "translation": "陶鲁斯 PT917",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_m9_pt92",
+    "original": "Taurus PT92",
+    "translation": "陶鲁斯 PT92",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_mini14",
+    "original": "Ruger Mini 14",
+    "translation": "鲁格 Mini 14",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_mini14_rr",
+    "original": "Ruger Mini 14 Ranch Rifle",
+    "translation": "鲁格 Mini 14 牧场步枪",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_rem700_adl",
+    "original": "Remington 700 ADL",
+    "translation": "雷明顿 700 ADL",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_rem700_bdl",
+    "original": "Remington 700 BDL",
+    "translation": "雷明顿 700 BDL",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_rem700_cdl",
+    "original": "Remington 700 CDL",
+    "translation": "雷明顿 700 CDL",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_rem700_m40",
+    "original": "M40",
+    "translation": "M40",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_rem700_m40a1",
+    "original": "M40a1",
+    "translation": "M40a1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_rem870",
+    "original": "Remington 870",
+    "translation": "雷明顿 870",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_rem870_express",
+    "original": "Remington 870 Express",
+    "translation": "雷明顿 870 速射型",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_rem870_field",
+    "original": "Remington 870 Fieldmaster",
+    "translation": "雷明顿 870 野战大师",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_rem870_m870",
+    "original": "M870",
+    "translation": "M870",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_rem870_marinemag",
+    "original": "Remington 870 Marine Magnum",
+    "translation": "雷明顿 870 海军马格南",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_rem870_policemag",
+    "original": "Remington 870 Police Magnum",
+    "translation": "雷明顿 870 警用马格南",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_rem870_wing",
+    "original": "Remington 870 Wingmaster",
+    "translation": "雷明顿 870 翼主",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_swm10",
+    "original": "S&W Model 10",
+    "translation": "史密斯韦森 10型",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_swm10_mp",
+    "original": "S&W Model M&P",
+    "translation": "史密斯韦森 M&P型",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_swm10_victory",
+    "original": "S&W Victory Model",
+    "translation": "史密斯韦森 胜利型",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_swm14",
+    "original": "S&W K38 Target Masterpiece",
+    "translation": "史密斯韦森 K38 靶场杰作",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_swm15",
+    "original": "S&W Model 15",
+    "translation": "史密斯韦森 15型",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_swm29",
+    "original": "S&W Model 29",
+    "translation": "史密斯韦森 29型",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_swm29_cl_dx",
+    "original": "S&W Model 29 Classic DX",
+    "translation": "史密斯韦森 29型 经典DX版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_swm36",
+    "original": "S&W Model 36",
+    "translation": "史密斯韦森 36型",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_swm60",
+    "original": "S&W Model 60",
+    "translation": "史密斯韦森 60型",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_swm629",
+    "original": "S&W Model 629",
+    "translation": "史密斯韦森 629型",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_swm64",
+    "original": "S&W Model 64",
+    "translation": "史密斯韦森 64型",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_winm21",
+    "original": "Winchester Model 21",
+    "translation": "温彻斯特 21型",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_winm70",
+    "original": "Winchester Model 70",
+    "translation": "温彻斯特 70型",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_winm70_fw",
+    "original": "Winchester Model 70 Featherweight",
+    "translation": "温彻斯特 70型 羽量版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_xm177",
+    "original": "Colt XM177E2",
+    "translation": "柯尔特 XM177E2",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_xm4",
+    "original": "Colt XM4",
+    "translation": "柯尔特 XM4",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_93r_receiver_black",
+    "original": "Beretta 93R Receiver ",
+    "translation": "伯莱塔 93R 套筒座 ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_93r_receiver_chrome",
+    "original": "Beretta 93R Receiver - Stainless",
+    "translation": "伯莱塔 93R 套筒座 - 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_93r_slide_black",
+    "original": "Beretta 93R Slide ",
+    "translation": "伯莱塔 93R 套筒 ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_93r_slide_chrome",
+    "original": "Beretta 93R Slide - Stainless",
+    "translation": "伯莱塔 93R 套筒 - 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_93r_triggergroup_black",
+    "original": "Beretta 93R Triggergroup - Semi/Full",
+    "translation": "伯莱塔 93R 发射机组 - 半/全自动",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_93r_triggergroup_chrome",
+    "original": "Beretta 93R Triggergroup - Semi/Full Stainless",
+    "translation": "伯莱塔 93R 发射机组 - 半/全自动 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_barrel_10_short",
+    "original": "AR15 Barrel - 10 inch Short Gastube",
+    "translation": "AR15 枪管 - 10英寸 短导气管",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_barrel_11_short",
+    "original": "AR15 Barrel - 11 inch Short Gastube",
+    "translation": "AR15 枪管 - 11英寸 短导气管",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_barrel_14_short",
+    "original": "AR15 Barrel - 14 inch Short Gastube",
+    "translation": "AR15 枪管 - 14英寸 短导气管",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_barrel_16_bull_short",
+    "original": "AR15 Barrel - 16 inch Heavy Short Gastube",
+    "translation": "AR15 枪管 - 16英寸 重型短导气管",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_barrel_16_full",
+    "original": "AR15 Barrel - 16 inch Full Gastube",
+    "translation": "AR15 枪管 - 16英寸 全长导气管",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_barrel_16_mid",
+    "original": "AR15 Barrel - 16 inch Mid Gastube",
+    "translation": "AR15 枪管 - 16英寸 中型导气管",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_barrel_16_short",
+    "original": "AR15 Barrel - 16 inch Short Gastube",
+    "translation": "AR15 枪管 - 16英寸 短导气管",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_barrel_20_e2_full",
+    "original": "AR15 Barrel - 20 inch Prototype Full Gastube",
+    "translation": "AR15 枪管 - 20英寸 原型全长导气管",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_barrel_20_full",
+    "original": "AR15 Barrel - 20 inch Full Gastube",
+    "translation": "AR15 枪管 - 20英寸 全长导气管",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_barrel_24_bull_full",
+    "original": "AR15 Barrel - 24 inch Heavy Full Gastube",
+    "translation": "AR15 枪管 - 24英寸 重型全长导气管",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_forend_a1_full",
+    "original": "AR15 Forend - Full A1 Style",
+    "translation": "AR15 前护木 - 全长 A1 式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_forend_a2_flashlight_full",
+    "original": "AR15 Forend - Full Surfire Flashlight",
+    "translation": "AR15 前护木 - 全长 神火手电筒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_forend_a2_flashlight_short",
+    "original": "AR15 Forend - Short Surfire Flashlight",
+    "translation": "AR15 前护木 - 短款 神火手电筒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_forend_a2_full",
+    "original": "AR15 Forend - Full A2 Style",
+    "translation": "AR15 前护木 - 全长 A2 式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_forend_a2_mid",
+    "original": "AR15 Forend - Mid A2 Style",
+    "translation": "AR15 前护木 - 中型 A2 式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_forend_a2_short",
+    "original": "AR15 Forend - Short A2 Style",
+    "translation": "AR15 前护木 - 短款 A2 式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_forend_floating_full",
+    "original": "AR15 Forend - Full Floating",
+    "translation": "AR15 前护木 - 全长浮置式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_forend_floating_mid",
+    "original": "AR15 Forend - Mid Floating",
+    "translation": "AR15 前护木 - 中型浮置式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_forend_floating_short",
+    "original": "AR15 Forend - Short Floating",
+    "translation": "AR15 前护木 - 短款浮置式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_forend_lr300_short",
+    "original": "AR15 Forend - Short Custom",
+    "translation": "AR15 前护木 - 短款定制",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_forend_m16a2e2_full",
+    "original": "AR15 Forend - Full Prototype",
+    "translation": "AR15 前护木 - 全长原型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_grip_a2",
+    "original": "AR15 Grip - Stock",
+    "translation": "AR15 握把 - 标准型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_muzzle_a2",
+    "original": "AR15 Muzzle - A2 Style",
+    "translation": "AR15 枪口装置 - A2 式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_muzzle_a2e2",
+    "original": "AR15 Muzzle - Prototype",
+    "translation": "AR15 枪口装置 - 原型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_muzzle_car15",
+    "original": "AR15 Muzzle - Car 15",
+    "translation": "AR15 枪口装置 - Car 15 式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_muzzle_lr300",
+    "original": "AR15 Muzzle - Custom",
+    "translation": "AR15 枪口装置 - 定制",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_muzzle_suppressor_allen",
+    "original": "5.56 Suppressor - Allen",
+    "translation": "5.56 消音器 - 艾伦",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_receiver",
+    "original": "AR15 Receiver ",
+    "translation": "AR15 机匣 ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_receiver_weaver",
+    "original": "AR15 Receiver - Weaver",
+    "translation": "AR15 机匣 - 韦弗式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_stock_a2",
+    "original": "AR15 Stock - Full",
+    "translation": "AR15 枪托 - 全长式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_stock_custom_full",
+    "original": "AR15 Stock - Custom",
+    "translation": "AR15 枪托 - 定制全长式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_stock_m4_extended",
+    "original": "AR15 Stock - Collapsing",
+    "translation": "AR15 枪托 - 伸缩式 (展开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_stock_m4_retracted",
+    "original": "AR15 Stock - Collapsing",
+    "translation": "AR15 枪托 - 伸缩式 (收缩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_stock_skeletal",
+    "original": "AR15 Stock - Skeletal",
+    "translation": "AR15 枪托 - 骨架式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_stock_wire_extended",
+    "original": "AR15 Stock - Wire",
+    "translation": "AR15 枪托 - 线框式 (展开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_stock_wire_retracted",
+    "original": "AR15 Stock - Wire",
+    "translation": "AR15 枪托 - 线框式 (收缩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_triggergroup_full",
+    "original": "AR15 Triggergroup - Semi/Full",
+    "translation": "AR15 发射机组 - 半/全自动",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_triggergroup_full_converted",
+    "original": "AR15 Triggergroup - Modified Full",
+    "translation": "AR15 发射机组 - 改装全自动",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_ar15_triggergroup_semi",
+    "original": "AR15 Triggergroup - Semi",
+    "translation": "AR15 发射机组 - 半自动",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_attachment_ar15_mount_weaver",
+    "original": "AR15 Weaver Mount ",
+    "translation": "AR15 韦弗导轨 ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_attachment_foregrip_93r",
+    "original": "Beretta 93R Foregrip ",
+    "translation": "伯莱塔 93R 前握把 ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_attachment_ironsight_pistol_target",
+    "original": "Pistol Target Sights ",
+    "translation": "手枪靶用机械瞄具 ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_attachment_laser_imatronic_ls45",
+    "original": "Laser Imatronic L45 ",
+    "translation": "伊马特朗 L45 激光指示器 ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_attachment_m14_mount_weaver",
+    "original": "M14 Weaver Mount ",
+    "translation": "M14 韦弗导轨 ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_attachment_m1911_laser",
+    "original": "Laser LPC T-1000 ",
+    "translation": "LPC T-1000 激光指示器 ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_attachment_pistol_flashlight_tactical",
+    "original": "Flashlight Tactical Pistol ",
+    "translation": "手枪战术手电 ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_attachment_revolver_mount_weaver",
+    "original": "Revolver Weaver Mount ",
+    "translation": "转轮手枪韦弗导轨 ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_attachment_scope_aimpoint_5000",
+    "original": "Scope Aimpoint 5000 ",
+    "translation": " Aimpoint 5000 瞄准镜 ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_attachment_scope_leupold_4x",
+    "original": "Scope Leupold 4x ",
+    "translation": "徕卡 4倍 瞄准镜 ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_attachment_scope_marlin_850a_2x",
+    "original": "Scope Marlin 850a ",
+    "translation": "马林 850a 瞄准镜 ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_attachment_scope_weaver_v8_8x",
+    "original": "Scope Weaver v8 ",
+    "translation": "韦弗 v8 瞄准镜 ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_attachment_shotgun_heatshield",
+    "original": "Shotgun Heatshield ",
+    "translation": "霰弹枪隔热罩 ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_attachment_shotgun_mount_weaver",
+    "original": "Shotgun Weaver Mount ",
+    "translation": "霰弹枪韦弗导轨 ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_attachment_shotgun_sideshells",
+    "original": "Shotgun Shell Side Saddle ",
+    "translation": "霰弹枪侧鞍 ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_deagle_barrel_10_black",
+    "original": "Desert Eagle Barrel - 10 inch",
+    "translation": "沙漠之鹰 枪管 - 10英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_deagle_barrel_10_chrome",
+    "original": "Desert Eagle Barrel - 10 inch Stainless",
+    "translation": "沙漠之鹰 枪管 - 10英寸 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_deagle_barrel_10_gold",
+    "original": "Desert Eagle Barrel - 10 inch",
+    "translation": "沙漠之鹰 枪管 - 10英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_deagle_barrel_14_black",
+    "original": "Desert Eagle Barrel - 14 inch",
+    "translation": "沙漠之鹰 枪管 - 14英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_deagle_barrel_14_chrome",
+    "original": "Desert Eagle Barrel - 14 inch Stainless",
+    "translation": "沙漠之鹰 枪管 - 14英寸 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_deagle_barrel_14_gold",
+    "original": "Desert Eagle Barrel - 14 inch",
+    "translation": "沙漠之鹰 枪管 - 14英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_deagle_barrel_6_black",
+    "original": "Desert Eagle Barrel - 6 inch",
+    "translation": "沙漠之鹰 枪管 - 6英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_deagle_barrel_6_chrome",
+    "original": "Desert Eagle Barrel - 6 inch Stainless",
+    "translation": "沙漠之鹰枪管 - 6英寸不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_deagle_barrel_6_gold",
+    "original": "Desert Eagle Barrel - 6 inch",
+    "translation": "沙漠之鹰枪管 - 6英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_deagle_grip_black",
+    "original": "Desert Eagle Grip - Polymer",
+    "translation": "沙漠之鹰握把 - 聚合物",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_deagle_grip_custom_black",
+    "original": "Desert Eagle Grip - Custom",
+    "translation": "沙漠之鹰握把 - 定制款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_deagle_grip_wood",
+    "original": "Desert Eagle Grip - Wooden",
+    "translation": "沙漠之鹰握把 - 木质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_deagle_receiver_black",
+    "original": "Desert Eagle Receiver ",
+    "translation": "沙漠之鹰机匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_deagle_receiver_chrome",
+    "original": "Desert Eagle Receiver - Stainless",
+    "translation": "沙漠之鹰机匣 - 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_deagle_receiver_gold",
+    "original": "Desert Eagle Receiver ",
+    "translation": "沙漠之鹰机匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_deagle_slide_black",
+    "original": "Desert Eagle Slide ",
+    "translation": "沙漠之鹰套筒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_deagle_slide_chrome",
+    "original": "Desert Eagle Slide - Stainless",
+    "translation": "沙漠之鹰套筒 - 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_deagle_slide_gold",
+    "original": "Desert Eagle Slide ",
+    "translation": "沙漠之鹰套筒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_deagle_triggergroup_black",
+    "original": "Desert Eagle Triggergroup - Semi",
+    "translation": "沙漠之鹰扳机组 - 半自动",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_deagle_triggergroup_chrome",
+    "original": "Desert Eagle Triggergroup - Semi Stainless",
+    "translation": "沙漠之鹰扳机组 - 半自动不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_deagle_triggergroup_gold",
+    "original": "Desert Eagle Triggergroup - Semi Gold",
+    "translation": "沙漠之鹰扳机组 - 半自动镀金",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_ar15",
+    "original": "fr_loadout_ar15",
+    "translation": "AR15配装方案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_breakShotgunsSawed",
+    "original": "fr_loadout_breakShotgunsSawed",
+    "translation": "截短式撅把式霰弹枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_breakshotguns_civ",
+    "original": "fr_loadout_breakshotguns_civ",
+    "translation": "民用撅把式霰弹枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_cqb_army",
+    "original": "fr_loadout_cqb_army",
+    "translation": "军队CQB配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_cqb_auto_crim",
+    "original": "fr_loadout_cqb_auto_crim",
+    "translation": "犯罪团伙全自动CQB配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_cqb_single_crim",
+    "original": "fr_loadout_cqb_single_crim",
+    "translation": "犯罪团伙单发CQB配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_handguns_compact_civ",
+    "original": "fr_loadout_handguns_compact_civ",
+    "translation": "民用紧凑型手枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_handguns_police",
+    "original": "fr_loadout_handguns_police",
+    "translation": "警用手枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_handguns_police_compact",
+    "original": "fr_loadout_handguns_police_compact",
+    "translation": "警用紧凑型手枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_longgun_swat",
+    "original": "fr_loadout_longgun_swat",
+    "translation": "特警队长枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_longguns_army_all",
+    "original": "fr_loadout_longguns_army_all",
+    "translation": "军队全系列长枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_longguns_army_normal",
+    "original": "fr_loadout_longguns_army_normal",
+    "translation": "军队标准长枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_longguns_army_older",
+    "original": "fr_loadout_longguns_army_older",
+    "translation": "军队旧式长枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_longguns_army_specops",
+    "original": "fr_loadout_longguns_army_specops",
+    "translation": "军队特种长枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_longguns_crim",
+    "original": "fr_loadout_longguns_crim",
+    "translation": "犯罪团伙长枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_longguns_hunting_civ",
+    "original": "fr_loadout_longguns_hunting_civ",
+    "translation": "民用狩猎长枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_longguns_hunting_varmint_civ",
+    "original": "fr_loadout_longguns_hunting_varmint_civ",
+    "translation": "民用害兽狩猎长枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_longguns_militarystyle",
+    "original": "fr_loadout_longguns_militarystyle",
+    "translation": "军用风格长枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_longguns_police",
+    "original": "fr_loadout_longguns_police",
+    "translation": "警用长枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_longguns_prison",
+    "original": "fr_loadout_longguns_prison",
+    "translation": "监狱长枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_longguns_semi_civ",
+    "original": "fr_loadout_longguns_semi_civ",
+    "translation": "民用半自动长枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_longguns_surplus",
+    "original": "fr_loadout_longguns_surplus",
+    "translation": "剩余物资长枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_magnums_hunting",
+    "original": "fr_loadout_magnums_hunting",
+    "translation": "狩猎用马格南配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_pistols_army",
+    "original": "fr_loadout_pistols_army",
+    "translation": "军队手枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_pistols_early_civ",
+    "original": "fr_loadout_pistols_early_civ",
+    "translation": "早期民用手枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_pistols_late_civ",
+    "original": "fr_loadout_pistols_late_civ",
+    "translation": "晚期民用手枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_pistols_mid_armyOlder",
+    "original": "fr_loadout_pistols_mid_armyOlder",
+    "translation": "中期军队旧式手枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_pistols_mid_civ",
+    "original": "fr_loadout_pistols_mid_civ",
+    "translation": "中期民用手枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_pistols_mid_crim",
+    "original": "fr_loadout_pistols_mid_crim",
+    "translation": "中期犯罪团伙手枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_pistols_police_early",
+    "original": "fr_loadout_pistols_police_early",
+    "translation": "早期警用手枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_pistols_police_mid",
+    "original": "fr_loadout_pistols_police_mid",
+    "translation": "中期警用手枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_pistols_swat",
+    "original": "fr_loadout_pistols_swat",
+    "translation": "特警队手枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_rem870",
+    "original": "fr_loadout_rem870",
+    "translation": "雷明顿870配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_revolvers_civ",
+    "original": "fr_loadout_revolvers_civ",
+    "translation": "民用转轮手枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_revolvers_magnum_civ",
+    "original": "fr_loadout_revolvers_magnum_civ",
+    "translation": "民用马格南转轮手枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_revolvers_police",
+    "original": "fr_loadout_revolvers_police",
+    "translation": "警用转轮手枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_revolvers_sheriff",
+    "original": "fr_loadout_revolvers_sheriff",
+    "translation": "警长用转轮手枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_robocop",
+    "original": "fr_loadout_robocop",
+    "translation": "机械战警配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_shotguns_civ",
+    "original": "fr_loadout_shotguns_civ",
+    "translation": "民用霰弹枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_shotguns_police",
+    "original": "fr_loadout_shotguns_police",
+    "translation": "警用霰弹枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_shotguns_sawed",
+    "original": "fr_loadout_shotguns_sawed",
+    "translation": "截短霰弹枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_shotguns_swat",
+    "original": "fr_loadout_shotguns_swat",
+    "translation": "特警队霰弹枪配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_sniper_army",
+    "original": "fr_loadout_sniper_army",
+    "translation": "军队狙击手配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_sniper_swat",
+    "original": "fr_loadout_sniper_swat",
+    "translation": "特警队狙击手配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_swm10",
+    "original": "fr_loadout_swm10",
+    "translation": "史密斯威森M10配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_loadout_winm21",
+    "original": "fr_loadout_winm21",
+    "translation": "温彻斯特M21配装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_lr300_barrel_11_short",
+    "original": "AR15 Barrel - 11 inch Short Gastube",
+    "translation": "AR15枪管 - 11英寸短导气管",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_lr300_barrel_14_short",
+    "original": "AR15 Barrel - 14 inch Short Gastube",
+    "translation": "AR15枪管 - 14英寸短导气管",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_lr300_grip",
+    "original": "AR15 Grip - Custom",
+    "translation": "AR15握把 - 定制款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_lr300_receiver",
+    "original": "AR15 Receiver - Custom",
+    "translation": "AR15机匣 - 定制款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_lr300_stock_skeletal_extended",
+    "original": "AR15 Stock - Custom Folding",
+    "translation": "AR15枪托 - 定制折叠式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_lr300_stock_skeletal_retracted",
+    "original": "AR15 Stock - Custom Folding",
+    "translation": "AR15枪托 - 定制折叠式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m14_barrel_16",
+    "original": "M14 Barrel - 16 inch",
+    "translation": "M14枪管 - 16英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m14_barrel_18",
+    "original": "M14 Barrel - 18 inch",
+    "translation": "M14枪管 - 18英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m14_barrel_24",
+    "original": "M14 Barrel - 24 inch",
+    "translation": "M14枪管 - 24英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m14_forend_mil",
+    "original": "M14 Forend - Stock",
+    "translation": "M14前护木 - 标准款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m14_forend_vented",
+    "original": "M14 Forend - Vented",
+    "translation": "M14前护木 - 通风式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m14_muzzle_mil",
+    "original": "M14 Muzzle - Military",
+    "translation": "M14枪口装置 - 军用款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m14_muzzle_short",
+    "original": "M14 Muzzle - Custom",
+    "translation": "M14枪口装置 - 定制款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m14_receiver_black",
+    "original": "M14 Receiver ",
+    "translation": "M14机匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m14_stock_black",
+    "original": "M14 Stock - Polymer",
+    "translation": "M14枪托 - 聚合物",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m14_stock_side_extended",
+    "original": "M14 Stock - Folding",
+    "translation": "M14枪托 - 折叠式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m14_stock_side_retracted",
+    "original": "M14 Stock - Folding",
+    "translation": "M14枪托 - 折叠式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m14_stock_wood",
+    "original": "M14 Stock - Wooden",
+    "translation": "M14枪托 - 木质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m14_triggergroup_full",
+    "original": "M14 Triggergroup - Semi/Full",
+    "translation": "M14扳机组 - 半自动/全自动",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m14_triggergroup_full_converted",
+    "original": "M14 Triggergroup - Modified Full",
+    "translation": "M14扳机组 - 改装全自动",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m14_triggergroup_semi",
+    "original": "M14 Triggergroup - Semi",
+    "translation": "M14扳机组 - 半自动",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m1911_barrel_425_chrome",
+    "original": "M1911 Barrel - 4.25 inch Stainless",
+    "translation": "M1911枪管 - 4.25英寸不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m1911_barrel_5_chrome",
+    "original": "M1911 Barrel - 5 inch Stainless",
+    "translation": "M1911枪管 - 5英寸不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m1911_barrel_5_threaded_chrome",
+    "original": "M1911 Barrel - 5 inch Threaded Stainless",
+    "translation": "M1911枪管 - 5英寸螺纹不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m1911_barrel_7_chrome",
+    "original": "M1911 Barrel - 7 inch Stainless",
+    "translation": "M1911枪管 - 7英寸不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m1911_grip_black",
+    "original": "M1911 Grip - Polymer",
+    "translation": "M1911握把 - 聚合物",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m1911_grip_custom_black",
+    "original": "M1911 Grip - Custom",
+    "translation": "M1911握把 - 定制款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m1911_grip_wood",
+    "original": "M1911 Grip - Wooden",
+    "translation": "M1911握把 - 木质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m1911_receiver_black",
+    "original": "M1911 Receiver ",
+    "translation": "M1911机匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m1911_receiver_chrome",
+    "original": "M1911 Receiver - Stainless",
+    "translation": "M1911机匣 - 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m1911_slide_black",
+    "original": "M1911 Slide ",
+    "translation": "M1911套筒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m1911_slide_chrome",
+    "original": "M1911 Slide - Stainless",
+    "translation": "M1911套筒 - 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m1911_slide_commander_black",
+    "original": "M1911 Slide - Commander",
+    "translation": "M1911套筒 - 指挥官型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m1911_slide_commander_chrome",
+    "original": "M1911 Slide - Commander Stainless",
+    "translation": "M1911套筒 - 指挥官型不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m1911_slide_longslide_black",
+    "original": "M1911 Slide - Extended",
+    "translation": "M1911套筒 - 加长型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m1911_slide_longslide_chrome",
+    "original": "M1911 Slide - Extended Stainless",
+    "translation": "M1911套筒 - 加长型不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m1911_triggergroup_black",
+    "original": "M1911 Triggergroup - Semi",
+    "translation": "M1911扳机组 - 半自动",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m1911_triggergroup_chrome",
+    "original": "M1911 Triggergroup - Semi Stainless",
+    "translation": "M1911扳机组 - 半自动不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m1911_triggergroup_custom_black",
+    "original": "M1911 Triggergroup - Semi Custom",
+    "translation": "M1911扳机组 - 半自动定制款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m1911_triggergroup_custom_chrome",
+    "original": "M1911 Triggergroup - Semi Custom Stainless",
+    "translation": "M1911扳机组 - 半自动定制不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m9_barrel_425_black",
+    "original": "Beretta M9 Barrel - 4.25 inch",
+    "translation": "伯莱塔M9枪管 - 4.25英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m9_barrel_425_chrome",
+    "original": "Beretta M9 Barrel - 4.25 inch Stainless",
+    "translation": "伯莱塔M9枪管 - 4.25英寸不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m9_barrel_5_93r_black",
+    "original": "Beretta M9 Barrel - 5 inch",
+    "translation": "伯莱塔M9枪管 - 5英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m9_barrel_5_93r_chrome",
+    "original": "Beretta M9 Barrel - 5 inch Stainless",
+    "translation": "伯莱塔M9枪管 - 5英寸不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m9_barrel_5_black",
+    "original": "Beretta M9 Barrel - 5 inch",
+    "translation": "伯莱塔M9枪管 - 5英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m9_barrel_5_chrome",
+    "original": "Beretta M9 Barrel - 5 inch Stainless",
+    "translation": "伯莱塔M9枪管 - 5英寸不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m9_barrel_5_threaded_black",
+    "original": "Beretta M9 Barrel - 5 inch Threaded",
+    "translation": "伯莱塔M9枪管 - 5英寸螺纹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m9_barrel_5_threaded_chrome",
+    "original": "Beretta M9 Barrel - 5 inch Threaded Stainless",
+    "translation": "伯莱塔M9枪管 - 5英寸螺纹不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m9_barrel_925_black",
+    "original": "Beretta M9 Barrel - 9.25 inch",
+    "translation": "伯莱塔M9枪管 - 9.25英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m9_grip_auto9",
+    "original": "Beretta M9 Grip - Murphy 87",
+    "translation": "伯莱塔M9握把 - 墨菲87式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m9_grip_black",
+    "original": "Beretta M9 Grip - Polymer",
+    "translation": "伯莱塔M9握把 - 聚合物",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m9_grip_custom_black",
+    "original": "Beretta M9 Grip - Custom",
+    "translation": "伯莱塔M9握把 - 定制款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m9_grip_wood",
+    "original": "Beretta M9 Grip - Wooden",
+    "translation": "伯莱塔M9握把 - 木质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m9_receiver_black",
+    "original": "Beretta M9 Receiver ",
+    "translation": "伯莱塔M9机匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m9_receiver_chrome",
+    "original": "Beretta M9 Receiver - Stainless",
+    "translation": "伯莱塔M9机匣 - 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m9_sight_auto9",
+    "original": "Beretta M9 Target Sights - Murphy 87",
+    "translation": "伯莱塔M9瞄准具 - 墨菲87式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m9_slide_black",
+    "original": "Beretta M9 Slide ",
+    "translation": "伯莱塔M9套筒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m9_slide_chrome",
+    "original": "Beretta M9 Slide - Stainless",
+    "translation": "伯莱塔M9套筒 - 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m9_triggergroup_black",
+    "original": "Beretta M9 Triggergroup - Semi",
+    "translation": "伯莱塔M9扳机组 - 半自动",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m9_triggergroup_chrome",
+    "original": "Beretta M9 Triggergroup - Semi Stainless",
+    "translation": "伯莱塔M9扳机组 - 半自动不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_m9bayonet",
+    "original": "M9 Bayonet ",
+    "translation": "M9刺刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_mag_mini14_20",
+    "original": "Mini 14 Magazine - 20",
+    "translation": "Mini 14弹匣 (20发)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_magnesiumrod",
+    "original": "Magnesuim Rod",
+    "translation": "镁棒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_mini14_barrel_13_black",
+    "original": "Mini 14 Barrel - 13 inch",
+    "translation": "Mini-14 枪管 - 13英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_mini14_barrel_13_chrome",
+    "original": "Mini 14 Barrel - 13 inch Stainless",
+    "translation": "Mini-14 枪管 - 13英寸不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_mini14_barrel_185_black",
+    "original": "Mini 14 Barrel - 18.5 inch",
+    "translation": "Mini-14 枪管 - 18.5英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_mini14_barrel_185_chrome",
+    "original": "Mini 14 Barrel - 18.5 inch Stainless",
+    "translation": "Mini-14 枪管 - 18.5英寸不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_mini14_barrel_185_gb_black",
+    "original": "Mini 14 Barrel - 18.5 inch",
+    "translation": "Mini-14 枪管 - 18.5英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_mini14_barrel_185_gb_chrome",
+    "original": "Mini 14 Barrel - 18.5 inch Stainless",
+    "translation": "Mini-14 枪管 - 18.5英寸不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_mini14_forend_original",
+    "original": "Mini 14 Forend - Stock",
+    "translation": "Mini-14 前护木 - 原厂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_mini14_forend_vented",
+    "original": "Mini 14 Forend - Vented",
+    "translation": "Mini-14 前护木 - 散热孔式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_mini14_forend_wood",
+    "original": "Mini 14 Forend - Wooden",
+    "translation": "Mini-14 前护木 - 木质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_mini14_muzzle_black",
+    "original": "Mini 14 Muzzle ",
+    "translation": "Mini-14 枪口装置",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_mini14_muzzle_chrome",
+    "original": "Mini 14 Muzzle - Stainless",
+    "translation": "Mini-14 枪口装置 - 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_mini14_receiver_black",
+    "original": "Mini 14 Receiver ",
+    "translation": "Mini-14 机匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_mini14_receiver_chrome",
+    "original": "Mini 14 Receiver - Stainless",
+    "translation": "Mini-14 机匣 - 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_mini14_stock_black",
+    "original": "Mini 14 Stock - Polymer",
+    "translation": "Mini-14 枪托 - 聚合物",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_mini14_stock_side_butler_extended",
+    "original": "Mini 14 Stock - Butler Creek",
+    "translation": "Mini-14 枪托 - 巴特勒溪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_mini14_stock_side_butler_retracted",
+    "original": "Mini 14 Stock - Butler Creek",
+    "translation": "Mini-14 枪托 - 巴特勒溪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_mini14_stock_side_extended",
+    "original": "Mini 14 Stock - Folding",
+    "translation": "Mini-14 枪托 - 侧折叠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_mini14_stock_side_retracted",
+    "original": "Mini 14 Stock - Folding",
+    "translation": "Mini-14 枪托 - 侧折叠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_mini14_stock_wood",
+    "original": "Mini 14 Stock - Wooden",
+    "translation": "Mini-14 枪托 - 木质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_mini14_triggergroup_full",
+    "original": "Mini 14 Triggergroup - Semi/Full",
+    "translation": "Mini-14 扳机组 - 半自动/全自动",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_mini14_triggergroup_full_converted",
+    "original": "Mini 14 Triggergroup - Modified Full",
+    "translation": "Mini-14 扳机组 - 改进型全自动",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_mini14_triggergroup_semi",
+    "original": "Mini 14 Triggergroup - Semi",
+    "translation": "Mini-14 扳机组 - 半自动",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_muzzle_pistol_comp_45_large",
+    "original": ".45 Compensator - Hulk",
+    "translation": ".45 补偿器 - 浩克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_muzzle_pistol_comp_45_small",
+    "original": ".45 Compensator - Slim",
+    "translation": ".45 补偿器 - 纤薄型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_muzzle_pistol_comp_auto9_large",
+    "original": "9mm Compensator - Murphy 87",
+    "translation": "9毫米 补偿器 - 墨菲87",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_muzzle_pistol_comp_deagle_large",
+    "original": ".50 Compensator - Desert Eagle",
+    "translation": ".50 补偿器 - 沙漠之鹰",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_muzzle_pistol_match",
+    "original": "9mm Compensator - Match",
+    "translation": "9毫米 补偿器 - 竞赛级",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_muzzle_suppressor_45a",
+    "original": ".45 Suppressor ",
+    "translation": ".45 消音器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_muzzle_suppressor_556a",
+    "original": "5.56 Suppressor ",
+    "translation": "5.56 消音器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_muzzle_suppressor_9a",
+    "original": "9mm Suppressor ",
+    "translation": "9毫米 消音器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_pt917_slide_black",
+    "original": "PT917 Slide ",
+    "translation": "PT917 套筒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_pt917_slide_chrome",
+    "original": "PT917 Slide - Stainless",
+    "translation": "PT917 套筒 - 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_pt92_slide_black",
+    "original": "PT92 Slide ",
+    "translation": "PT92 套筒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_pt92_slide_chrome",
+    "original": "PT92 Slide - Stainless",
+    "translation": "PT92 套筒 - 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_barrel_12_sawed",
+    "original": "Remington 700 Barrel - 12 inch",
+    "translation": "雷明顿700 枪管 - 12英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_barrel_12_sawed_bull",
+    "original": "Remington 700 Barrel - 12 inch Heavy",
+    "translation": "雷明顿700 枪管 - 12英寸重型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_barrel_12_sawed_bull_chrome",
+    "original": "Remington 700 Barrel - 12 inch Heavy Sawed Off Stainless",
+    "translation": "雷明顿700 枪管 - 12英寸重型锯短不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_barrel_12_sawed_chrome",
+    "original": "Remington 700 Barrel - 12 inch Sawed Off Stainless",
+    "translation": "雷明顿700 枪管 - 12英寸锯短不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_barrel_165",
+    "original": "Remington 700 Barrel - 16.5 inch",
+    "translation": "雷明顿700 枪管 - 16.5英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_barrel_165_bull",
+    "original": "Remington 700 Barrel - 16.5 inch Heavy",
+    "translation": "雷明顿700 枪管 - 16.5英寸重型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_barrel_18",
+    "original": "Remington 700 Barrel - 18 inch",
+    "translation": "雷明顿700 枪管 - 18英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_barrel_20",
+    "original": "Remington 700 Barrel - 20 inch",
+    "translation": "雷明顿700 枪管 - 20英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_barrel_20_bull",
+    "original": "Remington 700 Barrel - 20 inch Heavy",
+    "translation": "雷明顿700 枪管 - 20英寸重型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_barrel_20_bull_chrome",
+    "original": "Remington 700 Barrel - 20 inch Heavy Stainless",
+    "translation": "雷明顿700 枪管 - 20英寸重型不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_barrel_22",
+    "original": "Remington 700 Barrel - 22 inch",
+    "translation": "雷明顿700 枪管 - 22英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_barrel_22_chrome",
+    "original": "Remington 700 Barrel - 22 inch Stainless",
+    "translation": "雷明顿700 枪管 - 22英寸不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_barrel_24",
+    "original": "Remington 700 Barrel - 24 inch",
+    "translation": "雷明顿700 枪管 - 24英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_barrel_24_bull",
+    "original": "Remington 700 Barrel - 24 inch Heavy",
+    "translation": "雷明顿700 枪管 - 24英寸重型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_barrel_26",
+    "original": "Remington 700 Barrel - 26 inch",
+    "translation": "雷明顿700 枪管 - 26英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_receiver_black",
+    "original": "Remington 700 Receiver ",
+    "translation": "雷明顿700 机匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_receiver_chrome",
+    "original": "Remington 700 Receiver - Stainless",
+    "translation": "雷明顿700 机匣 - 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_stock_full_black",
+    "original": "Remington 700 Stock - Polymer",
+    "translation": "雷明顿700 枪托 - 聚合物",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_stock_full_camo",
+    "original": "Remington 700 Stock - Camouflage",
+    "translation": "雷明顿700 枪托 - 迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_stock_full_classic",
+    "original": "Remington 700 Stock - Classic",
+    "translation": "雷明顿700 枪托 - 经典款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_stock_full_wood",
+    "original": "Remington 700 Stock - Wooden",
+    "translation": "雷明顿700 枪托 - 木质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_stock_sawed_black",
+    "original": "Remington 700 Stock - Sawed Off Polymer",
+    "translation": "雷明顿700 枪托 - 锯短聚合物",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_stock_sawed_camo",
+    "original": "Remington 700 Stock - Sawed Off Camouflage",
+    "translation": "雷明顿700 枪托 - 锯短迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_stock_sawed_classic",
+    "original": "Remington 700 Stock - Sawed Off Classic",
+    "translation": "雷明顿700 枪托 - 锯短经典款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_stock_sawed_wood",
+    "original": "Remington 700 Stock - Sawed Off Wooden",
+    "translation": "雷明顿700 枪托 - 锯短木质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_triggergroup_black",
+    "original": "Remington 700 Triggergroup ",
+    "translation": "雷明顿700 扳机组",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem700_triggergroup_chrome",
+    "original": "Remington 700 Triggergroup - Stainless",
+    "translation": "雷明顿700 扳机组 - 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_barrel_125",
+    "original": "Remington 870 Barrel - 12.5 inch",
+    "translation": "雷明顿870 枪管 - 12.5英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_barrel_125_sawed",
+    "original": "Remington 870 Barrel - 12.5 inch Sawed Off",
+    "translation": "雷明顿870 枪管 - 12.5英寸锯短",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_barrel_125_sawed_chrome",
+    "original": "Remington 870 Barrel - 12.5 inch Sawed Off Stainless",
+    "translation": "雷明顿870 枪管 - 12.5英寸锯短不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_barrel_14",
+    "original": "Remington 870 Barrel - 14 inch",
+    "translation": "雷明顿870 枪管 - 14英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_barrel_18",
+    "original": "Remington 870 Barrel - 18 inch",
+    "translation": "雷明顿870 枪管 - 18英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_barrel_185",
+    "original": "Remington 870 Barrel - 18.5 inch",
+    "translation": "雷明顿870 枪管 - 18.5英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_barrel_185_chrome",
+    "original": "Remington 870 Barrel - 18.5 inch Stainless",
+    "translation": "雷明顿870 枪管 - 18.5英寸不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_barrel_20",
+    "original": "Remington 870 Barrel - 20 inch",
+    "translation": "雷明顿870 枪管 - 20英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_barrel_24",
+    "original": "Remington 870 Barrel - 24 inch",
+    "translation": "雷明顿870 枪管 - 24英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_barrel_26_ribbed",
+    "original": "Remington 870 Barrel - 26 inch Ribbed",
+    "translation": "雷明顿870 枪管 - 26英寸带肋条",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_barrel_28",
+    "original": "Remington 870 Barrel - 28 inch",
+    "translation": "雷明顿870 枪管 - 28英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_barrel_30",
+    "original": "Remington 870 Barrel - 30 inch",
+    "translation": "雷明顿870 枪管 - 30英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_barrel_65",
+    "original": "Remington 870 Barrel - 6.5 inch",
+    "translation": "雷明顿870 枪管 - 6.5英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_forend_flashlight",
+    "original": "Remington 870 Forend - Surfire Flashlight",
+    "translation": "雷明顿870 前护木 - 神火手电筒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_forend_hunting",
+    "original": "Remington 870 Forend - Hunting",
+    "translation": "雷明顿870 前护木 - 狩猎款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_forend_pistol",
+    "original": "Remington 870 Forend - Pistol Grip",
+    "translation": "雷明顿870 前护木 - 手枪式握把",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_forend_round_black",
+    "original": "Remington 870 Forend - Polymer",
+    "translation": "雷明顿870 前护木 - 聚合物",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_forend_round_wood",
+    "original": "Remington 870 Forend - Wooden",
+    "translation": "雷明顿870 前护木 - 木质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_forend_shorty",
+    "original": "Remington 870 Forend - Custom Shorty",
+    "translation": "雷明顿870 前护木 - 定制短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_mag_extension_1",
+    "original": "Remington 870 Mag Extension - 1",
+    "translation": "雷明顿870 弹匣扩展 - 1",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_mag_extension_2",
+    "original": "Remington 870 Mag Extension - 2",
+    "translation": "雷明顿870 弹匣扩展 - 2",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_mag_extension_2_chrome",
+    "original": "Remington 870 Mag Extension - 2 Stainless",
+    "translation": "雷明顿870 弹匣扩展 - 2 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_mag_extension_3",
+    "original": "Remington 870 Mag Extension - 3",
+    "translation": "雷明顿870 弹匣扩展 - 3",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_receiver_black",
+    "original": "Remington 870 Receiver ",
+    "translation": "雷明顿870 机匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_receiver_chrome",
+    "original": "Remington 870 Receiver - Stainless",
+    "translation": "雷明顿870 机匣 - 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_stock_full_black",
+    "original": "Remington 870 Stock - Polymer",
+    "translation": "雷明顿870 枪托 - 聚合物",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_stock_full_wood",
+    "original": "Remington 870 Stock - Wooden",
+    "translation": "雷明顿870 枪托 - 木质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_stock_pistol",
+    "original": "Remington 870 Stock - Pistol Grip",
+    "translation": "雷明顿870 枪托 - 手枪式握把",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_stock_pistol_buttstock",
+    "original": "Remington 870 Stock - Tactical",
+    "translation": "雷明顿870 枪托 - 战术型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_stock_pistol_side_extended",
+    "original": "Remington 870 Stock - Butler Creek",
+    "translation": "雷明顿870 枪托 - 巴特勒溪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_stock_pistol_side_retracted",
+    "original": "Remington 870 Stock - Butler Creek",
+    "translation": "雷明顿870 枪托 - 巴特勒溪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_stock_pistol_top_extended",
+    "original": "Remington 870 Stock - Top Folding",
+    "translation": "雷明顿870 枪托 - 顶部折叠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_stock_pistol_top_retracted",
+    "original": "Remington 870 Stock - Top Folding",
+    "translation": "雷明顿870 枪托 - 顶部折叠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_stock_sawed_black",
+    "original": "Remington 870 Stock - Sawed Off Polymer",
+    "translation": "雷明顿870 枪托 - 锯短聚合物",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_stock_sawed_wood",
+    "original": "Remington 870 Stock - Sawed Off Wooden",
+    "translation": "雷明顿870 枪托 - 锯短木质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_triggergroup_black",
+    "original": "Remington 870 Triggergroup ",
+    "translation": "雷明顿870 扳机组",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_tube_mag_2",
+    "original": "Remington 870 Mag Tube - 2",
+    "translation": "雷明顿870 弹管 - 2发",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_tube_mag_4",
+    "original": "Remington 870 Mag Tube - 4",
+    "translation": "雷明顿870 弹管 - 4发",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_rem870_tube_mag_4_chrome",
+    "original": "Remington 870 Mag Tube - 4 Stainless",
+    "translation": "雷明顿870 弹管 - 4发 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_scraps_barrel",
+    "original": "Barrel Scraps",
+    "translation": "枪管废料",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_sight_ar15_carryhandle",
+    "original": "AR15 Sight - Carryhandle",
+    "translation": "AR15 瞄具 - 提把式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_sight_lr300_iron",
+    "original": "AR15 Sight - Custom Iron",
+    "translation": "AR15 瞄具 - 定制机械瞄具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_sight_m16a2e2_carryhandle",
+    "original": "AR15 Sight - Prototype Carryhandle",
+    "translation": "AR15 瞄具 - 原型提把",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_stock_pistol_93r",
+    "original": "Pistol Stock - Wire",
+    "translation": "手枪枪托 - 线框式",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_stock_pistol_wood_classic",
+    "original": "Pistol Stock - Classic",
+    "translation": "手枪枪托 - 经典木质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_sw_revolver_sight_iron",
+    "original": "Revolver Iron Sight ",
+    "translation": "转轮手枪机械瞄具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_barrel_25_black",
+    "original": "SW M10 Barrel - 2.5 inch",
+    "translation": "史密斯威森M10 枪管 - 2.5英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_barrel_2_black",
+    "original": "SW M10 Barrel - 2 inch",
+    "translation": "史密斯威森M10 枪管 - 2英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_barrel_2_chrome",
+    "original": "SW M10 Barrel - 2 inch Stainless",
+    "translation": "史密斯威森M10 枪管 - 2英寸不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_barrel_3_black",
+    "original": "SW M10 Barrel - 3 inch",
+    "translation": "史密斯威森M10 枪管 - 3英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_barrel_4_black",
+    "original": "SW M10 Barrel - 4 inch",
+    "translation": "史密斯威森M10 枪管 - 4英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_barrel_4_bull_black",
+    "original": "SW M10 Barrel - 4 inch Heavy",
+    "translation": "史密斯威森M10 枪管 - 4英寸重型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_barrel_4_m15_black",
+    "original": "SW M10 Barrel - 4 inch M15",
+    "translation": "史密斯威森M10 枪管 - 4英寸 M15型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_barrel_4_m15_chrome",
+    "original": "SW M10 Barrel - 4 inch M15 Stainless",
+    "translation": "史密斯威森M10 枪管 - 4英寸 M15型不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_barrel_5_black",
+    "original": "SW M10 Barrel - 5 inch",
+    "translation": "史密斯威森M10 枪管 - 5英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_barrel_6_m15_black",
+    "original": "SW M10 Barrel - 6 inch M15",
+    "translation": "史密斯威森M10 枪管 - 6英寸 M15型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_barrel_6_m15_chrome",
+    "original": "SW M10 Barrel - 6 inch M15 Stainless",
+    "translation": "史密斯威森M10 枪管 - 6英寸 M15型不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_barrel_6_mp_black",
+    "original": "SW M10 Barrel - 6 inch",
+    "translation": "史密斯威森M10 枪管 - 6英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_barrel_875_m14_black",
+    "original": "SW M10 Barrel - 8.75 inch",
+    "translation": "史密斯威森M10 枪管 - 8.75英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_cylinder_6_black",
+    "original": "SW M10 Cylinder ",
+    "translation": "史密斯威森M10 转轮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_cylinder_6_chrome",
+    "original": "SW M10 Cylinder - Stainless",
+    "translation": "史密斯威森M10 转轮 - 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_cylinder_6_short_black",
+    "original": "SW M10 Cylinder - Shortened",
+    "translation": "史密斯威森M10 转轮 - 缩短型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_cylinder_6_short_chrome",
+    "original": "SW M10 Cylinder - Shortened Stainless",
+    "translation": "史密斯威森M10 转轮 - 缩短型不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_grip_large_black",
+    "original": "SW M10 Grip - Custom Polymer",
+    "translation": "史密斯威森M10 握把 - 定制聚合物",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_grip_large_wood",
+    "original": "SW M10 Grip - Custom Wooden",
+    "translation": "史密斯威森M10 握把 - 定制木质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_grip_mp_black",
+    "original": "SW M10 Grip - Vintage M&P",
+    "translation": "史密斯威森M10 握把 - 复古军警型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_grip_mp_wood",
+    "original": "SW M10 Grip - M&P",
+    "translation": "史密斯威森M10 握把 - 军警型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_grip_regular_black",
+    "original": "SW M10 Grip - Polymer",
+    "translation": "史密斯威森M10 握把 - 聚合物",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_grip_regular_wood",
+    "original": "SW M10 Grip - Wooden",
+    "translation": "史密斯威森M10 握把 - 木质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_receiver_black",
+    "original": "SW M10 Receiver ",
+    "translation": "史密斯威森M10 套筒座",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_receiver_chrome",
+    "original": "SW M10 Receiver - Stainless",
+    "translation": "史密斯威森M10 套筒座 - 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_triggergroup",
+    "original": "SW M10 Triggergroup ",
+    "translation": "史密斯威森M10 扳机组",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm10_triggergroup_mp",
+    "original": "SW M10 Triggergroup - Classic",
+    "translation": "史密斯威森M10 扳机组 - 经典款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm29_barrel_10625_black",
+    "original": "SW M29 Barrel - 10.625 inch",
+    "translation": "史密斯威森M29 枪管 - 10.625英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm29_barrel_3_black",
+    "original": "SW M29 Barrel - 3 inch",
+    "translation": "史密斯威森M29 枪管 - 3英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm29_barrel_3_chrome",
+    "original": "SW M29 Barrel - 3 inch Stainless",
+    "translation": "史密斯威森M29 枪管 - 3英寸不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm29_barrel_4_black",
+    "original": "SW M29 Barrel - 4 inch",
+    "translation": "史密斯威森M29 枪管 - 4英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm29_barrel_4_chrome",
+    "original": "SW M29 Barrel - 4 inch Stainless",
+    "translation": "史密斯威森M29 枪管 - 4英寸不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm29_barrel_5_black",
+    "original": "SW M29 Barrel - 5 inch",
+    "translation": "史密斯威森M29 枪管 - 5英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm29_barrel_5_underlug_chrome",
+    "original": "SW M29 Barrel - 5 inch Heavy Stainless",
+    "translation": "史密斯威森M29 枪管 - 5英寸重型不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm29_barrel_65_black",
+    "original": "SW M29 Barrel - 6.5 inch",
+    "translation": "史密斯威森M29 枪管 - 6.5英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm29_barrel_6_black",
+    "original": "SW M29 Barrel - 6 inch",
+    "translation": "史密斯威森M29 枪管 - 6英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm29_barrel_6_chrome",
+    "original": "SW M29 Barrel - 6 inch Stainless",
+    "translation": "史密斯威森M29 枪管 - 6英寸不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm29_barrel_6_underlug_black",
+    "original": "SW M29 Barrel - 6 inch Heavy",
+    "translation": "史密斯威森M29 枪管 - 6英寸重型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm29_barrel_8375_black",
+    "original": "SW M29 Barrel - 8.375 inch",
+    "translation": "史密斯威森M29 枪管 - 8.375英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm29_barrel_8375_chrome",
+    "original": "SW M29 Barrel - 8.375 inch Stainless",
+    "translation": "史密斯威森M29 枪管 - 8.375英寸不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm29_cylinder_6_black",
+    "original": "SW M29 Cylinder ",
+    "translation": "史密斯威森M29 转轮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm29_cylinder_6_chrome",
+    "original": "SW M29 Cylinder - Stainless",
+    "translation": "史密斯威森M29 转轮 - 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm29_cylinder_6_short_black",
+    "original": "SW M29 Cylinder - Shortened",
+    "translation": "史密斯威森M29 转轮 - 缩短型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm29_cylinder_6_short_chrome",
+    "original": "SW M29 Cylinder - Shortened Stainless",
+    "translation": "史密斯威森M29 转轮 - 缩短型不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm29_grip_custom_black",
+    "original": "SW M29 Grip - Custom",
+    "translation": "史密斯威森M29 握把 - 定制款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm29_grip_regular_black",
+    "original": "SW M29 Grip - Polymer",
+    "translation": "史密斯威森M29 握把 - 聚合物",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm29_grip_regular_wood",
+    "original": "SW M29 Grip - Wooden",
+    "translation": "史密斯威森M29 握把 - 木质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm29_grip_small_wood",
+    "original": "SW M29 Grip - Compact",
+    "translation": "史密斯威森M29 握把 - 紧凑型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm29_receiver_black",
+    "original": "SW M29 Receiver ",
+    "translation": "史密斯威森M29 套筒座",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm29_receiver_chrome",
+    "original": "SW M29 Receiver - Stainless",
+    "translation": "史密斯威森M29 套筒座 - 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm29_triggergroup",
+    "original": "SW M29 Triggergroup ",
+    "translation": "史密斯威森M29 扳机组",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm36_barrel_2_black",
+    "original": "SW M36 Barrel - 2 inch",
+    "translation": "史密斯威森M36 枪管 - 2英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm36_barrel_2_chrome",
+    "original": "SW M36 Barrel - 2 inch Stainless",
+    "translation": "史密斯威森M36 枪管 - 2英寸不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm36_barrel_3_black",
+    "original": "SW M36 Barrel - 3 inch",
+    "translation": "史密斯威森M36 枪管 - 3英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm36_barrel_3_chrome",
+    "original": "SW M36 Barrel - 3 inch Stainless",
+    "translation": "史密斯威森M36 枪管 - 3英寸不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm36_cylinder_5_black",
+    "original": "SW M36 Cylinder ",
+    "translation": "史密斯威森M36 转轮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm36_cylinder_5_chrome",
+    "original": "SW M36 Cylinder - Stainless",
+    "translation": "史密斯威森M36 转轮 - 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm36_grip_large_black",
+    "original": "SW M36 Grip - Custom",
+    "translation": "史密斯威森M36 握把 - 定制款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm36_grip_regular_wood",
+    "original": "SW M36 Grip - Wooden",
+    "translation": "史密斯威森M36 握把 - 木质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm36_receiver_black",
+    "original": "SW M36 Receiver ",
+    "translation": "史密斯威森M36 套筒座",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm36_receiver_chrome",
+    "original": "SW M36 Receiver - Stainless",
+    "translation": "史密斯威森M36 套筒座 - 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_swm36_triggergroup",
+    "original": "SW M36 Triggergroup ",
+    "translation": "史密斯威森M36 扳机组",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm21_barrel_135_sawed",
+    "original": "Winchester m21 Barrel - 13.5 inch Sawed Off",
+    "translation": "温彻斯特M21 枪管 - 13.5英寸锯短",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm21_barrel_16_sawed",
+    "original": "Winchester m21 Barrel - 16 inch Sawed Off",
+    "translation": "温彻斯特M21 枪管 - 16英寸锯短",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm21_barrel_26",
+    "original": "Winchester m21 Barrel - 26 inch",
+    "translation": "温彻斯特M21 枪管 - 26英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm21_barrel_28",
+    "original": "Winchester m21 Barrel - 28 inch",
+    "translation": "温彻斯特M21 枪管 - 28英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm21_barrel_28_ribbed",
+    "original": "Winchester m21 Barrel - 28 inch Ribbed",
+    "translation": "温彻斯特M21 枪管 - 28英寸带肋条",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm21_barrel_30",
+    "original": "Winchester m21 Barrel - 30 inch",
+    "translation": "温彻斯特M21 枪管 - 30英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm21_barrel_32",
+    "original": "Winchester m21 Barrel - 32 inch",
+    "translation": "温彻斯特M21 枪管 - 32英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm21_forend_hunting",
+    "original": "Winchester m21 Forend - Hunting",
+    "translation": "温彻斯特M21 前护木 - 狩猎款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm21_forend_small",
+    "original": "Winchester m21 Forend - Classic",
+    "translation": "温彻斯特M21 前护木 - 经典款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm21_receiver_black",
+    "original": "Winchester m21 Receiver ",
+    "translation": "温彻斯特M21 机匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm21_stock_full_wood",
+    "original": "Winchester m21 Stock - Wooden",
+    "translation": "温彻斯特M21 枪托 - 木质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm21_stock_sawed_wood",
+    "original": "Winchester m21 Stock - Sawed Off Wooden",
+    "translation": "温彻斯特M21 枪托 - 锯短木质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm21_stock_straight_full_wood",
+    "original": "Winchester m21 Stock - Classic",
+    "translation": "温彻斯特M21 枪托 - 经典款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm21_stock_straight_sawed_wood",
+    "original": "Winchester m21 Stock - Classic Sawed Off",
+    "translation": "温彻斯特M21 枪托 - 经典款锯短",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm21_triggergroup_black",
+    "original": "Winchester m21 Triggergroup ",
+    "translation": "温彻斯特M21 扳机组",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm70_barrel_12_sawed",
+    "original": "Winchester m70 Barrel - 12 inch Sawed Off",
+    "translation": "温彻斯特M70 枪管 - 12英寸锯短",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm70_barrel_12_sawed_bull",
+    "original": "Winchester m70 Barrel - 12 inch Sawed Off",
+    "translation": "温彻斯特M70 枪管 - 12英寸锯短",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm70_barrel_12_sawed_bull_chrome",
+    "original": "Winchester m70 Barrel - 12 inch Sawed Off Heavy Stainless",
+    "translation": "温彻斯特M70 枪管 - 12英寸锯短重型不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm70_barrel_12_sawed_chrome",
+    "original": "Winchester m70 Barrel - 12 inch Sawed Off Stainless",
+    "translation": "温彻斯特M70 枪管 - 12英寸锯短不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm70_barrel_20",
+    "original": "Winchester m70 Barrel - 20 inch",
+    "translation": "温彻斯特M70 枪管 - 20英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm70_barrel_22",
+    "original": "Winchester m70 Barrel - 22 inch",
+    "translation": "温彻斯特M70 枪管 - 22英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm70_barrel_22_chrome",
+    "original": "Winchester m70 Barrel - 22 inch Stainless",
+    "translation": "温彻斯特M70 枪管 - 22英寸不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm70_barrel_24",
+    "original": "Winchester m70 Barrel - 24 inch",
+    "translation": "温彻斯特M70 枪管 - 24英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm70_barrel_24_bull",
+    "original": "Winchester m70 Barrel - 24 inch Heavy",
+    "translation": "温彻斯特M70 枪管 - 24英寸重型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm70_barrel_24_bull_chrome",
+    "original": "Winchester m70 Barrel - 24 inch Heavy Stainless",
+    "translation": "温彻斯特M70 枪管 - 24英寸重型不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm70_barrel_26",
+    "original": "Winchester m70 Barrel - 26 inch",
+    "translation": "温彻斯特M70 枪管 - 26英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm70_barrel_28",
+    "original": "Winchester m70 Barrel - 28 inch",
+    "translation": "温彻斯特M70 枪管 - 28英寸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm70_receiver_black",
+    "original": "Winchester m70 Receiver ",
+    "translation": "温彻斯特M70 机匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm70_receiver_chrome",
+    "original": "Winchester m70 Receiver - Stainless",
+    "translation": "温彻斯特M70 机匣 - 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm70_stock_full_black",
+    "original": "Winchester m70 Stock - Polymer",
+    "translation": "温彻斯特M70 枪托 - 聚合物",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm70_stock_full_fancy",
+    "original": "Winchester m70 Stock - Delux",
+    "translation": "温彻斯特M70 枪托 - 豪华款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm70_stock_full_wood",
+    "original": "Winchester m70 Stock - Wooden",
+    "translation": "温彻斯特M70 枪托 - 木质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm70_stock_sawed_black",
+    "original": "Winchester m70 Stock - Sawed Off Polymer",
+    "translation": "温彻斯特M70 枪托 - 锯短聚合物",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm70_stock_sawed_fancy",
+    "original": "Winchester m70 Stock - Delux Sawed Off",
+    "translation": "温彻斯特M70 枪托 - 豪华款锯短",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm70_stock_sawed_wood",
+    "original": "Winchester m70 Stock - Sawed Off Wooden",
+    "translation": "温彻斯特M70 枪托 - 锯短木质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm70_triggergroup_black",
+    "original": "Winchester m70 Triggergroup ",
+    "translation": "温彻斯特M70 扳机组",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.fr_winm70_triggergroup_chrome",
+    "original": "Winchester m70 Triggergroup - Stainless",
+    "translation": "温彻斯特M70 扳机组 - 不锈钢",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ModifyTriggerGroupFull",
+    "original": "Modify sear to full-auto",
+    "translation": "修改阻铁为全自动",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SawOffBarrelExtraShort",
+    "original": "Saw barrel down the the nub",
+    "translation": "将枪管锯至最短",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SawOffBarrelMid",
+    "original": "Saw Barrel down some",
+    "translation": "锯短部分枪管",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SawOffBarrelShort",
+    "original": "Saw off stock",
+    "translation": "锯短枪托",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SawOffStockShort",
+    "original": "Saw Off Stock Short",
+    "translation": "锯短枪托",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ShaveMagnesium",
+    "original": "Shave off magnesium",
+    "translation": "刮下镁屑",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ShaveMagnesiumRod",
+    "original": "Shave off magnesium",
+    "translation": "刮下镁屑",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Barrel",
+    "original": "A gun barrel. A longer barrel gives you more damage, longer range, and a reduces recoil more. The downside is it takes longer to get on target, so it's not idea of close quarters. Required for the gun to fire.",
+    "translation": "枪管。更长的枪管能提供更高伤害、更远射程和更好的后坐力控制。缺点是指向目标需要更长时间，因此不适用于近距离战斗。枪支发射的必需部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BarrelSawed",
+    "original": "A sawed off- A legally FFA modified gun barrel. A longer barrel gives you more damage, longer range, and a reduces recoil more. The downside is it takes longer to get on target, so it's not idea of close quarters. Required for the gun to fire.",
+    "translation": "锯短枪管 - 经FFA合法改装的枪管。更长的枪管能提供更高伤害、更远射程和更好的后坐力控制。缺点是指向目标需要更长时间，因此不适用于近距离战斗。枪支发射的必需部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BarrelWithSights",
+    "original": "A gun barrel, including the front sights. A longer barrel gives you more damage, greater sight range, longer range, and a reduces recoil more. The downside is it takes longer to get on target, so it's not idea of close quarters. Required for the gun to fire.",
+    "translation": "带准星的枪管。更长的枪管能提供更高伤害、更远瞄准距离、更远射程和更好的后坐力控制。缺点是指向目标需要更长时间，因此不适用于近距离战斗。枪支发射的必需部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Compensator45",
+    "original": "Reduces weapon recoil. Fits most .45 caliber handguns.",
+    "translation": "减少武器后坐力。适用于大多数.45口径手枪。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Compensator9mm",
+    "original": "Reduces weapon recoil. Fits most 9mm handguns.",
+    "translation": "减少武器后坐力。适用于大多数9毫米手枪。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_CompensatorAuto9",
+    "original": "A custom compensator for the Beretta M9. Think you could outsmart a bullet?",
+    "translation": "伯莱塔M9定制补偿器。你以为你能比子弹更聪明吗？",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_CompensatorGeneric",
+    "original": "Reduces weapon recoil.",
+    "translation": "减少武器后坐力。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_CylinderFull",
+    "original": "A revolver cylinder, required for the gun to fire.",
+    "translation": "转轮手枪弹巢，枪支发射的必需部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_CylinderShort",
+    "original": "A revolver cylinder, with a shortened extractor rod to fit very compact barrels. Required for the gun to fire.",
+    "translation": "转轮手枪弹巢，带有缩短的退壳杆以适配紧凑枪管。枪支发射的必需部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Error",
+    "original": "You shouldn't be seeing this, oops!",
+    "translation": "你不应该看到这个，哎呀！",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ExtendedTube",
+    "original": "An extension for a tube magazine.",
+    "translation": "管状弹匣的扩展部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FlashHider",
+    "original": "A flash hider that fits on threaded barrels.",
+    "translation": "适用于螺纹枪管的消焰器。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Foregrip93R",
+    "original": "A front mounted grip for the Beretta 93R to help control recoil. You can fold it up when not in use to take up less space.",
+    "translation": "伯莱塔93R的前握把，有助于控制后坐力。不使用时可以折叠以节省空间。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ForendGeneric",
+    "original": "Protective furniture that covers the barrel. You can shoot without it, but it's not recommended!",
+    "translation": "保护枪管的护木。没有它也能射击，但不推荐！",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ForendPump",
+    "original": "A forend that lets you to rack the gun. You can slowly shoot without it, but it's not recommended!",
+    "translation": "用于泵动上膛的前护木。没有它也能缓慢射击，但不推荐！",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ForendPumpFlashlight",
+    "original": "A forend that lets you to rack the gun and has an integrated flashlight, for when you need some light on the subject.",
+    "translation": "带集成手电筒的前护木，可用于泵动上膛并在需要照明时提供光源。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ForendRifleFlashlight",
+    "original": "A forend that has an integrated flashlight, for when you need some light on the subject.",
+    "translation": "带集成手电筒的前护木，在需要照明时提供光源。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HeavyBarrel",
+    "original": "A heavy gun barrel. A longer barrel gives you more damage, longer range, and a reduces recoil more. The thicker barrel reduces it further. The downside is it takes longer to get on target, so it's not idea of close quarters. Required for the gun to fire.",
+    "translation": "重型枪管。更长的枪管能提供更高伤害、更远射程和更好的后坐力控制。加厚管壁能进一步减少后坐力。缺点是指向目标需要更长时间，因此不适用于近距离战斗。枪支发射的必需部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HeavyBarrelSawed",
+    "original": "A heavy sawed off- A legally FFA modified gun barrel. A longer barrel gives you more damage, longer range, and a reduces recoil more. The thicker barrel reduces it further. The downside is it takes longer to get on target, so it's not idea of close quarters. Required for the gun to fire.",
+    "translation": "重型锯短枪管 - 经FFA合法改装的枪管。更长的枪管能提供更高伤害、更远射程和更好的后坐力控制。加厚管壁能进一步减少后坐力。缺点是指向目标需要更长时间，因此不适用于近距离战斗。枪支发射的必需部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HeavyBarrelWithSights",
+    "original": "A heavy gun barrel, including the front sights. A longer barrel gives you more damage, greater sight range, longer range, and a reduces recoil more. The thicker barrel reduces it further. The downside is it takes longer to get on target, so it's not idea of close quarters. Required for the gun to fire.",
+    "translation": "带准星的重型枪管。更长的枪管能提供更高伤害、更远瞄准距离、更远射程和更好的后坐力控制。加厚管壁能进一步减少后坐力。缺点是指向目标需要更长时间，因此不适用于近距离战斗。枪支发射的必需部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_LaserLs45",
+    "original": "A weaver mounted laser sight. Only weighs one pound, just needs two 9v batteries, and lasts an unprecidented 10 minutes! Cutting edge technology!",
+    "translation": "皮卡汀尼导轨安装的激光瞄具。仅重一磅，只需两节9V电池，续航时间长达10分钟！尖端科技！",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_LaserTerminator",
+    "original": " A frame mounted LPC T-1000 laser sight. Get ready to terminate some targets!",
+    "translation": "底架安装的LPC T-1000激光瞄具。准备终结目标吧！",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_PistolGripAuto9",
+    "original": "Custom grips for the Beretta M9. I'd buy that for a dollar!",
+    "translation": "伯莱塔M9定制握把。一块钱我就买！",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_PistolGripCustom",
+    "original": "Custom grips for a pistol, for that couch warrior look!",
+    "translation": "手枪定制握把，打造沙发战士造型！",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_PistolGripPolymer",
+    "original": "Polymer grips for a pistol, for that modern look!",
+    "translation": "手枪聚合物握把，呈现现代风格！",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_PistolGripWood",
+    "original": "Wooden grips for a pistol, for that classic look!",
+    "translation": "手枪木质握把，展现经典风格！",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_PistolLight",
+    "original": "A tactical flashlight that fits most semi-automatic pistols.",
+    "translation": "适用于大多数半自动手枪的战术手电筒。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_RifleGripCustom",
+    "original": "A custom grip, for that couch warrior look!",
+    "translation": "定制握把，打造沙发战士造型！",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_RifleGripPolymer",
+    "original": "A polymer grip, for that modern look!",
+    "translation": "聚合物握把，呈现现代风格！",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_RifleGripWood",
+    "original": "A wooden grip, for that modern look!",
+    "translation": "木质握把，展现经典风格！",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Scope2x",
+    "original": "A weaver mounted scope with 2x magnification.",
+    "translation": "皮卡汀尼导轨安装的2倍放大瞄准镜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Scope4x",
+    "original": "A weaver mounted scope with 4x magnification.",
+    "translation": "皮卡汀尼导轨安装的4倍放大瞄准镜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Scope8x",
+    "original": "A weaver mounted scope with 8x magnification.",
+    "translation": "皮卡汀尼导轨安装的8倍放大瞄准镜。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ScopeAimpoint5000",
+    "original": "A weaver mounted red dot sight. Top of the line, and used by Special Forces!",
+    "translation": "皮卡汀尼导轨安装的红点瞄具。顶级产品，特种部队使用！",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ShotgunHeatshield",
+    "original": "A heatshield that fits most popular shotgun barrels. It makes it quicker to reload, since you don't need to worry about burns from a hot barrel.",
+    "translation": "适用于大多数流行霰弹枪枪管的隔热罩。使装弹更快，因为无需担心被炽热枪管烫伤。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SideSaddleAmmo",
+    "original": "A side saddle that holds ammunition closer to the magazine, making it quicker to reload. Mounts on the side of the receiver.",
+    "translation": "侧鞍弹药架，将弹药放置在更靠近弹匣的位置，使装弹更快。安装在机匣侧面。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SightTarget",
+    "original": "Target shooting sights. Makes it easier to hit more distant targets, takes longer to aim at closer range.",
+    "translation": "靶射击瞄具。使击中更远目标更容易，但在近距离瞄准需要更长时间。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SightTargetAuto9",
+    "original": "Custom sights for the Beretta M9. For when you really need to fire someone.",
+    "translation": "伯莱塔M9定制瞄具。用于当你真的需要解雇某人时。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SightWeaverCarryhandle",
+    "original": "A carryhandle with intigrated sights. Mounts on weaver rails.",
+    "translation": "带集成瞄具的提把。安装在皮卡汀尼导轨上。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SightWeaverIron",
+    "original": "Custom iron sights that mount on weaver rails.",
+    "translation": "安装在皮卡汀尼导轨上的定制机械瞄具。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_StockGeneric",
+    "original": "A more solid stock reduces recoil and the time to zero in on a target.",
+    "translation": "更坚固的枪托能减少后坐力和瞄准目标所需时间。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_StockGenericFolding",
+    "original": "A stock that can be folded or collapsed to reduce space, but increase recoil and the time to get on target.",
+    "translation": "可折叠或收缩的枪托以节省空间，但会增加后坐力和瞄准目标所需时间。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_StockGenericSawed",
+    "original": "A sawed off- A legally FFA modified weapon stock. Not as good as a folding stock, but in close quarters, it's better than a musket! Makes it difficult to get on target quickly.",
+    "translation": "锯短枪托 - 经FFA合法改装的武器枪托。虽不如折叠托，但在近距离战斗中比老式火枪强！使快速瞄准目标变得困难。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_StockPistol93R",
+    "original": "An small stock designed for the Beretta 93R pistol. It folds when removed, saving space. Somehow, it fits on most handguns.",
+    "translation": "为伯莱塔93R手枪设计的小型枪托。拆卸时可折叠以节省空间。不知何故，它适用于大多数手枪。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_StockPistolWW2",
+    "original": "An old pistol stock from WW2, they often doubled as a holster. Somehow, it fits on most handguns.",
+    "translation": "二战时期的旧手枪托，通常兼作枪套。不知何故，它适用于大多数手枪。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Suppressor45",
+    "original": "Reduces the decibles to JUST loud enough to cause hearing damage on repeated use. Fits most .45 caliber weapons with a threaded barrel.",
+    "translation": "将分贝降低至刚好在重复使用时足以造成听力损伤的程度。适用于大多数带螺纹枪管的.45口径武器。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Suppressor556",
+    "original": "Reduces the decibles to JUST loud enough to cause hearing damage on repeated use. Fits most 5.56mm and .223 caliber weapons with a threaded barrel.",
+    "translation": "将分贝降低至刚好在重复使用时足以造成听力损伤的程度。适用于大多数带螺纹枪管的5.56毫米和.223口径武器。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Suppressor9mm",
+    "original": "Reduces the decibles to JUST loud enough to cause hearing damage on repeated use. Fits most 9mm weapons with a threaded barrel.",
+    "translation": "将分贝降低至刚好在重复使用时足以造成听力损伤的程度。适用于大多数带螺纹枪管的9毫米武器。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SuppressorAllen",
+    "original": "A custom suppressor that reduces the decibles to JUST loud enough to cause hearing damage on repeated use. Fits the full length M16A2 and XM4 barrels.",
+    "translation": "定制消音器，将分贝降低至刚好在重复使用时足以造成听力损伤的程度。适用于全长M16A2和XM4枪管。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_TriggerGroupBolt",
+    "original": "A bolt action trigger group. Consists of the trigger and bolt assembly. Required for the gun to fire.",
+    "translation": "栓动扳机组。包含扳机和枪栓组件。枪支发射的必需部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_TriggerGroupBreak",
+    "original": "A break action trigger group. Consists of the trigger, hammer, sear, and some springs. Required for the gun to fire.",
+    "translation": "撅把式扳机组。包含扳机、击锤、阻铁和一些弹簧。枪支发射的必需部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_TriggerGroupModdedFull",
+    "original": "A modified semi-auto trigger group converted to full-auto. Consists of the trigger, hammer, full auto sear, safety and some springs, some of them filed down! Make sure to file off the serial number to go with it! Required for the gun to fire.",
+    "translation": "改装半自动扳机组转换为全自动。包含扳机、击锤、全自动阻铁、保险和一些弹簧，其中一些被锉平！记得把序列号也锉掉！枪支发射的必需部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_TriggerGroupPump",
+    "original": "A pump action trigger group. Consists of the trigger, hammer, sear, and some springs. Required for the gun to fire.",
+    "translation": "泵动扳机组。包含扳机、击锤、阻铁和一些弹簧。枪支发射的必需部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_TriggerGroupRevolverDouble",
+    "original": "A double action trigger group, consisting of the trigger, hammer, sear, and some springs. Required for the gun to fire.",
+    "translation": "双动扳机组，包含扳机、击锤、阻铁和一些弹簧。枪支发射的必需部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_TriggerGroupRevolverSingle",
+    "original": "A single action trigger group, which needs to be cocked before each shot. Consists of the trigger, hammer, sear, and some springs. Required for the gun to fire.",
+    "translation": "单动扳机组，每次射击前需要扳动击锤。包含扳机、击锤、阻铁和一些弹簧。枪支发射的必需部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_TriggerGroupSingle",
+    "original": "Gives the weapon safe and semi-auto settings. Consists of the trigger, hammer, sear, safety and some springs. Required for the gun to fire.",
+    "translation": "提供武器安全和半自动模式。包含扳机、击锤、阻铁、保险和一些弹簧。枪支发射的必需部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_TriggerGroupSingleFull",
+    "original": "Gives the weapon safe, semi and full-auto settings. Consists of the trigger, hammer, full auto sear, safety and some springs. Required for the gun to fire.",
+    "translation": "提供武器安全、半自动和全自动模式。包含扳机、击锤、全自动阻铁、保险和一些弹簧。枪支发射的必需部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_TriggerGroupStrikerBreak",
+    "original": "A break action trigger group. Consists of the trigger, striker, sear, and some springs. Required for the gun to fire.",
+    "translation": "撅把式击针扳机组。包含扳机、击针、阻铁和一些弹簧。枪支发射的必需部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_TriggerGroupStrikerModdedFull",
+    "original": "A modified semi-auto trigger group converted to full-auto. Consists of the trigger, striker, full auto sear, safety and some springs, some of them filed down! Make sure to file off the serial number to go with it! Required for the gun to fire.",
+    "translation": "改装半自动击针扳机组转换为全自动。包含扳机、击针、全自动阻铁、保险和一些弹簧，其中一些被锉平！记得把序列号也锉掉！枪支发射的必需部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_TriggerGroupStrikerPump",
+    "original": "A pump action trigger group. Consists of the trigger, striker, sear, and some springs. Required for the gun to fire.",
+    "translation": "泵动击针扳机组。包含扳机、击针、阻铁和一些弹簧。枪支发射的必需部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_TriggerGroupStrikerSingle",
+    "original": "Gives the weapon safe and semi-auto settings. Consists of the trigger, striker, sear, safety and some springs. Required for the gun to fire.",
+    "translation": "提供武器安全和半自动模式。包含扳机、击针、阻铁、保险和一些弹簧。枪支发射的必需部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_TriggerGroupStrikerSingleFull",
+    "original": "Gives the weapon safe, semi and full-auto settings. Consists of the trigger, striker, full auto sear, safety and some springs. Required for the gun to fire.",
+    "translation": "提供武器安全、半自动和全自动模式。包含扳机、击针、全自动阻铁、保险和一些弹簧。枪支发射的必需部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_TubeMag",
+    "original": "A tubular magazine, required for the gun to fire.",
+    "translation": "管状弹匣，枪支发射的必需部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_WeaverMount",
+    "original": "A weaver rail mount that fits on the receiver. You'll need this to mount most scopes.",
+    "translation": "安装在机匣上的皮卡汀尼导轨支架。安装大多数瞄准镜时需要此部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_WeaverMountCarryhandle",
+    "original": "A weaver rail mount that fits on the integrated carryhandle. You'll need this to mount most scopes.",
+    "translation": "安装在集成提把上的皮卡汀尼导轨支架。安装大多数瞄准镜时需要此部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_Barrel",
+    "original": "Barrel",
+    "translation": "枪管",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_BarrelAttachment",
+    "original": "Barrel Attachment",
+    "translation": "枪管附件",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_FixedMag",
+    "original": "Magazine",
+    "translation": "弹匣",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_Forend",
+    "original": "Forend",
+    "translation": "前护木",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_Grip",
+    "original": "Grip",
+    "translation": "握把",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_MagExtension",
+    "original": "Magazine Extension",
+    "translation": "弹匣扩展",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_Muzzle",
+    "original": "Muzzle Device",
+    "translation": "枪口装置",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_ReceiverAttachment",
+    "original": "Upper Attachment",
+    "translation": "上机匣附件",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_ReceiverLowerAttachment",
+    "original": "Lower Attachment",
+    "translation": "下机匣附件",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_Slide",
+    "original": "Slide",
+    "translation": "套筒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_SlideAttachment",
+    "original": "Slide Attachment",
+    "translation": "套筒附件",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_Stock",
+    "original": "Stock",
+    "translation": "枪托",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_TriggerGroup",
+    "original": "Trigger Group",
+    "translation": "扳机组",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_WeaverScope",
+    "original": "Weaver Mount",
+    "translation": "皮卡汀尼支架",
+    "stage": 1
+  },
+  {
+    "key": "Tooltup_Slide",
+    "original": "A slide for an automatic pistol. The longer the slide, the more recould reduction. The shorter the barrel, though, the quicker it is to get on target. Required for the gun to fire.",
+    "translation": "自动手枪套筒。套筒越长，后坐力减少越多。但枪管越短，指向目标越快。枪支发射的必需部件。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltup_SlideWithSights",
+    "original": "A slide for an automatic pistol, including the front sights. The longer the slide, the greater the sight range, and the more recould reduction. The shorter the barrel, though, the quicker it is to get on target. Required for the gun to fire.",
+    "translation": "带准星的自动手枪套筒。套筒越长，瞄准距离越远，后坐力减少越多。但枪管越短，指向目标越快。枪支发射的必需部件。",
+    "stage": 1
+  }
+]

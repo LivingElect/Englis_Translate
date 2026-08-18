@@ -1,0 +1,386 @@
+[
+  {
+    "key": "IGUI_VehicleName69mini",
+    "original": "'69 Mini",
+    "translation": "'69款Mini",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName69miniIJ",
+    "original": "Italian Job Mini",
+    "translation": "意大利任务Mini",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName69miniMrB",
+    "original": "MrBean's Mini",
+    "translation": "憨豆先生Mini",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName69miniPS",
+    "original": "Pitbull Special Mini",
+    "translation": "斗牛犬特别版Mini",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName69miniUnionJack",
+    "original": "Union Jack Mini",
+    "translation": "联合杰克Mini",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMINI69Roofrack",
+    "original": "Roofrack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMINI69Trunk",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniBumperFront0",
+    "original": "69 Mini Front Bumper Type 1",
+    "translation": "69款Mini前保险杠类型1",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniBumperFront1",
+    "original": "69 Mini Front Bumper Type 2",
+    "translation": "69款Mini前保险杠类型2",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniBumperFront2",
+    "original": "69 Mini Front Bumper Type 3",
+    "translation": "69款Mini前保险杠类型3",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniBumperRear0",
+    "original": "69 Mini Rear Bumper Type 1",
+    "translation": "69款Mini后保险杠类型1",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniBumperRear1",
+    "original": "69 Mini Rear Bumper Type 2",
+    "translation": "69款Mini后保险杠类型2",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniCrateOfTea",
+    "original": "Crate of Tea",
+    "translation": "板条箱装茶叶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniCrumpet",
+    "original": "Crumpet",
+    "translation": "英式松饼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniEngineDoor1",
+    "original": "69 Mini Hood",
+    "translation": "69款Mini引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniEngineDoorBelts1",
+    "original": "69 Mini Hood With Belts",
+    "translation": "69款Mini皮带加固引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniEngineDoorPitbull1",
+    "original": "69 Mini Pitbull Special Hood",
+    "translation": "69款Mini斗牛犬特别版引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniFrontDoor1",
+    "original": "69 Mini Front Door",
+    "translation": "69款Mini前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniFrontDoorArmor",
+    "original": "69 Mini Front Door Armor",
+    "translation": "69款Mini前车门装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniGoldBullions",
+    "original": "4 Gold Bullions",
+    "translation": "4根金条",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniMagazine",
+    "original": "69 Mini Auto Manual",
+    "translation": "69款Mini汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniMeatballBulldog",
+    "original": "Meatball the Bulldog",
+    "translation": "斗牛犬肉丸玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniMrBChair1",
+    "original": "69 Mini Roof Chair",
+    "translation": "69款Mini车顶座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniRearWindowArmor",
+    "original": "69 Mini Rear Window Armor",
+    "translation": "69款Mini后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniRearWindshield1",
+    "original": "69 Mini Rear Windshield",
+    "translation": "69款Mini后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniRoofrack1",
+    "original": "69 Mini Roofrack",
+    "translation": "69款Mini车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniRupertBear",
+    "original": "Rupert Bear",
+    "translation": "鲁珀特熊玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniSeatFront1",
+    "original": "69 Mini Front Seat",
+    "translation": "69款Mini前座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniSeatRear1",
+    "original": "69 Mini Rear Seat",
+    "translation": "69款Mini后座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniSideWindowFront1",
+    "original": "69 Mini Front Side Window",
+    "translation": "69款Mini前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniSideWindowRear1",
+    "original": "69 Mini Rear Side Window",
+    "translation": "69款Mini后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniTeaCrate",
+    "original": "Tea Crate",
+    "translation": "茶叶板条箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniTeddy",
+    "original": "Teddy",
+    "translation": "泰迪熊玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniTire1",
+    "original": "69 Mini Tire",
+    "translation": "69款Mini轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniTirePS1",
+    "original": "69 Mini Pitbull Special Tire",
+    "translation": "69款Mini斗牛犬特别版轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniTrunkDoor1",
+    "original": "69 Mini Trunk Lid",
+    "translation": "69款Mini后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniWindshield1",
+    "original": "69 Mini Windshield",
+    "translation": "69款Mini挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniWindshieldArmor",
+    "original": "69 Mini Windshield Armor",
+    "translation": "69款Mini挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.69miniWindshieldRearArmor",
+    "original": "69 Mini Rear Windshield Armor",
+    "translation": "69款Mini后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_69mini.MakeFrontBumper0",
+    "original": "Make 69 Mini Front Bumper Type 1",
+    "translation": "制造69款Mini前保险杠类型1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_69mini.MakeFrontBumper1",
+    "original": "Make 69 Mini Front Bumper Type 2",
+    "translation": "制造69款Mini前保险杠类型2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_69mini.MakeFrontBumper2",
+    "original": "Make 69 Mini Front Bumper Type 3",
+    "translation": "制造69款Mini前保险杠类型3",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_69mini.MakeFrontDoor",
+    "original": "Make 69 Mini Front Door",
+    "translation": "制造69款Mini前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_69mini.MakeFrontSeat",
+    "original": "Make 69 Mini Front Seat",
+    "translation": "制造69款Mini前座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_69mini.MakeFrontSideWindow",
+    "original": "Make 69 Mini Front Side Window",
+    "translation": "制造69款Mini前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_69mini.MakeFrontWindowArmor",
+    "original": "Make 69 Mini Front Window Armor",
+    "translation": "制造69款Mini前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_69mini.MakeFrontWindshield",
+    "original": "Make 69 Mini Front Windshield",
+    "translation": "制造69款Mini前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_69mini.MakeFrontWindshieldArmor",
+    "original": "Make 69 Mini Front Windshield Armor",
+    "translation": "制造69款Mini前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_69mini.MakeHood",
+    "original": "Make 69 Mini Hood",
+    "translation": "制造69款Mini引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_69mini.MakeRearBumper0",
+    "original": "Make 69 Mini Rear Bumper Type 1",
+    "translation": "制造69款Mini后保险杠类型1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_69mini.MakeRearBumper1",
+    "original": "Make 69 Mini Rear Bumper Type 2",
+    "translation": "制造69款Mini后保险杠类型2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_69mini.MakeRearSeat",
+    "original": "Make 69 Mini Rear Seat",
+    "translation": "制造69款Mini后座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_69mini.MakeRearSideWindow",
+    "original": "Make 69 Mini Rear Side Window",
+    "translation": "制造69款Mini后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_69mini.MakeRearWindowArmor",
+    "original": "Make 69 Mini Rear Window Armor",
+    "translation": "制造69款Mini后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_69mini.MakeRearWindshield",
+    "original": "Make 69 Mini Rear Windshield",
+    "translation": "制造69款Mini后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_69mini.MakeRearWindshieldArmor",
+    "original": "Make 69 Mini Rear Windshield Armor",
+    "translation": "制造69款Mini后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_69mini.MakeRoofrack",
+    "original": "Make 69 Mini Roofrack",
+    "translation": "制造69款Mini车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_69mini.MakeTire",
+    "original": "Make 69 Mini Tire",
+    "translation": "制造69款Mini轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_69mini.MakeTrunkLid",
+    "original": "Make 69 Mini Trunk Lid",
+    "translation": "制造69款Mini后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_69mini.OpenCrate",
+    "original": "Pry Open Tea Crate",
+    "translation": "撬开茶叶板条箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_69miniIJ.MakeHood",
+    "original": "Make 69 Mini Hood with Belts",
+    "translation": "制造69款Mini皮带加固引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_69miniPS1.MakeHood",
+    "original": "Make 69 Mini Pitbull Special Hood",
+    "translation": "制造69款Mini斗牛犬特别版引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_69miniPS1.MakeTire",
+    "original": "Make 69 Mini Pitbull Special Tire",
+    "translation": "制造69款Mini斗牛犬特别版轮胎",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Cooking",
+    "original": "Cooking",
+    "translation": "",
+    "stage": 0
+  }
+]

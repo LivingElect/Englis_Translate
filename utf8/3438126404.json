@@ -1,0 +1,224 @@
+[
+  {
+    "key": "ContextMenu_HighBeams",
+    "original": "Toggle High Beams",
+    "translation": "切换远光灯",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_HighBeamsTurnOff",
+    "original": "Turn High Beams Off",
+    "translation": "关闭远光灯",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_HighBeamsTurnOn",
+    "original": "Turn High Beams On",
+    "translation": "开启远光灯",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_NepHB_DebugMode",
+    "original": "Debug Mode",
+    "translation": "调试模式",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_NepHB_DebugMode_tooltip",
+    "original": "prints extra output to the console",
+    "translation": "在控制台输出额外信息",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_NepHB_RadialMenu",
+    "original": "Radial Menu",
+    "translation": "径向菜单",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_NepHB_RadialMenu_tooltip",
+    "original": "Adds high beams to the radial menu when in a vehicle",
+    "translation": "在车辆内将远光灯控制添加至径向菜单",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_NepHB_activationKey",
+    "original": "Keybind",
+    "translation": "按键绑定",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_NepHB_activationKey_tooltip",
+    "original": "Key to toggle high beams on/off",
+    "translation": "切换远光灯开/关的快捷键",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_NepHB_alwaysOn",
+    "original": "Always On",
+    "translation": "常亮模式",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_NepHB_alwaysOn_tooltip",
+    "original": "Headlights are automatically set to use high-beam mode",
+    "translation": "自动将前灯设置为远光模式",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_NepHB_fixHeadlights",
+    "original": "Ignore headlight condition",
+    "translation": "忽略车灯状态",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_NepHB_fixHeadlights_tooltip",
+    "original": "If enabled, when high beams are on bulb condition is ignored",
+    "translation": "启用后，远光灯开启时将忽略灯泡状态",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_NepHB_glowWhenHBOff",
+    "original": "360° normal lights",
+    "translation": "360°近光灯",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_NepHB_glowWhenHBOff_tooltip",
+    "original": "Allows you to use headlights to drive and normal lights to light up the immediate are when you need to get out/see behind.",
+    "translation": "允许同时使用行驶头灯和普通照明灯，便于下车/观察后方时照亮周边区域",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_NepHB_glowWhenHBOn",
+    "original": "360° HighBeams",
+    "translation": "360°远光灯",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_NepHB_glowWhenHBOn_tooltip",
+    "original": "Highbeams illuminate the car and immediate surroundings in all directions.",
+    "translation": "远光灯可全方位照亮车辆及周围环境",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_NepHB_intensityMult",
+    "original": "Intensity Multplier",
+    "translation": "光照强度倍数",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_NepHB_intensityMult_tooltip",
+    "original": "Default: 2.0. Blind everyone else with your poorly fitten aftermarket xenon bulbs!",
+    "translation": "默认值：2.0。用劣质改装氙气灯亮瞎其他所有人！",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_NepHB_lengthMult",
+    "original": "Length Multplier",
+    "translation": "光照长度倍数",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_NepHB_lengthMult_tooltip",
+    "original": "Default: 1.5.  Higher values may cause the car to flicker when moving fast.",
+    "translation": "默认值：1.5。数值过高可能导致车辆高速移动时灯光闪烁",
+    "stage": 1
+  },
+  {
+    "key": "UI_ChestHair",
+    "original": "======Original Text Missing====",
+    "translation": "体毛",
+    "stage": 2
+  },
+  {
+    "key": "UI_Muscle",
+    "original": "======Original Text Missing====",
+    "translation": "肌肉",
+    "stage": 2
+  },
+  {
+    "key": "UI_BodyHairGrowth",
+    "original": "======Original Text Missing====",
+    "translation": "体毛生长",
+    "stage": 2
+  },
+  {
+    "key": "UI_characreation_face",
+    "original": "======Original Text Missing====",
+    "translation": "面部",
+    "stage": 2
+  },
+  {
+    "key": "UI_characreation_bodydetail",
+    "original": "======Original Text Missing====",
+    "translation": "细节",
+    "stage": 2
+  },
+  {
+    "key": "UI_characreation_charapanel",
+    "original": "======Original Text Missing====",
+    "translation": "自定义外观",
+    "stage": 2
+  },
+  {
+    "key": "UI_characreation_appearance",
+    "original": "======Original Text Missing====",
+    "translation": "外观",
+    "stage": 2
+  },
+  {
+    "key": "UI_characreation_shave",
+    "original": "======Original Text Missing====",
+    "translation": "剃须",
+    "stage": 2
+  },
+  {
+    "key": "UI_characreation_facedisabled",
+    "original": "======Original Text Missing====",
+    "translation": "无法更改面部",
+    "stage": 2
+  },
+  {
+    "key": "UI_characreation_detailsdisabled",
+    "original": "======Original Text Missing====",
+    "translation": "无法更改细节",
+    "stage": 2
+  },
+  {
+    "key": "UI_shave_stubble_beard",
+    "original": "======Original Text Missing====",
+    "translation": "剃胡须",
+    "stage": 2
+  },
+  {
+    "key": "UI_shave_stubble_head",
+    "original": "======Original Text Missing====",
+    "translation": "剃头部胡茬",
+    "stage": 2
+  },
+  {
+    "key": "UI_shave_stubble_body",
+    "original": "======Original Text Missing====",
+    "translation": "剃体毛",
+    "stage": 2
+  },
+  {
+    "key": "UI_debug_add_stubble_beard",
+    "original": "======Original Text Missing====",
+    "translation": " (调试) 添加胡茬",
+    "stage": 2
+  },
+  {
+    "key": "UI_debug_add_stubble_head",
+    "original": "======Original Text Missing====",
+    "translation": " (调试) 添加头部胡茬",
+    "stage": 2
+  },
+  {
+    "key": "UI_debug_add_stubble_body",
+    "original": "======Original Text Missing====",
+    "translation": " (调试) 添加体毛",
+    "stage": 2
+  }
+]

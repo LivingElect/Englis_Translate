@@ -1,0 +1,422 @@
+[
+  {
+    "key": "ContextMenu_UGRClean",
+    "original": "Clean",
+    "translation": "清洁",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UGRDisassemble",
+    "original": "Disassemble",
+    "translation": "拆解",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UGRFull",
+    "original": "Full",
+    "translation": "满",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UGRNormal",
+    "original": "Normal",
+    "translation": "普通",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UGRNotSkilledEnough",
+    "original": "Need more skill in Firearms.",
+    "translation": "需要更高的枪械使用经验.",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UGRReassemble",
+    "original": "Reassemble",
+    "translation": "组装",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UGRRepair",
+    "original": "Repair",
+    "translation": "维修",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UGRTooDamagedCleaning",
+    "original": "Too damaged to restore Condition with cleaning.",
+    "translation": "损坏得太厉害, 无法通过清洁的方式加以维护.",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UGRTooDamagedRepairing",
+    "original": "Too damaged to restore Condition.",
+    "translation": "损坏得太厉害, 无法维修.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_JobType_UGRClean",
+    "original": "Clean Firearm",
+    "translation": "清洁枪械",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_JobType_UGRDisassemble",
+    "original": "Disassemble Firearm",
+    "translation": "拆解枪械",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_JobType_UGRReassemble",
+    "original": "Reassemble Firearm",
+    "translation": "组装枪械",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_JobType_UGRRepair",
+    "original": "Repair Firearm",
+    "translation": "维修枪械",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_UGRParts",
+    "original": "Parts",
+    "translation": "部件",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CleaningSolvent",
+    "original": "Cleaning Solvent",
+    "translation": "枪械清洁溶剂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CleaningSolventBlackLabel",
+    "original": "Premium Cleaning Solvent",
+    "translation": "高级枪械清洁溶剂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DisassembledGunPartsLarge",
+    "original": "Disassembled Gun Parts",
+    "translation": "拆解枪械零件 (大型)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DisassembledGunPartsSmall",
+    "original": "Disassembled Gun Parts",
+    "translation": "拆解枪械零件 (小型)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FirearmLubricant",
+    "original": "Firearm Lubricant",
+    "translation": "枪械润滑剂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FirearmMaintenanceKit",
+    "original": "Firearm Maintenance Kit",
+    "translation": "枪械维护套件",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GunsmithingTools",
+    "original": "Gunsmithing Tools",
+    "translation": "枪械改装工具组",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_UGR.CleaningSolvent",
+    "original": "Cleaning Solvent",
+    "translation": "枪械清洁溶剂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_UGR.CleaningSolventBlackLabel",
+    "original": "Premium Cleaning Solvent",
+    "translation": "高级枪械清洁溶剂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_UGR.DisassembledGunPartsLarge",
+    "original": "Disassembled Gun Parts",
+    "translation": "拆解枪械零件 (大型)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_UGR.DisassembledGunPartsSmall",
+    "original": "Disassembled Gun Parts",
+    "translation": "拆解枪械零件 (小型)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_UGR.FirearmLubricant",
+    "original": "Firearm Lubricant",
+    "translation": "枪械润滑剂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_UGR.FirearmMaintenanceKit",
+    "original": "Firearm Maintenance Kit",
+    "translation": "枪械维护套件",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_UGR.GunsmithingTools",
+    "original": "Gunsmithing Tools",
+    "translation": "枪械改装工具组",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ContextCompatibility",
+    "original": "Context Menu Compatibilty",
+    "translation": "上下文菜单兼容性",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ContextCompatibility_option1",
+    "original": "Default",
+    "translation": "默认",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ContextCompatibility_option2",
+    "original": "Append",
+    "translation": "追加",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ContextCompatibility_option3",
+    "original": "Submenu",
+    "translation": "子菜单",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ContextCompatibility_tooltip",
+    "original": "Adjust how UGR context menus are displayed for compatibilty with other mods that use the same context menu option names.",
+    "translation": "调整UGR上下文菜单的显示方式，以兼容使用相同上下文菜单选项名称的其他模组。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GunsmithingToolsRarity",
+    "original": "Gunsmithing Tools Rarity",
+    "translation": "枪械工具稀有度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GunsmithingToolsRarity_option1",
+    "original": "Extremely Rare",
+    "translation": "极其稀有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GunsmithingToolsRarity_option2",
+    "original": "Rare",
+    "translation": "稀有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GunsmithingToolsRarity_option3",
+    "original": "Normal",
+    "translation": "普通",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GunsmithingToolsRarity_option4",
+    "original": "Common",
+    "translation": "常见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GunsmithingToolsRarity_option5",
+    "original": "Abundant",
+    "translation": "丰富",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_GunsmithingToolsRarity_tooltip",
+    "original": "Adjust the rarity of Gunsmithing Tools.",
+    "translation": "调整枪械工具稀有度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LubricantRarity",
+    "original": "Firearm Lubricant Rarity",
+    "translation": "枪械润滑油稀有度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LubricantRarity_option1",
+    "original": "Extremely Rare",
+    "translation": "极其稀有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LubricantRarity_option2",
+    "original": "Rare",
+    "translation": "稀有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LubricantRarity_option3",
+    "original": "Normal",
+    "translation": "普通",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LubricantRarity_option4",
+    "original": "Common",
+    "translation": "常见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LubricantRarity_option5",
+    "original": "Abundant",
+    "translation": "丰富",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LubricantRarity_tooltip",
+    "original": "Adjust the rarity of Firearm Lubricant.",
+    "translation": "调整枪械润滑剂的稀有度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MaintenanceKitRarity",
+    "original": "Maintenance Kit Rarity",
+    "translation": "枪械维护工具稀有度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MaintenanceKitRarity_option1",
+    "original": "Extremely Rare",
+    "translation": "极其罕见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MaintenanceKitRarity_option2",
+    "original": "Rare",
+    "translation": "罕见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MaintenanceKitRarity_option3",
+    "original": "Normal",
+    "translation": "普通",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MaintenanceKitRarity_option4",
+    "original": "Common",
+    "translation": "常见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MaintenanceKitRarity_option5",
+    "original": "Abundant",
+    "translation": "丰富",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MaintenanceKitRarity_tooltip",
+    "original": "Adjust the rarity of Firearm Maintenance Kits.",
+    "translation": "调整枪械维修包稀有度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MinimumCleanThreshold",
+    "original": "Minimum Clean Threshold",
+    "translation": "最低枪械清理值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MinimumCleanThreshold_tooltip",
+    "original": "Adjust the lowest condition you are able to restore firearms through cleaning.",
+    "translation": "调整够通过清洁恢复枪械的最低条件",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MinimumFirearmSkill",
+    "original": "Minimum Firearm Skill",
+    "translation": "最低装填技能",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MinimumFirearmSkill_tooltip",
+    "original": "Adjust the skill requirement in either Aiming or Reloading to repair firearms.",
+    "translation": "调整瞄准或装弹技能要求以修复枪支",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MinimumRepairThreshold",
+    "original": "Minimum Repair Threshold",
+    "translation": "最低枪械修复值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_MinimumRepairThreshold_tooltip",
+    "original": "Adjust the lowest condition you are able to restore firearms through repairing.",
+    "translation": "调整够通过修理恢复枪械的最低条件",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NormalCleaningEfficacy",
+    "original": "Normal Cleaning Efficacy",
+    "translation": "正常清洁效率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NormalCleaningEfficacy_tooltip",
+    "original": "Adjust how much Condition each use of a normal Cleaning Solvent restores.",
+    "translation": "调整每次使用普通清洁溶剂恢复的状态",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SolventRarity",
+    "original": "Cleaning Solvent Rarity",
+    "translation": "清洁剂稀有度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SolventRarity_option1",
+    "original": "Extremely Rare",
+    "translation": "极其稀有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SolventRarity_option2",
+    "original": "Rare",
+    "translation": "稀有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SolventRarity_option3",
+    "original": "Normal",
+    "translation": "普通",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SolventRarity_option4",
+    "original": "Common",
+    "translation": "常见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SolventRarity_option5",
+    "original": "Abundant",
+    "translation": "丰富",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SolventRarity_tooltip",
+    "original": "Adjust the rarity of Clean Solvent.",
+    "translation": "调整清洁剂的稀有度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_UniversalGunRepair",
+    "original": "Universal Gun Repair",
+    "translation": "万能型枪械维修",
+    "stage": 1
+  }
+]

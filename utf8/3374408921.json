@@ -1,0 +1,188 @@
+[
+  {
+    "key": "IGUI_perks_Efficiency",
+    "original": "Efficiency",
+    "translation": "效率",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Efficiency.BookEfficiency1",
+    "original": "Efficiency Vol. 1",
+    "translation": "效率 第1卷",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Efficiency.BookEfficiency2",
+    "original": "Efficiency Vol. 2",
+    "translation": "效率 第2卷",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Efficiency.BookEfficiency3",
+    "original": "Efficiency Vol. 3",
+    "translation": "效率 第3卷",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Efficiency.BookEfficiency4",
+    "original": "Efficiency Vol. 4",
+    "translation": "效率 第4卷",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Efficiency.BookEfficiency5",
+    "original": "Efficiency Vol. 5",
+    "translation": "效率 第5卷",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Efficiency",
+    "original": "Efficiency Options",
+    "translation": "效率选项",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Efficiency_DefaultTimeLimit",
+    "original": "Minimum Action Time",
+    "translation": "最小动作时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Efficiency_DefaultTimeLimit_tooltip",
+    "original": "WARNING!<br>Setting this value too low may BREAK actions. This is the minimum time for an action to be affected by the mod. Example: smoking takes 460 time units. If you set this value to 470, smoking and faster actions won't be affected by efficiency.",
+    "translation": "警告！<br>将此值设置过低可能会破坏动作。这是受模组影响的最小动作时间。例如：吸烟需要 460 时间单位。如果将此值设置为 470，吸烟及更快的动作将不受效率影响。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Efficiency_EnableGrindLimit",
+    "original": "Enable Grind Limit",
+    "translation": "启用重复限制",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Efficiency_GrindLimitIndex",
+    "original": "Grind Reduction Index",
+    "translation": "重复减少指数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Efficiency_GrindLimitThreshold",
+    "original": "Grind Limit Threshold",
+    "translation": "重复限制阈值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Efficiency_Level0",
+    "original": "Level 0 Time Multiplier",
+    "translation": "等级 0 时间倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Efficiency_Level1",
+    "original": "Level 1 Time Multiplier",
+    "translation": "等级 1 时间倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Efficiency_Level10",
+    "original": "Level 10 Time Multiplier",
+    "translation": "等级 10 时间倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Efficiency_Level2",
+    "original": "Level 2 Time Multiplier",
+    "translation": "等级 2 时间倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Efficiency_Level3",
+    "original": "Level 3 Time Multiplier",
+    "translation": "等级 3 时间倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Efficiency_Level4",
+    "original": "Level 4 Time Multiplier",
+    "translation": "等级 4 时间倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Efficiency_Level5",
+    "original": "Level 5 Time Multiplier",
+    "translation": "等级 5 时间倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Efficiency_Level6",
+    "original": "Level 6 Time Multiplier",
+    "translation": "等级 6 时间倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Efficiency_Level7",
+    "original": "Level 7 Time Multiplier",
+    "translation": "等级 7 时间倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Efficiency_Level8",
+    "original": "Level 8 Time Multiplier",
+    "translation": "等级 8 时间倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Efficiency_Level9",
+    "original": "Level 9 Time Multiplier",
+    "translation": "等级 9 时间倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Efficiency_XPMultiplier",
+    "original": "XP Multiplier",
+    "translation": "经验值倍率",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_BookTitle_Efficiency",
+    "original": "Efficiency",
+    "translation": "效率",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_youthworker",
+    "original": "Youth Worker",
+    "translation": "青年工人",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_youthworkerdesc",
+    "original": "You have worked your entire life, you are especially fast at completing any task",
+    "translation": "你一生都在工作，完成任务的速度特别快。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_efficient",
+    "original": "Efficient",
+    "translation": "高效",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_efficientdesc",
+    "original": "For some reason, you're faster than everyone else.<br>+3 Efficiency",
+    "translation": "出于某种原因，你比其他人更快。<br>+3 效率",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_unefficient",
+    "original": "Inefficient",
+    "translation": "低效",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_unefficientdesc",
+    "original": "You are lazy and slow.<br>-2 Efficiency",
+    "translation": "你懒惰且行动缓慢。<br>-2 效率",
+    "stage": 1
+  }
+]

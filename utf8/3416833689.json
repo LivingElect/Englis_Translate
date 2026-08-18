@@ -1,0 +1,80 @@
+[
+  {
+    "key": "ItemName_Base.CannedMushroomGeneric2_Open_Trex",
+    "original": "Opened Mushroom Jar",
+    "translation": "蘑菇 (已打开) (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedMushroomGeneric2_Trex",
+    "original": "Mushroom Jar",
+    "translation": "蘑菇 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedMushroomGeneric_Open_Trex",
+    "original": "Opened Mushroom Jar",
+    "translation": "蘑菇 (已打开) (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedMushroomGeneric_Trex",
+    "original": "Mushroom Jar",
+    "translation": "蘑菇 (罐装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MushroomGenericDried_Trex",
+    "original": "Mushroom (Dried)",
+    "translation": "蘑菇 (干)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WaterPotForgedmushroomjarpreparation_Trex",
+    "original": "Cooking Pot with mushroom preparation",
+    "translation": "蒸煮锅 (蘑菇)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WaterPotmushroomjarpreparation_Trex",
+    "original": "Cooking Pot with mushroom preparation",
+    "translation": "蒸煮锅 (蘑菇,未烹饪)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeJarMushroomGeneric_Trex",
+    "original": "Make Jar Mushroom Generic_Trex",
+    "translation": "制作罐装蘑菇",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Makemushroomjar_Trex",
+    "original": "Makemushroomjar_Trex",
+    "translation": "制作罐装蘑菇",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Makemushroomjarpreparation_Trex",
+    "original": "Makemushroomjarpreparation_Trex",
+    "translation": "烹饪蘑菇",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MushroomDried_Trex",
+    "original": "Mushroom Dried_Trex",
+    "translation": "制作蘑菇干",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenJarOfmushroom_Trex",
+    "original": "Open Jar Ofmushroom_Trex",
+    "translation": "打开罐装蘑菇",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeJarMushroomGeneric2_Trex",
+    "original": "======Original Text Missing====",
+    "translation": "制作罐装蘑菇",
+    "stage": 2
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "key": "IGUI_bushes",
+    "original": "Bushes",
+    "translation": "灌木丛",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_perks_Woodcutting",
+    "original": "Woodcutting",
+    "translation": "伐木",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_perks_Woodcutting_Description",
+    "original": "Your skill in woodcutting, including plant, and tree removal.",
+    "translation": "您的伐木技能，包括植物和树木的砍伐清除能力。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_trees",
+    "original": "Trees",
+    "translation": "树木",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WoodcuttingSkill.BookWoodcutting1",
+    "original": "Woodcutting I: \\\"Great Axe-pectations\\\"",
+    "translation": "伐木技能书Vol.1 《远大斧标》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WoodcuttingSkill.BookWoodcutting2",
+    "original": "Woodcutting II: \\\"One Chop at a Time\\\"",
+    "translation": "伐木技能书Vol.2 《一次只砍一下》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WoodcuttingSkill.BookWoodcutting3",
+    "original": "Woodcutting III: \\\"Wood-Cutting it Close\\\"",
+    "translation": "伐木技能书Vol.3 《从伐木到成功》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WoodcuttingSkill.BookWoodcutting4",
+    "original": "Woodcutting IV: \\\"Wood You Like to Know More?\\\"",
+    "translation": "伐木技能书Vol.4 《对伐木愈发了解》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_WoodcuttingSkill.BookWoodcutting5",
+    "original": "Woodcutting V: \\\"I’m Not Axe-ing Questions for Fun\\\"",
+    "translation": "伐木技能书Vol.5 《吃一堑长一智》",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_woodcutter",
+    "original": "Woodcutter",
+    "translation": "伐木工",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_woodcutterdesc",
+    "original": "You know a thing or three about swinging an axe around..",
+    "translation": "你对挥舞斧头颇有心得..",
+    "stage": 1
+  }
+]

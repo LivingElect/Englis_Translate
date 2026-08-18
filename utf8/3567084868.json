@@ -1,0 +1,104 @@
+[
+  {
+    "key": "UI_btn_sort_apply",
+    "original": "SORT & ACCEPT",
+    "translation": "排序并应用",
+    "stage": 1
+  },
+  {
+    "key": "UI_modlistpanel_sortBy",
+    "original": "Sort by:",
+    "translation": "排序方式:",
+    "stage": 1
+  },
+  {
+    "key": "UI_modlistpanel_sortBy_date",
+    "original": "Date Added",
+    "translation": "添加日期",
+    "stage": 1
+  },
+  {
+    "key": "UI_modlistpanel_sortBy_name",
+    "original": "Name (A-Z)",
+    "translation": "名称 (A-Z)",
+    "stage": 1
+  },
+  {
+    "key": "UI_modoptions_title",
+    "original": "MOD CONFIGURATION",
+    "translation": "模组配置",
+    "stage": 1
+  },
+  {
+    "key": "UI_modselector_btn_disable",
+    "original": "DISABLE",
+    "translation": "禁用",
+    "stage": 1
+  },
+  {
+    "key": "UI_modselector_btn_enable",
+    "original": "ENABLE",
+    "translation": "启用",
+    "stage": 1
+  },
+  {
+    "key": "UI_modselector_btn_favorite",
+    "original": "FAVORITE",
+    "translation": "收藏",
+    "stage": 1
+  },
+  {
+    "key": "UI_modselector_btn_hide",
+    "original": "HIDE",
+    "translation": "隐藏",
+    "stage": 1
+  },
+  {
+    "key": "UI_modselector_btn_show",
+    "original": "SHOW",
+    "translation": "显示",
+    "stage": 1
+  },
+  {
+    "key": "UI_modselector_btn_unfavorite",
+    "original": "UNFAVORITE",
+    "translation": "取消收藏",
+    "stage": 1
+  },
+  {
+    "key": "UI_modselector_disableWarningText",
+    "original": "Disabling this modification will also disable the following:",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_modselector_disableWarningTitle",
+    "original": "WARNING!",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_modselector_modOptions",
+    "original": "CONFIGURATION",
+    "translation": "配置",
+    "stage": 1
+  },
+  {
+    "key": "UI_modselector_showDisabledMods",
+    "original": "Show disabled mods",
+    "translation": "显示已禁用模组",
+    "stage": 1
+  },
+  {
+    "key": "UI_modselector_showEnabledMods",
+    "original": "Show enabled mods",
+    "translation": "显示已启用模组",
+    "stage": 1
+  },
+  {
+    "key": "UI_modselector_showHiddenMods",
+    "original": "Show hidden mods",
+    "translation": "显示隐藏模组",
+    "stage": 1
+  }
+]

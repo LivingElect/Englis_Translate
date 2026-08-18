@@ -1,0 +1,86 @@
+[
+  {
+    "key": "IGUI_Achievement_DeadEye",
+    "original": "Dead Eye",
+    "translation": "死亡之眼",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_DeadEye_Description",
+    "original": "Kill 50 zombies with headshots.",
+    "translation": "爆头击杀50只丧尸。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_MasterGunslinger",
+    "original": "Master Gunslinger",
+    "translation": "枪械大师",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_MasterGunslinger_Description",
+    "original": "Kill 200 zombies using firearms.",
+    "translation": "使用枪械累计击杀200只丧尸。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Sharpshooter",
+    "original": "Sharpshooter",
+    "translation": "神射手",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_Sharpshooter_Description",
+    "original": "Hit 100 zombies with a firearm.",
+    "translation": "使用枪械命中100只丧尸。。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_SpeedReload",
+    "original": "Speed Reload",
+    "translation": "快速换弹",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_SpeedReload_Description",
+    "original": "Reload your firearm 100 times.",
+    "translation": "累计完成100次枪械换弹。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_UltimateDuelist",
+    "original": "Ultimate Duelist",
+    "translation": "终极决斗者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Achievement_UltimateDuelist_Description",
+    "original": "Kill another player in a PvP duel.",
+    "translation": "在一次玩家对战 (PvP)决斗中击败对手。",
+    "stage": 1
+  },
+  {
+    "key": "UI_Suicide",
+    "original": "Suicide",
+    "translation": "自杀",
+    "stage": 1
+  },
+  {
+    "key": "UI_Suicide_Confirm",
+    "original": "Suicide? Are you sure?",
+    "translation": "自杀? 你确定吗?",
+    "stage": 1
+  },
+  {
+    "key": "UI_Suicide_NoAmmo",
+    "original": "No ammo or need reload",
+    "translation": "没有子弹或需要装填",
+    "stage": 1
+  },
+  {
+    "key": "UI_Suicide_Trauma",
+    "original": "I witnessed a traumatic incident...",
+    "translation": "我目睹了可怕的惨剧……",
+    "stage": 1
+  }
+]

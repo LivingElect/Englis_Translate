@@ -1,0 +1,398 @@
+[
+  {
+    "key": "Sandbox_AEBSBroadcastHour1",
+    "original": "1st Hour to Broadcast AEBS Message",
+    "translation": "第一个小时广播AEBS消息",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AEBSBroadcastHour1_tooltip",
+    "original": "Shows are Prioritised over AEBS",
+    "translation": "节目优先于AEBS",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AEBSBroadcastHour2",
+    "original": "2nd Hour to Broadcast AEBS Message",
+    "translation": "第二个小时广播AEBS消息",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AEBSBroadcastHour2_tooltip",
+    "original": "Shows are Prioritised over AEBS",
+    "translation": "节目优先于AEBS",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AddGeneratorShow",
+    "original": "Add Generator Show to Channel",
+    "translation": "将发电机节目添加到频道",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AddGeneratorShow_tooltip",
+    "original": "Default: true",
+    "translation": "默认: true",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AddLLShows",
+    "original": "Add Life & Living Shows to Channel",
+    "translation": "将生活与生存节目添加到频道",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AddLLShows_tooltip",
+    "original": "Default: false",
+    "translation": "默认: false",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistAgriculture",
+    "original": "Blacklist Agriculture Shows",
+    "translation": "黑名单中的农业节目",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistAgriculture_tooltip",
+    "original": "Default: false",
+    "translation": "默认: false",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistAiming",
+    "original": "Blacklist Aiming Shows",
+    "translation": "黑名单中的瞄准节目",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistAiming_tooltip",
+    "original": "Default: false",
+    "translation": "默认: false",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistAnimalCare",
+    "original": "Blacklist Animal Care Shows",
+    "translation": "黑名单中的养殖节目",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistAnimalCare_tooltip",
+    "original": "Default: false",
+    "translation": "默认: false",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistButchering",
+    "original": "Blacklist Butchering Shows",
+    "translation": "黑名单中的屠宰节目",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistButchering_tooltip",
+    "original": "Default: false",
+    "translation": "默认: false",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistCarpentry",
+    "original": "Blacklist Carpentry Shows",
+    "translation": "黑名单中的木工节目",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistCarpentry_tooltip",
+    "original": "Default: false",
+    "translation": "默认: false",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistCarving",
+    "original": "Blacklist Carving Shows",
+    "translation": "黑名单中的雕刻节目",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistCarving_tooltip",
+    "original": "Default: false",
+    "translation": "默认: false",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistCooking",
+    "original": "Blacklist Cooking Shows",
+    "translation": "黑名单中的烹饪节目",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistCooking_tooltip",
+    "original": "Default: false",
+    "translation": "默认: false",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistElectrical",
+    "original": "Blacklist Electrical Shows",
+    "translation": "黑名单中的电工节目",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistElectrical_tooltip",
+    "original": "Default: false",
+    "translation": "默认: false",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistFirstAid",
+    "original": "Blacklist First Aid Shows",
+    "translation": "黑名单中的急救节目",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistFirstAid_tooltip",
+    "original": "Default: false",
+    "translation": "默认: false",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistFishing",
+    "original": "Blacklist Fishing Shows",
+    "translation": "黑名单中的钓鱼节目",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistFishing_tooltip",
+    "original": "Default: false",
+    "translation": "默认: false",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistForaging",
+    "original": "Blacklist Foraging Shows",
+    "translation": "黑名单中的搜寻节目",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistForaging_tooltip",
+    "original": "Default: false",
+    "translation": "默认: false",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistGlassmaking",
+    "original": "Blacklist Glassmaking Shows",
+    "translation": "黑名单中的玻璃制作节目",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistGlassmaking_tooltip",
+    "original": "Default: false",
+    "translation": "默认: false",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistKnapping",
+    "original": "Blacklist Knapping Shows",
+    "translation": "黑名单中的碎石加工节目",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistKnapping_tooltip",
+    "original": "Default: false",
+    "translation": "默认: false",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistMasonry",
+    "original": "Blacklist Masonry Shows",
+    "translation": "黑名单中的石工节目",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistMasonry_tooltip",
+    "original": "Default: false",
+    "translation": "默认: false",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistMechanics",
+    "original": "Blacklist Mechanics Shows",
+    "translation": "黑名单中的技工节目",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistMechanics_tooltip",
+    "original": "Default: false",
+    "translation": "默认: false",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistMetalworking",
+    "original": "Blacklist Metalworking Shows",
+    "translation": "黑名单中的金工节目",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistMetalworking_tooltip",
+    "original": "Default: false",
+    "translation": "默认: false",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistPottery",
+    "original": "Blacklist Pottery Shows",
+    "translation": "黑名单中的陶艺节目",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistPottery_tooltip",
+    "original": "Default: false",
+    "translation": "默认: false",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistReloading",
+    "original": "Blacklist Reloading Shows",
+    "translation": "黑名单中的装填节目",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistReloading_tooltip",
+    "original": "Default: false",
+    "translation": "默认: false",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistTailoring",
+    "original": "Blacklist Tailoring Shows",
+    "translation": "黑名单中的缝纫节目",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistTailoring_tooltip",
+    "original": "Default: false",
+    "translation": "默认: false",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistTracking",
+    "original": "Blacklist Tracking Shows",
+    "translation": "黑名单中的追踪节目",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistTracking_tooltip",
+    "original": "Default: false",
+    "translation": "默认: false",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistTrapping",
+    "original": "Blacklist Trapping Shows",
+    "translation": "黑名单中的诱捕节目",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistTrapping_tooltip",
+    "original": "Default: false",
+    "translation": "默认: false",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistWelding",
+    "original": "Blacklist Welding Shows",
+    "translation": "黑名单中的焊接节目",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BlacklistWelding_tooltip",
+    "original": "Default: false",
+    "translation": "默认: false",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DynamicTVChannel",
+    "original": "Emergency TV Channel",
+    "translation": "紧急电视频道",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PlayTone",
+    "original": "Play Alert Tone",
+    "translation": "播放警报音",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PlayTone_tooltip",
+    "original": "Default: true",
+    "translation": "默认: true",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RemoveOnBroadcast",
+    "original": "Only Broadcast Each Show Once",
+    "translation": "只广播每个节目一次",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RemoveOnBroadcast_tooltip",
+    "original": "Default: true",
+    "translation": "默认: true",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ShowBroadcastHour1",
+    "original": "1st Hour to Broadcast Show",
+    "translation": "第一个小时广播节目",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ShowBroadcastHour1_tooltip",
+    "original": "Shows are Prioritised over AEBS",
+    "translation": "节目优先于AEBS",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ShowBroadcastHour2",
+    "original": "2nd Hour to Broadcast Show",
+    "translation": "第二个小时广播节目",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ShowBroadcastHour2_tooltip",
+    "original": "Shows are Prioritised over AEBS",
+    "translation": "节目优先于AEBS",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StartBroadcastOnDay",
+    "original": "Start Show Broadcast on Day",
+    "translation": "开始节目广播的日期",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StopAEBSBroadcast",
+    "original": "Remove AEBS Broadcast",
+    "translation": "移除AEBS广播",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StopAEBSBroadcast_tooltip",
+    "original": "Default: false",
+    "translation": "默认: false",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StopBroadcastOnPowerOut",
+    "original": "Stop Broadcast on Power Outage",
+    "translation": "停电时停止广播",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StopBroadcastOnPowerOut_tooltip",
+    "original": "Default: true",
+    "translation": "默认: true",
+    "stage": 1
+  }
+]

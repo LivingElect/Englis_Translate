@@ -1,0 +1,314 @@
+[
+  {
+    "key": "ContextMenu_SalvageVehicle",
+    "original": "Salvage Vehicle",
+    "translation": "拆解载具",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CraftCategory_Salvage",
+    "original": "Salvage",
+    "translation": "回收",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_EER_RebuildEngine",
+    "original": "Rebuild Engine",
+    "translation": "修复引擎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FixAFlat",
+    "original": "FixAFlat",
+    "translation": "补胎易",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_FixAFlat.FixAFlat",
+    "original": "Fix A Flat",
+    "translation": "补胎易",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Hard_Vehicle_Saddlebags",
+    "original": "Salvage Hard Vehicle Saddlebags",
+    "translation": "回收硬质车辆边箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Large_Container_Tanks",
+    "original": "Salvage Large Container Tanks",
+    "translation": "回收大型储液罐",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Military_Vehicle_Hoods_or_Armor",
+    "original": "Salvage Military Vehicle Hoods or Armor",
+    "translation": "回收军用车辆引擎盖/装甲板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Military_or_Large_Vehicle_Doors",
+    "original": "Salvage Military or Large Vehicle Doors",
+    "translation": "回收军用/大型车辆车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Small_Misc_Vehicle_Panels",
+    "original": "Salvage Small Misc Vehicle Panels",
+    "translation": "回收小型杂项车辆面板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Small_Vehicle_Gas_Tanks",
+    "original": "Salvage Small Vehicle Gas Tanks",
+    "translation": "回收小型车辆油箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_Armour",
+    "original": "Salvage Vehicle Armour",
+    "translation": "回收车辆装甲板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_Bars",
+    "original": "Salvage Vehicle Bar Parts",
+    "translation": "回收车辆防撞杆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_Brakes",
+    "original": "Salvage Vehicle Brakes",
+    "translation": "回收车辆制动系统",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_Doors",
+    "original": "Salvage Vehicle Doors",
+    "translation": "回收车辆车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_Electrics",
+    "original": "Salvage Vehicle Electrics",
+    "translation": "回收车辆电气零件",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_Electronics",
+    "original": "Salvage Vehicle Electronics",
+    "translation": "回收车辆电子设备",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_Gas_Tanks",
+    "original": "Salvage Vehicle Gas Tanks",
+    "translation": "回收车辆油箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_Gas_Tanks_Small",
+    "original": "Salvage Small Vehicle Gas Tanks",
+    "translation": "回收小型车辆油箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_GloveBox",
+    "original": "Salvage Vehicle GloveBox",
+    "translation": "回收车辆手套箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_Hoods",
+    "original": "Salvage Vehicle Hoods",
+    "translation": "回收车辆引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_Hoods_Large",
+    "original": "Salvage Large Vehicle Hoods",
+    "translation": "回收大型车辆引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_Hoods_or_Metal_Covers",
+    "original": "Salvage Vehicle Hoods or Metal Covers",
+    "translation": "回收车辆引擎盖/金属盖板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_Lids",
+    "original": "Salvage Vehicle Lids",
+    "translation": "回收车辆盖板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_Mufflers",
+    "original": "Salvage Vehicle Mufflers",
+    "translation": "回收车辆消音器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_Panels",
+    "original": "Salvage Vehicle Panels",
+    "translation": "回收车辆面板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_Saddlebags",
+    "original": "Salvage Vehicle Saddlebags",
+    "translation": "回收车辆边箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_Saddlebags_Hard",
+    "original": "Salvage Hard Saddlebags",
+    "translation": "回收硬质边箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_Saddlebags_or_Misc_Fabrics",
+    "original": "Salvage Vehicle Saddlebags or Misc Fabrics",
+    "translation": "回收车辆边箱/杂项织物",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_Seats",
+    "original": "Salvage Vehicle Seats",
+    "translation": "回收车辆座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_Soft-tops",
+    "original": "Salvage Vehicle Soft-tops",
+    "translation": "回收车辆软顶篷",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_SoftTops",
+    "original": "Salvage Vehicle SoftTops",
+    "translation": "回收车辆软顶篷",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_Suspension",
+    "original": "Salvage Vehicle Suspension",
+    "translation": "回收车辆悬挂系统",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_Tires",
+    "original": "Salvage Vehicle Tires",
+    "translation": "回收车辆轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_Trunk_Doors",
+    "original": "Salvage Vehicle Trunk Doors",
+    "translation": "回收车辆后备箱门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_Trunks",
+    "original": "Salvage Vehicle Trunks",
+    "translation": "回收车辆后备箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_Trunks_Large",
+    "original": "Salvage Large Vehicle Trunks",
+    "translation": "回收大型车辆后备箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_Trunks_Small",
+    "original": "Salvage Small Vehicle Trunks",
+    "translation": "回收小型车辆后备箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Vehicle_Wheels",
+    "original": "Salvage Vehicle Wheels",
+    "translation": "回收车辆轮毂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Salvage_Wooden_Vehicle_Parts",
+    "original": "Salvage Wooden Vehicle Parts",
+    "translation": "回收木质车辆部件",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VRO",
+    "original": "Vehicle Repair Overhaul",
+    "translation": "车辆维修大修",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VRO_EnableEngineRebuild",
+    "original": "Engine Rebuilding",
+    "translation": "发动机翻新",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_VRO_EnableEngineRebuild_tooltip",
+    "original": "Toggle whether the Engine Rebuild action is available in-game.",
+    "translation": "切换是否可以在游戏中进行发动机翻新操作。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_EHR_NewCondition",
+    "original": "New Condition",
+    "translation": "全新状态",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ELR_NewCondition",
+    "original": "New Condition",
+    "translation": "全新状态",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_FixAFlat",
+    "original": "Repair vehicles tires.",
+    "translation": "修理车辆轮胎。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SalvageVehicle",
+    "original": "Salvaging vehicles with a Welding Mask and Propane Torch will remove them from your path. Vehicle Salvage takes longer to complete and uses more propane than Dismantle Car Wreck but gives extra items and higher XP. <LINE> Higher Metalwork skills will retrieve more usable salvage. <LINE> *Hint remove vehicle parts first and empty the trunk.",
+    "translation": "使用焊工面罩和丙烷喷灯回收车辆会将其从路径中移除.车辆回收比拆解汽车残骸花费的时间更长,消耗的丙烷更多,但会获得额外物品和更高经验值.<LINE>更高的金工技能将获取更多可用回收材料.<LINE>*提示：先移除车辆部件并清空后备箱.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_eer_RebuildEngine",
+    "original": "The engine quality and condition will be repaired to max",
+    "translation": "发动机的品质和状况将被修复至最大值",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Salvage",
+    "original": "Salvage",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_VRO_ELR_Options",
+    "original": "Enable Vanilla Lightbar Repair Option",
+    "translation": "启用原版警灯维修选项",
+    "stage": 1
+  },
+  {
+    "key": "UI_VRO_ELR_Options_Tooltip",
+    "original": "Enables the vanilla lightbar repair option. Useful if you have other mods that add to the lightbar context menu.",
+    "translation": "启用原版警灯维修选项. 如果您安装了其他修改警灯右键菜单的模组，此选项会很有用.",
+    "stage": 1
+  },
+  {
+    "key": "UI_VRO_Options_Title",
+    "original": "Vehicle Repair Overhaul",
+    "translation": "载具维修大修",
+    "stage": 1
+  }
+]

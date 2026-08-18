@@ -1,0 +1,146 @@
+[
+  {
+    "key": "IGUI_VehicleNameChevalier_Rhino_TowTruck",
+    "original": "Chevalier Rhino",
+    "translation": "骑士 犀牛",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartRhinoArmor_BullBar",
+    "original": "Bull Bar",
+    "translation": "防撞杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RhinoBullBar2",
+    "original": "Chevalier Rhino Bullbar",
+    "translation": "骑士犀牛防撞杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RhinoEngineDoor2",
+    "original": "Chevalier Rhino Hood",
+    "translation": "骑士犀牛 引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RhinoFrontDoor2",
+    "original": "Chevalier Rhino Door",
+    "translation": "骑士犀牛 车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RhinoFrontWindow2",
+    "original": "Chevalier Rhino Side Window",
+    "translation": "骑士犀牛 侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RhinoRearWindshield2",
+    "original": "Chevalier Rhino Rear Windshield",
+    "translation": "骑士犀牛 后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RhinoWindshield2",
+    "original": "Chevalier Rhino Windshield",
+    "translation": "骑士犀牛 挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Rhino.MakeBullbar",
+    "original": "Rhino. Make Bullbar",
+    "translation": "制作骑士犀牛 防撞杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Rhino.MakeDoor",
+    "original": "Rhino. Make Door",
+    "translation": "制作骑士犀牛 车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Rhino.MakeHood",
+    "original": "Rhino. Make Hood",
+    "translation": "制作骑士犀牛 引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_RhinoBullbar",
+    "original": "Attach it to the front of the tow truck to protect the hood and headlights.",
+    "translation": "安装在拖车前部，保护引擎盖和车灯。",
+    "stage": 1
+  },
+  {
+    "key": "UI_Text_Towbar_attach",
+    "original": "Attach towbar to",
+    "translation": "连接拖车杠至车辆",
+    "stage": 1
+  },
+  {
+    "key": "UI_Text_Towbar_detach",
+    "original": "Detach towbar from",
+    "translation": "从车辆断开拖车杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartChevalier_Rhino_ArmorBullBar",
+    "original": "======Original Text Missing====",
+    "translation": "牛栏保险杠",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehiclePartChevalier_Rhino_WindSArmor",
+    "original": "======Original Text Missing====",
+    "translation": "挡风玻璃装甲",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehiclePartChevalier_Rhino_LeftDoorArmor",
+    "original": "======Original Text Missing====",
+    "translation": "左侧车门装甲",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehiclePartChevalier_Rhino_RightDoorArmor",
+    "original": "======Original Text Missing====",
+    "translation": "右侧车门装甲",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_TowMod.TowBar",
+    "original": "======Original Text Missing====",
+    "translation": "拖车杠",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RhinoArmor_BullBar_Item2",
+    "original": "======Original Text Missing====",
+    "translation": "骑士犀牛 牛栏保险杠",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_MakeRhinoBullbar",
+    "original": "======Original Text Missing====",
+    "translation": "制造骑士犀牛 牛栏保险杠",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_item_WSArmor",
+    "original": "======Original Text Missing====",
+    "translation": "覆盖挡风玻璃安装，提供玻璃防护。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_item_DoorArmor",
+    "original": "======Original Text Missing====",
+    "translation": "焊接在车门上，提供门窗防护。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_TowBar_TowMod",
+    "original": "======Original Text Missing====",
+    "translation": "用于两车间刚性牵引连接。",
+    "stage": 2
+  }
+]

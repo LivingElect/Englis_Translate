@@ -1,0 +1,278 @@
+[
+  {
+    "key": "Sandbox_LastPushTrait",
+    "original": "Last Push",
+    "translation": "殊死一搏",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_Cooldown",
+    "original": "Cooldown",
+    "translation": "冷却时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_CooldownRandomness",
+    "original": "Cooldown Randomness",
+    "translation": "冷却时间随机浮动",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_CooldownRandomness_tooltip",
+    "original": "Applies randomness to the cooldown time.\\nFor example, 0.5 randomness means the cooldown can be 50% longer or shorter.\\n\\nNote that this setting, unlike others, is updated after a change only when a new character is created or the ability is used.\\n\\nSet 0 for no randomness",
+    "translation": "为冷却时间增加随机性。\\n例如：0.5 的随机值意味着冷却时间可能会延长或缩短 50%。\\n\\n注意：与其他设置不同，此项设置仅在创建新角色或使用此能力后才会更新。\\n\\n设置为 0 则无随机性。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_Cooldown_tooltip",
+    "original": "How many ingame minutes must pass before the ability could be used again.\\n\\nOne day is 1440 minutes.\\nOne week is 10080 minutes.\\n\\nSet 0 for no cooldown",
+    "translation": "成功使用一次能力后，需要等待多少游戏分钟才能再次使用。\\n\\n一天 = 1440 分钟。\\n一周 = 10080 分钟。\\n\\n设置为 0 则无冷却时间。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_DamageChance",
+    "original": "Damage Chance",
+    "translation": "伤害几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_DamageChance_tooltip",
+    "original": "The chance to damage a zombie when pushing it.\\n\\nFor example, 0.15 means there is a 15% chance for a zombie to be damaged.\\nSet 1 to always deal damage",
+    "translation": "推开丧尸时对其造成伤害的几率。\\n\\n例如：0.15 代表有 15% 的几率对丧尸造成伤害。\\n设置为 1 可确保必定造成伤害。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_DamageMax",
+    "original": "Maximum Damage",
+    "translation": "最大伤害",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_DamageMax_tooltip",
+    "original": "Maximum damage to deal to a zombie.\\n\\nMaximum health of a zombie is 2.0",
+    "translation": "对丧尸造成的最大伤害值。\\n\\n丧尸的最大生命值为 2.0。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_DamageMin",
+    "original": "Minimum Damage",
+    "translation": "最小伤害",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_DamageMin_tooltip",
+    "original": "Minimum damage to deal to a zombie.\\n\\nMaximum health of a zombie is 2.0",
+    "translation": "对丧尸造成的最小伤害值。\\n\\n丧尸的最大生命值为 2.0。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_EarnIt",
+    "original": "Earn It",
+    "translation": "后天习得",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_EarnIt_tooltip",
+    "original": "Add the trait when a specified strength level is achieved.",
+    "translation": "当角色的力量等级达到特定要求时，自动添加此特质。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_EnduranceCost",
+    "original": "Endurance Cost",
+    "translation": "体力消耗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_EnduranceCost_tooltip",
+    "original": "How much endurance to reduce when the ability is used.\\n\\n<75 is Moderate Exertion\\n<50 is High Exertion\\n<25 is Excessive Exertion\\n<10 is Exhausted\\n",
+    "translation": "使用此能力时会消耗多少体力。\\n\\n体力低于 75 为中等劳累\\n体力低于 50 为高度劳累\\n体力低于 25 为过度劳累\\n体力低于 10 为筋疲力竭",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_EnduranceMin",
+    "original": "Minimum Endurance",
+    "translation": "最低体力要求",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_EnduranceMin_tooltip",
+    "original": "The minimum endurance required to use the ability.\\n\\n<75 is Moderate Exertion\\n<50 is High Exertion\\n<25 is Excessive Exertion\\n<10 is Exhausted\\n",
+    "translation": "使用此能力所需的最低体力值。\\n\\n体力低于 75 为中等劳累\\n体力低于 50 为高度劳累\\n体力低于 25 为过度劳累\\n体力低于 10 为筋疲力竭",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_FatigueAddUp",
+    "original": "Fatigue Accumulation",
+    "translation": "疲劳度增加",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_FatigueAddUp_tooltip",
+    "original": "How much fatigue (need to sleep) to add when the ability is used.\\n\\n>60 is Drowsy\\n>70 is Tired\\n>80 is Very Tired\\n>90 is Ridiculously Tired\\n",
+    "translation": "使用此能力时会增加多少疲劳度 (困意) 。\\n\\n疲劳度 >60 为昏昏欲睡\\n疲劳度 >70 为疲惫\\n疲劳度 >80 为非常疲惫\\n疲劳度 >90 为极度疲惫",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_FatigueMax",
+    "original": "Maximum Fatigue",
+    "translation": "最高疲劳限制",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_FatigueMax_tooltip",
+    "original": "The maximum level of tiredness up to which the ability could be used.\\n\\n>60 is Drowsy\\n>70 is Tired\\n>80 is Very Tired\\n>90 is Ridiculously Tired\\n",
+    "translation": "当角色的疲劳度 (困意) 达到此上限后，将无法使用此能力。\\n\\n疲劳度 >60 为昏昏欲睡\\n疲劳度 >70 为疲惫\\n疲劳度 >80 为非常疲惫\\n疲劳度 >90 为极度疲惫",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_HitActivation",
+    "original": "Hit Activation",
+    "translation": "受击激活",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_HitActivationDistance",
+    "original": "Hit Activation Distance",
+    "translation": "受击激活距离",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_HitActivationDistance_tooltip",
+    "original": "Maximum distance to count zombies on for hit activation.\\n\\nNote that this is separate from Drag Down activation, which happens when zombies surround and eat you alive.\\n",
+    "translation": "用于计算受击激活所需丧尸数量的最大侦测距离。\\n\\n注意：这与“尸群拖拽” (当丧尸包围并活活吃掉你时发生) 是不同的激活机制。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_HitActivationZombies",
+    "original": "Hit Activation Zombies",
+    "translation": "受击激活所需丧尸数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_HitActivationZombies_tooltip",
+    "original": "How many zombies must be nearby to activate the ability when hit.\\n\\nNote that this is separate from Drag Down activation, which happens when zombies surround and eat you alive.\\n",
+    "translation": "角色被攻击时，需要有多少丧尸在附近才能触发此能力。\\n\\n注意：这与“尸群拖拽” (当丧尸包围并活活吃掉你时发生) 是不同的激活机制。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_HitActivation_tooltip",
+    "original": "Activate the ability when hit if the criteria are met.\\n\\nNote that this is separate from Drag Down activation, which happens when zombies surround and eat you alive.\\nYou don't really have to enable this if Drag Down is enabled (Vanilla Zombie Lore tab)\\n",
+    "translation": "当角色被攻击且满足条件时，自动触发此能力。\\n\\n注意：这与“尸群拖拽” (当丧尸包围并活活吃掉你时发生) 是不同的激活机制。\\n如果已启用“尸群拖拽” (位于原版丧尸设定标签页中) ，则不必开启此项。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_PushDistance",
+    "original": "Push Distance",
+    "translation": "推开距离",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_PushDistance_tooltip",
+    "original": "How close a zombie must be to get affected.\\n\\nNote that the character will still be staggered from a hit, meaning other zombies might get them again, neglecting the last push.\\nWith the default setting of 2.5 you have just the time to start moving and might still be caught again.\\n",
+    "translation": "丧尸必须在此距离内才会受到影响。\\n\\n注意：角色被攻击后仍会产生踉跄，这意味着即使推开了丧尸，其他丧尸也可能趁机再次抓住你。\\n在默认设置 2.5 下，你仅有刚够开始移动的时间，仍有再次被抓住的风险。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_SoundRadius",
+    "original": "Sound Radius",
+    "translation": "声音范围",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_SoundRadius_tooltip",
+    "original": "The radius of a sound which is emitted when the ability is used.\\n\\nSet 0 to disable",
+    "translation": "使用此能力时发出的声音的半径范围。\\n\\n设置为 0 可禁用声音。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_StrengthRequirement",
+    "original": "Strength Requirement",
+    "translation": "力量要求",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_StrengthRequirement_tooltip",
+    "original": "The level of strength required to earn the perk if it wasn't picked during character creation.",
+    "translation": "如果在创建角色时未选择此特质，则需要达到此力量等级才能习得。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_UseChance",
+    "original": "Use Chance",
+    "translation": "触发几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_UseChanceReroll",
+    "original": "Use Chance Reroll",
+    "translation": "触发失败后重试间隔",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_UseChanceReroll_tooltip",
+    "original": "If the chance check failed, the next attempt will be only after this amount of real seconds.",
+    "translation": "如果几率检定失败，需要等待多少现实秒后才能再次尝试触发。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_UseChance_tooltip",
+    "original": "The chance to use the ability, avoiding death.\\n\\nFor example, 0.15 means there is a 15% chance to use the ability.\\n\\nSet 1 to always use",
+    "translation": "成功触发此能力以逃脱死亡的几率。\\n\\n例如：0.15 代表有 15% 的几率触发此能力。\\n\\n设置为 1 可确保必定触发。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_UsesLimit",
+    "original": "Uses Limit",
+    "translation": "使用次数限制",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_UsesLimit_tooltip",
+    "original": "How many times can the character use this ability.\\n\\nSet 0 for no limit",
+    "translation": "角色总共可以使用此能力的次数。\\n\\n设置为 0 则无次数限制。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_ZombiesLimit",
+    "original": "Zombies Limit",
+    "translation": "影响丧尸数量上限",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LastPushTrait_ZombiesLimit_tooltip",
+    "original": "How many zombies will be affected.\\n\\nSet 0 for no limit",
+    "translation": "此能力一次最多能影响多少个丧尸。\\n\\n设置为 0 则无数量限制。",
+    "stage": 1
+  },
+  {
+    "key": "UI_lastpush_bad_luch_phrase",
+    "original": "...",
+    "translation": "...",
+    "stage": 1
+  },
+  {
+    "key": "UI_lastpush_phrase",
+    "original": "NO!!",
+    "translation": "不！！",
+    "stage": 1
+  },
+  {
+    "key": "UI_lastpush_too_tired_phrase",
+    "original": "nooo...",
+    "translation": "不...",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_lastpush",
+    "original": "Last Push",
+    "translation": "殊死一搏",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_lastpush_desc",
+    "original": "Try to escape the death with your last push in your last moments.",
+    "translation": "在生命的最后关头，用尽全力推开敌人，尝试逃出生天。",
+    "stage": 1
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "key": "Sandbox_P4SeesawGame",
+    "original": "Seesaw Game",
+    "translation": "技能平衡系统",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_P4SeesawGame_ExcludedSkillCap",
+    "original": "Excluded Skill Cap",
+    "translation": "豁免技能列表",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_P4SeesawGame_ExcludedSkillCap_tooltip",
+    "original": "Sets a semicolon-separated list of skills to exclude from the total skill cap (e.g., \\\\\"Fitness;Strength\\\\\").<br>These skills will not be affected by the cap and can continue to level up freely.",
+    "translation": "在此设置不受总等级限制的技能，用分号分隔 (例如：\\\"体能;力量\\\") 。<br>指定的技能将不受总等级上限影响，可以自由提升等级。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_P4SeesawGame_TotalSkillCap",
+    "original": "Total Skill Cap",
+    "translation": "技能总等级上限",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_P4SeesawGame_TotalSkillCap_tooltip",
+    "original": "Sets the total level cap across all skills. Once the combined level exceeds this value, no further skill gains are allowed.",
+    "translation": "当所有技能等级总和达到此数值时，将限制技能继续升级。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SeesawGame_Options_LevelDownXpRate_Name",
+    "original": "Level Down XP Rate",
+    "translation": "降级经验保留率",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SeesawGame_Options_LevelDownXpRate_Tooltip",
+    "original": "Sets how much XP is reduced when a skill is leveled down due to reaching the total skill cap.<br>Min: 0.01 Max: 1.00 Default: 0.10",
+    "translation": "设置技能因达到上限而降级时保留的经验值比例。<br>最小值=0.01 最大值=1.00 默认值=0.10",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SeesawGame_Options_ShowSkillCapInfo_Name",
+    "original": "Show Skill Cap Info",
+    "translation": "显示技能上限状态",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SeesawGame_Options_ShowSkillCapInfo_Tooltip",
+    "original": "Displays total skill cap information in the Skill Panel.",
+    "translation": "在技能面板显示当前技能等级上限状态信息",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SeesawGame_SkillCapInfo",
+    "original": "Skill Cap Info: %d / %d",
+    "translation": "技能上限状态: %d/%d",
+    "stage": 1
+  }
+]

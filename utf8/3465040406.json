@@ -1,0 +1,506 @@
+[
+  {
+    "key": "ItemName_Base.Mov_AntiqueStoveOpen",
+    "original": "Antique Stove",
+    "translation": "古董炉灶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_BirchCounterOpen",
+    "original": "Birch Counter",
+    "translation": "桦木柜台",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_BirchDrawersMirrorOpen",
+    "original": "Birch Drawers with Mirror",
+    "translation": "带镜桦木抽屉柜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_BirchDrawersMirrorOpen2",
+    "original": "Birch Drawers with Mirror",
+    "translation": "带镜桦木抽屉柜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_BirchDrawersMirrorOpen3",
+    "original": "Birch Drawers with Mirror",
+    "translation": "带镜桦木抽屉柜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_BirchDrawersOpen",
+    "original": "Birch Drawers",
+    "translation": "桦木抽屉柜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_BirchDrawersOpen2",
+    "original": "Birch Drawers",
+    "translation": "桦木抽屉柜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_BirchDrawersOpen3",
+    "original": "Birch Drawers",
+    "translation": "桦木抽屉柜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_BlackBBQOpen",
+    "original": "Hector Lopez Barbecue",
+    "translation": "赫克托.洛佩兹烧烤炉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_BlackCashRegisterOpen",
+    "original": "Black Cash Register",
+    "translation": "收银机 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_BlueComboWasherDryerOpen",
+    "original": "Blue Combo Washer/Dryer",
+    "translation": "洗衣烘干一体机 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_BlueFridgeOpen",
+    "original": "Blue Fridge",
+    "translation": "冰箱 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_BlueWallLockerOpen",
+    "original": "Blue Wall Locker",
+    "translation": "壁挂储物柜 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_BlueWallLockerOpen2",
+    "original": "Blue Wall Locker",
+    "translation": "壁挂储物柜 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_CabinetMedicalOpen",
+    "original": "Medicine Cabinet",
+    "translation": "医药箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_CabinetToolOpen",
+    "original": "Red Mobile Tool Cabinet",
+    "translation": "移动工具柜 (红)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_CabinetToolOpen2",
+    "original": "Red Mobile Tool Cabinet",
+    "translation": "移动工具柜 (红)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_CabinetToolOpen3",
+    "original": "Red Mobile Tool Cabinet",
+    "translation": "移动工具柜 (红)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_CardboardBoxOpen",
+    "original": "Cardboard Box",
+    "translation": "纸箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_CashRegisterOpen",
+    "original": "Cash Register",
+    "translation": "收音机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_ChestFreezerOpen",
+    "original": "Chest Freezer",
+    "translation": "卧式冰柜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_DarkCounterOpen",
+    "original": "Dark Counter",
+    "translation": "柜台 (深)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_DarkFancyDrawersOpen",
+    "original": "Dark Fancy Drawers",
+    "translation": "高档抽屉柜 (深)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_DarkFancyDrawersOpen2",
+    "original": "Dark Fancy Drawers",
+    "translation": "高档抽屉柜 (深)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_FancyChestnutDrawersOpen",
+    "original": "Fancy Chestnut Drawers",
+    "translation": "高档栗木抽屉柜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_FancyChestnutDrawersOpen2",
+    "original": "Fancy Chestnut Drawers",
+    "translation": "高档栗木抽屉柜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_FancyChestnutDrawersOpen3",
+    "original": "Fancy Chestnut Drawers",
+    "translation": "高档栗木抽屉柜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_FirstAidCabinetOpen",
+    "original": "First Aid Cabinet",
+    "translation": "急救箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_FloatingTrailerCounterOpen",
+    "original": "Floating Trailer Counter",
+    "translation": "悬浮拖车柜台",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_FridgeMiniOpen",
+    "original": "Mini Fridge",
+    "translation": "迷你冰箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_GrayGarbageBinOpen",
+    "original": "Gray Garbage Bin",
+    "translation": "垃圾桶 (灰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_GreenCounterOpen",
+    "original": "Green Counter",
+    "translation": "柜台 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_GreenFridgeOpen",
+    "original": "Green Fridge",
+    "translation": "冰箱 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_GreenOvenOpen",
+    "original": "Green Oven",
+    "translation": "烤箱 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_GreenWallLockerOpen",
+    "original": "Green Wall Locker",
+    "translation": "壁挂储物柜 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_GreyOvenOpen",
+    "original": "Gray Oven",
+    "translation": "烤箱 (灰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_IndustrialFridgeOpen",
+    "original": "Industrial Fridge",
+    "translation": "工业冰箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_IndustrialOvenOpen",
+    "original": "Industrial Oven",
+    "translation": "工业烤箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_MailboxOpen",
+    "original": "Mail Box",
+    "translation": "信箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_MetalLockerOpen",
+    "original": "Metal Locker",
+    "translation": "金属储物柜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_Microwave2Open",
+    "original": "Chrome Microwave",
+    "translation": "不锈钢微波炉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_MicrowaveOpen",
+    "original": "White Microwave",
+    "translation": "微波炉 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_MilitaryLockerOpen",
+    "original": "Military Locker",
+    "translation": "军用储物柜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_MilitaryLockerOpen2",
+    "original": "Military Locker",
+    "translation": "军用储物柜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_ModernCounterOpen",
+    "original": "Modern Counter",
+    "translation": "现代风柜台",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_ModernOvenOpen",
+    "original": "Modern Oven",
+    "translation": "现代风烤箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_OakCounterOpen",
+    "original": "Oak Counter",
+    "translation": "橡木柜台",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_PineCounterOpen",
+    "original": "Pine Counter",
+    "translation": "松木柜台",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_PlainFridgeOpen",
+    "original": "Plain Fridge",
+    "translation": "简式冰箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_PopsicleFreezerOpen",
+    "original": "Popsicle Freezer",
+    "translation": "冰棍柜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_PublicMailBoxOpen",
+    "original": "Public Mail Box",
+    "translation": "公共信箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_RecycleBinOpen",
+    "original": "Recycle Bin",
+    "translation": "回收桶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_RedBBQOpen",
+    "original": "Barbecue",
+    "translation": "烧烤炉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_RedFridgeOpen",
+    "original": "Red Fridge",
+    "translation": "冰箱 (红)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_RedOvenOpen",
+    "original": "Red Oven",
+    "translation": "烤箱 (红)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_SmallChestOpen",
+    "original": "Small Chest",
+    "translation": "小箱子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_SmallPineCabinetOpen",
+    "original": "Small Pine Cabinet",
+    "translation": "小松木橱柜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_SnackVendingMachineOpen",
+    "original": "Snack Vending Machine",
+    "translation": "零食自动贩卖机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_SodaVendingMachineOpen",
+    "original": "Soda Vending Machine",
+    "translation": "汽水自动贩卖机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_SteelCounterOpen",
+    "original": "Steel Counter",
+    "translation": "钢制柜台",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_SteelFridgeOpen",
+    "original": "Steel Fridge",
+    "translation": "钢制冰箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_TrailerCounterOpen",
+    "original": "Trailer Counter",
+    "translation": "拖车柜台",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_TrailerFridgeOpen",
+    "original": "Built-in Trailer Fridge",
+    "translation": "嵌入式拖车冰箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_WheelieBinOpen",
+    "original": "Wheelie Bin",
+    "translation": "大垃圾桶 (有轮)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_WhiteCounterOpen",
+    "original": "White Counter",
+    "translation": "柜台 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_WhiteDryerOpen",
+    "original": "White Dryer",
+    "translation": "烘干机 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_WhiteFancyDrawersOpen",
+    "original": "White Fancy Drawers",
+    "translation": "高档抽屉柜 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_WhiteFancyDrawersOpen2",
+    "original": "White Fancy Drawers",
+    "translation": "高档抽屉柜 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_WhiteFancyDrawersOpen3",
+    "original": "White Fancy Drawers",
+    "translation": "高档抽屉柜 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_WhiteFileCabinetOpen",
+    "original": "White File Cabinet",
+    "translation": " 文件柜 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_WhiteFileCabinetOpen2",
+    "original": "White File Cabinet",
+    "translation": " 文件柜 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_WhiteFileCabinetOpen3",
+    "original": "White File Cabinet",
+    "translation": " 文件柜 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_WhiteFridgeOpen",
+    "original": "White Fridge",
+    "translation": "冰箱 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_WhiteIndustrialFridgeOpen",
+    "original": "White Industrial Fridge",
+    "translation": "工业冰箱 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_WhiteWasherOpen",
+    "original": "White Washing Machine",
+    "translation": "洗衣机 (白)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_WoodenCounterOpen",
+    "original": "Wooden Counter",
+    "translation": "木制柜台",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_YellowWallLockerOpen",
+    "original": "Yellow Wall Locker",
+    "translation": "壁挂储物柜 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_YellowWallLockerOpen2",
+    "original": "Yellow Wall Locker",
+    "translation": "壁挂储物柜 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_OAC_autoClose",
+    "original": "Auto-close containers",
+    "translation": "自动关闭容器",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_OAC_autoClose_tooltip",
+    "original": "Enable or disable automatic closing of containers when they are no longer selected. (requires Auto-open enabled)",
+    "translation": "当容器不再被选中时是否自动关闭 (需要启用自动开启功能)",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_OAC_autoOpen",
+    "original": "Auto-open containers",
+    "translation": "自动开启容器",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_OAC_autoOpen_tooltip",
+    "original": "Enable or disable automatic opening of containers when the player looks inside.",
+    "translation": "当玩家查看容器时是否自动开启。",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_OAC_keyBind",
+    "original": "Key to open or close containers",
+    "translation": "开启/关闭容器的按键",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_OAC_tickRate",
+    "original": "Tick Rate (Highlighted Containers)",
+    "translation": "刷新概率 (高亮容器)",
+    "stage": 1
+  }
+]

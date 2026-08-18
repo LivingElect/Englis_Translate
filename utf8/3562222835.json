@@ -1,0 +1,638 @@
+[
+  {
+    "key": "IGUI_HGR_APPLIED",
+    "original": "APPLIED - ",
+    "translation": "已应用-",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_APPLY",
+    "original": "APPLY",
+    "translation": "应用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Accessories",
+    "original": "ACCESORIOS",
+    "translation": "配件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_CLEAN",
+    "original": "Clean '",
+    "translation": "清理",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_CLEAN_FAILED",
+    "original": "Could not clean it enough",
+    "translation": "清理的不够彻底",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_CLEAN_PART",
+    "original": "[HGR] Clean Part",
+    "translation": "[HGR] 清洁部件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_CLEAN_SUCCESS_FMT",
+    "original": "Clean success: +%d%% (limit %d%%)",
+    "translation": "清洁成功：+%d%% (上限 %d%%)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_CONTEXTMENU_HGR_DISMANTLE",
+    "original": "Dismantle",
+    "translation": "拆解",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_ContextMenu_Clean",
+    "original": "Clean",
+    "translation": "清理",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_ContextMenu_Repair",
+    "original": "Repair",
+    "translation": "修理",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_ContextMenu_Replace",
+    "original": "Replace",
+    "translation": "更换",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_DEBUG_NO_MODDATA_FOR",
+    "original": "[HGR][DEBUG] No modData for:",
+    "translation": "[HGR][调试] 未找到modData：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_DESTROY_PART",
+    "original": "[HGR] Destroy Part",
+    "translation": "[HGR] 销毁部件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_ERR_NEED_2SCRAP_AND_SCREW",
+    "original": "Missing 2x Scrap Metal and a Screwdriver",
+    "translation": "缺少2个废金属和螺丝刀",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_ERR_NEED_TOOL_AND_CLOTH",
+    "original": "I have nothing to do this (Tool & Cloth)",
+    "translation": "没有工具和布料我无法操作",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_ERR_PART_DATA_MISSING",
+    "original": "No parts found",
+    "translation": "未找到部件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_ERR_TOO_CLEAN_FMT",
+    "original": "%s is too clean (limit %d%%)",
+    "translation": "%s过于干净 (上限 %d%%)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Eff",
+    "original": "Effects:",
+    "translation": "效果：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Equip",
+    "original": "Equip",
+    "translation": "装备",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_HGR_DISMANTLE",
+    "original": "[HGR] Dismantle",
+    "translation": "[HGR] 拆解",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_HGR_VIEW_PARTS",
+    "original": "[HGR]View Parts",
+    "translation": "[HGR] 查看部件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_MEJORA",
+    "original": "Upgrade",
+    "translation": "升级",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_MISSING_MATS_FMT",
+    "original": "Missing materials: %1x %2",
+    "translation": "缺少材料：%1x %2",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Mat",
+    "original": "Materials:",
+    "translation": "材料：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_NO_NEW_UPGRADES",
+    "original": "No new upgrades selected.",
+    "translation": "未选择新的升级",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_NO_SPARES_FOUND",
+    "original": "No Spares Found",
+    "translation": "未找到备件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_NO_UPGRADES",
+    "original": "No Upgrades",
+    "translation": "无升级",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_NoItems",
+    "original": "No Compatible Attachments",
+    "translation": "无兼容的部件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_None",
+    "original": "None",
+    "translation": "无",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Part_Barrel",
+    "original": "Barrel",
+    "translation": "枪管",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Part_Bolt",
+    "original": "Bolt",
+    "translation": "枪机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Part_Cylinder",
+    "original": "Cylinder",
+    "translation": "枪膛",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Part_Forend",
+    "original": "Forend",
+    "translation": "护木",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Part_Grip",
+    "original": "Grip",
+    "translation": "握把",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Part_LargeStock",
+    "original": "Large Stock",
+    "translation": "大尺寸枪托",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Part_PistolReceiver",
+    "original": "Receiver",
+    "translation": "机匣",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Part_Receiver",
+    "original": "Receiver",
+    "translation": "机匣",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Part_RevolverBarrel",
+    "original": "Barrel",
+    "translation": "枪管",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Part_Slider",
+    "original": "Slider",
+    "translation": "滑套",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Part_Stock",
+    "original": "Stock",
+    "translation": "枪托",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Part_Trigger",
+    "original": "Trigger",
+    "translation": "扳机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Penalties",
+    "original": "Penalties",
+    "translation": "惩罚",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_REASSEMBLE",
+    "original": "[HGR] Reassemble",
+    "translation": "[HGR] 重新组装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_REPAIR",
+    "original": "Repair '",
+    "translation": "修理",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_REPAIR_FAILED",
+    "original": "Repair failed!",
+    "translation": "修理失败！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_REPAIR_PART",
+    "original": "[HGR] Repair Part",
+    "translation": "[HGR] 修理部件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_REPAIR_SUCCESS",
+    "original": "Repair successful!",
+    "translation": "修理成功！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_REPLACE",
+    "original": "Replace",
+    "translation": "更换",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_REPLACE_WITH_THIS_PART",
+    "original": "Replace with this part",
+    "translation": "用此部件更换",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_REVERT",
+    "original": "REVERT",
+    "translation": "还原",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Remove",
+    "original": "Remove",
+    "translation": "移除",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Req",
+    "original": "Requirements:",
+    "translation": "需求：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_SOME_REJECTED",
+    "original": "Some upgrades were rejected (requirements).",
+    "translation": "部分升级被拒绝 (需求不足)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_SUCCESSFU_REPAIR",
+    "original": "Successfu Repair!",
+    "translation": "修理成功！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_TIP_CLEAN_KIT_FMT",
+    "original": "Use Cleaning Kit:\\nSuccess: guaranteed\\nImprove: +%d%%\\nMax: %d%%",
+    "translation": "使用清洁套装：\\n成功率：保证\\n提升：+%d%%\\n最大：%d%%",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_TIP_CLEAN_TCS_FMT",
+    "original": "Use Tool+Cloth+Solvent:\\nSuccess: %d%%\\nImprove: +%d%%\\nMax: %d%%",
+    "translation": "使用工具+布+溶剂：\\n成功率：%d%%\\n提升：+%d%%\\n最大：%d%%",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_TIP_CLEAN_TC_FMT",
+    "original": "Use Tool+Cloth:\\nSuccess: %d%%\\nImprove: +%d%%\\nMax: %d%%",
+    "translation": "使用工具+布：\\n成功率：%d%%\\n提升：+%d%%\\n最大：%d%%",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_TIP_DESTROY_FMT",
+    "original": "Destroy for ~%d Scrap Metal",
+    "translation": "销毁可获得约%d个废金属",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_TIP_NEED_CLEAN_MATS",
+    "original": "Lacks cleaning supplies",
+    "translation": "缺少清洁用品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_TIP_NEED_KIT_OR_SCREW",
+    "original": "Lacks Repair Kit or Screwdriver",
+    "translation": "缺少修理套装或螺丝刀",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_TIP_REASM_USE_KIT",
+    "original": "Use Repair Kit.\\nNo Penalty",
+    "translation": "使用修理套装,\\n无惩罚",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_TIP_REASM_USE_SCREW_FMT",
+    "original": "Use Screwdriver:\\nMax Penalty: %d%%",
+    "translation": "使用螺丝刀：\\n最大惩罚：%d%%",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_TIP_REPAIR_KIT_FMT",
+    "original": "Use Repair Kit:\\nSuccess: guaranteed\\nImprove: +%d%%",
+    "translation": "使用修理套装：\\n成功率：保证\\n提升：+%d%%",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_TIP_REPAIR_SCREW_FMT",
+    "original": "Use Screwdriver:\\nSuccess: %d%%\\nImprove: +%d%%",
+    "translation": "使用螺丝刀：\\n成功率：%d%%\\n提升：+%d%%",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Title_PartsPanel",
+    "original": "Weapon Parts",
+    "translation": "武器部件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_TotalCondFmt",
+    "original": "Gun condition: %1%%",
+    "translation": "武器状况：%1%%",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_UPGRADES_NO_DETAILS",
+    "original": "No details",
+    "translation": "无详细信息",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_UPGRADES_NO_PERKLEVEL",
+    "original": "Define Perk & Level",
+    "translation": "请定义专长与等级",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_USED_CLEANING_KIT",
+    "original": "Used Cleaning Kit",
+    "translation": "已使用清洁套装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_USED_REPAIR_KIT",
+    "original": "Used Repair Kit",
+    "translation": "已使用修理套装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_USED_SOLVENT",
+    "original": "Used solvent",
+    "translation": "已使用溶剂",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_UpgDesc_BarrelUpgrade",
+    "original": "General barrel improvements for better stability and consistency.",
+    "translation": "枪管整体改进,提升稳定性与一致性",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_UpgDesc_Barrel_Lightweight",
+    "original": "Reduces barrel weight to improve handling and aiming speed.",
+    "translation": "减轻枪管重量,提升操控与瞄准速度",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_UpgDesc_TriggerUpgrade",
+    "original": "Polish and adjust the trigger to reduce pull weight and improve responsiveness.",
+    "translation": "抛光并调整扳机,减轻拉力并提升响应速度",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Upg_BarrelUpgrade",
+    "original": "Barrel Upgrade",
+    "translation": "枪管升级",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Upg_Barrel_CryoTreated",
+    "original": "Barrel – Cryo-Treated",
+    "translation": "枪管-冷处理",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Upg_Barrel_Heavy",
+    "original": "Barrel – Heavy Profile",
+    "translation": "枪管-重型轮廓",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Upg_Barrel_Lightweight",
+    "original": "Lightened Barrel",
+    "translation": "轻量化枪管",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Upg_Barrel_Ported",
+    "original": "Barrel – Ported",
+    "translation": "枪管-开孔",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Upg_Ergonomics_BalancedWeight",
+    "original": "Ergonomics – Balanced Weight",
+    "translation": "人体工学-平衡重量",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Upg_Ergonomics_SkeletonStock",
+    "original": "Ergonomics – Skeleton Stock",
+    "translation": "人体工学-骨架枪托",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Upg_Ergonomics_TexturedGrip",
+    "original": "Ergonomics – Textured Grip",
+    "translation": "人体工学-纹理握把",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Upg_TriggerUpgrade",
+    "original": "Trigger Job",
+    "translation": "扳机改进",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Upg_Trigger_Match",
+    "original": "Trigger – Match",
+    "translation": "扳机-比赛型",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Upg_Trigger_PolishedSear",
+    "original": "Trigger – Polished Sear",
+    "translation": "扳机-抛光卡铁",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Upg_Trigger_ShortReset",
+    "original": "Trigger – Short Reset",
+    "translation": "扳机-短回程",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_Upgrades_Title",
+    "original": "Upgrades",
+    "translation": "升级",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HGR_X",
+    "original": "X",
+    "translation": "X",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HGR.GunPart_Barrel",
+    "original": "Shotgun Barrel",
+    "translation": "霰弹枪枪管",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HGR.GunPart_Bolt",
+    "original": "Bolt",
+    "translation": "枪机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HGR.GunPart_Cylinder",
+    "original": "Cylinder",
+    "translation": "枪膛",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HGR.GunPart_Forend",
+    "original": "Forend",
+    "translation": "护木",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HGR.GunPart_Frame",
+    "original": "Frame",
+    "translation": "枪身",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HGR.GunPart_FrameLarge",
+    "original": "Large Frame",
+    "translation": "大尺寸枪身",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HGR.GunPart_Grip",
+    "original": "Grip",
+    "translation": "握把",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HGR.GunPart_LargeStock",
+    "original": "Large Stock",
+    "translation": "大尺寸枪托",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HGR.GunPart_PistolReceiver",
+    "original": "Pistol Receiver",
+    "translation": "手枪机匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HGR.GunPart_Receiver",
+    "original": "Receiver",
+    "translation": "机匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HGR.GunPart_RevolverBarrel",
+    "original": "Revolver Barrel",
+    "translation": "左轮枪管",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HGR.GunPart_Slide",
+    "original": "Slide",
+    "translation": "滑套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HGR.GunPart_Stock",
+    "original": "Stock",
+    "translation": "枪托",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HGR.GunPart_Trigger",
+    "original": "Trigger",
+    "translation": "扳机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HGR.HGRCleaningKit",
+    "original": "Cleaning Kit",
+    "translation": "清洁套装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HGR.HGRCleaningOil",
+    "original": "Cleaning Oil",
+    "translation": "清洁油",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HGR.HGRCleaningSolvent",
+    "original": "Cleaning Solvent",
+    "translation": "清洁溶剂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HGR.HGRRepairKit",
+    "original": "Repair Kit",
+    "translation": "修理套装",
+    "stage": 1
+  }
+]

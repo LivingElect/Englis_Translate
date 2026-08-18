@@ -1,0 +1,110 @@
+[
+  {
+    "key": "UI_equipment_back",
+    "original": "Back",
+    "translation": "背部",
+    "stage": 1
+  },
+  {
+    "key": "UI_equipment_equipment",
+    "original": "Equipment",
+    "translation": "装备",
+    "stage": 1
+  },
+  {
+    "key": "UI_equipment_face",
+    "original": "Face",
+    "translation": "面部",
+    "stage": 1
+  },
+  {
+    "key": "UI_equipment_feet",
+    "original": "Feet",
+    "translation": "足部",
+    "stage": 1
+  },
+  {
+    "key": "UI_equipment_head",
+    "original": "Head",
+    "translation": "头部",
+    "stage": 1
+  },
+  {
+    "key": "UI_equipment_hotbar",
+    "original": "Hotbar",
+    "translation": "快捷栏",
+    "stage": 1
+  },
+  {
+    "key": "UI_equipment_jewelry",
+    "original": "Jewelry",
+    "translation": "珠宝",
+    "stage": 1
+  },
+  {
+    "key": "UI_equipment_left_hand",
+    "original": "Left Hand",
+    "translation": "左手",
+    "stage": 1
+  },
+  {
+    "key": "UI_equipment_legs",
+    "original": "Legs",
+    "translation": "腿部",
+    "stage": 1
+  },
+  {
+    "key": "UI_equipment_options_hide_equipped_items",
+    "original": "Hide Equipped Items",
+    "translation": "隐藏已装备物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_equipment_options_scale",
+    "original": "Equipment UI Scale",
+    "translation": "设置装备页面",
+    "stage": 1
+  },
+  {
+    "key": "UI_equipment_options_toggle_ui_controller_bind",
+    "original": "Open Equipment Window Gamepad",
+    "translation": "手柄打开装备窗口",
+    "stage": 1
+  },
+  {
+    "key": "UI_equipment_right_hand",
+    "original": "Right Hand",
+    "translation": "右手",
+    "stage": 1
+  },
+  {
+    "key": "UI_equipment_torso",
+    "original": "Torso",
+    "translation": "躯干",
+    "stage": 1
+  },
+  {
+    "key": "UI_equipment_vest",
+    "original": "Vest",
+    "translation": "马甲",
+    "stage": 1
+  },
+  {
+    "key": "UI_equipment_waist",
+    "original": "Waist",
+    "translation": "腰部",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_EquipmentUI",
+    "original": "Equipment UI",
+    "translation": "装备页面",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_equipment_toggle_window",
+    "original": "Open Equipment Window",
+    "translation": "打开装备页面",
+    "stage": 1
+  }
+]

@@ -1,0 +1,5642 @@
+[
+  {
+    "key": "ItemName_PompsItems.PIBlackBookFOE",
+    "original": "Fallout: Equestria",
+    "translation": "《辐射：小马国》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PICanonMagazine",
+    "original": "Pony Pals: Sewing Your Own Pony Friends",
+    "translation": "《小马伙伴：缝制你自己的小马朋友》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PICanonOutfitsMagazine",
+    "original": "Pony Pals: Outfits for Your Favorite Characters",
+    "translation": "《小马伙伴：为你最喜爱的角色设计服装》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PICanonUniquesMagazine",
+    "original": "Pony Pals: Special Show Characters",
+    "translation": "《小马伙伴：特别节目角色》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIOCMagazine",
+    "original": "Pony Pals: Original Characters Edition",
+    "translation": "《小马伙伴：原创角色版》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPonyIcon",
+    "original": "Mystery Pony!",
+    "translation": "神秘小马！",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PIPonyPattern",
+    "original": "Pony Plush Pattern",
+    "translation": "小马玩偶图纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISnowpity",
+    "original": "Pure Snowpity",
+    "translation": "纯雪泥小马",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISnowpityMagazine",
+    "original": "Pony Pals: Anons and (You)",
+    "translation": "《小马伙伴：匿名小马与 (你) 》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems.PISonaOutfitsMagazine",
+    "original": "Pony Pals: Designing Outfits for Your OC",
+    "translation": "《小马伙伴：为你的OC设计服装》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.AleutianAvalanchePlushie",
+    "original": "Aleutian Avalanche",
+    "translation": "阿留申雪崩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.AloePlushie",
+    "original": "Aloe",
+    "translation": "芦荟",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.AnonfillyPlushie",
+    "original": "Anon Filly",
+    "translation": "匿名雌驹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.ApplebloomPlushie",
+    "original": "Apple Bloom",
+    "translation": "苹果丽丽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.ApplejackHat",
+    "original": "Applejack's Hat",
+    "translation": "苹果杰克的帽子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.ApplejackPlushie",
+    "original": "Applejack",
+    "translation": "苹果杰克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.ApplejackPlushieHat",
+    "original": "Applejack with Her Hat",
+    "translation": "戴帽子的苹果杰克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.AutumnBlazePlushie",
+    "original": "Autumn Blaze",
+    "translation": "秋烨",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.BakerPlushie",
+    "original": "Baker",
+    "translation": "贝克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.BastlerPlushie",
+    "original": "Bastler",
+    "translation": "巴斯特勒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.BigMacPlushie",
+    "original": "Big Mac",
+    "translation": "麦托什",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.BitRateCompletePlushie",
+    "original": "Bit Rate with Her Headset",
+    "translation": "戴耳机的比特率",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.BitRateHeadset",
+    "original": "Bit Rate Headset",
+    "translation": "比特率耳机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.BitRatePlushie",
+    "original": "Bit Rate",
+    "translation": "比特率",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.BlackjackPlushie",
+    "original": "Blackjack",
+    "translation": "黑杰克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.BlueSkiesPlushie",
+    "original": "Blue Skies",
+    "translation": "蓝天",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.BonbonPlushie",
+    "original": "Bon Bon",
+    "translation": "邦邦",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.BraeburnHat",
+    "original": "Braeburn's Hat",
+    "translation": "布雷本的帽子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.BraeburnPlushie",
+    "original": "Braeburn",
+    "translation": "布雷本",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.BraeburnPlushieComplete",
+    "original": "Braeburn with His Hat",
+    "translation": "戴帽子的布雷本",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.CadancePlushie",
+    "original": "Princess Cadance",
+    "translation": "韵律公主",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.CalamityCompletePlushie",
+    "original": "Calamity with His Hat",
+    "translation": "戴帽子的灾厄",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.CalamityHat",
+    "original": "Calamity's Hat",
+    "translation": "灾厄的帽子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.CalamityPlushie",
+    "original": "Calamity",
+    "translation": "灾厄",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.CaraMelodyPlushie",
+    "original": "Cara Melody",
+    "translation": "卡拉梅洛迪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.CaramelApplePlushie",
+    "original": "Caramel Apple",
+    "translation": "焦糖苹果",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.CelestiaPlushie",
+    "original": "Princess Celestia",
+    "translation": "塞拉斯蒂娅公主",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.CelestialAegisPlushie",
+    "original": "Celestial Aegis",
+    "translation": "天界神盾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.CheerileePlushie",
+    "original": "Cheerilee",
+    "translation": "车厘子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.ChrysalisPlushie",
+    "original": "Queen Chrysalis",
+    "translation": "邪茧女王",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.CloudyCanvasPlushie",
+    "original": "Cloudy Canvas",
+    "translation": "阴云画布",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.CobaltFlamePlushie",
+    "original": "Cobalt Flame",
+    "translation": "钴蓝火焰",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.CocoPommelPlushie",
+    "original": "Coco Pommel",
+    "translation": "可可帕梅尔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.CosmosPlushie",
+    "original": "Curiosity Cosmos",
+    "translation": "好奇宇宙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.CosmosSnekPlushie",
+    "original": "Curiosity Cosmos Snake",
+    "translation": "好奇宇宙蛇",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.CrimPlushie",
+    "original": "Crimson Uppercut",
+    "translation": "深红上勾拳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.CrystalBatPlushie",
+    "original": "Crystal",
+    "translation": "克里斯特尔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.DenimRosePlushie",
+    "original": "Denim Rose",
+    "translation": "丹宁玫瑰",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.DerpyHoovesPlushie",
+    "original": "Derpy Hooves",
+    "translation": "德普西胡夫斯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.DesertWindsPlushie",
+    "original": "Desert Winds",
+    "translation": "沙漠之风",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.DiaSunshinePlushie",
+    "original": "Dia Sunshine",
+    "translation": "迪亚阳光",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.DoubleDiamondPlushie",
+    "original": "Double Diamond",
+    "translation": "双钻",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.FeatherBloomPlushie",
+    "original": "Feather Bloom",
+    "translation": "羽绽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.FizzyPlushie",
+    "original": "Fizzy",
+    "translation": "菲兹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.FlikPlushie",
+    "original": "Flik Clover",
+    "translation": "弗利克三叶草",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.FloorBoredPlushie",
+    "original": "Floor Bored",
+    "translation": "无聊地板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.FluttershyPlushie",
+    "original": "Fluttershy",
+    "translation": "小蝶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.GrannySmithPlushie",
+    "original": "Granny Smith",
+    "translation": "史密斯婆婆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.GrapefruitPlushie",
+    "original": "Grapefruit Frost",
+    "translation": "葡萄柚霜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.HitchPlushie",
+    "original": "Hitch",
+    "translation": "希契",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.HoovesPlushie",
+    "original": "Dr. Hooves",
+    "translation": "胡夫斯博士",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.IzzyPlushie",
+    "original": "Izzy",
+    "translation": "伊兹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.JellybeanChangelingPlushie",
+    "original": "Jellybean",
+    "translation": "杰利豆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.JubileePlushie",
+    "original": "Jubilee",
+    "translation": "朱比利",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.JulianaPlushie",
+    "original": "Juli",
+    "translation": "朱莉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.KingSombraPlushie",
+    "original": "King Sombra",
+    "translation": "森布拉国王",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.KorDustPlushie",
+    "original": "Kor Dust",
+    "translation": "科尔尘",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.LightningDustPlushie",
+    "original": "Lightning Dust",
+    "translation": "闪电尘",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.LightyPlushie",
+    "original": "Lighty",
+    "translation": "莱蒂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.LilyPlushie",
+    "original": "Lily",
+    "translation": "莉莉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.LittlepipPlushie",
+    "original": "Littlepip",
+    "translation": "小皮普",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.LotusBlossomPlushie",
+    "original": "Lotus Blossom",
+    "translation": "莲花",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.LuckyPlushie",
+    "original": "Lucky Bolt",
+    "translation": "幸运螺栓",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.LunaPlushie",
+    "original": "Princess Luna",
+    "translation": "露娜公主",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.LyraPlushie",
+    "original": "Lyra",
+    "translation": "莱拉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.MagicCurePlushie",
+    "original": "Magic Cure",
+    "translation": "魔法治愈",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.MarshPlushie",
+    "original": "Marsh",
+    "translation": "玛什",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.MetalTrombonePlushie",
+    "original": "Metal Trombone",
+    "translation": "金属长号",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.MidnightSapphireCompletePlushie",
+    "original": "Midnight Sapphire with Her Hoodie",
+    "translation": "穿连帽衫的午夜蓝宝石",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.MidnightSapphirePlushie",
+    "original": "Midnight Sapphire",
+    "translation": "午夜蓝宝石",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.MidnightSapphirePlushieAccessory",
+    "original": "Midnight Sapphire's Hoodie",
+    "translation": "午夜蓝宝石的连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.MinuettePlushie",
+    "original": "Minuette",
+    "translation": "米尼特",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.MoonbowPlushie",
+    "original": "Moonbow Melody",
+    "translation": "月虹旋律",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.MoondancerPlushie",
+    "original": "Moondancer",
+    "translation": "月亮舞者",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.MorningGloryPlushie",
+    "original": "Morning Glory",
+    "translation": "晨光荣耀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.NarzissaFumePlushie",
+    "original": "Narzissa Fume",
+    "translation": "纳尔齐萨烟雾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.NeonBurstPlushie",
+    "original": "Neon Burst",
+    "translation": "霓虹爆发",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.NightmareMoonPlushie",
+    "original": "Nightmare Moon",
+    "translation": "梦魇之月",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.NukiPlushie",
+    "original": "Nuki",
+    "translation": "努基",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.NurseHaywickPlushie",
+    "original": "Nurse Haywick",
+    "translation": "海威克护士",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.NurseRedheartPlushie",
+    "original": "Nurse Redheart",
+    "translation": "红心护士",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.NuximuPlushie",
+    "original": "Nuximu",
+    "translation": "努克西穆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.OctaviaPlushie",
+    "original": "Octavia",
+    "translation": "奥塔维亚",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.OpalSnakePlushie",
+    "original": "Opal Brona",
+    "translation": "奥珀尔布罗娜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.P21Plushie",
+    "original": "P-21",
+    "translation": "P-21",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.P21PlushieAccessory",
+    "original": "P-21's Saddlebags",
+    "translation": "P-21的鞍包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.P21PlushieComplete",
+    "original": "P-21 with His Saddlebags",
+    "translation": "带鞍包的P-21",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIAaaTheBatPlushie",
+    "original": "Aaa the Bat",
+    "translation": "蝙蝠啊啊",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIAalstPlushie",
+    "original": "Aalst Figurine",
+    "translation": "阿尔斯特小雕像",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIAegisSundownPlushie",
+    "original": "Aegis Sundown",
+    "translation": "神盾日落",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIAlissaPlushie",
+    "original": "Alissa",
+    "translation": "阿莉莎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIAltusBastionAccessory",
+    "original": "Altus Bastion's Armor",
+    "translation": "阿尔图斯堡垒的盔甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIAltusBastionComplete",
+    "original": "Altus Bastion with Her Armor",
+    "translation": "穿盔甲的阿尔图斯堡垒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIAltusBastionPlushie",
+    "original": "Altus Bastion",
+    "translation": "阿尔图斯堡垒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIAmberDawnPlushie",
+    "original": "Amber Dawn",
+    "translation": "琥珀黎明",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIAnarchyPlushie",
+    "original": "Anarchy Figurine",
+    "translation": "无政府状态小雕像",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIAnonFillyScarf",
+    "original": "Anon Filly's Scarf",
+    "translation": "匿名雌驹的围巾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIAnonFillyScarfPlushie",
+    "original": "Anon Filly with Her Scarf",
+    "translation": "戴围巾的匿名雌驹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIAnthydeChrysAccessory",
+    "original": "Anthyde Chrys's Suit",
+    "translation": "安赛德克里斯的西装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIAnthydeChrysPlushie",
+    "original": "Anthyde Chrys",
+    "translation": "安赛德克里斯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIAnthydeChrysPlushieComplete",
+    "original": "Anthyde Chrys with His Suit",
+    "translation": "穿西装的安赛德克里斯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIApogeePlushie",
+    "original": "Apogee",
+    "translation": "远地点",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIApplejackGalaAccessory",
+    "original": "Applejack's Gala Dress",
+    "translation": "苹果杰克的盛装礼服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIApplejackPlushieGala",
+    "original": "Applejack with Her Gala Dress",
+    "translation": "穿盛装礼服的苹果杰克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIArmaredilloAccessory",
+    "original": "Armaredillo's Bandana",
+    "translation": "阿玛雷迪洛的头巾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIArmaredilloCompletePlushie",
+    "original": "Armaredillo with Her Bandana",
+    "translation": "戴头巾的阿玛雷迪洛",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIArmaredilloPlushie",
+    "original": "Armaredillo",
+    "translation": "阿玛雷迪洛",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIArnyPlushie",
+    "original": "Arny",
+    "translation": "阿尼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIArnyPlushieAccessory",
+    "original": "Arny's Scarf",
+    "translation": "阿尼的围巾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIArnyPlushieComplete",
+    "original": "Arny with His Scarf",
+    "translation": "戴围巾的阿尼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIArwenAccessory",
+    "original": "Arwen's Socks",
+    "translation": "阿尔温的袜子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIArwenPlushie",
+    "original": "Arwen",
+    "translation": "阿尔温",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIArwenPlushieComplete",
+    "original": "Arwen with Her Socks",
+    "translation": "穿袜子的阿尔温",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIAubreyGlowPlushie",
+    "original": "Aubrey Glow",
+    "translation": "奥布里辉光",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIAuroraFangAccessory",
+    "original": "Aurora Fang's Hoodie",
+    "translation": "极光尖牙的连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIAuroraFangCompletePlushie",
+    "original": "Aurora Fang with His Hoodie",
+    "translation": "穿连帽衫的极光尖牙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIAuroraFangPlushie",
+    "original": "Aurora Fang",
+    "translation": "极光尖牙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBEANPlushie",
+    "original": "B.E.A.N.",
+    "translation": "B.E.A.N.",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBEEGFilly",
+    "original": "Big Filly",
+    "translation": "大幼驹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBabsSeedPlushie",
+    "original": "Babs Seed",
+    "translation": "芭布斯种子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBananaBreadPlushie",
+    "original": "Banana Bread",
+    "translation": "香蕉面包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBattyBlissPlushie",
+    "original": "Batty Bliss",
+    "translation": "蝙蝠极乐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBeeFillyAccessory",
+    "original": "Anon Filly's Wanda Bee Outfit",
+    "translation": "匿名雌驹的旺达蜜蜂装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBeeFillyPlushie",
+    "original": "Wanda Bee Filly",
+    "translation": "旺达蜜蜂雌驹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBerryPunchPlushie",
+    "original": "Berry Punch",
+    "translation": "贝里潘趣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBizarreSongCape",
+    "original": "Bizarre Song's Cape",
+    "translation": "奇异之歌的斗篷",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBizarreSongCapePlushie",
+    "original": "Bizarre Song with His Cape",
+    "translation": "披斗篷的奇异之歌",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBizarreSongPlushie",
+    "original": "Bizarre Song",
+    "translation": "奇异之歌",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBlackParadeAccessory",
+    "original": "Black Parade Jacket",
+    "translation": "黑色巡游夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBlazeAmberjackPlushie",
+    "original": "Blaze Amberjack",
+    "translation": "琥珀杰克火焰",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBlitzStreakPlushie",
+    "original": "Blitz Streak",
+    "translation": "闪电条纹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBloodMoonPlushie",
+    "original": "Blood Moon",
+    "translation": "血月",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBloonaBlazesAccessory",
+    "original": "Bloona Blazes's RED Outfit",
+    "translation": "布卢娜火焰的RED服装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBloonaBlazesPlushie",
+    "original": "Bloona Blazes",
+    "translation": "布卢娜火焰",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBloonaBlazesPlushieComplete",
+    "original": "Bloona Blazes with Her RED Outfit",
+    "translation": "穿RED服装的布卢娜火焰",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBlueBonnetAccessory",
+    "original": "Blue Bonnet's Hat",
+    "translation": "蓝帽花的帽子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBlueBonnetCompletePlushie",
+    "original": "Blue Bonnet with Her Hat",
+    "translation": "戴帽子的蓝帽花",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBlueBonnetPlushie",
+    "original": "Blue Bonnet",
+    "translation": "蓝帽花",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBlueMendingAccessory",
+    "original": "Blue Mending's Outfit",
+    "translation": "蓝色修补的服装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBlueMendingCompletePlushie",
+    "original": "Blue Mending with His Outfit",
+    "translation": "穿服装的蓝色修补",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBlueMendingPlushie",
+    "original": "Blue Mending",
+    "translation": "蓝色修补",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBornilaPlushie",
+    "original": "Nila",
+    "translation": "妮拉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBottlecapPlushie",
+    "original": "Bottlecap",
+    "translation": "瓶盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBrandfurdStalkAccessory",
+    "original": "Lord Brandfurd Stalk III's Tux",
+    "translation": "布兰德福德斯托克三世勋爵的礼服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBrandfurdStalkPlushie",
+    "original": "Lord Brandfurd Stalk III",
+    "translation": "布兰德福德斯托克三世勋爵",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBrandfurdStalkPlushieComplete",
+    "original": "Lord Brandfurd Stalk III with His Tux",
+    "translation": "穿礼服的布兰德福德斯托克三世勋爵",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBuffonSmashPlushie",
+    "original": "Buffon Smash",
+    "translation": "布冯粉碎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBurntBrickAccessory",
+    "original": "Burnt Brick's Gear",
+    "translation": "烧砖的装备",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBurntBrickPlushie",
+    "original": "Burnt Brick",
+    "translation": "烧砖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIBurntBrickPlushieComplete",
+    "original": "Burnt Brick with His Gear",
+    "translation": "带装备的烧砖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICJPlushie",
+    "original": "CJ",
+    "translation": "CJ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICJPlushieAccessory",
+    "original": "CJ's Outfit",
+    "translation": "CJ的服装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICJPlushieComplete",
+    "original": "CJ with Her Outfit",
+    "translation": "穿服装的CJ",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICOSaturnPlushie",
+    "original": "Ocean Wave",
+    "translation": "海洋波浪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICaelusHaimaPlushie",
+    "original": "Caelus Haima",
+    "translation": "凯路斯海玛",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICardinalFluxPlushie",
+    "original": "Cardinal Flux",
+    "translation": "基数通量",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICarrotTopPlushie",
+    "original": "Carrot Top",
+    "translation": "胡萝卜顶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICelicaGearsPlushie",
+    "original": "Celica Gears",
+    "translation": "赛莉卡齿轮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICharmingDazzAccessory",
+    "original": "Charming Dazz's Hoodie",
+    "translation": "迷人炫彩的连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICharmingDazzPlushie",
+    "original": "Charming Dazz",
+    "translation": "迷人炫彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICharmingDazzPlushieComplete",
+    "original": "Charming Dazz in Her Hoodie",
+    "translation": "穿连帽衫的迷人炫彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICheeseSandwichPlushie",
+    "original": "Cheese Sandwich",
+    "translation": "奶酪三明治",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICheorryNightshadePlushie",
+    "original": "Cheorry Nightshade",
+    "translation": "樱桃夜影",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICherriPlushie",
+    "original": "Cherri",
+    "translation": "切丽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICinnyAccessory",
+    "original": "Winter Love's Socks",
+    "translation": "冬日爱恋的袜子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICinnyCompletePlushie",
+    "original": "Winter Love with Her Socks",
+    "translation": "穿袜子的冬日爱恋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICinnyPlushie",
+    "original": "Winter Love",
+    "translation": "冬日爱恋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIClankPlushie",
+    "original": "Clank Gearheart",
+    "translation": "克兰克齿轮心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIClankPlushieAccessory",
+    "original": "Clank Gearheart's Getup",
+    "translation": "克兰克齿轮心的装束",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIClankPlushieComplete",
+    "original": "Clank Gearheart with Her Vault Suit",
+    "translation": "穿避难所服的克兰克齿轮心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIClydeAccessory",
+    "original": "Clyde's Neighvarro Uniform",
+    "translation": "克莱德的纳瓦罗制服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIClydePlushie",
+    "original": "Clyde",
+    "translation": "克莱德",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIClydePlushieComplete",
+    "original": "Clyde with His Uniform",
+    "translation": "穿制服的克莱德",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICoPipPlushie",
+    "original": "Pip",
+    "translation": "皮普",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICogsFixmorePlushie",
+    "original": "Cogs Fixmore",
+    "translation": "科格斯修复匠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICozyGlowPlushie",
+    "original": "Cozy Glow",
+    "translation": "可西光辉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICreamHeartPlushie",
+    "original": "Cream Heart",
+    "translation": "奶油心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICryptoPlushie",
+    "original": "Crypto",
+    "translation": "加密",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICubePonyPlushie",
+    "original": "Cube Pony",
+    "translation": "方块小马",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICupcakePlushie",
+    "original": "Cupcake",
+    "translation": "纸杯蛋糕",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICursedAffectionPlushie",
+    "original": "Cursed Affection",
+    "translation": "诅咒之爱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICyanNovaAccessory",
+    "original": "Cyan Nova Fae's Uniform",
+    "translation": "青色新星精灵的制服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICyanNovaCompletePlushie",
+    "original": "Cyan Nova Fae with Her Uniform",
+    "translation": "穿制服的青色新星精灵",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICyanNovaPlushie",
+    "original": "Cyan Nova Fae",
+    "translation": "青色新星精灵",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICynicalSunsetPlushie",
+    "original": "Cynical Sunset",
+    "translation": "愤世嫉俗日落",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PICzariePlushie",
+    "original": "Czarie",
+    "translation": "查莉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDalemPlushie",
+    "original": "Dalem Sundown",
+    "translation": "达勒姆日落",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDamlanilPlushie",
+    "original": "Damlanil",
+    "translation": "达姆拉尼尔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDaringDoPlushie",
+    "original": "Daring Do",
+    "translation": "天马无畏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDarkSkyPlushie",
+    "original": "Dark Sky",
+    "translation": "黑暗天空",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDaybreakerPlushie",
+    "original": "Daybreaker",
+    "translation": "破晓",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDeltaVeePlushie",
+    "original": "Delta Vee",
+    "translation": "德尔塔V",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDesiredPlushie",
+    "original": "Desired",
+    "translation": "渴望",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDesiredPlushieAccessory",
+    "original": "Desired's Accessories",
+    "translation": "渴望的配饰",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDesiredPlushieComplete",
+    "original": "Desired with Her Accessories",
+    "translation": "带配饰的渴望",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDesireePlushie",
+    "original": "Désirée",
+    "translation": "德西蕾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDesireePlushieAccessory",
+    "original": "Désirée's Saddlebags",
+    "translation": "德西蕾的鞍包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDesireePlushieComplete",
+    "original": "Désirée with Her Saddlebags",
+    "translation": "带鞍包的德西蕾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDiscordPlushie",
+    "original": "Discord Figurine",
+    "translation": "无序小雕像",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDogePlushie",
+    "original": "Doge",
+    "translation": "狗狗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDonutDaydreamPlushie",
+    "original": "Donut Daydream",
+    "translation": "甜甜圈白日梦",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDonutDaydreamPlushieComplete",
+    "original": "Donut Daydream with a Donut",
+    "translation": "拿甜甜圈的甜甜圈白日梦",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDoodleDooPlushie",
+    "original": "Doodle Doo",
+    "translation": "涂鸦杜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDoomyGloomAccessory",
+    "original": "Doomy Gloom's Hoodie",
+    "translation": "末日 gloom 的连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDoomyGloomPlushie",
+    "original": "Doomy Gloom",
+    "translation": "末日 gloom",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDoomyGloomPlushieComplete",
+    "original": "Doomy Gloom in Her Hoodie",
+    "translation": "穿连帽衫的末日 gloom",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDotMatrixPlushie",
+    "original": "Dot Matrix",
+    "translation": "点矩阵",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDreamsiclePlushie",
+    "original": "Dreamsicle",
+    "translation": "梦雪糕",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDummyPony",
+    "original": "PIDummyPony",
+    "translation": "PIDummyPony",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDyxAccessory",
+    "original": "Dyx' Getup",
+    "translation": "迪克斯的装束",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDyxCompletePlushie",
+    "original": "Dyx in Her Getup",
+    "translation": "穿装束的迪克斯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDyxFillyOutfitPlushie",
+    "original": "Dyx (Filly) in Her Getup",
+    "translation": "穿装束的迪克斯 (幼驹)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDyxFillyPlushie",
+    "original": "Dyx (Filly)",
+    "translation": "迪克斯 (幼驹)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDyxFillyScoutAccessory",
+    "original": "Filly Guides Uniform",
+    "translation": "幼驹向导制服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDyxFillyScoutPlushie",
+    "original": "Dyx (Filly) in Her Scout Uniform",
+    "translation": "穿幼驹向导制服的迪克斯 (幼驹)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIDyxPlushie",
+    "original": "Dyx",
+    "translation": "迪克斯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIElysiumPlushie",
+    "original": "Elysium",
+    "translation": "极乐世界",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIEmoFluttershyPlushie",
+    "original": "Emo Fluttershy",
+    "translation": "情绪小蝶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIEnergyWavePlushie",
+    "original": "Energy Wave",
+    "translation": "能量波",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIEurekaPlushie",
+    "original": "Eureka",
+    "translation": "尤里卡",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIEverlastingStationsPlushie",
+    "original": "Everlasting Stations",
+    "translation": "永恒车站",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFOEBooPlushie",
+    "original": "Boo",
+    "translation": "布",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFableRatCompletePlushie",
+    "original": "Fable Rat with Her Outfit",
+    "translation": "穿服装的寓言鼠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFableRatPlushie",
+    "original": "Fable Rat",
+    "translation": "寓言鼠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFableRatPlushieAccessory",
+    "original": "Fable Rat's Outfit",
+    "translation": "寓言鼠的服装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFairFlyerAccessory",
+    "original": "Fair Flyer's Hat",
+    "translation": "公平飞者的帽子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFairFlyerPlushie",
+    "original": "Fair Flyer",
+    "translation": "公平飞者",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFairFlyerPlushieComplete",
+    "original": "Fair Flyer with Her Hat",
+    "translation": "戴帽子的公平飞者",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFallenOaklyPlushie",
+    "original": "Fallen Oakly",
+    "translation": "堕落奥克利",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFatalFixAccessory",
+    "original": "Dr. Fatal Fix's Gear",
+    "translation": "致命修复博士的装备",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFatalFixCompletePlushie",
+    "original": "Dr. Fatal Fix with His Gear",
+    "translation": "带装备的致命修复博士",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFatalFixPlushie",
+    "original": "Dr. Fatal Fix",
+    "translation": "致命修复博士",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFausticornPlushie",
+    "original": "Fausticorn",
+    "translation": "浮士德独角兽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFenrisEbonyglowAccessory",
+    "original": "Fenris Ebonyglow's Scarf",
+    "translation": "芬里斯暗光的围巾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFenrisEbonyglowCompletePlushie",
+    "original": "Fenris Ebonyglow with His Scarf",
+    "translation": "戴围巾的芬里斯暗光",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFenrisEbonyglowPlushie",
+    "original": "Fenris Ebonyglow",
+    "translation": "芬里斯暗光",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFieryLightningPlushie",
+    "original": "Fiery Lightning",
+    "translation": "炽热闪电",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFilaBrightsparkAccessory",
+    "original": "Fila Brightspark's Outfit",
+    "translation": "菲拉亮星的服装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFilaBrightsparkCompletePlushie",
+    "original": "Fila Brightspark in Her Outfit",
+    "translation": "穿服装的菲拉亮星",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFilaBrightsparkPlushie",
+    "original": "Fila Brightspark",
+    "translation": "菲拉亮星",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFinaleTwilightSparklePlushie",
+    "original": "Finale Twilight Sparkle",
+    "translation": "结局暮光闪闪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFirestarterPlushie",
+    "original": "Firestarter",
+    "translation": "点火器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFlawlessSparklemoonAccessory",
+    "original": "Flawless Sparklemoon's Outfit",
+    "translation": "完美 sparklemoon 的服装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFlawlessSparklemoonPlushie",
+    "original": "Flawless Sparklemoon",
+    "translation": "完美 sparklemoon",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFlawlessSparklemoonPlushieComplete",
+    "original": "Flawless Sparklemoon in Her Outfit",
+    "translation": "穿服装的完美 sparklemoon",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFlurryPlushie",
+    "original": "Flurry",
+    "translation": "风雪之心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFlutterbatPlushie",
+    "original": "Flutterbat",
+    "translation": "蝙蝠小蝶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFluttershyGalaDress",
+    "original": "Fluttershy's Gala Dress",
+    "translation": "小蝶的盛装礼服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFluttershyGalaDressPlushie",
+    "original": "Fluttershy in Her Gala Dress",
+    "translation": "穿盛装礼服的小蝶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFoxGuyPlushie",
+    "original": "Fox",
+    "translation": "福克斯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIFutureTwilightPlushie",
+    "original": "Future Twilight Sparkle",
+    "translation": "未来暮光闪闪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIG5MistyPlushie",
+    "original": "Misty Brightdawn",
+    "translation": "薄雾亮曦",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIGageAccessory",
+    "original": "Gauge Maldarone's Battledress",
+    "translation": "规尺马尔达龙的战裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIGagePlushie",
+    "original": "Gauge Maldarone",
+    "translation": "规尺马尔达龙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIGagePlushieComplete",
+    "original": "Gauge Maldarone in Her Battledress",
+    "translation": "穿战裙的规尺马尔达龙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIGallantValorPlushie",
+    "original": "Gallant Valor",
+    "translation": "英勇勇气",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIGentleHeartPlushie",
+    "original": "Gentle Heart",
+    "translation": "温柔心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIGlacialNeigeAccessory",
+    "original": "Glacial Neige's Outfit",
+    "translation": "冰川雪的服装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIGlacialNeigePlushie",
+    "original": "Glacial Neige",
+    "translation": "冰川雪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIGlacialNeigePlushieComplete",
+    "original": "Glacial Neige with His Outfit",
+    "translation": "穿服装的冰川雪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIGoldieMopsAccessory",
+    "original": "Goldie Mops's Outfit",
+    "translation": "戈尔迪拖把的服装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIGoldieMopsPlushie",
+    "original": "Goldie Mops",
+    "translation": "戈尔迪拖把",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIGoldieMopsPlushieComplete",
+    "original": "Goldie Mops in Her Outfit",
+    "translation": "穿服装的戈尔迪拖把",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIGoosePlushie",
+    "original": "Goose",
+    "translation": "古斯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIGreylinePlushie",
+    "original": "Greyline",
+    "translation": "灰线",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIGryphXanderClothes",
+    "original": "Gryph Xander's Jacket",
+    "translation": "狮鹫赞德的夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIGryphXanderComplete",
+    "original": "Gryph Xander with His Outfit",
+    "translation": "穿服装的狮鹫赞德",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIGryphXanderPlushie",
+    "original": "Gryph Xander",
+    "translation": "狮鹫赞德",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIHBLoonaPlushie",
+    "original": "Loona",
+    "translation": "卢娜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIHarmonicPlushie",
+    "original": "Harmonic Glow",
+    "translation": "和谐辉光",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIHarmonicPlushieComplete",
+    "original": "Harmonic Glow in Her Duster",
+    "translation": "穿防尘衣的和谐辉光",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIHarmonicTuneHC25Accessory",
+    "original": "Harmonic Tune's HarmonyCon 2025 Suit",
+    "translation": "和谐曲调的 HarmonyCon 2025 西装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIHarmonicTuneHC25Plushie",
+    "original": "Harmonic Tune in His HarmonyCon 2025 Suit",
+    "translation": "穿 HarmonyCon 2025 西装的和谐曲调",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIHarmonicTunePlushie",
+    "original": "Harmonic Tune",
+    "translation": "和谐曲调",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIHarmonicaAccessory",
+    "original": "Harmonic Glow's Duster",
+    "translation": "和谐辉光的防尘衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIHarmonyStarAccessory",
+    "original": "Harmony Star's Hat",
+    "translation": "和谐之星的帽子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIHarmonyStarHC25Accessory",
+    "original": "Harmony Star's HarmonyCon 2025 Dress",
+    "translation": "和谐之星的 HarmonyCon 2025 礼服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIHarmonyStarHC25Plushie",
+    "original": "Harmony Star with Her HarmonyCon 2025 Dress",
+    "translation": "穿 HarmonyCon 2025 礼服的和谐之星",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIHarmonyStarPlushie",
+    "original": "Harmony Star",
+    "translation": "和谐之星",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIHarmonyStarPlushieComplete",
+    "original": "Harmony Star with Her Hat",
+    "translation": "戴帽子的和谐之星",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIHeavenShockPlushie",
+    "original": "Heaven Shock",
+    "translation": "天堂冲击",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIIcyBreezePlushie",
+    "original": "Icy Breeze",
+    "translation": "冰风",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIIrisPlushie",
+    "original": "Iris",
+    "translation": "艾里斯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIIvoryReedPlushie",
+    "original": "Ivory Reed",
+    "translation": "象牙芦苇",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIJetStreamPlushie",
+    "original": "Jet Stream",
+    "translation": "喷流",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIKarmPlushie",
+    "original": "Karma Chameleon",
+    "translation": "因果变色龙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIKaroaPlushie",
+    "original": "Karoa Setanta",
+    "translation": "卡萝阿塞坦塔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIKerfuffleAccessory",
+    "original": "Kerfuffle's Vest",
+    "translation": "混乱的马甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIKerfuffleCompletePlushie",
+    "original": "Kerfuffle in Her Vest",
+    "translation": "穿马甲的混乱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIKerfufflePlushie",
+    "original": "Kerfuffle",
+    "translation": "混乱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIKootyPlushie",
+    "original": "Kooty",
+    "translation": "库蒂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIKraftPlushie",
+    "original": "Kraft",
+    "translation": "卡夫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIKyePlushie",
+    "original": "Kye",
+    "translation": "凯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PILambdaPlushie",
+    "original": "Lambda",
+    "translation": "拉姆达",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PILightSpeedPlushie",
+    "original": "Light Speed",
+    "translation": "光速",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PILightningWingPlushie",
+    "original": "Lightning Wing",
+    "translation": "闪电之翼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PILittleLeagueAccessory",
+    "original": "Little League's Hat",
+    "translation": "小联盟的帽子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PILittleLeaguePlushie",
+    "original": "Little League",
+    "translation": "小联盟",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PILittleLeaguePlushieComplete",
+    "original": "Little League with Her Hat",
+    "translation": "戴帽子的小联盟",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PILoafTrixiePlushie",
+    "original": "Trixie Loaf",
+    "translation": "崔克茜面包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMLPOLFillyPlushie",
+    "original": "MLPOL Filly",
+    "translation": "MLPOL 雌驹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMaddyPlushie",
+    "original": "Maddy",
+    "translation": "麦迪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMaidAccessory",
+    "original": "Pony Maid Outfit",
+    "translation": "小马女仆装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMangoDuskAccessory",
+    "original": "Mango Dusk's Armor",
+    "translation": "芒果暮光的盔甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMangoDuskArmorComplete",
+    "original": "Mango Dusk with Her Armor",
+    "translation": "穿盔甲的芒果暮光",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMangoDuskPlushie",
+    "original": "Mango Dusk",
+    "translation": "芒果暮光",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMangoFoalixPlushie",
+    "original": "Mango Foalix",
+    "translation": "芒果小马",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMarkerPonyAccessory",
+    "original": "Marker Pony's Cape",
+    "translation": "马克小马的披风",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMarkerPonyCompletePlushie",
+    "original": "Marker Pony in Her Cape",
+    "translation": "穿着披风的马克小马",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMarkerPonyPlushie",
+    "original": "Marker Pony",
+    "translation": "马克小马",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMatineePlushie",
+    "original": "Matinee",
+    "translation": "马蒂尼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMaudPiePlushie",
+    "original": "Maud Pie",
+    "translation": "石灰派",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMaxwellAccessory",
+    "original": "Maxwell's Book Bags",
+    "translation": "麦克斯韦的书袋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMaxwellComplete",
+    "original": "Maxwell with His Book Bags",
+    "translation": "带书袋的麦克斯韦",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMaxwellPlushie",
+    "original": "Maxwell",
+    "translation": "麦克斯韦",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMidnightBlitzMaidPlushie",
+    "original": "Midnight Blitz with Her Maid Outfit",
+    "translation": "穿女仆装的午夜闪电",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMidnightBlitzPlushie",
+    "original": "Midnight Blitz",
+    "translation": "午夜闪电",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMidnightLancerCheerleaderAccessory",
+    "original": "Midnight Lancer's Cheerleader Outfit",
+    "translation": "午夜枪骑兵的啦啦队服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMidnightLancerCheerleaderPlushie",
+    "original": "Midnight Lancer with His Cheerleader Outfit",
+    "translation": "穿啦啦队服的午夜枪骑兵",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMidnightLancerMaidPlushie",
+    "original": "Midnight Lancer with His Maid Outfit",
+    "translation": "穿女仆装的午夜枪骑兵",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMidnightLancerPlushie",
+    "original": "Midnight Lancer",
+    "translation": "午夜枪骑兵",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMidnightLancerPlushieAccessory",
+    "original": "Midnight Lancer's Uniform",
+    "translation": "午夜枪骑兵的制服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMidnightLancerPlushieComplete",
+    "original": "Midnight Lancer with His Uniform",
+    "translation": "穿制服的午夜枪骑兵",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMidnightShinePlushie",
+    "original": "Midnight Shine",
+    "translation": "午夜闪耀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMilkyWayAccessory",
+    "original": "Milky Way's Getup",
+    "translation": "银河的装束",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMilkyWayPlushie",
+    "original": "Milky Way",
+    "translation": "银河",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMilkyWayPlushieComplete",
+    "original": "Milky Way with Her Getup",
+    "translation": "穿装束的银河",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMisterMannAccessory",
+    "original": "Lampwick's Uniform",
+    "translation": "灯芯的制服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMisterMannPlushie",
+    "original": "Lampwick",
+    "translation": "灯芯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMisterMannPlushieComplete",
+    "original": "Lampwick in His Uniform",
+    "translation": "穿制服的灯芯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMistyBreezeAccessory",
+    "original": "Misty Breeze's Outfit",
+    "translation": "薄雾微风的服装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMistyBreezeCompletePlushie",
+    "original": "Misty Breeze in Her Outfit",
+    "translation": "穿服装的薄雾微风",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMistyBreezePlushie",
+    "original": "Misty Breeze",
+    "translation": "薄雾微风",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMixtapePlushie",
+    "original": "Mixtape",
+    "translation": "混音带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMoonyDuskPlushie",
+    "original": "Moony Dusk",
+    "translation": "月光暮色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMorningBulletPlushie",
+    "original": "Morning Bullet",
+    "translation": "晨间子弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMorningMimosaAccessory",
+    "original": "Morning Mimosa's Glasses",
+    "translation": "晨间含羞草的眼镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMorningMimosaCompletePlushie",
+    "original": "Morning Mimosa with Her Glasses",
+    "translation": "戴眼镜的晨间含羞草",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIMorningMimosaPlushie",
+    "original": "Morning Mimosa",
+    "translation": "晨间含羞草",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PINHNBFillyPlushie",
+    "original": "NHNB Filly",
+    "translation": "NHNB雌驹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PINeedleStarPlushie",
+    "original": "Needle Star",
+    "translation": "针星",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PINightShadePlushie",
+    "original": "Night Shade",
+    "translation": "夜影",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PINightStitchPlushie",
+    "original": "Night Stitch",
+    "translation": "夜缝",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PINightTerrorPlushie",
+    "original": "Night Terror",
+    "translation": "夜惊",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PINightstalkerPlushie",
+    "original": "Nightstalker",
+    "translation": "夜行者",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PINoteworthyPlushie",
+    "original": "Noteworthy",
+    "translation": "值得注意",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PINumberNinePlushie",
+    "original": "Number Nine",
+    "translation": "九号",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PINumberNinePlushieAccessory",
+    "original": "Number Nine's Outfit",
+    "translation": "九号的服装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PINumberNinePlushieComplete",
+    "original": "Number Nine with Her Outfit",
+    "translation": "穿服装的九号",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PINynIndigoPlushie",
+    "original": "Nyn Indigo",
+    "translation": "宁因迪戈",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PINyxAccessory",
+    "original": "Nyx' Outfit",
+    "translation": "尼克斯的服装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PINyxFillyPlushie",
+    "original": "Nyx (Filly)",
+    "translation": "尼克斯 (幼驹)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PINyxFillyScoutPlushie",
+    "original": "Nyx (Filly) in Her Scout Uniform",
+    "translation": "穿幼驹向导制服的尼克斯 (幼驹)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PINyxPlushie",
+    "original": "Nyx",
+    "translation": "尼克斯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PINyxPlushieComplete",
+    "original": "Nyx in Her Outfit",
+    "translation": "穿服装的尼克斯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIOddPlushie",
+    "original": "Odd",
+    "translation": "奥德",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIOrangeBoxPlushie",
+    "original": "Orange Box",
+    "translation": "橙盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIOvercastSofthoofPlushie",
+    "original": "Overcast Softhoof",
+    "translation": "阴云软蹄",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPODPlushie",
+    "original": "P.O.D.",
+    "translation": "P.O.D.",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPacificMelodyPlushie",
+    "original": "Pacific Melody",
+    "translation": "太平洋旋律",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPaintHeartPlushie",
+    "original": "Paint Heart",
+    "translation": "绘画之心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPatchworkPlushie",
+    "original": "Patchwork",
+    "translation": "拼布",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPeepPlushie",
+    "original": "Peep",
+    "translation": "窥视",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPenSketchyPlushie",
+    "original": "Pen Sketchy",
+    "translation": "钢笔速写",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPetriPlushie",
+    "original": "Petri",
+    "translation": "佩特里",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPhantomLightPlushie",
+    "original": "Phantom Light",
+    "translation": "幻影之光",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPhillipDriverAccessory",
+    "original": "Phillip Driver's Vest",
+    "translation": "菲利普司机的背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPhillipDriverPlushie",
+    "original": "Phillip Driver",
+    "translation": "菲利普司机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPhillipDriverPlushieComplete",
+    "original": "Phillip Driver with His Vest",
+    "translation": "穿背心的菲利普司机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPinkiePieBurlesqueDress",
+    "original": "Pinkie Pie's Burlesque Dress",
+    "translation": "萍琪派的滑稽戏服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPinkiePieBurlesquePlushie",
+    "original": "Pinkie Pie in Her Burlesque Dress",
+    "translation": "穿滑稽戏服的萍琪派",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPinkiePieGalaDressAccessory",
+    "original": "Pinkie Pie's Gala Dress",
+    "translation": "萍琪派的盛装礼服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPinkiePieGalaPlushie",
+    "original": "Pinkie Pie in Her Gala Dress",
+    "translation": "穿盛装礼服的萍琪派",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPlaylistPlushie",
+    "original": "Playlist",
+    "translation": "播放列表",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPommPlushie",
+    "original": "Pomm",
+    "translation": "波姆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPonifiedBonniePlushie",
+    "original": "Ponified Bonnie",
+    "translation": "小马化的邦尼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPonifiedChicaPlushie",
+    "original": "Ponified Chica",
+    "translation": "小马化的奇卡",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPonifiedFoxyPlushie",
+    "original": "Ponified Foxy",
+    "translation": "小马化的狐狸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPonifiedGlamrockChicaPlushie",
+    "original": "Ponified Glamrock Chica",
+    "translation": "小马化的华丽摇滚奇卡",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPonifiedLolbitPlushie",
+    "original": "Ponified Lolbit",
+    "translation": "小马化的洛比特",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPonifiedManglePlushie",
+    "original": "Ponified Mangle",
+    "translation": "小马化的曼格尔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPonifiedMontyPlushie",
+    "original": "Ponified Monty",
+    "translation": "小马化的蒙蒂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPonifiedRoxyPlushie",
+    "original": "Ponified Roxy",
+    "translation": "小马化的罗克西",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPonkPlushie",
+    "original": "Ponk",
+    "translation": "庞克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPossumPonePlushie",
+    "original": "Opossum Pone",
+    "translation": "负鼠小马",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPrimrosePlushie",
+    "original": "Primrose",
+    "translation": "报春花",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPrincessLunaS1Plushie",
+    "original": "Season 1 Princess Luna",
+    "translation": "第一季露娜公主",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPunkRarityPlushie",
+    "original": "Punk Rarity",
+    "translation": "朋克瑞瑞",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPyraxisPlushie",
+    "original": "Pyraxis",
+    "translation": "皮拉克斯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPyraxisPlushieAccessory",
+    "original": "Pyraxis's Hat",
+    "translation": "皮拉克斯的帽子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIPyraxisPlushieComplete",
+    "original": "Pyraxis with His Hat",
+    "translation": "戴帽子的皮拉克斯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIQuantumMelodyPlushie",
+    "original": "Quantum Melody",
+    "translation": "量子旋律",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIRadiumGearsAccessory",
+    "original": "Radium Gears's Outfit",
+    "translation": "镭射齿轮的服装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIRadiumGearsPlushie",
+    "original": "Radium Gears",
+    "translation": "镭射齿轮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIRadiumGearsPlushieComplete",
+    "original": "Radium Gears with Her Outfit",
+    "translation": "穿服装的镭射齿轮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIRainbowDashGalaAccessory",
+    "original": "Rainbow Dash's Gala Dress",
+    "translation": "云宝黛茜的盛装礼服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIRainbowDashPlushieGala",
+    "original": "Rainbow Dash in Her Gala Dress",
+    "translation": "穿盛装礼服的云宝黛茜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIRainbowshineAccessory",
+    "original": "Rainbowshine's Vest",
+    "translation": "彩虹闪耀的背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIRainbowshinePlushie",
+    "original": "Rainbowshine",
+    "translation": "彩虹闪耀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIRainbowshinePlushieComplete",
+    "original": "Rainbowshine with Her Vest",
+    "translation": "穿背心的彩虹闪耀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIRangerDashAccessory",
+    "original": "Ranger Dash's Outfit",
+    "translation": "游侠黛茜的服装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIRangerDashPlushie",
+    "original": "Ranger Dash",
+    "translation": "游侠黛茜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIRangerDashPlushieComplete",
+    "original": "Ranger Dash with Her Outfit",
+    "translation": "穿服装的游侠黛茜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIRarityGalaDress",
+    "original": "Rarity's Gala Dress",
+    "translation": "瑞瑞的盛装礼服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIRarityGalaPlushie",
+    "original": "Rarity in Her Gala Dress",
+    "translation": "穿盛装礼服的瑞瑞",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIRavenInkwellAccessory",
+    "original": "Raven Inkwell's Devil Costume",
+    "translation": "鸦羽墨水瓶的恶魔戏服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIRavenInkwellCompletePlushie",
+    "original": "Raven Inkwell in Her Costume",
+    "translation": "穿戏服的鸦羽墨水瓶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIRavenInkwellPlushie",
+    "original": "Raven Inkwell",
+    "translation": "鸦羽墨水瓶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIRecordStereoAccessory",
+    "original": "Record Stereo's Outfit",
+    "translation": "唱片立体声的服装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIRecordStereoPlushie",
+    "original": "Record Stereo",
+    "translation": "唱片立体声",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIRecordStereoPlushieComplete",
+    "original": "Record Stereo with His Outfit",
+    "translation": "穿服装的唱片立体声",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIResonantCrystalAccessory",
+    "original": "Resonant Crystal's BDU",
+    "translation": "共鸣水晶的BDU制服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIResonantCrystalCompletePlushie",
+    "original": "Resonant Crystal in His Uniform",
+    "translation": "穿制服的共鸣水晶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIResonantCrystalPlushie",
+    "original": "Resonant Crystal",
+    "translation": "共鸣水晶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIRivetPlushie",
+    "original": "Rivet",
+    "translation": "铆钉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIRyakarArracalArmor",
+    "original": "Ryakar Arracal's Armor",
+    "translation": "莱卡阿拉卡的盔甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIRyakarArracalCompletePlushie",
+    "original": "Ryakar Arracal with His Armor",
+    "translation": "穿盔甲的莱卡阿拉卡",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIRyakarArracalPlushie",
+    "original": "Ryakar Arracal",
+    "translation": "莱卡阿拉卡",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISadnessTearPlushie",
+    "original": "Sadness Tear",
+    "translation": "悲伤之泪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISandDollarPlushie",
+    "original": "Sand Dollar",
+    "translation": "沙钱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIScribblesPlushie",
+    "original": "Scribbles",
+    "translation": "涂鸦",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISearingSkiesPlushie",
+    "original": "Searing Skies",
+    "translation": "灼热天空",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIShadowBeatzPlushie",
+    "original": "Shadow Beatz",
+    "translation": "暗影节拍",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIShadowtaskPlushie",
+    "original": "Shadowtask",
+    "translation": "暗影任务",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIShadowtaskPlushieAccessory",
+    "original": "Shadowtask's Outfit",
+    "translation": "暗影任务的服装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIShadowtaskPlushieComplete",
+    "original": "Shadowtask in His Outfit",
+    "translation": "穿服装的暗影任务",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIShatteredHeartAccessory",
+    "original": "Shattered Heart's Outfit",
+    "translation": "破碎之心的服装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIShatteredHeartCompletePlushie",
+    "original": "Shattered Heart with Her Outfit",
+    "translation": "穿服装的破碎之心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIShatteredHeartPlushie",
+    "original": "Shattered Heart",
+    "translation": "破碎之心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISheepoPlushie",
+    "original": "Sheepo",
+    "translation": "绵羊",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIShiningArmorAccessory",
+    "original": "Shining Armor's Wedding Uniform",
+    "translation": "银甲闪闪的婚礼制服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIShiningArmorUniformPlushie",
+    "original": "Shining Armor with His Wedding Uniform",
+    "translation": "穿婚礼制服的银甲闪闪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISiegfriedPlushie",
+    "original": "Siegfried",
+    "translation": "齐格弗里德",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISilverAccessory",
+    "original": "Silver's Hat",
+    "translation": "银辉的帽子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISilverPlushie",
+    "original": "Silver",
+    "translation": "银辉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISilverPlushieComplete",
+    "original": "Silver with His Hat",
+    "translation": "戴帽子的银辉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISkianorInfernumPlushie",
+    "original": "Skianor Infernum",
+    "translation": "斯基安诺地狱火",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISkylarPaletteCompletePlushie",
+    "original": "Skylar Palette with Her Hoodie",
+    "translation": "穿连帽衫的斯凯勒调色板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISkylarPalettePlushie",
+    "original": "Skylar Palette",
+    "translation": "斯凯勒调色板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISkylarPalettePlushieHoodie",
+    "original": "Skylar Palette's Hoodie",
+    "translation": "斯凯勒调色板的连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISlashingPricesAccessory",
+    "original": "Slashing Prices' Armor",
+    "translation": "削价的盔甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISlashingPricesPlushie",
+    "original": "Slashing Prices",
+    "translation": "削价",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISlashingPricesPlushieComplete",
+    "original": "Slashing Prices with His Armor",
+    "translation": "穿盔甲的削价",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISlingringPlushie",
+    "original": "Slingring",
+    "translation": "投环",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISmarePlushie",
+    "original": "S'Mare",
+    "translation": "S'Mare",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISmolPippPlushie",
+    "original": "Extra Smol Pipp",
+    "translation": "超小皮普",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISnowPearlPlushie",
+    "original": "Snow Pearl",
+    "translation": "雪珍珠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISnowdropPlushie",
+    "original": "Snowdrop",
+    "translation": "雪滴",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISnowflakePlushie",
+    "original": "Snowflake",
+    "translation": "雪花",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISoireePlushie",
+    "original": "Soiree",
+    "translation": "晚会",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISpiralDelightCompletePlushie",
+    "original": "Spiral de Light with His Vest",
+    "translation": "穿背心的螺旋之光",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISpiralDelightPlushie",
+    "original": "Spiral de Light",
+    "translation": "螺旋之光",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISpiralDelightVest",
+    "original": "Spiral de Light's Vest",
+    "translation": "螺旋之光的背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIStoneyPonyPlushie",
+    "original": "Stoney Pony",
+    "translation": "石马",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIStormStrykerAccessory",
+    "original": "Storm Stryker's BDU",
+    "translation": "风暴打击者的BDU制服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIStormStrykerCompletePlushie",
+    "original": "Storm Stryker in His Uniform",
+    "translation": "穿制服的风暴打击者",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIStormStrykerPlushie",
+    "original": "Storm Stryker",
+    "translation": "风暴打击者",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISugarMorningPlushie",
+    "original": "Sugar Morning",
+    "translation": "糖晨",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISunburstAccessory",
+    "original": "Sunburst's Cape",
+    "translation": "日光耀耀的斗篷",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISunburstPlushie",
+    "original": "Sunburst",
+    "translation": "日光耀耀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISunburstPlushieComplete",
+    "original": "Sunburst in His Cape",
+    "translation": "披斗篷的日光耀耀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISunnyDayGalaPlushie",
+    "original": "Sunny Day in Her Gala Dress",
+    "translation": "穿盛装礼服的晴天",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISunnyDayPlushie",
+    "original": "Sunny Day",
+    "translation": "晴天",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PISunnyDayPlushieDress",
+    "original": "Sunny Day's Gala Dress",
+    "translation": "晴天的盛装礼服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PITakuPlushie",
+    "original": "Taku",
+    "translation": "塔库",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PITempestShadowPlushie",
+    "original": "Tempest Shadow",
+    "translation": "风暴将军",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PITenebrousGrimoireAccessory",
+    "original": "Tenebrous Grimoire's Suit",
+    "translation": "阴暗魔典的西装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PITenebrousGrimoirePlushie",
+    "original": "Tenebrous Grimoire",
+    "translation": "阴暗魔典",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PITenebrousGrimoirePlushieComplete",
+    "original": "Tenebrous Grimoire with His Suit",
+    "translation": "穿西装的阴暗魔典",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PITitanGuardAccessory",
+    "original": "Titan Guard's Armor",
+    "translation": "泰坦守卫的盔甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PITitanGuardCompletePlushie",
+    "original": "Titan Guard in His Armor",
+    "translation": "穿盔甲的泰坦守卫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIToffeeScotchCompletePlushie",
+    "original": "Toffee Scotch with Her Jacket",
+    "translation": "穿夹克的太妃苏格兰",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIToffeeScotchJacket",
+    "original": "Toffee Scotch's Jacket",
+    "translation": "太妃苏格兰的夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIToffeeScotchPlushie",
+    "original": "Toffee Scotch",
+    "translation": "太妃苏格兰",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PITollyPlushie",
+    "original": "Tolly",
+    "translation": "托利",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PITomatoPastePlushie",
+    "original": "Tomato Paste",
+    "translation": "番茄酱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIToothyHorizonPlushie",
+    "original": "Toothy Horizon",
+    "translation": "龅牙地平线",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PITracyCagePlushie",
+    "original": "Tracy Cage",
+    "translation": "特蕾西凯奇",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PITrixieBabysitterAccessory",
+    "original": "Trixie's Babysitting Hoodie",
+    "translation": "崔克茜的保姆连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PITrixieBabysitterPlushie",
+    "original": "Trixie with Her Babysitting Outfit",
+    "translation": "穿保姆装的崔克茜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PITrixieLulamoonMLR",
+    "original": "Trixie with Her Great & Powerful Outfit",
+    "translation": "穿伟大而强大服装的崔克茜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PITrixieOutfitMLR",
+    "original": "Trixie's Great & Powerful Getup",
+    "translation": "崔克茜的伟大而强大装束",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PITruenoPlushie",
+    "original": "Trueno",
+    "translation": "特鲁埃诺",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PITwilightSparkleGalaDress",
+    "original": "Twilight Sparkle's Gala Dress",
+    "translation": "暮光闪闪的盛装礼服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PITwilightSparkleGalaPlushie",
+    "original": "Twilight Sparkle in Her Gala Dress",
+    "translation": "穿盛装礼服的暮光闪闪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PITwilightSparklePreS4Plushie",
+    "original": "Classic Twilight Sparkle",
+    "translation": "经典暮光闪闪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PITwilitStarskyPlushie",
+    "original": "Twilit Starsky",
+    "translation": "暮光斯塔斯基",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PITwistedCyclonePlushie",
+    "original": "Twisted Cyclone",
+    "translation": "扭曲旋风",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PITwitchyLiveAccessory",
+    "original": "Twitchy Live's Hoodie",
+    "translation": "抽搐直播的连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PITwitchyLiveCompletePlushie",
+    "original": "Twitchy Live with His Hoodie",
+    "translation": "穿连帽衫的抽搐直播",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PITwitchyLivePlushie",
+    "original": "Twitchy Live",
+    "translation": "抽搐直播",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIVanessaPlushie",
+    "original": "Vanessa",
+    "translation": "瓦妮莎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIVeenSundownArmor",
+    "original": "Veen Sundown's Armor",
+    "translation": "维恩日落的盔甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIVeenSundownArmorPlushie",
+    "original": "Veen Sundown in Her Armor",
+    "translation": "穿盔甲的维恩日落",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIVeenSundownNewPlushie",
+    "original": "Veen Sundown",
+    "translation": "维恩日落",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIVeenSundownPlushie",
+    "original": "Classic Veen Sundown",
+    "translation": "经典维恩日落",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIVeenSundownScarf",
+    "original": "Veen Sundown in Her Scarf",
+    "translation": "戴围巾的维恩日落",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIVeenSundownScarfAccessory",
+    "original": "Veen Sundown's Scarf",
+    "translation": "维恩日落的围巾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIVelvetDreamPlushie",
+    "original": "Velvet Dream",
+    "translation": "天鹅绒之梦",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIVelvetSilverwingAccessory",
+    "original": "Velvet Silverwing's Hat",
+    "translation": "天鹅绒银翼的帽子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIVelvetSilverwingCompletePlushie",
+    "original": "Velvet Silverwing with Her Hat",
+    "translation": "戴帽子的天鹅绒银翼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIVelvetSilverwingPlushie",
+    "original": "Velvet Silverwing",
+    "translation": "天鹅绒银翼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIVerityPlushie",
+    "original": "Verity",
+    "translation": "真实性",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIVesperPlushie",
+    "original": "Vesper",
+    "translation": "维斯珀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIVolaraStandingPlushie",
+    "original": "Volara Infernum",
+    "translation": "沃拉拉地狱火",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIVurenSundownPlushie",
+    "original": "Vuren Sundown",
+    "translation": "武伦日落",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIVurenSundownRadiantAccessory",
+    "original": "Vuren Sundown's Radiant Outfit",
+    "translation": "武伦日落的荣耀服装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIVurenSundownRadiantPlushie",
+    "original": "Vuren Sundown with Her Radiant Outfit",
+    "translation": "穿荣耀服装的武伦日落",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIWahWahPlushie",
+    "original": "Wah Wah",
+    "translation": "哇哇",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIWenniPlushie",
+    "original": "Whinny",
+    "translation": "惠尼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIWenniPlushieAccessory",
+    "original": "Whinny's Hoodie",
+    "translation": "惠尼的连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIWenniPlushieComplete",
+    "original": "Whinny with Her Hoodie",
+    "translation": "穿连帽衫的惠尼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIWheelyBopperPlushie",
+    "original": "Wheely Bopper",
+    "translation": "轮子波普",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIWhimsyTailAccessory",
+    "original": "Whimsy Tail's Glasses",
+    "translation": "奇想尾巴的眼镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIWhimsyTailPlushie",
+    "original": "Whimsy Tail",
+    "translation": "奇想尾巴",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIWhimsyTailPlushieComplete",
+    "original": "Whimsy Tail with Her Glasses",
+    "translation": "戴眼镜的奇想尾巴",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIWhipperSnapperPlushie",
+    "original": "Whipper Snapper",
+    "translation": "轻率小子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIWhirlwindPlushie",
+    "original": "Whirlwind",
+    "translation": "旋风",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIWhirlwindPlushieComplete",
+    "original": "Whirlwind with His Black Parade Outfit",
+    "translation": "穿黑色巡游服装的旋风",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIWhiskeyWispPlushie",
+    "original": "Whiskey Wisp",
+    "translation": "威士忌幽魂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIWhiskeyWispPlushieAccessory",
+    "original": "Whiskey Wisp's Jacket",
+    "translation": "威士忌幽魂的夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIWhiskeyWispPlushieComplete",
+    "original": "Whiskey Wisp with Her Jacket",
+    "translation": "穿夹克的威士忌幽魂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIWinterSpiritAccessory",
+    "original": "Winter Spirit's Amulet",
+    "translation": "冬日精神的护身符",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIWinterSpiritComplete",
+    "original": "Winter Spirit with Her Amulet",
+    "translation": "戴护身符的冬日精神",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIWinterSpiritPlushie",
+    "original": "Winter Spirit",
+    "translation": "冬日精神",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIXenraxPlushie",
+    "original": "Xenrax",
+    "translation": "赞拉克斯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PIZoobobPlushie",
+    "original": "Marceline",
+    "translation": "玛瑟琳",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PastelPlushie",
+    "original": "Pastel Palette",
+    "translation": "粉彩调色板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PegamationPlushie",
+    "original": "Azure Acrylic",
+    "translation": "天蓝丙烯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PinkiePiePlushie",
+    "original": "Pinkie Pie",
+    "translation": "萍琪派",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PippPetalsPlushie",
+    "original": "Pipp Petals",
+    "translation": "皮普花瓣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.PompPlushie",
+    "original": "Pompadour Nautice",
+    "translation": "庞帕杜航海家",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.RainbowDashPlushie",
+    "original": "Rainbow Dash",
+    "translation": "云宝黛茜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.RarityPlushie",
+    "original": "Rarity Belle",
+    "translation": "瑞瑞贝儿",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.RubyStarPlushie",
+    "original": "Ruby Star",
+    "translation": "红宝石星",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.SaladDressingPlushie",
+    "original": "Salad Dressing",
+    "translation": "沙拉酱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.ScarletPlushie",
+    "original": "Scarlet Fury",
+    "translation": "猩红怒火",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.ScootalooPlushie",
+    "original": "Scootaloo",
+    "translation": "飞板璐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.ScratchCatPlushie",
+    "original": "Scratchie",
+    "translation": "抓抓猫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.ShiningArmorPlushie",
+    "original": "Shining Armor",
+    "translation": "银甲闪闪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.SignPonyPlushie",
+    "original": "Sign",
+    "translation": "标志",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.SlatePlushie",
+    "original": "Slate",
+    "translation": "板岩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.SlendermanePlushie",
+    "original": "Slendermane",
+    "translation": "细长鬃毛",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.SlidingBoltPlushie",
+    "original": "Sliding Bolt",
+    "translation": "滑动螺栓",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.SoarinPlushie",
+    "original": "Soarin",
+    "translation": "索拉克斯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.SofiePlushie",
+    "original": "Sofie Ottosen",
+    "translation": "索菲奥托森",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.SongbirdPlushie",
+    "original": "Songbird Serenade",
+    "translation": "歌鸟小夜曲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.SoulHarmonyPlushie",
+    "original": "Soul Harmony",
+    "translation": "灵魂和谐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.SpikePlushie",
+    "original": "Spike",
+    "translation": "穗龙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.SpitfirePlushie",
+    "original": "Spitfire",
+    "translation": "喷火",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.SpotlightSplashPlushie",
+    "original": "Spotlight Splash",
+    "translation": "聚光灯飞溅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.SproutPlushie",
+    "original": "Sprout",
+    "translation": "斯普劳特",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.StarlightGlimmerPlushie",
+    "original": "Starlight Glimmer",
+    "translation": "星光熠熠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.StormyCloudPlushie",
+    "original": "Storm Cloud",
+    "translation": "风暴云",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.StormySkiesPlushie",
+    "original": "Stormy Skies",
+    "translation": "暴风雨天空",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.SunlightPlushie",
+    "original": "Sunlight True",
+    "translation": "阳光真实",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.SunnyPlushie",
+    "original": "Sunny",
+    "translation": "阳光",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.SunsetShimmerPlushie",
+    "original": "Sunset Shimmer",
+    "translation": "余晖烁烁",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.SweetiePlushie",
+    "original": "Sweetie Belle",
+    "translation": "甜心宝宝",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.TechnoColtPlushie",
+    "original": "Techno Colt",
+    "translation": "科技小马",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.ThunderlanePlushie",
+    "original": "Thunderlane",
+    "translation": "雷纹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.TitanGuardPlushie",
+    "original": "Titan Guard",
+    "translation": "泰坦守卫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.TrixieLulamoonPlushie",
+    "original": "Trixie with Her Outfit",
+    "translation": "穿服装的崔克茜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.TrixieOutfit",
+    "original": "Trixie's Hat and Cape",
+    "translation": "崔克茜的帽子和斗篷",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.TrixiePlushie",
+    "original": "Trixie Lulamoon",
+    "translation": "崔克茜露娜月",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.TwilightSparklePlushie",
+    "original": "Twilight Sparkle",
+    "translation": "暮光闪闪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.VelvetRemedyPlushie",
+    "original": "Velvet Remedy",
+    "translation": "天鹅绒补救",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.VinylGlasses",
+    "original": "Vinyl Scratch's Glasses",
+    "translation": "黑胶唱片的眼镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.VinylPlushie",
+    "original": "Vinyl Scratch",
+    "translation": "黑胶唱片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.VinylScratchPlushie",
+    "original": "Vinyl Scratch with Her Glasses",
+    "translation": "戴眼镜的黑胶唱片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.WoonaPlushie",
+    "original": "Woona",
+    "translation": "伍娜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.ZecoraPlushie",
+    "original": "Zecora",
+    "translation": "泽科拉",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.ZenithPlushie",
+    "original": "Zenith",
+    "translation": "天顶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PompsItems_MyLittlePony.ZippPlushie",
+    "original": "Zipp",
+    "translation": "齐普",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIAltusBastionOff",
+    "original": "PI Altus Bastion Off",
+    "translation": "卸下阿尔图斯堡垒的盔甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIAltusBastionOn",
+    "original": "PI Altus Bastion On",
+    "translation": "给阿尔图斯堡垒穿上盔甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIAltusBastionSew",
+    "original": "PI Altus Bastion Sew",
+    "translation": "缝制 阿尔图斯堡垒的盔甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIAnthydeChrysOff",
+    "original": "PI Anthyde Chrys Off",
+    "translation": "卸下安赛德克里斯的西装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIAnthydeChrysOn",
+    "original": "PI Anthyde Chrys On",
+    "translation": "给安赛德克里斯穿上西装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIAnthydeChrysSew",
+    "original": "PI Anthyde Chrys Sew",
+    "translation": "缝制 安赛德克里斯的西装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIArmaredilloOff",
+    "original": "PI Armaredillo Off",
+    "translation": "卸下阿玛雷迪洛的头巾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIArmaredilloOn",
+    "original": "PI Armaredillo On",
+    "translation": "给阿玛雷迪洛戴上头巾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIArmaredilloSew",
+    "original": "PI Armaredillo Sew",
+    "translation": "缝制 阿玛雷迪洛的头巾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIArnyOff",
+    "original": "PI Arny Off",
+    "translation": "卸下阿尼的围巾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIArnyOn",
+    "original": "PI Arny On",
+    "translation": "给阿尼戴上围巾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIArnySew",
+    "original": "PI Arny Sew",
+    "translation": "缝制 阿尼的围巾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIArwenOff",
+    "original": "PI Arwen Off",
+    "translation": "卸下阿尔温的袜子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIArwenOn",
+    "original": "PI Arwen On",
+    "translation": "给阿尔温穿上袜子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIArwenSew",
+    "original": "PI Arwen Sew",
+    "translation": "缝制 阿尔温的袜子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIAuroraFangOff",
+    "original": "PI Aurora Fang Off",
+    "translation": "脱下极光尖牙的连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIAuroraFangOn",
+    "original": "PI Aurora Fang On",
+    "translation": "给极光尖牙穿上连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIAuroraFangSew",
+    "original": "PI Aurora Fang Sew",
+    "translation": "缝制 极光尖牙的连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBitRateOff",
+    "original": "PI Bit Rate Off",
+    "translation": "摘下比特率的耳机",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBitRateOn",
+    "original": "PI Bit Rate On",
+    "translation": "给比特率戴上耳机",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBitRateSew",
+    "original": "PI Bit Rate Sew",
+    "translation": "缝制 比特率的耳机",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBizarreSongOff",
+    "original": "PI Bizarre Song Off",
+    "translation": "脱下奇异之歌的斗篷",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBizarreSongOn",
+    "original": "PI Bizarre Song On",
+    "translation": "给奇异之歌披上斗篷",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBizarreSongSew",
+    "original": "PI Bizarre Song Sew",
+    "translation": "缝制 奇异之歌的斗篷",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBloonaBlazesOff",
+    "original": "PI Bloona Blazes Off",
+    "translation": "卸下布卢娜火焰的RED服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBloonaBlazesOn",
+    "original": "PI Bloona Blazes On",
+    "translation": "给布卢娜火焰穿上RED服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBloonaBlazesSew",
+    "original": "PI Bloona Blazes Sew",
+    "translation": "缝制 布卢娜火焰的RED服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBlueBonnetOff",
+    "original": "PI Blue Bonnet Off",
+    "translation": "卸下蓝帽花的帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBlueBonnetOn",
+    "original": "PI Blue Bonnet On",
+    "translation": "给蓝帽花戴上帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBlueBonnetSew",
+    "original": "PI Blue Bonnet Sew",
+    "translation": "缝制 蓝帽花的帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBlueMendingOff",
+    "original": "PI Blue Mending Off",
+    "translation": "脱下蓝色修补的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBlueMendingOn",
+    "original": "PI Blue Mending On",
+    "translation": "给蓝色修补穿上服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBlueMendingSew",
+    "original": "PI Blue Mending Sew",
+    "translation": "缝制 蓝色修补的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBraeburnOff",
+    "original": "PI Braeburn Off",
+    "translation": "摘下布雷本的帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBraeburnOn",
+    "original": "PI Braeburn On",
+    "translation": "给布雷本戴上帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBrandfurdStalkOff",
+    "original": "PI Brandfurd Stalk Off",
+    "translation": "卸下布兰德福德斯托克三世勋爵的礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBrandfurdStalkOn",
+    "original": "PI Brandfurd Stalk On",
+    "translation": "给布兰德福德斯托克三世勋爵穿上礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBrandfurdStalkSew",
+    "original": "PI Brandfurd Stalk Sew",
+    "translation": "缝制 布兰德福德斯托克三世勋爵的礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBurlesquePinkieOff",
+    "original": "PI Burlesque Pinkie Off",
+    "translation": "脱下萍琪派的滑稽戏服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBurlesquePinkieOn",
+    "original": "PI Burlesque Pinkie On",
+    "translation": "给萍琪派穿上滑稽戏服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBurlesquePinkieSew",
+    "original": "PI Burlesque Pinkie Sew",
+    "translation": "缝制 萍琪派的滑稽戏服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBurntBrickOff",
+    "original": "PI Burnt Brick Off",
+    "translation": "卸下烧砖的装备",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBurntBrickOn",
+    "original": "PI Burnt Brick On",
+    "translation": "给烧砖装上装备",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIBurntBrickSew",
+    "original": "PI Burnt Brick Sew",
+    "translation": "缝制 烧砖的装备",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PICJPlushieOff",
+    "original": "PICJ Plushie Off",
+    "translation": "卸下CJ的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PICJPlushieOn",
+    "original": "PICJ Plushie On",
+    "translation": "给CJ穿上服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PICJPlushieSew",
+    "original": "PICJ Plushie Sew",
+    "translation": "缝制 CJ的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PICalamityOff",
+    "original": "PI Calamity Off",
+    "translation": "摘下灾厄的帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PICalamityOn",
+    "original": "PI Calamity On",
+    "translation": "给灾厄戴上帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PICalamitySew",
+    "original": "PI Calamity Sew",
+    "translation": "缝制 灾厄的亡命之徒帽",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PICharmingDazzOff",
+    "original": "PI Charming Dazz Off",
+    "translation": "脱下迷人炫彩的连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PICharmingDazzOn",
+    "original": "PI Charming Dazz On",
+    "translation": "给迷人炫彩穿上连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PICharmingDazzSew",
+    "original": "PI Charming Dazz Sew",
+    "translation": "缝制 迷人炫彩的连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIClankGearheartOff",
+    "original": "PI Clank Gearheart Off",
+    "translation": "卸下克兰克齿轮心的装束",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIClankGearheartOn",
+    "original": "PI Clank Gearheart On",
+    "translation": "给克兰克齿轮心穿上装束",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIClankGearheartSew",
+    "original": "PI Clank Gearheart Sew",
+    "translation": "缝制 克兰克齿轮心的装束",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIClydeOff",
+    "original": "PI Clyde Off",
+    "translation": "脱下克莱德的制服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIClydeOn",
+    "original": "PI Clyde On",
+    "translation": "给克莱德穿上制服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIClydeSew",
+    "original": "PI Clyde Sew",
+    "translation": "缝制 克莱德的纳瓦罗制服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PICreatePonyPattern",
+    "original": "PI Create Pony Pattern",
+    "translation": "制作小马玩偶图纸",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PICutTwiWings",
+    "original": "PI Cut Twi Wings",
+    "translation": "剪除暮光的翅膀",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PICyanNovaFaeOff",
+    "original": "PI Cyan Nova Fae Off",
+    "translation": "脱下青色新星精灵的制服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PICyanNovaFaeOn",
+    "original": "PI Cyan Nova Fae On",
+    "translation": "给青色新星精灵穿上制服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PICyanNovaFaeSew",
+    "original": "PI Cyan Nova Fae Sew",
+    "translation": "缝制 青色新星精灵的制服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIDesiredOff",
+    "original": "PI Desired Off",
+    "translation": "卸下渴望的配饰",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIDesiredOn",
+    "original": "PI Desired On",
+    "translation": "给渴望装上配饰",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIDesiredSew",
+    "original": "PI Desired Sew",
+    "translation": "缝制 渴望的配饰",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIDesireeOff",
+    "original": "PI Desiree Off",
+    "translation": "卸下德西蕾的鞍包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIDesireeOn",
+    "original": "PI Desiree On",
+    "translation": "给德西蕾装上鞍包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIDesireeSew",
+    "original": "PI Desiree Sew",
+    "translation": "缝制 德西蕾的鞍包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIDonutDaydreamOff",
+    "original": "PI Donut Daydream Off",
+    "translation": "卸下甜甜圈白日梦的甜甜圈",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIDonutDaydreamOn",
+    "original": "PI Donut Daydream On",
+    "translation": "给甜甜圈白日梦装上甜甜圈",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIDoomyGloomOff",
+    "original": "PI Doomy Gloom Off",
+    "translation": "卸下末日 gloom 的连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIDoomyGloomOn",
+    "original": "PI Doomy Gloom On",
+    "translation": "给末日 gloom 穿上连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIDoomyGloomSew",
+    "original": "PI Doomy Gloom Sew",
+    "translation": "缝制 末日 gloom 的连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIDyxFillyOff",
+    "original": "PI Dyx Filly Off",
+    "translation": "卸下迪克斯 (幼驹) 的装束",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIDyxFillyOn",
+    "original": "PI Dyx Filly On",
+    "translation": "给迪克斯 (幼驹) 穿上装束",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIDyxOff",
+    "original": "PI Dyx Off",
+    "translation": "卸下迪克斯的装束",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIDyxOn",
+    "original": "PI Dyx On",
+    "translation": "给迪克斯穿上她的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIDyxScoutOff",
+    "original": "PI Dyx Scout Off",
+    "translation": "脱下迪克斯的侦察兵制服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIDyxScoutOn",
+    "original": "PI Dyx Scout On",
+    "translation": "给迪克斯穿上侦察兵制服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIDyxScoutSew",
+    "original": "PI Dyx Scout Sew",
+    "translation": "缝制 迪克斯的侦察兵制服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIDyxSew",
+    "original": "PI Dyx Sew",
+    "translation": "缝制 迪克斯",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIEmoFlutsSew",
+    "original": "PI Emo Fluts Sew",
+    "translation": "制作emo小蝶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIExtractSnowpity",
+    "original": "PI Extract Snowpity",
+    "translation": "提取雪泥小马",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIFableRatOff",
+    "original": "PI Fable Rat Off",
+    "translation": "脱下寓言鼠的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIFableRatOn",
+    "original": "PI Fable Rat On",
+    "translation": "给寓言鼠穿上服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIFableRatSew",
+    "original": "PI Fable Rat Sew",
+    "translation": "缝制 寓言鼠的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIFairFlyerOff",
+    "original": "PI Fair Flyer Off",
+    "translation": "摘下公平飞者的帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIFairFlyerOn",
+    "original": "PI Fair Flyer On",
+    "translation": "给公平飞者戴上帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIFairFlyerSew",
+    "original": "PI Fair Flyer Sew",
+    "translation": "缝制 公平飞者的帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIFatalFixOff",
+    "original": "PI Fatal Fix Off",
+    "translation": "卸下致命修复博士的装备",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIFatalFixOn",
+    "original": "PI Fatal Fix On",
+    "translation": "给致命修复博士穿上装备",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIFatalFixSew",
+    "original": "PI Fatal Fix Sew",
+    "translation": "缝制 致命修复博士的装备",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIFenrisEbonyglowOff",
+    "original": "PI Fenris Ebonyglow Off",
+    "translation": "摘下芬里斯暗光的围巾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIFenrisEbonyglowOn",
+    "original": "PI Fenris Ebonyglow On",
+    "translation": "给芬里斯暗光围上围巾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIFenrisEbonyglowSew",
+    "original": "PI Fenris Ebonyglow Sew",
+    "translation": "缝制 芬里斯暗光的围巾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIFilaBrightsparkOff",
+    "original": "PI Fila Brightspark Off",
+    "translation": "脱下菲拉亮星的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIFilaBrightsparkOn",
+    "original": "PI Fila Brightspark On",
+    "translation": "给菲拉亮星穿上服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIFilaBrightsparkSew",
+    "original": "PI Fila Brightspark Sew",
+    "translation": "缝制 菲拉亮星的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIFillyScarfOff",
+    "original": "PI Filly Scarf Off",
+    "translation": "摘下幼驹的围巾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIFillyScarfOn",
+    "original": "PI Filly Scarf On",
+    "translation": "给幼驹戴上围巾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIFillyScarfSew",
+    "original": "PI Filly Scarf Sew",
+    "translation": "缝制 幼驹的围巾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIFlawlessSparklemoonOff",
+    "original": "PI Flawless Sparklemoon Off",
+    "translation": "脱下完美闪月的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIFlawlessSparklemoonOn",
+    "original": "PI Flawless Sparklemoon On",
+    "translation": "给完美闪月穿上服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIFlawlessSparklemoonSew",
+    "original": "PI Flawless Sparklemoon Sew",
+    "translation": "缝制 完美闪月的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIFlutterbatSew",
+    "original": "PI Flutterbat Sew",
+    "translation": "制作蝙蝠小蝶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGalaApplejackOff",
+    "original": "PI Gala Applejack Off",
+    "translation": "脱下苹果杰克的盛装礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGalaApplejackOn",
+    "original": "PI Gala Applejack On",
+    "translation": "给苹果杰克穿上盛装礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGalaApplejackSew",
+    "original": "PI Gala Applejack Sew",
+    "translation": "缝制 苹果杰克的盛装舞会礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGalaDashieOff",
+    "original": "PI Gala Dashie Off",
+    "translation": "脱下云宝黛茜的盛装礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGalaDashieOn",
+    "original": "PI Gala Dashie On",
+    "translation": "给云宝黛茜穿上盛装礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGalaDashieSew",
+    "original": "PI Gala Dashie Sew",
+    "translation": "缝制 云宝黛茜的盛装舞会礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGalaFluttershyOff",
+    "original": "PI Gala Fluttershy Off",
+    "translation": "脱下小蝶的盛装礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGalaFluttershyOn",
+    "original": "PI Gala Fluttershy On",
+    "translation": "给小蝶穿上盛装礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGalaFluttershySew",
+    "original": "PI Gala Fluttershy Sew",
+    "translation": "缝制 小蝶的盛装舞会礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGalaPinkiePieOff",
+    "original": "PI Gala Pinkie Pie Off",
+    "translation": "脱下萍琪派的盛装礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGalaPinkiePieOn",
+    "original": "PI Gala Pinkie Pie On",
+    "translation": "给萍琪派穿上盛装礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGalaPinkiePieSew",
+    "original": "PI Gala Pinkie Pie Sew",
+    "translation": "缝制 萍琪派的盛装舞会礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGalaRarityOff",
+    "original": "PI Gala Rarity Off",
+    "translation": "脱下瑞瑞的盛装礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGalaRarityOn",
+    "original": "PI Gala Rarity On",
+    "translation": "给瑞瑞穿上盛装礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGalaRaritySew",
+    "original": "PI Gala Rarity Sew",
+    "translation": "缝制 瑞瑞的盛装舞会礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGalaTwilightOff",
+    "original": "PI Gala Twilight Off",
+    "translation": "脱下暮光闪闪的盛装礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGalaTwilightOn",
+    "original": "PI Gala Twilight On",
+    "translation": "给暮光闪闪穿上盛装礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGalaTwilightSew",
+    "original": "PI Gala Twilight Sew",
+    "translation": "缝制 暮光闪闪的盛装舞会礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGaugeOff",
+    "original": "PI Gauge Off",
+    "translation": "脱下规尺的战裙",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGaugeOn",
+    "original": "PI Gauge On",
+    "translation": "给规尺穿上战裙",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGaugeSew",
+    "original": "PI Gauge Sew",
+    "translation": "缝制 规尺的战裙",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGlacialNeigeOff",
+    "original": "PI Glacial Neige Off",
+    "translation": "脱下冰川雪的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGlacialNeigeOn",
+    "original": "PI Glacial Neige On",
+    "translation": "给冰川雪穿上服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGlacialNeigeSew",
+    "original": "PI Glacial Neige Sew",
+    "translation": "缝制 冰川雪的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGoldieMopsOff",
+    "original": "PI Goldie Mops Off",
+    "translation": "脱下金妮莫普斯的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGoldieMopsOn",
+    "original": "PI Goldie Mops On",
+    "translation": "给金妮莫普斯穿上服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGoldieMopsSew",
+    "original": "PI Goldie Mops Sew",
+    "translation": "缝制 金妮莫普斯的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGryphXanderOff",
+    "original": "PI Gryph Xander Off",
+    "translation": "脱下狮鹫赞德的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGryphXanderOn",
+    "original": "PI Gryph Xander On",
+    "translation": "给狮鹫赞德穿上服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIGryphXanderSew",
+    "original": "PI Gryph Xander Sew",
+    "translation": "缝制 狮鹫赞德的飞行员服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIHarmonicGlowOff",
+    "original": "PI Harmonic Glow Off",
+    "translation": "脱下和谐之辉的防尘衣",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIHarmonicGlowOn",
+    "original": "PI Harmonic Glow On",
+    "translation": "给和谐之辉穿上防尘衣",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIHarmonicGlowSew",
+    "original": "PI Harmonic Glow Sew",
+    "translation": "缝制 和谐之辉的防尘衣",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIHarmonicTuneHC25Off",
+    "original": "PI Harmonic Tune HC25 Off",
+    "translation": "脱下和谐曲调的HarmonyCon 2025套装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIHarmonicTuneHC25On",
+    "original": "PI Harmonic Tune HC25 On",
+    "translation": "给和谐曲调穿上HarmonyCon 2025套装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIHarmonicTuneHC25Sew",
+    "original": "PI Harmonic Tune HC25 Sew",
+    "translation": "缝制 和谐曲调的HarmonyCon 2025套装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIHarmonyStarHC25Off",
+    "original": "PI Harmony Star HC25 Off",
+    "translation": "脱下和谐之星的HarmonyCon 2025礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIHarmonyStarHC25On",
+    "original": "PI Harmony Star HC25 On",
+    "translation": "给和谐之星穿上HarmonyCon 2025礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIHarmonyStarHC25Sew",
+    "original": "PI Harmony Star HC25 Sew",
+    "translation": "缝制 和谐之星的HarmonyCon 2025礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIHarmonyStarOff",
+    "original": "PI Harmony Star Off",
+    "translation": "摘下和谐之星的帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIHarmonyStarOn",
+    "original": "PI Harmony Star On",
+    "translation": "给和谐之星戴上帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIHarmonyStarSew",
+    "original": "PI Harmony Star Sew",
+    "translation": "缝制 和谐之星的帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIHatAJ",
+    "original": "PI Hat AJ",
+    "translation": "给苹果杰克戴上帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIKerfuffleOff",
+    "original": "PI Kerfuffle Off",
+    "translation": "脱下混乱的马甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIKerfuffleOn",
+    "original": "PI Kerfuffle On",
+    "translation": "给混乱穿上马甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PILampwickOff",
+    "original": "PI Lampwick Off",
+    "translation": "脱下灯芯的制服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PILampwickOn",
+    "original": "PI Lampwick On",
+    "translation": "给灯芯穿上制服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PILampwickSew",
+    "original": "PI Lampwick Sew",
+    "translation": "缝制 灯芯的制服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PILittleLeagueOff",
+    "original": "PI Little League Off",
+    "translation": "摘下小小联盟的帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PILittleLeagueOn",
+    "original": "PI Little League On",
+    "translation": "给小小联盟戴上帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PILittleLeagueSew",
+    "original": "PI Little League Sew",
+    "translation": "缝制 小小联盟的帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMaidSew",
+    "original": "PI Maid Sew",
+    "translation": "缝制 女仆装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMangoDuskOff",
+    "original": "PI Mango Dusk Off",
+    "translation": "卸下芒果暮光的盔甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMangoDuskOn",
+    "original": "PI Mango Dusk On",
+    "translation": "给芒果暮光穿上盔甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMangoDuskSew",
+    "original": "PI Mango Dusk Sew",
+    "translation": "缝制 芒果暮光的盔甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMarkerPoneOff",
+    "original": "PI Marker Pone Off",
+    "translation": "脱下标记小马的斗篷",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMarkerPoneOn",
+    "original": "PI Marker Pone On",
+    "translation": "给标记小马披上斗篷",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMarkerPoneSew",
+    "original": "PI Marker Pone Sew",
+    "translation": "缝制 标记小马的斗篷",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMaxwellOff",
+    "original": "PI Maxwell Off",
+    "translation": "卸下麦克斯韦的书袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMaxwellOn",
+    "original": "PI Maxwell On",
+    "translation": "给麦克斯韦装上书袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMaxwellSew",
+    "original": "PI Maxwell Sew",
+    "translation": "缝制 麦克斯韦的书袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMidnightBlitzOff",
+    "original": "PI Midnight Blitz Off",
+    "translation": "脱下午夜闪电的女仆装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMidnightBlitzOn",
+    "original": "PI Midnight Blitz On",
+    "translation": "给午夜闪电穿上女仆装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMidnightLancerCheerOff",
+    "original": "PI Midnight Lancer Cheer Off",
+    "translation": "脱下午夜枪骑兵的啦啦队服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMidnightLancerCheerOn",
+    "original": "PI Midnight Lancer Cheer On",
+    "translation": "给午夜枪骑兵穿上啦啦队服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMidnightLancerCheerSew",
+    "original": "PI Midnight Lancer Cheer Sew",
+    "translation": "缝制 午夜枪骑兵的啦啦队服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMidnightLancerMaidOff",
+    "original": "PI Midnight Lancer Maid Off",
+    "translation": "脱下午夜枪骑兵的女仆装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMidnightLancerMaidOn",
+    "original": "PI Midnight Lancer Maid On",
+    "translation": "给午夜枪骑兵穿上女仆装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMidnightLancerOff",
+    "original": "PI Midnight Lancer Off",
+    "translation": "脱下午夜枪骑兵的制服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMidnightLancerOn",
+    "original": "PI Midnight Lancer On",
+    "translation": "给午夜枪骑兵穿上制服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMidnightLancerSew",
+    "original": "PI Midnight Lancer Sew",
+    "translation": "缝制 午夜枪骑兵的警服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMidnightSapphireOff",
+    "original": "PI Midnight Sapphire Off",
+    "translation": "脱下午夜蓝宝石的连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMidnightSapphireOn",
+    "original": "PI Midnight Sapphire On",
+    "translation": "给午夜蓝宝石穿上连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMidnightSapphireSew",
+    "original": "PI Midnight Sapphire Sew",
+    "translation": "缝制 午夜蓝宝石的连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMilkyWayOff",
+    "original": "PI Milky Way Off",
+    "translation": "脱下银河的装束",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMilkyWayOn",
+    "original": "PI Milky Way On",
+    "translation": "给银河穿上装束",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMilkyWaySew",
+    "original": "PI Milky Way Sew",
+    "translation": "缝制 银河的装束",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMistyBreezeOff",
+    "original": "PI Misty Breeze Off",
+    "translation": "脱下薄雾微风的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMistyBreezeOn",
+    "original": "PI Misty Breeze On",
+    "translation": "给薄雾微风穿上服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMistyBreezeSew",
+    "original": "PI Misty Breeze Sew",
+    "translation": "缝制 薄雾微风的蒸汽朋克服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMorningMimosaOff",
+    "original": "PI Morning Mimosa Off",
+    "translation": "摘下晨光含羞草的眼镜",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIMorningMimosaOn",
+    "original": "PI Morning Mimosa On",
+    "translation": "给晨光含羞草戴上眼镜",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PINumberNineOff",
+    "original": "PI Number Nine Off",
+    "translation": "脱下九号的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PINumberNineOn",
+    "original": "PI Number Nine On",
+    "translation": "给九号穿上服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PINumberNineSew",
+    "original": "PI Number Nine Sew",
+    "translation": "缝制 九号的矿工服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PINyxOff",
+    "original": "PI Nyx Off",
+    "translation": "脱下尼克斯的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PINyxOn",
+    "original": "PI Nyx On",
+    "translation": "给尼克斯穿上服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PINyxScoutOff",
+    "original": "PI Nyx Scout Off",
+    "translation": "脱下尼克斯的侦察兵制服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PINyxScoutOn",
+    "original": "PI Nyx Scout On",
+    "translation": "给尼克斯穿上侦察兵制服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PINyxSew",
+    "original": "PI Nyx Sew",
+    "translation": "缝制 尼克斯",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIP21Off",
+    "original": "PIP21 Off",
+    "translation": "卸下P-21的鞍包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIP21On",
+    "original": "PIP21 On",
+    "translation": "给P-21装上鞍包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIP21Sew",
+    "original": "PIP21 Sew",
+    "translation": "缝制 P-21的天启鞍包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIPhillipDriverOff",
+    "original": "PI Phillip Driver Off",
+    "translation": "脱下菲利普司机的马甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIPhillipDriverOn",
+    "original": "PI Phillip Driver On",
+    "translation": "给菲利普司机穿上马甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIPhillipDriverSew",
+    "original": "PI Phillip Driver Sew",
+    "translation": "缝制 菲利普司机的马甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIPunkRaritySew",
+    "original": "PI Punk Rarity Sew",
+    "translation": "制作朋克瑞瑞",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIPyraxisOff",
+    "original": "PI Pyraxis Off",
+    "translation": "摘下派拉西斯的帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIPyraxisOn",
+    "original": "PI Pyraxis On",
+    "translation": "给派拉西斯戴上帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIPyraxisSew",
+    "original": "PI Pyraxis Sew",
+    "translation": "缝制 派拉西斯的帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIRadiumGearsOff",
+    "original": "PI Radium Gears Off",
+    "translation": "脱下镭射齿轮的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIRadiumGearsOn",
+    "original": "PI Radium Gears On",
+    "translation": "给镭射齿轮穿上服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIRadiumGearsSew",
+    "original": "PI Radium Gears Sew",
+    "translation": "缝制 镭射齿轮的蒸汽朋克服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIRainbowshinePlushieOff",
+    "original": "PI Rainbowshine Plushie Off",
+    "translation": "脱下彩虹闪耀的马甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIRainbowshinePlushieOn",
+    "original": "PI Rainbowshine Plushie On",
+    "translation": "给彩虹闪耀穿上马甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIRainbowshinePlushieSew",
+    "original": "PI Rainbowshine Plushie Sew",
+    "translation": "缝制 彩虹闪耀的马甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIRangerDashPlushieOff",
+    "original": "PI Ranger Dash Plushie Off",
+    "translation": "脱下游侠黛茜的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIRangerDashPlushieOn",
+    "original": "PI Ranger Dash Plushie On",
+    "translation": "给游侠黛茜穿上服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIRangerDashPlushieSew",
+    "original": "PI Ranger Dash Plushie Sew",
+    "translation": "缝制 游侠黛茜的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIRavenInkwellOff",
+    "original": "PI Raven Inkwell Off",
+    "translation": "脱下鸦羽墨水瓶的戏服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIRavenInkwellOn",
+    "original": "PI Raven Inkwell On",
+    "translation": "给鸦羽墨水瓶穿上戏服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIRavenInkwellSew",
+    "original": "PI Raven Inkwell Sew",
+    "translation": "缝制 鸦羽墨水瓶的恶魔戏服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIRecordStereoOff",
+    "original": "PI Record Stereo Off",
+    "translation": "脱下唱片立体声的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIRecordStereoOn",
+    "original": "PI Record Stereo On",
+    "translation": "给唱片立体声穿上服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIRecordStereoSew",
+    "original": "PI Record Stereo Sew",
+    "translation": "缝制 唱片立体声的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIRemoveHatAJ",
+    "original": "PI Remove Hat AJ",
+    "translation": "摘下苹果杰克的帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIResonantCrystalOff",
+    "original": "PI Resonant Crystal Off",
+    "translation": "脱下共鸣水晶的BDU制服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIResonantCrystalOn",
+    "original": "PI Resonant Crystal On",
+    "translation": "给共鸣水晶穿上制服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIResonantCrystalSew",
+    "original": "PI Resonant Crystal Sew",
+    "translation": "缝制 共鸣水晶的BDU制服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIRipPillow",
+    "original": "PI Rip Pillow",
+    "translation": "从枕头中收集棉花",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIRyakarArracalOff",
+    "original": "PI Ryakar Arracal Off",
+    "translation": "卸下莱卡阿拉卡的盔甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIRyakarArracalOn",
+    "original": "PI Ryakar Arracal On",
+    "translation": "给莱卡阿拉卡穿上盔甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIRyakarArracalSew",
+    "original": "PI Ryakar Arracal Sew",
+    "translation": "缝制 莱卡阿拉卡的战士服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISewBigFilly",
+    "original": "PI Sew Big Filly",
+    "translation": "制作大幼驹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISewCanon",
+    "original": "PI Sew Canon",
+    "translation": "缝制 随机正剧角色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISewFinaleTwi",
+    "original": "PI Sew Finale Twi",
+    "translation": "制作结局暮光闪闪",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISewFutureTwi",
+    "original": "PI Sew Future Twi",
+    "translation": "制作未来暮光闪闪",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISewOC",
+    "original": "PI Sew OC",
+    "translation": "缝制 随机OC角色",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISewS1Luna",
+    "original": "PI Sew S1 Luna",
+    "translation": "制作第一季露娜公主",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISewSmolPip",
+    "original": "PI Sew Smol Pip",
+    "translation": "制作超小皮普花瓣",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIShadowtaskOff",
+    "original": "PI Shadowtask Off",
+    "translation": "脱下暗影任务的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIShadowtaskOn",
+    "original": "PI Shadowtask On",
+    "translation": "给暗影任务穿上服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIShadowtaskSew",
+    "original": "PI Shadowtask Sew",
+    "translation": "缝制 暗影任务的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIShatteredHeartOff",
+    "original": "PI Shattered Heart Off",
+    "translation": "脱下破碎之心的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIShatteredHeartOn",
+    "original": "PI Shattered Heart On",
+    "translation": "给破碎之心穿上服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIShatteredHeartSew",
+    "original": "PI Shattered Heart Sew",
+    "translation": "缝制 破碎之心的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIShiningArmorOff",
+    "original": "PI Shining Armor Off",
+    "translation": "脱下银甲闪闪的婚礼制服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIShiningArmorOn",
+    "original": "PI Shining Armor On",
+    "translation": "给银甲闪闪穿上婚礼制服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIShiningArmorSew",
+    "original": "PI Shining Armor Sew",
+    "translation": "缝制 银甲闪闪的婚礼制服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISilverOff",
+    "original": "PI Silver Off",
+    "translation": "摘下银辉的帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISilverOn",
+    "original": "PI Silver On",
+    "translation": "给银辉戴上帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISilverSew",
+    "original": "PI Silver Sew",
+    "translation": "缝制 银辉的帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISkylarPaletteOff",
+    "original": "PI Skylar Palette Off",
+    "translation": "脱下斯凯勒调色板的连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISkylarPaletteOn",
+    "original": "PI Skylar Palette On",
+    "translation": "给斯凯勒调色板穿上连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISkylarPaletteSew",
+    "original": "PI Skylar Palette Sew",
+    "translation": "缝制 斯凯勒调色板的连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISlashingPricesOff",
+    "original": "PI Slashing Prices Off",
+    "translation": "卸下削价的盔甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISlashingPricesOn",
+    "original": "PI Slashing Prices On",
+    "translation": "给削价穿上盔甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISlashingPricesSew",
+    "original": "PI Slashing Prices Sew",
+    "translation": "缝制 削价的盔甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISpiralLightOff",
+    "original": "PI Spiral Light Off",
+    "translation": "脱下螺旋之光的马甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISpiralLightOn",
+    "original": "PI Spiral Light On",
+    "translation": "给螺旋之光穿上马甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISpiralLightSew",
+    "original": "PI Spiral Light Sew",
+    "translation": "缝制 螺旋之光的服务马甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIStormStrykerOff",
+    "original": "PI Storm Stryker Off",
+    "translation": "脱下风暴打击者的制服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIStormStrykerOn",
+    "original": "PI Storm Stryker On",
+    "translation": "给风暴打击者穿上制服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIStormStrykerSew",
+    "original": "PI Storm Stryker Sew",
+    "translation": "缝制 风暴打击者的BDU制服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISunburstOff",
+    "original": "PI Sunburst Off",
+    "translation": "脱下日耀的斗篷",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISunburstOn",
+    "original": "PI Sunburst On",
+    "translation": "给日耀披上斗篷",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISunnyDayOff",
+    "original": "PI Sunny Day Off",
+    "translation": "脱下晴天的盛装礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISunnyDayOn",
+    "original": "PI Sunny Day On",
+    "translation": "给晴天穿上礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PISunnyDaySew",
+    "original": "PI Sunny Day Sew",
+    "translation": "缝制 晴天的盛装礼服",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PITenebrousGrimoireOff",
+    "original": "PI Tenebrous Grimoire Off",
+    "translation": "脱下阴森魔典的套装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PITenebrousGrimoireOn",
+    "original": "PI Tenebrous Grimoire On",
+    "translation": "给阴森魔典穿上套装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PITenebrousGrimoireSew",
+    "original": "PI Tenebrous Grimoire Sew",
+    "translation": "缝制 阴森魔典的套装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PITitanGuardOff",
+    "original": "PI Titan Guard Off",
+    "translation": "卸下泰坦守卫的盔甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PITitanGuardOn",
+    "original": "PI Titan Guard On",
+    "translation": "给泰坦守卫穿上盔甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PITitanGuardSew",
+    "original": "PI Titan Guard Sew",
+    "translation": "缝制 泰坦守卫的盔甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIToffoOff",
+    "original": "PI Toffo Off",
+    "translation": "脱下托菲苏格兰的夹克",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIToffoOn",
+    "original": "PI Toffo On",
+    "translation": "给托菲苏格兰穿上夹克",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIToffoSew",
+    "original": "PI Toffo Sew",
+    "translation": "缝制 托菲苏格兰的夹克",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PITrixieBabysitterOff",
+    "original": "PI Trixie Babysitter Off",
+    "translation": "脱下崔克茜的保姆连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PITrixieBabysitterOn",
+    "original": "PI Trixie Babysitter On",
+    "translation": "给崔克茜穿上保姆服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PITrixieBabysitterSew",
+    "original": "PI Trixie Babysitter Sew",
+    "translation": "缝制 崔克茜的保姆服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PITrixieMLROff",
+    "original": "PI Trixie MLR Off",
+    "translation": "脱下崔克茜的伟大而强大的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PITrixieMLROn",
+    "original": "PI Trixie MLR On",
+    "translation": "给崔克茜穿上伟大而强大的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PITrixieMLRSew",
+    "original": "PI Trixie MLR Sew",
+    "translation": "缝制 崔克茜的伟大而强大的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PITrixieOff",
+    "original": "PI Trixie Off",
+    "translation": "脱下崔克茜的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PITrixieOn",
+    "original": "PI Trixie On",
+    "translation": "给崔克茜穿上服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PITrixieSew",
+    "original": "PI Trixie Sew",
+    "translation": "缝制 崔克茜",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PITwitchyLiveOff",
+    "original": "PI Twitchy Live Off",
+    "translation": "脱下抽搐直播的连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PITwitchyLiveOn",
+    "original": "PI Twitchy Live On",
+    "translation": "给抽搐直播穿上连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PITwitchyLiveSew",
+    "original": "PI Twitchy Live Sew",
+    "translation": "缝制 抽搐直播的连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIVeenArmorOff",
+    "original": "PI Veen Armor Off",
+    "translation": "卸下维恩日落的盔甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIVeenArmorOn",
+    "original": "PI Veen Armor On",
+    "translation": "给维恩日落穿上盔甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIVeenArmorSew",
+    "original": "PI Veen Armor Sew",
+    "translation": "缝制 维恩日落的盔甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIVeenScarfOff",
+    "original": "PI Veen Scarf Off",
+    "translation": "摘下维恩日落的围巾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIVeenScarfOn",
+    "original": "PI Veen Scarf On",
+    "translation": "给维恩日落围上围巾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIVeenScarfSew",
+    "original": "PI Veen Scarf Sew",
+    "translation": "缝制 维恩日落的围巾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIVelvetSilverwingOff",
+    "original": "PI Velvet Silverwing Off",
+    "translation": "摘下天鹅绒银翼的帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIVelvetSilverwingOn",
+    "original": "PI Velvet Silverwing On",
+    "translation": "给天鹅绒银翼戴上帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIVelvetSilverwingSew",
+    "original": "PI Velvet Silverwing Sew",
+    "translation": "缝制 天鹅绒银翼的帽子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIVinylScratchOff",
+    "original": "PI Vinyl Scratch Off",
+    "translation": "摘下DJ-3号的眼镜",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIVinylScratchOn",
+    "original": "PI Vinyl Scratch On",
+    "translation": "给DJ-3号戴上眼镜",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIVurenSundownOff",
+    "original": "PI Vuren Sundown Off",
+    "translation": "脱下武伦日落的荣耀服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIVurenSundownOn",
+    "original": "PI Vuren Sundown On",
+    "translation": "给武伦日落穿上荣耀服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIVurenSundownSew",
+    "original": "PI Vuren Sundown Sew",
+    "translation": "缝制 武伦日落的光荣荣耀服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIWandaBeeOff",
+    "original": "PI Wanda Bee Off",
+    "translation": "脱下旺达蜜蜂雌驹的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIWandaBeeOn",
+    "original": "PI Wanda Bee On",
+    "translation": "给旺达蜜蜂幼驹穿上服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIWandaBeeSew",
+    "original": "PI Wanda Bee Sew",
+    "translation": "缝制 旺达蜜蜂幼驹的服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIWhimsyTailOff",
+    "original": "PI Whimsy Tail Off",
+    "translation": "摘下奇想尾巴的眼镜",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIWhimsyTailOn",
+    "original": "PI Whimsy Tail On",
+    "translation": "给奇想尾巴戴上眼镜",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIWhimsyTailSew",
+    "original": "PI Whimsy Tail Sew",
+    "translation": "缝制 奇想尾巴的眼镜",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIWhinnyOff",
+    "original": "PI Whinny Off",
+    "translation": "脱下威尼的连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIWhinnyOn",
+    "original": "PI Whinny On",
+    "translation": "给威尼穿上连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIWhinnySew",
+    "original": "PI Whinny Sew",
+    "translation": "缝制 威尼的连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIWhirlwindOff",
+    "original": "PI Whirlwind Off",
+    "translation": "脱下旋风的黑色游行服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIWhirlwindOn",
+    "original": "PI Whirlwind On",
+    "translation": "给旋风穿上黑色游行服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIWhirlwindSew",
+    "original": "PI Whirlwind Sew",
+    "translation": "缝制 旋风的黑色游行服装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIWhiskeyWispOff",
+    "original": "PI Whiskey Wisp Off",
+    "translation": "脱下威士忌幽火的夹克",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIWhiskeyWispOn",
+    "original": "PI Whiskey Wisp On",
+    "translation": "给威士忌幽火穿上夹克",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIWhiskeyWispSew",
+    "original": "PI Whiskey Wisp Sew",
+    "translation": "缝制 威士忌幽火的夹克",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIWinterLoveOff",
+    "original": "PI Winter Love Off",
+    "translation": "脱下冬日爱恋的袜子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIWinterLoveOn",
+    "original": "PI Winter Love On",
+    "translation": "给冬日爱恋穿上袜子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIWinterLoveSew",
+    "original": "PI Winter Love Sew",
+    "translation": "缝制 冬日爱恋的袜子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIWinterSpiritOff",
+    "original": "PI Winter Spirit Off",
+    "translation": "摘下冬日精灵的护身符",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIWinterSpiritOn",
+    "original": "PI Winter Spirit On",
+    "translation": "给冬日精灵戴上护身符",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PIWinterSpiritSew",
+    "original": "PI Winter Spirit Sew",
+    "translation": "缝制 冬日精灵的护身符",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Plushie",
+    "original": "Plushie",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_ItemCat_PIFigurine",
+    "original": "======Original Text Missing====",
+    "translation": "手办模型",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_PIMysteryBox",
+    "original": "======Original Text Missing====",
+    "translation": "神秘盲盒",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_PIPlushie",
+    "original": "======Original Text Missing====",
+    "translation": "毛绒玩偶",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_PIScriptC",
+    "original": "======Original Text Missing====",
+    "translation": "脚本组件",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_PIKerfuffleSew",
+    "original": "======Original Text Missing====",
+    "translation": "",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_PIMidnightLancerMaidSew",
+    "original": "======Original Text Missing====",
+    "translation": "缝制 午夜枪骑兵的女仆装",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_PIResonantCrystalOf",
+    "original": "======Original Text Missing====",
+    "translation": "脱下共鸣水晶的制服",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_AlbionSpawnlist",
+    "original": "======Original Text Missing====",
+    "translation": "阿尔比恩的生成列表",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_AlbionSpawnlist_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "启用阿尔比恩的个人生成列表？<br><RED>将覆盖所有其他设置；详情请查看模组页面。",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_LiteratureSpawnRate",
+    "original": "======Original Text Missing====",
+    "translation": "书籍生成倍率",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_LiteratureSpawnRate_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "调整书籍类物品 (如杂志) 的生成几率倍率。<br>",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_PonyJars",
+    "original": "======Original Text Missing====",
+    "translation": "启用罐子事件",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_PonyJars_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "启用著名的'罐子'元事件。<br><GREEN>启用特定小马不会改变此元事件中的角色，<br>因为它使用自己独立的角色生成列表。",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_PonySpawnRate",
+    "original": "======Original Text Missing====",
+    "translation": "小马玩偶生成倍率",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_PonySpawnRate_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "调整小马玩偶的生成几率倍率。<br><br>高值需谨慎！<br><br>不适用于罐子元事件。<br>",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_PonyZombieSpawnRate",
+    "original": "======Original Text Missing====",
+    "translation": "僵尸小马生成倍率",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_PonyZombieSpawnRate_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "调整僵尸身上小马玩偶的生成几率倍率。<br><br>高值需谨慎！<br>",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_ReadablePonies",
+    "original": "======Original Text Missing====",
+    "translation": "'可阅读'小马玩偶",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_ReadablePonies_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "玩偶可以被'阅读'来减少压力和负面情绪。<br><RED>更改此设置将删除存档中所有现有玩偶！",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_WantClassicPonies",
+    "original": "======Original Text Missing====",
+    "translation": "启用经典小马",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_WantClassicPonies_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "启用经典小马玩偶？<br><GREEN>此选项符合1993年的设定。",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_WantG4Ponies",
+    "original": "======Original Text Missing====",
+    "translation": "启用第四代小马",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_WantG4Ponies_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "启用《我的小马驹：友谊的魔法》第四代玩偶？",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_WantG5Ponies",
+    "original": "======Original Text Missing====",
+    "translation": "启用第五代小马",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_WantG5Ponies_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "启用《我的小马驹》第五代玩偶？",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_WantOCs",
+    "original": "======Original Text Missing====",
+    "translation": "启用原创角色",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_PompsItems_WantOCs_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "启用《我的小马驹》同人原创角色玩偶？这些是非官方角色。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIBlackBookFOE",
+    "original": "======Original Text Missing====",
+    "translation": "黑皮书特别版。<br>作者：Kkat",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PINynIndigo",
+    "original": "======Original Text Missing====",
+    "translation": "所有食物与烹饪的守护者。<br>愿他安息。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIOutfitOpportunity",
+    "original": "======Original Text Missing====",
+    "translation": "此小马拥有可制作的服装！",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIPlushPattern",
+    "original": "======Original Text Missing====",
+    "translation": "用于辅助制作玩偶的图纸。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PIPompadourNautice",
+    "original": "======Original Text Missing====",
+    "translation": "你找到我啦！你找到模组作者了！耶！",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_PISpiralDelight",
+    "original": "======Original Text Missing====",
+    "translation": "请勿戳碰；服务用面条。",
+    "stage": 2
+  }
+]

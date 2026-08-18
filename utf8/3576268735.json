@@ -1,0 +1,38 @@
+[
+  {
+    "key": "IGUI_DWIMC_Favorite",
+    "original": "Track This Vehicle (Where is My Car)",
+    "translation": "追踪此车辆 (Where is My Car)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DWIMC_Favorited",
+    "original": "Tracking this vehicle.",
+    "translation": "正在追踪此车辆。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DWIMC_Unfavorite",
+    "original": "Stop Tracking (Where is My Car)",
+    "translation": "停止追踪 (Where is My Car)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DWIMC_Unfavorited",
+    "original": "Stopped tracking this vehicle.",
+    "translation": "已停止追踪此车辆。",
+    "stage": 1
+  },
+  {
+    "key": "UI_DWIMC_NoEraser",
+    "original": "I can’t remove the mark without an eraser.",
+    "translation": "没有橡皮就无法移除标记。",
+    "stage": 1
+  },
+  {
+    "key": "UI_DWIMC_NoPen",
+    "original": "Couldn’t mark the car—I don’t have a pen.",
+    "translation": "无法标记车辆——我没有笔。",
+    "stage": 1
+  }
+]

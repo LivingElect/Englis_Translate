@@ -1,0 +1,32 @@
+[
+  {
+    "key": "ItemName_sd.Collapsible_Ladder",
+    "original": "Tactical Ladder",
+    "translation": "战术梯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_sd.Collapsible_Steel_Ladder",
+    "original": "Tactical Steel Ladder",
+    "translation": "战术钢梯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_sd.Collapsible_Wooden_Ladder",
+    "original": "Tactical Wooden Ladder",
+    "translation": "战术木梯",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Collapsed_Ladder",
+    "original": "Collapsed Ladder",
+    "translation": "折叠梯子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Uncollapsed_Ladder",
+    "original": "Uncollapsed Ladder",
+    "translation": "展开梯子",
+    "stage": 1
+  }
+]

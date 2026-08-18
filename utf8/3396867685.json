@@ -1,0 +1,218 @@
+[
+  {
+    "key": "Sandbox_StarvingZombies_AllowWornAttachedItems",
+    "original": "Allow Worn/Attached Items",
+    "translation": "允许穿戴/附加物品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_AllowWornAttachedItems_tooltip",
+    "original": "When enabled (checked), worn/attached items will be visible on the skeleton.<br>This can look weird.",
+    "translation": "启用后 (勾选) ，穿戴/附加的物品会保留在骨架上。<br>这可能会看起来很奇怪。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_BaseEatTime",
+    "original": "Base Eat Time",
+    "translation": "基础进食时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_BaseEatTime_tooltip",
+    "original": "This value is used to calculate how long a body takes to be eaten.<br>It is in real world seconds.<br>The actual time taken to consume a corpse is adjusted by:<br>- Size of the body relative(ish) to a human.<br>- Number of zombies eating the body.<br>- Current game speed.",
+    "translation": "用于计算尸体被啃食所需的基础时间 (真实秒数)<br>实际消耗时间受以下因素影响：<br>- 尸体相对于人类的体型<br>- 正在啃食的僵尸数量<br>- 当前游戏速度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_Bodies",
+    "original": "Starving Zombies: Bodies",
+    "translation": "饥饿僵尸：尸体设定",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_BodyAgeMultiplier",
+    "original": "Age Multiplier",
+    "translation": "腐烂时间系数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_BodyAgeMultiplier_tooltip",
+    "original": "Bodies will have their age (world hours) multiplied by this value, which is then added to Start Distance.<br>Any body within this distance will be selected as a possible target.",
+    "translation": "尸体的年龄 (世界小时数) 会乘以此值，并加到起始距离上。<br>任何在此距离内的尸体会被殭尸选择为目标。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_BodyDispersionAngle",
+    "original": "Wind Dispersion Angle",
+    "translation": "风向扩散角度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_BodyDispersionAngle_tooltip",
+    "original": "This angle is used to determine whether a zombie falls inside an area that is projected from bodies in the direction of the wind, up to a distance of [Start Distance + Age Multiplier + Wind Speed Multiplier].<br>Set to 0 to disable, causing wind direction to have no effect.",
+    "translation": "用于判定僵尸是否处于尸体逆风方向的扇形区域内<br>区域最大距离=[起始距离+腐烂时间系数+风速系数]<br>设为0则禁用风向影响",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_BodyIndoorCheck",
+    "original": "Indoor Check",
+    "translation": "室内检测",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_BodyIndoorCheck_tooltip",
+    "original": "When enabled (checked), only zombies in the same building as a body are capable of smelling it.",
+    "translation": "启用后 (勾选) ，只有与尸体在同一建筑内的殭尸才能闻到气味。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_BodyMaxDistance",
+    "original": "Max Distance",
+    "translation": "最大距离",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_BodyMaxDistance_tooltip",
+    "original": "Any body further than this distance from a zombie will never be selected as a target.",
+    "translation": "超过此距离的尸体永远不会被选为目标",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_BodySizeImpactsSmell",
+    "original": "Body Size Impacts Smell",
+    "translation": "尸体大小影响气味",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_BodySizeImpactsSmell_tooltip",
+    "original": "When enabled (checked), the size of the body has an effect on the distance.",
+    "translation": "启用后 (勾选) ，尸体的大小会影响殭尸感知气味的距离。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_BodyStartDistance",
+    "original": "Start Distance",
+    "translation": "起始距离",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_BodyStartDistance_tooltip",
+    "original": "Any body within this distance from a zombie will always be selected as a possible target.",
+    "translation": "在此距离内的尸体必定会被选为目标",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_BodyTemperaturePeak",
+    "original": "Temperature Peak",
+    "translation": "温度峰值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_BodyTemperaturePeak_tooltip",
+    "original": "This value is divided by the current temperature, to get a multiplier that adjusts the result of [Start Distance + Age Multiplier].<br>This value is in celsius.<br>Set to 0 to disable temperature having an effect.<br>At default, temperatures above 26C increase the distance bodies can be smelled by zombies, while temperatures below 26C decrease the distance.",
+    "translation": "该值除以当前温度 (℃)作为调整系数<br>影响[起始距离+腐烂时间系数]的计算结果<br>设为0禁用温度影响<br>默认26℃以上增加气味范围，26℃以下减小范围",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_BodyWindSpeedMultiplier",
+    "original": "Wind Speed Multipler",
+    "translation": "风速系数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_BodyWindSpeedMultiplier_tooltip",
+    "original": "The current wind speed (km/h) is multiplied by this value, which is then added to the result of [Start Distance + Age Multiplier].",
+    "translation": "当前风速 (km/h) 会乘以此值，并加到 [起始距离 + 尸体年龄倍数] 的结果上。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_CanSmellPlayer",
+    "original": "Can Smell Player",
+    "translation": "可嗅探玩家",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_CanSmellPlayer_tooltip",
+    "original": "When enabled (checked), zombies will be able to smell players.",
+    "translation": "启用后 (勾选) ，殭尸可以嗅探到玩家的气味。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_ItemDestroyChance",
+    "original": "Item Destroy Chance",
+    "translation": "物品销毁概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_ItemDestroyChance_tooltip",
+    "original": "When a body is consumed, every individual item has this chance of being destroyed.",
+    "translation": "当尸体被啃食时，每件物品都有此概率被损毁",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_Player",
+    "original": "Starving Zombies: Player",
+    "translation": "饥饿僵尸：玩家设定",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_PlayerBloodMultiplier",
+    "original": "Blood Multiplier",
+    "translation": "血迹系数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_PlayerBloodMultiplier_tooltip",
+    "original": "The amount of blood on a player, and on items in their inventory, will be multiplied by this value, which is then added to Start Distance.",
+    "translation": "玩家身上的血迹及其物品栏中的血迹会乘以此值，并加到起始距离上。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_PlayerDispersionAngle",
+    "original": "Wind Dispersion Angle",
+    "translation": "风向扩散角度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_PlayerDispersionAngle_tooltip",
+    "original": "This angle is used to determine whether a zombie falls inside an area that is projected from players in the direction of the wind, up to a distance of [Start Distance + Blood Multiplier + Wind Speed Multiplier].<br>Set to 0 disable, causing wind direction to have no effect.",
+    "translation": "用于判定僵尸是否处于玩家逆风方向的扇形区域内<br>区域最大距离=[起始距离+血迹系数+风速系数]<br>设为0则禁用风向影响",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_PlayerMaxDistance",
+    "original": "Max Distance",
+    "translation": "最大距离",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_PlayerMaxDistance_tooltip",
+    "original": "Any player further than this distance from a zombie will never be selected as a target.",
+    "translation": "超过此距离的玩家永远不会被锁定",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_PlayerStartDistance",
+    "original": "Start Distance",
+    "translation": "起始距离",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_PlayerStartDistance_tooltip",
+    "original": "Any player within this distance from a zombie will always be targeted.",
+    "translation": "在此距离内的玩家必定会被锁定",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_PlayerWindSpeedMultiplier",
+    "original": "Wind Speed Multiplier",
+    "translation": "风速系数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StarvingZombies_PlayerWindSpeedMultiplier_tooltip",
+    "original": "The current wind speed (km/h) is multiplied by this value, which is then added to the result of [Start Distance + Blood Multiplier].",
+    "translation": "当前风速 (km/h) 会乘以此值，并加到 [起始距离 + 血液倍数] 的结果上。",
+    "stage": 1
+  }
+]

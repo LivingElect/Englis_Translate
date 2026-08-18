@@ -1,0 +1,4178 @@
+[
+  {
+    "key": "IGUI_PlayerText_NoWayToWaterTankInlet",
+    "original": "I can't find a way to the water tank inlet of this car.",
+    "translation": "我找不到这辆车的水箱入口.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RS_AddWaterFrom",
+    "original": "Add Water from",
+    "translation": "从...加水",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RS_EmptyWaterTank",
+    "original": "Empty the Water Tank",
+    "translation": "排空水箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RS_FilterBad",
+    "original": "Water filter: Contaminated",
+    "translation": "净水器: 已污染",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RS_FilterGood",
+    "original": "Water filter: Operational",
+    "translation": "净水器: 运行正常",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RS_FilterOK",
+    "original": "Water filter: Requires maintenance",
+    "translation": "净水器: 需要维护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RS_PumpWaterTo",
+    "original": "Pump Water to",
+    "translation": "抽水到",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RS_Source",
+    "original": "Source: ",
+    "translation": "来源: ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RS_TankWaterFromSource",
+    "original": "Pump Water from",
+    "translation": "从水源抽水",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RS_TankWaterFromVehicle",
+    "original": "Pump Water from Vehicle",
+    "translation": "从车辆抽水",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameCarNormalSmashedFront",
+    "original": "Smashed Sedan",
+    "translation": "损坏的轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameCarNormalSmashedLeft",
+    "original": "Smashed Sedan",
+    "translation": "损坏的轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameCarNormalSmashedRear",
+    "original": "Smashed Sedan",
+    "translation": "损坏的轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameCarNormalSmashedRight",
+    "original": "Smashed Sedan",
+    "translation": "损坏的轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameCarStationWagon",
+    "original": "Chevalier Nyala Wagon",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehicleNameCarStationWagon2",
+    "original": "Chevalier Nyala Wagon",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehicleNameCarStationWagonSmashedFront",
+    "original": "Smashed Wagon",
+    "translation": "损坏的旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameCarStationWagonSmashedLeft",
+    "original": "Smashed Wagon",
+    "translation": "损坏的旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameCarStationWagonSmashedRear",
+    "original": "Smashed Wagon",
+    "translation": "损坏的旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameCarStationWagonSmashedRight",
+    "original": "Smashed Wagon",
+    "translation": "损坏的旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVan",
+    "original": "Chevalier Duravan",
+    "translation": "骑士 坚定",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanBeckmans",
+    "original": "Beckman's Building Chevalier Duravan",
+    "translation": "骑士 坚定 (面包师)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanBrewsterHarbin",
+    "original": "Brewster & Harbin Chevalier Duravan",
+    "translation": "骑士 坚定 (酿酒师)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanBuilder",
+    "original": "Builder's Chevalier Duravan",
+    "translation": "骑士 坚定 (建筑工)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanCarpenter",
+    "original": "Carpenter's Chevalier Duravan",
+    "translation": "骑士 坚定 (木匠)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanCoastToCoast",
+    "original": "Coast 2 Coast Chevalier Duravan",
+    "translation": "骑士 坚定 (海岸线)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanDeerValley",
+    "original": "Deer Valley Power Chevalier Duravan",
+    "translation": "骑士 坚定 (鹿谷电力)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanFossoil",
+    "original": "Fossoil Chevalier Duravan",
+    "translation": "骑士 坚定 (化石)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanGardenGods",
+    "original": "Garden Gods Chevalier Duravan",
+    "translation": "骑士 坚定 (花园之神)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanGardener",
+    "original": "Gardener's Chevalier Duravan",
+    "translation": "骑士 坚定 (园丁)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanJohnMcCoy",
+    "original": "John McCoy Woodworking Chevalier Duravan",
+    "translation": "骑士 坚定 (麦考伊木工)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanJonesFabrication",
+    "original": "Jones Fabrication Chevalier Duravan",
+    "translation": "骑士 坚定 (琼斯金工)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanKerrHomes",
+    "original": "Kerr Homes Chevalier Duravan",
+    "translation": "骑士 坚定 (克尔房产)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanKnobCreekGas",
+    "original": "Knob Creek Gas Chevalier Duravan",
+    "translation": "骑士 坚定 (回音溪)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanKnoxCom",
+    "original": "Knox Telecommunications Chevalier Duravan",
+    "translation": "骑士 坚定 (诺克斯电台)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanKorshunovs",
+    "original": "Korshunov's Car Center Chevalier Duravan",
+    "translation": "骑士 坚定 (科尔舒诺夫汽车中心)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanLouisvilleLandscaping",
+    "original": "Louisville Landscaping Chevalier Duravan",
+    "translation": "骑士 坚定 (路易斯维尔园林绿化)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanMail",
+    "original": "Mail Chevalier Duravan",
+    "translation": "骑士 坚定 (邮车)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanMccoy",
+    "original": "McCoy Chevalier Duravan",
+    "translation": "骑士 坚定 (麦考伊)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanMechanic",
+    "original": "Mechanic's Chevalier Duravan",
+    "translation": "骑士 坚定 (技工)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanMeltingPointMetal",
+    "original": "Melting Point Metal Chevalier Duravan",
+    "translation": "骑士 坚定 (熔点金属)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanMetalheads",
+    "original": "Metalheads Chevalier Duravan",
+    "translation": "骑士 坚定 (金属头)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanMetalworker",
+    "original": "Metalworker's Chevalier Duravan",
+    "translation": "骑士 坚定 (金工)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanMicheles",
+    "original": "Michele's Woodshop Chevalier Duravan",
+    "translation": "骑士 坚定 (米歇尔木工)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanMobileMechanics",
+    "original": "Mobile Mechanics Chevalier Duravan",
+    "translation": "骑士 坚定 (移动机械维修)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanMooreMechanics",
+    "original": "Moore Mechanics Chevalier Duravan",
+    "translation": "骑士 坚定 (摩尔机械维修)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanOldMill",
+    "original": "Old Mill Water Company Chevalier Duravan",
+    "translation": "骑士 坚定 (老磨坊水务)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanOvoFarm",
+    "original": "Chevalier Duravan",
+    "translation": "骑士 坚定",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanPennSHam",
+    "original": "Penn S. Ham Construction Chevalier Duravan",
+    "translation": "骑士 坚定 (佩恩・S・哈姆建筑)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanPlattAuto",
+    "original": "Platt Auto Repair Chevalier Duravan",
+    "translation": "骑士 坚定 (普拉特汽修)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanPluggedInElectrics",
+    "original": "Plugged In Electrics Chevalier Duravan",
+    "translation": "骑士 坚定 (电气)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanRiversideFabrication",
+    "original": "Riverside Fabrication Chevalier Duravan",
+    "translation": "骑士 坚定 (河畔制造)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanRosewoodworking",
+    "original": "Rosewoodworking Chevalier Duravan",
+    "translation": "骑士 坚定 (罗斯伍德工艺)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanSchwabSheetMetal",
+    "original": "Schwab Sheet Metal Chevalier Duravan",
+    "translation": "骑士 坚定 (施瓦布金属板材)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanSeats",
+    "original": "Chevalier Duravan",
+    "translation": "骑士 坚定",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanSeatsAirportShuttle",
+    "original": "Airport Chevalier Duravan",
+    "translation": "骑士 坚定 (机场)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanSeats_Prison",
+    "original": "Prisoner Transport Chevalier Duravan",
+    "translation": "骑士 坚定 (囚车)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanSpecial",
+    "original": "Chevalier Duravan",
+    "translation": "骑士 坚定",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanTreyBaines",
+    "original": "Trey Baines Chevalier Duravan",
+    "translation": "骑士 坚定 (特雷贝恩斯)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanUncloggers",
+    "original": "Uncloggers Chevalier Duravan",
+    "translation": "骑士 坚定 (疏通)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanUtility",
+    "original": "Utility Chevalier Duravan",
+    "translation": "骑士 坚定 (公共服务)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanVanGreenes",
+    "original": "Greenes Chevalier Duravan",
+    "translation": "骑士 坚定 (绿茵)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVanWPCarpentry",
+    "original": "WP Carpentry Chevalier Duravan",
+    "translation": "骑士 坚定 (WP木工)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVan_BugWipers",
+    "original": "Bug Wipers Chevalier Duravan",
+    "translation": "骑士 坚定 (除虫)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVan_KnoxDisti",
+    "original": "Knox Distillery Chevalier Duravan",
+    "translation": "骑士 坚定 (诺克斯酒厂)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVan_LectroMax",
+    "original": "Lectromax Chevalier Duravan",
+    "translation": "骑士 坚定 (超电磁)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVan_MassGenFac",
+    "original": "Mass GenFac Chevalier Duravan",
+    "translation": "骑士 坚定 (大量因子)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVan_Transit",
+    "original": "Transit Chevalier Duravan",
+    "translation": "骑士 坚定 (穿越)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameVan_VoltMojo",
+    "original": "Volt Mojo Chevalier Duravan",
+    "translation": "骑士 坚定 (伏特魔力)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkAutowagenBunny",
+    "original": "Autowagen Bunny",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_VehicleNamepzkCVan",
+    "original": "Chevalier D20",
+    "translation": "骑士 D20",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkCVan3",
+    "original": "Chevalier D20",
+    "translation": "骑士 D20",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkCVan6Seats",
+    "original": "Chevalier D20",
+    "translation": "骑士 D20",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkCVan6Seats3",
+    "original": "Chevalier D20",
+    "translation": "骑士 D20",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkCVanCargo",
+    "original": "Chevalier D20",
+    "translation": "骑士 D20",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkCVanCargo3",
+    "original": "Chevalier D20",
+    "translation": "骑士 D20",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkCVanMultivan",
+    "original": "Chevalier D20",
+    "translation": "骑士 D20",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkCVanMultivan3",
+    "original": "Chevalier D20",
+    "translation": "骑士 D20",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkCarMuscle",
+    "original": "Dash Buccaneer",
+    "translation": "飞驰 海盗",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkCarMuscleCabrio",
+    "original": "Dash Buccaneer",
+    "translation": "飞驰 海盗",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkCeriseStationWagon",
+    "original": "Chevalier Cerise Station Wagon",
+    "translation": "骑士 樱红色 旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkCeriseStationWagonSmashedFront",
+    "original": "Smashed Wagon",
+    "translation": "损坏的旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkCeriseStationWagonSmashedLeft",
+    "original": "Smashed Wagon",
+    "translation": "损坏的旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkCeriseStationWagonSmashedRear",
+    "original": "Smashed Wagon",
+    "translation": "损坏的旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkCeriseStationWagonSmashedRight",
+    "original": "Smashed Wagon",
+    "translation": "损坏的旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalier150BoxFlatbed",
+    "original": "Chevalier 350 Flatbed",
+    "translation": "骑士 350 平板车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalier150BoxFlatbedPublicWorks",
+    "original": "Chevalier 350 Flatbed",
+    "translation": "骑士 350 平板车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalier150Utility",
+    "original": "Chevalier 350 Utility",
+    "translation": "骑士 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalier150UtilityAirport",
+    "original": "Chevalier 350 Utility",
+    "translation": "骑士 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalier150UtilityBulletinPD",
+    "original": "Chevalier 350 Utility",
+    "translation": "骑士 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalier150UtilityFire",
+    "original": "Chevalier 350 Utility",
+    "translation": "骑士 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalier150UtilityIrvingtonSpeedway",
+    "original": "Chevalier 350 Utility",
+    "translation": "骑士 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalier150UtilityKSTPD",
+    "original": "Chevalier 350 Utility",
+    "translation": "骑士 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalier150UtilityLVPD",
+    "original": "Chevalier 350 Utility",
+    "translation": "骑士 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalier150UtilityMoore",
+    "original": "Chevalier 350 Utility",
+    "translation": "骑士 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalier150UtilityMuldPD",
+    "original": "Chevalier 350 Utility",
+    "translation": "骑士 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalier150UtilityNewCoalfieldMechanic",
+    "original": "Chevalier 350 Utility",
+    "translation": "骑士 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalier150UtilityPublicWorks",
+    "original": "Chevalier 350 Utility",
+    "translation": "骑士 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalier150UtilityRanger",
+    "original": "Chevalier 350 Utility",
+    "translation": "骑士 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCerise93",
+    "original": "Chevalier Cerise",
+    "translation": "骑士 樱红色",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCerise93Fire",
+    "original": "Chevalier Cerise",
+    "translation": "骑士 樱红色",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCerise93LSU",
+    "original": "LSU Chevalier Cerise",
+    "translation": "骑士 樱红色 (路易斯安那)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCerise93Mall",
+    "original": "Mall Security Chevalier Cerise",
+    "translation": "骑士 樱红色 (商务)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCerise93Police",
+    "original": "Chevalier Cerise",
+    "translation": "骑士 樱红色",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCerise93PoliceLouisvillePD",
+    "original": "Louisville Police Chevalier Cerise",
+    "translation": "路易斯维尔警局 骑士 樱红色",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCerise93PoliceMeadeSheriff",
+    "original": "Meade Sheriff Chevalier Cerise",
+    "translation": "米德郡警长 骑士 樱红色",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCerise93PoliceWestPoint",
+    "original": "West Point Police Chevalier Cerise",
+    "translation": "西点警局 骑士 樱红色",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCerise93Taxi",
+    "original": "Chevalier Cerise",
+    "translation": "骑士 樱红色",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCerise93Wagon",
+    "original": "Chevalier Cerise Wagon",
+    "translation": "骑士 樱红色 旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCerise93WagonFire",
+    "original": "Chevalier Cerise Wagon",
+    "translation": "骑士 樱红色 旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCerise93WagonLSU",
+    "original": "LSU Chevalier Cerise Wagon",
+    "translation": "骑士 樱红色 (路易斯安那 旅行车)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCerise93WagonMall",
+    "original": "Mall Security Chevalier Cerise Wagon",
+    "translation": "骑士 樱红色 (商务 旅行车)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCeriseLimo",
+    "original": "Chevalier Cerise Limo",
+    "translation": "骑士 樱红色 礼宾车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCeriseSedan",
+    "original": "Chevalier Cerise",
+    "translation": "骑士 樱红色",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCeriseSedanFire",
+    "original": "Chevalier Cerise",
+    "translation": "骑士 樱红色",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCeriseSedanLSU",
+    "original": "LSU Chevalier Cerise",
+    "translation": "骑士 樱红色 (路易斯安那)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCeriseSedanMall",
+    "original": "Mall Security Chevalier Cerise",
+    "translation": "骑士 樱红色 (商务)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCeriseSedanPolice",
+    "original": "Chevalier Cerise",
+    "translation": "骑士 樱红色",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCeriseSedanPoliceBulletinSheriff",
+    "original": "Bulletin Sheriff Chevalier Cerise",
+    "translation": "布勒丁郡警长 骑士 樱红色",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCeriseSedanPoliceKST",
+    "original": "State Trooper Chevalier Cerise",
+    "translation": "州警 骑士 樱红色",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCeriseSedanPoliceLouisvilleCounty",
+    "original": "Louisville Police Chevalier Cerise",
+    "translation": "路易斯维尔警局 骑士 樱红色",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCeriseSedanPoliceMuldraughPolice",
+    "original": "Muldraugh Police Chevalier Cerise",
+    "translation": "马尔德劳警局 骑士 樱红色",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCeriseSedanSmashedFront",
+    "original": "Smashed Sedan",
+    "translation": "损坏的轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCeriseSedanSmashedLeft",
+    "original": "Smashed Sedan",
+    "translation": "损坏的轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCeriseSedanSmashedRear",
+    "original": "Smashed Sedan",
+    "translation": "损坏的轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCeriseSedanSmashedRight",
+    "original": "Smashed Sedan",
+    "translation": "损坏的轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCeriseSedanTaxi",
+    "original": "Chevalier Cerise",
+    "translation": "骑士 樱红色",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierCosetteCabrio",
+    "original": "Chevalier Cosette",
+    "translation": "骑士 科塞特",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierDownhill",
+    "original": "Chevalier Downhill",
+    "translation": "骑士 下山",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierE6",
+    "original": "Chevalier E6",
+    "translation": "骑士 E6",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierE6Van",
+    "original": "Chevalier 150",
+    "translation": "骑士 150",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierF6",
+    "original": "Chevalier F6",
+    "translation": "骑士 F6",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierF6Van",
+    "original": "Chevalier 150",
+    "translation": "骑士 150",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierLaserCUCV",
+    "original": "Chevalier 150 CUCV",
+    "translation": "骑士 150 CUCV",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierLaserFire",
+    "original": "Chevalier Laser",
+    "translation": "骑士 激光",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierLaserK5",
+    "original": "Chevalier Laser K5",
+    "translation": "骑士 激光 K5",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierLaserLSU",
+    "original": "LSU Chevalier Laser",
+    "translation": "骑士 激光 (路易斯安那)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierLaserMall",
+    "original": "Mall Security Chevalier Laser",
+    "translation": "骑士 激光 (商务)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierLaserModern",
+    "original": "Chevalier Laser",
+    "translation": "骑士 激光",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierLaserOffroader",
+    "original": "Chevalier 150",
+    "translation": "骑士 150",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierLaserPolice",
+    "original": "Chevalier Laser",
+    "translation": "骑士 激光",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierLaserPoliceBulletinSheriff",
+    "original": "Bulletin Sheriff Chevalier Laser",
+    "translation": "布勒丁郡警长 骑士 激光",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierLaserPoliceKST",
+    "original": "State Trooper Chevalier Laser",
+    "translation": "州警 骑士 激光",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierLaserPoliceLouisvilleCounty",
+    "original": "Louisville Police Chevalier Laser",
+    "translation": "路易斯维尔警局 骑士 激光",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierLaserPoliceMuldraughPolice",
+    "original": "Muldraugh Police Chevalier Laser",
+    "translation": "马尔德劳警局 骑士 激光",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierLaserRanger",
+    "original": "Chevalier Laser",
+    "translation": "骑士 激光",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierMaroca",
+    "original": "Chevalier Maroca",
+    "translation": "骑士 马罗卡",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierMaroca80",
+    "original": "Chevalier Maroca",
+    "translation": "骑士 马罗卡",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierMaroca80Bulletin",
+    "original": "Bulletin Sheriff Chevalier Maroca",
+    "translation": "治安官 骑士 ",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierMaroca80KST",
+    "original": "KST Police Chevalier Maroca",
+    "translation": "洲警 骑士 (蒙洛卡)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierMaroca80LV",
+    "original": "Louisville Police Chevalier Maroca",
+    "translation": "路易斯维尔警局 骑士 (蒙洛卡)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierMaroca80Muld",
+    "original": "Muldraugh Police Chevalier Maroca",
+    "translation": "马尔德劳警局 骑士 (蒙洛卡)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierMarocaPoliceLV",
+    "original": "Louisville Police Chevalier Maroca",
+    "translation": "路易斯维尔警局 骑士 (蒙洛卡)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierMarocaPoliceMeade",
+    "original": "Meade Sheriff Chevalier Maroca",
+    "translation": "米德警察局长 骑士 (蒙洛卡)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierMarocaPoliceWP",
+    "original": "West Point Police Chevalier Maroca",
+    "translation": "西点镇警局 骑士 (蒙洛卡)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierNyalaDetective",
+    "original": "Chevalier Nyala Detective",
+    "translation": "骑士 林羚 侦探",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierNyalaLSU",
+    "original": "LSU Chevalier Nyala",
+    "translation": "骑士 林羚 (LSU)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierNyalaMall",
+    "original": "Mall Security Chevalier Nyala",
+    "translation": "骑士 林羚 (商务)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierPickupCrewLong",
+    "original": "Chevalier 350",
+    "translation": "骑士 350",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierPickupCrewMedium",
+    "original": "Chevalier 250",
+    "translation": "骑士 250",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierProvince",
+    "original": "Chevalier 250",
+    "translation": "骑士 250",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierProvinceLong",
+    "original": "Chevalier 350",
+    "translation": "骑士 350",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierProvinceLongCUCV",
+    "original": "Chevalier 350 CUCV",
+    "translation": "骑士 350 CUCV",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierRoadrunner",
+    "original": "Chevalier Roadrunner",
+    "translation": "骑士 路行者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierRookie",
+    "original": "Chevalier Rookie",
+    "translation": "骑士 新手",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierTowTruck",
+    "original": "Chevalier D6 Tow Truck",
+    "translation": "骑士 D6 拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierTowTruckFire",
+    "original": "Chevalier D6 Tow Truck",
+    "translation": "骑士 D6 拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierTowTruckPolice",
+    "original": "Chevalier D6 Tow Truck",
+    "translation": "骑士 D6 拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierTowTruckPoliceLouisvilleCounty",
+    "original": "Louisville Police Chevalier Tow Truck",
+    "translation": "路易斯维尔警局 骑士 拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierTowTruckStatePolice",
+    "original": "Chevalier Tow Truck",
+    "translation": "骑士 拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkChevalierVan70",
+    "original": "Chavelier Van",
+    "translation": "骑士 货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkContinentalBayer3302D",
+    "original": "Continental Bayer 330",
+    "translation": "大陆 拜耳 330",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkContinentalBayer3304D",
+    "original": "Continental Bayer 330",
+    "translation": "大陆 拜耳 330",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkContinentalBayer330Cabrio",
+    "original": "Continental Bayer 330",
+    "translation": "大陆 拜耳 330",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkContinentalBayer330Sport",
+    "original": "Continental Bayer 330 Sport",
+    "translation": "大陆 拜耳 330 运动版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkContinentalBayer534",
+    "original": "Continental Bayer 534",
+    "translation": "大陆 拜耳 534",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkContinentalBayer732",
+    "original": "Continental Bayer 732",
+    "translation": "大陆 拜耳 732",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkContinentalBug",
+    "original": "AutoWagen Bug",
+    "translation": "奥托瓦根 甲虫",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkContinentalBugHerbie",
+    "original": "AutoWagen Bug Herbie",
+    "translation": "奥托瓦根 甲虫 赫比",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkContinentalBugRedT",
+    "original": "Continental Bug (Snow Beetle)",
+    "translation": "大陆 甲壳虫 (雪地款)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkContinentalCruiser",
+    "original": "Continental Cruiser",
+    "translation": "大陆 巡洋舰",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkContinentalGuardian",
+    "original": "Continental Guardian",
+    "translation": "大陆 卫士",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkContinentalGuardianLlama",
+    "original": "Continental Guardian (Llama trophy)",
+    "translation": "大陆 卫士 (羊驼奖杯)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkContinentalGuardianService",
+    "original": "Continental Guardian (Repair Van)",
+    "translation": "大陆 卫士 (维修面包车)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkContinentalHammermanKnight",
+    "original": "Continental Knight (Hammerman Racecar)",
+    "translation": "大陆 骑士 (锤人赛车)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkContinentalNord",
+    "original": "Continental Nord",
+    "translation": "大陆 诺德",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkContinentalNordWagon",
+    "original": "Continental Nord Wagon",
+    "translation": "大陆 诺德 旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkContinentalPfeiffer901",
+    "original": "Continental Pfeiffer 901",
+    "translation": "大陆 菲佛 901",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkContinentalPfeiffer901c",
+    "original": "Continental Pfeiffer 901",
+    "translation": "大陆 菲佛 901",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkContinentalPfeiffer930",
+    "original": "Continental Pfeiffer 930",
+    "translation": "大陆 菲佛 930",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkContinentalPfeiffer930c",
+    "original": "Continental Pfeiffer 930",
+    "translation": "大陆 菲佛 930",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkContinentalPyrenean310",
+    "original": "Continental Pyrenean 310",
+    "translation": "大陆 比利牛斯 310",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkContinentalSpirit",
+    "original": "Continental Spirit",
+    "translation": "大陆 精神",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkContinentalTRK",
+    "original": "Continental TRK",
+    "translation": "大陆 TRK",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDVan",
+    "original": "Dash Stemhead Van",
+    "translation": "飞驰 面包车 (stemhead)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDVan2",
+    "original": "Dash Stemhead Van",
+    "translation": "飞驰 面包车 (stemhead)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDVan2Spiffo",
+    "original": "Dash Stemhead Van",
+    "translation": "飞驰 面包车 (stemhead)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDVan3",
+    "original": "Dash Stemhead Van",
+    "translation": "飞驰 面包车 (stemhead)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDVan3Spiffo",
+    "original": "Dash Stemhead Van",
+    "translation": "飞驰 面包车 (stemhead)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDVan6Seats",
+    "original": "Dash Stemhead Van",
+    "translation": "飞驰 面包车 (stemhead)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDVan6Seats2",
+    "original": "Dash Stemhead Van",
+    "translation": "飞驰 面包车 (stemhead)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDVan6Seats3",
+    "original": "Dash Stemhead Van",
+    "translation": "飞驰 面包车 (stemhead)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDVanCargo",
+    "original": "Dash Stemhead Van",
+    "translation": "飞驰 面包车 (stemhead)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDVanCargo2",
+    "original": "Dash Stemhead Van",
+    "translation": "飞驰 面包车 (stemhead)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDVanCargo3",
+    "original": "Dash Stemhead Van",
+    "translation": "飞驰 面包车 (stemhead)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDVanMultivan",
+    "original": "Dash Stemhead Van",
+    "translation": "飞驰 面包车 (stemhead)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDVanMultivan2",
+    "original": "Dash Stemhead Van",
+    "translation": "飞驰 面包车 (stemhead)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDVanMultivan3",
+    "original": "Dash Stemhead Van",
+    "translation": "飞驰 面包车 (stemhead)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDVanSpiffo",
+    "original": "Dash Stemhead Van",
+    "translation": "飞驰 面包车 (stemhead)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDash150BoxFlatbed",
+    "original": "Dash 350 Flatbed",
+    "translation": "飞驰 350 平板车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDash150BoxFlatbedPublicWorks",
+    "original": "Dash 350 Flatbed",
+    "translation": "飞驰 350 平板车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDash150Utility",
+    "original": "Dash 350 Utility",
+    "translation": "飞驰 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDash150UtilityAirport",
+    "original": "Dash 350 Utility",
+    "translation": "飞驰 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDash150UtilityBulletinPD",
+    "original": "Dash 350 Utility",
+    "translation": "飞驰 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDash150UtilityFire",
+    "original": "Dash 350 Utility",
+    "translation": "飞驰 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDash150UtilityIrvingtonSpeedway",
+    "original": "Dash 350 Utility",
+    "translation": "飞驰 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDash150UtilityKSTPD",
+    "original": "Dash 350 Utility",
+    "translation": "飞驰 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDash150UtilityLVPD",
+    "original": "Dash 350 Utility",
+    "translation": "飞驰 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDash150UtilityMoore",
+    "original": "Dash 350 Utility",
+    "translation": "飞驰 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDash150UtilityMuldPD",
+    "original": "Dash 350 Utility",
+    "translation": "飞驰 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDash150UtilityNewCoalfieldMechanic",
+    "original": "Dash 350 Utility",
+    "translation": "飞驰 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDash150UtilityPublicWorks",
+    "original": "Dash 350 Utility",
+    "translation": "飞驰 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDash150UtilityRanger",
+    "original": "Dash 350 Utility",
+    "translation": "飞驰 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDash600",
+    "original": "Dash 600",
+    "translation": "飞驰 600",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashChampion",
+    "original": "Dash Champion",
+    "translation": "飞驰 冠军",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashCheyene",
+    "original": "Dash Cheyene",
+    "translation": "飞驰 夏延",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashCheyeneAirportSecurity",
+    "original": "Dash Cheyene",
+    "translation": "飞驰 夏延",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashCheyeneMeadeSheriff",
+    "original": "Meade Sheriff Dash Cheyene",
+    "translation": "米德郡警长 飞驰 夏延",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashCheyenePolice",
+    "original": "Dash Cheyene",
+    "translation": "飞驰 夏延",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashCheyenePoliceLouisvillePD",
+    "original": "Louisville Police Dash Cheyene",
+    "translation": "路易斯维尔警局 飞驰 夏延",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashCheyeneWestPoint",
+    "original": "West Point Police Dash Cheyene",
+    "translation": "西点警局 飞驰 夏延",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashCirilla",
+    "original": "Dash Cirilla",
+    "translation": "飞驰 希里雅",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashDecade",
+    "original": "Dash Decade",
+    "translation": "飞驰 年代",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashDeluxo",
+    "original": "Dash Deluxo",
+    "translation": "飞驰 德鲁索",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashElite2D",
+    "original": "Dash Elite Coupe",
+    "translation": "飞驰 精英 轿跑",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashGTA",
+    "original": "Dash GTA",
+    "translation": "飞驰 GTA",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashHEMTT6x6semi",
+    "original": "Dash HEMTT",
+    "translation": "飞驰 HEMTT",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashHellion",
+    "original": "Dash Hellion",
+    "translation": "飞驰 恶徒",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashHellionDetective",
+    "original": "Dash Hellion Detective",
+    "translation": "飞驰 恶徒 侦探",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashHellionLimo",
+    "original": "Dash Hellion Limo",
+    "translation": "飞驰 恶徒 礼宾车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashHellionTaxi",
+    "original": "Dash Hellion",
+    "translation": "飞驰 恶徒",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashIntruder150RegVan",
+    "original": "Dash 150",
+    "translation": "飞驰 150",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashIntruder150short",
+    "original": "Dash 150",
+    "translation": "飞驰 150",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashIntruder250PickupLong",
+    "original": "Dash 250",
+    "translation": "飞驰 250",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashIntruder250WagonLong",
+    "original": "Dash 250",
+    "translation": "飞驰 250",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashMayor",
+    "original": "Dash Mayor",
+    "translation": "飞驰 市长",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashMayorDetective",
+    "original": "Dash Mayor Detective",
+    "translation": "飞驰 市长 侦探",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashMayorLSU",
+    "original": "LSU Dash Mayor",
+    "translation": "飞驰 市长 (LSU)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashMayorMall",
+    "original": "Mall Security Dash Mayor",
+    "translation": "商务 飞驰 市长",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashMayorPolice",
+    "original": "Dash Mayor",
+    "translation": "飞驰 市长",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashMayorPoliceBulletinSheriff",
+    "original": "Bulletin Sheriff Dash Mayor",
+    "translation": "布勒丁郡警长 飞驰 市长",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashMayorPoliceKST",
+    "original": "State Trooper Dash Mayor",
+    "translation": "州警 飞驰 市长",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashMayorPoliceLouisvilleCounty",
+    "original": "Louisville Police Dash Mayor",
+    "translation": "路易斯维尔警局 飞驰 市长",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashMayorPoliceMuldraughPolice",
+    "original": "Muldraugh Police Dash Mayor",
+    "translation": "马尔德劳警局 飞驰 市长",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashMayorSmashedFront",
+    "original": "Smashed Sedan",
+    "translation": "损坏的轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashMayorSmashedLeft",
+    "original": "Smashed Sedan",
+    "translation": "损坏的轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashMayorSmashedRear",
+    "original": "Smashed Sedan",
+    "translation": "损坏的轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashMayorSmashedRight",
+    "original": "Smashed Sedan",
+    "translation": "损坏的轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashMayorStationWagon",
+    "original": "Dash Mayor Station Wagon",
+    "translation": "飞驰 市长 旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashMayorStationWagonSmashedFront",
+    "original": "Smashed Wagon",
+    "translation": "损坏的旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashMayorStationWagonSmashedLeft",
+    "original": "Smashed Wagon",
+    "translation": "损坏的旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashMayorStationWagonSmashedRear",
+    "original": "Smashed Wagon",
+    "translation": "损坏的旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashMayorStationWagonSmashedRight",
+    "original": "Smashed Wagon",
+    "translation": "损坏的旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashMayorTaxi",
+    "original": "Dash Mayor",
+    "translation": "飞驰 市长",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashNavajoP",
+    "original": "Dash Navajo",
+    "translation": "飞驰 纳瓦霍",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashNavajoW",
+    "original": "Dash Navajo",
+    "translation": "飞驰 纳瓦霍",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashNoble",
+    "original": "Dash Noble",
+    "translation": "飞驰 贵族",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashOhio",
+    "original": "Dash Ohio",
+    "translation": "飞驰 俄亥俄",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashPhoenix",
+    "original": "Dash Phoenix",
+    "translation": "飞驰 凤凰",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashPhoenix75",
+    "original": "Dash Phoenix",
+    "translation": "飞驰 凤凰",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashPhoenix75JP",
+    "original": "Dash Phoenix (Joshua Punkhead)",
+    "translation": "飞驰 凤凰 (约书亚・庞克黑德)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashPhoenix80",
+    "original": "Dash Phoenix",
+    "translation": "飞驰 凤凰",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashPhoenix80SmashedFront",
+    "original": "Dash Phoenix",
+    "translation": "飞驰 凤凰",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashPhoenixBandit",
+    "original": "Dash Bandit",
+    "translation": "飞驰 强盗",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashPiranha",
+    "original": "Dash Piranha",
+    "translation": "飞驰 食人鱼",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashPrince",
+    "original": "Dash Prince",
+    "translation": "飞驰 公主",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashPrinceBluesmobile",
+    "original": "Dash Prince (Brotherhood vessel)",
+    "translation": "飞驰 公主 (兄弟会)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashRancherCabrio",
+    "original": "Dash Rancher",
+    "translation": "飞驰 牧场主",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashRancherCustom",
+    "original": "Dash Rancher",
+    "translation": "飞驰 牧场主",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashRancherDinoPark",
+    "original": "Dash Rancher",
+    "translation": "飞驰 牧场主",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashRancherMail",
+    "original": "Dash Rancher",
+    "translation": "飞驰 牧场主",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashRancherRanger",
+    "original": "Dash Rancher",
+    "translation": "飞驰 牧场主",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashRapier",
+    "original": "Dash Rapier",
+    "translation": "飞驰 穿刺者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashRapierDetective",
+    "original": "Dash Rapier Detective",
+    "translation": "飞驰 穿刺者 侦探",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashRapierLimo",
+    "original": "Dash Rapier Limo",
+    "translation": "飞驰 穿刺者 礼宾车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashRapierSmashedFront",
+    "original": "Smashed Sedan",
+    "translation": "损坏的轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashRapierSmashedLeft",
+    "original": "Smashed Sedan",
+    "translation": "损坏的轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashRapierSmashedRear",
+    "original": "Smashed Sedan",
+    "translation": "损坏的轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashRapierSmashedRight",
+    "original": "Smashed Sedan",
+    "translation": "损坏的轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashRoyal",
+    "original": "Dash Royal",
+    "translation": "飞驰 皇家",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashRoyalGrand",
+    "original": "Dash Royal NRG",
+    "translation": "飞驰 皇家 NRG",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashRunner",
+    "original": "Dash Runner",
+    "translation": "飞驰 跑者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashRunnerGeneral",
+    "original": "Dash Runner General",
+    "translation": "飞驰 跑者将军",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashTornado",
+    "original": "Dash Tornado",
+    "translation": "飞驰 龙卷风",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashVan70",
+    "original": "Dash D100",
+    "translation": "飞驰 D100",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDashVan70Riddle",
+    "original": "Dash D100 Riddle Solvers",
+    "translation": "飞驰 D100 谜题解决者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDualTrailer",
+    "original": "Trailer",
+    "translation": "拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkDualTrailerCover",
+    "original": "Trailer",
+    "translation": "拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkF150BoxFlatbed",
+    "original": "Franklin 350 Flatbed",
+    "translation": "富兰克林 350 平板车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkF150BoxFlatbedPublicWorks",
+    "original": "Franklin 350 Flatbed",
+    "translation": "富兰克林 350 平板车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkF150Utility",
+    "original": "Franklin 350 Utility",
+    "translation": "富兰克林 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkF150UtilityAirport",
+    "original": "Franklin 350 Utility",
+    "translation": "富兰克林 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkF150UtilityBulletinPD",
+    "original": "Franklin 350 Utility",
+    "translation": "富兰克林 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkF150UtilityFire",
+    "original": "Franklin 350 Utility",
+    "translation": "富兰克林 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkF150UtilityIrvingtonSpeedway",
+    "original": "Franklin 350 Utility",
+    "translation": "富兰克林 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkF150UtilityKSTPD",
+    "original": "Franklin 350 Utility",
+    "translation": "富兰克林 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkF150UtilityLVPD",
+    "original": "Franklin 350 Utility",
+    "translation": "富兰克林 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkF150UtilityMoore",
+    "original": "Franklin 350 Utility",
+    "translation": "富兰克林 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkF150UtilityMuldPD",
+    "original": "Franklin 350 Utility",
+    "translation": "富兰克林 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkF150UtilityNewCoalfieldMechanic",
+    "original": "Franklin 350 Utility",
+    "translation": "富兰克林 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkF150UtilityPublicWorks",
+    "original": "Franklin 350 Utility",
+    "translation": "富兰克林 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkF150UtilityRanger",
+    "original": "Franklin 350 Utility",
+    "translation": "富兰克林 350 实用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkF350BoxAmbulance",
+    "original": "Franklin 350 Box Ambulance",
+    "translation": "富兰克林 350 箱式救护车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkF350BoxCUCV",
+    "original": "Franklin 350 Box CUCV Ambulance",
+    "translation": "富兰克林 350 箱式 CUCV 救护车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkF350BoxSwat",
+    "original": "Franklin 350 Box SWAT",
+    "translation": "富兰克林 350 箱式 SWAT",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkF350BoxUmoveit",
+    "original": "Franklin 350 Box",
+    "translation": "富兰克林 350 箱式货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFVan",
+    "original": "Franklin Valuline",
+    "translation": "富兰克林 价值线",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFVan6Seats",
+    "original": "Franklin Valuline",
+    "translation": "富兰克林 瓦卢林",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFVanCargo",
+    "original": "Franklin Valuline",
+    "translation": "富兰克林 瓦卢林",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFVanMultivan",
+    "original": "Franklin Valuline",
+    "translation": "富兰克林 瓦卢林",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFVanSpiffo",
+    "original": "Franklin Valuline",
+    "translation": "富兰克林 瓦卢林",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFireTruckFlatLadder",
+    "original": "Dash Laddertruck",
+    "translation": "飞驰 云梯车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFireTruckFlatPumper",
+    "original": "Dash Pumpertruck",
+    "translation": "飞驰 泵车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFireTruckFlatSemi",
+    "original": "Dash Firemaster",
+    "translation": "飞驰 消防大师",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklin150FPickupMedium",
+    "original": "Franklin 150",
+    "translation": "富兰克林 150",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklin150FPickupReg",
+    "original": "Franklin 150",
+    "translation": "富兰克林 150",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklin150FWagonMedium",
+    "original": "Franklin 150",
+    "translation": "富兰克林 150",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklin150van",
+    "original": "Franklin 150",
+    "translation": "富兰克林 150",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklin250FPickupCrewLong",
+    "original": "Franklin 250",
+    "translation": "富兰克林 250",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklin250FPickupWagonLong",
+    "original": "Franklin 250",
+    "translation": "富兰克林 250",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklin250FWagonLong",
+    "original": "Franklin 250",
+    "translation": "富兰克林 250",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklin350FPickupCrewLong",
+    "original": "Franklin 350",
+    "translation": "富兰克林 350",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklin350FWagonLong",
+    "original": "Franklin 350",
+    "translation": "富兰克林 350",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinBankTruck",
+    "original": "Franklin Protector F4700",
+    "translation": "富兰克林 保护者 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinGalloper",
+    "original": "Franklin Galloper",
+    "translation": "富兰克林 疾驰者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinGalloperFire",
+    "original": "Franklin Galloper",
+    "translation": "富兰克林 疾驰者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinGalloperLSU",
+    "original": "LSU Franklin Galloper",
+    "translation": "富兰克林 种马 (LSU)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinGalloperMall",
+    "original": "Mall Security Franklin Galloper",
+    "translation": "富兰克林 种马 (商务)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinGalloperPolice",
+    "original": "Franklin Galloper",
+    "translation": "富兰克林 疾驰者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinGalloperPoliceBulletinSheriff",
+    "original": "Bulletin Sheriff Franklin Galloper",
+    "translation": "布勒丁郡警长 富兰克林 疾驰者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinGalloperPoliceKST",
+    "original": "State Trooper Franklin Galloper",
+    "translation": "州警 富兰克林 疾驰者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinGalloperPoliceLouisvilleCounty",
+    "original": "Louisville Police Franklin Galloper",
+    "translation": "路易斯维尔警局 富兰克林 疾驰者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinGalloperPoliceMuldraughPolice",
+    "original": "Muldraugh Police Franklin Galloper",
+    "translation": "马尔德劳警局 富兰克林 疾驰者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinGalloperPrimal",
+    "original": "Franklin Galloper Primal",
+    "translation": "富兰克林 疾驰者 原始版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinGalloperRanger",
+    "original": "Franklin Galloper",
+    "translation": "富兰克林 疾驰者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinHomelander",
+    "original": "Franklin Homelander",
+    "translation": "富兰克林 守护者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinHomelanderDetective",
+    "original": "Franklin Homelander Detective",
+    "translation": "富兰克林 守护者 侦探",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinHomelanderLimo",
+    "original": "Franklin Homelander",
+    "translation": "富兰克林 守护者 礼宾车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinHomelanderSmashedFront",
+    "original": "Smashed Sedan",
+    "translation": "损坏的轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinHomelanderSmashedLeft",
+    "original": "Smashed Sedan",
+    "translation": "损坏的轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinHomelanderSmashedRear",
+    "original": "Smashed Sedan",
+    "translation": "损坏的轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinHomelanderSmashedRight",
+    "original": "Smashed Sedan",
+    "translation": "损坏的轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinIslander",
+    "original": "Franklin Islander",
+    "translation": "富兰克林 岛民",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinPony",
+    "original": "Franklin Pony",
+    "translation": "富兰克林 小马",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinStallion",
+    "original": "Franklin Stallion",
+    "translation": "富兰克林 种马",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinStallion2",
+    "original": "Franklin Stallion",
+    "translation": "富兰克林 种马",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinStallionKing",
+    "original": "Franklin Stallion King",
+    "translation": "富兰克林 种马之王",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinStallionKing2",
+    "original": "Franklin Stallion King",
+    "translation": "富兰克林 种马之王",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinStallionKing3",
+    "original": "Franklin Stallion King",
+    "translation": "富兰克林 种马之王",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinStallionKing4",
+    "original": "Franklin Stallion King",
+    "translation": "富兰克林 种马之王",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinStallionKing5",
+    "original": "Franklin Stallion King",
+    "translation": "富兰克林 种马之王",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinStallionKingEleanor",
+    "original": "Franklin Stallion King (Eleanor)",
+    "translation": "富兰克林 种马之王 (埃莉诺)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinStallionKingFrankBullitt",
+    "original": "Franklin Stallion King (Frank Bullit)",
+    "translation": "富兰克林 种马之王 (弗兰克·布利特)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinStallionKingJohnWick",
+    "original": "Franklin Stallion King (John Wick)",
+    "translation": "富兰克林 种马之王 (约翰·威克)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinStallionKingKenMiles",
+    "original": "Franklin Stallion King (Ken Miles)",
+    "translation": "富兰克林 种马之王 (肯·迈尔斯)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinStallionKingPeterGleen",
+    "original": "Franklin Stallion King (Peter Gleen)",
+    "translation": "富兰克林 种马之王 (彼得·格伦)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinStallionKingSeanBoswell",
+    "original": "Franklin Stallion King (Sean Boswell)",
+    "translation": "富兰克林 种马之王 (肖恩·博斯韦尔)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinStallionKingTheKing",
+    "original": "Franklin Stallion King (The King)",
+    "translation": "富兰克林 种马之王 (国王)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinStallionPolice",
+    "original": "Franklin Stallion",
+    "translation": "富兰克林 种马",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinStallionPoliceLouisvillePD",
+    "original": "Louisville Police Franklin Stallion",
+    "translation": "路易斯维尔警局 富兰克林 种马",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinStallionPoliceMeadeSheriff",
+    "original": "Meade Sheriff Franklin Stallion",
+    "translation": "米德郡警长 富兰克林 种马",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinStallionPoliceWestPoint",
+    "original": "West Point Police Franklin Stallion",
+    "translation": "西点警局 富兰克林 种马",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinStallionSport",
+    "original": "Franklin Stallion",
+    "translation": "富兰克林 种马",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinSwatTruck",
+    "original": "Franklin Protector F4700",
+    "translation": "富兰克林 保护者 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinSwatTruckLouisvilleSWAT",
+    "original": "Franklin Protector F4700",
+    "translation": "富兰克林 保护者 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumph",
+    "original": "Franklin Triumph",
+    "translation": "富兰克林 凯旋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphLSU",
+    "original": "LSU Franklin Triumph",
+    "translation": "富兰克林 胜利 (LSU)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphMall",
+    "original": "Mall Security Franklin Triumph",
+    "translation": "商务 富兰克林 胜利",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphPolice",
+    "original": "Franklin Interceptor",
+    "translation": "富兰克林 拦截者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphPoliceLouisvillePD",
+    "original": "Louisville Police Franklin Triumph",
+    "translation": "路易斯维尔警局 富兰克林 凯旋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphPoliceMeadeSheriff",
+    "original": "Meade Sheriff Franklin Triumph",
+    "translation": "米德郡警长 富兰克林 凯旋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphPoliceWestPoint",
+    "original": "West Point Police Franklin Triumph",
+    "translation": "西点警局 富兰克林 凯旋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphTWD",
+    "original": "Franklin Triumph TWD",
+    "translation": "富兰克林 凯旋 TWD",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphTWD91",
+    "original": "Franklin Triumph TWD Legacy",
+    "translation": "富兰克林 凯旋 TWD 传承版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphTWD91Detective",
+    "original": "Franklin Triumph TWD Legacy Detective",
+    "translation": "富兰克林 凯旋 TWD 传承版 侦探",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphTWD91LSU",
+    "original": "LSU Franklin Triumph",
+    "translation": "富兰克林 胜利 (LSU)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphTWD91Mall",
+    "original": "Mall Security Franklin Triumph",
+    "translation": "富兰克林 胜利 (商务)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphTWD91PoliceBulletinSheriff",
+    "original": "Bulletin Sheriff Franklin Triumph TWD Legacy",
+    "translation": "布勒丁郡警长 富兰克林 凯旋 TWD 传承版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphTWD91PoliceKST",
+    "original": "State Trooper Franklin Triumph TWD Legacy",
+    "translation": "州警 富兰克林 凯旋 TWD 传承版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphTWD91PoliceLouisvilleCounty",
+    "original": "Louisville Police Franklin Triumph TWD Legacy",
+    "translation": "路易斯维尔警局 富兰克林 凯旋 TWD 传承版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphTWD91PoliceMuldraughPolice",
+    "original": "Muldraugh Police Franklin Triumph TWD Legacy",
+    "translation": "马尔德劳警局 富兰克林 凯旋 TWD 传承版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphTWDDetective",
+    "original": "Franklin Triumph TWD Detective",
+    "translation": "富兰克林 凯旋 TWD 侦探",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphTWDFire",
+    "original": "Franklin Triumph TWD",
+    "translation": "富兰克林 凯旋 TWD",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphTWDLSU",
+    "original": "LSU Franklin Triumph",
+    "translation": "富兰克林 胜利 (LSU)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphTWDMall",
+    "original": "Mall Security Franklin Triumph",
+    "translation": "富兰克林 胜利 (商务)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphTWDPolice",
+    "original": "Franklin Triumph TWD",
+    "translation": "富兰克林 凯旋 TWD",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphTWDPoliceBulletinSheriff",
+    "original": "Bulletin Sheriff Franklin Triumph TWD",
+    "translation": "布勒丁郡警长 富兰克林 凯旋 TWD",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphTWDPoliceKST",
+    "original": "State Trooper Franklin Triumph TWD",
+    "translation": "州警 富兰克林 凯旋 TWD",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphTWDPoliceLouisvilleCounty",
+    "original": "Louisville Police Franklin Triumph TWD",
+    "translation": "路易斯维尔警局 富兰克林 凯旋 TWD",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphTWDPoliceMuldraughPolice",
+    "original": "Muldraugh Police Franklin Triumph TWD",
+    "translation": "马尔德劳警局 富兰克林 凯旋 TWD",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphTWDSmashedFront",
+    "original": "Smashed Sedan",
+    "translation": "损坏的轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphTWDSmashedLeft",
+    "original": "Smashed Sedan",
+    "translation": "损坏的轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphTWDSmashedRear",
+    "original": "Smashed Sedan",
+    "translation": "损坏的轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphTWDSmashedRight",
+    "original": "Smashed Sedan",
+    "translation": "损坏的轿车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphTWDTaxi",
+    "original": "Franklin Triumph TWD",
+    "translation": "富兰克林 凯旋 TWD",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphTaxi",
+    "original": "Franklin Triumph",
+    "translation": "富兰克林 凯旋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphWagon",
+    "original": "Franklin Triumph Wagon",
+    "translation": "富兰克林 凯旋 旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphWagonLSU",
+    "original": "LSU Franklin Triumph Wagon",
+    "translation": "富兰克林 胜利 旅行车 (LSU)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTriumphWagonMall",
+    "original": "Mall Security Franklin Triumph Wagon",
+    "translation": "富兰克林 胜利 旅行车 (商务)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckBed",
+    "original": "Franklin TopBear F4700",
+    "translation": "富兰克林 托熊 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckBox",
+    "original": "Franklin TopBear F4700",
+    "translation": "富兰克林 托熊 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckBoxLectromax",
+    "original": "Franklin TopBear F4700",
+    "translation": "富兰克林 托熊 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckBus",
+    "original": "Franklin Bus F4700",
+    "translation": "富兰克林 巴士 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckBusAirport",
+    "original": "Franklin Bus F4700",
+    "translation": "富兰克林 巴士 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckBusArmy",
+    "original": "Franklin Bus F4700",
+    "translation": "富兰克林 巴士 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckBusPrison",
+    "original": "Franklin Bus F4700",
+    "translation": "富兰克林 巴士 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckCab",
+    "original": "Franklin TopBear F4700",
+    "translation": "富兰克林 托熊 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckDump",
+    "original": "Franklin TopBear F4700",
+    "translation": "富兰克林 托熊 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckDumpPublicWorks",
+    "original": "Franklin TopBear F4700 Dump",
+    "translation": "富兰克林 托比熊 F4700 (垃圾转运)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckFire",
+    "original": "Franklin Firefighter F4700",
+    "translation": "富兰克林 消防员 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckFireTanker",
+    "original": "Franklin Firefighter F4700",
+    "translation": "富兰克林 消防员 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckFlatbed",
+    "original": "Franklin TopBear F4700",
+    "translation": "富兰克林 托熊 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckFlatbedPublicWorks",
+    "original": "Franklin TopBear F4700 Flatbed",
+    "translation": "富兰克林 托比熊 F4700 (平板车)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckGarbage",
+    "original": "Franklin Trashmaster F4700",
+    "translation": "富兰克林 垃圾大王 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckMcCoy",
+    "original": "Franklin TopBear F4700 (McCoy)",
+    "translation": "富兰克林 托熊 F4700 (麦考伊)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckMil",
+    "original": "Franklin Trooper F4700",
+    "translation": "富兰克林 士兵 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckMilTankerWater",
+    "original": "Franklin Cistern F4700",
+    "translation": "富兰克林 水罐 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckPropane",
+    "original": "Franklin Gasmaster F4700",
+    "translation": "富兰克林 燃气大师 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckPropane2",
+    "original": "Franklin Gasmaster F4700",
+    "translation": "富兰克林 燃气大师 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckRV",
+    "original": "Franklin Motorhome F4700",
+    "translation": "富兰克林 房车 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckSemi",
+    "original": "Franklin TopBear F4700",
+    "translation": "富兰克林 托熊 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckSemiMadMax",
+    "original": "Franklin TopBear F4700 (Max Rockatansky)",
+    "translation": "富兰克林 托比熊 F4700 (麦克斯 洛克坦斯基)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckShort",
+    "original": "Franklin TopBear F4700",
+    "translation": "富兰克林 托熊 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckTankerFossoil",
+    "original": "Franklin Cistern F4700",
+    "translation": "富兰克林 油罐 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckTankerMil",
+    "original": "Franklin Cistern F4700",
+    "translation": "富兰克林 水罐 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckTankerSeptic",
+    "original": "Franklin Septic F4700",
+    "translation": "富兰克林 污水罐 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckTankerWater",
+    "original": "Franklin Cistern F4700",
+    "translation": "富兰克林 水罐 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckTow",
+    "original": "Franklin Towmeister F4700",
+    "translation": "富兰克林 拖车大师 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinTruckUtility",
+    "original": "Franklin Handyman F4700",
+    "translation": "富兰克林 手艺人 F4700",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFranklinVan70",
+    "original": "Chevalier Duravan",
+    "translation": "富兰克林 瓦卢林",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFreightlinerFlat",
+    "original": "Dash Highwayman",
+    "translation": "飞驰 公路行者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFreightlinerFlat2",
+    "original": "Dash Highwayman",
+    "translation": "飞驰 公路行者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFreightlinerFlatOptimus",
+    "original": "Dash Highwayman (Droid)",
+    "translation": "飞驰 公路劫匪 (多里德)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFreightlinerFlatSpiffo",
+    "original": "Dash Highwayman (Spiffo)",
+    "translation": "飞驰 公路劫匪 (斯皮福)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFreightlinerTerminatorTow",
+    "original": "Dash Highwayman Tow truck",
+    "translation": "飞驰 公路劫匪 (拖车)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkFtypeTowTruck",
+    "original": "Chevalier 150 Tow Truck",
+    "translation": "骑士 150 拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkHMMV",
+    "original": "Dash Patriot",
+    "translation": "飞驰 爱国者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkHMMV2",
+    "original": "Dash Patriot",
+    "translation": "飞驰 爱国者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkHMMV2Mil",
+    "original": "Dash Patriot",
+    "translation": "飞驰 爱国者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkHMMV3",
+    "original": "Dash Patriot",
+    "translation": "飞驰 爱国者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkHMMV3Mil",
+    "original": "Dash Patriot",
+    "translation": "飞驰 爱国者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkHMMV4",
+    "original": "Dash Patriot",
+    "translation": "飞驰 爱国者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkHMMV4Mil",
+    "original": "Dash Patriot",
+    "translation": "飞驰 爱国者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkHearse",
+    "original": "Chevalier Cerise Hearse Wagon",
+    "translation": "骑士 樱红色 灵车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkHearseGhoulbusters",
+    "original": "Dash Hellion Herse (Ghoul Stoppers)",
+    "translation": "飞驰 悍马 (食尸鬼杀手)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkLimo",
+    "original": "Limo",
+    "translation": "礼宾车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMastersonCrown",
+    "original": "Masterson Crown",
+    "translation": "马斯特森 皇冠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMastersonExpander",
+    "original": "Masterson Expander",
+    "translation": "马斯特森 扩展者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMastersonHarmony",
+    "original": "Masterson Harmony",
+    "translation": "马斯特森 和谐",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMastersonHarmonyWagon",
+    "original": "Masterson Harmony Wagon",
+    "translation": "马斯特森 和谐 旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMastersonIberiaPickup",
+    "original": "Masterson Iberia pickup",
+    "translation": "马斯特森 伊比利亚 (皮卡)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMastersonIberiaVan1",
+    "original": "Masterson Iberia wagon",
+    "translation": "马斯特森 伊比利亚 (旅行车)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMastersonIberiaVan2",
+    "original": "Masterson Iberia wagon",
+    "translation": "马斯特森 伊比利亚 (旅行车)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMastersonInitial",
+    "original": "Masterson Initial",
+    "translation": "马斯特森 初始",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMastersonInitialFuji",
+    "original": "Masterson Initial (Takumi Fujiwara)",
+    "translation": "马斯特森 始源 (藤原拓海)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMastersonLady",
+    "original": "Masterson LadyZ",
+    "translation": "马斯特森 女士Z",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMastersonLadyZ",
+    "original": "Masterson LadyZ",
+    "translation": "马斯特森 女士Z",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMastersonRice",
+    "original": "Masterson Rice",
+    "translation": "马斯特森 日产",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMastersonRotaryC",
+    "original": "Masterson Rotary C",
+    "translation": "马斯特森 转子 C",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMastersonRotaryCRyosuke",
+    "original": "Masterson Rotary C (Ryosuke Takahashi)",
+    "translation": "马斯特森 转子 C (高桥凉介)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMastersonScout4D",
+    "original": "Masterson Scout",
+    "translation": "马斯特森 侦察兵",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMastersonSensation",
+    "original": "Masterson Sensation",
+    "translation": "马斯特森 感觉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMastersonSunrise",
+    "original": "Masterson Horizon H32",
+    "translation": "马斯特森 地平线 H32",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMastersonTR2Kouki",
+    "original": "Masterson TR2",
+    "translation": "马斯特森 TR2",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMastersonTR2Zenki",
+    "original": "Masterson TR2",
+    "translation": "马斯特森 TR2",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMastersonXSR",
+    "original": "Masterson XSR",
+    "translation": "马斯特森 XSR",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMerciaLang1240",
+    "original": "Mercia Lang 1240",
+    "translation": "默西亚 朗 1240",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMerciaLang12402D",
+    "original": "Mercia Lang 1240",
+    "translation": "默西亚 朗 1240",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMerciaLang4000Cabrio",
+    "original": "Mercia Lang 4000",
+    "translation": "默西亚 朗 4000",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMerciaLangBerg",
+    "original": "Mercia Lang Berg",
+    "translation": "默西亚 朗山",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMinivan2",
+    "original": "Chevalier Lumen APV",
+    "translation": "骑士 流明 APV",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMinivanC22",
+    "original": "Masterson Vanace",
+    "translation": "马斯特森 瓦纳塞",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMinivanChev",
+    "original": "Chevalier Starvan",
+    "translation": "骑士 星际货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMinivanConvoy",
+    "original": "Dash Globetrotter",
+    "translation": "飞驰 环球旅行者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMinivanMPV",
+    "original": "Masterson MPV",
+    "translation": "马斯特森 MPV",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMinivanPrev",
+    "original": "Masterson Vapier",
+    "translation": "马斯特森 瓦皮尔",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMinivanStellaris",
+    "original": "Franklin Stellaris",
+    "translation": "富兰克林 斯特拉里斯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMinivanStellarisMail",
+    "original": "Franklin Stellaris",
+    "translation": "富兰克林 斯特拉里斯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMinivanStellarisTaxi",
+    "original": "Franklin Stellaris",
+    "translation": "富兰克林 斯特拉里斯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMinivanT3",
+    "original": "AutoWagen Vanoger",
+    "translation": "奥托瓦根 瓦诺格",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMinivanT3C",
+    "original": "AutoWagen Vanoger Westcoaster",
+    "translation": "奥托瓦根 瓦诺格 西海岸版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkMinivanTask",
+    "original": "Masterson Townquest",
+    "translation": "马斯特森 城镇探索者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkPeterbuilt",
+    "original": "Franklin Heavy Lifter",
+    "translation": "富兰克林 重型吊车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkPeterbuiltFossoil",
+    "original": "Franklin Heavy Lifter (Fossoil)",
+    "translation": "富兰克林 重型运输 (化石)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkPeterbuiltPop",
+    "original": "Franklin Heavy Lifter (Pop)",
+    "translation": "富兰克林 重型运输 (流行)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkPeterbuiltSleeper",
+    "original": "Franklin Heavy Lifter",
+    "translation": "富兰克林 重型吊车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkPeterbuiltSleeperBandit",
+    "original": "Franklin Heavy Lifter",
+    "translation": "富兰克林 重型吊车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkPeterbuiltSleeperOptimus",
+    "original": "Franklin Heavy Lifter (Droid)",
+    "translation": "富兰克林 重型运输 (机器人)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkPeterbuiltSleeperPop",
+    "original": "Franklin Heavy Lifter (Pop)",
+    "translation": "富兰克林 重型运输 (流行)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkPickUpTruck93",
+    "original": "Dash Intruder",
+    "translation": "飞驰 入侵者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkPickUpTruckPublicWorks",
+    "original": "Chevalier D6",
+    "translation": "骑士 D6",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkPickUpTruckWoodboarded",
+    "original": "Dash Hillbilly",
+    "translation": "飞驰 乡巴佬",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkPickupFranklin",
+    "original": "Franklin Raider",
+    "translation": "富兰克林 掠夺者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkRapierStationWagon",
+    "original": "Dash Rapier Station Wagon",
+    "translation": "飞驰 穿刺者 旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkRapierStationWagonSmashedFront",
+    "original": "Smashed Wagon",
+    "translation": "损坏的旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkRapierStationWagonSmashedLeft",
+    "original": "Smashed Wagon",
+    "translation": "损坏的旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkRapierStationWagonSmashedRear",
+    "original": "Smashed Wagon",
+    "translation": "损坏的旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkRapierStationWagonSmashedRight",
+    "original": "Smashed Wagon",
+    "translation": "损坏的旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkStepVanCoffe",
+    "original": "Chevalier Step Van",
+    "translation": "骑士 厢式货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkStepVanFedLog",
+    "original": "Chevalier Step Van",
+    "translation": "骑士 运输者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkStepVanHotDog",
+    "original": "Chevalier Step Van",
+    "translation": "骑士 运输者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkStepVanIceCream",
+    "original": "Chevalier Step Van",
+    "translation": "骑士 运输者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkStepVanMilk",
+    "original": "Franklin Step Van",
+    "translation": "富兰克林 运输者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkStepVanPierogi",
+    "original": "Chevalier Step Van",
+    "translation": "骑士 厢式货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkStepVanPizza",
+    "original": "Chevalier Step Van",
+    "translation": "骑士 运输者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkStepVanSwat",
+    "original": "Chevalier Step Van",
+    "translation": "骑士 运输者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkStepVanSwatLouisvilleSWAT",
+    "original": "Louisville SWAT Chevalier Step Van",
+    "translation": "路易斯维尔 SWAT 骑士 运输者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkStepVanTacoVan",
+    "original": "Chevalier Step Van",
+    "translation": "骑士 运输者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkStepVanUPZ",
+    "original": "Franklin Step Van",
+    "translation": "富兰克林 运输者",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkSuvAirportSecurity",
+    "original": "Franklin All-Terrain",
+    "translation": "富兰克林 全地形",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkSuvCustom",
+    "original": "Franklin All-Terrain",
+    "translation": "富兰克林 全地形",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkSuvDinoPark",
+    "original": "Franklin All-Terrain",
+    "translation": "富兰克林 全地形",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkSuvMeadeSheriff",
+    "original": "Meade Sheriff Franklin All-Terrain",
+    "translation": "米德郡警长 富兰克林 全地形",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkSuvPolice",
+    "original": "Franklin All-Terrain",
+    "translation": "富兰克林 全地形",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkSuvPoliceLouisvillePD",
+    "original": "Louisville Police Franklin All-Terrain",
+    "translation": "路易斯维尔警局 富兰克林 全地形",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkSuvWestPoint",
+    "original": "West Point Police Franklin All-Terrain",
+    "translation": "西点警局 富兰克林 全地形",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTractor",
+    "original": "Franklin Tractor",
+    "translation": "富兰克林 拖拉机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTractor2",
+    "original": "Dash Moose Tractor",
+    "translation": "飞驰 摩斯 拖拉机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTractor3",
+    "original": "Dash Shell Tractor",
+    "translation": "飞驰 壳牌 拖拉机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerArmyCover",
+    "original": "Army Trailer",
+    "translation": "军用拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerBoxDual",
+    "original": "Trailer",
+    "translation": "拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerBoxPoliceDual",
+    "original": "Trailer",
+    "translation": "拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerCamping",
+    "original": "Camping Trailer",
+    "translation": "露营拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerGeneratorDual",
+    "original": "Generator Trailer",
+    "translation": "发电机拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerHorseBox",
+    "original": "Horse Box Trailer",
+    "translation": "马箱拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerRegularContainer",
+    "original": "Semi Trailer",
+    "translation": "半挂车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerRegularCourtains",
+    "original": "Semi Trailer",
+    "translation": "半挂车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerRegularCourtainsBandit",
+    "original": "Semi Trailer",
+    "translation": "半挂车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerRegularCourtainsKnight",
+    "original": "Semi Trailer (Michael Knight)",
+    "translation": "半挂车 (迈克尔 奈特)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerRegularCourtainsWhite",
+    "original": "Semi Trailer",
+    "translation": "半挂车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerRegularFTSemi",
+    "original": "Tiller Trailer",
+    "translation": "起重机拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerRegularFedLog",
+    "original": "Semi Trailer",
+    "translation": "半挂车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerRegularFlatbed",
+    "original": "Semi Flatbed",
+    "translation": "平板半挂车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerRegularFlatbedBurned",
+    "original": "Destroyed Trailer",
+    "translation": "拖车 (烧毁)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerRegularFuelTanker",
+    "original": "Semi Fuel Tanker",
+    "translation": "燃油罐半挂车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerRegularFuelTankerArmy",
+    "original": "Semi Fuel Tanker (Army)",
+    "translation": "半挂式油罐车 (军用)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerRegularGigamart",
+    "original": "Semi Trailer",
+    "translation": "半挂车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerRegularPharmahung",
+    "original": "Semi Trailer",
+    "translation": "半挂车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerRegularPop",
+    "original": "Semi Trailer",
+    "translation": "半挂车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerRegularPropaneTanker",
+    "original": "Semi Propane Tanker",
+    "translation": "半挂式丙烷罐车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerRegularSpiffo",
+    "original": "Semi Trailer",
+    "translation": "半挂车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerRegularTanker",
+    "original": "Semi Tanker",
+    "translation": "油罐半挂车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerRegularUStoreIt",
+    "original": "Semi Trailer",
+    "translation": "半挂车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerRegularValutech",
+    "original": "Semi Trailer",
+    "translation": "半挂车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerRegularWaterTanker",
+    "original": "Semi Water Tanker",
+    "translation": "半挂式水罐车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerRegularWaterTankerArmy",
+    "original": "Semi Water Tanker (Army)",
+    "translation": "半挂式水罐车 (军用)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerRegularWaterTankerTainted",
+    "original": "Semi Chemical Tanker",
+    "translation": "半挂式化学品罐车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerTankMedium",
+    "original": "Small Tank Trailer",
+    "translation": "小型油罐拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerTankMediumFuel",
+    "original": "Small Fuel Tank Trailer",
+    "translation": "小型燃油罐拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerTankSmall",
+    "original": "Small Tank Trailer",
+    "translation": "小型油罐拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerTankSmallFuel",
+    "original": "Small Fuel Tank Trailer",
+    "translation": "小型燃油罐拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerTankSmallSeptic",
+    "original": "Small Septic Tank Trailer",
+    "translation": "小型污水罐拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTrailerTankSprayer",
+    "original": "Farming Tank Trailer",
+    "translation": "农用喷雾罐拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTransitBus",
+    "original": "Dash Coach",
+    "translation": "飞驰 长途客车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTriumphStationWagon",
+    "original": "Franklin Triumph TWD Station Wagon",
+    "translation": "富兰克林 凯旋 TWD 旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTriumphStationWagonSmashedFront",
+    "original": "Smashed Wagon",
+    "translation": "损坏的旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTriumphStationWagonSmashedLeft",
+    "original": "Smashed Wagon",
+    "translation": "损坏的旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTriumphStationWagonSmashedRear",
+    "original": "Smashed Wagon",
+    "translation": "损坏的旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTriumphStationWagonSmashedRight",
+    "original": "Smashed Wagon",
+    "translation": "损坏的旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTriumphStationWagonTaxi",
+    "original": "Franklin Triumph TWD Station Wagon",
+    "translation": "富兰克林 凯旋 TWD 旅行车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTriumphTWDStationWagon",
+    "original": "Franklin Triumph",
+    "translation": "富兰克林 凯旋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTriumphTWDStationWagonGriswold",
+    "original": "Wagon Queen Family Truckster",
+    "translation": "旅行皇后 家庭卡车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkTriumphTWDStationWagonTaxi",
+    "original": "Franklin Triumph",
+    "translation": "富兰克林 凯旋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkVanBox",
+    "original": "Franklin Cargo",
+    "translation": "富兰克林 货运车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkVanBoxAmbulance",
+    "original": "Franklin Box Van",
+    "translation": "富兰克林 箱型货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkVanBoxFiretruck",
+    "original": "Franklin Box Van",
+    "translation": "富兰克林 箱型货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkVanBoxSwat",
+    "original": "Franklin Box Van SWAT",
+    "translation": "富兰克林 厢式货车 (特警)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkVanBrig",
+    "original": "Chevalier Duravan Brigadier",
+    "translation": "富兰克林 瓦卢林 准将",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkVanCamper",
+    "original": "Chevalier Duravan",
+    "translation": "富兰克林 瓦卢林",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkVanGigamart",
+    "original": "Chevalier Duravan (Gigamart)",
+    "translation": "骑士 坚定 (G家)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkVanMcCoy",
+    "original": "Chevalier Duravan",
+    "translation": "富兰克林 瓦卢林",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkVanMultivan",
+    "original": "Chevalier Duravan",
+    "translation": "富兰克林 瓦卢林",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkVanMultivanPayday",
+    "original": "Suspicious van",
+    "translation": "可疑货车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkVanPolice",
+    "original": "Chevalier Duravan",
+    "translation": "富兰克林 瓦卢林",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkVanPoliceLouisvillePD",
+    "original": "Louisville Police Chevalier Duravan",
+    "translation": "路易斯维尔警局 富兰克林 瓦卢林",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkVanPoliceMeadeSheriff",
+    "original": "Meade Sheriff Chevalier Duravan",
+    "translation": "米德郡警长 富兰克林 瓦卢林",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkVanPoliceWestPoint",
+    "original": "Chevalier Duravan",
+    "translation": "富兰克林 瓦卢林",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkVanPublicWorks",
+    "original": "Chevalier Duravan",
+    "translation": "骑士 坚定",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkVanSeatsTaxi",
+    "original": "Chevalier Duravan",
+    "translation": "富兰克林 瓦卢林",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkVanZSquad",
+    "original": "Chevalier Duravan (Z-Squad)",
+    "translation": "富兰克林 瓦卢林 (Z小队)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNamepzkVanilaVanAmbulance",
+    "original": "Chevalier Duravan Ambulance",
+    "translation": "富兰克林 瓦卢林 救护车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePart10000WaterTruckTank",
+    "original": "Water Tank",
+    "translation": "水箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePart1500WaterTruckTankTainted",
+    "original": "Septic Tank",
+    "translation": "污水箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePart3000PropaneTruckTank",
+    "original": "Propane Storage Tank",
+    "translation": "丙烷储罐",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePart3000WaterTruckTank",
+    "original": "Water Tank",
+    "translation": "水箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePart3000WaterTruckTankTainted",
+    "original": "Septic Tank",
+    "translation": "污水箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePart500FuelTruckTank",
+    "original": "Fuel Storage Tank",
+    "translation": "燃油储罐",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePart500PropaneTruckTank",
+    "original": "Propane Storage Tank",
+    "translation": "丙烷储罐",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCarFieldOven",
+    "original": "Wood Oven",
+    "translation": "木制烤炉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCarFreezer",
+    "original": "Freezer",
+    "translation": "冰柜",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCarOven",
+    "original": "Electric Grill",
+    "translation": "电烤炉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartOvenFireplace",
+    "original": "Oven Fireplace",
+    "translation": "烤炉壁炉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartRS_WaterFilter",
+    "original": "Water Filter",
+    "translation": "净水器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartpzkCabinTruckCompartment",
+    "original": "Compartment",
+    "translation": "隔间",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartpzkFranklinTruckMil_Tarp",
+    "original": "Tarp",
+    "translation": "防水布",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartpzkPickupWoodboards",
+    "original": "Pickup Woodboards",
+    "translation": "木材运输 皮卡",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartpzkSpareWheel",
+    "original": "Spare wheel",
+    "translation": "备用轮胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartpzkSpareWheelHood",
+    "original": "Front spare wheel",
+    "translation": "前置备胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_ContainerCapacity_Water",
+    "original": "Water: %1",
+    "translation": "水: %1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Vehicle_ContainerCapacity_WaterTainted",
+    "original": "Tainted water: %1",
+    "translation": "污染的水: %1",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATAPZKTuningMag",
+    "original": "Magazine «Autotsar Tuning Atelier - PZK Models»",
+    "translation": "杂志: Autotsar 改装工作室 - PZK 模型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Autotsar.ATA_PZK_Models_TuningMag",
+    "original": "Magazine «Autotsar Tuning Atelier - PZK Models»",
+    "translation": "杂志: Autotsar 改装工作室 - PZK 模型",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.10000_Water_Tank1",
+    "original": "Water Tank",
+    "translation": "水箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.10000_Water_Tank2",
+    "original": "Water Tank",
+    "translation": "水箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.10000_Water_Tank3",
+    "original": "Water Tank",
+    "translation": "水箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.1000PropaneTank1",
+    "original": "Propane Storage Tank",
+    "translation": "丙烷储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.1000PropaneTank2",
+    "original": "Propane Storage Tank",
+    "translation": "丙烷储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.1000PropaneTank3",
+    "original": "PropaneStorage Tank",
+    "translation": "丙烷储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.1000PropaneTank8",
+    "original": "PropaneStorage Tank",
+    "translation": "丙烷储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.1000Tank1",
+    "original": "Storage Tank",
+    "translation": "储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.1000Tank2",
+    "original": "Storage Tank",
+    "translation": "储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.1000Tank3",
+    "original": "Storage Tank",
+    "translation": "储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.1000Tank8",
+    "original": "Storage Tank",
+    "translation": "储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.1500_Water_Tank1",
+    "original": "Water Tank",
+    "translation": "水箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.1500_Water_Tank2",
+    "original": "Water Tank",
+    "translation": "水箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.1500_Water_Tank3",
+    "original": "Water Tank",
+    "translation": "水箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.1500_Water_Tank_Tainted1",
+    "original": "Septic Tank",
+    "translation": "污水箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.1500_Water_Tank_Tainted2",
+    "original": "Septic Tank",
+    "translation": "污水箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.1500_Water_Tank_Tainted3",
+    "original": "Septic Tank",
+    "translation": "污水箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.250PropaneTank1",
+    "original": "Propane Storage Tank",
+    "translation": "丙烷储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.250PropaneTank2",
+    "original": "Propane Storage Tank",
+    "translation": "丙烷储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.250PropaneTank3",
+    "original": "Propane Storage Tank",
+    "translation": "丙烷储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.250PropaneTank8",
+    "original": "Propane Storage Tank",
+    "translation": "丙烷储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.250Tank1",
+    "original": "Storage Tank",
+    "translation": "储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.250Tank2",
+    "original": "Storage Tank",
+    "translation": "储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.250Tank3",
+    "original": "Storage Tank",
+    "translation": "储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.250Tank8",
+    "original": "Storage Tank",
+    "translation": "储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.3000PropaneTank1",
+    "original": "PropaneStorage Tank",
+    "translation": "丙烷罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.3000PropaneTank2",
+    "original": "PropaneStorage Tank",
+    "translation": "丙烷罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.3000PropaneTank3",
+    "original": "PropaneStorage Tank",
+    "translation": "丙烷罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.3000_Water_Tank1",
+    "original": "Water Tank",
+    "translation": "水箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.3000_Water_Tank2",
+    "original": "Water Tank",
+    "translation": "水箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.3000_Water_Tank3",
+    "original": "Water Tank",
+    "translation": "水箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.3000_Water_Tank_Tainted1",
+    "original": "Septic Tank",
+    "translation": "污水箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.3000_Water_Tank_Tainted2",
+    "original": "Septic Tank",
+    "translation": "污水箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.3000_Water_Tank_Tainted3",
+    "original": "Septic Tank",
+    "translation": "污水箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.500PropaneTank1",
+    "original": "Propane Storage Tank",
+    "translation": "丙烷储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.500PropaneTank2",
+    "original": "Propane Storage Tank",
+    "translation": "丙烷储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.500PropaneTank3",
+    "original": "Propane Storage Tank",
+    "translation": "丙烷储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.500PropaneTank8",
+    "original": "Propane Storage Tank",
+    "translation": "丙烷储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.500Tank1",
+    "original": "Storage Tank",
+    "translation": "储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.500Tank2",
+    "original": "Storage Tank",
+    "translation": "储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.500Tank3",
+    "original": "Storage Tank",
+    "translation": "储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.500Tank8",
+    "original": "Storage Tank",
+    "translation": "储罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PropaneTank",
+    "original": "Propane Tank",
+    "translation": "丙烷罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PropaneTankEmpty",
+    "original": "Empty Propane Tank",
+    "translation": "丙烷罐 (空)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RS_WaterFilter",
+    "original": "Water Filter",
+    "translation": "净水器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.pzk250_Water_Tank1",
+    "original": "Water Storage Tank",
+    "translation": "水罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.pzk250_Water_Tank2",
+    "original": "Water Storage Tank",
+    "translation": "水罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.pzk250_Water_Tank3",
+    "original": "Water Storage Tank",
+    "translation": "水罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.pzk250_Water_Tank_Tainted1",
+    "original": "Water Storage Tank",
+    "translation": "水罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.pzk250_Water_Tank_Tainted2",
+    "original": "Water Storage Tank",
+    "translation": "水罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.pzk250_Water_Tank_Tainted3",
+    "original": "Water Storage Tank",
+    "translation": "水罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.pzk500_Water_Tank1",
+    "original": "Water Storage Tank",
+    "translation": "水罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.pzk500_Water_Tank2",
+    "original": "Water Storage Tank",
+    "translation": "水罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.pzk500_Water_Tank3",
+    "original": "Water Storage Tank",
+    "translation": "水罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.pzk500_Water_Tank_Tainted1",
+    "original": "Water Storage Tank",
+    "translation": "水罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.pzk500_Water_Tank_Tainted2",
+    "original": "Water Storage Tank",
+    "translation": "水罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.pzk500_Water_Tank_Tainted3",
+    "original": "Water Storage Tank",
+    "translation": "水罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.pzkTruckSideWoodboards2",
+    "original": "Truck Side Woodboards",
+    "translation": "卡车侧边板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.pzkTruckTarp2",
+    "original": "Truck Tarp",
+    "translation": "卡车篷布",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ATAPZKTuningMag",
+    "original": "PZK Tuning",
+    "translation": "PZK 改装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ATA_PZK_Models_TuningMag",
+    "original": "PZK Tuning",
+    "translation": "PZK 改装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DestroyTruckSideWoodboards",
+    "original": "Destroy Truck Side Woodboards",
+    "translation": "损坏的卡车侧边板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeTruckSideWoodboards",
+    "original": "Make Truck Side Woodboards",
+    "translation": "制作卡车侧边板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeTruckTarpBedCover",
+    "original": "Make Truck Tarp Bed Cover",
+    "translation": "制作卡车防水布车床罩",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SplitTruckTarpBedCover",
+    "original": "Recycle Truck Tarp Bed Cover",
+    "translation": "回收卡车防水布车床罩",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_ATA_PZK_Models_TuningMag",
+    "original": "After reading this issue, you will get basic tuning knowledge and learn how to<br>create protection for PZK Models",
+    "translation": "阅读本期杂志后,您将获得基础的改装知识,并学会如何为 PZK 模型制作防护装置.",
+    "stage": 1
+  },
+  {
+    "key": "UI_News_Anim3",
+    "original": "<LINE> <LINE> <H1> Support the Modders Who Keep Project Zomboid Alive! <LINE> <TEXT> <LINE> <IMAGECENTRE:media/ui/uiWeNeedYouPZK.png> <LINE><LINE><SIZE:large> <RGB:0.8,0.8,0.0> Behind every line of code, every detailed mechanic, model, texture and every immersive feature in the PZK VLC mod lies countless hours of dedication, creativity, and hard work from passionate modders. These mods are freely available to the community—but their creation is anything but free in time, effort, or energy. Yet, despite their efforts, there's no system ensuring sustainable profits for them. <LINE><LINE> <SIZE:large> <RGB:0.8,0.8,0.0> If you enjoy what this mod adds to your Project Zomboid experience, consider supporting the people directly through donations on their mod pages on Steam. Your donations help them keep developing, stay motivated, and continue pushing the boundaries of what’s possible in the game we all love. Every contribution helps them keep creating and improving the content that makes PZ even better. <LINE><LINE><CENTRE> <SIZE:large> <RGB:0.8,0.8,0.8> The PZK Team <LINE> <IMAGECENTRE:media/ui/PZK.png> <LINE><LINE> ",
+    "translation": "<LINE> <LINE> <H1> Support the Modders Who Keep Project Zomboid Alive! <LINE> <TEXT> <LINE> <IMAGECENTRE:media/ui/uiWeNeedYouPZK.png> <LINE><LINE><SIZE:large> <RGB:0.8,0.8,0.0> Behind every line of code, every detailed mechanic, model, texture and every immersive feature in the PZK VLC mod lies countless hours of dedication, creativity, and hard work from passionate modders. These mods are freely available to the community—but their creation is anything but free in time, effort, or energy. Yet, despite their efforts, there's no system ensuring sustainable profits for them. <LINE><LINE> <SIZE:large> <RGB:0.8,0.8,0.0> If you enjoy what this mod adds to your Project Zomboid experience, consider supporting the people directly through donations on their mod pages on Steam. Your donations help them keep developing, stay motivated, and continue pushing the boundaries of what’s possible in the game we all love. Every contribution helps them keep creating and improving the content that makes PZ even better. <LINE><LINE><CENTRE> <SIZE:large> <RGB:0.8,0.8,0.8> The PZK Team <LINE> <IMAGECENTRE:media/ui/PZK.png> <LINE><LINE> ",
+    "stage": 1
+  },
+  {
+    "key": "UI_Text_Towing_attach",
+    "original": "Attach",
+    "translation": "连接",
+    "stage": 1
+  },
+  {
+    "key": "UI_Text_Towing_byHook",
+    "original": "By Hook",
+    "translation": "通过挂钩",
+    "stage": 1
+  },
+  {
+    "key": "UI_Text_Towing_detach",
+    "original": "Detach",
+    "translation": "断开",
+    "stage": 1
+  },
+  {
+    "key": "UI_Text_Towing_flip",
+    "original": "Flip Over",
+    "translation": "翻转",
+    "stage": 1
+  },
+  {
+    "key": "UI_Text_Towing_heightdown",
+    "original": "Decrease Towing Height",
+    "translation": "降低拖拽高度",
+    "stage": 1
+  },
+  {
+    "key": "UI_Text_Towing_heightmax",
+    "original": "Towing Height at Maximum",
+    "translation": "拖拽高度为最大值",
+    "stage": 1
+  },
+  {
+    "key": "UI_Text_Towing_heightmenu",
+    "original": "Towing Height Menu",
+    "translation": "拖拽高度菜单",
+    "stage": 1
+  },
+  {
+    "key": "UI_Text_Towing_heightmin",
+    "original": "Towing Height at Minimum",
+    "translation": "拖拽高度为最小值",
+    "stage": 1
+  },
+  {
+    "key": "UI_Text_Towing_heightup",
+    "original": "Increase Towing Height",
+    "translation": "增加拖拽高度",
+    "stage": 1
+  },
+  {
+    "key": "UI_Text_Towing_noAviableVehicles",
+    "original": "No vehicles for attach<br>or can't attach",
+    "translation": "没有可连接的车辆<br>或无法连接",
+    "stage": 1
+  },
+  {
+    "key": "UI_Text_Towing_trailer",
+    "original": "Trailer",
+    "translation": "拖车",
+    "stage": 1
+  },
+  {
+    "key": "UI_Text_Towing_deattach",
+    "original": "======Original Text Missing====",
+    "translation": "解除连接",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehiclePart250FuelTruckTank",
+    "original": "======Original Text Missing====",
+    "translation": "燃油储罐",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehiclePart1000FuelTruckTank",
+    "original": "======Original Text Missing====",
+    "translation": "燃油储罐",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehiclePart250PropaneTruckTank",
+    "original": "======Original Text Missing====",
+    "translation": "丙烷储罐",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehiclePart1000PropaneTruckTank",
+    "original": "======Original Text Missing====",
+    "translation": "丙烷储罐",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehiclePart1500WaterTruckTank",
+    "original": "======Original Text Missing====",
+    "translation": "水箱",
+    "stage": 2
+  }
+]

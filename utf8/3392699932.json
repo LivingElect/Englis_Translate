@@ -1,0 +1,464 @@
+[
+  {
+    "key": "IGUI_AutoLoot_ActiveOnContainer",
+    "original": "Container Auto Loot Active",
+    "translation": "容器自动拾取：开启",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AutoLoot_CustomFilter",
+    "original": "- Custom Filter -",
+    "translation": "- 编辑筛选器 -",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AutoLoot_Filter",
+    "original": "Filter",
+    "translation": "筛选器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AutoLoot_Filter_Tooltip",
+    "original": "Container will receive only items from selected categories, if any is selected.",
+    "translation": "设置后，此容器将只接收来自选定类别的物品。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AutoLoot_InhibitedOnContainer",
+    "original": "Container Auto Loot Inhibited",
+    "translation": "容器自动拾取：关闭",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AutoLoot_Item",
+    "original": "Auto Loot Item Type",
+    "translation": "自动拾取物品类别",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AutoLoot_Item_Tooltip",
+    "original": "Allows to add/remove that item type to Auto Loot.",
+    "translation": "将该物品类别添加或移出自动拾取列表。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AutoLoot_ManualPriorityMenu",
+    "original": "Auto Loot Priority",
+    "translation": "设置拾取优先级",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AutoLoot_NoFilter",
+    "original": "<-- No Filter -->",
+    "translation": "<-- 无筛选 -->",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AutoLoot_OnContainer_Tooltip",
+    "original": "Decides whether that container will be looted to/from or not.",
+    "translation": "设置此容器是否参与自动拾取。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AutoLoot_Priority_Tooltip",
+    "original": "Allows to choose manualy a priority for that container.",
+    "translation": "为该容器手动设置一个拾取优先级。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_AutoLootPriority",
+    "original": "%1",
+    "translation": "%1",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoLoot",
+    "original": "Mod Auto Loot",
+    "translation": "自动拾取模组",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoLoot_ContextualAddRemove",
+    "original": "Context Selection",
+    "translation": "右键菜单 - 添加/移除类别",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoLoot_ContextualAddRemove_tooltip",
+    "original": "Context menu allows to add/remove an item type.",
+    "translation": "允许在右键菜单中添加或移除物品类别。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoLoot_ContextualBagFilter",
+    "original": "Context Bag Filter",
+    "translation": "右键菜单 - 容器筛选",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoLoot_ContextualBagFilter_tooltip",
+    "original": "Context menu allows to filter what item category is allowed in each bag.",
+    "translation": "允许在右键菜单中为每个容器设置可拾取的物品类别。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoLoot_ContextualInhibiter",
+    "original": "Context Inhibiter",
+    "translation": "右键菜单 - 禁用拾取",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoLoot_ContextualInhibiter_tooltip",
+    "original": "Context menu allows to inhibit any kind of container.",
+    "translation": "允许在右键菜单中禁用任何容器的自动拾取功能。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoLoot_ContextualPriority",
+    "original": "Context Bag Priority",
+    "translation": "右键菜单 - 容器优先级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoLoot_ContextualPriority_tooltip",
+    "original": "Context menu allows set a priority for each bag.",
+    "translation": "允许在右键菜单中为每个容器设置优先级。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoLoot_LootMode",
+    "original": "Loot Mode",
+    "translation": "拾取模式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoLoot_LootMode_option1",
+    "original": "Mod Options client selection (Default)",
+    "translation": "由客户端“模组选项”决定 (默认)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoLoot_LootMode_option2",
+    "original": "Auto Loot",
+    "translation": "自动拾取",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoLoot_LootMode_option3",
+    "original": "Auto Drop",
+    "translation": "自动丢弃",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoLoot_LootMode_option4",
+    "original": "Instant Loot",
+    "translation": "立即拾取",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AutoLoot_LootMode_tooltip",
+    "original": "Allows to override Mod Options client selection",
+    "translation": "强制覆盖所有玩家的客户端“模组选项”设置。",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_DisplayLootIcon",
+    "original": "Display loot icon",
+    "translation": "显示拾取物图标",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_DisplayLootIcon_16",
+    "original": "Icon Size = 16",
+    "translation": "图标尺寸 = 16",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_DisplayLootIcon_24",
+    "original": "Icon Size = 24",
+    "translation": "图标尺寸 = 24",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_DisplayLootIcon_32",
+    "original": "Icon Size = 32",
+    "translation": "图标尺寸 = 32",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_DisplayLootIcon_40",
+    "original": "Icon Size = 40",
+    "translation": "图标尺寸 = 40",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_DisplayLootIcon_48",
+    "original": "Icon Size = 48",
+    "translation": "图标尺寸 = 48",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_DisplayLootIcon_56",
+    "original": "Icon Size = 56",
+    "translation": "图标尺寸 = 56",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_DisplayLootIcon_64",
+    "original": "Icon Size = 64",
+    "translation": "图标尺寸 = 64",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_DisplayLootIcon_off",
+    "original": "No icon",
+    "translation": "不显示",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_IncludeAnnotatedMaps",
+    "original": "Include Annotated Maps",
+    "translation": "拾取带注释的地图",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_IncludeBroken",
+    "original": "Include Broken Items",
+    "translation": "拾取损坏物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_IncludeRotten",
+    "original": "Include Rotten Items",
+    "translation": "拾取腐烂食物",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_Inventory_Off",
+    "original": "Auto Loot OFF",
+    "translation": "自动拾取：关",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_Inventory_On",
+    "original": "Auto Loot ON ",
+    "translation": "自动拾取：开",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_LootMode",
+    "original": "Loot Mode",
+    "translation": "拾取模式",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_Looting_Items",
+    "original": "Looting Items",
+    "translation": "自动拾取列表",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_ModeDropDown_1",
+    "original": "Auto Drop",
+    "translation": "自动丢弃",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_ModeDropDown_2",
+    "original": "Auto Loot",
+    "translation": "自动拾取",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_ModeDropDown_3",
+    "original": "Instant Loot",
+    "translation": "立即拾取",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_Not_Looting_Items",
+    "original": "Not Looting Items",
+    "translation": "不拾取列表",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_OverweightMode",
+    "original": "In case of overweight",
+    "translation": "超重时处理方式",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_PerfMode",
+    "original": "Quality / Performance balance",
+    "translation": "性能/扫描频率",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_PlunderBags",
+    "original": "Plunder Bags",
+    "translation": "搜刮容器",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_PlunderDeadCorpses",
+    "original": "Plunder Dead Corpses",
+    "translation": "搜刮尸体",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_PlunderFurniture",
+    "original": "Plunder Furniture",
+    "translation": "搜刮家具",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_PlunderGround",
+    "original": "Plunder Ground",
+    "translation": "拾取地面物品",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_PlunderVehicles",
+    "original": "Plunder Vehicles",
+    "translation": "搜刮车辆",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_StoreAll",
+    "original": "Store All",
+    "translation": "全部存放",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_Tooltip_DisplayLootIcon",
+    "original": "Select a display of the item you just looted.",
+    "translation": "在屏幕上显示最近自动拾取的物品图标。",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_Tooltip_IncludeAnnotatedMaps",
+    "original": "Includes both humanly and generated annotated maps.",
+    "translation": "拾取所有带注释的地图，包括系统生成和玩家绘制的。",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_Tooltip_IncludeBroken",
+    "original": "Broken objects are included.",
+    "translation": "开启后，也会自动拾取状态为损坏的物品。",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_Tooltip_IncludeRotten",
+    "original": "Rotten objects are included.",
+    "translation": "开启后，也会自动拾取已经腐烂的食物。",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_Tooltip_LootMode",
+    "original": "Select wether loots will drop(messy), be grabbed(this is the way) or be instantly grabbed(cheatin'). Auto Loot is always active in multiplayer.",
+    "translation": "选择拾取方式：将物品丢到地上 (自动丢弃) 、需要时间的拾取 (自动拾取) 或无时间的拾取 (立即拾取) 。联机模式下始终为“自动拾取”。",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_Tooltip_OverweightMode",
+    "original": "Accept overweighting at your own peril",
+    "translation": "超重时仍继续拾取物品，可能会带来严重后果。",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_Tooltip_PerfMode",
+    "original": "Delay min between consecutive search (ms)",
+    "translation": "模组扫描附近物品的最小时间间隔 (毫秒) ，数值越低扫描越快，但更消耗性能。",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_Tooltip_PlunderBags",
+    "original": "Switch 'Auto Loot OFF' before dropping your bags.",
+    "translation": "丢下背包前，请先关闭“自动拾取”。",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_Tooltip_PlunderDeadCorpses",
+    "original": "That's the point. Let this On.",
+    "translation": "这就是这模组的核心功能，建议保持开启。",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_Tooltip_PlunderFurniture",
+    "original": "Switch 'Auto Loot OFF' in your base.",
+    "translation": "在基地时，建议关闭“自动拾取”以防乱拿东西。",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_Tooltip_PlunderGround",
+    "original": "Effective only for Auto Loot and InstaLoot modes.",
+    "translation": "仅在“自动拾取”或“立即拾取”模式下生效。",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_Tooltip_PlunderVehicles",
+    "original": "Switch 'Auto Loot OFF' when you are close to your own vehicle.",
+    "translation": "靠近自己的车辆前，请先关闭“自动拾取”。",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_Tooltip_TurnOffAlarm",
+    "original": "Alarms are automatically turned off when plundered.",
+    "translation": "拾取到设定了闹钟的手表时，自动关闭闹钟。",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_TurnOffAlarm",
+    "original": "Turn Off Alarms",
+    "translation": "关闭手表闹钟",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_WeightDropDown_1",
+    "original": "Do nothing",
+    "translation": "停止拾取",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_WeightDropDown_2",
+    "original": "Unlimited overweight",
+    "translation": "继续拾取 (无限超重)",
+    "stage": 1
+  },
+  {
+    "key": "UI_AutoLoot_WeightDropDown_3",
+    "original": "Drop on ground",
+    "translation": "丢到地上",
+    "stage": 1
+  },
+  {
+    "key": "UI_Tooltip_Verbose",
+    "original": "That's usefull for debug. Performances drawback.",
+    "translation": "用于调试，可能会降低游戏性能。",
+    "stage": 1
+  },
+  {
+    "key": "UI_Verbose",
+    "original": "Verbose",
+    "translation": "调试模式",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_Auto_Loot_Config",
+    "original": "Change Configuration",
+    "translation": "打开自动拾取设置",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_Auto_Loot_Config_tooltip",
+    "original": "Press that key to change your own Auto Loot configuration.",
+    "translation": "按下此键可打开自动拾取设置菜单。",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_Auto_Loot_Toggle",
+    "original": "Toggle On / Off",
+    "translation": "开关自动拾取",
+    "stage": 1
+  }
+]

@@ -1,0 +1,2966 @@
+[
+  {
+    "key": "ContextMenu_Add_Gasoline_To_Gasoline_Storage_Tank",
+    "original": "Pour gasoline into the tank",
+    "translation": "将汽油倒入油箱",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_AirCondOff",
+    "original": "Heater control",
+    "translation": "加热器控制",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_AirCondOn",
+    "original": "Heater control",
+    "translation": "加热器控制",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_BoatAddGas",
+    "original": "Add gass",
+    "translation": "添加汽油",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_BoatCabinelightsOff",
+    "original": "Turn off the light",
+    "translation": "关灯",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_BoatCabinelightsOn",
+    "original": "Turn on the light",
+    "translation": "开灯",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_BoatHeadlightsOff",
+    "original": "Turn off the spotlights",
+    "translation": "关闭聚光灯",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_BoatHeadlightsOn",
+    "original": "Turn on the spotlights",
+    "translation": "打开聚光灯",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_BoatHotwireSkill",
+    "original": "You need keys or<br>Electrical level 1 and<br>Mechanics level 2<br>to hotwire.",
+    "translation": "你需要钥匙或<br>1级电气和<br>2级机械<br>to hotwire.",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_CantLaunchBoat",
+    "original": "It is necessary to drive<br>the trailer to the water",
+    "translation": "必须将拖车驾驶<br>到水边",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_CantLaunchVehicle",
+    "original": "Can't unload.<br>Something is in the way",
+    "translation": "无法卸载<br>有东西挡住了路",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_CantLoadBoatOntoTrailer",
+    "original": "The boat and trailer<br>must be close",
+    "translation": "船和拖车<br>必须靠近",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_CantLoadBoatOntoTrailerMan",
+    "original": "There shouldn't be any people<br>on the boat",
+    "translation": "船上不应该有人",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_CantLoadVehicleOntoTrailer",
+    "original": "There is no vehicle at<br>the behind or it is not<br>suitable for this trailer",
+    "translation": "后方没有车辆<br>或不适用于此拖车",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_CloseTent",
+    "original": "Close tent",
+    "translation": "关闭帐篷",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Close_Cabin",
+    "original": "Close cabin",
+    "translation": "关闭船舱",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Close_trunk",
+    "original": "Close trunk",
+    "translation": "关闭后备箱",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Fill_Gasoline_Storage_Tank_From_Fuel_Truck",
+    "original": "Fill Gasoline Storage Tank From Fuel Truck",
+    "translation": "从加油车注满汽油储罐",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Fill_Gasoline_Storage_Tank_From_Pump",
+    "original": "Fill Gasoline Storage Tank From Pump",
+    "translation": "从泵中填充汽油储罐",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_For_get_Gasoline_Need_Gas_Can",
+    "original": "Need a gas can",
+    "translation": "需要一个汽油罐",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_GrabTrolley",
+    "original": "Take trolley",
+    "translation": "拿去手推车",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LaunchBoat",
+    "original": "Launch boat",
+    "translation": "船舶下水",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LaunchVehicle",
+    "original": "Unload from trailer",
+    "translation": "从拖车卸载",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Lie",
+    "original": "Lie",
+    "translation": "躺",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LoadBoatOntoTrailer",
+    "original": "Load boat onto trailer",
+    "translation": "将船装载到拖车上",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LoadVehicleOntoTrailer",
+    "original": "Load on trailer",
+    "translation": "装载上拖车",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_NoSleepTooEarly_Mattress",
+    "original": "Can't get back to sleep on the mattress.<br>Try again later",
+    "translation": "无法重新睡在床垫上.<br>稍后再试",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_OnSleep",
+    "original": "Lie down",
+    "translation": "躺下",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_OpenTent",
+    "original": "Open tent",
+    "translation": "打开帐篷",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_OpenTuningMenu",
+    "original": "Modifications",
+    "translation": "改装",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Open_Cabin",
+    "original": "Unlock cabin",
+    "translation": "解锁船舱",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Open_Cabin_Force",
+    "original": "Unlock cabin<br>(with %1)",
+    "translation": "解锁船舱<br> (使用 %1)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Open_Cabin_Force_Need_Crowbar",
+    "original": "Unlock cabin<br>(need some tool or key)",
+    "translation": "解锁船舱<br> (需要一些工具或钥匙)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Open_trunk",
+    "original": "Open trunk",
+    "translation": "打开后备箱",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_PainNoSleep_Mattress",
+    "original": "Experiencing too much pain to sleep on the mattress",
+    "translation": "在床上睡觉时感到疼痛",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_PanicNoSleep_Mattress",
+    "original": "Too panicked to sleep on the mattress",
+    "translation": "太惊慌了，睡在床垫上",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Play_music",
+    "original": "Play music",
+    "translation": "播放音乐",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RemoveSail",
+    "original": "Remove sails",
+    "translation": "移除帆",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Remove_Gasoline_From_Fuel_Truck",
+    "original": "Refuel from the tank",
+    "translation": "从油箱中加油",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Remove_Gasoline_From_Gasoline_Storage_Tank",
+    "original": "Drain gasoline from tank",
+    "translation": "排出油箱中的汽油",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SetLeftSail",
+    "original": "Set staysail<br>to the left side",
+    "translation": "将支索帆<br>设置到左侧",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SetRightSail",
+    "original": "Set staysail<br>to the right side",
+    "translation": "将支索帆<br>设置在右侧",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Sit",
+    "original": "Sit",
+    "translation": "坐",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Sleep_Mattress",
+    "original": "Sleep on the mattress",
+    "translation": "睡在床垫上",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Song",
+    "original": "Song",
+    "translation": "歌曲",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Sound_carrier_not_install",
+    "original": "Sound carrier not install",
+    "translation": "声音载体未安装",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Stop_music",
+    "original": "Stop music",
+    "translation": "停止音乐",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SwimToLand",
+    "original": "Swim to land",
+    "translation": "游到陆地",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_TCConvertAppliance",
+    "original": "Make %1",
+    "translation": "制作 %1",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_TrailerSpotlightOff",
+    "original": "Turn Spotlights off",
+    "translation": "关闭聚光灯",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_TrailerSpotlightOn",
+    "original": "Turn Spotlights on",
+    "translation": "打开聚光灯",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Turn_On_Generator",
+    "original": "Start generator",
+    "translation": "启动发电机",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_VehicleManualStarterDamage",
+    "original": "Recoil starter not installed<br>or damaged",
+    "translation": "反冲起动器未安装<br>或损坏",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_VehicleStartEngineManual",
+    "original": "Start engine manually",
+    "translation": "手动启动引擎",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Vehicle_EGNH",
+    "original": "Write «EGNH»",
+    "translation": "编写 «EGNH»",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Vehicle_For_Smashwindow_Uninstall_Protection",
+    "original": "To break the window,<br>remove the protection.",
+    "translation": "要打破窗户,<br>移除保护.",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Vehicle_STRAYS",
+    "original": "Write «STRAYS»",
+    "translation": "涂写«STRAYS»",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Wooden_Pantone",
+    "original": "Wooden pontoon",
+    "translation": "木浮桥",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_bind_boat",
+    "original": "Bind boat",
+    "translation": "绑定船",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_cabinForceUnlock_tooBored",
+    "original": "I don't want<br>to do this now",
+    "translation": "我现在不想<br>这样做",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_cabinForceUnlock_tooTired",
+    "original": "I'm too tired<br>to open the cabin",
+    "translation": "我太累了<br>无法打开船舱",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_cabinForceUnlock_tooUnhappy",
+    "original": "I'm not in the mood<br>to do this",
+    "translation": "我没心情<br>这样做",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_set_anchor_off",
+    "original": "Raise anchor",
+    "translation": "提升锚点",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_set_anchor_on",
+    "original": "Drop anchor",
+    "translation": "放下锚",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_unbind_boat",
+    "original": "Unbind boat",
+    "translation": "解绑船",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATA2_Bullbar",
+    "original": "Bullbar",
+    "translation": "防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATA2_Bullbar_Enhanced",
+    "original": "Improved  Bullbar",
+    "translation": "强化防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATA2_Bullbar_Handmade",
+    "original": "Handmade Bullbar",
+    "translation": "手工防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATA2_Bullbar_Lethal",
+    "original": "Lethal Bullbar",
+    "translation": "致命防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATA2_Bullbar_Plow",
+    "original": "Bullbar With Plow",
+    "translation": "带犁防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATA2_Bullbar_Police",
+    "original": "Police Bullbar",
+    "translation": "警用防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATA2_Bullbar_Spiked_Plough",
+    "original": "Spiked Plough",
+    "translation": "尖刺犁",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATA2_Bumper",
+    "original": "Bumper",
+    "translation": "保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATA2_Bumper_Classic",
+    "original": "Classic Bumper",
+    "translation": "经典保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATA2_Bumper_Lethal",
+    "original": "Lethal Bumper",
+    "translation": "致命保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATA2_Bumper_Rear_Classic",
+    "original": "Classic Rear Bumper",
+    "translation": "经典后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATA2_Bumper_Rear_Handmade",
+    "original": "Handmade Rear Bumper",
+    "translation": "手工后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATA2_Bumper_Winch",
+    "original": "Winch Bumper",
+    "translation": "绞盘保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATA2_Caption_People_Inside",
+    "original": "Hood Protection 'People Inside'",
+    "translation": "引擎盖防护“内有活人”",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATA2_Spoiler",
+    "original": "Spoiler",
+    "translation": "扰流板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATA2_Spoiler_High",
+    "original": "High Spoiler",
+    "translation": "高位扰流板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATA2_Spoiler_Low",
+    "original": "Low Spoiler",
+    "translation": "低位扰流板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATA2_Spoiler_Middle",
+    "original": "Middle Spoiler",
+    "translation": "中位扰流板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BoatSeatFrontLeft",
+    "original": "Sit in the helmsman's seat",
+    "translation": "坐在舵手座上",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BoatSeatFrontRight",
+    "original": "Sit next to the helmsman",
+    "translation": "坐在舵手旁边",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BoatSeatMiddleLeft",
+    "original": "Go here",
+    "translation": "去这里",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BoatSeatMiddleRight",
+    "original": "Go here",
+    "translation": "去这里",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BoatSeatRearLeft",
+    "original": "Go here",
+    "translation": "去这里",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BoatSeatRearRight",
+    "original": "Go here",
+    "translation": "去这里",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BoatSeat_ExitToSwitch",
+    "original": "Have to get out of the boat",
+    "translation": "必须下船",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BoatSeat_Items",
+    "original": "There are objects in the aisle",
+    "translation": "过道中有物品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BoatSeat_MoveItems",
+    "original": "Items from aisle will be<br>moved to another location",
+    "translation": "过道上的物品将被<br>移动到另一个位置",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BoatSeat_Person",
+    "original": "There is a man standing here",
+    "translation": "这里站着一个人",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BoatSeat_Self",
+    "original": "You are already here",
+    "translation": "你已经在这里了",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_BoatSeat_Uninstalled",
+    "original": "Passage blocked",
+    "translation": "通道被堵",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CantRepairSails",
+    "original": "Fabric, needle, thread and Tailoring level IV required for sailing repair.",
+    "translation": "帆船修理所需的面料、针、线和裁缝等级 IV",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CloseHeadlightsPopUP",
+    "original": "Down Headlights",
+    "translation": "落下大灯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CraftCategory_Tuning",
+    "original": "Tuning",
+    "translation": "调整",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DropToWater",
+    "original": "Throw in water",
+    "translation": "投入水中",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_EAST",
+    "original": "Восток",
+    "translation": "东\\\"",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_EnterBoat",
+    "original": "Board the boat",
+    "translation": "登船",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ExitBoat",
+    "original": "Get off the boat",
+    "translation": "下船",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ExitVehicleTent",
+    "original": "Exit Tent",
+    "translation": "退出帐篷",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Exit_Boat",
+    "original": "Free swimming",
+    "translation": "自由泳",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_InfoPanel_Tuning",
+    "original": "<CENTRE> <SIZE:medium> Vehicle modification panel <LINE> <LINE> <LEFT> <SIZE:small> Or tuning panel. Here you see a list of available recipes for modifying your vehicle.<LINE> <LINE> Normally, all available recipes are always shown in this panel, but there are also recipes that do not appear here unless you fulfil some conditions. Conditions can be: you have a skill, a certain item is available, you have reached the required character level. <LINE> <LINE> Resources in your inventory are used to create items. In addition, the character takes resources from nearby containers - including from the floor. <LINE> <LINE> At this point, parts installed through the tuning menu cannot be repaired without removal, and most parts will be disassembled into parts when removed.",
+    "translation": "<CENTRE> SIZE:medium 车辆改装面板 <LINE> <LINE> <LEFT> SIZE:small 或称改装面板。在这里你可以看到改装车辆的可用配方列表。<LINE> <LINE> 通常，所有可用配方都会显示在此面板中，但也有一些配方需要满足特定条件才会出现。这些条件包括：拥有特定技能、持有特定物品，或达到所需的角色等级。<LINE> <LINE> 制作物品会消耗你物品栏中的资源。此外，角色也会从附近的容器 (包括地板上) 获取资源。<LINE> <LINE> 目前，通过改装菜单安装的零件必须先拆卸才能修理，并且大多数零件在拆卸时会被分解成零件。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Tuning",
+    "original": "Tuning",
+    "translation": "调整",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_JumpInWater",
+    "original": "Jump into water",
+    "translation": "跳入水中",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_MusicOptionsCar",
+    "original": "Cassette player",
+    "translation": "磁带播放器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_NORTH",
+    "original": "North",
+    "translation": "北",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_OpenHeadlightsPopUP",
+    "original": "Up Headlights",
+    "translation": "升起大灯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_ATA_Engine",
+    "original": "I can't get to the engine.<br>I need to remove the bullbar first",
+    "translation": "我无法查看引擎<br>我需要先移除车前杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_ATA_TentDontOpen",
+    "original": "Tent must be empty",
+    "translation": "帐篷必须是空的",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_BoatSeatBlock",
+    "original": "Can't get inside",
+    "translation": "无法进入",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_CabinIsLocked",
+    "original": "Cabin door is locked",
+    "translation": "舱门被锁",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_CabinlightDoNotWork",
+    "original": "It looks like the light isn't working",
+    "translation": "灯好像不亮了",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_CanNotSleepInMovingBoat",
+    "original": "I need to slow down the boat",
+    "translation": "我需要放慢船的速度",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_CanNotSleepInMovingCar_Mattress",
+    "original": "Stop the car first<br>to sleep in the mattress.",
+    "translation": "请先停车,才能在床垫上睡觉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_CanNotSwim",
+    "original": "I can't swim",
+    "translation": "我不会游泳",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_FloodlightsDoNotWork",
+    "original": "Spotlights don't work",
+    "translation": "聚光灯不起作用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_NoPower",
+    "original": "There is no power.",
+    "translation": "没有电源.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_PontoonNeeded",
+    "original": "Pontoon is needed here",
+    "translation": "这里需要浮桥",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_TC_need_speaker",
+    "original": "The speaker should be next to the turntable.",
+    "translation": "扬声器应该在转盘旁边",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_TRUEA_OccupiedPhrases_2",
+    "original": "Have a rest? Now it's my turn.",
+    "translation": "休息一下？现在轮到我了.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_TRUEA_OccupiedPhrases_3",
+    "original": "Give me the place, please.",
+    "translation": "请给我这个地方",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_TRUEA_OccupiedPhrases_Lie_1",
+    "original": "Why are you lying like this?",
+    "translation": "你为什么要这样撒谎?",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_TRUEA_OccupiedPhrases_Sit_1",
+    "original": "Are you on a coffee break?",
+    "translation": "你在喝咖啡吗?",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_TRUEA_bed_away_wall",
+    "original": "It is necessary to clear the passage to the bed.",
+    "translation": "必须清理通往床的通道.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_TRUEA_cant_lie",
+    "original": "It's dangerous to lie down now.",
+    "translation": "现在躺下很危险",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_TRUEA_cant_sit",
+    "original": "It's dangerous to sit now.",
+    "translation": "现在坐着很危险.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_TRUEA_cant_vehicle_smash_window",
+    "original": "I can't break a window as long as it's protected.",
+    "translation": "只要窗户受到保护，我就无法破坏它",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_TRUEA_dont_push_1",
+    "original": "Why are you pushing?",
+    "translation": "你为什么要推?",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_TRUEA_dont_push_2",
+    "original": "Don't push!",
+    "translation": "不要推!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_TRUEA_dont_push_3",
+    "original": "Let me rest!",
+    "translation": "让我休息吧!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_TRUEA_need_come_closer",
+    "original": "Need to come closer.",
+    "translation": "需要靠近一点.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RenameBoat",
+    "original": "Rename boat",
+    "translation": "重命名船",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RepairSail",
+    "original": "Sew up the sail",
+    "translation": "缝合帆",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SOUTH",
+    "original": "East",
+    "translation": "南",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SailLeft",
+    "original": "Sail to the left",
+    "translation": "向左航行",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SailRight",
+    "original": "Sail to the right",
+    "translation": "向右航行",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sleep_NotTiredEnough_Mattress",
+    "original": "Not tired enough to sleep<br>in the mattress yet.",
+    "translation": "我还不困,不想睡觉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SwimTo",
+    "original": "Swim to %1",
+    "translation": "游到 %1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SwimToLand",
+    "original": "Swim to the shore",
+    "translation": "游到岸边",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SwimToPoint",
+    "original": "Swim",
+    "translation": "游泳",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SwimUI_Title",
+    "original": "Float away",
+    "translation": "飘走",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SwimWord_Damage1",
+    "original": "I'm starting to drown. I need to rest.",
+    "translation": "我快要淹死了。我需要救援.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SwimWord_Damage2",
+    "original": "Cramp in the leg, I need to go to the shore!",
+    "translation": "腿抽筋了，我要上岸!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SwimWord_Damage3",
+    "original": "Cramp in the hand, I urgently need to go to the shore!",
+    "translation": "手抽筋了，急需上岸!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SwimWord_Damage4",
+    "original": "Stop, man! Give me a break.",
+    "translation": "停下，伙计！让我休息一下.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SwimWord_Damage5",
+    "original": "Help!!!",
+    "translation": "救命啊!!!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SwimWord_Endurance1",
+    "original": "I'm tired, I need rest",
+    "translation": "我快累死了，我需要休息",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SwimWord_Endurance2",
+    "original": "Nice to take a break",
+    "translation": "很高兴休息一下",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SwimWord_Endurance3",
+    "original": "Better to swim towards the shore",
+    "translation": "最好向岸边游",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SwimWord_Endurance4",
+    "original": "I will save my strength by swimming more slowly",
+    "translation": "我会游得慢点来节省体力",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SwimWord_Endurance5",
+    "original": "...",
+    "translation": "...",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SwimWord_LostItems1",
+    "original": "Ah, I lost my things",
+    "translation": "啊，我的东西丢了",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SwimWord_LostItems2",
+    "original": "I had to get rid of excess cargo",
+    "translation": "我必须处理掉多余的货物",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SwimWord_LostItems3",
+    "original": "Some things have gone to the bottom",
+    "translation": "有些东西已经沉到水底了",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SwitchPlace",
+    "original": "Go to..",
+    "translation": "转到..",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TC_connect_headphones",
+    "original": "Need headphones",
+    "translation": "需要耳机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TC_connect_speaker",
+    "original": "Connect speaker",
+    "translation": "连接扬声器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningCategory_Another",
+    "original": "Another",
+    "translation": "其他",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningCategory_Bags",
+    "original": "Bags",
+    "translation": "储物袋",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningCategory_Bullbars",
+    "original": "Bullbars",
+    "translation": "防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningCategory_Bumpers",
+    "original": "Bumpers",
+    "translation": "保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningCategory_General",
+    "original": "General",
+    "translation": "通用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningCategory_Installed",
+    "original": "Installed",
+    "translation": "已安装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningCategory_Protection",
+    "original": "Protection",
+    "translation": "防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningCategory_ProtectionWindow",
+    "original": "Window Protection",
+    "translation": "车窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningCategory_Storage",
+    "original": "Storage",
+    "translation": "储物",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningCategory_Trunks",
+    "original": "Trunks",
+    "translation": "行李箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningCategory_Visual",
+    "original": "Decor",
+    "translation": "装饰",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningUI_AlreadyInstall",
+    "original": "Similar item has already been installed",
+    "translation": "已安装同类物品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningUI_Condition",
+    "original": "Condition:",
+    "translation": "条件：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningUI_Install",
+    "original": "Install",
+    "translation": "安装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningUI_NeedBeEmpty",
+    "original": "Must be empty",
+    "translation": "必须清空",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningUI_NotInstall",
+    "original": "Not installed. I think someone cheated",
+    "translation": "未安装。我怀疑有人作弊了",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningUI_NotLearn",
+    "original": "Don't know the recipe",
+    "translation": "未学会该配方",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningUI_ProtectionFor",
+    "original": "Protection:",
+    "translation": "防护：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningUI_RequiredInstalled",
+    "original": "Must be installed:",
+    "translation": "需要安装：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningUI_RequiredItems",
+    "original": "Items used:",
+    "translation": "所需材料：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningUI_RequiredTools",
+    "original": "Tools required:",
+    "translation": "所需工具：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningUI_RequiredUninstalled",
+    "original": "Must be removed:",
+    "translation": "需要移除：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningUI_Result",
+    "original": "Result:",
+    "translation": "结果：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningUI_Title",
+    "original": "Vehicle modifications",
+    "translation": "车辆改装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningUI_Uninstall",
+    "original": "Uninstall",
+    "translation": "卸载",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Turn_Freezer_Off",
+    "original": "Turn off freezer",
+    "translation": "关闭冰箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Turn_Freezer_On",
+    "original": "Turn on freezer",
+    "translation": "打开冰箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Turn_Fridge_Off",
+    "original": "Turn off fridge",
+    "translation": "关闭冰箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Turn_Fridge_On",
+    "original": "Turn on fridge",
+    "translation": "打开冰箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Turn_Oven_Off",
+    "original": "Turn Oven Off",
+    "translation": "关闭烤箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Turn_Oven_On",
+    "original": "Turn Oven On",
+    "translation": "打开烤箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_UseMicrowave",
+    "original": "Use microwave",
+    "translation": "使用微波炉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_UseStove",
+    "original": "Use stove",
+    "translation": "使用炉子",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameAMC_Waverunner",
+    "original": "Yamama Waveruiner 650TL",
+    "translation": "雅马哈 破浪者 650TL",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameAMC_Waverunner_Ground",
+    "original": "Yamama Waveruiner 650TL",
+    "translation": "雅马哈 破浪者 650TL",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameAMC_bmw_classic",
+    "original": "BWM R80/7 Classic",
+    "translation": "宝马 R80/7 经典款",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameAMC_bmw_custom",
+    "original": "BWM R80/7 Custom",
+    "translation": "宝马 R80/7 改装款",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameAMC_harley",
+    "original": "Xarley-Davitsan Sportstep '86",
+    "translation": "哈雷-戴维森 运动之星 '86",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameAMC_quad",
+    "original": "Suvzuki Quadruiner",
+    "translation": "铃木 四轮全地形车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameATAArmyBus",
+    "original": "Bear Bus - Army Edition",
+    "translation": "熊熊巴士-陆军版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameATABMWe36",
+    "original": "Bumer 36E",
+    "translation": "宝马 E36",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameATABMWe36M3",
+    "original": "Bumer 36E M3",
+    "translation": "宝马 E36 M3",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameATADatsun240z",
+    "original": "Dadsun 240z",
+    "translation": "达特桑 240Z",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameATADeLorean",
+    "original": "DMG DoLorean",
+    "translation": "DMG 德罗宁",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameATADodge",
+    "original": "Dadge Steals RT Twin Turbo",
+    "translation": "道奇RT 双涡轮增压",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameATADodgePpg",
+    "original": "Dadge Steals RT Twin Turbo PPG",
+    "translation": "道奇 潜行者RT 双涡轮 [竞速]",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameATAJeepArcher",
+    "original": "Jaap Wrungel Archer",
+    "translation": "吉普牧马人-射手",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameATAJeepClassic",
+    "original": "Jaap Wrungel Classic",
+    "translation": "吉普牧马人-经典",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameATAJeepRubicon",
+    "original": "Jaap Wrungel Rubicon",
+    "translation": "吉普牧马人-卢比肯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameATAMustang66",
+    "original": "Fjord Mustard '66",
+    "translation": "66年福特野马",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameATAMustang66Custom",
+    "original": "Fjord Mustard '66",
+    "translation": "66年福特野马 [改装]",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameATAMustangClassic",
+    "original": "Fjord Mustard",
+    "translation": "福特野马",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameATAMustangPolice",
+    "original": "Fjord Mustard",
+    "translation": "福特野马",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameATAPetyarbuilt",
+    "original": "Petyarbuilt 379",
+    "translation": "彼得比尔特 379",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameATAPetyarbuiltSleeper",
+    "original": "Petyarbuilt 379",
+    "translation": "彼得比尔特 379 [卧铺版]",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameATAPetyarbuiltSleeperLong",
+    "original": "Petyarbuilt 379",
+    "translation": "彼得比尔特 379 [长卧铺版]",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameATAPrisonBus",
+    "original": "Bear Bus - Prison Edition",
+    "translation": "熊熊巴士-监狱版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameATASamaraClassic",
+    "original": "Chevalier Samara",
+    "translation": "骑士萨马拉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameATASamaraPolice",
+    "original": "Chevalier Samara",
+    "translation": "骑士萨马拉 [警用]",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameATASchoolBus",
+    "original": "Bear Bus - School Edition",
+    "translation": "熊熊巴士-学校版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameBoatMotor",
+    "original": "Powerboat",
+    "translation": "摩托艇",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameBoatMotor_Ground",
+    "original": "Powerboat",
+    "translation": "摩托艇",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameBoatSailingYacht",
+    "original": "Sailing yacht",
+    "translation": "帆船",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameBoatSailingYacht_Ground",
+    "original": "Sailing yacht",
+    "translation": "帆船",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailerAHauler",
+    "original": "Autotsar Hauler Trailer",
+    "translation": "沙皇运输拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailerAMC",
+    "original": "Autotsar Mototrailer-2M",
+    "translation": "沙皇摩托拖车-2M",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailerAMCWaverunner",
+    "original": "Autotsar Watertrailer-3M",
+    "translation": "沙皇水上摩托拖车-3M",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailerAMCWaverunnerWithBody",
+    "original": "Yamama Waveruiner 650TL",
+    "translation": "雅马哈 破浪者 650TL",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailerFirst",
+    "original": "Autotsar GNV 250",
+    "translation": "沙皇 GNV 250 拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailerForBoat",
+    "original": "Autotsar BT-13M",
+    "translation": "沙皇 BT-13M 船用拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailerGenerator",
+    "original": "Autotsar GENA-220",
+    "translation": "沙皇 GENA-220 发电机拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailerHome",
+    "original": "Autotsar iLYA-1990",
+    "translation": "沙皇 伊利亚-1990 房车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailerHomeExplorer",
+    "original": "Autotsar iLYA-1990 «Explorer»",
+    "translation": "Autotsar iLYA-1990 «探索者»",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailerHomeHartman",
+    "original": "Autotsar iLYA-1990 «Hartman»",
+    "translation": "Autotsar iLYA-1990 «哈特曼»",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailerKbac",
+    "original": "Autotsar KBAC",
+    "translation": "沙皇 格瓦斯拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailerSecond",
+    "original": "Autotsar GNV 500",
+    "translation": "沙皇 GNV 500 拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailerTSMega",
+    "original": "Autotsar - Mega Trailer",
+    "translation": "沙皇 - 巨型拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailerTSMegaAnimal",
+    "original": "Autotsar - Mega Trailer for Animals",
+    "translation": "沙皇 - 巨型运畜拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailerWithBoatMotor",
+    "original": "Autotsar BT-13M",
+    "translation": "沙皇 BT-13M 船用拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameTrailerWithBoatSailingYacht",
+    "original": "Autotsar BT-13M",
+    "translation": "沙皇 BT-13M 船用拖车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePart1000FuelTank",
+    "original": "Fuel Tank",
+    "translation": "油箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePart500FuelTank",
+    "original": "Fuel Tank",
+    "translation": "油箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2BagMotoHolsterLeft",
+    "original": "Moto Holster Left",
+    "translation": "摩托车枪套 (左)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2BagMotoHolsterRight",
+    "original": "Moto Holster Right",
+    "translation": "摩托车枪套 (右)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2BagMotoLeft",
+    "original": "Moto Bag Left",
+    "translation": "摩托车边包 (左)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2BagMotoRight",
+    "original": "Moto Bag Right",
+    "translation": "摩托车边包 (右)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2BagOnProtectionWindowFrontLeft",
+    "original": "Bag on protection (left)",
+    "translation": "防护挂袋 (左)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2BagOnProtectionWindowFrontRight",
+    "original": "Bag on protection (right)",
+    "translation": "防护挂袋 (右)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2Bullbar",
+    "original": "Bullbar",
+    "translation": "防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2Bumper",
+    "original": "Bumper",
+    "translation": "保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2HeadlightsPopUP",
+    "original": "Headlights Pop-Up",
+    "translation": "弹出式大灯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2InteractiveTrunkFront",
+    "original": "Front Trunk",
+    "translation": "前置行李箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2InteractiveTrunkRear",
+    "original": "Rear Trunk",
+    "translation": "后置行李箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2InteractiveTrunkRoofRack",
+    "original": "Roof rack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2InteractiveTrunkWheelRack",
+    "original": "Spare wheel rack",
+    "translation": "备胎架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2InteractiveTrunkWindowRearRack",
+    "original": "Rear window rack",
+    "translation": "后窗架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2LightBar",
+    "original": "Lightbar",
+    "translation": "灯条",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorFrontLeft",
+    "original": "Front left door protection",
+    "translation": "前左门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorFrontRight",
+    "original": "Front right door protection",
+    "translation": "前右门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorMiddleLeft",
+    "original": "Middle left door protection",
+    "translation": "中左门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorMiddleRight",
+    "original": "Middle right door protection",
+    "translation": "中右门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorRearLeft",
+    "original": "Rear left door protection",
+    "translation": "后左门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorRearRight",
+    "original": "Rear right door protection",
+    "translation": "后右门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorsRear",
+    "original": "Rear door protection",
+    "translation": "后车门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionFrontLeftWheel",
+    "original": "Front Left Wheel Protection",
+    "translation": "前左轮防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionFrontRightWheel",
+    "original": "Front Right Wheel Protection",
+    "translation": "前右轮防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionFrontWheels",
+    "original": "Front Wheels Protection",
+    "translation": "前轮防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionGasTank",
+    "original": "Gastank Protection",
+    "translation": "油箱防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionHood",
+    "original": "Hood Protection",
+    "translation": "引擎盖防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionRearLeftWheel",
+    "original": "Rear Left Wheel Protection",
+    "translation": "后左轮防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionRearRightWheel",
+    "original": "Rear Right Wheel Protection",
+    "translation": "后右轮防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionRearWheels",
+    "original": "Rear Wheels Protection",
+    "translation": "后轮防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionSideFront",
+    "original": "Front Protection",
+    "translation": "前部防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionSideLeft",
+    "original": "Left Protection",
+    "translation": "左侧防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionSideRight",
+    "original": "Right Protection",
+    "translation": "右侧防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionSideTop",
+    "original": "Top Protection",
+    "translation": "顶部防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionSleeper",
+    "original": "Sleeper Protection",
+    "translation": "卧铺防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionTrunk",
+    "original": "Trunk Protection",
+    "translation": "行李箱防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWheels",
+    "original": "Wheels Protection",
+    "translation": "车轮防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWheelsFront",
+    "original": "Front Wheels Protection",
+    "translation": "前轮防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWheelsRear",
+    "original": "Rear Wheels Protection",
+    "translation": "后轮防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowFrontLeft",
+    "original": "Window Front Left Protection",
+    "translation": "前左窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowFrontRight",
+    "original": "Window Front Right Protection",
+    "translation": "前右窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowMiddleLeft",
+    "original": "Window Middle Left Protection",
+    "translation": "中左窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowMiddleRight",
+    "original": "Window Middle Right Protection",
+    "translation": "中右窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRear",
+    "original": "Rear window Protection",
+    "translation": "后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearLeft",
+    "original": "Window Rear Left Protection",
+    "translation": "后左窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearRight",
+    "original": "Window Rear Right Protection",
+    "translation": "后右窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowsLeft",
+    "original": "Left window protection",
+    "translation": "左侧车窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowsRight",
+    "original": "Right window protection",
+    "translation": "右侧车窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindshield",
+    "original": "Windshield Protection",
+    "translation": "挡风玻璃防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindshieldRear",
+    "original": "Rear Windshield Protection",
+    "translation": "后挡风玻璃防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofBase",
+    "original": "Roof rails",
+    "translation": "车顶纵梁",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofLampFront",
+    "original": "Bulb for Front roof lights",
+    "translation": "前车顶灯泡",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofLampLeft",
+    "original": "Bulb for Left roof lights",
+    "translation": "左车顶灯泡",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofLampRear",
+    "original": "Bulb for Rear roof lights",
+    "translation": "后车顶灯泡",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofLampRight",
+    "original": "Bulb for Right roof lights",
+    "translation": "右车顶灯泡",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofLightFront",
+    "original": "Roof lights (front)",
+    "translation": "车顶灯 (前)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofLightLeft",
+    "original": "Roof lights (left)",
+    "translation": "车顶灯 (左)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofLightRear",
+    "original": "Roof lights (rear)",
+    "translation": "车顶灯 (后)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofLightRight",
+    "original": "Roof lights (right)",
+    "translation": "车顶灯 (右)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofRackToolbox",
+    "original": "Roof Toolbox",
+    "translation": "车顶工具箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofTent",
+    "original": "Roof tent",
+    "translation": "车顶帐篷",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2VisualFendersWide",
+    "original": "Wide Fenders",
+    "translation": "宽体挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2VisualLadder",
+    "original": "Ladder",
+    "translation": "梯子",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2VisualSkirtsSide",
+    "original": "Side Skirts",
+    "translation": "侧裙",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2VisualSnorkel",
+    "original": "Snorkel",
+    "translation": "涉水喉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2VisualSpoilerFront",
+    "original": "Spoiler Lip",
+    "translation": "前唇",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2VisualSpoilerRear",
+    "original": "Spoiler",
+    "translation": "扰流板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATABagMotoHolsterLeft",
+    "original": "Moto Holster Left",
+    "translation": "左摩托车皮套",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATABagMotoHolsterRight",
+    "original": "Moto Holster Right",
+    "translation": "右摩托车皮套",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATABagMotoLeft",
+    "original": "Moto Bag Left",
+    "translation": "左摩托车包",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATABagMotoRight",
+    "original": "Moto Bag Right",
+    "translation": "右摩托车包",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATABagOnProtectionWindowFrontLeft",
+    "original": "Bag on protection (left)",
+    "translation": "保护包 (左)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATABagOnProtectionWindowFrontRight",
+    "original": "Bag on protection (right)",
+    "translation": "保护包 (右)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATABullbar",
+    "original": "Bullbar",
+    "translation": "车前杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATABumper",
+    "original": "Bumper",
+    "translation": "保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAHeadlightsPopUP",
+    "original": "Headlights Pop-Up",
+    "translation": "大灯弹出",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAInteractiveTrunkFront",
+    "original": "Front Trunk",
+    "translation": "前行李箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAInteractiveTrunkRear",
+    "original": "Rear Trunk",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAInteractiveTrunkRoofRack",
+    "original": "Roof Rack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAInteractiveTrunkWheelRack",
+    "original": "Spare Wheel Rack",
+    "translation": "备用车轮架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAInteractiveTrunkWindowRearRack",
+    "original": "Rear Window Rack",
+    "translation": "后车窗架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATALightBar",
+    "original": "Lightbar",
+    "translation": "灯条",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAMotoTireFrontWheel",
+    "original": "Front Wheel",
+    "translation": "前轮",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAMotoTireRearWheel",
+    "original": "Rear Wheel",
+    "translation": "后轮",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAProtectionFrontWheels",
+    "original": "Protection for front wheels",
+    "translation": "前轮保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAProtectionGasTank",
+    "original": "Protection for gastank",
+    "translation": "油箱保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAProtectionHood",
+    "original": "Protection for hood",
+    "translation": "引擎盖保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAProtectionRearWheels",
+    "original": "Protection for rear wheels",
+    "translation": "后轮保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAProtectionSideFront",
+    "original": "Front Protection",
+    "translation": "前面保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAProtectionSideLeft",
+    "original": "Left Protection",
+    "translation": "左侧保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAProtectionSideRight",
+    "original": "Right Protection",
+    "translation": "右侧保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAProtectionSideRoof",
+    "original": "Top Protection",
+    "translation": "顶部保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAProtectionSleeper",
+    "original": "Protection for sleeper",
+    "translation": "保护卧铺",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAProtectionTrunk",
+    "original": "Protection for trunk",
+    "translation": "后备箱保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAProtectionWheels",
+    "original": "Protection for wheels",
+    "translation": "车轮保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAProtectionWheelsFront",
+    "original": "Protection for front wheels",
+    "translation": "前轮保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAProtectionWheelsRear",
+    "original": "Protection for rear wheels",
+    "translation": "后轮保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAProtectionWindowFront",
+    "original": "Protection for windshield",
+    "translation": "挡风玻璃保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAProtectionWindowFrontLeft",
+    "original": "Protection for front left window",
+    "translation": "左前窗保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAProtectionWindowFrontRight",
+    "original": "Protection for front right window",
+    "translation": "右前窗保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAProtectionWindowMiddleLeft",
+    "original": "Protection for middle left window",
+    "translation": "保护左中窗口",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAProtectionWindowMiddleRight",
+    "original": "Protection for middle right window",
+    "translation": "保护右中窗口",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAProtectionWindowRear",
+    "original": "Protection for rear window",
+    "translation": "后窗保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAProtectionWindowRearLeft",
+    "original": "Protection for rear left window",
+    "translation": "左后窗保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAProtectionWindowRearRight",
+    "original": "Protection for rear right window",
+    "translation": "右后窗保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATARoofBase",
+    "original": "Roof Rails",
+    "translation": "车顶栏杆",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATARoofLampFront",
+    "original": "Bulb for Front roof lights",
+    "translation": "前车顶灯灯泡",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATARoofLampLeft",
+    "original": "Bulb for Left roof lights",
+    "translation": "左车顶灯灯泡",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATARoofLampRear",
+    "original": "Bulb for Rear roof lights",
+    "translation": "后车顶灯灯泡",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATARoofLampRight",
+    "original": "Bulb for Right roof lights",
+    "translation": "右车顶灯灯泡",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATARoofLightFront",
+    "original": "Roof lights (front)",
+    "translation": "车顶灯 (前)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATARoofLightLeft",
+    "original": "Roof lights (left)",
+    "translation": "车顶灯 (左)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATARoofLightRear",
+    "original": "Roof lights (rear)",
+    "translation": "车顶灯 (后)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATARoofLightRight",
+    "original": "Roof lights (right)",
+    "translation": "车顶灯 (右)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATARoofRack",
+    "original": "Roof rack",
+    "translation": "车顶架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATARoofRackToolbox",
+    "original": "Roof toolbox",
+    "translation": "车顶工具箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATARoofTent",
+    "original": "Roof tent",
+    "translation": "车顶帐篷",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATASpareWheel",
+    "original": "Spare Wheel",
+    "translation": "备用车轮",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAVisualFendersWide",
+    "original": "Wide Fenders",
+    "translation": "宽挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAVisualLadder",
+    "original": "Ladder",
+    "translation": "梯子",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAVisualSkirtsSide",
+    "original": "Side Skirts",
+    "translation": "侧裙",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAVisualSnorkel",
+    "original": "Snorkel",
+    "translation": "涉水喉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAVisualSpoilerFront",
+    "original": "Spoiler Lip",
+    "translation": "前唇",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATAVisualSpoilerRear",
+    "original": "Spoiler",
+    "translation": "扰流板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBatteryChargerA",
+    "original": "Battery place",
+    "translation": "电池位置",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBatteryChargerB",
+    "original": "Battery place",
+    "translation": "电池位置",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBatteryChargerC",
+    "original": "Battery place",
+    "translation": "电池位置",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBatteryHeater",
+    "original": "Heater",
+    "translation": "加热器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBoatName",
+    "original": "Boat name",
+    "translation": "船名",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBrakeMiddleLeft",
+    "original": "Rear Left Brake",
+    "translation": "左后刹车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartBrakeMiddleRight",
+    "original": "Rear Right Brake",
+    "translation": "右后刹车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCatBatteryCharger",
+    "original": "Battery Charger",
+    "translation": "电池充电器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCatBoatBody",
+    "original": "Boat Body",
+    "translation": "船体",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCatElecticalSystem",
+    "original": "Electical System",
+    "translation": "电气系统",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCatGenerator",
+    "original": "Generator",
+    "translation": "发电机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCatHouseholdSystem",
+    "original": "Household System",
+    "translation": "家庭系统",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCatMechanicalSystem",
+    "original": "Mechanical System",
+    "translation": "机械系统",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCatprotection",
+    "original": "Protection",
+    "translation": "保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCattuning",
+    "original": "Tuning",
+    "translation": "调整",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCounter",
+    "original": "Counter",
+    "translation": "柜台",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDoorProtection",
+    "original": "Protection for door",
+    "translation": "门保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartDoorRearProtection",
+    "original": "Protection for rear door",
+    "translation": "后门保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartEarthingOff",
+    "original": "disconnected power cable",
+    "translation": "断开电源线",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartEarthingOn",
+    "original": "Earthing",
+    "translation": "连接电源线",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFreeplace1FrontLeft",
+    "original": "Free space (FL)",
+    "translation": "空闲空间 (FL)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFreeplace1FrontRight",
+    "original": "Free space (FR)",
+    "translation": "空闲空间 (FR)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFreeplace1MiddleLeft",
+    "original": "Free space (ML)",
+    "translation": "空闲空间 (ML)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFreeplace1MiddleRight",
+    "original": "Free space (MR)",
+    "translation": "空闲空间 (MR)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFreeplace1RearLeft",
+    "original": "Free space (RL)",
+    "translation": "空闲空间 (RL)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFreeplace1RearRight",
+    "original": "Free space (RR)",
+    "translation": "空闲空间 (RR)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFreeplace2FrontLeft",
+    "original": "Free space (FL)",
+    "translation": "空闲空间 (FL)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFreeplace2FrontRight",
+    "original": "Free space (FR)",
+    "translation": "空闲空间 (FR)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFreeplace2MiddleLeft",
+    "original": "Free space (ML)",
+    "translation": "空闲空间 (ML)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFreeplace2MiddleRight",
+    "original": "Free space (MR)",
+    "translation": "空闲空间 (MR)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFreeplace2RearLeft",
+    "original": "Free space (RL)",
+    "translation": "空闲空间 (RL)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFreeplace2RearRight",
+    "original": "Free space (RR)",
+    "translation": "空闲空间 (RR)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFreeplace3FrontLeft",
+    "original": "Free space (FL)",
+    "translation": "空闲空间 (FL)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFreeplace3FrontRight",
+    "original": "Free space (FR)",
+    "translation": "空闲空间 (FR)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFreeplace3MiddleLeft",
+    "original": "Free space (ML)",
+    "translation": "空闲空间 (ML)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFreeplace3MiddleRight",
+    "original": "Free space (MR)",
+    "translation": "空闲空间 (MR)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFreeplace3RearLeft",
+    "original": "Free space (RL)",
+    "translation": "空闲空间 (RL)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFreeplace3RearRight",
+    "original": "Free space (RR)",
+    "translation": "空闲空间 (RR)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFreestorageFrontLeft",
+    "original": "Free space (FL)",
+    "translation": "空闲空间 (FL)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFreestorageFrontRight",
+    "original": "Free space (FR)",
+    "translation": "空闲空间 (FR)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFreestorageMiddleLeft",
+    "original": "Free space (ML)",
+    "translation": "空闲空间 (ML)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFreestorageMiddleRight",
+    "original": "Free space (MR)",
+    "translation": "空闲空间 (MR)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFreestorageRearLeft",
+    "original": "Free space (RL)",
+    "translation": "空闲空间 (RL)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFreestorageRearRight",
+    "original": "Free space (RR)",
+    "translation": "空闲空间 (RR)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFridge",
+    "original": "Fridge",
+    "translation": "冰箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFridgeFrontLeft",
+    "original": "Fridge",
+    "translation": "冰箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFridgeFrontRight",
+    "original": "Fridge",
+    "translation": "冰箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFridgeMiddleLeft",
+    "original": "Fridge",
+    "translation": "冰箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFridgeMiddleRight",
+    "original": "Fridge",
+    "translation": "冰箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFridgeRearLeft",
+    "original": "Fridge",
+    "translation": "冰箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFridgeRearRight",
+    "original": "Fridge",
+    "translation": "冰箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartGunRack",
+    "original": "Gun Rack",
+    "translation": "枪架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartLightCabin",
+    "original": "Cockpit light",
+    "translation": "驾驶舱灯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartLightFloodlightLeft",
+    "original": "Spotlights left",
+    "translation": "左聚光灯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartLightFloodlightRight",
+    "original": "Spotlights right",
+    "translation": "右聚光灯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartManualStarter",
+    "original": "Recoil starter",
+    "translation": "反冲启动器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMattress",
+    "original": "Mattress",
+    "translation": "床垫",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMattressFrontLeft",
+    "original": "Mattress",
+    "translation": "床垫",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMattressMiddleLeft",
+    "original": "Mattress",
+    "translation": "床垫",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMattressMiddleRight",
+    "original": "Mattress",
+    "translation": "床垫",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMattressRearLeft",
+    "original": "Mattress",
+    "translation": "床垫",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMattressRearRight",
+    "original": "Mattress",
+    "translation": "床垫",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMicrowaveFrontLeft",
+    "original": "Microwave",
+    "translation": "微波炉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMicrowaveFrontRight",
+    "original": "Microwave",
+    "translation": "微波炉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMicrowaveMiddleLeft",
+    "original": "Microwave",
+    "translation": "微波炉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMicrowaveMiddleRight",
+    "original": "Microwave",
+    "translation": "微波炉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMicrowaveRearLeft",
+    "original": "Microwave",
+    "translation": "微波炉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartMicrowaveRearRight",
+    "original": "Microwave",
+    "translation": "微波炉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartOven",
+    "original": "Oven",
+    "translation": "烤箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartOvenFrontLeft",
+    "original": "Stove",
+    "translation": "烤箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartOvenFrontRight",
+    "original": "Stove",
+    "translation": "烤箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartOvenMiddleLeft",
+    "original": "Stove",
+    "translation": "烤箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartOvenMiddleRight",
+    "original": "Stove",
+    "translation": "烤箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartOvenRearLeft",
+    "original": "Stove",
+    "translation": "烤箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartOvenRearRight",
+    "original": "Stove",
+    "translation": "烤箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartPropeller",
+    "original": "Boat propeller",
+    "translation": "船用螺旋桨",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartRoofrack",
+    "original": "Roof Rack",
+    "translation": "车顶架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSails",
+    "original": "Sails",
+    "translation": "帆",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSuspensionMiddleLeft",
+    "original": "Rear Left Suspension",
+    "translation": "左后悬架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSuspensionMiddleRight",
+    "original": "Rear Right Suspension",
+    "translation": "右后悬架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartTV",
+    "original": "Television",
+    "translation": "电视",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartTireMiddleLeft",
+    "original": "Rear Left Tire",
+    "translation": "左后轮胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartTireMiddleRight",
+    "original": "Rear Right Tire",
+    "translation": "右后轮胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartTrunkDoorOpened",
+    "original": "Cattle Loading Ramp",
+    "translation": "牲畜装载坡道",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartWheelsProtection",
+    "original": "Protection for wheel",
+    "translation": "车轮保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartWindowsFrontProtection",
+    "original": "Protection for windshield",
+    "translation": "挡风玻璃保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartWindowsLeftFullProtection",
+    "original": "Protection for left windows",
+    "translation": "左窗保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartWindowsLeftLiteProtection",
+    "original": "Protection for left window",
+    "translation": "左窗保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartWindowsRightProtection",
+    "original": "Protection for right windows",
+    "translation": "右窗保护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartcounter",
+    "original": "Counter",
+    "translation": "柜台",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartfloor",
+    "original": "Free space",
+    "translation": "空闲空间",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartfreezer",
+    "original": "Freezer",
+    "translation": "冰箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartfridge",
+    "original": "Fridge",
+    "translation": "冰箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartmedicine",
+    "original": "Locker",
+    "translation": "储物柜",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartmicrowave",
+    "original": "Microwave",
+    "translation": "微波炉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartportablemicrowave",
+    "original": "Microwave",
+    "translation": "微波炉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartseatboxwooden",
+    "original": "Seat box",
+    "translation": "座椅箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartshelves",
+    "original": "Shelves",
+    "translation": "货架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartsidetable",
+    "original": "Drawer",
+    "translation": "抽屉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartstove",
+    "original": "Stove",
+    "translation": "烤箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartwardrobe",
+    "original": "Cupboard",
+    "translation": "橱柜",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WEST",
+    "original": "West",
+    "translation": "西",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Wind",
+    "original": "The wind is",
+    "translation": "风是",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Wind_E",
+    "original": "east",
+    "translation": "东",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Wind_Light",
+    "original": "light",
+    "translation": "小",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Wind_Medium",
+    "original": "medium",
+    "translation": "中等",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Wind_N",
+    "original": "north",
+    "translation": "北",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Wind_NE",
+    "original": "northeast",
+    "translation": "东北",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Wind_NW",
+    "original": "northwest",
+    "translation": "西北",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Wind_NoWind",
+    "original": "Absolutely calm.",
+    "translation": "绝对平静",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Wind_S",
+    "original": "south",
+    "translation": "南",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Wind_SE",
+    "original": "southeast",
+    "translation": "东南",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Wind_SW",
+    "original": "southwest",
+    "translation": "西南",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Wind_Storm",
+    "original": "stormy",
+    "translation": "暴风雨",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Wind_Strong",
+    "original": "strong",
+    "translation": "大",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Wind_VeryLight",
+    "original": "very light",
+    "translation": "非常小",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Wind_VeryStrong",
+    "original": "very strong",
+    "translation": "非常大",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Wind_W",
+    "original": "west\\\",dwds",
+    "translation": "西\\\",dwds",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Wind_direction",
+    "original": "direction.",
+    "translation": "方向.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Wind_in",
+    "original": "in the",
+    "translation": "在",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_chance",
+    "original": "Chance",
+    "translation": "机会",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_media_dragCassette",
+    "original": "Insert cassette",
+    "translation": "插入磁带",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_media_dragVinyl",
+    "original": "Insert vinyl",
+    "translation": "插入黑胶唱片",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_needBeOutside_tosayWindInfo",
+    "original": "Indoor wind cannot be detected",
+    "translation": "无法检测到室内风",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_playerCanSwim",
+    "original": "You can swim.",
+    "translation": "你会游泳.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_playerCantSwim",
+    "original": "You can't swim.",
+    "translation": "你不会游泳.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_sayWindInfo",
+    "original": "Detect wind direction",
+    "translation": "检测风向",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ATSMegaTrunk",
+    "original": "Mega Trunk",
+    "translation": "巨型行李箱",
+    "stage": 1
+  }
+]

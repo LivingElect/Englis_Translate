@@ -1,0 +1,74 @@
+[
+  {
+    "key": "IGUI_PlayerText_Vaccination",
+    "original": "Vaccination！",
+    "translation": "接种疫苗！",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.VaccinesZ",
+    "original": "VaccinesZ",
+    "translation": "Z疫苗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Yidefuren",
+    "original": "Morality's Brick",
+    "translation": "以德服人",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Yidefuren02",
+    "original": "Yidefuren02",
+    "translation": "以德服人[山寨版]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.gongde1",
+    "original": "Merit+1Metal bat",
+    "translation": "功德+1棍",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeYidefuren02",
+    "original": "Make Yidefuren02",
+    "translation": "制作以德服人[山寨版]",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Items_Sector-7Military backpack",
+    "original": "the Military backpack of Sector-7 Breach ",
+    "translation": "肯塔基空间技术！",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Items_VaccinesZ",
+    "original": "Healing zombie virus infection！",
+    "translation": "治愈僵尸病毒感染！",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Sector-7 Breach",
+    "original": "Sector-7 Breach",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ContextMenu_VaccinesZ",
+    "original": "======Original Text Missing====",
+    "translation": "注射疫苗",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_Items_Break in(SmallBlunt Level2 Unlock Recipes)",
+    "original": "======Original Text Missing====",
+    "translation": "破门而入！ (短棍2级解锁配方)",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_Items_Each tap increases one merit",
+    "original": "======Original Text Missing====",
+    "translation": "每敲一下功德+1！",
+    "stage": 2
+  }
+]

@@ -1,0 +1,1526 @@
+[
+  {
+    "key": "IGUI_ATRO_enableOgCrosshair",
+    "original": "Enable OG Crosshair",
+    "translation": "启用原版准星",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATRO_enableOgCrosshair_tooltip",
+    "original": "Enables original crosshair from Advanced Trajectory",
+    "translation": "启用 Advanced Trajectory 模组的原版准星",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATRO_hideTracer",
+    "original": "Hide Tracer",
+    "translation": "隐藏弹道轨迹",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATRO_hideTracer_tooltip",
+    "original": "Removes the visual projectiles/tracers",
+    "translation": "移除可视化 projectile/弹道轨迹",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATRO_showOutlines",
+    "original": "Show Outlines",
+    "translation": "显示轮廓",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATRO_showOutlines_tooltip",
+    "original": "Show Outlines (need vanilla outlines checked)",
+    "translation": "显示轮廓 (需要勾选游戏原生轮廓选项)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Bodyshot",
+    "original": "Body!",
+    "translation": "身体!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Footshot",
+    "original": "Foot!",
+    "translation": "脚!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Headshot",
+    "original": "Headshot!",
+    "translation": "爆头!",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ATY_damagedisplay",
+    "original": "Enable Damage Display",
+    "translation": "启用伤害显示",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ATY_nonpvp_protect",
+    "original": "Enable NonPVPzone Protection",
+    "translation": "启用非PVP区域保护",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ATY_safezone_protect",
+    "original": "Enable Safezone Protection",
+    "translation": "启用安全区保护",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ATblood",
+    "original": "Number Of Bleeding",
+    "translation": "流血效果数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ATvd",
+    "original": "Bullets Damage To Vehicle",
+    "translation": "子弹对车辆伤害值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ATvdenable",
+    "original": "Bullets Damage To Vehicle",
+    "translation": "启用子弹对车辆伤害",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectory",
+    "original": "Advanced Trajectory (MAIN)",
+    "translation": "高级弹道 (核心模块)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryATY_damage",
+    "original": "Damage Multipler / ATY damage",
+    "translation": "伤害倍率/ATY伤害",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryATY_damage_tooltip",
+    "original": "Multiplies base damage of bullet.",
+    "translation": "用于乘以子弹基础伤害的倍率。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryEnablerange",
+    "original": "Enable Ranged Weapon",
+    "translation": "启用远程武器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryEnablethrow",
+    "original": "Enable Throwed Weapon",
+    "translation": "启用投掷武器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryIgnorePVPSafety",
+    "original": "Ignore PVP Safety (PVP)",
+    "translation": "忽略PVP安全机制 (PVP模式)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryIgnorePVPSafety_tooltip",
+    "original": "Need to check this if you want gun PVP with safety features OFF. UNCHECK IF YOU HAVE PVP OFF AND DO NOT WANT GUN PVP!",
+    "translation": "若想在PVP模式下关闭安全机制进行枪械对战，需勾选此项。若关闭PVP模式且不希望开启枪械PVP，请取消勾选！",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryMaxProjCone",
+    "original": "Max Projectile Cone (All guns but shotguns)",
+    "translation": "最大投射物扩散角度 (霰弹枪除外所有枪械)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryXPHitModifier",
+    "original": "Flat XP From Zombie Hit",
+    "translation": "僵尸命中固定经验值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryXPKillModifier",
+    "original": "Additional Flat XP From Zombie Kill",
+    "translation": "僵尸击杀额外固定经验值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectory_XP",
+    "original": "Advanced Trajectory (EXP)",
+    "translation": "高级弹道 (经验值相关)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectory_crosshair",
+    "original": "Advanced Trajectory (CROSSHAIR)",
+    "translation": "高级弹道 (准星相关)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectory_damage",
+    "original": "Advanced Trajectory (DAMAGE)",
+    "translation": "高级弹道 (伤害相关)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectory_debug",
+    "original": "Advanced Trajectory (DEBUG / DONT TOUCH)",
+    "translation": "高级弹道 (调试用/请勿修改)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectory_hitOrMiss",
+    "original": "Advanced Trajectory (HIT OR MISS)",
+    "translation": "高级弹道 (命中/未命中相关)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectory_moodles",
+    "original": "Advanced Trajectory (MOODLES)",
+    "translation": "高级弹道 (状态图标相关)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectory_movement",
+    "original": "Advanced Trajectory (MOVEMENT)",
+    "translation": "高级弹道 (移动相关)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectory_recoil",
+    "original": "Advanced Trajectory (RECOIL)",
+    "translation": "高级弹道 (后坐力相关)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectory_shotgun",
+    "original": "Advanced Trajectory (SHOTGUN)",
+    "translation": "高级弹道 (霰弹枪相关)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryaimpoint",
+    "original": "Enable The Aimpoint",
+    "translation": "启用瞄准点",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryaimpoint_tooltip",
+    "original": "Show or hide crosshair.",
+    "translation": "显示或隐藏准星。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryannounceHitOrMiss",
+    "original": "Say Hit or Miss (DEBUG)",
+    "translation": "播报命中/未命中 (调试用)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryannounceHitOrMiss_tooltip",
+    "original": "Player will announce if their bullet hit or missed with bloom value comparisons.",
+    "translation": "玩家会通过播报弹道扩散度数值对比，告知子弹命中或未命中。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorybodyShotDmgPlayerMultiplier",
+    "original": "Bodyshot Damage Multiplier (PVP)",
+    "translation": "躯干命中伤害倍率 (PVP模式)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorybodyShotDmgPlayerMultiplier_tooltip",
+    "original": "Multiplier on base damage for bodyshot",
+    "translation": "用于乘以躯干命中基础伤害的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorybodyShotDmgZomMultiplier",
+    "original": "Bodyshot Damage Multiplier (PVE)",
+    "translation": "躯干命中伤害倍率 (PVE模式)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorybodyShotDmgZomMultiplier_tooltip",
+    "original": "Multiplier on base damage for bodyshot",
+    "translation": "用于乘以躯干命中基础伤害的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorybowBreakChance",
+    "original": "Chance of arrow/bolt breaking (Brita's) when bloom is 0",
+    "translation": "弹道扩散度为0时箭矢/弩箭断裂概率 (Brita模组适用)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorybulletdistance",
+    "original": "Ballistic Distance / Bullet Distance",
+    "translation": "弹道距离/子弹距离",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorybulletspeed",
+    "original": "Ballistic Speed / Bullet Speed",
+    "translation": "弹道速度/子弹速度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycallshot",
+    "original": "Report Attacking Part / Callshot",
+    "translation": "播报攻击部位/指定射击部位",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycallshot_tooltip",
+    "original": "For debugging, character says what body part was shot.",
+    "translation": "调试用功能，角色会播报命中的身体部位。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycoughModifier",
+    "original": "Bloom added when coughing (Sick Moodle)",
+    "translation": "咳嗽时新增弹道扩散度 (患病状态图标)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycoughModifier_tooltip",
+    "original": "Value affects how much bloom is added when coughing.",
+    "translation": "此数值影响咳嗽时新增的弹道扩散度大小。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycritChanceModifier",
+    "original": "Critchance Modifier",
+    "translation": "暴击概率修正值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycritChanceModifierShotgunsOnly",
+    "original": "Critchance Modifier (Shotguns)",
+    "translation": "暴击概率修正值 (霰弹枪专属)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycritChanceModifierShotgunsOnly_tooltip",
+    "original": "Shotguns crit chance is only affected by their stat and aiming level (not bloom). Default value is 10 meaning the game decides a random value from 1 to (100 - 10) and if value is <= crit stat, then crit.",
+    "translation": "霰弹枪的暴击概率仅受其自身属性和瞄准等级影响 (不受弹道扩散度影响) 。默认值为10，意味着游戏会在1到 (100-10) 之间随机生成一个数值，若该数值小于等于暴击属性值，则触发暴击。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycritChanceModifier_tooltip",
+    "original": "Bloom affects crit chance. This is a multiplier to that. Set to 0 for better chances of crit.",
+    "translation": "弹道扩散度 (bloom) 会影响暴击概率，此数值为对应倍率。设为0可提升暴击概率。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrosshairBlue",
+    "original": "Crosshair Focus [Blue Value]",
+    "translation": "准星专注状态[蓝色数值]",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrosshairBlueLimit",
+    "original": "Crosshair Out of Range [Blue Value]",
+    "translation": "准星超出射程状态[蓝色数值]",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrosshairBlueLimit_tooltip",
+    "original": "Linked to color when crosshair is out of range. Pick a color value from 0 to 255 and divide it by 255, must be from 0 to 1.",
+    "translation": "与准星超出射程时的颜色相关联，选取0-255的颜色数值并除以255，结果需在0-1之间。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrosshairBlueMain",
+    "original": "Crosshair Main [Blue Value]",
+    "translation": "准星主体[蓝色数值]",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrosshairBlueMain_tooltip",
+    "original": "Linked to crosshair color. Pick a color value from 0 to 255 and divide it by 255, must be from 0 to 1.",
+    "translation": "与准星颜色相关联，选取0-255的颜色数值并除以255，结果需在0-1之间。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrosshairBlue_tooltip",
+    "original": "Linked to color when there is zero bloom on crosshair. Pick a color value from 0 to 255 and divide it by 255, must be from 0 to 1.",
+    "translation": "与准星弹道扩散度为0时的颜色相关联，选取0-255的颜色数值并除以255，结果需在0-1之间。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrosshairGreen",
+    "original": "Crosshair Focus [Green Value]",
+    "translation": "准星专注状态[绿色数值]",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrosshairGreenLimit",
+    "original": "Crosshair Out of Range [Green Value]",
+    "translation": "准星超出射程状态[绿色数值]",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrosshairGreenLimit_tooltip",
+    "original": "Linked to color when crosshair is out of range. Pick a color value from 0 to 255 and divide it by 255, must be from 0 to 1.",
+    "translation": "与准星超出射程时的颜色相关联，选取0-255的颜色数值并除以255，结果需在0-1之间。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrosshairGreenMain",
+    "original": "Crosshair Main [Green Value]",
+    "translation": "准星主体[绿色数值]",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrosshairGreenMain_tooltip",
+    "original": "Linked to crosshair color. Pick a color value from 0 to 255 and divide it by 255, must be from 0 to 1.",
+    "translation": "与准星颜色相关联，选取0-255的颜色数值并除以255，结果需在0-1之间。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrosshairGreen_tooltip",
+    "original": "Linked to color when there is zero bloom on crosshair. Pick a color value from 0 to 255 and divide it by 255, must be from 0 to 1.",
+    "translation": "与准星弹道扩散度为0时的颜色相关联，选取0-255的颜色数值并除以255，结果需在0-1之间。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrosshairMaxTransparency",
+    "original": "Crosshair Transparency",
+    "translation": "准星最大透明度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrosshairRed",
+    "original": "Crosshair Focus [Red Value]",
+    "translation": "准星专注状态[红色数值]",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrosshairRedLimit",
+    "original": "Crosshair Out of Range [Red Value]",
+    "translation": "准星超出射程状态[红色数值]",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrosshairRedLimit_tooltip",
+    "original": "Linked to color when crosshair is out of range. Pick a color value from 0 to 255 and divide it by 255, must be from 0 to 1.",
+    "translation": "与准星超出射程时的颜色相关联，选取0-255的颜色数值并除以255，结果需在0-1之间。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrosshairRedMain",
+    "original": "Crosshair Main [Red Value]",
+    "translation": "准星主体[红色数值]",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrosshairRedMain_tooltip",
+    "original": "Linked to crosshair color. Pick a color value from 0 to 255 and divide it by 255, must be from 0 to 1.",
+    "translation": "与准星颜色相关联，选取0-255的颜色数值并除以255，结果需在0-1之间。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrosshairRed_tooltip",
+    "original": "Linked to color when there is zero bloom on crosshair. Pick a color value from 0 to 255 and divide it by 255, must be from 0 to 1.",
+    "translation": "与准星弹道扩散度为0时的颜色相关联，选取0-255的颜色数值并除以255，结果需在0-1之间。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrouchCounterSpeed",
+    "original": "Time it takes to crouch (don't mess with this)",
+    "translation": "蹲姿切换时长 (请勿修改)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrouchExpoRecoilBuff",
+    "original": "Crouch Recoil Control Buff",
+    "translation": "蹲姿后坐力控制增益",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrouchExpoRecoilBuff_tooltip",
+    "original": "Multiplier that affects how much bloom is added depending on the previous bloom value the player shot at. Lower means less added bloom as you continue spraying.",
+    "translation": "根据玩家射击时的前一次弹道扩散度数值，决定新增弹道扩散度多少的倍率。数值越低，连续射击时新增的弹道扩散度越少。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrouchFocusLimitBuff",
+    "original": "Crouch Buff: Reduce minimum bloom limit",
+    "translation": "蹲姿增益：降低最小弹道扩散度限制",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrouchFocusLimitBuff_tooltip",
+    "original": "Reduces minimum bloom limit by a percentage; lower means smaller crosshair",
+    "translation": "按百分比降低最小弹道扩散度限制，数值越低，准星越小",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrouchPenaltyModifier",
+    "original": "Flat value of bloom added when Switching Crouch Stance",
+    "translation": "切换蹲姿状态时新增弹道扩散度的固定数值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrouchRecoilBuff",
+    "original": "Crouch Recoil Buff",
+    "translation": "蹲姿后坐力增益",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrouchRecoilBuff_tooltip",
+    "original": "Multiplier reduction to gun recoil.",
+    "translation": "降低枪械后坐力的倍率。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrouchReduceSpeedBuff",
+    "original": "Crouch Buff: Reduce Speed",
+    "translation": "蹲姿增益：扩散降低速度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrouchReduceSpeedBuff_tooltip",
+    "original": "When crouching, your crosshair reduces bloom faster. Helpful after intense cardio.",
+    "translation": "蹲姿状态下，准星弹道扩散度降低速度更快，在高强度奔跑后尤为有用。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycrouchTurnEffect",
+    "original": "Bloom addition rate when turning while crouch",
+    "translation": "蹲姿转向时弹道扩散度新增速率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorydistanceFocusPenalty",
+    "original": "Distance Bloom Penalty",
+    "translation": "距离弹道扩散惩罚",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorydistanceFocusPenalty_tooltip",
+    "original": "Higher means more punishing bloom scaling the further away the crosshair is from your character.",
+    "translation": "数值越高，准星与角色距离越远，弹道扩散惩罚越严重。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorydrunkActionEffectModifier",
+    "original": "Bloom amplifier on Turning/Moving (Drunk Moodle Scaling)",
+    "translation": "转向/移动时弹道扩散度增幅 (醉酒状态图标缩放)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorydrunkActionEffectModifier_tooltip",
+    "original": "This value amplifies move and turning effect, which means more bloom when performing those actions. Set to 0 to disable.",
+    "translation": "此数值会放大移动和转向时的弹道扩散效果，即执行这些动作时会产生更多弹道扩散度。设为0可禁用该效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorydrunkMaxBloomModifier",
+    "original": "Max bloom limit (Drunk Moodle Scaling)",
+    "translation": "最大弹道扩散度限制 (醉酒状态图标缩放)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorydrunkMaxBloomModifier_tooltip",
+    "original": "Multiplier that increases your maxaimnum or max bloom. Set to 0 to disable.",
+    "translation": "此倍率会提高最大瞄准数值或最大弹道扩散度，设为0可禁用该效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryenableAutoAimZLevel",
+    "original": "Enable Auto Aim Z Level",
+    "translation": "启用自动瞄准高度层级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryenableAutoAimZLevel_tooltip",
+    "original": "Check this if you don't want ot manually set which Z level you want to shoot at. Be aware that this will reduce FPS a lot when aiming.",
+    "translation": "若不想手动设置射击目标的高度层级，可勾选此项。请注意，瞄准时有较大概率降低帧率。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryenableBulletIgnoreCarFromHighLevel",
+    "original": "Bullets ignore cars below when shooting from a higher level",
+    "translation": "从高层射击时子弹忽略下方车辆",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryenableBulletIgnoreCarFromHighLevel_tooltip",
+    "original": "If enabled, bullet will ignore car when shooting from a higher level.",
+    "translation": "启用后，从高层向下方射击时，子弹将忽略车辆遮挡。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryenableBulletPenFlesh",
+    "original": "Enable Bullet Penetration Through Flesh",
+    "translation": "启用子弹穿透肉体功能",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryenableCarAimLimit",
+    "original": "Limit aiming to a cone in car",
+    "translation": "限制车内瞄准角度 (锥形范围)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryenableCarAimLimit_tooltip",
+    "original": "Nerfs shooting in cars. Player aim is limited to a cone.",
+    "translation": "削弱车内射击能力，玩家瞄准范围将被限制在锥形区域内。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryenableDistanceLimitPenalty",
+    "original": "Enable Distance Limit Penalty",
+    "translation": "启用距离限制惩罚",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryenableDistanceLimitPenalty_tooltip",
+    "original": "Player loses accuracy when trying to shoot targets past their distance limit. Uncheck to disable.",
+    "translation": "玩家尝试射击超出距离限制的目标时，精准度会下降。取消勾选可禁用此效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryenableHitOrMiss",
+    "original": "Enable Hit or Miss",
+    "translation": "启用命中/未命中机制",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryenableHitOrMiss_tooltip",
+    "original": "If enabled, player will have a chance of missing depending on bloom. Bullet will pass through zombies without damaging them.",
+    "translation": "启用后，玩家的射击命中率会受弹道扩散度影响，存在未命中概率，子弹可能会穿过僵尸而不造成伤害。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryenableOgCrosshair",
+    "original": "Enable Original Crosshair",
+    "translation": "启用原版准星",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryenduranceBreathModifier",
+    "original": "Bloom addition rate when inhaling (Exhaustion/Endurance Moodle)",
+    "translation": "吸气时弹道扩散度新增速率 (耐力/疲惫状态图标)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryenduranceBreathModifier_tooltip",
+    "original": "Value affects the rate of bloom added when inhaling. Set to 0 to disable the whole endurance mechanic.",
+    "translation": "此数值影响吸气时弹道扩散度的新增速率，设为0可禁用整个耐力机制。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryexhaleModifier1",
+    "original": "Endurance level 1: Exhale time modifier (affects counter to how long char exhales)",
+    "translation": "耐力等级1：呼气时间修正值 (影响角色呼气时长计数器)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryexhaleModifier1_tooltip",
+    "original": "Value determines how long the characters exhales (reduces bloom). Links to exhaleModifier1. Higher value means shorter timer, lower means longer.",
+    "translation": "此数值决定角色的呼气时长 (呼气时会降低弹道扩散度) ，与呼气修正值1相关联。数值越高，计时越短；数值越低，计时越长。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryexhaleModifier2",
+    "original": "Endurance level 2: Exhale time modifier",
+    "translation": "耐力等级2：呼气时间修正值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryexhaleModifier3",
+    "original": "Endurance level 3: Exhale time modifier",
+    "translation": "耐力等级3：呼气时间修正值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryexhaleModifier4",
+    "original": "Endurance level 4: Exhale time modifier",
+    "translation": "耐力等级4：呼气时间修正值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryfocusCounterSpeed",
+    "original": "Focus Counter Speed (Overall)",
+    "translation": "专注计数速度 (整体)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryfocusCounterSpeedScaleModifier",
+    "original": "Focus Counter Speed (Level Scaling)",
+    "translation": "专注计数速度 (等级缩放)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryfocusCounterSpeedScaleModifier_tooltip",
+    "original": "Multiplier that determines how much focus counter/timer should be shorten based off of aiming level. ",
+    "translation": "根据瞄准等级缩短专注计数/计时器时长的倍率。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryfocusCounterSpeed_tooltip",
+    "original": "Driving part of the focus mechanic. Determines time it takes for the crosshair to begin its process of reducing aimnum to 0 (max accuracy). This is a flat value. Set to 0 to disable if you want to remove ability to gain max accuracy without waiting.",
+    "translation": "专注机制的核心参数，决定准星开始将瞄准数值降至0 (最大精准度) 所需的时间，为固定数值。若想无需等待即可获得最大精准度，可设为0以禁用。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryfocusLevel",
+    "original": "Focus Level",
+    "translation": "专注等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryfocusLevel_tooltip",
+    "original": "Aiming level in which player unlocks the focus mechanic.",
+    "translation": "玩家解锁专注机制所需的瞄准等级。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryfootShotDmgPlayerMultiplier",
+    "original": "Footshot Damage Multiplier (PVP)",
+    "translation": "脚部命中伤害倍率 (PVP模式)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryfootShotDmgPlayerMultiplier_tooltip",
+    "original": "Multiplier on base damage for footshot",
+    "translation": "用于乘以脚部命中基础伤害的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryfootShotDmgZomMultiplier",
+    "original": "Footshot Damage Multiplier (PVE)",
+    "translation": "脚部命中伤害倍率 (PVE模式)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryfootShotDmgZomMultiplier_tooltip",
+    "original": "Multiplier on base damage for footshot",
+    "translation": "用于乘以脚部命中基础伤害的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryfootShotIncChance",
+    "original": "Increased Footshot Chance (PVP)",
+    "translation": "脚部命中概率提升 (PVP模式)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryfootShotIncChance_tooltip",
+    "original": "If dealt footshot, increase chance of wounding legs/groin. (ex. 10 means percentage of wounding foot is 20% (10 + 10))",
+    "translation": "若命中脚部，将提升腿部/腹股沟受伤概率。 (例如：数值设为10时，脚部受伤概率为20% (10+10))",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryfractureChance",
+    "original": "Gunshot Fracture Chance (PVP)",
+    "translation": "枪击造成骨折概率 (PVP模式)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryfractureChance_tooltip",
+    "original": "Chance that a gunshot wound will cause a fracture",
+    "translation": "枪击伤口导致骨折的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryheadShotDmgPlayerMultiplier",
+    "original": "Headshot Damage Multiplier (PVP)",
+    "translation": "头部命中伤害倍率 (PVP模式)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryheadShotDmgPlayerMultiplier_tooltip",
+    "original": "Multiplier on base damage for headshot",
+    "translation": "用于乘以头部命中基础伤害的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryheadShotDmgZomMultiplier",
+    "original": "Headshot Damage Multiplier (PVE)",
+    "translation": "头部命中伤害倍率 (PVE模式)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryheadShotDmgZomMultiplier_tooltip",
+    "original": "Multiplier on base damage for headshot",
+    "translation": "用于乘以头部命中基础伤害的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryheadShotIncChance",
+    "original": "Increased Headshot Chance (PVP)",
+    "translation": "头部命中概率提升 (PVP模式)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryheadShotIncChance_tooltip",
+    "original": "If dealt headshot, increase chance of wounding head. (ex. 20 means percentage of wounding head is 30% (20 + 10))",
+    "translation": "若命中头部，将提升头部受伤概率。 (例如：数值设为20时，头部受伤概率为30% (20+10))",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryheavyLoadModifier",
+    "original": "Bloom amplifier on Crouch Switching (Heavy Moodle Scaling)",
+    "translation": "蹲姿切换时弹道扩散度增幅 (负重状态图标缩放)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryheavyLoadModifier_tooltip",
+    "original": "This value adds more bloom when switching stances between stand and crouch depending on heavy moodle level.",
+    "translation": "此数值会根据负重状态图标等级，在站立与蹲姿切换时增加额外弹道扩散度。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryheavyMaxBloomModifier",
+    "original": "Max bloom limit (Heavy Moodle Scaling)",
+    "translation": "最大弹道扩散度限制 (负重状态图标缩放)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryheavyMaxBloomModifier_tooltip",
+    "original": "This value increases max bloom limit dpeending on heavy moodle level.",
+    "translation": "此数值会根据负重状态图标等级，提高最大弹道扩散度限制。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryheavyTurnEffectModifier",
+    "original": "Bloom amplifier on Turning/Moving (Heavy Moodle Scaling)",
+    "translation": "转向/移动时弹道扩散度增幅 (负重状态图标缩放)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryheavyTurnEffectModifier_tooltip",
+    "original": "This value adds more bloom when walking or turning (Heavy Moodle Scaling)",
+    "translation": "此数值会在行走或转向时增加额外弹道扩散度 (随负重状态图标等级变化)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryhideTracer",
+    "original": "Hide Tracer (DO NOT ENABLE)",
+    "translation": "隐藏弹道轨迹 (请勿启用)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryhitLevelScaling",
+    "original": "Hitchance Level Scaling",
+    "translation": "命中率等级缩放",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryhitLevelScaling_tooltip",
+    "original": "Affects how much aiming level will decrease the chances of not missing. Higher means lower chance of missing per level.",
+    "translation": "影响瞄准等级对降低未命中概率的效果，数值越高，每级瞄准等级降低的未命中概率越多。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryhyperHypoModifier",
+    "original": "Slower bloom reduction rate (Hyper/Hypo Moodle Scaling)",
+    "translation": "弹道扩散度降低速率减缓 (亢奋/低血糖状态图标缩放)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryhyperHypoModifier_tooltip",
+    "original": "Multiplier that affects how slow your crosshair reduces bloom.",
+    "translation": "此倍率会影响准星弹道扩散度的降低速度。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryinhaleModifier1",
+    "original": "Endurance level 1: Inhale time modifier (affects counter to how long char inhales)",
+    "translation": "耐力等级1：吸气时间修正值 (影响角色吸气时长计数器)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryinhaleModifier1_tooltip",
+    "original": "Value determines how long the characters inhales (adds bloom). Links to exhaleModifier1. Higher value means shorter timer, lower means longer.",
+    "translation": "此数值决定角色的吸气时长 (吸气时会增加弹道扩散度) ，与呼气修正值1相关联。数值越高，计时越短；数值越低，计时越长。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryinhaleModifier2",
+    "original": "Endurance level 2: Inhale time modifier",
+    "translation": "耐力等级2：吸气时间修正值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryinhaleModifier3",
+    "original": "Endurance level 3: Inhale time modifier",
+    "translation": "耐力等级3：吸气时间修正值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryinhaleModifier4",
+    "original": "Endurance level 4: Inhale time modifier",
+    "translation": "耐力等级4：吸气时间修正值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryisoCursorBlue",
+    "original": "Iso Cursor [Blue Value]",
+    "translation": "等距光标[蓝色数值]",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryisoCursorBlue_tooltip",
+    "original": "Linked to iso cursor color. Pick a color value from 0 to 255 and divide it by 255, must be from 0 to 1.",
+    "translation": "与等距光标颜色相关联，选取0-255的颜色数值并除以255，结果需在0-1之间。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryisoCursorGreen",
+    "original": "Iso Cursor [Green Value]",
+    "translation": "等距光标[绿色数值]",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryisoCursorGreen_tooltip",
+    "original": "Linked to iso cursor color. Pick a color value from 0 to 255 and divide it by 255, must be from 0 to 1.",
+    "translation": "与等距光标颜色相关联，选取0-255的颜色数值并除以255，结果需在0-1之间。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryisoCursorRed",
+    "original": "Iso Cursor [Red Value]",
+    "translation": "等距光标[红色数值]",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryisoCursorRed_tooltip",
+    "original": "Linked to iso cursor color. Pick a color value from 0 to 255 and divide it by 255, must be from 0 to 1.",
+    "translation": "与等距光标颜色相关联，选取0-255的颜色数值并除以255，结果需在0-1之间。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryisoCursorTransparency",
+    "original": "Iso Cursor [Transparency]",
+    "translation": "等距光标[透明度]",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryisoCursorTransparency_tooltip",
+    "original": "Linked to iso cursor transparency. Must be from 0 to 1.",
+    "translation": "与等距光标透明度相关联，结果需在0-1之间。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorymaxBulletDist",
+    "original": "Max Bullet Distance",
+    "translation": "最大子弹距离",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorymaxBulletDist_tooltip",
+    "original": "After certain distance, bullet will be removed from the world. Purpose is to prevent error when bullet is removed in an unrendered tile/chunk",
+    "translation": "超过该距离后，子弹将从游戏世界中移除。作用是避免子弹在未渲染区块/ tiles 中移除时出现错误。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorymaxDefenseReduction",
+    "original": "Max Defense (Max Damage Reduction Multiplier | PVP)",
+    "translation": "最大防御值 (最大伤害减免倍率 | PVP模式)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorymaxDefenseReduction_tooltip",
+    "original": "ex. 0.9 means reduces incoming damage by 90% when armor is maxed; applies to armor",
+    "translation": "例如：0.9表示护甲等级拉满时，可减免90% incoming伤害；仅对护甲生效",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorymaxFocusSpeed",
+    "original": "Max Focus Speed",
+    "translation": "最大专注速度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorymaxFocusSpeed_tooltip",
+    "original": "Part of the focus mechanic. Determines speed of crosshair reducing aimnum to 0 once process has begun.",
+    "translation": "专注机制的参数之一，决定专注过程开始后，准星将瞄准数值降至0的速度。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorymaxShotgunProjCone",
+    "original": "Max Projectile Cone (Shotguns)",
+    "translation": "最大投射物扩散角度 (霰弹枪)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorymaxShotgunProjCone_tooltip",
+    "original": "Shotgun has a max independent projectile cone.",
+    "translation": "霰弹枪拥有独立的最大投射物扩散角度。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorymaxaimnum",
+    "original": "Max bloom / Maxaimnum",
+    "translation": "最大弹道扩散度/最大瞄准数值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorymaxaimnum_tooltip",
+    "original": "Value that limits how much bloom is added to crosshair. Higher means larger possible bloom.",
+    "translation": "限制准星弹道扩散度增量的数值，数值越高，弹道扩散度最大可能值越大。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryminDamageToGetHitReaction",
+    "original": "Minimum Damage for Zombie to React to Projectile Hit",
+    "translation": "僵尸对子弹命中产生反应的最低伤害值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryminDamageToGetHitReaction_tooltip",
+    "original": "Minimum damage that needs to be done to zombie for it to react to projectile hit.",
+    "translation": "需对僵尸造成此最低伤害值，才能使其对子弹命中产生反应。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryminaimnumModifier",
+    "original": "Minaimnum Modifier",
+    "translation": "最小瞄准数值修正值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryminaimnumModifier_tooltip",
+    "original": "Value that affects crosshair's minimum bloom. Characters with low aiming level (0-2) will never be accurate (always has bloom). Set to 0 if you want to be OP or unlock focus mechanic at level 3.",
+    "translation": "影响准星最小弹道扩散度的数值。瞄准等级较低 (0-2级) 的角色永远无法精准瞄准 (始终存在弹道扩散) 。若想获得 overpower 效果或在3级解锁专注机制，可设为0。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorymissMax",
+    "original": "Max Miss",
+    "translation": "最大未命中阈值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorymissMax_tooltip",
+    "original": "Must be greater than min. Bullet misses if currentBloom > rand(minMiss + buff + aimLevel*hitScaling, maxMiss)",
+    "translation": "必须大于最小未命中阈值。当当前弹道扩散度 > 随机值 (最小未命中阈值 + 增益 + 瞄准等级×命中率缩放) 时，子弹未命中。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorymissMin",
+    "original": "Min Miss",
+    "translation": "最小未命中阈值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorymissMinTransparency",
+    "original": "Crosshair Transparency (Miss Min)",
+    "translation": "准星透明度 (最小未命中阈值)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorymissMinTransparency_tooltip",
+    "original": "Makes crosshair slightly transparent when bloom reaches \\\"Min Miss\\\" value so players know when they'll start having a chance of missing.",
+    "translation": "当弹道扩散度达到“最小未命中阈值”时，准星会略微变透明，提示玩家此时开始存在未命中概率。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorymissMin_tooltip",
+    "original": "Must be less than max. Bullet misses if currentBloom > rand(minMiss + buff + aimLevel*hitScaling, maxMiss)",
+    "translation": "必须小于最大未命中阈值。当当前弹道扩散度 > 随机值 (最小未命中阈值 + 增益 + 瞄准等级×命中率缩放) 时，子弹未命中。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorymoveeffect",
+    "original": "Moving Effect",
+    "translation": "移动效果",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorymoveeffect_tooltip",
+    "original": "Value that adds bloom when moving.",
+    "translation": "移动时增加弹道扩散度的数值。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorypainModifier",
+    "original": "Slower bloom reduction rate (Pain Moodle)",
+    "translation": "弹道扩散度降低速率减缓 (疼痛状态图标)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorypainModifier_tooltip",
+    "original": "This value must be very small as it affects how slow your crosshair reduces bloom.",
+    "translation": "此数值需设置为极小值，因其会影响准星弹道扩散度的降低速度。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorypainVisualModifier",
+    "original": "Shaky crosshair effect (Pain Moodle)",
+    "translation": "准星抖动效果 (疼痛状态图标)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorypainVisualModifier_tooltip",
+    "original": "Makes crosshair shaky.",
+    "translation": "使准星产生抖动效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorypanicPenaltyModifier",
+    "original": "Increased Distance Penalty (Panic Moodle)",
+    "translation": "距离惩罚增幅 (恐慌状态图标)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorypanicPenaltyModifier_tooltip",
+    "original": "Multiplier that determines how much panic increases the penalty affect when aiming at farther targets.",
+    "translation": "此倍率决定恐慌状态下，瞄准远处目标时惩罚效果的增强程度。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorypanicVisualModifier",
+    "original": "Shaky crosshair effect (Panic Moodle)",
+    "translation": "准星抖动效果 (恐慌状态图标)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorypanicVisualModifier_tooltip",
+    "original": "Makes crosshair shaky.",
+    "translation": "使准星产生抖动效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorypenDamageReductionMultiplier",
+    "original": "Bullet Penetration Reduction Multiplier",
+    "translation": "子弹穿透伤害减免倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorypenDamageReductionMultiplier_tooltip",
+    "original": "Ex: 0.1 means nerf bullet damage by 90% after penetrating through first zombie/player.",
+    "translation": "例如：0.1表示子弹穿透第一个僵尸/玩家后，伤害将削弱90%。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorypointBlankMaxDistance",
+    "original": "Max Distance for Point Blank",
+    "translation": "近距离射击最大距离",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorypointBlankMaxDistance_tooltip",
+    "original": "Max distance for point blank to register when projectile detects zombie in its proximity. Set to 0 to pretty much disable it.",
+    "translation": "投射物检测到附近有僵尸时，判定为近距离射击的最大距离。设为0可基本禁用近距离射击判定。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryproneExpoRecoilBuff",
+    "original": "Prone Recoil Control Buff",
+    "translation": "卧姿后坐力控制增益",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryproneExpoRecoilBuff_tooltip",
+    "original": "Multiplier that affects how much bloom is added depending on the previous bloom value the player shot at. Lower means less added bloom as you continue spraying.",
+    "translation": "根据玩家射击时的前一次弹道扩散度数值，决定新增弹道扩散度多少的倍率。数值越低，连续射击时新增的弹道扩散度越少。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryproneFocusCounterSpeedBuff",
+    "original": "Prone Buff: Focus Counter Speed",
+    "translation": "卧姿增益：专注计数速度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryproneFocusCounterSpeedBuff_tooltip",
+    "original": "When proning, you gain max accuracy faster (applies when focus mechanic is unlocked).",
+    "translation": "卧姿状态下，获得最大精准度的速度更快 (在解锁专注机制后生效) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryproneFocusLimitBuff",
+    "original": "Prone Buff: Reduce minimum bloom limit",
+    "translation": "卧姿增益：降低最小弹道扩散度限制",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryproneFocusLimitBuff_tooltip",
+    "original": "Reduces minimum bloom limit by a percentage; lower means smaller crosshair\\\"",
+    "translation": "按百分比降低最小弹道扩散度限制，数值越低，准星越小",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryproneRecoilBuff",
+    "original": "Prone Recoil Buff",
+    "translation": "卧姿后坐力增益",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryproneRecoilBuff_tooltip",
+    "original": "Multiplier reduction to gun recoil.",
+    "translation": "降低枪械后坐力的倍率。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryproneReduceSpeedBuff",
+    "original": "Prone Buff: Reduce Speed",
+    "translation": "卧姿增益：扩散降低速度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryproneReduceSpeedBuff_tooltip",
+    "original": "When proning, your crosshair reduces bloom faster. Helpful after intense cardio.",
+    "translation": "卧姿状态下，准星弹道扩散度降低速度更快，在高强度奔跑后尤为有用。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryproneTurnEffect",
+    "original": "Bloom addition rate when turning while prone",
+    "translation": "卧姿转向时弹道扩散度新增速率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryrecoilDelayModifier",
+    "original": "Recoil Delay Modifier",
+    "translation": "后坐力延迟修正值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryrecoilDelayModifier_tooltip",
+    "original": "Linked to Focus Counter Speed. Part of the focus mechanic. Weapon's recoil delay affects how long it takes for character to recover from recoil and this is a multiplier of that. Set to 0 to ignore weapon's recoil delay stat.",
+    "translation": "与专注计数速度相关联，为专注机制的参数之一。枪械的后坐力延迟会影响角色从后坐力中恢复的时长，此数值为对应倍率。设为0可忽略枪械的后坐力延迟属性。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryrecoilModifier",
+    "original": "Recoil Modifier",
+    "translation": "后坐力修正值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryrecoilModifier_tooltip",
+    "original": "Multiplier of gun's max dmg added as recoil to crosshair (adds bloom when shooting).",
+    "translation": "枪械最大伤害值乘以该倍率后，作为准星后坐力增量 (射击时会增加弹道扩散度) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryrecoilScaleModifier",
+    "original": "Recoil Control Modifier",
+    "translation": "后坐力控制修正值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryrecoilScaleModifier_tooltip",
+    "original": "Affects exponential growth of recoil (how much bloom is added depending on the previous bloom value the player shot at). Lower means less added bloom as you continue spraying.",
+    "translation": "影响后坐力指数增长的参数 (根据玩家射击时的前一次弹道扩散度数值，决定新增弹道扩散度的多少) 。数值越低，连续射击时新增的弹道扩散度越少。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryreducespeed",
+    "original": "Ballistic Concentrated Speed / Reduce Speed",
+    "translation": "弹道汇聚速度/扩散降低速度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryreducespeed_tooltip",
+    "original": "Value that affects how fast your crosshair tightens. Higher means faster.",
+    "translation": "影响准星弹道扩散度收紧速度的数值，数值越高，收紧速度越快。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryreloadEffectModifier",
+    "original": "Reload Effect Modifier",
+    "translation": "换弹效果修正值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryreloadEffectModifier_tooltip",
+    "original": "Value affects how much bloom is added when reloading and racking firearm.",
+    "translation": "影响换弹和拉动枪械枪机时弹道扩散度增量的数值。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryrunNGunBuff",
+    "original": "Run and Gun Buff",
+    "translation": "移动射击增益",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryrunNGunBuff_tooltip",
+    "original": "Multiplier that reduces penalty for moving and turning. 0.25 means 75% reduction to penalty.",
+    "translation": "降低移动和转向惩罚的倍率。0.25表示惩罚降低75%。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryrunNGunLv",
+    "original": "Level with Run and Gun Unlocked",
+    "translation": "解锁移动射击的等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryrunNGunLv_tooltip",
+    "original": "When aiming moving and turnin.",
+    "translation": "适用于边瞄准边移动和转向的场景。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryshotgunDamageMultiplier",
+    "original": "Damage Multiplier (Shotguns)",
+    "translation": "伤害倍率 (霰弹枪)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryshotgunDistanceModifier",
+    "original": "Shotgun Distance Modifier",
+    "translation": "霰弹枪距离修正值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryshotgunDistanceModifier_tooltip",
+    "original": "Multiplier on base stat (range) of shotgun. Default value is 0.75 which means 75% of vanilla's range.",
+    "translation": "乘以霰弹枪基础射程属性的倍率。默认值为0.75，意味着射程为游戏原生射程的75%。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryshotgunHitBuff",
+    "original": "Shotgun Hitchance Buff",
+    "translation": "霰弹枪命中率增益",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryshotgunHitBuff_tooltip",
+    "original": "A flat value that gives a flat increase in chances of hitting zombies with a shotgun.",
+    "translation": "固定提升霰弹枪命中僵尸概率的数值。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryshotgundivision",
+    "original": "Shotgun Splitting Angle",
+    "translation": "霰弹枪扩散角度",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryshotgundivision_tooltip",
+    "original": "Value affects shotgun spread. The lower the value, the more narrow the spread.",
+    "translation": "影响霰弹枪扩散范围的数值，数值越低，扩散范围越窄。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryshotgunnum",
+    "original": "Shotgun Projectile Count",
+    "translation": "霰弹枪投射物数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryshotgunnum_tooltip",
+    "original": "Amount of pellots shot",
+    "translation": "发射的弹丸数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryshowOutlines",
+    "original": "Show Outlines (need vanilla outlines checked)",
+    "translation": "显示轮廓 (需勾选游戏原生轮廓选项)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorystaminaCrawlScale",
+    "original": "Stamina Consumption when Switching Crawl Stance (Overall)",
+    "translation": "切换匍匐状态时耐力消耗 (整体)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorystaminaCrouchScale",
+    "original": "Stamina Consumption when Switching Crouch Stance (Overall)",
+    "translation": "切换蹲姿状态时耐力消耗 (整体)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorystaminaHeavyCrawlScale",
+    "original": "Stamina Consumption when Switching Crawl Stance (Heavy Moodle Scaling)",
+    "translation": "切换匍匐状态时耐力消耗 (负重状态图标缩放)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorystaminaHeavyCrawlScale_tooltip",
+    "original": "Multiplier that scales off of heavy moodle level",
+    "translation": "根据负重状态图标等级缩放的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorystaminaHeavyCrouchScale",
+    "original": "Stamina Consumption when Switching Crouch Stance (Heavy Moodle Scaling)",
+    "translation": "切换蹲姿状态时耐力消耗 (负重状态图标缩放)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorystaminaHeavyCrouchScale_tooltip",
+    "original": "Multiplier that scales off of heavy moodle level",
+    "translation": "根据负重状态图标等级缩放的倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorystressBloomModifier",
+    "original": "Minimum bloom limit (Stress Moodle Scaling)",
+    "translation": "最小弹道扩散度限制 (压力状态图标缩放)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorystressBloomModifier_tooltip",
+    "original": "Multiplier that affects how much is added to minaimnum or minimum bloom.",
+    "translation": "此倍率会影响最小瞄准数值或最小弹道扩散度的增量。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorystressVisualModifier",
+    "original": "Shaky crosshair effect (Stress Moodle Scaling)",
+    "translation": "准星抖动效果 (压力状态图标缩放)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorystressVisualModifier_tooltip",
+    "original": "Affects how intense the crosshair shaking affect is. Set to 0 to disable.",
+    "translation": "影响准星抖动效果的强度，设为0可禁用该效果。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorythroughChance",
+    "original": "Gunshot Clean Through Chance (PVP)",
+    "translation": "枪击贯穿概率 (PVP模式)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorythroughChance_tooltip",
+    "original": "Chance that a gunshot wound will not inflict a lodged bullet",
+    "translation": "枪击伤口不会造成子弹嵌体的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorytiredModifier",
+    "original": "Slower bloom reduction rate (Fatigue/Tired Moodle Scaling)",
+    "translation": "弹道扩散度降低速率减缓 (疲劳/疲倦状态图标缩放)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorytiredModifier_tooltip",
+    "original": "Multiplier that affects how slow your crosshair reduces bloom.",
+    "translation": "此倍率会影响准星弹道扩散度的降低速度。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryturningeffect",
+    "original": "Turning Effect",
+    "translation": "转向效果",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryturningeffect_tooltip",
+    "original": "Value that adds bloom when physically turning your feet, not hips.",
+    "translation": "双脚 (非髋部) 物理转向时增加弹道扩散度的数值。",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_Change_Z_Level_Key",
+    "original": "Activate Z Level Change",
+    "translation": "激活高度层级切换",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_distanceLimitScaling",
+    "original": "======Original Text Missing====",
+    "translation": "距离限制缩放",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryDebugGridMultiplier",
+    "original": "======Original Text Missing====",
+    "translation": "调试网格倍率",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryDebugOffset",
+    "original": "======Original Text Missing====",
+    "translation": "调试偏移量",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryDebugSpawnOffset",
+    "original": "======Original Text Missing====",
+    "translation": "调试生成偏移量",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryDebugEnableBow",
+    "original": "======Original Text Missing====",
+    "translation": "启用弓箭调试模式",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryDebugEnableVoodoo",
+    "original": "======Original Text Missing====",
+    "translation": "启用巫毒调试模式",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryDebugSayShotPart",
+    "original": "======Original Text Missing====",
+    "translation": "调试模式：播报命中部位",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryhitRegThreshold",
+    "original": "======Original Text Missing====",
+    "translation": "命中判定阈值",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorycarDotProdLimit",
+    "original": "======Original Text Missing====",
+    "translation": "车辆点积限制",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryangleBoundCar",
+    "original": "======Original Text Missing====",
+    "translation": "车辆角度边界",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryPlayerBulletPosCheck",
+    "original": "======Original Text Missing====",
+    "translation": "玩家子弹位置检查",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_Advanced_trajectorytoggleResetZLevel",
+    "original": "======Original Text Missing====",
+    "translation": "高级弹道：切换重置高度层级",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryisoCursorScalingX",
+    "original": "======Original Text Missing====",
+    "translation": "等距光标X轴缩放",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryisoCursorScalingY",
+    "original": "======Original Text Missing====",
+    "translation": "等距光标Y轴缩放",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryisoCursorOffsetX",
+    "original": "======Original Text Missing====",
+    "translation": "等距光标X轴偏移",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_Advanced_trajectoryisoCursorOffsetY",
+    "original": "======Original Text Missing====",
+    "translation": "等距光标Y轴偏移",
+    "stage": 2
+  }
+]

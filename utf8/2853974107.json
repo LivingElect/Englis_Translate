@@ -1,0 +1,26 @@
+[
+  {
+    "key": "ContextMenu_TurnOff",
+    "original": "Unplug",
+    "translation": "拔掉电源",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_TurnOn",
+    "original": "Plug in",
+    "translation": "插入电源",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_freezer_off",
+    "original": "Freezer Off",
+    "translation": "冷冻机关闭",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ContainerTitle_fridge_off",
+    "original": "Fridge Off",
+    "translation": "冰箱关闭",
+    "stage": 1
+  }
+]

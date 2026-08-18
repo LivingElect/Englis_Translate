@@ -1,0 +1,212 @@
+[
+  {
+    "key": "ContextMenu_InfectionScanner_ChangeMode",
+    "original": "Current mode: %1",
+    "translation": "当前模式: %1",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_InfectionScanner_InsertBattery",
+    "original": "Insert battery",
+    "translation": "装入电池",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_InfectionScanner_ModeScanning",
+    "original": "Scanning",
+    "translation": "扫描模式",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_InfectionScanner_ModeSporeDetector",
+    "original": "Spore Detection",
+    "translation": "孢子检测模式",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_InfectionScanner_RemoveBattery",
+    "original": "Remove battery",
+    "translation": "取出电池",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_InfectionScanner_ScanHuman",
+    "original": "Scan human",
+    "translation": "扫描人类",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_InfectionScanner_ScanYourself",
+    "original": "Scan yourself",
+    "translation": "扫描自己",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_InfectionScanner_SwapBattery",
+    "original": "Swap battery",
+    "translation": "更换电池",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TLOU.InfectionScanner",
+    "original": "Infection Scanner",
+    "translation": "感染扫描器",
+    "stage": 1
+  },
+  {
+    "key": "Print_Media_TLOUInfectionScanner_info",
+    "original": "<type:parent, width:1440, height:1080><type:texture, x:0, y:0, texture:getTexture(\"media/textures/printMedia/FlyerPics/FEDRA_infectionScanner_scanning.png\"), width:1440, height:1080>",
+    "translation": "<type:parent, width:1440, height:1080>",
+    "stage": 1
+  },
+  {
+    "key": "Print_Media_TLOUInfectionScanner_title",
+    "original": "FEDRA Manual: Scanning mode",
+    "translation": "FEDRA手册：扫描模式",
+    "stage": 1
+  },
+  {
+    "key": "Print_Text_TLOUInfectionScanner_info",
+    "original": "Manual\\nHow to use the Cordyceps Infection Scanner\\n\\n1. Configure the device and chose the detection mode using the button pad.\\n2. Press the red button to activate the scanner.\\n3. Point the scanner at the subject's neck.\\n4. A sound will play, once it finishes, the screen will light up: green for negative (not infected), red for positive (infected).\\n\\n[diagram showing how to use the FEDRA Infection Scanner]",
+    "translation": "使用手册\\n",
+    "stage": 1
+  },
+  {
+    "key": "Print_Text_TLOUInfectionScanner_title",
+    "original": "FEDRA Infection Scanner",
+    "translation": "FEDRA感染扫描器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DismantleInfectionScanner",
+    "original": "Dismantle Infection Scanner",
+    "translation": "拆解感染扫描仪",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_InfectionScanner",
+    "original": "Infection Scanner",
+    "translation": "感染扫描器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_InfectionScanner_SporeZoneRadius",
+    "original": "Spore Detection Radius [tiles]",
+    "translation": "孢子检测范围 [格]",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_InfectionScanner_SporeZoneRadius_tooltip",
+    "original": "<RED> <CENTRE> [REQUIRES CORDYCEPS SPORE ZONES BY BRAVEN] <BR> <LEFT> <RGB:1,1,1> The range of the spore detection mode of the scanner. This option can have an important performance impact if set too high.",
+    "translation": "<RED> <CENTRE> [需要Braven的虫草菌孢子区域MOD] <BR> <LEFT> <RGB:1,1,1> 扫描器的孢子检测模式范围。设置过高可能严重影响游戏性能。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_InfectionScanner_ModeScanning",
+    "original": "Scanning is used to check if a person is infected.",
+    "translation": "扫描模式用于检测人员是否被感染。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_InfectionScanner_ModeSporeDetector",
+    "original": "Spore Detection is used to detect spores near the scanner.",
+    "translation": "孢子检测模式用于探测扫描器附近的孢子。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_InfectionScanner_alreadyInMode",
+    "original": "Already in %1 mode.",
+    "translation": "已处于%1模式。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_InfectionScanner_isOFF",
+    "original": "Infection scanner needs to be turned ON.",
+    "translation": "感染扫描器需要先开启。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_InfectionScanner_needEquiping",
+    "original": "Infection scanner needs to be held in the main hand.",
+    "translation": "感染扫描器需要装备在主手。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_InfectionScanner_noBatteriesAvailable",
+    "original": "No batteries available.",
+    "translation": "没有可用电池。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_InfectionScanner_noBattery",
+    "original": "Infection scanner has no battery left.",
+    "translation": "感染扫描器电量耗尽。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_InfectionScanner_notInRange",
+    "original": "Not in range of the target to scan.",
+    "translation": "不在可扫描目标的范围内。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_InfectionScanner",
+    "original": "Equip as primary item to operate the infection scanner. Scan target, wait for answer, react accordingly.",
+    "translation": "装备为主物品以操作感染扫描器。扫描目标，等待结果，并作出相应反应。",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_CodeCheck",
+    "original": "======Original Text Missing====",
+    "translation": "获取代码检查页面",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_CodeList",
+    "original": "======Original Text Missing====",
+    "translation": "获取所有代码列表",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_EnableKeycard",
+    "original": "======Original Text Missing====",
+    "translation": "启用门禁卡授权",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_Inspect",
+    "original": "======Original Text Missing====",
+    "translation": "检查",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_PlayAlarm",
+    "original": "======Original Text Missing====",
+    "translation": "警报",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_TerminalID",
+    "original": "======Original Text Missing====",
+    "translation": "按终端ID搜索安全码",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_UseKeycard",
+    "original": "======Original Text Missing====",
+    "translation": "使用安全门禁卡",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_Use_injector",
+    "original": "======Original Text Missing====",
+    "translation": "使用注射器",
+    "stage": 2
+  },
+  {
+    "key": "ContextMenu_UserID",
+    "original": "======Original Text Missing====",
+    "translation": "按用户ID搜索安全码",
+    "stage": 2
+  }
+]

@@ -1,0 +1,1706 @@
+[
+  {
+    "key": "ItemName_Base.PriestPrayer",
+    "original": "Priest's Prayer",
+    "translation": "牧师的祈祷文",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Bleach",
+    "original": "Make Bleach",
+    "translation": "制作漂白剂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Cleaning_Liquid",
+    "original": "Make Cleaning Liquid",
+    "translation": "制作清洁液",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Write_A_Prayer",
+    "original": "Write a Prayer",
+    "translation": "写一篇祈祷文",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO",
+    "original": "Simple Overhaul: Traits and Occupations",
+    "translation": "简单大修：特质与职业",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_AddFitXPWhileRun",
+    "original": "Additional Fitness XP while running:",
+    "translation": "跑步时额外获得健身经验：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_AddFitXPWhileRun_tooltip",
+    "original": "Player can earn additional Fitness XP once per game minute while running.",
+    "translation": "玩家在跑步时每分钟有50%的几率获得1点健身经验。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_AgilityTraitsObtainable",
+    "original": "Agility traits can be earned:",
+    "translation": "可获得的敏捷特质：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_AgilityTraitsObtainable_tooltip",
+    "original": "Possibility to obtain XP boosts while leveling agility skills.<br>For example, player can obtain Sneaky trait to increase their XP gain for Sneaking skill.",
+    "translation": "在提升敏捷技能时有可能获得经验加成。<br>例如，玩家可以获得\"潜行者\"特质以提高潜行技能的经验获取。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_AlcoholicEarnable",
+    "original": "Alcoholic trait can be earned:",
+    "translation": "可获得的\"酒鬼\"特质：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_AlcoholicHoursToRemoveMax",
+    "original": "Max. hours to remove Alcoholic trait:",
+    "translation": "移除\"酒鬼\"特质的最大时间：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_AlcoholicHoursToRemoveMax_tooltip",
+    "original": "Should be higher than Min. 1 day = 24",
+    "translation": "应大于最小值。1天=24小时",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_AlcoholicHoursToRemoveMin",
+    "original": "Min. hours to remove Alcoholic trait:",
+    "translation": "移除\"酒鬼\"特质的最小时间：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_AlcoholicHoursToRemoveMin_tooltip",
+    "original": "Should be lower than Max. 1 day = 24",
+    "translation": "应小于最大值。1天=24小时",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_AlcoholicRemovable",
+    "original": "Alcoholic trait can be removed:",
+    "translation": "可移除的\"酒鬼\"特质：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_AlcoholicValueToEarnMax",
+    "original": "Max. value to earn Alcoholic trait:",
+    "translation": "获得\"酒鬼\"特质的最大酒精值：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_AlcoholicValueToEarnMax_tooltip",
+    "original": "Should be higher than Min. 1 alcohol bottle = ~300",
+    "translation": "应大于最小值。1瓶酒≈300",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_AlcoholicValueToEarnMin",
+    "original": "Min. value to earn Alcoholic trait:",
+    "translation": "获得\"酒鬼\"特质的最小酒精值：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_AlcoholicValueToEarnMin_tooltip",
+    "original": "Should be lower than Max. 1 alcohol bottle = ~300",
+    "translation": "应小于最大值。1瓶酒≈300",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_AllThumbsRemovable",
+    "original": "All Thumbs trait can be removed:",
+    "translation": "可移除的\"笨手笨脚\"特质：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_AllThumbsValueToRemove",
+    "original": "Value to remove All Thumbs trait:",
+    "translation": "移除\"笨手笨脚\"特质的值：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_AllThumbsValueToRemove_tooltip",
+    "original": "(transferring time)",
+    "translation": " (转移时间)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_BraveEarnable",
+    "original": "Brave trait can be earned:",
+    "translation": "可获得的\"勇敢\"特质：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_BraveHoursToEarnMax",
+    "original": "Max. hours survived to earn Brave trait:",
+    "translation": "获得\"勇敢\"特质的最大生存时间：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_BraveHoursToEarnMax_tooltip",
+    "original": "Should be higher than Min. 1 day = 24<br>x1.2 when starting with Cowardly trait.",
+    "translation": "应大于最小值。1天=24小时<br>如果开始时拥有\"懦弱\"特质，则乘以1.2。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_BraveHoursToEarnMin",
+    "original": "Min. hours survived to earn Brave trait:",
+    "translation": "获得\"勇敢\"特质的最小生存时间：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_BraveHoursToEarnMin_tooltip",
+    "original": "Should be lower than Max. 1 day = 24<br>x1.2 when starting with Cowardly trait.",
+    "translation": "应小于最大值。1天=24小时<br>如果开始时拥有\"懦弱\"特质，则乘以1.2。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_BraveZombiesKilledToEarnMax",
+    "original": "Max. zombies killed to earn Brave trait:",
+    "translation": "获得\"勇敢\"特质的最大僵尸击杀数：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_BraveZombiesKilledToEarnMax_tooltip",
+    "original": "Should be higher than Min.<br>x1.2 when starting with Cowardly trait.",
+    "translation": "应大于最小值。<br>如果开始时拥有\"懦弱\"特质，则乘以1.2。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_BraveZombiesKilledToEarnMin",
+    "original": "Min. zombies killed to earn Brave trait:",
+    "translation": "获得\"勇敢\"特质的最小僵尸击杀数：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_BraveZombiesKilledToEarnMin_tooltip",
+    "original": "Should be lower than Max.<br>x1.2 when starting with Cowardly trait.",
+    "translation": "应小于最大值。<br>如果开始时拥有\"懦弱\"特质，则乘以1.2。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_ClumsyRemovable",
+    "original": "Clumsy trait can be removed:",
+    "translation": "可移除的\"笨拙\"特质：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_CombatTraitsObtainable",
+    "original": "Combat traits can be earned:",
+    "translation": "可获得的战斗特质：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_CombatTraitsObtainable_tooltip",
+    "original": "Possibility to obtain XP boosts while leveling combat skills.<br>For example, player can obtain Baseball Player trait to increase their XP gain for Long Blunt skill.",
+    "translation": "在提升战斗技能时有可能获得经验加成。<br>例如，玩家可以获得\"棒球手\"特质以提高长钝器技能的经验获取。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_ConspicuousRemovable",
+    "original": "Conspicuous trait can be removed:",
+    "translation": "可移除的\"显眼\"特质：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_CowardlyHoursToRemoveMax",
+    "original": "Max. hours survived to remove Cowardly trait:",
+    "translation": "移除\"懦弱\"特质的最大生存时间：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_CowardlyHoursToRemoveMax_tooltip",
+    "original": "Should be higher than Min. 1 day = 24",
+    "translation": "应大于最小值。1天=24小时",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_CowardlyHoursToRemoveMin",
+    "original": "Min. hours survived to remove Cowardly trait:",
+    "translation": "移除\"懦弱\"特质的最小生存时间：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_CowardlyHoursToRemoveMin_tooltip",
+    "original": "Should be lower than Max. 1 day = 24",
+    "translation": "应小于最大值。1天=24小时",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_CowardlyRemovable",
+    "original": "Cowardly trait can be removed:",
+    "translation": "可移除的\"懦弱\"特质：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_CowardlyZombiesKilledToRemoveMax",
+    "original": "Max. zombies killed to remove Cowardly trait:",
+    "translation": "移除\"懦弱\"特质的最大僵尸击杀数：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_CowardlyZombiesKilledToRemoveMax_tooltip",
+    "original": "Should be higher than Min.",
+    "translation": "应大于最小值。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_CowardlyZombiesKilledToRemoveMin",
+    "original": "Min. zombies killed to remove Cowardly trait:",
+    "translation": "移除\"懦弱\"特质的最小僵尸击杀数：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_CowardlyZombiesKilledToRemoveMin_tooltip",
+    "original": "Should be lower than Max.",
+    "translation": "应小于最大值。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_CraftTraitsObtainable",
+    "original": "Crafting traits can be earned:",
+    "translation": "可获得的制作特质：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_CraftTraitsObtainable_tooltip",
+    "original": "Possibility to obtain XP boosts while leveling crafting skills.<br>For example, player can obtain Culinary trait to increase their XP gain for Cooking skill.",
+    "translation": "在提升制作技能时有可能获得经验加成。<br>例如，玩家可以获得\"烹饪达人\"特质以提高烹饪技能的经验获取。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_DesensitizedEarnable",
+    "original": "Desensitized trait can be earned:",
+    "translation": "可获得的\"麻木\"特质：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_DesensitizedHoursToEarnMax",
+    "original": "Max. hours survived to earn Desensitized trait:",
+    "translation": "获得\"麻木\"特质的最大生存时间：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_DesensitizedHoursToEarnMax_tooltip",
+    "original": "Should be higher than Min. 1 day = 24<br>x1.2 when starting with Cowardly trait.<br>x0.8 when starting with Brave trait.",
+    "translation": "应大于最小值。1天=24小时<br>如果开始时拥有\"懦弱\"特质，则乘以1.2。<br>如果开始时拥有\"勇敢\"特质，则乘以0.8。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_DesensitizedHoursToEarnMin",
+    "original": "Min. hours survived to earn Desensitized trait:",
+    "translation": "获得\"麻木\"特质的最小生存时间：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_DesensitizedHoursToEarnMin_tooltip",
+    "original": "Should be lower than Max. 1 day = 24<br>x1.2 when starting with Cowardly trait.<br>x0.8 when starting with Brave trait.",
+    "translation": "应小于最大值。1天=24小时<br>如果开始时拥有\"懦弱\"特质，则乘以1.2。<br>如果开始时拥有\"勇敢\"特质，则乘以0.8。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_DesensitizedZombiesKilledToEarnMax",
+    "original": "Max. zombies killed to earn Desensitized trait:",
+    "translation": "获得\"麻木\"特质的最大僵尸击杀数：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_DesensitizedZombiesKilledToEarnMax_tooltip",
+    "original": "Should be higher than Min.<br>x1.2 when starting with Cowardly trait.<br>x0.8 when starting with Brave trait.",
+    "translation": "应大于最小值。<br>如果开始时拥有\"懦弱\"特质，则乘以1.2。<br>如果开始时拥有\"勇敢\"特质，则乘以0.8。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_DesensitizedZombiesKilledToEarnMin",
+    "original": "Min. zombies killed to earn Desensitized trait:",
+    "translation": "获得\"麻木\"特质的最小僵尸击杀数：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_DesensitizedZombiesKilledToEarnMin_tooltip",
+    "original": "Should be lower than Max.<br>x1.2 when starting with Cowardly trait.<br>x0.8 when starting with Brave trait.",
+    "translation": "应小于最大值。<br>如果开始时拥有\"懦弱\"特质，则乘以1.2。<br>如果开始时拥有\"勇敢\"特质，则乘以0.8。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_DisorganizedRemovable",
+    "original": "Disorganized trait can be removed:",
+    "translation": "可移除的\"杂乱无章\"特质：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_DisorganizedValueToRemove",
+    "original": "Value to remove Disorganized trait:",
+    "translation": "移除\"杂乱无章\"特质的值：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_DisorganizedValueToRemove_tooltip",
+    "original": "(transferring weight)",
+    "translation": " (转移重量)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_FirearmTraitsObtainable",
+    "original": "Firearms traits can be earned:",
+    "translation": "可获得的枪械特质：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_FirearmTraitsObtainable_tooltip",
+    "original": "Possibility to obtain XP boosts while leveling firearm skills.<br>For example, player can obtain Shooter trait to increase their XP gain for Aiming skill.",
+    "translation": "在提升枪械技能时有可能获得经验加成。<br>例如，玩家可以获得\"神枪手\"特质以提高瞄准技能的经验获取。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_GracefulEarnable",
+    "original": "Graceful trait can be earned:",
+    "translation": "可获得的\"优雅\"特质：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_InconspicuousEarnable",
+    "original": "Inconspicuous trait can be earned:",
+    "translation": "可获得的\"不起眼\"特质：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_PacifistHoursToRemoveMax",
+    "original": "Max. hours survived to remove Pacifist trait:",
+    "translation": "移除\"和平主义者\"特质的最大生存时间：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_PacifistHoursToRemoveMax_tooltip",
+    "original": "Should be higher than Min. 1 day = 24",
+    "translation": "应大于最小值。1天=24小时",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_PacifistHoursToRemoveMin",
+    "original": "Min. hours survived to remove Pacifist trait:",
+    "translation": "移除\"和平主义者\"特质的最小生存时间：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_PacifistHoursToRemoveMin_tooltip",
+    "original": "Should be lower than Max. 1 day = 24",
+    "translation": "应小于最大值。1天=24小时",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_PacifistRemovable",
+    "original": "Pacifist trait can be removed:",
+    "translation": "可移除的\"和平主义者\"特质：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_PacifistSkillLvlToRemove",
+    "original": "Min. weapon skill level to remove Pacifist trait:",
+    "translation": "移除\"和平主义者\"特质的最小武器技能等级：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_PacifistSkillLvlToRemove_tooltip",
+    "original": "Any weapon skill but Maintenance and Reloading.",
+    "translation": "任何武器技能，除了维护和装填。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_PacifistZombiesKilledToRemoveMax",
+    "original": "Max. zombies killed to remove Pacifist trait:",
+    "translation": "移除\"和平主义者\"特质的最大僵尸击杀数：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_PacifistZombiesKilledToRemoveMax_tooltip",
+    "original": "Should be higher than Min.",
+    "translation": "应大于最小值。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_PacifistZombiesKilledToRemoveMin",
+    "original": "Min. zombies killed to remove Pacifist trait:",
+    "translation": "移除\"和平主义者\"特质的最小僵尸击杀数：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_PacifistZombiesKilledToRemoveMin_tooltip",
+    "original": "Should be lower than Max.",
+    "translation": "应小于最大值。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_SmokerHoursToRemoveMax",
+    "original": "Max. hours to remove Smoker trait:",
+    "translation": "移除\"烟鬼\"特质的最大时间：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_SmokerHoursToRemoveMax_tooltip",
+    "original": "Should be higher than Min. 1 day = 24",
+    "translation": "应大于最小值。1天=24小时",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_SmokerHoursToRemoveMin",
+    "original": "Min. hours to remove Smoker trait:",
+    "translation": "移除\"烟鬼\"特质的最小时间：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_SmokerHoursToRemoveMin_tooltip",
+    "original": "Should be lower than Max. 1 day = 24",
+    "translation": "应小于最大值。1天=24小时",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_SmokerRemovable",
+    "original": "Smoker trait can be removed:",
+    "translation": "可移除的\"烟鬼\"特质：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_SundayDriverHoursToRemoveMax",
+    "original": "Max. hours to remove Sunday Driver trait:",
+    "translation": "移除\"周日司机\"特质的最大时间：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_SundayDriverHoursToRemoveMax_tooltip",
+    "original": "Should be higher than Min. 1 day = 24",
+    "translation": "应大于最小值。1天=24小时",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_SundayDriverHoursToRemoveMin",
+    "original": "Min. hours to remove Sunday Driver trait:",
+    "translation": "移除\"周日司机\"特质的最小时间：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_SundayDriverHoursToRemoveMin_tooltip",
+    "original": "Should be lower than Max. 1 day = 24",
+    "translation": "应小于最大值。1天=24小时",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_SundayDriverRemovable",
+    "original": "Sunday Driver trait can be removed:",
+    "translation": "可移除的\"周日司机\"特质：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_SurvTraitsObtainable",
+    "original": "Survivalist traits can be earned:",
+    "translation": "可获得的生存特质：",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SOTO_SurvTraitsObtainable_tooltip",
+    "original": "Possibility to obtain XP boosts while leveling survivalist skills.<br>For example, player can obtain Forager trait to increase their XP gain for Foraging skill.",
+    "translation": "在提升生存技能时有可能获得经验加成。<br>例如，玩家可以获得\"采集者\"特质以提高采集技能的经验获取。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SOTO_MinersEndurancePickAxe",
+    "original": "Miner's Endurance effect.",
+    "translation": "矿工的耐力效果。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SOTO_MyBelovedWoodAxe",
+    "original": "My Beloved effect.",
+    "translation": "我的挚爱效果。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SOTO_StrongGripSledgehammer",
+    "original": "Strong Grip effect.",
+    "translation": "砍伐能手",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_Tailor",
+    "original": "Tailor",
+    "translation": "裁缝",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_animalcontrolofficerocc",
+    "original": "Animal Control Officer",
+    "translation": "动物控制员",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_botanistocc",
+    "original": "Botanist",
+    "translation": "植物学家",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_butcherocc",
+    "original": "Butcher",
+    "translation": "屠夫",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_campcounsocc",
+    "original": "Camp Counselor",
+    "translation": "营地辅导员",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_cashierocc",
+    "original": "Store Employee",
+    "translation": "商店员工",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_cleanermanocc",
+    "original": "Janitor",
+    "translation": "清洁工",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_criminalocc",
+    "original": "Criminal",
+    "translation": "罪犯",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_dancerocc",
+    "original": "Dancer",
+    "translation": "舞者",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_deliverymanocc",
+    "original": "Deliveryman",
+    "translation": "送货员",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_demoworkerocc",
+    "original": "Demolition Worker",
+    "translation": "拆除工人",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_detectiveocc",
+    "original": "Detective",
+    "translation": "侦探",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_dragracerocc",
+    "original": "Drag Racer",
+    "translation": "飙车手",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_gasstationoperatorocc",
+    "original": "Gas Station Operator",
+    "translation": "加油站操作员",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_gravemanocc",
+    "original": "Gravedigger",
+    "translation": "掘墓人",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_heavyathinstructorocc",
+    "original": "Weightlifting Instructor",
+    "translation": "举重教练",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_hunterocc",
+    "original": "Huntsman",
+    "translation": "猎人",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_junkyardworkerocc",
+    "original": "Junkyard Worker",
+    "translation": "废品场工人",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_lifeguardocc",
+    "original": "Lifeguard",
+    "translation": "救生员",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_loaderocc",
+    "original": "Loader",
+    "translation": "装卸工",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_minerocc",
+    "original": "Miner",
+    "translation": "矿工",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_paparazziocc",
+    "original": "Paparazzi",
+    "translation": "狗仔队",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_priestocc",
+    "original": "Priest",
+    "translation": "牧师",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_soldierocc",
+    "original": "Soldier",
+    "translation": "士兵",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_stuntmanocc",
+    "original": "Stuntman",
+    "translation": "特技演员",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_tailorocc",
+    "original": "Tailor",
+    "translation": "裁缝",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_teacherocc",
+    "original": "School Teacher",
+    "translation": "学校教师",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_truckerocc",
+    "original": "Truck Driver",
+    "translation": "卡车司机",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_veterinarianocc",
+    "original": "Veterinarian",
+    "translation": "兽医",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_Tailor",
+    "original": "Knows some tailoring recipes.",
+    "translation": "掌握部分裁缝配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_animalcontrolofficerocc",
+    "original": "Knows some trapping recipes.",
+    "translation": "了解一些陷阱配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_campcounsocc",
+    "original": "Knows some fishing recipes.",
+    "translation": "了解一些钓鱼配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_chef",
+    "original": "Knows some cooking recipes.",
+    "translation": "掌握部分烹饪配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_criminalocc",
+    "original": "Knows some improvised weapons recipes.",
+    "translation": "了解一些临时武器配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_electrician",
+    "original": "Knows some electrical recipes.",
+    "translation": "掌握部分电学配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_engineer",
+    "original": "Knows some bombs and noise generators recipes.",
+    "translation": "掌握部分炸弹及噪音发生器配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_farmer",
+    "original": "Knows some agriculture recipes.",
+    "translation": "掌握部分农业相关配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_fisherman",
+    "original": "Knows some fishing recipes.",
+    "translation": "掌握部分钓鱼相关配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_hunterocc",
+    "original": "Knows some trapping recipes.",
+    "translation": "了解一些陷阱配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_junkyardworkerocc",
+    "original": "Knows some metalworking recipes.",
+    "translation": "了解一些金属加工配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_lumberjack",
+    "original": "Allows slightly faster movement through forests and woodland.",
+    "translation": "在森林及林地中移动速度略微提升。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_metalworker",
+    "original": "Knows some metalworking recipes.",
+    "translation": "掌握部分金属加工配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_parkranger",
+    "original": "Allows much faster movement through forests and woodland.<br>Knows some trapping recipes.",
+    "translation": "在森林及林地中移动速度大幅提升。<br>掌握部分陷阱制作配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_tailorocc",
+    "original": "Knows some tailoring recipes.",
+    "translation": "了解一些裁缝配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_unemployed",
+    "original": "10 free trait points.",
+    "translation": "拥有10个免费特质点数。",
+    "stage": 1
+  },
+  {
+    "key": "UI_profdesc_veteran",
+    "original": "War. War never changes...",
+    "translation": "战争，战争从未改变……",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_AllThumbsDesc2",
+    "original": "Transfers inventory items slowly.<br>(+50% inventory transferring time. Slower actions.)",
+    "translation": "缓慢转移物品。<br> (+50% 物品转移时间。动作更慢。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BarFighterDesc2",
+    "original": "Used to getting in trouble.<br>Successful attacks in melee have a chance to reduce unhappiness.<br>Knows some improvised weapons recipes.",
+    "translation": "习惯于惹麻烦。<br>近战攻击成功时有几率减少不快乐。<br>了解一些临时武器配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Blacksmith",
+    "original": "Blacksmithing Basics",
+    "translation": "锻造基础",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Blacksmith2",
+    "original": "Blacksmithing Knowledge",
+    "translation": "锻造知识",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BlacksmithDesc2",
+    "original": "Knows some blacksmithing recipes.",
+    "translation": "了解一些锻造配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_DexterousDesc2",
+    "original": "Transfers inventory items quickly.<br>(-50% inventory transferring time. Faster actions.)",
+    "translation": "快速转移物品。<br> (-50% 物品转移时间。动作更快。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_FirstAid2Desc",
+    "original": "Has skills in First Aid.",
+    "translation": "拥有急救技能。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Gardener2Desc",
+    "original": "Has skills in Agriculture.",
+    "translation": "拥有农业技能。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_GardenerDesc2",
+    "original": "Knows some agriculture recipes.",
+    "translation": "了解一些农业配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Gymnast2desc",
+    "original": "Has skills in Nimble and Lightfooted.",
+    "translation": "拥有敏捷和轻足技能。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Hemophobic2Desc",
+    "original": "Panic when performing first aid on self and butchering animals. <br>Cannot perform first aid on others.<br>Gets stressed and unhappy when covered in blood.",
+    "translation": "为自己进行急救和屠宰动物时会恐慌。<br>无法为他人进行急救。<br>被血覆盖时会感到压力和不快乐。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Hunter2Desc",
+    "original": "Has skills in Aiming, Short Blade, Sneaking, Trapping and Tracking.",
+    "translation": "拥有瞄准、短刃、潜行、陷阱和追踪技能。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Mechanics2Desc",
+    "original": "Knows how to service and repair all types of vehicles.",
+    "translation": "知道如何维修和保养所有类型的车辆。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_MechanicsDesc",
+    "original": "Knows how to service and repair standard and heavy vehicles.",
+    "translation": "知道如何维修和保养标准及重型车辆。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_PacifistDesc",
+    "original": "Decreases combat XP gains.<br>(-25% XP for all weapon skills, Maintenance skill and Aiming skill.)",
+    "translation": "减少战斗经验获取。<br> (-25% 所有武器技能、维护技能和瞄准技能的经验。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_SOHikerDesc",
+    "original": "Experienced in hiking long distances.<br>Knows some trapping recipes.<br>(Slightly reduces accumulation of hunger, thirst and fatigue if walking for a while without stopping.)",
+    "translation": "有长途徒步经验。<br>了解一些陷阱配方。<br> (如果长时间行走而不停止，略微减少饥饿、口渴和疲劳的积累。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_SOSmokerDesc",
+    "original": "Has a tobacco addiction.<br>Smoking tobacco reduces stress, unhappiness, and hunger.<br>Abstaining from smoking increases stress, unhappiness, and hunger.<br>May cough, attracting unwanted attention.<br>Slightly increases endurance loss while running or fighting.",
+    "translation": "有烟草成瘾。<br>跑步或战斗时略微增加耐力消耗。<br>疲惫时可能会咳嗽。<br>吸烟减少压力、不快乐和饥饿。<br>戒烟会增加压力、不快乐和饥饿。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Scout2Desc",
+    "original": "Has skills in First Aid and Foraging.",
+    "translation": "拥有急救和采集技能。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_TailorDesc2",
+    "original": "Knows some tailoring recipes.",
+    "translation": "了解一些裁缝配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_WhittlerDesc2",
+    "original": "Knows some carving recipes.",
+    "translation": "了解一些雕刻配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_advancedforaging",
+    "original": "Advanced Foraging",
+    "translation": "高级采集",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_advancedforagingdesc",
+    "original": "Significantly increases the chances of finding specific items in Search Mode depending on your occupation.",
+    "translation": "根据职业显著增加在搜索模式下找到特定物品的几率。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_allergic",
+    "original": "Allergic",
+    "translation": "过敏",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_allergicdesc",
+    "original": "Sneezes involuntarily, attracting unwanted attention.<br>(Sneezes can be muffled with a tissue, handkerchief, or toilet paper.)",
+    "translation": "会不由自主地打喷嚏。<br> (可能会吸引不速之客。<br>可以用纸巾或卫生纸捂住喷嚏。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_animalfriend",
+    "original": "Animal Friend",
+    "translation": "动物之友",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_animalfriend2desc",
+    "original": "Has skills in Animal Care.",
+    "translation": "拥有动物护理技能。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_automechanic",
+    "original": "Auto Mechanic",
+    "translation": "汽车技师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_bladetools",
+    "original": "Cutting Tools",
+    "translation": "刀刃工具",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_bladetoolsdesc",
+    "original": "Gains +20% XP when using Axes, Short Blades, or Long Blades with the main hand.",
+    "translation": "使用短刃武器时获得15% 长刃经验，反之亦然。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_breakintechnique",
+    "original": "Break-in Technique",
+    "translation": "闯入技巧",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_breakintechniquedesc",
+    "original": "Axes deals more damage to doors and barricades.",
+    "translation": "斧头对门和障碍物造成更多伤害。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_breathingtech",
+    "original": "Breathing Technique",
+    "translation": "呼吸技巧",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_breathingtechdesc",
+    "original": "Increases endurance recovery while not moving.<br>(More effective while sitting.)",
+    "translation": "增加静止时的耐力恢复。<br> (坐下时更有效。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_calmminded",
+    "original": "Calm-minded",
+    "translation": "沉着冷静",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_calmmindeddesc",
+    "original": "Stays calm in any situation.<br>(Maximum stress cannot exceed 50%,<br>Stress and panic decrease faster.)",
+    "translation": "在任何情况下都能保持镇定。<br> (压力值上限不超过50%，<br>压力与恐慌状态下降速度更快。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_chronicmigraine",
+    "original": "Chronic Migraine",
+    "translation": "慢性偏头痛",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_chronicmigrainedesc",
+    "original": "Experiences frequent headaches.",
+    "translation": "经常头痛。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_commdriver",
+    "original": "Commercial Driver",
+    "translation": "商业司机",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_commdriverdesc",
+    "original": "Reduces fatigue gain when driving a moving vehicle.<br>Able to repair heavy vehicles.",
+    "translation": "驾驶移动车辆时减少疲劳积累。<br>能够维修重型车辆。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_cruelty",
+    "original": "Cruel",
+    "translation": "残忍",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_crueltydesc",
+    "original": "Increases combat XP gains.<br>(+25% XP for all weapon skills, Maintenance skill and Aiming skill.)",
+    "translation": "增加战斗经验获取。<br> (+25% 所有武器技能、维护技能和瞄准技能的经验。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_culinary",
+    "original": "Culinary",
+    "translation": "烹饪达人",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_culinarydesc",
+    "original": "Knows some cooking recipes.",
+    "translation": "了解一些烹饪配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_demostronggrip",
+    "original": "Strong Grip",
+    "translation": "强力握持",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_demostronggripdesc",
+    "original": "Heavy long blunt weapons like sledgehammers or clubs consume less endurance when swinging.",
+    "translation": "挥动重型长钝器时消耗更少耐力。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_depressivemood",
+    "original": "Depressive",
+    "translation": "抑郁者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_depressivemooddesc",
+    "original": "Often sad. May become depressed for no reason.<br>Bad mood can affect productivity.<br>(Unhappiness builds up over time.<br>Sudden depression may occur once every few days.<br>Reduces XP gain in all skills depending on<br>Unhappiness moodle, up to -10%.)",
+    "translation": "经常悲伤。可能会无缘无故抑郁。<br>坏心情可能影响生产力。<br> (不快乐会随时间积累。<br>每隔几天可能会突然抑郁。<br>根据不快乐情绪减少所有技能的经验获取，最多-10%。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_durab",
+    "original": "Durability",
+    "translation": "耐久",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_electrictech",
+    "original": "Electrical-Technician",
+    "translation": "电气技师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_electrictechdesc",
+    "original": "Knows some electrical recipes.",
+    "translation": "了解一些电气配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_enjoytheride",
+    "original": "Ride with the Wind",
+    "translation": "随风而行",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_enjoytheridedesc",
+    "original": "Driving at high speed reduces Stress and Unhappiness.<br>Able to repair sport vehicles.<br>(Vehicle speed must be over 60 MPH.)",
+    "translation": "高速驾驶减少压力和不快乐。<br>能够维修运动车辆。<br> (车速必须超过60 MPH。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_entomologist",
+    "original": "Entomologist",
+    "translation": "昆虫学家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_entomologistdesc",
+    "original": "Increases chance to find insects in Search mode.",
+    "translation": "增加在搜索模式下找到昆虫的几率。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_expshooter",
+    "original": "Sharpshooter",
+    "translation": "神射手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_fastmetabolism",
+    "original": "Fast Metabolism",
+    "translation": "快速代谢",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_fastmetabolismdesc",
+    "original": "Prone to lose weight.<br>Trains Fitness faster, but Strength slower.<br>(+30% calorie burn if weight is more than 70,<br>+30% Fitness XP, -30% Strength XP.)",
+    "translation": "容易减重。<br>健身训练更快，但力量训练更慢。<br> (如果体重超过70，+30% 卡路里消耗，<br>+30% 健身经验，-30% 力量经验。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_fearofthedark",
+    "original": "Nyctophobic",
+    "translation": "恐黑症",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_fearofthedarkdesc",
+    "original": "Fear of the dark. Panic without light sources.<br>Being in the dark for a long time also increases stress.",
+    "translation": "害怕黑暗。没有光源时会恐慌。<br>长时间处于黑暗中也会增加压力。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_forager",
+    "original": "Forager",
+    "translation": "采集者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_fragilehealth",
+    "original": "Fragile",
+    "translation": "脆弱",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_fragilehealthdesc",
+    "original": "Trains Strength and Fitness slower.<br>Carrying too much may cause health problems.<br>(-30% Strength and Fitness XP,<br>Heavy Load moodle gradually reduces health to 50%.)",
+    "translation": "力量和健身经验获取较慢。<br>负重过多可能导致健康问题。<br> (-30% 力量和健身经验，<br>\"负重过重\"状态会逐渐将健康降至50%。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_gasmanagement",
+    "original": "Experienced Refueler",
+    "translation": "经验丰富的加油员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_gasmanagementdesc",
+    "original": "Transfers inventory items, refuels vehicles and drains gasoline faster.<br>(-25% inventory transferring time, refueling vehicles and draining gasoline.<br>Up to -60% inventory transferring time with \\\"Dextrous\\\" trait.)",
+    "translation": "更快地转移物品、加油和排空汽油。<br> (-25% 物品转移时间、加油和排空汽油。<br>结合\"灵巧\"特质，最多减少60% 物品转移时间。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_genexp",
+    "original": "Generator Expert",
+    "translation": "发电机专家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_genexpdesc",
+    "original": "Knows how to operate and repair generators.<br>(Repairing a generator increases its condition by an additional 5%.)",
+    "translation": "知道如何操作和维修发电机。<br> (维修发电机时额外增加5%的状态。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_glassblower",
+    "original": "Glassblower",
+    "translation": "玻璃工",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_glassblowerdesc",
+    "original": "Knows some glassmaking recipes.",
+    "translation": "了解一些玻璃制作配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_heavyaxemybeloved",
+    "original": "Heavy Axe My Beloved",
+    "translation": "我的挚爱重斧",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_heavyaxemybeloveddesc",
+    "original": "Heavy axes like wood axes or battle axes consume less endurance when swinging.<br>Gains additional Axe XP when chopping trees.",
+    "translation": "挥动重斧时消耗更少耐力。<br>砍树时获得额外的斧头经验。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_highsweaty",
+    "original": "Excessive Sweating",
+    "translation": "多汗",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_highsweatydesc",
+    "original": "Increases wetness generated.<br>(Sweating increases during combat, running or doing fitness.)",
+    "translation": "增加湿气生成。<br> (战斗、跑步或健身时出汗更多。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_improvedforaging",
+    "original": "Improved Foraging",
+    "translation": "改进采集",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_improvedforagingdesc",
+    "original": "Increases the chances of finding specific items in Search Mode depending on your occupation.",
+    "translation": "根据职业增加在搜索模式下找到特定物品的几率。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_improvisedcleaning",
+    "original": "Improvised Cleaning",
+    "translation": "临时清洁",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_improvisedcleaningdesc",
+    "original": "Can make improvised cleaning supplies.<br>Knows how to make Bleach and Cleaning Liquid.",
+    "translation": "可以制作临时清洁用品。<br>知道如何制作漂白剂和清洁液。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_knappingbasics",
+    "original": "Knapping Basics",
+    "translation": "敲击基础",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_knappingbasicsdesc",
+    "original": "Knows some knapping recipes.",
+    "translation": "了解一些敲击配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_larkperson",
+    "original": "Lark",
+    "translation": "早起鸟",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_larkpersondesc",
+    "original": "Prefers to be awake in the morning.<br>(Fatigue gains more slowly in the morning (05:00 a.m. - 10:00 a.m.),<br>but faster in the evening (05:00 p.m. - 10:00 p.m.)).",
+    "translation": "喜欢在早上保持清醒。<br> (早上 (05:00 - 10:00) 疲劳积累较慢，<br>但晚上 (17:00 - 22:00) 疲劳积累较快。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_lesssweaty",
+    "original": "Low Sweating",
+    "translation": "少汗",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_lesssweatydesc",
+    "original": "Reduces wetness generated.<br>(May be less effective while under rain.)",
+    "translation": "减少湿气生成。<br> (在雨中可能效果较差。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_lifelonglearner",
+    "original": "Lifelong Learner",
+    "translation": "终身学习者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_lifelonglearnerdesc",
+    "original": "Does not get bored while reading educational literature.",
+    "translation": "阅读教育文献时不会感到无聊。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_liquidblood",
+    "original": "Thin-blooded",
+    "translation": "薄血",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_liquidblooddesc",
+    "original": "Wounds bleeds more.<br>(+100% damage from bleeding.)",
+    "translation": "伤口流血较多。<br> (+100% 流血伤害。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_marathonrunner",
+    "original": "Marathon Runner",
+    "translation": "马拉松跑者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_marathonrunnerdesc",
+    "original": "Increases endurance recovery while running.<br>(Does not affect running while sneaking.)",
+    "translation": "增加跑步时的耐力恢复。<br> (不影响潜行时的跑步。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_masonry",
+    "original": "Masonry",
+    "translation": "石工技艺",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_metalwelder",
+    "original": "Metal Welder",
+    "translation": "金属焊工",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_metalwelderdesc",
+    "original": "Knows some metalworking recipes.",
+    "translation": "了解一些金属加工配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_minersendurance",
+    "original": "Miner's Endurance",
+    "translation": "矿工的耐力",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_minersendurancedesc",
+    "original": "Has a small chance to partially recover endurance after a successful weapon attack.<br>Muscle strain recovers faster.",
+    "translation": "挥动近战武器时有几率恢复耐力。<br>任何活动后肌肉恢复更快。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_mushroompicker",
+    "original": "Mushroom Picker",
+    "translation": "采蘑菇者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_mushroompickerdesc",
+    "original": "Increases chance to find mushrooms in Search mode.",
+    "translation": "增加在搜索模式下找到蘑菇的几率。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_nimble",
+    "original": "Agile",
+    "translation": "敏捷",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ninjaway",
+    "original": "Between the Shadows",
+    "translation": "影中之影",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ninjawaydesc",
+    "original": "Increases endurance recovery while sneaking.<br>(More effective if staying still or running while sneaking.)",
+    "translation": "增加潜行时的耐力恢复。<br> (静止或潜行跑步时更有效。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_optimistmood",
+    "original": "Optimist",
+    "translation": "乐观主义者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_optimistmooddesc",
+    "original": "Less bored. May not be depressed for a long time.<br>(-50% passive boredom generation.<br>Maximum Unhappiness level cannot exceed 50% for 48 hours.)",
+    "translation": "较少无聊。可能长时间不会抑郁。<br> (-50% 被动无聊生成。<br>48小时内不快乐不会超过50%。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_owlperson",
+    "original": "Owl",
+    "translation": "夜猫子",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_owlpersondesc",
+    "original": "Prefers to stay awake in the evenings.<br>(Fatigue gains more slowly in the evening (05:00 p.m. - 10:00 p.m.),<br>but faster in the morning (05:00 a.m. - 10:00 a.m.)).",
+    "translation": "喜欢在晚上保持清醒。<br> (晚上 (17:00 - 22:00) 疲劳积累较慢，<br>但早上 (05:00 - 10:00) 疲劳积累较快。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_panicattacks",
+    "original": "Panic Attacks",
+    "translation": "恐慌发作",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_panicattacksdesc",
+    "original": "Suffers from sudden panic attacks.<br>Panic passes slower.<br>(May wake up from a panic attack.<br>Panic attacks become less frequent with survived time.)",
+    "translation": "会突然恐慌发作。<br>恐慌消退较慢。<br> (可能会从恐慌发作中醒来。<br>随着生存时间的增加，恐慌发作的频率会降低。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_potter",
+    "original": "Potter",
+    "translation": "陶工",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_priestspirit",
+    "original": "Priestly Spirituality",
+    "translation": "牧师精神",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_priestspiritdesc",
+    "original": "Can write prayers to improve mental state.<br>(Prayers slightly reduce stress, boredom and unhappiness.)",
+    "translation": "可以写祈祷文来改善精神状态。<br> (祈祷文略微减少压力、无聊和不快乐。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_pronetoillness2desc",
+    "original": "More prone to disease. May accidentally catch a cold.<br>Faster rate of zombification.<br>(+25% zombification speed, +70% chance of catching a cold,<br>+20% cold strength, +50% cold progression speed,<br>has a negligible chance of catching a cold while outside.)",
+    "translation": "更容易生病。可能会意外感冒。<br>僵尸化速度更快。<br> (+25% 僵尸化速度，+70% 感冒几率，<br>+20% 感冒强度，+50% 感冒进展速度，<br>在户外时有极小的几率感冒。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_sensitivedigestion",
+    "original": "Sensitive Digestion",
+    "translation": "敏感消化",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_sensitivedigestiondesc",
+    "original": "Experiences stomach discomfort, pain, and nausea when overeating.<br>(The higher the fullness, the stronger the discomfort, pain, and nausea.)",
+    "translation": "暴饮暴食时会感到胃痛和恶心。<br> (吃得越多，疼痛和恶心越强。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_shooter",
+    "original": "Shooter",
+    "translation": "射手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_shooter2desc",
+    "original": "Has skills in Aiming and Reloading.",
+    "translation": "拥有瞄准和装填技能。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_slack",
+    "original": "Slack",
+    "translation": "松弛",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_slaughterer",
+    "original": "Slaughterer",
+    "translation": "屠宰者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_slaughterer2desc",
+    "original": "Has skills in Butchering.",
+    "translation": "拥有屠宰技能。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_slowmetabolism",
+    "original": "Slow Metabolism",
+    "translation": "慢速代谢",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_slowmetabolismdesc",
+    "original": "Prone to gain weight.<br>Trains Strength faster, but Fitness slower.<br>(-30% calorie burn if weight is less than 90,<br>+30% Strength XP, -30% Fitness XP.)",
+    "translation": "容易增重。<br>力量训练更快，但健身训练更慢。<br> (如果体重低于90，-30% 卡路里消耗，<br>+30% 力量经验，-30% 健身经验。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_smasher",
+    "original": "Smasher",
+    "translation": "粉碎者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_smelter",
+    "original": "Smelter",
+    "translation": "熔炼师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_snorer",
+    "original": "Snorer",
+    "translation": "打鼾者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_snorerdesc",
+    "original": "Snores loudly during sleep, attracting unwanted attention.",
+    "translation": "睡觉时打鼾声很大。<br> (可能会吸引不速之客。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_soalcoholic",
+    "original": "Alcoholic",
+    "translation": "酒鬼",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_soalcoholicdesc",
+    "original": "Has an alcohol addiction.<br>Abstaining from alcohol increases boredom, unhappiness, and thirst.<br>Prolonged abstinence increases fatigue, stress, headache, and nausea.<br>Alcohol's effect on drowsiness is reduced.",
+    "translation": "有酒精成瘾。<br>饮酒不会导致疲劳。<br>戒酒会增加无聊、不快乐和口渴。<br>长期戒酒会增加疲劳、压力、头痛和恶心。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_sorelegs",
+    "original": "Sore Legs",
+    "translation": "腿痛",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_sorelegsdesc",
+    "original": "Experiences pain in the legs when walking, running, sprinting, doing fitness and stomping.<br>While sprinting, the pain and endurance consumption is much higher.<br>(Sprinting level reduces pain while running and sprinting.<br>Lightfooted level reduces walking and stomping pain.)",
+    "translation": "行走、跑步、冲刺、健身和跺脚时会感到腿痛。<br>冲刺时疼痛和耐力消耗更高。<br> (冲刺等级减少跑步和冲刺时的疼痛。<br>轻足等级减少行走和跺脚时的疼痛。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_spearman",
+    "original": "Spearer",
+    "translation": "长矛手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_stabber",
+    "original": "Stabber",
+    "translation": "刺击者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_strongback",
+    "original": "Strong Back",
+    "translation": "强背",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_strongbackdesc",
+    "original": "Increases carry weight.<br>(Plus 1-2 carry weight depending on Strength level.)",
+    "translation": "增加负重。<br> (根据力量等级增加1-2点负重。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_swordsman",
+    "original": "Fencer",
+    "translation": "剑客",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_taut",
+    "original": "Taut",
+    "translation": "紧绷",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_thickblood",
+    "original": "Thick-blooded",
+    "translation": "厚血",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_thickblooddesc",
+    "original": "Wounds bleeds less.<br>(-50% damage from bleeding.)",
+    "translation": "伤口流血较少。<br> (-50% 流血伤害。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_tireless",
+    "original": "Tireless",
+    "translation": "不知疲倦",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_tirelessdesc",
+    "original": "Has a small chance to partially recover endurance after a successful weapon attack.<br>Muscle strain recovers faster.",
+    "translation": "挥动近战武器时有几率恢复耐力。<br>任何活动后肌肉恢复更快。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_tracker",
+    "original": "Tracker",
+    "translation": "追踪者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_trapper",
+    "original": "Trapper",
+    "translation": "陷阱师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_trapperdesc",
+    "original": "Knows some trapping recipes.",
+    "translation": "了解一些陷阱配方。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_usedtocorpses",
+    "original": "Accustomed to the Dead",
+    "translation": "习惯尸体",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_usedtocorpsesdesc",
+    "original": "Decaying corpses do not cause nausea.<br>(If do not have nausea at the moment. Does not affect zombification sickness.)",
+    "translation": "腐烂的尸体不会引起恶心。<br> (如果当前没有恶心。不影响僵尸化疾病。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_weakback",
+    "original": "Weak Back",
+    "translation": "弱背",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_weakbackdesc",
+    "original": "Reduces carry weight.<br>(Minus 1-3 carry weight depending on Strength level.)",
+    "translation": "减少负重。<br> (根据力量等级减少1-3点负重。)",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_woodworker",
+    "original": "Woodworker",
+    "translation": "木工",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_HatRusCrimea",
+    "original": "======Original Text Missing====",
+    "translation": "这是什么？19世纪50年代的东西吗？<br>这是19世纪克里米亚战争期间俄罗斯帝国陆军使用的草帽的复制品。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_HatRusPilotka1",
+    "original": "======Original Text Missing====",
+    "translation": "适合青少年共产主义阶段的完美帽子。<br>看起来是标准的冷战款式。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_HatRusPilotka2",
+    "original": "======Original Text Missing====",
+    "translation": "适合青少年共产主义阶段的完美帽子。<br>红色似乎代表某种军官身份。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_HatRusPilotka3",
+    "original": "======Original Text Missing====",
+    "translation": "适合青少年共产主义阶段的完美帽子。<br>这是著名的苏联侧帽的战时生产变种。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_HatRusPilotka4",
+    "original": "======Original Text Missing====",
+    "translation": "适合青少年共产主义阶段的完美帽子。<br>看起来是高质量的军官款式。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_HatRusPilotka5",
+    "original": "======Original Text Missing====",
+    "translation": "适合青少年共产主义阶段的完美帽子。<br>浅蓝色的镶边似乎符合航空兵部队的样式。",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_HatRusPilotka6",
+    "original": "======Original Text Missing====",
+    "translation": "适合青少年共产主义阶段的完美帽子。<br>绿色的镶边似乎暗示着边防部队。",
+    "stage": 2
+  }
+]

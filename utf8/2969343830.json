@@ -1,0 +1,296 @@
+[
+  {
+    "key": "IGUI_StreetSweeper_AutoDeleteOff",
+    "original": "New items will be put into the waste storage",
+    "translation": "新物品将存入废物存储箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_StreetSweeper_AutoDeleteOn",
+    "original": "New items will automatically be removed",
+    "translation": "新物品将自动清除",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_StreetSweeper_SpaceRemaining",
+    "original": "%1 remaining in waste storage",
+    "translation": "废物存储箱剩余空间：%1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_StreetSweeper_ToggleAutoDelete",
+    "original": "Toggle auto delete",
+    "translation": "切换自动清除功能",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_StreetSweeper_TrunkFull",
+    "original": "No more space in the storage",
+    "translation": "存储空间已满",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93fordElgin",
+    "original": "'93 Ford CF8000 Elgin Street Sweeper",
+    "translation": "'93款福特CF8000埃尔金扫街车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName93fordElginSpec",
+    "original": "'93 Ford CF8000 Elgin Special Street Sweeper",
+    "translation": "'93款福特CF8000埃尔金专用扫街车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCF8KBrushes",
+    "original": "Sweeper Brushes",
+    "translation": "清扫滚刷",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartCF8KTrunk",
+    "original": "Waste storage",
+    "translation": "废物存储箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordCF8000Brushes",
+    "original": "Elgin Sweeper Brushes",
+    "translation": "埃尔金清扫滚刷总成",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordCF8000Bumper0",
+    "original": "93 Ford CF8000 Bumper",
+    "translation": "93款福特CF8000保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordCF8000BumperA",
+    "original": "93 Ford CF8000 Reinforced Bumper",
+    "translation": "93款福特CF8000强化保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordCF8000Door2",
+    "original": "93 Ford CF8000 Door",
+    "translation": "93款福特CF8000车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordCF8000DoubleTires2",
+    "original": "93 Ford CF8000 Double Tires",
+    "translation": "93款福特CF8000双联轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordCF8000EngineDoor2",
+    "original": "93 Ford CF8000 Hood",
+    "translation": "93款福特CF8000引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordCF8000FrontWindowArmor",
+    "original": "93 Ford CF8000 Front Window Armor",
+    "translation": "93款福特CF8000前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordCF8000Magazine",
+    "original": "93 Ford CF8000 Auto Manual",
+    "translation": "93款福特CF8000汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordCF8000Muffler0",
+    "original": "93 Ford CF8000 Muffler",
+    "translation": "93款福特CF8000消音器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordCF8000RearWindshield2",
+    "original": "93 Ford CF8000 Rear Windshield",
+    "translation": "93款福特CF8000后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordCF8000Seat2",
+    "original": "93 Ford CF8000 Seat",
+    "translation": "93款福特CF8000座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordCF8000SideWindow2",
+    "original": "93 Ford CF8000 Side Window",
+    "translation": "93款福特CF8000侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordCF8000Tire2",
+    "original": "93 Ford CF8000 Tire",
+    "translation": "93款福特CF8000轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordCF8000Windshield2",
+    "original": "93 Ford CF8000 Windshield",
+    "translation": "93款福特CF8000挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordCF8000WindshieldArmor",
+    "original": "93 Ford CF8000 Windshield Armor",
+    "translation": "93款福特CF8000挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.93fordCF8000WindshieldRearArmor",
+    "original": "93 Ford CF8000 Rear Windshield Armor",
+    "translation": "93款福特CF8000后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordCF8000.DismantleDoubleTires",
+    "original": "Dismantle 93 Ford CF8000 Double Tires",
+    "translation": "拆卸93款福特CF8000双联轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordCF8000.MakeDoubleTires",
+    "original": "Make 93 Ford CF8000 Double Tires",
+    "translation": "安装93款福特CF8000双联轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordCF8000.MakeFrontDoor",
+    "original": "Make 93 Ford CF8000 Front Door",
+    "translation": "制造93款福特CF8000前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordCF8000.MakeFrontSeat",
+    "original": "Make 93 Ford CF8000 Front Seat",
+    "translation": "制造93款福特CF8000驾驶座",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordCF8000.MakeFrontSideWindow",
+    "original": "Make 93 Ford CF8000 Front Side Window",
+    "translation": "制造93款福特CF8000前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordCF8000.MakeFrontWindowArmor",
+    "original": "Make 93 Ford CF8000 Front Window Armor",
+    "translation": "制造93款福特CF8000前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordCF8000.MakeFrontWindshield",
+    "original": "Make 93 Ford CF8000 Front Windshield",
+    "translation": "制造93款福特CF8000前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordCF8000.MakeFrontWindshieldArmor",
+    "original": "Make 93 Ford CF8000 Front Windshield Armor",
+    "translation": "制造93款福特CF8000前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordCF8000.MakeHood",
+    "original": "Make 93 Ford CF8000 Hood",
+    "translation": "制造93款福特CF8000引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordCF8000.MakeMuffler",
+    "original": "Make 93 Ford CF8000 Muffler",
+    "translation": "制造93款福特CF8000消音器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordCF8000.MakeRearWindshield",
+    "original": "Make 93 Ford CF8000 Rear Windshield",
+    "translation": "制造93款福特CF8000后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordCF8000.MakeRearWindshieldArmor",
+    "original": "Make 93 Ford CF8000 Rear Windshield Armor",
+    "translation": "制造93款福特CF8000后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordCF8000.MakeReinforcedFrontBumper",
+    "original": "Make 93 Ford CF8000 Reinforced Front Bumper",
+    "translation": "制造93款福特CF8000强化前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordCF8000.MakeSweepingBrushes",
+    "original": "Make 93 Ford CF8000 Sweeping Brushes",
+    "translation": "制造93款福特CF8000清扫滚刷总成",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_93fordCF8000.MakeTire",
+    "original": "Make 93 Ford CF8000 Tire",
+    "translation": "制造93款福特CF8000轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StreetSweeper",
+    "original": "KI5 | '93 Ford CF-8000 Elgin Street Sweeper",
+    "translation": "KI5 | 93款福特CF-8000埃尔金扫地车",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StreetSweeper_AllowAshes",
+    "original": "Sweep ashes",
+    "translation": "清扫灰烬",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StreetSweeper_AllowBlood",
+    "original": "Clean blood",
+    "translation": "清理血迹",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StreetSweeper_AllowCorpses",
+    "original": "Sweep corpses",
+    "translation": "清扫尸体",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StreetSweeper_AllowGrime",
+    "original": "Remove grime",
+    "translation": "清除污垢",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StreetSweeper_AllowItems",
+    "original": "Sweep items",
+    "translation": "清扫物品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StreetSweeper_AllowTiles",
+    "original": "Remove whitelisted tiles",
+    "translation": "清除白名单内格子",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StreetSweeper_SpriteWhitelist",
+    "original": "Whitelist for sprites to be removed (a;b;c)",
+    "translation": "格子清除白名单 (格式：a;b;c)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StreetSweeper_SpriteWhitelist_tooltip",
+    "original": "You can list exact sprite names or the start of tilepacks. Separate them with ;",
+    "translation": "你可以列出确切的物品名称或图块包的开头部分，用逗号分隔它们。",
+    "stage": 1
+  }
+]

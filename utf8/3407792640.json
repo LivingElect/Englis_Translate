@@ -1,0 +1,416 @@
+[
+  {
+    "key": "IGUI_perks_Scavenging",
+    "original": "Scavenging",
+    "translation": "拾荒",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_perks_Scavenging_Description",
+    "original": "Your chance of finding extra stuff while looting containers.",
+    "translation": "搜索容器时，有更高的概率发现额外物品。",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ScavengerSkill.BookScavenging1",
+    "original": "Scavenging I: \\\"Where Are My Keys\\\"",
+    "translation": "拾荒技能书Vol.1：《我的钥匙在哪》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ScavengerSkill.BookScavenging2",
+    "original": "Scavenging II: \\\"Searching the Couch For Change\\\"",
+    "translation": "拾荒技能书Vol.2：《沙发缝里找零钱》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ScavengerSkill.BookScavenging3",
+    "original": "Scavenging III: \\\"The Last Place You Looked\\\"",
+    "translation": "拾荒技能书Vol.3：《你最后看过的那个地方》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ScavengerSkill.BookScavenging4",
+    "original": "Scavenging IV: \\\"Seriously, Where Are My Keys\\\"",
+    "translation": "拾荒技能书Vol.4：《说真的，我的钥匙呢》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ScavengerSkill.BookScavenging5",
+    "original": "Scavenging V: \\\"The Search for Atlantis\\\"",
+    "translation": "拾荒技能书Vol.5：《寻找亚特兰蒂斯》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ScavengerSkill.BookScavengingSet",
+    "original": "Set of Scavenging Books",
+    "translation": "拾荒技能书套装",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ScavengingSkill.BookScavenging1",
+    "original": "Scavenging I: \\\"Where Are My Keys\\\"",
+    "translation": "拾荒技能书Vol.1：《我的钥匙在哪》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ScavengingSkill.BookScavenging2",
+    "original": "Scavenging II: \\\"Searching the Couch For Change\\\"",
+    "translation": "拾荒技能书Vol.2：《沙发缝里找零钱》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ScavengingSkill.BookScavenging3",
+    "original": "Scavenging III: \\\"The Last Place You Looked\\\"",
+    "translation": "拾荒技能书Vol.3：《你最后看过的那个地方》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ScavengingSkill.BookScavenging4",
+    "original": "Scavenging IV: \\\"Seriously Where Are My Keys\\\"",
+    "translation": "拾荒技能书Vol.4：《说真的我钥匙在哪》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ScavengingSkill.BookScavenging5",
+    "original": "Scavenging V: \\\"The Search for Atlantis\\\"",
+    "translation": "拾荒技能书Vol.5：《寻找亚特兰蒂斯》",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level0BonusLoot",
+    "original": "Level 0 Bonus Loot",
+    "translation": "0级额外战利品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level0BonusLoot_tooltip",
+    "original": "How much extra you find.",
+    "translation": "额外发现物品的数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level0FindChance",
+    "original": "Level 0 Chance",
+    "translation": "0级发现几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level0FindChance_tooltip",
+    "original": "How often the Scavenging skill will find things.",
+    "translation": "拾荒技能发现物品的触发频率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level10BonusLoot",
+    "original": "Level 10 Bonus Loot",
+    "translation": "10级额外战利品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level10BonusLoot_tooltip",
+    "original": "How much extra you find.",
+    "translation": "额外发现物品的数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level10FindChance",
+    "original": "Level 10 Chance",
+    "translation": "10级发现几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level10FindChance_tooltip",
+    "original": "How often the Scavenging skill will find things.",
+    "translation": "拾荒技能发现物品的触发频率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level1BonusLoot",
+    "original": "Level 1 Bonus Loot",
+    "translation": "1级额外战利品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level1BonusLoot_tooltip",
+    "original": "How much extra you find.",
+    "translation": "额外发现物品的数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level1FindChance",
+    "original": "Level 1 Chance",
+    "translation": "1级发现几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level1FindChance_tooltip",
+    "original": "How often the Scavenging skill will find things.",
+    "translation": "拾荒技能发现物品的触发频率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level2BonusLoot",
+    "original": "Level 2 Bonus Loot",
+    "translation": "2级额外战利品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level2BonusLoot_tooltip",
+    "original": "How much extra you find.",
+    "translation": "额外发现物品的数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level2FindChance",
+    "original": "Level 2 Chance",
+    "translation": "2级发现几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level2FindChance_tooltip",
+    "original": "How often the Scavenging skill will find things.",
+    "translation": "拾荒技能发现物品的触发频率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level3BonusLoot",
+    "original": "Level 3 Bonus Loot",
+    "translation": "3级额外战利品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level3BonusLoot_tooltip",
+    "original": "How much extra you find.",
+    "translation": "额外发现物品的数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level3FindChance",
+    "original": "Level 3 Chance",
+    "translation": "3级发现几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level3FindChance_tooltip",
+    "original": "How often the Scavenging skill will find things.",
+    "translation": "拾荒技能发现物品的触发频率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level4BonusLoot",
+    "original": "Level 4 Bonus Loot",
+    "translation": "4级额外战利品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level4BonusLoot_tooltip",
+    "original": "How much extra you find.",
+    "translation": "额外发现物品的数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level4FindChance",
+    "original": "Level 4 Chance",
+    "translation": "4级发现几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level4FindChance_tooltip",
+    "original": "How often the Scavenging skill will find things.",
+    "translation": "拾荒技能发现物品的触发频率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level5BonusLoot",
+    "original": "Level 5 Bonus Loot",
+    "translation": "5级额外战利品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level5BonusLoot_tooltip",
+    "original": "How much extra you find.",
+    "translation": "额外发现物品的数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level5FindChance",
+    "original": "Level 5 Chance",
+    "translation": "5级发现几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level5FindChance_tooltip",
+    "original": "How often the Scavenging skill will find things.",
+    "translation": "拾荒技能发现物品的触发频率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level6BonusLoot",
+    "original": "Level 6 Bonus Loot",
+    "translation": "6级额外战利品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level6BonusLoot_tooltip",
+    "original": "How much extra you find.",
+    "translation": "额外发现物品的数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level6FindChance",
+    "original": "Level 6 Chance",
+    "translation": "6级发现几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level6FindChance_tooltip",
+    "original": "How often the Scavenging skill will find things.",
+    "translation": "拾荒技能发现物品的触发频率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level7BonusLoot",
+    "original": "Level 7 Bonus Loot",
+    "translation": "7级额外战利品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level7BonusLoot_tooltip",
+    "original": "How much extra you find.",
+    "translation": "额外发现物品的数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level7FindChance",
+    "original": "Level 7 Chance",
+    "translation": "7级发现几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level7FindChance_tooltip",
+    "original": "How often the Scavenging skill will find things.",
+    "translation": "拾荒技能发现物品的触发频率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level8BonusLoot",
+    "original": "Level 8 Bonus Loot",
+    "translation": "8级额外战利品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level8BonusLoot_tooltip",
+    "original": "How much extra you find.",
+    "translation": "额外发现物品的数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level8FindChance",
+    "original": "Level 8 Chance",
+    "translation": "8级发现几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level8FindChance_tooltip",
+    "original": "How often the Scavenging skill will find things.",
+    "translation": "拾荒技能发现物品的触发频率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level9BonusLoot",
+    "original": "Level 9 Bonus Loot",
+    "translation": "9级额外战利品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level9BonusLoot_tooltip",
+    "original": "How much extra you find.",
+    "translation": "额外发现物品的数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level9FindChance",
+    "original": "Level 9 Chance",
+    "translation": "9级发现几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Level9FindChance_tooltip",
+    "original": "How often the Scavenging skill will find things.",
+    "translation": "拾荒技能发现物品的触发频率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_LootIndicator",
+    "original": "Show Loot found",
+    "translation": "显示战利品发现",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ScavengerSkill",
+    "original": "Scavenging Skill",
+    "translation": "拾荒技能",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ScavengingSkill_MultiplierConfig",
+    "original": "Scavenging XP Multiplier",
+    "translation": "拾荒经验倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ScavengingSkill_MultiplierConfig_tooltip",
+    "original": "Rate at which Scavenging skill levels up. (Global Multiplier must be unchecked)",
+    "translation": "拾荒技能升级速度 (需取消勾选全局倍率)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_XPGain",
+    "original": "Xp Gain Amount",
+    "translation": "经验值获取量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_XPGain_tooltip",
+    "original": "How MUCH xp you gain. 1 = .25xp, default of 2 = .5xp",
+    "translation": "经验值获取倍率：1=0.25xp，默认2=0.5xp",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_XPindicator",
+    "original": "Show xp gain",
+    "translation": "显示经验获取",
+    "stage": 1
+  },
+  {
+    "key": "UI_ScavengingGainSkill",
+    "original": "XP",
+    "translation": "XP",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_inattentive",
+    "original": "Inattentive",
+    "translation": "粗心大意",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_inattentivedesc",
+    "original": "You cannot gain any xp in Scavenging, ever.",
+    "translation": "永远无法获得任何搜刮专精经验值。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_vulture",
+    "original": "Vulture",
+    "translation": "拾荒者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_vulturedesc",
+    "original": "You know where to look for the good stuff.",
+    "translation": "“好东西藏在哪”，搜刮时更容易找到优质物品。",
+    "stage": 1
+  }
+]

@@ -1,0 +1,656 @@
+[
+  {
+    "key": "ItemName_Base.AmmoStrap_Bullets",
+    "original": "Bullets Bandolier",
+    "translation": "子弹背带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AmmoStrap_Bullets_223",
+    "original": "Bullets Bandolier",
+    "translation": "子弹带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AmmoStrap_Bullets_308",
+    "original": "Bullets Bandolier",
+    "translation": "子弹带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AmmoStrap_Shells",
+    "original": "Shells Bandolier",
+    "translation": "霰弹背带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bag_ALICE_BeltSus_Green",
+    "original": "Green ALICE Belt and Suspenders",
+    "translation": "爱丽丝背带 - 绿色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bag_BigHikingBag",
+    "original": "Big Hiking Bag",
+    "translation": "大登山包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bag_BigHikingBag_Travel",
+    "original": "Big Hiking Backpack with Travel Patches",
+    "translation": "登山包 (大)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bag_HikingBag_Travel",
+    "original": "Hiking Backpack with Travel Patches",
+    "translation": "登山包 (小)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bag_NormalHikingBag",
+    "original": "Hiking Bag",
+    "translation": "登山包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bag_SurvivorBag",
+    "original": "Large Backpack",
+    "translation": "大型背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BaggyTee",
+    "original": "T-shirt - Baggy",
+    "translation": "宽松T恤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Boxers_RedStripes",
+    "original": "Boxers",
+    "translation": "四角裤 (红色条纹)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Boxers_Silk_Red",
+    "original": "Boxers",
+    "translation": "四角裤 (红色丝绸)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bra_Strapless_FrillyPink",
+    "original": "Bra - Strapless",
+    "translation": "无肩文胸 (粉红褶边)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bra_Strapless_RedSpots",
+    "original": "Bra - Strapless",
+    "translation": "无肩文胸 (红点)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bra_Straps_FrillyPink",
+    "original": "Bra",
+    "translation": "标准文胸 (粉红褶边)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CarpenterJeans",
+    "original": "Jeans - Carpenter",
+    "translation": "木匠牛仔裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CarpenterPants",
+    "original": "Work Pants - Carpenter",
+    "translation": "木匠工装裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CrewneckSweatshirt",
+    "original": "Sweatshirt",
+    "translation": "运动衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Dungarees",
+    "original": "Overalls",
+    "translation": "工装裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FrillyUnderpants_Pink",
+    "original": "Underpants",
+    "translation": "内裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Gloves_Dish",
+    "original": "Rubber Gloves",
+    "translation": "橡胶手套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_Bandana",
+    "original": "Bandana - Head",
+    "translation": "头巾 (条纹)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_BandanaMask",
+    "original": "Bandana - Face",
+    "translation": "方巾 (条纹)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_BandanaTied",
+    "original": "Bandana - Tied",
+    "translation": "头带 (条纹)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_BaseballCap",
+    "original": "Baseball Cap",
+    "translation": "棒球帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_BaseballCapKY",
+    "original": "Baseball Cap - Kentucky",
+    "translation": "KY 棒球帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_BaseballCapKY_Reverse",
+    "original": "Baseball Cap - Kentucky",
+    "translation": "KY 棒球帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_BaseballCapTINT",
+    "original": "Baseball Cap",
+    "translation": "棒球帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_BaseballCapTINT_Reverse",
+    "original": "Baseball Cap",
+    "translation": "棒球帽 (反戴)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_BaseballCap_HuntingCamo",
+    "original": "Baseball Cap - Hunting Camo",
+    "translation": "棒球帽 - 狩猎迷彩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_BaseballCap_HuntingCamo_Reverse",
+    "original": "Baseball Cap - Hunting Camo",
+    "translation": "棒球帽 - 狩猎迷彩 (反戴)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_BaseballCap_Reverse",
+    "original": "Baseball Cap",
+    "translation": "棒球帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_BaseballCap_Spiffos",
+    "original": "Baseball Cap - Spiffo's",
+    "translation": "棒球帽 - 斯皮福餐厅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_BaseballCap_Spiffos_Reverse",
+    "original": "Baseball Cap - Spiffo's",
+    "translation": "棒球帽 - 斯皮福餐厅 (反戴)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_BuildersRespirator",
+    "original": "Half Mask Respirator",
+    "translation": "半面防毒面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_BuildersRespirator_nofilter",
+    "original": "Half Mask Respirator (No Filters)",
+    "translation": "半面防毒面具 (无滤芯)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_Cowboy",
+    "original": "Hat - Cowboy",
+    "translation": "牛仔帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_DustMask",
+    "original": "Dust Mask",
+    "translation": "防尘面罩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_GasMask",
+    "original": "Gas Mask",
+    "translation": "防毒面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_GasMask_nofilter",
+    "original": "Gas Mask (No Filter)",
+    "translation": "防毒面具 (无滤芯)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_HardHat",
+    "original": "Hard Hat",
+    "translation": "安全帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_HockeyMask",
+    "original": "Hockey Mask",
+    "translation": "曲棍球面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_NBCmask",
+    "original": "Nuclear Biochemical Mask",
+    "translation": "核生化面罩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_NBCmask_nofilter",
+    "original": "Nuclear Biochemical Mask (No Filter)",
+    "translation": "核生化面罩 (无滤芯)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Hat_WinterHat",
+    "original": "Hat - Winter",
+    "translation": "冬帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HazmatSuit",
+    "original": "Hazmat Suit",
+    "translation": "化学防护服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HolsterDouble",
+    "original": "Holster - Double",
+    "translation": "双枪套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HolsterShoulder",
+    "original": "Holster - Shoulder",
+    "translation": "肩挂枪套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HolsterSimple",
+    "original": "Holster",
+    "translation": "单枪套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HolsterSimple_Black",
+    "original": "Holster",
+    "translation": "黑色枪套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HolsterSimple_Brown",
+    "original": "Holster",
+    "translation": "棕色枪套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HolsterSimple_Green",
+    "original": "Holster",
+    "translation": "绿色枪套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HospitalGown",
+    "original": "Hospital Gown",
+    "translation": "病号服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.JacketLong_Random",
+    "original": "Leather Coat",
+    "translation": "皮质风衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.JacketLong_RandomOPEN",
+    "original": "Leather Coat",
+    "translation": "皮质风衣 (敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.JacketLong_RandomOPENROLL",
+    "original": "Leather Coat",
+    "translation": "皮质风衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.JacketLong_RandomROLL",
+    "original": "Leather Coat",
+    "translation": "皮质风衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Canvas",
+    "original": "Jacket - Canvas",
+    "translation": "帆布夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_CanvasDOWN",
+    "original": "Jacket - Canvas",
+    "translation": "帆布夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Sherpa",
+    "original": "Denim Jacket - Sherpa",
+    "translation": "牛仔夹克 (羊毛)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Jacket_Varsity",
+    "original": "Jacket - Varsity",
+    "translation": "校队夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PonchoGreen",
+    "original": "Poncho",
+    "translation": "雨衣 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PonchoGreenDOWN",
+    "original": "Poncho",
+    "translation": "雨衣 (绿)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PonchoYellow",
+    "original": "Poncho",
+    "translation": "雨衣 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PonchoYellowDOWN",
+    "original": "Poncho",
+    "translation": "雨衣 (黄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Denim",
+    "original": "Shirt - Denim",
+    "translation": "牛仔衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_DenimOPEN",
+    "original": "Denim Shirt",
+    "translation": "牛仔衬衫 (敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_DenimOPENROLL",
+    "original": "Denim Shirt",
+    "translation": "牛仔衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_DenimROLL",
+    "original": "Denim Shirt",
+    "translation": "牛仔衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_HawaiianRed",
+    "original": "Shirt - Hawaiian",
+    "translation": "夏威夷衬衫 (红)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Lumberjack",
+    "original": "Shirt - Lumberjack",
+    "translation": "伐木工衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_LumberjackOPEN",
+    "original": "Lumberjack Shirt",
+    "translation": "伐木工衬衫 (敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_LumberjackOPENROLL",
+    "original": "Lumberjack Shirt",
+    "translation": "伐木工衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_LumberjackROLL",
+    "original": "Lumberjack Shirt",
+    "translation": "伐木工衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Lumberjack_TINT",
+    "original": "Shirt - Lumberjack",
+    "translation": "衬衫 (伐木工)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_Workman",
+    "original": "Shirt - Workman",
+    "translation": "工人衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_WorkmanOPEN",
+    "original": "Workman Shirt",
+    "translation": "工人衬衫 (敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_WorkmanOPENROLL",
+    "original": "Workman Shirt",
+    "translation": "工人衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shirt_WorkmanROLL",
+    "original": "Workman Shirt",
+    "translation": "工人衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shoes_BlueTrainers",
+    "original": "Sneakers",
+    "translation": "运动鞋 (蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shoes_RedTrainers",
+    "original": "Sneakers",
+    "translation": "运动鞋 (红)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shorts_LongDenim",
+    "original": "Long Shorts - Denim",
+    "translation": "长牛仔短裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shorts_LongDenim_Punk",
+    "original": "Long Shorts - Denim with Patches",
+    "translation": "长牛仔短裤 (朋克风)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shorts_LongSport",
+    "original": "Long Shorts - Sport",
+    "translation": "长运动短裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shorts_ShortDenim",
+    "original": "Shorts - Denim",
+    "translation": "牛仔短裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shorts_ShortSport",
+    "original": "Shorts - Sport",
+    "translation": "运动短裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_Denim",
+    "original": "Jeans",
+    "translation": "牛仔裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_HuntingCamo",
+    "original": "Pants - Hunting Camo",
+    "translation": "长裤 (狩猎迷彩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_JeanBaggy",
+    "original": "Jeans - Baggy",
+    "translation": "宽松牛仔裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_JeanBaggyTUCK",
+    "original": "Baggy Jeans",
+    "translation": "宽松牛仔裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_JeanBaggy_Punk",
+    "original": "Jeans - Baggy with Patches",
+    "translation": "宽松牛仔裤 (朋克风)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Trousers_Sport",
+    "original": "Pants - Sport",
+    "translation": "运动长裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Tshirt_LongSleeve_SuperColor",
+    "original": "Long Sleeve T-shirt",
+    "translation": "长袖 T 恤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Tshirt_Sport",
+    "original": "T-shirt - Sports",
+    "translation": "运动 T 恤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Tshirt_SuperColor",
+    "original": "T-shirt",
+    "translation": "T 恤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Tshirt_TieDye",
+    "original": "T-shirt - Tie Dye",
+    "translation": "T 恤 (扎染)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Underpants_RedSpots",
+    "original": "Underpants",
+    "translation": "内裤 - 红点",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Vest_HighViz",
+    "original": "Vest - High Visibility",
+    "translation": "反光背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Vest_HighVizOPEN",
+    "original": "Vest - High Visibility",
+    "translation": "反光背心 (敞开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Vest_Hunting_Grey",
+    "original": "Hunting Vest",
+    "translation": "狩猎背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Vest_Hunting_Khaki",
+    "original": "Multi-pocketed Vest",
+    "translation": "狩猎背心 (卡其)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Vest_Hunting_Orange",
+    "original": "Hunting Vest",
+    "translation": "狩猎背心 (橙)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WristWatch_Left_DigitalBlack",
+    "original": "Digital Watch",
+    "translation": "电子表 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WristWatch_Left_DigitalRed",
+    "original": "Digital Watch",
+    "translation": "电子表 (红)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WristWatch_Left_Expensive",
+    "original": "Wrist Watch - Luthex",
+    "translation": "豪华腕表",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WristWatch_Right_DigitalBlack",
+    "original": "Digital Watch",
+    "translation": "电子表 (黑)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WristWatch_Right_DigitalRed",
+    "original": "Digital Watch",
+    "translation": "电子表 (红)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WristWatch_Right_Expensive",
+    "original": "Wrist Watch - Luthex",
+    "translation": "豪华腕表",
+    "stage": 1
+  }
+]

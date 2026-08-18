@@ -1,0 +1,464 @@
+[
+  {
+    "key": "IGUI_VehicleName92nissanGTR",
+    "original": "'92 NISSAN Skyline GT-R (R32) Imported",
+    "translation": "'92款日产天际线GT-R (R32) 进口版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName92nissanGTRlhd",
+    "original": "'92 NISSAN Skyline GT-R (R32) Converted",
+    "translation": "'92款日产天际线GT-R (R32) 左舵改装版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartR32Bumper",
+    "original": "Front Bumper",
+    "translation": "前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartR32BumperRear",
+    "original": "Rear Bumper",
+    "translation": "后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartR32DoorFrontLeftArmor",
+    "original": "Front Left Door Armor",
+    "translation": "左前车门装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartR32DoorFrontRightArmor",
+    "original": "Front Right Door Armor",
+    "translation": "右前车门装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartR32Muffler",
+    "original": "Muffler",
+    "translation": "消音器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartR32RearWindshieldArmor",
+    "original": "Rear Windshield Armor",
+    "translation": "后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartR32Roofrack",
+    "original": "Roofrack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartR32Sideskirts",
+    "original": "Sideskirts",
+    "translation": "侧裙",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartR32SpareTire",
+    "original": "Spare tire",
+    "translation": "备胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartR32Spoiler",
+    "original": "Spoiler",
+    "translation": "扰流板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartR32Trunk",
+    "original": "Trunk storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartR32WindowRearLeftArmor",
+    "original": "Rear Left Window Armor",
+    "translation": "左后车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartR32WindowRearRightArmor",
+    "original": "Rear Right Window Armor",
+    "translation": "右后车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartR32WindshieldArmor",
+    "original": "Windshield Armor",
+    "translation": "挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32Bumper0",
+    "original": "92 Nissan Skyline R32 Stock Front Bumper",
+    "translation": "92款日产天际线R32原厂前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32Bumper1",
+    "original": "92 Nissan Skyline R32 Type1 Front Bumper",
+    "translation": "92款日产天际线R32类型1前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32Bumper2",
+    "original": "92 Nissan Skyline R32 Type2 Front Bumper",
+    "translation": "92款日产天际线R32类型2前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32Bumper3",
+    "original": "92 Nissan Skyline R32 Type3 Front Bumper",
+    "translation": "92款日产天际线R32类型3前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32BumperA",
+    "original": "92 Nissan Skyline R32 Makeshift Front Bullbar",
+    "translation": "92款日产天际线R32临时前防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32BumperRear0",
+    "original": "92 Nissan Skyline R32 Stock Rear Bumper",
+    "translation": "92款日产天际线R32原厂后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32BumperRear1",
+    "original": "92 Nissan Skyline R32 Type1 Rear Bumper",
+    "translation": "92款日产天际线R32类型1后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32BumperRear2",
+    "original": "92 Nissan Skyline R32 Type2 Rear Bumper",
+    "translation": "92款日产天际线R32类型2后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32BumperRear3",
+    "original": "92 Nissan Skyline R32 Type3 Rear Bumper",
+    "translation": "92款日产天际线R32类型3后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32BumperRearA",
+    "original": "92 Nissan Skyline R32 Makeshift Rear Bullbar",
+    "translation": "92款日产天际线R32临时后防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32Door3",
+    "original": "92 Nissan Skyline R32 Door",
+    "translation": "92款日产天际线R32车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32DoorArmor",
+    "original": "92 Nissan Skyline R32 Makeshift Door Armor",
+    "translation": "92款日产天际线R32临时车门装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32EngineDoor0",
+    "original": "92 Nissan Skyline R32 Hood",
+    "translation": "92款日产天际线R32引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32FrontSeat3",
+    "original": "92 Nissan Skyline R32 Front Seat",
+    "translation": "92款日产天际线R32前座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32FrontSideWindow3",
+    "original": "92 Nissan Skyline R32 Front Side Window",
+    "translation": "92款日产天际线R32前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32Magazine",
+    "original": "92 Nissan Skyline R32 Auto Manual",
+    "translation": "92款日产天际线R32汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32RearSeat3",
+    "original": "92 Nissan Skyline R32 Rear Seat",
+    "translation": "92款日产天际线R32后座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32RearSideWindow3",
+    "original": "92 Nissan Skyline R32 Rear Side Window",
+    "translation": "92款日产天际线R32后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32RearWindowArmor",
+    "original": "92 Nissan Skyline R32 Makeshift Rear Window Armor",
+    "translation": "92款日产天际线R32临时后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32Sideskirts1",
+    "original": "92 Nissan Skyline R32 Type1 Sideskirts",
+    "translation": "92款日产天际线R32类型1侧裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32Sideskirts2",
+    "original": "92 Nissan Skyline R32 Type2 Sideskirts",
+    "translation": "92款日产天际线R32类型2侧裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32Sideskirts3",
+    "original": "92 Nissan Skyline R32 Type3 Sideskirts",
+    "translation": "92款日产天际线R32类型3侧裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32SideskirtsA",
+    "original": "92 Nissan Skyline R32 Armored Sideskirts",
+    "translation": "92款日产天际线R32装甲侧裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32Spoiler0",
+    "original": "92 Nissan Skyline R32 Stock Spoiler",
+    "translation": "92款日产天际线R32原厂扰流板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32Spoiler1",
+    "original": "92 Nissan Skyline R32 Type1 Spoiler",
+    "translation": "92款日产天际线R32类型1扰流板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32Spoiler2",
+    "original": "92 Nissan Skyline R32 Type2 Spoiler",
+    "translation": "92款日产天际线R32类型2扰流板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32Spoiler3",
+    "original": "92 Nissan Skyline R32 Type3 Spoiler",
+    "translation": "92款日产天际线R32类型3扰流板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32Tire0",
+    "original": "92 Nissan Skyline R32 Stock Tire",
+    "translation": "92款日产天际线R32原厂轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32Tire1",
+    "original": "92 Nissan Skyline R32 Performance Tire",
+    "translation": "92款日产天际线R32高性能轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32Tire2",
+    "original": "92 Nissan Skyline R32 Slick Tire",
+    "translation": "92款日产天际线R32光头胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32TireA",
+    "original": "92 Nissan Skyline R32 Armored Tire",
+    "translation": "92款日产天际线R32装甲轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32TrunkDoor3",
+    "original": "92 Nissan Skyline R32 Trunk Lid",
+    "translation": "92款日产天际线R32后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32Windshield3",
+    "original": "92 Nissan Skyline R32 Windshield",
+    "translation": "92款日产天际线R32挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32WindshieldArmor",
+    "original": "92 Nissan Skyline R32 Makeshift Windshield Armor",
+    "translation": "92款日产天际线R32临时挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32WindshieldRear3",
+    "original": "92 Nissan Skyline R32 Rear Windshield",
+    "translation": "92款日产天际线R32后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32WindshieldRearArmor",
+    "original": "92 Nissan Skyline R32 Makeshift Rear Windshield Armor",
+    "translation": "92款日产天际线R32临时后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32muffler0",
+    "original": "92 Nissan Skyline R32 Stock Muffler",
+    "translation": "92款日产天际线R32原厂消音器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.R32muffler1",
+    "original": "92 Nissan Skyline R32 Performance Muffler",
+    "translation": "92款日产天际线R32高性能消音器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_R32.MakeArmoredSideskirts",
+    "original": "Make 92 Nissan Skyline R32 Armored Sideskirts",
+    "translation": "制造92款日产天际线R32装甲侧裙",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_R32.MakeFrontBullbar",
+    "original": "Make 92 Nissan Skyline R32 Front Bullbar",
+    "translation": "制造92款日产天际线R32前防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_R32.MakeFrontDoor",
+    "original": "Make 92 Nissan Skyline R32 Front Door",
+    "translation": "制造92款日产天际线R32前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_R32.MakeFrontSeat",
+    "original": "Make 92 Nissan Skyline R32 Front Seat",
+    "translation": "制造92款日产天际线R32前座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_R32.MakeFrontSideWindow",
+    "original": "Make 92 Nissan Skyline R32 Front Side Window",
+    "translation": "制造92款日产天际线R32前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_R32.MakeFrontWindowArmor",
+    "original": "Make 92 Nissan Skyline R32 Front Window Armor",
+    "translation": "制造92款日产天际线R32前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_R32.MakeFrontWindshield",
+    "original": "Make 92 Nissan Skyline R32 Front Windshield",
+    "translation": "制造92款日产天际线R32前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_R32.MakeFrontWindshieldArmor",
+    "original": "Make 92 Nissan Skyline R32 Front Windshield Armor",
+    "translation": "制造92款日产天际线R32前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_R32.MakeHood",
+    "original": "Make 92 Nissan Skyline R32 Hood",
+    "translation": "制造92款日产天际线R32引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_R32.MakeMuffler0",
+    "original": "Make 92 Nissan Skyline R32 Stock Muffler",
+    "translation": "制造92款日产天际线R32原厂消音器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_R32.MakeMuffler1",
+    "original": "Make 92 Nissan Skyline R32 Performance Muffler",
+    "translation": "制造92款日产天际线R32高性能消音器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_R32.MakeRearBullbar",
+    "original": "Make 92 Nissan Skyline R32 Rear Bullbar",
+    "translation": "制造92款日产天际线R32后防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_R32.MakeRearSeat",
+    "original": "Make 92 Nissan Skyline R32 Rear Seat",
+    "translation": "制造92款日产天际线R32后座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_R32.MakeRearSideWindow",
+    "original": "Make 92 Nissan Skyline R32 Rear Side Window",
+    "translation": "制造92款日产天际线R32后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_R32.MakeRearWindowArmor",
+    "original": "Make 92 Nissan Skyline R32 Rear Window Armor",
+    "translation": "制造92款日产天际线R32后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_R32.MakeRearWindshield",
+    "original": "Make 92 Nissan Skyline R32 Rear Windshield",
+    "translation": "制造92款日产天际线R32后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_R32.MakeRearWindshieldArmor",
+    "original": "Make 92 Nissan Skyline R32 Rear Windshield Armor",
+    "translation": "制造92款日产天际线R32后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_R32.MakeRoofrack",
+    "original": "Make Small Modern Roofrack",
+    "translation": "制造92款日产天际线小型现代车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_R32.MakeTire0",
+    "original": "R32. Make Tire0",
+    "translation": "制造92款日产天际线R32原厂轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_R32.MakeTire1",
+    "original": "R32. Make Tire1",
+    "translation": "制造92款日产天际线R32高性能轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_R32.MakeTire2",
+    "original": "R32. Make Tire2",
+    "translation": "制造92款日产天际线R32竞赛轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_R32.MakeTireA",
+    "original": "R32. Make Tire A",
+    "translation": "制造92款日产天际线R32加固轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_R32.MakeTrunkLid",
+    "original": "Make 92 Nissan Skyline R32 Trunk Lid",
+    "translation": "制造92款日产天际线R32后备箱盖",
+    "stage": 1
+  }
+]

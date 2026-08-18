@@ -1,0 +1,482 @@
+[
+  {
+    "key": "ContextMenu_CloseHoodDown",
+    "original": "Close, Hood Down",
+    "translation": "扣起并放下兜帽",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_CloseHoodUp",
+    "original": "Close, Hood Up",
+    "translation": "扣起并戴上兜帽",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_CloseRollDown",
+    "original": "Close, Roll Down",
+    "translation": "扣起并放下",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_CloseRollUp",
+    "original": "Close, Roll Up",
+    "translation": "扣起并卷起",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_OpenHoodDown",
+    "original": "Open, Hood Down",
+    "translation": "敞开并放下兜帽",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_OpenHoodUp",
+    "original": "Open, Hood Up",
+    "translation": "敞开并戴上兜帽",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_OpenRollDown",
+    "original": "Open, Roll Down",
+    "translation": "敞开并放下",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_OpenRollUp",
+    "original": "Open, Roll Up",
+    "translation": "敞开并卷起",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Gloves_MilitaryFingerless",
+    "original": "Fingerless Gloves - Military",
+    "translation": "军用无指手套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Gloves_StripedLong",
+    "original": "Arm Warmers",
+    "translation": "条纹长袖套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_Bomber",
+    "original": "Bomber Jacket",
+    "translation": "飞行员夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_BomberOPEN",
+    "original": "Bomber Jacket",
+    "translation": "飞行员夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_BomberOPENROLL",
+    "original": "Bomber Jacket",
+    "translation": "飞行员夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_BomberROLL",
+    "original": "Bomber Jacket",
+    "translation": "飞行员夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_Denim",
+    "original": "Jacket - Denim",
+    "translation": "牛仔夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_DenimOPEN",
+    "original": "Jacket - Denim",
+    "translation": "牛仔夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_DenimOPENROLL",
+    "original": "Jacket - Denim",
+    "translation": "牛仔夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_DenimROLL",
+    "original": "Jacket - Denim",
+    "translation": "牛仔夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_Field",
+    "original": "Jacket - Field",
+    "translation": "野战夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_FieldOPEN",
+    "original": "Jacket - Field",
+    "translation": "野战夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_FieldOPENROLL",
+    "original": "Jacket - Field",
+    "translation": "野战夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_FieldROLL",
+    "original": "Jacket - Field",
+    "translation": "野战夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_Flight",
+    "original": "Jacket - Flight",
+    "translation": "飞行夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_FlightOPEN",
+    "original": "Jacket - Flight",
+    "translation": "飞行夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_FlightOPENROLL",
+    "original": "Jacket - Flight",
+    "translation": "飞行夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_FlightROLL",
+    "original": "Jacket - Flight",
+    "translation": "飞行夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_FlightVest",
+    "original": "Vest - Flight",
+    "translation": "飞行背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_FlightVestOPEN",
+    "original": "Vest - Flight",
+    "translation": "飞行背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_PeaCoat",
+    "original": "Pea Coat",
+    "translation": "海军大衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_PeaCoat2",
+    "original": "Pea Coat",
+    "translation": "海军大衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_PeaCoat2OPEN",
+    "original": "Pea Coat",
+    "translation": "海军大衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_PeaCoat2OPENROLL",
+    "original": "Pea Coat",
+    "translation": "海军大衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_PeaCoat2ROLL",
+    "original": "Pea Coat",
+    "translation": "海军大衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_PeaCoatOPEN",
+    "original": "Pea Coat",
+    "translation": "海军大衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_PeaCoatOPENROLL",
+    "original": "Pea Coat",
+    "translation": "海军大衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_PeaCoatROLL",
+    "original": "Pea Coat",
+    "translation": "海军大衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_PoliceArmor",
+    "original": "Jacket - Police Armored",
+    "translation": "警用短款装甲夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_PoliceArmorLong",
+    "original": "Jacket - Police Armored",
+    "translation": "警用装甲夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_Quilted",
+    "original": "Quilted Jacket",
+    "translation": "棉质夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_QuiltedOPEN",
+    "original": "Quilted Jacket",
+    "translation": "棉质夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_QuiltedOPENROLL",
+    "original": "Quilted Jacket",
+    "translation": "棉质夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_QuiltedROLL",
+    "original": "Quilted Jacket",
+    "translation": "棉质夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_Ribbed",
+    "original": "Leather Jacket - Ribbed",
+    "translation": "棱纹皮夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_RibbedOPEN",
+    "original": "Leather Jacket - Ribbed",
+    "translation": "棱纹皮夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_RibbedOPENROLL",
+    "original": "Leather Jacket - Ribbed",
+    "translation": "棱纹皮夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_RibbedROLL",
+    "original": "Leather Jacket - Ribbed",
+    "translation": "棱纹皮夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_SheepWool",
+    "original": "Jacket - Winter",
+    "translation": "冬季夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_SheepWoolOPEN",
+    "original": "Jacket - Winter",
+    "translation": "冬季夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_SheepWoolOPENROLL",
+    "original": "Jacket - Winter",
+    "translation": "冬季夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_SheepWoolROLL",
+    "original": "Jacket - Winter",
+    "translation": "冬季夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_Tweed",
+    "original": "Jacket - Tweed",
+    "translation": "粗花呢夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_TweedOPEN",
+    "original": "Jacket - Tweed",
+    "translation": "粗花呢夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_TweedOPENROLL",
+    "original": "Jacket - Tweed",
+    "translation": "粗花呢夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_TweedROLL",
+    "original": "Jacket - Tweed",
+    "translation": "粗花呢夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_WinterCoat",
+    "original": "Winter Coat",
+    "translation": "冬季大衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jacket_WinterCoatDOWN",
+    "original": "Winter Coat",
+    "translation": "冬季大衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jumper_Military",
+    "original": "Sweater - Military",
+    "translation": "军用毛衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jumper_MilitaryROLL",
+    "original": "Sweater - Military",
+    "translation": "军用毛衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jumper_MilitaryTIED",
+    "original": "Sweater - Military",
+    "translation": "军用毛衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Jumper_TurtleVest",
+    "original": "Sweater Vest - Turtleneck",
+    "translation": "高领毛衣背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Shirt_Quilted",
+    "original": "Quilted Shirt",
+    "translation": "棉质衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Shirt_QuiltedOPEN",
+    "original": "Quilted Shirt",
+    "translation": "棉质衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Shirt_QuiltedOPENROLL",
+    "original": "Quilted Shirt",
+    "translation": "棉质衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Shirt_QuiltedROLL",
+    "original": "Quilted Shirt",
+    "translation": "棉质衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Shorts_Spandex",
+    "original": "Shorts - Compression",
+    "translation": "紧身短裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Shorts_SpandexLong",
+    "original": "Leggings - Compression",
+    "translation": "紧身长裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.TShirt_Compression",
+    "original": "T-shirt - Compression",
+    "translation": "紧身T恤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.TShirt_CompressionLong",
+    "original": "Long Sleeve T-shirt - Compression",
+    "translation": "紧身长袖T恤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Trousers_Tweed",
+    "original": "Pants - Tweed",
+    "translation": "粗花呢长裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Trousers_TweedTUCK",
+    "original": "Pants - Tweed",
+    "translation": "粗花呢长裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Vest_Puffy",
+    "original": "Puffy Vest",
+    "translation": "蓬松背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Vest_PuffyOPEN",
+    "original": "Puffy Vest",
+    "translation": "蓬松背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Spongie.Vest_Waterproof",
+    "original": "Vest - Windbreaker",
+    "translation": "防风背心",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Flight_Jacket_Vest",
+    "original": "Remove Sleeves",
+    "translation": "移除袖子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Vest_Hunting_CamoOPEN",
+    "original": "======Original Text Missing====",
+    "translation": "狩猎迷彩背心",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Vest_ForemanOPEN",
+    "original": "======Original Text Missing====",
+    "translation": "领班背心",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Vest_Hunting_CamoGreenOPEN",
+    "original": "======Original Text Missing====",
+    "translation": "狩猎迷彩背心 (绿)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Vest_Hunting_GreyOPEN",
+    "original": "======Original Text Missing====",
+    "translation": "狩猎背心 (灰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Vest_HighVizOPEN",
+    "original": "======Original Text Missing====",
+    "translation": "反光背心",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Vest_Hunting_OrangeOPEN",
+    "original": "======Original Text Missing====",
+    "translation": "狩猎背心 (橙)",
+    "stage": 2
+  }
+]

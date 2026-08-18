@@ -1,0 +1,692 @@
+[
+  {
+    "key": "IGUI_perks_Driving",
+    "original": "Driving",
+    "translation": "驾驶",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_perks_Driving_Description",
+    "original": "Your skill in driving, handling, speed, and damage avoidance during collisions.",
+    "translation": "驾车, 操控, 加速, 以及在撞车时避免受伤的能力.",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_perks_Vehicle",
+    "original": "Vehicles",
+    "translation": "车辆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrivingSkill.BookDriving1",
+    "original": "Driving I: \\\"My Way is the Highway\\\"",
+    "translation": "驾驶技能书Vol.1 《高速上路》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrivingSkill.BookDriving2",
+    "original": "Driving II: \\\"How Not to Crash\\\"",
+    "translation": "驾驶技能书Vol.2 《如何避免交通事故》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrivingSkill.BookDriving3",
+    "original": "Driving III: \\\"The Art of Laying on the Horn.\\\"",
+    "translation": "驾驶技能书Vol.3 《鸣笛的艺术》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrivingSkill.BookDriving4",
+    "original": "Driving IV: \\\"Going Far in Your Car\\\"",
+    "translation": "驾驶技能书Vol.4 《驾车远征》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrivingSkill.BookDriving5",
+    "original": "Driving V: \\\"Pedal to the Floor\\\"",
+    "translation": "驾驶技能书Vol.5 《油门踩到底》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrivingSkill.DrivingSkill_BookDriving1",
+    "original": "Driving I: \\\"My Way is the Highway\\\"",
+    "translation": "驾驶技能书Vol.1 《高速上路》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrivingSkill.DrivingSkill_BookDriving2",
+    "original": "Driving II: \\\"How Not to Crash\\\"",
+    "translation": "驾驶技能书Vol.2 《如何避免交通事故》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrivingSkill.DrivingSkill_BookDriving3",
+    "original": "Driving III: \\\"The Art of Laying on the Horn.\\\"",
+    "translation": "驾驶技能书Vol.3 《鸣笛的艺术》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrivingSkill.DrivingSkill_BookDriving4",
+    "original": "Driving IV: \\\"Going Far in Your Car\\\"",
+    "translation": "驾驶技能书Vol.4 《驾车远征》",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_DrivingSkill.DrivingSkill_BookDriving5",
+    "original": "Driving V: \\\"Pedal to the Floor\\\"",
+    "translation": "驾驶技能书Vol.5 《油门踩到底》",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill",
+    "original": "Driving Skill",
+    "translation": "驾驶技能",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level0brakeForceMult",
+    "original": "Level 0 Brakes",
+    "translation": "技能为 0 级时的制动力",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level0brakeForceMult_tooltip",
+    "original": "In %. Additional brake power, making stopping easier.",
+    "translation": "以百分比计. 让制动速度更快.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level0damageReduction",
+    "original": "Level 0 Damage Reduction",
+    "translation": "技能为 0 级时的伤害减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level0damageReduction_tooltip",
+    "original": "In %. The amount of damage that is reduced from a crash. 100 would be 100% or all damage, 5 would be 5%.",
+    "translation": "以百分比计. 交通事故所受伤害的减免比例. 100 意味着减免 100%, 即不受伤害; 5 意味着减免 5% 的伤害.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level0engineLoudnessMult",
+    "original": "Level 0 Loudness",
+    "translation": "技能为 0 级时的噪音减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level0engineLoudnessMult_tooltip",
+    "original": "In %. Reduction of the sound made by your engine.",
+    "translation": "以百分比计. 减少引擎发出的噪音.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level0maxSpeedMult",
+    "original": "Level 0 Speed Bonus",
+    "translation": "技能为 0 级时的速度加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level0maxSpeedMult_tooltip",
+    "original": "In %. The amount of top speed gained from the skill.",
+    "translation": "以百分比计. 技能所提供的最高速度加成.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level10brakeForceMult",
+    "original": "Level 10 Brakes",
+    "translation": "技能为 10 级时的制动力",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level10brakeForceMult_tooltip",
+    "original": "In %. Additional brake power, making stopping easier.",
+    "translation": "以百分比计. 让制动速度更快.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level10damageReduction",
+    "original": "Level 10 Damage Reduction",
+    "translation": "技能为 10 级时的伤害减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level10damageReduction_tooltip",
+    "original": "In %. The amount of damage that is reduced from a crash. 100 would be 100% or all damage, 5 would be 5%.",
+    "translation": "以百分比计. 交通事故所受伤害的减免比例. 100 意味着减免 100%, 即不受伤害; 5 意味着减免 5% 的伤害.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level10engineLoudnessMult",
+    "original": "Level 10 Loudness",
+    "translation": "技能为 10 级时的噪音减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level10engineLoudnessMult_tooltip",
+    "original": "In %. Reduction of the sound made by your engine.",
+    "translation": "以百分比计. 减少引擎发出的噪音.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level10maxSpeedMult",
+    "original": "Level 10 Speed",
+    "translation": "技能为 10 级时的最高速度加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level10maxSpeedMult_tooltip",
+    "original": "In %. The amount of top speed gained from the skill.",
+    "translation": "以百分比计. 技能所提供的最高速度加成.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level1brakeForceMult",
+    "original": "Level 1 Brakes",
+    "translation": "技能为 1 级时的制动力",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level1brakeForceMult_tooltip",
+    "original": "In %. Additional brake power, making stopping easier.",
+    "translation": "以百分比计. 让制动速度更快.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level1damageReduction",
+    "original": "Level 1 Damage Reduction",
+    "translation": "技能为 1 级时的伤害减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level1damageReduction_tooltip",
+    "original": "In %. The amount of damage that is reduced from a crash. 100 would be 100% or all damage, 5 would be 5%.",
+    "translation": "以百分比计. 交通事故所受伤害的减免比例. 100 意味着减免 100%, 即不受伤害; 5 意味着减免 5% 的伤害.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level1engineLoudnessMult",
+    "original": "Level 1 Loudness",
+    "translation": "技能为 1 级时的噪音减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level1engineLoudnessMult_tooltip",
+    "original": "In %. Reduction of the sound made by your engine.",
+    "translation": "以百分比计. 减少引擎发出的噪音.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level1maxSpeedMult",
+    "original": "Level 1 Speed Bonus",
+    "translation": "技能为 1 级时的速度加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level1maxSpeedMult_tooltip",
+    "original": "In %. The amount of top speed gained from the skill.",
+    "translation": "以百分比计. 技能所提供的最高速度加成.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level2brakeForceMult",
+    "original": "Level 2 Brakes",
+    "translation": "技能为 2 级时的制动力",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level2brakeForceMult_tooltip",
+    "original": "In %. Additional brake power, making stopping easier.",
+    "translation": "以百分比计. 让制动速度更快.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level2damageReduction",
+    "original": "Level 2 Damage Reduction",
+    "translation": "技能为 2 级时的伤害减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level2damageReduction_tooltip",
+    "original": "In %. The amount of damage that is reduced from a crash. 100 would be 100% or all damage, 5 would be 5%.",
+    "translation": "以百分比计. 交通事故所受伤害的减免比例. 100 意味着减免 100%, 即不受伤害; 5 意味着减免 5% 的伤害.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level2engineLoudnessMult",
+    "original": "Level 2 Loudness",
+    "translation": "技能为 2 级时的噪音减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level2engineLoudnessMult_tooltip",
+    "original": "In %. Reduction of the sound made by your engine.",
+    "translation": "以百分比计. 减少引擎发出的噪音.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level2maxSpeedMult",
+    "original": "Level 2 Speed Bonus",
+    "translation": "技能为 2 级时的速度加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level2maxSpeedMult_tooltip",
+    "original": "In %. The amount of top speed gained from the skill.",
+    "translation": "以百分比计. 技能所提供的最高速度加成.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level3brakeForceMult",
+    "original": "Level 3 Brakes",
+    "translation": "技能为 3 级时的制动力",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level3brakeForceMult_tooltip",
+    "original": "In %. Additional brake power, making stopping easier.",
+    "translation": "以百分比计. 让制动速度更快.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level3damageReduction",
+    "original": "Level 3 Damage Reduction",
+    "translation": "技能为 3 级时的伤害减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level3damageReduction_tooltip",
+    "original": "In %. The amount of damage that is reduced from a crash. 100 would be 100% or all damage, 5 would be 5%.",
+    "translation": "以百分比计. 交通事故所受伤害的减免比例. 100 意味着减免 100%, 即不受伤害; 5 意味着减免 5% 的伤害.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level3engineLoudnessMult",
+    "original": "Level 3 Loudness",
+    "translation": "技能为 3 级时的噪音减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level3engineLoudnessMult_tooltip",
+    "original": "In %. Reduction of the sound made by your engine.",
+    "translation": "以百分比计. 减少引擎发出的噪音.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level3maxSpeedMult",
+    "original": "Level 3 Speed Bonus",
+    "translation": "技能为 3 级时的速度加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level3maxSpeedMult_tooltip",
+    "original": "In %. The amount of top speed gained from the skill.",
+    "translation": "以百分比计. 技能所提供的最高速度加成.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level4brakeForceMult",
+    "original": "Level 4 Brakes",
+    "translation": "技能为 4 级时的制动力",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level4brakeForceMult_tooltip",
+    "original": "In %. Additional brake power, making stopping easier.",
+    "translation": "以百分比计. 让制动速度更快.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level4damageReduction",
+    "original": "Level 4 Damage Reduction",
+    "translation": "技能为 4 级时的伤害减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level4damageReduction_tooltip",
+    "original": "In %. The amount of damage that is reduced from a crash. 100 would be 100% or all damage, 5 would be 5%.",
+    "translation": "以百分比计. 交通事故所受伤害的减免比例. 100 意味着减免 100%, 即不受伤害; 5 意味着减免 5% 的伤害.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level4engineLoudnessMult",
+    "original": "Level 4 Loudness",
+    "translation": "技能为 4 级时的噪音减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level4engineLoudnessMult_tooltip",
+    "original": "In %. Reduction of the sound made by your engine.",
+    "translation": "以百分比计. 减少引擎发出的噪音.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level4maxSpeedMult",
+    "original": "Level 4 Speed Bonus",
+    "translation": "技能为 4 级时的速度加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level4maxSpeedMult_tooltip",
+    "original": "In %. The amount of top speed gained from the skill.",
+    "translation": "以百分比计. 技能所提供的最高速度加成.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level5brakeForceMult",
+    "original": "Level 5 Brakes",
+    "translation": "技能为 5 级时的制动力",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level5brakeForceMult_tooltip",
+    "original": "In %. Additional brake power, making stopping easier.",
+    "translation": "以百分比计. 让制动速度更快.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level5damageReduction",
+    "original": "Level 5 Damage Reduction",
+    "translation": "技能为 5 级时的伤害减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level5damageReduction_tooltip",
+    "original": "In %. The amount of damage that is reduced from a crash. 100 would be 100% or all damage, 5 would be 5%.",
+    "translation": "以百分比计. 交通事故所受伤害的减免比例. 100 意味着减免 100%, 即不受伤害; 5 意味着减免 5% 的伤害.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level5engineLoudnessMult",
+    "original": "Level 5 Loudness",
+    "translation": "技能为 5 级时的噪音减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level5engineLoudnessMult_tooltip",
+    "original": "In %. Reduction of the sound made by your engine.",
+    "translation": "以百分比计. 减少引擎发出的噪音.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level5maxSpeedMult",
+    "original": "Level 5 Speed Bonus",
+    "translation": "技能为 5 级时的速度加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level5maxSpeedMult_tooltip",
+    "original": "In %. The amount of top speed gained from the skill.",
+    "translation": "以百分比计. 技能所提供的最高速度加成.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level6brakeForceMult",
+    "original": "Level 6 Brakes",
+    "translation": "技能为 6 级时的制动力",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level6brakeForceMult_tooltip",
+    "original": "In %. Additional brake power, making stopping easier.",
+    "translation": "以百分比计. 让制动速度更快.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level6damageReduction",
+    "original": "Level 6 Damage Reduction",
+    "translation": "技能为 6 级时的伤害减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level6damageReduction_tooltip",
+    "original": "In %. The amount of damage that is reduced from a crash. 100 would be 100% or all damage, 5 would be 5%.",
+    "translation": "以百分比计. 交通事故所受伤害的减免比例. 100 意味着减免 100%, 即不受伤害; 5 意味着减免 5% 的伤害.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level6engineLoudnessMult",
+    "original": "Level 6 Loudness",
+    "translation": "技能为 6 级时的噪音减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level6engineLoudnessMult_tooltip",
+    "original": "In %. Reduction of the sound made by your engine.",
+    "translation": "以百分比计. 减少引擎发出的噪音.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level6maxSpeedMult",
+    "original": "Level 6 Speed Bonus",
+    "translation": "技能为 6 级时的速度加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level6maxSpeedMult_tooltip",
+    "original": "In %. The amount of top speed gained from the skill.",
+    "translation": "以百分比计. 技能所提供的最高速度加成.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level7brakeForceMult",
+    "original": "Level 7 Brakes",
+    "translation": "技能为 7 级时的制动力",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level7brakeForceMult_tooltip",
+    "original": "In %. Additional brake power, making stopping easier.",
+    "translation": "以百分比计. 让制动速度更快.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level7damageReduction",
+    "original": "Level 7 Damage Reduction",
+    "translation": "技能为 7 级时的伤害减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level7damageReduction_tooltip",
+    "original": "In %. The amount of damage that is reduced from a crash. 100 would be 100% or all damage, 5 would be 5%.",
+    "translation": "以百分比计. 交通事故所受伤害的减免比例. 100 意味着减免 100%, 即不受伤害; 5 意味着减免 5% 的伤害.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level7engineLoudnessMult",
+    "original": "Level 7 Loudness",
+    "translation": "技能为 7 级时的噪音减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level7engineLoudnessMult_tooltip",
+    "original": "In %. Reduction of the sound made by your engine.",
+    "translation": "以百分比计. 减少引擎发出的噪音.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level7maxSpeedMult",
+    "original": "Level 7 Speed Bonus",
+    "translation": "技能为 7 级时的速度加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level7maxSpeedMult_tooltip",
+    "original": "In %. The amount of top speed gained from the skill.",
+    "translation": "以百分比计. 技能所提供的最高速度加成.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level8brakeForceMult",
+    "original": "Level 8 Brakes",
+    "translation": "技能为 8 级时的制动力",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level8brakeForceMult_tooltip",
+    "original": "In %. Additional brake power, making stopping easier.",
+    "translation": "以百分比计. 让制动速度更快.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level8damageReduction",
+    "original": "Level 8 Damage Reduction",
+    "translation": "技能为 8 级时的伤害减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level8damageReduction_tooltip",
+    "original": "In %. The amount of damage that is reduced from a crash. 100 would be 100% or all damage, 5 would be 5%.",
+    "translation": "以百分比计. 交通事故所受伤害的减免比例. 100 意味着减免 100%, 即不受伤害; 5 意味着减免 5% 的伤害.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level8engineLoudnessMult",
+    "original": "Level 8 Loudness",
+    "translation": "技能为 8 级时的噪音减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level8engineLoudnessMult_tooltip",
+    "original": "In %. Reduction of the sound made by your engine.",
+    "translation": "以百分比计. 减少引擎发出的噪音.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level8maxSpeedMult",
+    "original": "Level 8 Speed Bonus",
+    "translation": "技能为 8 级时的速度加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level8maxSpeedMult_tooltip",
+    "original": "In %. The amount of top speed gained from the skill.",
+    "translation": "以百分比计. 技能所提供的最高速度加成.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level9brakeForceMult",
+    "original": "Level 9 Brakes",
+    "translation": "技能为 9 级时的制动力",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level9brakeForceMult_tooltip",
+    "original": "In %. Additional brake power, making stopping easier.",
+    "translation": "以百分比计. 让制动速度更快.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level9damageReduction",
+    "original": "Level 9 Damage Reduction",
+    "translation": "技能为 9 级时的伤害减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level9damageReduction_tooltip",
+    "original": "In %. The amount of damage that is reduced from a crash. 100 would be 100% or all damage, 5 would be 5%.",
+    "translation": "以百分比计. 交通事故所受伤害的减免比例. 100 意味着减免 100%, 即不受伤害; 5 意味着减免 5% 的伤害.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level9engineLoudnessMult",
+    "original": "Level 9 Loudness",
+    "translation": "技能为 9 级时的噪音减免",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level9engineLoudnessMult_tooltip",
+    "original": "In %. Reduction of the sound made by your engine.",
+    "translation": "以百分比计. 减少引擎发出的噪音.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level9maxSpeedMult",
+    "original": "Level 9 Speed Bonus",
+    "translation": "技能为 9 级时的速度加成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_Level9maxSpeedMult_tooltip",
+    "original": "In %. The amount of top speed gained from the skill.",
+    "translation": "以百分比计. 技能所提供的最高速度加成.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_MultiplierConfig",
+    "original": "Driving XP Multiplier",
+    "translation": "驾驶技能经验乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_MultiplierConfig_tooltip",
+    "original": "Rate at which Driving skill levels up. (Global Multiplier must be unchecked)",
+    "translation": "驾驶技能升级的速度. (必须禁用全局经验加成才能生效)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_XPRate",
+    "original": "XP Rate",
+    "translation": "经验获取速率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_XPRate_tooltip",
+    "original": "How MUCH xp you gain. 1 is .25xp, default of 2 is .5xp",
+    "translation": "获取的经验量. 1 表示获得 0.25 点经验, 默认值为 2, 即一次获取 0.5 点经验.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_XPgainChance",
+    "original": "XP gain chance",
+    "translation": "经验获取几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_XPgainChance_tooltip",
+    "original": "In %. Change to gain XP while driving. Checked often.",
+    "translation": "以百分比计. 表示在驾驶时获取经验的频率.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_XPindicator",
+    "original": "Show xp gain",
+    "translation": "显示经验的增长",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DrivingSkill_XPindicator_tooltip",
+    "original": "A message will show above your head when you gain xp.",
+    "translation": "获取经验时显示提示.",
+    "stage": 1
+  },
+  {
+    "key": "UI_DrivingGainSkill",
+    "original": "Driving Skill",
+    "translation": "驾驶技能",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_cabdriver",
+    "original": "Cab Driver",
+    "translation": "出租车司机",
+    "stage": 1
+  },
+  {
+    "key": "UI_prof_cabdriverdesc",
+    "original": "You spent a lot of time working in a vehicle.",
+    "translation": "你的日常工作就是开车.",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_driver",
+    "original": "Driver",
+    "translation": "驾驶员",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_driverdesc",
+    "original": "Comfortable behind the wheel.",
+    "translation": "驾驶时更加自如.",
+    "stage": 1
+  }
+]

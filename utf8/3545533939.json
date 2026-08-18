@@ -1,0 +1,128 @@
+[
+  {
+    "key": "IGUI_perks_Toughness",
+    "original": "Toughness",
+    "translation": "坚韧不拔",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_perks_Toughness_Description",
+    "original": "Decreases panic, pain and discomfort.",
+    "translation": "降低恐慌、疼痛和不适感。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Toughness",
+    "original": "Toughness Skill",
+    "translation": "坚韧技能",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Toughness_AffectsDiscomfort",
+    "original": "Affects Discomfort",
+    "translation": "影响不适感",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Toughness_AffectsDiscomfort_tooltip",
+    "original": "Toggles if toughness level reduces discomfort or not.",
+    "translation": "切换是否让坚韧等级影响不适感降低。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Toughness_AffectsPain",
+    "original": "Affects Pain",
+    "translation": "坚韧等级影响疼痛值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Toughness_AffectsPain_tooltip",
+    "original": "Toggles if toughness level reduces pain or not.",
+    "translation": "切换是否让坚韧等级影响疼痛值降低。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Toughness_AffectsPanic",
+    "original": "Affects Panic",
+    "translation": "影响恐慌值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Toughness_AffectsPanic_tooltip",
+    "original": "Toggles if toughness level reduces panic or not.",
+    "translation": "切换是否让坚韧等级影响恐慌值降低。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Toughness_DiscomfortFlatReductionMultiplier",
+    "original": "Discomfort Flat Reduction Multiplier",
+    "translation": "不适感固定降低倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Toughness_DiscomfortFlatReductionMultiplier_tooltip",
+    "original": "Multiplier that affects the flat discomfort percentage reduction per toughness level. A default value of 1 reduces discomfort percentage by 10% per level, lower values decrease the discomfort reduction.",
+    "translation": "影响每级坚韧带来的固定百分比不适感降低。默认值1时每级降低10%不适感，数值越低效果越弱。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Toughness_DiscomfortReductionMultiplier",
+    "original": "Discomfort Reduction Multiplier",
+    "translation": "不适感降低倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Toughness_DiscomfortReductionMultiplier_tooltip",
+    "original": "Multiplier that affects overall discomfort reduction from toughness levels. A default value of 1 reduces discomfort by 5% per level, lower values decrease the discomfort reduction.",
+    "translation": "影响坚韧等级带来的不适感降低效果。默认值1时每级降低5%不适感，数值越低效果越弱。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Toughness_PainReductionMultiplier",
+    "original": "Pain Reduction Multiplier",
+    "translation": "疼痛降低倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Toughness_PainReductionMultiplier_tooltip",
+    "original": "Multiplier that affects overall pain reduction from toughness levels. A default value of 1 reduces pain by 5% per level, lower values decrease the pain reduction.",
+    "translation": "影响坚韧等级带来的疼痛降低效果。默认值1时每级降低5%疼痛，数值越低效果越弱。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Toughness_PanicReductionMultiplier",
+    "original": "Panic Reduction Multiplier",
+    "translation": "恐慌降低倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Toughness_PanicReductionMultiplier_tooltip",
+    "original": "Multiplier that affects overall panic reduction from toughness levels. A default value of 1 reduces panic by 10% per level, lower values decrease the panic reduction.",
+    "translation": "影响坚韧等级带来的恐慌降低效果。默认值1时每级降低10%恐慌，数值越低效果越弱。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Toughness_XPMultiplier",
+    "original": "XP Multiplier",
+    "translation": "经验值倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Toughness_XPMultiplier_tooltip",
+    "original": "XP multiplier for the toughness skill. A default value of 1 takes about 1800 total zombie kills to reach max toughness level.",
+    "translation": "坚韧技能的经验值获取倍率。默认值1时，大约需要击杀1800个僵尸才能达到最高等级。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_tough",
+    "original": "Tough",
+    "translation": "意志坚定",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_toughdesc",
+    "original": "You're exceptionally mentally resilient. You'll quickly adapt to the hardships of the apocalypse.<br>+1 Toughness",
+    "translation": "你拥有异常强大的心理韧性。能够快速适应末日生存的艰难环境。<br>+1 坚韧等级",
+    "stage": 1
+  }
+]

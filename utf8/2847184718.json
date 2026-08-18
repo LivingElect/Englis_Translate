@@ -1,0 +1,128 @@
+[
+  {
+    "key": "IGUI_ProxInv_Context_ForceSelectOff",
+    "original": "Enable Force Selected",
+    "translation": "启用强制选择",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ProxInv_Context_ForceSelectOn",
+    "original": "Disable Force Selected",
+    "translation": "禁用强制选择",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ProxInv_Context_HighlightOff",
+    "original": "Enable Highlight",
+    "translation": "启用高亮",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ProxInv_Context_HighlightOn",
+    "original": "Disable Highlight",
+    "translation": "禁用高亮",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ProxInv_Context_ToggleOff",
+    "original": "Toggle ON",
+    "translation": "切换开启",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ProxInv_Context_ToggleOn",
+    "original": "Toggle OFF",
+    "translation": "切换关闭",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ProxInv_InventoryName",
+    "original": "Proximity Inv",
+    "translation": "融合物品栏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ProxInv_Text_ForceSelectOff",
+    "original": "Prox Inv Force Selected: OFF",
+    "translation": "融合物品栏强制选择：关闭",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ProxInv_Text_ForceSelectOn",
+    "original": "Prox Inv Force Selected: ON",
+    "translation": "融合物品栏强制选择：开启",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ProxInv_Tooltip_ToggleOff",
+    "original": "Disabled - Right click for settings",
+    "translation": "已禁用 - 右键点击设置",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ProxInv_Tooltip_ToggleOn",
+    "original": "Right click for settings",
+    "translation": "右键点击设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ProximityInventory",
+    "original": "Proximity Inventory",
+    "translation": "融合物品栏",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ZombieOnly",
+    "original": "Zombie Only Mode",
+    "translation": "仅限僵尸模式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ZombieOnly_tooltip",
+    "original": "Enable this if you want the Proximity Inventory to work only on zombies",
+    "translation": "启用此选项以使融合物品栏仅对僵尸生效",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_ProximityInventory",
+    "original": "Proximity Inventory",
+    "translation": "融合物品栏",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_ProximityInventory_ToggleForceSelected",
+    "original": "Toggle 'Force Selected' ON or OFF",
+    "translation": "切换‘强制选择’开启或关闭",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_ProximityInventory_isEnabled",
+    "original": "Enable Proximity Inventory",
+    "translation": "启用融合物品栏",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_ProximityInventory_isHighlightEnableOption",
+    "original": "Highlight the containers used by prox inventory",
+    "translation": "高亮融合物品栏使用的容器",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_ProximityInventory_toggleEnabled",
+    "original": "Toggle 'Proximity Inventory' ON or OFF",
+    "translation": "切换‘融合物品栏’开启或关闭",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_ProxInv_Force_Selected",
+    "original": "======Original Text Missing====",
+    "translation": "开/关强制选中",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_ProxInv",
+    "original": "======Original Text Missing====",
+    "translation": "融合物品栏",
+    "stage": 2
+  }
+]

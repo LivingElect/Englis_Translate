@@ -1,0 +1,152 @@
+[
+  {
+    "key": "IGUI_RISKY_AMMO",
+    "original": "Ammo",
+    "translation": "弹药",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RISKY_ATTACH",
+    "original": "Attach",
+    "translation": "安装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RISKY_ATTACHMENTS",
+    "original": "Attachments",
+    "translation": "附件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RISKY_BACK",
+    "original": "Back",
+    "translation": "返回",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RISKY_BADLY_DAMAGED",
+    "original": "Badly Damaged",
+    "translation": "严重损坏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RISKY_CANON",
+    "original": "Barrel",
+    "translation": "枪管",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RISKY_CLIP",
+    "original": "Magazine",
+    "translation": "弹匣",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RISKY_CONDITION",
+    "original": "Condition",
+    "translation": "状态",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RISKY_DAMAGED",
+    "original": "Damaged",
+    "translation": "损坏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RISKY_DETACH",
+    "original": "Detach",
+    "translation": "拆卸",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RISKY_EJECT",
+    "original": "Eject",
+    "translation": "退出",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RISKY_INSPECT_WEAPON",
+    "original": "Inspect Weapon",
+    "translation": "检查武器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RISKY_NONE",
+    "original": "None",
+    "translation": "无",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RISKY_PRISTINE",
+    "original": "Pristine",
+    "translation": "完好",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RISKY_RECOIL_PAD",
+    "original": "Recoil Pad",
+    "translation": "后坐力垫",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RISKY_REPAIR",
+    "original": "Repair",
+    "translation": "修复",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RISKY_REPAIR_HEAVILY",
+    "original": "Heavily repaired",
+    "translation": "大量修复",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RISKY_REPAIR_NONE",
+    "original": "No sign of repair",
+    "translation": "无修复痕迹",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RISKY_REPAIR_SLIGHTLY",
+    "original": "Slightly repaired",
+    "translation": "轻微修复",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RISKY_SCOPE",
+    "original": "Scope",
+    "translation": "瞄准镜",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RISKY_SLING",
+    "original": "Sling",
+    "translation": "背带",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RISKY_STOCK",
+    "original": "Stock",
+    "translation": "枪托",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RISKY_USED",
+    "original": "Used",
+    "translation": "使用过",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_OPTION_INSPECT_CURRENT_WEAPON",
+    "original": "Inspect Current Weapon",
+    "translation": "检查当前武器",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_OPTION_INSPECT_WEAPON",
+    "original": "Inspect Weapon",
+    "translation": "检查武器",
+    "stage": 1
+  }
+]

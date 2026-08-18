@@ -1,0 +1,746 @@
+[
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionLower_Vanguard_Heavy-Militek",
+    "original": "Militek Elbow Pads Vanguard",
+    "translation": "Militek先锋护肘",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionUpper_Vanguard_Heavy-Militek",
+    "original": "Militek Pauldrons Vanguard",
+    "translation": "Militek先锋护肩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ArmsProtectionUpper_Vanguard_Heavy-MilitekOfficer",
+    "original": "Militek Officer Pauldrons Vanguard",
+    "translation": "Militek军官先锋护肩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Colossus_VeryLarge-Militek",
+    "original": "Militek Backpack Colossus",
+    "translation": "Militek巨像背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Colossus_VeryLarge-Militek_Tight",
+    "original": "Militek Backpack Colossus",
+    "translation": "Militek巨像背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Echo_Radio-Militek",
+    "original": "Militek Backpack Echo",
+    "translation": "Militek回声背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Echo_Radio-Militek_Tight",
+    "original": "Militek Backpack Echo",
+    "translation": "Militek回声背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Ranger_Large-Militek",
+    "original": "Militek Backpack Ranger",
+    "translation": "Militek游侠背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Backpack_Ranger_Large-Militek_Tight",
+    "original": "Militek Backpack Ranger",
+    "translation": "Militek游侠背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagBack_StormPack_Large-Militek",
+    "original": "Militek Storm Pack Large",
+    "translation": "Militek大型风暴包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagBack_StormPack_Large-MilitekOfficer",
+    "original": "Militek Officer Storm Pack Large",
+    "translation": "Militek军官大型风暴包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagFront_ChestPouches_Large-Militek",
+    "original": "Militek Chest Pouches Large",
+    "translation": "Militek大型战术胸挂",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-MilitekOfficer_ArmorLeft",
+    "original": "Militek Officer Utility Hip Pouch",
+    "translation": "Militek军官实用腰包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-MilitekOfficer_ArmorRight",
+    "original": "Militek Officer Utility Hip Pouch",
+    "translation": "Militek军官实用腰包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-MilitekOfficer_Left",
+    "original": "Militek Officer Utility Hip Pouch",
+    "translation": "Militek军官实用腰包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-MilitekOfficer_Right",
+    "original": "Militek Officer Utility Hip Pouch",
+    "translation": "Militek军官实用腰包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-Militek_ArmorLeft",
+    "original": "Militek Utility Hip Pouch",
+    "translation": "Militek实用腰包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-Militek_ArmorRight",
+    "original": "Militek Utility Hip Pouch",
+    "translation": "Militek实用腰包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-Militek_Left",
+    "original": "Militek Utility Hip Pouch",
+    "translation": "Militek实用腰包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BagLeg_Utility_Medium-Militek_Right",
+    "original": "Militek Utility Hip Pouch",
+    "translation": "Militek实用腰包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_BulletproofVest_Vanguard_Heavy-Militek",
+    "original": "Militek BulletproofVest Vanguard",
+    "translation": "Militek先锋防弹背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_FullHelmet_Vanguard-Militek",
+    "original": "Militek Helmet Vanguard",
+    "translation": "Militek先锋头盔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_FullHelmet_Vanguard-MilitekOfficer",
+    "original": "Militek Officer Helmet Vanguard",
+    "translation": "Militek军官先锋头盔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Glasses_ShatterShield-Militek",
+    "original": "Militek ShatterShield Goggles",
+    "translation": "Militek防碎护目镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Gloves_Grips-Militek",
+    "original": "Militek Grips Gloves",
+    "translation": "Militek防滑手套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-Militek_BeltLeft",
+    "original": "Militek Holster",
+    "translation": "Militek枪套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-Militek_BeltRight",
+    "original": "Militek Holster",
+    "translation": "Militek枪套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-Militek_HipArmorLeft",
+    "original": "Militek Holster",
+    "translation": "Militek枪套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-Militek_HipArmorRight",
+    "original": "Militek Holster",
+    "translation": "Militek枪套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-Militek_HipLeft",
+    "original": "Militek Holster",
+    "translation": "Militek枪套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Holster_Defender-Militek_HipRight",
+    "original": "Militek Holster",
+    "translation": "Militek枪套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Classic-Militek",
+    "original": "Militek Jacket",
+    "translation": "Militek夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Classic-Militek_Open",
+    "original": "Militek Jacket",
+    "translation": "Militek夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Classic-Militek_OpenRolledUpSleeves",
+    "original": "Militek Jacket",
+    "translation": "Militek夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Jacket_Classic-Militek_RolledUpSleeves",
+    "original": "Militek Jacket",
+    "translation": "Militek夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionLower_Vanguard_Heavy-Militek",
+    "original": "Militek Shin Guards Vanguard",
+    "translation": "Militek先锋护胫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_LegsProtectionUpper_Vanguard_Heavy-Militek",
+    "original": "Militek Thigh Guards Vanguard",
+    "translation": "Militek先锋护腿",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Cargo-Militek",
+    "original": "Militek Cargo Pants",
+    "translation": "Militek工装裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Cargo-Militek_RollUp",
+    "original": "Militek Cargo Pants",
+    "translation": "Militek工装裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Pants_Cargo-Militek_Tuck",
+    "original": "Militek Cargo Pants",
+    "translation": "Militek工装裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_Shoes_Boots-Militek",
+    "original": "Militek Boots",
+    "translation": "Militek军靴",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Military_ThermalUnderwear-Militek",
+    "original": "Militek Thermal Underwear",
+    "translation": "Militek保暖内衣",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4",
+    "original": "Militek Clothing Pack",
+    "translation": "Militek军事装备包",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_BootsShoes",
+    "original": "Boots Spawn Chances",
+    "translation": "军靴生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_BootsShoes_tooltip",
+    "original": "Defines spawn chances for boots, tactical boots in containers",
+    "translation": "设置容器中各类军靴的生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_Category1",
+    "original": "... Category: Zombie Spawn Chances ...",
+    "translation": "... 分类：僵尸生成概率 ...",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_Category1_tooltip",
+    "original": "Does Nothing. Just name of category that separates categories",
+    "translation": "无实际功能，仅作为分类标识",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_Category3",
+    "original": "... Category: Sets Spawn Chances for items in Containers ...",
+    "translation": "... 分类：容器内物品生成概率 ...",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_Category3_tooltip",
+    "original": "Does Nothing. Just name of category that separates categories",
+    "translation": "无实际功能，仅作为分类标识",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_ColossusBackpack",
+    "original": "Colossus Backpack Spawn Chances",
+    "translation": "巨像背包生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_ColossusBackpack_tooltip",
+    "original": "Defines spawn chances for Colossus backpack in containers. 2.5E-4 = 0.00025. Feel free to put here number bigger or lower without using E",
+    "translation": "设置容器中巨像背包的生成概率 (2.5E-4=0.00025，可直接输入数字)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_EchoBackpack",
+    "original": "Echo Backpack Spawn Chances",
+    "translation": "回声背包生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_EchoBackpack_tooltip",
+    "original": "Defines spawn chances for Echo backpack in containers",
+    "translation": "设置容器中回声背包的生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_EmptyLine_tooltip",
+    "original": "Does Nothing. Just separates categories",
+    "translation": "无实际功能，仅用于分隔分类",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_Gloves",
+    "original": "Gloves Spawn Chances",
+    "translation": "手套生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_Gloves_tooltip",
+    "original": "Defines spawn chances for gloves, fingerless gloves in containers",
+    "translation": "设置容器中各类手套的生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_HeadApparel",
+    "original": "Head Apparel Spawn Chances",
+    "translation": "头部装备生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_HeadApparel_tooltip",
+    "original": "Defines spawn chances for glasses, gas masks, headsets, berets, caps in containers",
+    "translation": "设置容器中眼镜/防毒面具/耳机/贝雷帽等头部装备的生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_HipBagMedium",
+    "original": "Medium Utility Hip Pouch Spawn Chances",
+    "translation": "中型实用腰包生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_HipBagMedium_tooltip",
+    "original": "Defines spawn chances for medium utility hip pouch in containers",
+    "translation": "设置容器中中型实用腰包的生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_HolsterSheath",
+    "original": "Holster / Sheath Spawn Chances",
+    "translation": "枪套/刀鞘生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_HolsterSheath_tooltip",
+    "original": "Defines spawn chances for holsters / sheaths in containers",
+    "translation": "设置容器中枪套和刀鞘的生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_Jacket",
+    "original": "Jacket Spawn Chances",
+    "translation": "夹克生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_Jacket_tooltip",
+    "original": "Defines spawn chances for jacket, lightweight jacket, winter jacket in containers",
+    "translation": "设置容器中各类夹克的生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_MilitekGearedZombiesOfficerArmy",
+    "original": "Militek Officer Geared Zombies Spawn Chances - Mlitary Zones",
+    "translation": "Militek军官装备僵尸生成概率 - 军事区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_MilitekGearedZombiesOfficerDefault",
+    "original": "Militek Officer Geared Zombies Spawn Chances - Default Zones",
+    "translation": "Militek军官装备僵尸生成概率 - 普通区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_MilitekGearedZombiesOfficerSecretBase",
+    "original": "Militek Officer Geared Zombies Spawn Chances - Secret Base",
+    "translation": "Militek军官装备僵尸生成概率 - 秘密基地",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_MilitekGearedZombiesRegularArmy",
+    "original": "Militek Regular Geared Zombies Spawn Chances - Mlitary Zones",
+    "translation": "Militek常规装备僵尸生成概率 - 军事区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_MilitekGearedZombiesRegularArmy_tooltip",
+    "original": "Specifies the probability of encountering Zombies in Militek Officer Gear at Military Bases",
+    "translation": "设置在军事基地遇到穿着Militek常规装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_MilitekGearedZombiesRegularDefault",
+    "original": "Militek Regular Geared Zombies Spawn Chances - Default Zones",
+    "translation": "Militek常规装备僵尸生成概率 - 普通区域",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_MilitekGearedZombiesRegularDefault_tooltip",
+    "original": "Defines spawn chances for Zombies in Militek Officer Gear at Default Zones. This setting determines whether Militek Zeds can be encountered in cities, forests, or essentially any location where regular zombies can be found.",
+    "translation": "设置在普通区域 (城市/森林等)遇到穿着Militek常规装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_MilitekGearedZombiesRegularSecretBase",
+    "original": "Militek Regular Geared Zombies Spawn Chances - Secret Base",
+    "translation": "Militek常规装备僵尸生成概率 - 秘密基地",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_MilitekGearedZombiesRegularSecretBase_tooltip",
+    "original": "Defines spawn chances for Zombies in Militek Officer Gear at Secret Base",
+    "translation": "设置在秘密基地遇到穿着Militek常规装备僵尸的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_PantsShorts",
+    "original": "Pants and Shorts Spawn Chances",
+    "translation": "长裤/短裤生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_PantsShorts_tooltip",
+    "original": "Defines spawn chances classic, cargo, capri pants and cargo / knee length shorts in containers",
+    "translation": "设置容器中各类裤装的生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_RangerBackpack",
+    "original": "Ranger Backpack Spawn Chances",
+    "translation": "游侠背包生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_RangerBackpack_tooltip",
+    "original": "Defines spawn chances for Ranger backpack in containers",
+    "translation": "设置容器中游侠背包的生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_StormPackLarge",
+    "original": "Large Stormpack Spawn Chances",
+    "translation": "大型风暴包生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_StormPackLarge_tooltip",
+    "original": "Defines spawn chances for large stormpack in containers",
+    "translation": "设置容器中大型风暴包的生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_ThermalUnderwear",
+    "original": "Thermal Underwear Spawn Chances",
+    "translation": "保暖内衣生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_ThermalUnderwear_tooltip",
+    "original": "Defines spawn chances for thermal underwear in containers",
+    "translation": "设置容器中保暖内衣的生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_VanguardGear",
+    "original": "Vanguard Gear Spawn Chances",
+    "translation": "先锋装备生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_VanguardGear_tooltip",
+    "original": "Defines spawn chances for Vanguard gear: helmet, arms upper protection, arms, lower protection, bulletproof vest, legs upper protection, legs lower potection in containers",
+    "translation": "设置容器中先锋装备 (头盔/护臂/防弹衣/护腿等)的生成概率",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bag_3DayPack",
+    "original": "======Original Text Missing====",
+    "translation": "LBT三日突击背包",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_3DayPackLeftHand",
+    "original": "======Original Text Missing====",
+    "translation": "三日包 (左手持)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_3DayPackRightHand",
+    "original": "======Original Text Missing====",
+    "translation": "三日包 (右手持)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_Berkut",
+    "original": "======Original Text Missing====",
+    "translation": "别尔库特战术背包",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_BerkutLeftHand",
+    "original": "======Original Text Missing====",
+    "translation": "别尔库特 (左手持)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_BerkutRightHand",
+    "original": "======Original Text Missing====",
+    "translation": "别尔库特 (右手持)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_Beta2",
+    "original": "======Original Text Missing====",
+    "translation": "贝塔2攻击包",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_Beta2LeftHand",
+    "original": "======Original Text Missing====",
+    "translation": "贝塔2 (左手持)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_Beta2RightHand",
+    "original": "======Original Text Missing====",
+    "translation": "贝塔2 (右手持)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_Camelbak",
+    "original": "======Original Text Missing====",
+    "translation": "驼峰三开战术背包",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_CamelbakLeftHand",
+    "original": "======Original Text Missing====",
+    "translation": "驼峰背包 (左手持)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_CamelbakRightHand",
+    "original": "======Original Text Missing====",
+    "translation": "驼峰背包 (右手持)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_MBSS",
+    "original": "======Original Text Missing====",
+    "translation": "MBSS突击背包",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_MBSSLeftHand",
+    "original": "======Original Text Missing====",
+    "translation": "MBSS (左手持)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_MBSSRightHand",
+    "original": "======Original Text Missing====",
+    "translation": "MBSS (右手持)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_Mechanism",
+    "original": "======Original Text Missing====",
+    "translation": "奥克利机械师背包",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_MechanismLeftHand",
+    "original": "======Original Text Missing====",
+    "translation": "机械包 (左手持)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_MechanismRightHand",
+    "original": "======Original Text Missing====",
+    "translation": "机械包 (右手持)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_Paratus",
+    "original": "======Original Text Missing====",
+    "translation": "3V应急战备背包",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_ParatusLeftHand",
+    "original": "======Original Text Missing====",
+    "translation": "3V背包 (左手持)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_ParatusRightHand",
+    "original": "======Original Text Missing====",
+    "translation": "3V背包 (右手持)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_Patrolpack",
+    "original": "======Original Text Missing====",
+    "translation": "巡逻25战术背包",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_PatrolpackRightHand",
+    "original": "======Original Text Missing====",
+    "translation": "巡逻包 (右手持)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_Pillbox",
+    "original": "======Original Text Missing====",
+    "translation": "药盒战术背包",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_PillboxLeftHand",
+    "original": "======Original Text Missing====",
+    "translation": "药盒包 (左手持)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_PillboxRightHand",
+    "original": "======Original Text Missing====",
+    "translation": "药盒包 (右手持)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_Raid",
+    "original": "======Original Text Missing====",
+    "translation": "6sh118突袭背包",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_RaidLeftHand",
+    "original": "======Original Text Missing====",
+    "translation": "突袭包 (左手持)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_RaidRightHand",
+    "original": "======Original Text Missing====",
+    "translation": "突袭包 (右手持)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_Rush100",
+    "original": "======Original Text Missing====",
+    "translation": "突击100战术背包",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_Rush100LeftHand",
+    "original": "======Original Text Missing====",
+    "translation": "突击包 (左手持)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_Rush100RightHand",
+    "original": "======Original Text Missing====",
+    "translation": "突击包 (右手持)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_Slingbag",
+    "original": "======Original Text Missing====",
+    "translation": "战术胸挂包",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_SlingbagLeftHand",
+    "original": "======Original Text Missing====",
+    "translation": "战术胸包 (左手持)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_SlingbagRightHand",
+    "original": "======Original Text Missing====",
+    "translation": "战术胸包 (右手持)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_Switchblade",
+    "original": "======Original Text Missing====",
+    "translation": "快刀战术背包",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_SwitchbladeLeftHand",
+    "original": "======Original Text Missing====",
+    "translation": "快刀包 (左手持)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_SwitchbladeRightHand",
+    "original": "======Original Text Missing====",
+    "translation": "快刀包 (右手持)",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_MilitekGearedZombiesOfficerArmy_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "设置在军事基地遇到穿着Militek军官装备僵尸的概率",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_MilitekGearedZombiesOfficerDefault_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "设置在普通区域遇到穿着Militek军官装备僵尸的概率",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_TTAJ1bl4_MilitekGearedZombiesOfficerSecretBase_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "设置在秘密基地遇到穿着Militek军官装备僵尸的概率",
+    "stage": 2
+  }
+]

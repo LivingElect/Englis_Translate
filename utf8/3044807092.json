@@ -1,0 +1,86 @@
+[
+  {
+    "key": "IGUI_Stairs_Alert",
+    "original": "I see infected upstairs!",
+    "translation": "楼上发现感染者，",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Stairs_Alert_Extra",
+    "original": "# of them",
+    "translation": "有 # 个！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Stairs_Alert_None",
+    "original": "I see no infected upstairs.",
+    "translation": "楼上未发现感染者。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StairsAlert",
+    "original": "Stairs Alert",
+    "translation": "楼梯警报",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StairsAlert_ContinuousScanDelay",
+    "original": "Continuous Scan Delay",
+    "translation": "连续扫描延迟",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StairsAlert_ContinuousScanDelay_tooltip",
+    "original": "Automatically scans for nearby staircases at set intervals. If a staircase is detected, nearby zombies will be automatically alerted to the Player.<br>Set to 0 to disable.",
+    "translation": "以设定的间隔自动扫描附近的楼梯。如果侦测到楼梯，会自动警告玩家附近的僵尸。<br>设定为 0 以停用。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StairsAlert_DisplayIfNoZombies",
+    "original": "Display if No Zombies",
+    "translation": "无僵尸时也显示",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StairsAlert_DisplayIfNoZombies_tooltip",
+    "original": "Determines if Players will say something if they see zombies upstairs, or not. ",
+    "translation": "决定玩家在楼上看见僵尸时是否会发出提示。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StairsAlert_DisplayMarker",
+    "original": "Display Marker",
+    "translation": "显示标记",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StairsAlert_DisplayMarker_tooltip",
+    "original": "Displays a 2D marker symbol in the ground where the zombie is supposed to be upstairs. ",
+    "translation": "在楼上僵尸所在位置的地面上显示一个2D标记符号。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StairsAlert_DisplayZombieAmount",
+    "original": "Display Zombie Amount",
+    "translation": "显示僵尸数量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StairsAlert_DisplayZombieAmount_tooltip",
+    "original": "Determines if Players will include the number of zombies they see in their speeches. ",
+    "translation": "决定玩家是否会在发言中包含他们看到的僵尸数量。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StairsAlert_VisionRadius",
+    "original": "Vision Radius",
+    "translation": "视野半径",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_StairsAlert_VisionRadius_tooltip",
+    "original": "Determines the radius around the staircase where zombies can be seen.<br>Setting this to higher amounts allows the Player to see zombies from further away.<br>You still need to be in a Staircase!",
+    "translation": "决定可以看到楼梯周围僵尸的半径。<br>设定较高的数值可让玩家从更远的地方看到僵尸。<br>你仍然需要身处于楼梯上！",
+    "stage": 1
+  }
+]

@@ -1,0 +1,560 @@
+[
+  {
+    "key": "Moodles_SeasonAutumn_Bad_lvl4",
+    "original": "Autumn",
+    "translation": "秋季",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_SeasonAutumn_Good_lvl4",
+    "original": "Autumn",
+    "translation": "秋季",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_SeasonEarlySummer_Bad_lvl4",
+    "original": "Early Summer",
+    "translation": "初夏",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_SeasonEarlySummer_Good_lvl4",
+    "original": "Early Summer",
+    "translation": "初夏",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_SeasonLateSummer_Bad_lvl4",
+    "original": "Late Summer",
+    "translation": "夏末",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_SeasonLateSummer_Good_lvl4",
+    "original": "Late Summer",
+    "translation": "夏末",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_SeasonSpring_Bad_lvl4",
+    "original": "Spring",
+    "translation": "春季",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_SeasonSpring_Good_lvl4",
+    "original": "Spring",
+    "translation": "春季",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_SeasonWinter_Bad_lvl4",
+    "original": "Winter",
+    "translation": "冬季",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_SeasonWinter_Good_lvl4",
+    "original": "Winter",
+    "translation": "冬季",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherBlizzard_Bad_lvl4",
+    "original": "Blizzard",
+    "translation": "暴风雪",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherCloud_Bad_lvl1",
+    "original": "Mostly clear",
+    "translation": "基本晴朗",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherCloud_Bad_lvl2",
+    "original": "Partly cloudy",
+    "translation": "有点阴天",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherCloud_Bad_lvl3",
+    "original": "Mostly cloudy",
+    "translation": "多云",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherCloud_Bad_lvl4",
+    "original": "Overcast",
+    "translation": "乌云密布",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherCloud_Good_lvl1",
+    "original": "Mostly clear",
+    "translation": "基本晴朗",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherCloud_Good_lvl2",
+    "original": "Partly cloudy",
+    "translation": "有点阴天",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherCloud_Good_lvl3",
+    "original": "Mostly cloudy",
+    "translation": "多云",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherCloud_Good_lvl4",
+    "original": "Overcast",
+    "translation": "乌云密布",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherFog_Bad_lvl1",
+    "original": "Misty",
+    "translation": "视野朦胧",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherFog_Bad_lvl2",
+    "original": "Foggy",
+    "translation": "起雾了",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherFog_Bad_lvl3",
+    "original": "Very Foggy",
+    "translation": "大雾",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherFog_Bad_lvl4",
+    "original": "Thick fog",
+    "translation": "浓雾",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherFog_Good_lvl1",
+    "original": "Misty",
+    "translation": "视野朦胧",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherFog_Good_lvl2",
+    "original": "Foggy",
+    "translation": "起雾了",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherFog_Good_lvl3",
+    "original": "Very foggy",
+    "translation": "大雾",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherFog_Good_lvl4",
+    "original": "Thick fog",
+    "translation": "浓雾",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherMoon_Bad_lvl4",
+    "original": "Starry",
+    "translation": "星落云散",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherMoon_Good_lvl4",
+    "original": "Starry",
+    "translation": "星光璀璨",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherRain_Bad_lvl1",
+    "original": "Drizzle",
+    "translation": "毛毛细雨",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherRain_Bad_lvl2",
+    "original": "Moderate rain",
+    "translation": "中雨",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherRain_Bad_lvl3",
+    "original": "Heavy rain",
+    "translation": "大雨",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherRain_Bad_lvl4",
+    "original": "Downpour",
+    "translation": "倾盆大雨",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherRain_Good_lvl1",
+    "original": "Drizzle",
+    "translation": "毛毛细雨",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherRain_Good_lvl2",
+    "original": "Moderate rain",
+    "translation": "中雨",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherRain_Good_lvl3",
+    "original": "Heavy rain",
+    "translation": "大雨",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherRain_Good_lvl4",
+    "original": "Downpour",
+    "translation": "倾盆大雨",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherSnow_Bad_lvl1",
+    "original": "Snow flurry",
+    "translation": "下了点雪花",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherSnow_Bad_lvl2",
+    "original": "Snowy",
+    "translation": "小雪",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherSnow_Bad_lvl3",
+    "original": "Very snowy",
+    "translation": "大雪",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherSnow_Bad_lvl4",
+    "original": "Heavy snowfall",
+    "translation": "强降雪",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherSnow_Good_lvl1",
+    "original": "Snow flurry",
+    "translation": "下了点雪花",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherSnow_Good_lvl2",
+    "original": "Snowy",
+    "translation": "小雪",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherSnow_Good_lvl3",
+    "original": "Very snowy",
+    "translation": "大雪",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherSnow_Good_lvl4",
+    "original": "Heavy snowfall",
+    "translation": "强降雪",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherStorm_Bad_lvl4",
+    "original": "Storm",
+    "translation": "风暴",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherSun_Bad_lvl4",
+    "original": "Sunny",
+    "translation": "阳光刺眼",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherSun_Good_lvl4",
+    "original": "Sunny",
+    "translation": "阳光明媚",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherTropicalStorm_Bad_lvl4",
+    "original": "Tropical Storm",
+    "translation": "热带风暴",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherWind_Bad_lvl1",
+    "original": "Breezy",
+    "translation": "微风",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherWind_Bad_lvl2",
+    "original": "Windy",
+    "translation": "中风",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherWind_Bad_lvl3",
+    "original": "Very windy",
+    "translation": "大风",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherWind_Bad_lvl4",
+    "original": "Gale",
+    "translation": "暴风",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherWind_Good_lvl1",
+    "original": "Breezy",
+    "translation": "微风",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherWind_Good_lvl2",
+    "original": "Windy",
+    "translation": "中风",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherWind_Good_lvl3",
+    "original": "Very windy",
+    "translation": "大风",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherWind_Good_lvl4",
+    "original": "Gale",
+    "translation": "暴风",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_BGColor_Tooltip",
+    "original": "Determines the moodle background color.<br>Good = Green | Bad = Red",
+    "translation": "确定心情图标的背景颜色.<br>好心情 = 绿色 | 坏心情 = 红色",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_Bad",
+    "original": "Bad",
+    "translation": "坏心情",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_CloudIs",
+    "original": "Clouds are",
+    "translation": "阴天是",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_EnableCloud",
+    "original": "Enable Cloud",
+    "translation": "开启阴天心情",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_EnableCloud_Tooltip",
+    "original": "Enables the cloud moodle.",
+    "translation": "开启阴天时的心情显示.",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_EnableExtreme",
+    "original": "Extreme weather moodles",
+    "translation": "极端恶劣天气心情",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_EnableExtreme_Tooltip",
+    "original": "Enables moodles for extreme weather events.",
+    "translation": "启用极端恶劣天气事件时的心情表示.",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_EnableFog",
+    "original": "Enable Fog",
+    "translation": "开启雾天心情",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_EnableFog_Tooltip",
+    "original": "Enables the fog moodle.",
+    "translation": "开启雾天时的心情显示.",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_EnableRain",
+    "original": "Enable Rain",
+    "translation": "开启下雨心情",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_EnableRain_Tooltip",
+    "original": "Enables the rain moodle.",
+    "translation": "开启下雨时的心情显示.",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_EnableSeason",
+    "original": "Enable Seasons",
+    "translation": "启用季节显示",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_EnableSeason_Tooltip",
+    "original": "Enables the seasons moodle.",
+    "translation": "启用季节心情图标显示。",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_EnableSnow",
+    "original": "Enable Snow",
+    "translation": "开启下雪心情",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_EnableSnow_Tooltip",
+    "original": "Enables the snow moodle.",
+    "translation": "开启下雪时的心情显示.",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_EnableSun",
+    "original": "Enable Sun",
+    "translation": "开启晴天心情",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_EnableSun_Tooltip",
+    "original": "Enables the sun moodle.",
+    "translation": "开启晴天时的心情显示.",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_EnableWind",
+    "original": "Enable Wind",
+    "translation": "开启刮风心情",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_EnableWind_Tooltip",
+    "original": "Enables the wind moodle.",
+    "translation": "开启刮风时的心情显示.",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_FogIs",
+    "original": "Fog is",
+    "translation": "起雾是",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_Good",
+    "original": "Good",
+    "translation": "好心情",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_IsAltTex",
+    "original": "Alternate textures",
+    "translation": "自定义材质",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_IsAltTex_Tooltip",
+    "original": "Enable to use alternate textures.<br>(Courtesy of Laast)",
+    "translation": "启用自定义材质.<br> (由Laast提供的)",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_IsCombine",
+    "original": "Combine moodles",
+    "translation": "心情合并",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_IsCombine_Tooltip",
+    "original": "If an extreme weather event is happening, all moodles will be hidden.<br>(Except for the extreme weather moodle and the fog moodle)",
+    "translation": "如果正在经历极端恶劣天气，所有心情显示都将被隐藏.<br> (除了起雾和极端天气心情)",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_Keybind",
+    "original": "Weather Moodles toggle",
+    "translation": "天气心情图标开关",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_Keybind_Tooltip",
+    "original": "On/Off switch hotkey",
+    "translation": "开/关切换快捷键",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_RainIs",
+    "original": "Rain is",
+    "translation": "下雨是",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_SeasonIs",
+    "original": "Seasons are",
+    "translation": "当前季节为",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_ShowInside",
+    "original": "Show moodles when indoors",
+    "translation": "在室内显示心情",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_ShowInside_Tooltip",
+    "original": "Shows the moodles when the player is indoors.",
+    "translation": "如果玩家在室内时仍旧显示心情.",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_SnowIs",
+    "original": "Snow is",
+    "translation": "下雪是",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_SunIs",
+    "original": "Sun is",
+    "translation": "晴天是",
+    "stage": 1
+  },
+  {
+    "key": "UI_WeatherMoodles_WindIs",
+    "original": "Winds are",
+    "translation": "刮风是",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_WeatherMoon_Bad_desc_lvl4",
+    "original": "======Original Text Missing====",
+    "translation": "",
+    "stage": 2
+  },
+  {
+    "key": "Moodles_WeatherMoon_Good_desc_lvl4",
+    "original": "======Original Text Missing====",
+    "translation": "",
+    "stage": 2
+  }
+]

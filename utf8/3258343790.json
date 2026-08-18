@@ -1,0 +1,404 @@
+[
+  {
+    "key": "IGUI_VehicleName68firebird350",
+    "original": "'68 Pontiac Firebird 350",
+    "translation": "'68款庞蒂亚克火鸟350型",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName68firebird400",
+    "original": "'68 Pontiac Firebird 400",
+    "translation": "'68款庞蒂亚克火鸟400型",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName68firebirdRamAir",
+    "original": "'68 Pontiac Firebird Ram Air",
+    "translation": "'68款庞蒂亚克火鸟Ram Air版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName68firebirdRamAirCustom",
+    "original": "'68 Pontiac Firebird Ram Air Custom",
+    "translation": "'68款庞蒂亚克火鸟Ram Air定制版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB68BumperFront",
+    "original": "Front Bumper",
+    "translation": "前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB68BumperRear",
+    "original": "Rear Bumper",
+    "translation": "后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB68CenterConsole",
+    "original": "Center Console",
+    "translation": "中控台",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB68FoamSeal",
+    "original": "Foam Seal",
+    "translation": "泡沫密封条",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB68FrontLeftArmor",
+    "original": "Front Left Window Armor",
+    "translation": "前左窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB68FrontLip",
+    "original": "Front Lip",
+    "translation": "前唇",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB68FrontRightArmor",
+    "original": "Front Right Window Armor",
+    "translation": "前右窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB68RearLeftArmor",
+    "original": "Rear Left Window Armor",
+    "translation": "后左窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB68RearRightArmor",
+    "original": "Rear Right Window Armor",
+    "translation": "后右窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB68Roofrack",
+    "original": "Roofrack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB68SpareTire",
+    "original": "Spare Tire",
+    "translation": "备胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB68Spoiler",
+    "original": "Spoiler",
+    "translation": "扰流板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB68Trunk",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB68WindshieldArmor",
+    "original": "Windshield Armor",
+    "translation": "挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFRB68WindshieldRearArmor",
+    "original": "Rear Windshield Armor",
+    "translation": "后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.68firebirdBumperFront",
+    "original": "68 Pontiac Firebird Front Bumper",
+    "translation": "68款庞蒂亚克火鸟前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.68firebirdBumperFrontA",
+    "original": "68 Pontiac Firebird Reinforced Front Bumper",
+    "translation": "68款庞蒂亚克火鸟加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.68firebirdBumperRear",
+    "original": "68 Pontiac Firebird Rear Bumper",
+    "translation": "68款庞蒂亚克火鸟后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.68firebirdBumperRearA",
+    "original": "68 Pontiac Firebird Reinforced Rear Bumper",
+    "translation": "68款庞蒂亚克火鸟加固后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.68firebirdEngineDoor3",
+    "original": "68 Pontiac Firebird Hood",
+    "translation": "68款庞蒂亚克火鸟引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.68firebirdFoamSeal1",
+    "original": "68 Pontiac Firebird Foam Seal",
+    "translation": "68款庞蒂亚克火鸟原厂泡沫密封条",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.68firebirdFoamSeal3",
+    "original": "68 Pontiac Firebird Foam Seal",
+    "translation": "68款庞蒂亚克火鸟高性能泡沫密封条",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.68firebirdFrontDoor3",
+    "original": "68 Pontiac Firebird Front Door",
+    "translation": "68款庞蒂亚克火鸟前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.68firebirdFrontLip3",
+    "original": "68 Pontiac Firebird Front Lip",
+    "translation": "68款庞蒂亚克火鸟前唇",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.68firebirdFrontSideWindow3",
+    "original": "68 Pontiac Firebird Front Side Window",
+    "translation": "68款庞蒂亚克火鸟前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.68firebirdFrontSplitLip3",
+    "original": "68 Pontiac Firebird Front Split Lip",
+    "translation": "68款庞蒂亚克火鸟分体式前唇",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.68firebirdFrontWindowArmor",
+    "original": "68 Pontiac Firebird Front Window Armor",
+    "translation": "68款庞蒂亚克火鸟前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.68firebirdMagazine",
+    "original": "68 Pontiac Firebird Auto Manual",
+    "translation": "68款庞蒂亚克火鸟汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.68firebirdRamAirCustomEngineDoor3",
+    "original": "68 Pontiac Firebird Ram Air Custom Hood",
+    "translation": "68款庞蒂亚克火鸟Ram Air定制引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.68firebirdRamAirEngineDoor3",
+    "original": "68 Pontiac Firebird Ram Air Hood",
+    "translation": "68款庞蒂亚克火鸟Ram Air引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.68firebirdRearSideWindow3",
+    "original": "68 Pontiac Firebird Rear Side Window",
+    "translation": "68款庞蒂亚克火鸟后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.68firebirdRearWindshield3",
+    "original": "68 Pontiac Firebird Rear Windshield",
+    "translation": "68款庞蒂亚克火鸟后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.68firebirdSeatFront3",
+    "original": "68 Pontiac Firebird Front Seat",
+    "translation": "68款庞蒂亚克火鸟前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.68firebirdSeatRear3",
+    "original": "68 Pontiac Firebird Rear Seat",
+    "translation": "68款庞蒂亚克火鸟后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.68firebirdSpoilerA3",
+    "original": "68 Pontiac Firebird Spoiler A",
+    "translation": "68款庞蒂亚克火鸟A型扰流板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.68firebirdSpoilerB3",
+    "original": "68 Pontiac Firebird Spoiler B",
+    "translation": "68款庞蒂亚克火鸟B型扰流板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.68firebirdTrunkDoor3",
+    "original": "68 Pontiac Firebird Trunk Lid",
+    "translation": "68款庞蒂亚克火鸟后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.68firebirdWindshield3",
+    "original": "68 Pontiac Firebird Windshield",
+    "translation": "68款庞蒂亚克火鸟前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.68firebirdWindshieldArmor",
+    "original": "68 Pontiac Firebird Windshield Armor",
+    "translation": "68款庞蒂亚克火鸟挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.68firebirdWindshieldRearArmor",
+    "original": "68 Pontiac Firebird Rear Windshield Armor",
+    "translation": "68款庞蒂亚克火鸟后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_68firebird.MakeFoamSeal1",
+    "original": "Make 68 Pontiac Firebird Stock Foam Seal",
+    "translation": "制造68款庞蒂亚克火鸟原厂泡沫密封条",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_68firebird.MakeFoamSeal3",
+    "original": "Make 68 Pontiac Firebird Performance Foam Seal",
+    "translation": "制造68款庞蒂亚克火鸟高性能泡沫密封条",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_68firebird.MakeFrontBumper",
+    "original": "Make 68 Pontiac Firebird Front Bumper",
+    "translation": "制造68款庞蒂亚克火鸟前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_68firebird.MakeFrontDoor",
+    "original": "Make 68 Pontiac Firebird Front Door",
+    "translation": "制造68款庞蒂亚克火鸟前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_68firebird.MakeFrontSeat",
+    "original": "Make 68 Pontiac Firebird Front Seat",
+    "translation": "制造68款庞蒂亚克火鸟前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_68firebird.MakeFrontSideWindow",
+    "original": "Make 68 Pontiac Firebird Front Side Window",
+    "translation": "制造68款庞蒂亚克火鸟前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_68firebird.MakeFrontWindowArmor",
+    "original": "Make 68 Pontiac Firebird Front Window Armor",
+    "translation": "制造68款庞蒂亚克火鸟前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_68firebird.MakeFrontWindshield",
+    "original": "Make 68 Pontiac Firebird Front Windshield",
+    "translation": "制造68款庞蒂亚克火鸟前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_68firebird.MakeFrontWindshieldArmor",
+    "original": "Make 68 Pontiac Firebird Front Windshield Armor",
+    "translation": "制造68款庞蒂亚克火鸟前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_68firebird.MakeHood1",
+    "original": "Make 68 Pontiac Firebird Hood",
+    "translation": "制造68款庞蒂亚克火鸟引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_68firebird.MakeHood2",
+    "original": "Make 68 Pontiac Firebird Ram Air Hood",
+    "translation": "制造68款庞蒂亚克火鸟Ram Air引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_68firebird.MakeHood3",
+    "original": "Make 68 Pontiac Firebird Ram Air Custom Hood",
+    "translation": "制造68款庞蒂亚克火鸟Ram Air定制引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_68firebird.MakeRearBumper",
+    "original": "Make 68 Pontiac Firebird Rear Bumper",
+    "translation": "制造68款庞蒂亚克火鸟后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_68firebird.MakeRearSeat",
+    "original": "Make 68 Pontiac Firebird Rear Seat",
+    "translation": "制造68款庞蒂亚克火鸟后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_68firebird.MakeRearSideWindow",
+    "original": "Make 68 Pontiac Firebird Rear Side Window",
+    "translation": "制造68款庞蒂亚克火鸟后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_68firebird.MakeRearWindshield",
+    "original": "Make 68 Pontiac Firebird Rear Windshield",
+    "translation": "制造68款庞蒂亚克火鸟后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_68firebird.MakeRearWindshieldArmor",
+    "original": "Make 68 Pontiac Firebird Rear Windshield Armor",
+    "translation": "制造68款庞蒂亚克火鸟后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_68firebird.MakeReinforcedFrontBumper",
+    "original": "Make 68 Pontiac Firebird Reinforced Front Bumper",
+    "translation": "制造68款庞蒂亚克火鸟加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_68firebird.MakeReinforcedRearBumper",
+    "original": "Make 68 Pontiac Firebird Reinforced Rear Bumper",
+    "translation": "制造68款庞蒂亚克火鸟加固后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_68firebird.MakeSmallVintageRoofrack",
+    "original": "Make Small Vintage Roofrack",
+    "translation": "制造68款庞蒂亚克火鸟小型复古车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_68firebird.MakeTrunkLid",
+    "original": "Make 68 Pontiac Firebird Trunk Lid",
+    "translation": "制造68款庞蒂亚克火鸟后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_xxpontiac.MakeTire1",
+    "original": "Make Pontiac Rally II R15 Tire",
+    "translation": "制造庞蒂亚克Rally II R15轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_xxpontiac.MakeTire3",
+    "original": "Make Pontiac Rally II R17 Tire",
+    "translation": "制造庞蒂亚克Rally II R17轮胎",
+    "stage": 1
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "key": "UI_SitOnTheKey_OptionsText",
+    "original": "Sit on the ground",
+    "translation": "坐在地上休息",
+    "stage": 1
+  },
+  {
+    "key": "UI_SitOnTheKey_OptionsTitle",
+    "original": "Sit On The Key - Options",
+    "translation": "坐下热键 - 选项",
+    "stage": 1
+  },
+  {
+    "key": "UI_SitOnTheKey_OptionsTooltip",
+    "original": "A key that when pressed will make the character sit on the ground",
+    "translation": "一个按键，按下后会使角色坐下休息",
+    "stage": 1
+  }
+]

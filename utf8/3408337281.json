@@ -1,0 +1,326 @@
+[
+  {
+    "key": "ContextMenu_Sample",
+    "original": "SampleText",
+    "translation": "示例文本",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AmmoRadial_SwapAmmo",
+    "original": "Swap Ammo Type",
+    "translation": "切换弹药类型",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_perks_Archery",
+    "original": "Archery",
+    "translation": "箭术",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_perks_Archery_Description",
+    "original": "Increases your chance of hitting a target with bows and crossbows, and of doing extra damage.",
+    "translation": "提高使用弓和弩命中目标的几率，并增加额外伤害。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_perks_CombatFirearms",
+    "original": "Combat - Ranged",
+    "translation": "战斗 - 远程",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArcherLib.BookArchery1",
+    "original": "Archery I: \\\"Kiss and William Tell\\\"",
+    "translation": "射箭 I: \\\"亲吻与威廉·退尔\\\"",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArcherLib.BookArchery2",
+    "original": "Archery II: \\\"Art-Chury a Commentary\\\"",
+    "translation": "射箭 II: \\\"艺术射箭评论\\\"",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArcherLib.BookArchery3",
+    "original": "Archery III: \\\"Robin Hood - The Science Behind the Story\\\"",
+    "translation": "射箭 III: \\\"罗宾汉 - 故事背后的科学\\\"",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArcherLib.BookArchery4",
+    "original": "Archery IV: \\\"How Even Does Arrows Work?\\\"",
+    "translation": "射箭 IV: \\\"箭矢是如何工作的？\\\"",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArcherLib.BookArchery5",
+    "original": "Archery V: \\\"Bulls Eye\\\"",
+    "translation": "射箭 V: \\\"靶心\\\"",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArcherLib.BundleOfModernArrows",
+    "original": "Bundle of Modern Arrows",
+    "translation": "现代箭矢捆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArcherLib.BundleOfModernBolts",
+    "original": "Bundle of Modern Bolts",
+    "translation": "现代弩矢捆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArcherLib.BundleOfPrimitiveArrows",
+    "original": "Bundle Of Primitive Arrows",
+    "translation": "原始箭矢捆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArcherLib.BundleOfPrimitiveBolts",
+    "original": "Bundle of Primitive Bolts",
+    "translation": "原始弩矢捆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArcherLib.LoadedModernArrows",
+    "original": "Modern Arrow",
+    "translation": "现代箭矢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArcherLib.LoadedModernBolts",
+    "original": "Modern Bolt",
+    "translation": "现代弩箭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArcherLib.LoadedPrimitiveArrows",
+    "original": "Primitive Arrow",
+    "translation": "原始箭矢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArcherLib.LoadedPrimitiveBolts",
+    "original": "Primitive Bolt",
+    "translation": "原始弩箭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArcherLib.ModernArrows",
+    "original": "Modern Arrows",
+    "translation": "现代箭矢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArcherLib.ModernBolts",
+    "original": "Modern Bolts",
+    "translation": "现代弩矢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArcherLib.PrimitiveArrows",
+    "original": "Primitive Arrows",
+    "translation": "原始箭矢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArcherLib.PrimitiveBolts",
+    "original": "Primitive Bolts",
+    "translation": "原始弩矢",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArcherySample.ModernBow",
+    "original": "Compound Bow",
+    "translation": "复合弓",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArcherySample.ModernCrossbow",
+    "original": "Crossbow",
+    "translation": "弩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_ArcherySample.PrimitiveBow",
+    "original": "Makeshift Bow",
+    "translation": "临时弓",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePrimitiveArrows",
+    "original": "MakePrimitiveArrows",
+    "translation": "制作简易箭",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePrimitiveBolts",
+    "original": "MakePrimitiveBolts",
+    "translation": "制作简易弩箭",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePrimitiveBow",
+    "original": "Make Primitive Bow",
+    "translation": "制作简易弓",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenBundleOfModernArrows",
+    "original": "Open Bundle of Modern Arrows",
+    "translation": "打开现代箭捆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenBundleOfModernBolts",
+    "original": "Open Bundle of Modern Bolts",
+    "translation": "打开现代弩箭捆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenBundleOfPrimitiveArrows",
+    "original": "Open Bundle of Primitive Arrows",
+    "translation": "打开简易箭捆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenBundleOfPrimitiveBolts",
+    "original": "Open Bundle of Primitive Bolts",
+    "translation": "打开简易弩箭捆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PlaceModernArrowsInBundle",
+    "original": "Place Modern Arrows in Bundle",
+    "translation": "捆扎现代箭",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PlaceModernBoltsInBundle",
+    "original": "Place Modern Bolts in Bundle",
+    "translation": "捆扎现代弩箭",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PlacePrimitiveArrowsInBundle",
+    "original": "Place Primitive Arrows in Bundle",
+    "translation": "捆扎简易箭",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PlacePrimitiveBoltsInBundle",
+    "original": "Place Primitive Bolts in Bundle",
+    "translation": "捆扎简易弩箭",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AL_MultiplierConfig",
+    "original": "Archery XP Multiplier",
+    "translation": "箭术经验值倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AL_MultiplierConfig_tooltip",
+    "original": "Rate at which Archery skill levels up. (Global Multiplier must be unchecked)",
+    "translation": "箭术技能升级的速度。 (必须取消勾选全局倍率)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AL_SpawnAmmo",
+    "original": "Spawn in ammo",
+    "translation": "生成弹药",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AL_SpawnAmmo_tooltip",
+    "original": "Add archery ammo items to the standard loot tables.",
+    "translation": "将箭术弹药物品添加到标准战利品表中。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AL_SpawnBooks",
+    "original": "Spawn in books",
+    "translation": "生成书籍",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_AL_SpawnBooks_tooltip",
+    "original": "Add archery books items to the standard loot tables.",
+    "translation": "将箭术书籍物品添加到标准战利品表中。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ArcherLib",
+    "original": "Archery",
+    "translation": "箭术",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ArcherySample",
+    "original": "Archery Sample",
+    "translation": "弓箭示例",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ArcherySample_SpawnItems",
+    "original": "Spawn in items",
+    "translation": "生成物品",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ArcherySample_SpawnItems_tooltip",
+    "original": "Add sample archery items to the standard loot tables.",
+    "translation": "将示例弓箭物品添加到标准战利品表中。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_weapon_LoadedAmmo",
+    "original": "Loaded",
+    "translation": "已装填",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Carving",
+    "original": "Carving",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_options_radialKeyBind",
+    "original": "Ammo Radial Key",
+    "translation": "弹药轮盘键",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_radialKeyBind_tooltip",
+    "original": "This key is held down to open the radial menu for ammo selecting.",
+    "translation": "按住此键以打开弹药选择的轮盘菜单。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Archer",
+    "original": "Archer",
+    "translation": "弓箭手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Archerdesc",
+    "original": "You have skills with bows and arrows.",
+    "translation": "你擅长使用弓箭。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Survivalist",
+    "original": "Survivalist",
+    "translation": "生存专家",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Survivalistdesc",
+    "original": "You have taken a few survivalist courses and know a lot of survival recipes.",
+    "translation": "你参加过一些生存课程，并知道许多生存配方。",
+    "stage": 1
+  }
+]

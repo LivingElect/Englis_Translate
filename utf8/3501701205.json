@@ -1,0 +1,56 @@
+[
+  {
+    "key": "ContextMenu_SKO_Hide",
+    "original": "Hide Key Origin Vector",
+    "translation": "隐藏密钥来源向量",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_SKO_Show",
+    "original": "Show Key Origin Vector",
+    "translation": "显示密钥来源向量",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SKO_Direction",
+    "original": "Direction",
+    "translation": "方向",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SKO_Distance",
+    "original": "Distance",
+    "translation": "距离",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SKO_XYZ",
+    "original": "X, Y, Z",
+    "translation": "X, Y, Z",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ShowKeyOrigin",
+    "original": "Show Key Origin",
+    "translation": "显示密钥来源",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ShowKeyOrigin_CompassNeeded",
+    "original": "Compass is needed to show key origin",
+    "translation": "需要指南针显示密钥来源",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ShowKeyOrigin_CompassNeeded_tooltip",
+    "original": "When enabled, key origin only will be shown if you have a compass in your inventory.",
+    "translation": "启用后, 仅当物品栏中有指南针时才会显示密钥来源.",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_SKO_Toggle",
+    "original": "Change the visibility of the vector from the player to the key origin.",
+    "translation": "切换从玩家到密钥来源的向量显示状态.",
+    "stage": 1
+  }
+]

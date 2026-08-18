@@ -1,0 +1,152 @@
+[
+  {
+    "key": "ContextMenu_Addons",
+    "original": "Wear with Addons",
+    "translation": "佩戴 (带配件)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Base",
+    "original": "Wear with Visor",
+    "translation": "佩戴 (打开面罩)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Complete",
+    "original": "Wear with Everything",
+    "translation": "佩戴 (打开全脸防护)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Facemask",
+    "original": "Wear with Facemask",
+    "translation": "佩戴 (打开面甲)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_NoAddons",
+    "original": "Wear without Addons",
+    "translation": "佩戴 (无配件)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_NoVisor",
+    "original": "Wear without Visor",
+    "translation": "佩戴 (关闭面罩)",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_NoVisorNoMask",
+    "original": "Wear Base Version",
+    "translation": "佩戴 (基础版本)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HaloMarine.HaloMarineChestArmor",
+    "original": "Halo Marine Chest Armor (Addons)",
+    "translation": "光环陆战胸甲 (配件版)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HaloMarine.HaloMarineChestArmorBase",
+    "original": "Halo Marine Chest Armor",
+    "translation": "光环陆战胸甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HaloMarine.HaloMarineForearmArmor",
+    "original": "Halo Marine Forearm Armor",
+    "translation": "光环陆战前臂甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HaloMarine.HaloMarineGloves",
+    "original": "Halo Marine Gloves",
+    "translation": "光环陆战手套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HaloMarine.HaloMarineHelmetAddons",
+    "original": "Halo Marine Helmet (Addons)",
+    "translation": "光环陆战头盔 (配件版)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HaloMarine.HaloMarineHelmetBase",
+    "original": "Halo Marine Helmet (Visor)",
+    "translation": "光环陆战头盔 (面罩版)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HaloMarine.HaloMarineHelmetFaceMask",
+    "original": "Halo Marine Helmet (Facemask)",
+    "translation": "光环陆战头盔 (面甲版)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HaloMarine.HaloMarineHelmetFullComplete",
+    "original": "Halo Marine Helmet (Complete)",
+    "translation": "光环陆战头盔 (完全版)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HaloMarine.HaloMarineHelmetNoVisor",
+    "original": "Halo Marine Helmet (No Visor)",
+    "translation": "光环陆战头盔 (无面罩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HaloMarine.HaloMarineHelmetNoVisorNoMask",
+    "original": "Halo Marine Helmet (Base)",
+    "translation": "光环陆战头盔 (基础版)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HaloMarine.HaloMarineLowerLegArmor",
+    "original": "Halo Marine Lower Leg Armor",
+    "translation": "光环陆战小腿甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HaloMarine.HaloMarineShirt",
+    "original": "Halo Marine Shirt",
+    "translation": "光环陆战衬衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HaloMarine.HaloMarineShoes",
+    "original": "Halo Marine Boots",
+    "translation": "光环陆战靴",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HaloMarine.HaloMarineShoulderArmor",
+    "original": "Halo Marine Shoulder Armor",
+    "translation": "光环陆战肩甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HaloMarine.HaloMarineUnderArmor",
+    "original": "Halo Marine Under Armor",
+    "translation": "光环陆战内甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HaloMarine.HaloMarineUniformPants",
+    "original": "Halo Marine Pants",
+    "translation": "光环陆战裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HaloMarine.HaloMarineUpperLegArmor",
+    "original": "Halo Marine Upper Leg Armor (Addons)",
+    "translation": "光环陆战大腿甲 (配件版)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_HaloMarine.HaloMarineUpperLegArmorBase",
+    "original": "Halo Marine Upper Leg Armor",
+    "translation": "光环陆战大腿甲",
+    "stage": 1
+  }
+]

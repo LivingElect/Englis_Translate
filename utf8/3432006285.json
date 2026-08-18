@@ -1,0 +1,158 @@
+[
+  {
+    "key": "ItemName_Base.CannedApple_Open_Trex",
+    "original": "Opened Jar of Apple in syrup",
+    "translation": "糖水苹果罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedApple_Trex",
+    "original": "Jar of Apple in syrup",
+    "translation": "糖水苹果罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedBanana_Open_Trex",
+    "original": "Opened Jar of Banana in syrup",
+    "translation": "糖水香蕉罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedBanana_Trex",
+    "original": "Jar of Banana in syrup",
+    "translation": "糖水香蕉罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedBerry_Open_Trex",
+    "original": "Opened Jar of Berry in syrup",
+    "translation": "糖水浆果罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedBerry_Trex",
+    "original": "Jar of Berry in syrup",
+    "translation": "糖水浆果罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedCherry_Open_Trex",
+    "original": "Opened Jar of Cherry in syrup",
+    "translation": "糖水樱桃罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedCherry_Trex",
+    "original": "Jar of Cherry in syrup",
+    "translation": "糖水樱桃罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedLemon_Open_Trex",
+    "original": "Opened Jar of Lemon in syrup",
+    "translation": "糖水柠檬罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedLemon_Trex",
+    "original": "Jar of Lemon in syrup",
+    "translation": "糖水柠檬罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedLime_Open_Trex",
+    "original": "Opened Jar of Lime in syrup",
+    "translation": "糖水青柠罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedLime_Trex",
+    "original": "Jar of Lime in syrup",
+    "translation": "糖水青柠罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedMango_Open_Trex",
+    "original": "Opened Jar of Mango in syrup",
+    "translation": "糖水芒果罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedMango_Trex",
+    "original": "Jar of Mango in syrup",
+    "translation": "糖水芒果罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedOrange_Open_Trex",
+    "original": "Opened Jar of Orange in syrup",
+    "translation": "糖水橙子罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedOrange_Trex",
+    "original": "Jar of Orange in syrup",
+    "translation": "糖水橙子罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedPeach_Open_Trex",
+    "original": "Opened Jar of Peach in syrup",
+    "translation": "糖水桃子罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedPeach_Trex",
+    "original": "Jar of Peach in syrup",
+    "translation": "糖水桃子罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedPear_Open_Trex",
+    "original": "Opened Jar of Pear in syrup",
+    "translation": "糖水梨罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedPear_Trex",
+    "original": "Jar of Pear in syrup",
+    "translation": "糖水梨罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedPineapple_Open_Trex",
+    "original": "Opened Jar of Pineapple in syrup",
+    "translation": "糖水菠萝罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedPineapple_Trex",
+    "original": "Jar of Pineapple in syrup",
+    "translation": "糖水菠萝罐头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedWatermelon_Open_Trex",
+    "original": "Opened Jar of Watermelon in syrup",
+    "translation": "糖水西瓜罐头 (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedWatermelon_Trex",
+    "original": "Jar of Watermelon in syrup",
+    "translation": "糖水西瓜罐头",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeJar_Trex",
+    "original": "Make Jar_Trex",
+    "translation": "制作罐头_Trex",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenJarOfFood_Trex",
+    "original": "Open Jar Of Food_Trex",
+    "translation": "打开食物罐头_Trex",
+    "stage": 1
+  }
+]

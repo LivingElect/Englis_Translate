@@ -1,0 +1,356 @@
+[
+  {
+    "key": "IGUI_VehicleName75grandPrixHurst",
+    "original": "'75 Pontiac Grand Prix Hurst Special",
+    "translation": "75款庞蒂亚克大奖赛赫斯特特别版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName75grandPrixLJ",
+    "original": "'75 Pontiac Grand Prix LJ",
+    "translation": "75款庞蒂亚克大奖赛LJ版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName75grandPrixSJ",
+    "original": "'75 Pontiac Grand Prix SJ",
+    "translation": "75款庞蒂亚克大奖赛SJ版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartPRX75BumperFront",
+    "original": "Front Bumper",
+    "translation": "前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartPRX75BumperRear",
+    "original": "Rear Bumper",
+    "translation": "后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartPRX75CenterConsole",
+    "original": "Center Console",
+    "translation": "中控台储物箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartPRX75CordovaTop",
+    "original": "Cordova Top",
+    "translation": "科尔多瓦车顶",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartPRX75FrontLeftArmor",
+    "original": "Front Left Window Armor",
+    "translation": "左前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartPRX75FrontRightArmor",
+    "original": "Front Right Window Armor",
+    "translation": "右前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartPRX75RearLeftArmor",
+    "original": "Rear Left Window Armor",
+    "translation": "左后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartPRX75RearRightArmor",
+    "original": "Rear Right Window Armor",
+    "translation": "右后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartPRX75Roofrack",
+    "original": "Roofrack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartPRX75SpareTire",
+    "original": "Spare Tire",
+    "translation": "备用轮胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartPRX75Trunk",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartPRX75WindshieldArmor",
+    "original": "Windshield Armor",
+    "translation": "前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartPRX75WindshieldRearArmor",
+    "original": "Rear Windshield Armor",
+    "translation": "后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.75grandPrixBullbar",
+    "original": "75 Pontiac Grand Prix Bullbar",
+    "translation": "75款庞蒂亚克大奖赛防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.75grandPrixBumperFront",
+    "original": "75 Pontiac Grand Prix Front Bumper",
+    "translation": "75款庞蒂亚克大奖赛前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.75grandPrixBumperFrontA",
+    "original": "75 Pontiac Grand Prix Reinforced Front Bumper",
+    "translation": "75款庞蒂亚克大奖赛加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.75grandPrixBumperRear",
+    "original": "75 Pontiac Grand Prix Rear Bumper",
+    "translation": "75款庞蒂亚克大奖赛后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.75grandPrixCordovaTypeA3",
+    "original": "75 Pontiac Grand Prix Type A Cordova Roof",
+    "translation": "75款庞蒂亚克大奖赛A型科尔多瓦车顶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.75grandPrixCordovaTypeB3",
+    "original": "75 Pontiac Grand Prix Type B Cordova Roof",
+    "translation": "75款庞蒂亚克大奖赛B型科尔多瓦车顶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.75grandPrixEngineDoor3",
+    "original": "75 Pontiac Grand Prix Hood",
+    "translation": "75款庞蒂亚克大奖赛引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.75grandPrixFrontDoor3",
+    "original": "75 Pontiac Grand Prix Front Door",
+    "translation": "75款庞蒂亚克大奖赛前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.75grandPrixFrontSideWindow3",
+    "original": "75 Pontiac Grand Prix Front Side Window",
+    "translation": "75款庞蒂亚克大奖赛前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.75grandPrixFrontWindowArmor",
+    "original": "75 Pontiac Grand Prix Front Window Armor",
+    "translation": "75款庞蒂亚克大奖赛前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.75grandPrixH17Tire3",
+    "original": "75 Pontiac Grand Prix H17 Tire",
+    "translation": "75款庞蒂亚克大奖赛H17轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.75grandPrixMagazine",
+    "original": "75 Pontiac Grand Prix Auto Manual",
+    "translation": "75款庞蒂亚克大奖赛汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.75grandPrixRearSideWindow3",
+    "original": "75 Pontiac Grand Prix Rear Side Window",
+    "translation": "75款庞蒂亚克大奖赛后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.75grandPrixRearWindowArmor",
+    "original": "75 Pontiac Grand Prix Rear Window Armor",
+    "translation": "75款庞蒂亚克大奖赛后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.75grandPrixRearWindshield3",
+    "original": "75 Pontiac Grand Prix Rear Windshield",
+    "translation": "75款庞蒂亚克大奖赛后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.75grandPrixRoofrack3",
+    "original": "75 Pontiac Grand Prix Roofrack",
+    "translation": "75款庞蒂亚克大奖赛车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.75grandPrixSeatFront3",
+    "original": "75 Pontiac Grand Prix Front Seat",
+    "translation": "75款庞蒂亚克大奖赛前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.75grandPrixSeatRear3",
+    "original": "75 Pontiac Grand Prix Rear Seat",
+    "translation": "75款庞蒂亚克大奖赛后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.75grandPrixTrunkDoor3",
+    "original": "75 Pontiac Grand Prix Trunk Lid",
+    "translation": "75款庞蒂亚克大奖赛后箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.75grandPrixWindshield3",
+    "original": "75 Pontiac Grand Prix Windshield",
+    "translation": "75款庞蒂亚克大奖赛前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.75grandPrixWindshieldArmor",
+    "original": "75 Pontiac Grand Prix Windshield Armor",
+    "translation": "75款庞蒂亚克大奖赛前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.75grandPrixWindshieldRearArmor",
+    "original": "75 Pontiac Grand Prix Rear Windshield Armor",
+    "translation": "75款庞蒂亚克大奖赛后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_75grandPrix.MakeFrontBullbar",
+    "original": "Make 75 Pontiac Grand Prix Front Bullbar",
+    "translation": "制造75款庞蒂亚克大奖赛前防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_75grandPrix.MakeFrontBumper",
+    "original": "Make 75 Pontiac Grand Prix Front Bumper",
+    "translation": "制造75款庞蒂亚克大奖赛前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_75grandPrix.MakeFrontDoor",
+    "original": "Make 75 Pontiac Grand Prix Front Door",
+    "translation": "制造75款庞蒂亚克大奖赛前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_75grandPrix.MakeFrontReinforcedBumper",
+    "original": "Make 75 Pontiac Grand Prix Front Reinforced Bumper",
+    "translation": "制造75款庞蒂亚克大奖赛加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_75grandPrix.MakeFrontSeat",
+    "original": "Make 75 Pontiac Grand Prix Front Seat",
+    "translation": "制造75款庞蒂亚克大奖赛前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_75grandPrix.MakeFrontSideWindow",
+    "original": "Make 75 Pontiac Grand Prix Front Side Window",
+    "translation": "制造75款庞蒂亚克大奖赛前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_75grandPrix.MakeFrontWindowArmor",
+    "original": "Make 75 Pontiac Grand Prix Front Window Armor",
+    "translation": "制造75款庞蒂亚克大奖赛前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_75grandPrix.MakeFrontWindshield",
+    "original": "Make 75 Pontiac Grand Prix Front Windshield",
+    "translation": "制造75款庞蒂亚克大奖赛前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_75grandPrix.MakeFrontWindshieldArmor",
+    "original": "Make 75 Pontiac Grand Prix Front Windshield Armor",
+    "translation": "制造75款庞蒂亚克大奖赛前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_75grandPrix.MakeHood",
+    "original": "Make 75 Pontiac Grand Prix Hood",
+    "translation": "制造75款庞蒂亚克大奖赛引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_75grandPrix.MakeRearBumper",
+    "original": "Make 75 Pontiac Grand Prix Rear Bumper",
+    "translation": "制造75款庞蒂亚克大奖赛后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_75grandPrix.MakeRearSeat",
+    "original": "Make 75 Pontiac Grand Prix Rear Seat",
+    "translation": "制造75款庞蒂亚克大奖赛后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_75grandPrix.MakeRearSideWindow",
+    "original": "Make 75 Pontiac Grand Prix Rear Side Window",
+    "translation": "制造75款庞蒂亚克大奖赛后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_75grandPrix.MakeRearWindowArmor",
+    "original": "Make 75 Pontiac Grand Prix Rear Window Armor",
+    "translation": "制造75款庞蒂亚克大奖赛后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_75grandPrix.MakeRearWindshield",
+    "original": "Make 75 Pontiac Grand Prix Rear Windshield",
+    "translation": "制造75款庞蒂亚克大奖赛后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_75grandPrix.MakeRearWindshieldArmor",
+    "original": "Make 75 Pontiac Grand Prix Rear Windshield Armor",
+    "translation": "制造75款庞蒂亚克大奖赛后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_75grandPrix.MakeRoofrack",
+    "original": "Make 75 Pontiac Grand Prix Roofrack",
+    "translation": "制造75款庞蒂亚克大奖赛车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_75grandPrix.MakeTire0",
+    "original": "Make 75 Pontiac Grand Prix R15 Tire",
+    "translation": "制造75款庞蒂亚克大奖赛R15轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_75grandPrix.MakeTire1",
+    "original": "Make 75 Pontiac Grand Prix R17 Tire",
+    "translation": "制造75款庞蒂亚克大奖赛R17轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_75grandPrix.MakeTire2",
+    "original": "Make 75 Pontiac Grand Prix H17 Tire",
+    "translation": "制造75款庞蒂亚克大奖赛H17轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_75grandPrix.MakeTrunkLid",
+    "original": "Make 75 Pontiac Grand Prix Trunk Lid",
+    "translation": "制造75款庞蒂亚克大奖赛后箱盖",
+    "stage": 1
+  }
+]

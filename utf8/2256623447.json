@@ -1,0 +1,2756 @@
+[
+  {
+    "key": "IGUI_Firearms_SuppressorBreak",
+    "original": "Improvised Suppressor Breaking",
+    "translation": "消音器损坏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Firearms_SuppressorEffectiveness223",
+    "original": ".223 and 5.56x45mm Suppressor Effectiveness",
+    "translation": ".223/5.56x45mm消音器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Firearms_SuppressorEffectiveness308",
+    "original": ".308 and 7.62x51mm Suppressor Effectiveness",
+    "translation": ".308/7.62x51mm消音器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Firearms_SuppressorEffectiveness45",
+    "original": ".45 ACP Suppressor Effectiveness",
+    "translation": ".45ACP消音器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Firearms_SuppressorEffectiveness9mm",
+    "original": "9mm Suppressor Effectiveness",
+    "translation": "9mm消音器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Firearms_SuppressorEffectivenessImprovised",
+    "original": "Improvised Suppressor Effectiveness",
+    "translation": "简易消音器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Handgun22",
+    "original": "Handgun, .22 LR",
+    "translation": "手枪/.22",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Handgun44",
+    "original": "Handgun, .44 Magnum",
+    "translation": "手枪/.44",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Handgun45",
+    "original": "Handgun, .45 ACP",
+    "translation": "手枪/.45",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Handgun9mm",
+    "original": "Handgun, 9mm",
+    "translation": "手枪/9mm",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Revolver38",
+    "original": "Revolver, .38 Special",
+    "translation": "左轮/.38",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Revolver44",
+    "original": "Revolver, .44 Magnum",
+    "translation": "左轮/.44",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Revolver4440",
+    "original": "Revolver, .44-40",
+    "translation": "左轮/.44-40",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Revolver45",
+    "original": "Revolver, .45 ACP",
+    "translation": "左轮/.45",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Sandbox_FirearmsSection",
+    "original": "Firearms",
+    "translation": "枪械",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.10mmSilencer",
+    "original": "10mm Suppressor",
+    "translation": "10MM消音器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.223Box",
+    "original": "Box of .223 Remington Rounds",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.223Bullets",
+    "original": ".223 Remington Round",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.223Clip",
+    "original": "Remington Model 700 Magazine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.223Clip_Attachment",
+    "original": "Model 700 Magazine",
+    "translation": "M700弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.223Silencer",
+    "original": ".223 & 5.56mm Suppressor",
+    "translation": ".223消音器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.22Clip",
+    "original": "Colt Ace Magazine",
+    "translation": "柯尔特王牌弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.22Silencer",
+    "original": ".22 LR Suppressor",
+    "translation": ".22LR消音器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.308Box",
+    "original": "Box of .308 Winchester Rounds",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.308Bullets",
+    "original": ".308 Winchester Round",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.308Clip",
+    "original": "Internal Magazine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.308Silencer",
+    "original": ".308 & 7.62mm Suppressor",
+    "translation": ".308消音器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.38Silencer",
+    "original": ".38 & .357 Suppressor",
+    "translation": ".38消音器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.44Clip",
+    "original": "Desert Eagle Magazine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.45Clip",
+    "original": "M1911 Magazine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.45Silencer",
+    "original": ".45 Suppressor",
+    "translation": ".45消音器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.556Box",
+    "original": "Box of 5.56x45mm Rounds",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.556Bullets",
+    "original": "5.56x45mm Round",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.556Clip",
+    "original": "STANAG Magazine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.556Clip_Attachment",
+    "original": "STANAG",
+    "translation": "STANAG弹匣 (556弹匣)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.762x39Box",
+    "original": "Box of 7.62x39mm Rounds",
+    "translation": "7.62x39mm子弹 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.762x39Bullets",
+    "original": "7.62x39mm Round",
+    "translation": "7.62x39mm子弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.762x39BulletsCarton",
+    "original": "Carton of 7.62x39mm Rounds",
+    "translation": "弹药 (762x39) (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.762x51Box",
+    "original": "Box of 7.62x51mm Rounds",
+    "translation": "7.62x51mm子弹 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.762x51Bullets",
+    "original": "7.62x51mm Round",
+    "translation": "7.62x51mm子弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.762x51BulletsCarton",
+    "original": "Carton of 7.62x51mm Rounds",
+    "translation": "弹药 (762x51) (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.9mmClip",
+    "original": "Beretta M9 Magazine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.9mmCompensator",
+    "original": "9mm Compensator",
+    "translation": "9mm补偿器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.9mmSilencer",
+    "original": "9mm Suppressor",
+    "translation": "9mm消音器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AKM",
+    "original": "AKM",
+    "translation": "AKM自动步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AKM_Foregrip_Wood",
+    "original": "AKM Foregrip Wood",
+    "translation": "AKM握把护木",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AKM_Handguard_Bakelite",
+    "original": "AKM Handguard Bakelite",
+    "translation": "AKM树胶护木",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AKM_Handguard_Plastic",
+    "original": "AKM Handguard Plastic",
+    "translation": "AKM塑料护木",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AKM_Handguard_Wood",
+    "original": "AKM Handguard Wood",
+    "translation": "AKM木制护木",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AKM_Mag",
+    "original": "AKM Magazine",
+    "translation": "AKM弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AKM_Mag_Attachment",
+    "original": "AK Magazine",
+    "translation": "AK弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AKM_Stock_Bakelite",
+    "original": "AKM Stock Bakelite",
+    "translation": "AKM树胶枪托",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AKM_Stock_Plastic",
+    "original": "AKM Stock Plastic",
+    "translation": "AKM塑料枪托",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AKM_Stock_Wood",
+    "original": "AKM Stock Wood",
+    "translation": "AKM木制枪托",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AK_Mag",
+    "original": "AK-47 Magazine",
+    "translation": "AK-47弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AK_Mag_Attachment",
+    "original": "AK Magazine",
+    "translation": "AK弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AmmoStock",
+    "original": "Shotgun Shell Ammostrap",
+    "translation": "霰弹枪弹药带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AmmoStraps",
+    "original": "AmmoStraps",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.AssaultRifle",
+    "original": "M16A1",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Bullets10mm",
+    "original": "10mm Auto Round",
+    "translation": "10MM弹药",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bullets10mmBox",
+    "original": "Box of 10mm Auto Rounds",
+    "translation": "10MM弹药 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bullets10mmCarton",
+    "original": "Carton of 10mm Auto Rounds",
+    "translation": "弹药 (10mm) (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bullets22",
+    "original": ".22 LR Round",
+    "translation": ".22 LR子弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bullets22Box",
+    "original": "Box of .22 LR Rounds",
+    "translation": ".22 LR子弹 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bullets22Carton",
+    "original": "Carton of .22 LR Rounds",
+    "translation": "弹药 (.22) (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bullets3006",
+    "original": ".30-06 Round",
+    "translation": ".30-06弹药",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bullets3006Box",
+    "original": "Box of .30-06 Rounds",
+    "translation": ".30-06弹药 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bullets3006Carton",
+    "original": "Carton of .30-06 Rounds",
+    "translation": "弹药 (.30-06) (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bullets357",
+    "original": ".357 Round",
+    "translation": ".357子弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bullets357Box",
+    "original": "Box of .357 Rounds",
+    "translation": ".357子弹 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bullets357Carton",
+    "original": "Carton of .357 Rounds",
+    "translation": "弹药 (.357) (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bullets4440",
+    "original": ".44-40 WCF Round",
+    "translation": ".44-40 WCF弹药",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bullets4440Box",
+    "original": "Box of .44-40 WCF Rounds",
+    "translation": ".44-40 WCF弹药 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bullets4440Carton",
+    "original": "Carton of .44-40 WCF Rounds",
+    "translation": "弹药 (.44-40) (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bullets9mm",
+    "original": "9x19mm Parabellum Round",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Bullets9mmBox",
+    "original": "Box of 9x19mm Parabellum Rounds",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.ChokeTubeFull",
+    "original": "Choke Tube Full",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.ChokeTubeImproved",
+    "original": "Choke Tube - Duckbill",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.ColtAce",
+    "original": "Colt Ace",
+    "translation": "柯尔特-王牌",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ColtAnaconda",
+    "original": "Colt Anaconda",
+    "translation": "柯尔特-巨蟒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ColtDelta",
+    "original": "Colt Delta",
+    "translation": "柯尔特三角洲手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ColtPeacemaker",
+    "original": "Colt Single Action Army",
+    "translation": "柯尔特式自动手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ColtPython",
+    "original": "Colt Python",
+    "translation": "柯尔特-蟒蛇",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ColtPythonHunter",
+    "original": "Colt Python Hunter",
+    "translation": "柯尔特-蟒蛇猎人",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ColtSingleAction22",
+    "original": "Colt Single Action Frontier Scout",
+    "translation": "柯尔特-前沿侦察兵",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DeltaClip",
+    "original": "Colt Delta Magazine",
+    "translation": "柯尔特手枪弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DoubleBarrelShotgun",
+    "original": "Rossi Overland Coach Gun",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.DoubleBarrelShotgunSawnoff",
+    "original": "Sawed-off Rossi Overland Coach Gun",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.ExtendedRecoilPad",
+    "original": "Extended Recoil Pad",
+    "translation": "延长枪托",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FN_FAL",
+    "original": "FN Fal",
+    "translation": "FN FAL自动步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FN_FAL_Mag",
+    "original": "FN FAL Magazine",
+    "translation": "FAL步枪弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FN_FAL_Mag_Attachment",
+    "original": "FN Fal Magazine",
+    "translation": "FN FAL弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.G3_Mag",
+    "original": "H&K G3 Magazine",
+    "translation": "H&K G3弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.G3_Mag_Attachment",
+    "original": "G3 Magazine",
+    "translation": "G3弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Glock17Mag",
+    "original": "Glock 17 Magazine",
+    "translation": "格洛克17弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GunLight",
+    "original": "Pistol Flashlight",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.GunLightImprovised",
+    "original": "Taped Flashlight",
+    "translation": "简易霰弹枪手电",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GunToolKit",
+    "original": "Gun Tool Kit",
+    "translation": "修理胶带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GunsmithSchematic",
+    "original": "Schematic",
+    "translation": "枪械图纸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HuntingRifle",
+    "original": "Remington Model 788",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.HuntingRifle_Sawn",
+    "original": "Sawed-off Remington Model 788",
+    "translation": "短管雷明顿788",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ICA19",
+    "original": "ICA19 Silverballer",
+    "translation": "ICA19银球运动手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ICA19_Gold",
+    "original": "ICA19 Goldballer",
+    "translation": "ICA19金球运动手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ImprovisedGunToolKit",
+    "original": "Improvised Gun Tool Kit",
+    "translation": "简易工具套件",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ImprovisedSilencer",
+    "original": "Flashlight Suppressor",
+    "translation": "简易消音器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ImprovisedSilencer_Broken",
+    "original": "Flashlight Suppressor(Broken)",
+    "translation": "损坏消音器 (手电筒)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.IronSight",
+    "original": "Iron Sight",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.KACForegrip",
+    "original": "M4 Foregrip",
+    "translation": "M4前握把",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.LAW12",
+    "original": "Franchi LAW-12",
+    "translation": "弗兰基LAW-12 霰弹枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Laser",
+    "original": "Pistol laser",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.LightShotgunStock",
+    "original": "Light Shotgun Stock",
+    "translation": "轻型霰弹枪托",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M14Clip",
+    "original": "M14 Magazine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.M14Clip_Attachment",
+    "original": "M14 Magazine",
+    "translation": "M14弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M16A2",
+    "original": "M16A2",
+    "translation": "M16A2突击步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M1Garand",
+    "original": "M1 Garand",
+    "translation": "M1加兰德",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M1GarandClip",
+    "original": "M1 Garand Clip",
+    "translation": "M1加兰德弹夹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M24Rifle",
+    "original": "M24",
+    "translation": "M24狙击步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M37",
+    "original": "Ithaca 37",
+    "translation": "伊萨卡37型霰弹枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M37Sawnoff",
+    "original": "Sawed-off Ithaca 37",
+    "translation": "伊萨卡37型霰弹枪 (短管)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M4",
+    "original": "M4",
+    "translation": "M4卡宾枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M4_Carryhandle",
+    "original": "M4 Carryhandle",
+    "translation": "M14提把",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M4_RIS_Grip",
+    "original": "M4 Grip",
+    "translation": "M4下侧握把",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M60Mag",
+    "original": "M60 Magazine",
+    "translation": "M60弹链盒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M60Mag_Attachment",
+    "original": "M60 Magazine",
+    "translation": "M60弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M733",
+    "original": "Colt Commando",
+    "translation": "柯尔特突击冲锋枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP5",
+    "original": "MP5A1",
+    "translation": "MP5A1冲锋枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP510",
+    "original": "MP5/10",
+    "translation": "MP5冲锋枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP510Mag",
+    "original": "MP5/10 Magazine",
+    "translation": "MP5 10MM弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP510Mag_Attachment",
+    "original": "MP5/10 Magazine",
+    "translation": "MP5 10MM弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP5Mag",
+    "original": "MP5 Magazine",
+    "translation": "MP5弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP5Mag_Attachment",
+    "original": "MP5 Magazine",
+    "translation": "MP5弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP5_Stock_Detracted",
+    "original": "MP5 Stock",
+    "translation": "MP5枪托 (折叠)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP5_Stock_Extended",
+    "original": "MP5 Stock",
+    "translation": "MP5枪托 (延长)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mac10",
+    "original": "Ingram MAC 10",
+    "translation": "英格拉姆 Mac-10式冲锋枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mac10Mag",
+    "original": "MAC 10 Magazine",
+    "translation": "MAC-10弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mac10Mag_Attachment",
+    "original": "MAC10 Magazine",
+    "translation": "MAC10弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mac10_Stock_Detracted",
+    "original": "MAC 10 Stock",
+    "translation": "Mac-10式专用枪托",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mac10_Stock_Extended",
+    "original": "MAC 10 Stock",
+    "translation": "Mac-10式专用枪托",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Magazine",
+    "original": "Magazine",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Marlin1894",
+    "original": "Marlin Model 1894",
+    "translation": "温彻斯特M1894杠杆步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Marlin1894_Sawn",
+    "original": "Sawed-off Marlin Model 1894",
+    "translation": "温彻斯特M1894杠杆步枪 (锯短)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mossberg500",
+    "original": "Mossberg 590",
+    "translation": "莫斯伯格500霰弹枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mossberg500Tactical",
+    "original": "Mossberg 590A1 Tactical",
+    "translation": "莫斯伯格500霰弹枪 (突击型)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pistol",
+    "original": "Beretta M9",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Pistol2",
+    "original": "Colt M1911A1",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.RIS",
+    "original": "RIS",
+    "translation": "RIS导轨 (连接枪械与握把)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RIS_Foregrip",
+    "original": "RIS - Foregrip",
+    "translation": "RIS前握把",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RIS_Grip",
+    "original": "RIS - M4 Grip",
+    "translation": "RIS握把",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RecoilPad",
+    "original": "Recoil Pad",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.RedDot",
+    "original": "Red Dot",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Remington870",
+    "original": "Remington 870",
+    "translation": "雷明顿870霰弹枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Remington870Sawnoff",
+    "original": "Sawed-off Remington 870",
+    "translation": "雷明顿870霰弹枪 (短管)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Remington870Wood",
+    "original": "Remington 870",
+    "translation": "雷明顿870霰弹枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Revolver",
+    "original": "S&W M625",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Revolver_Long",
+    "original": "S&W M29",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Revolver_Short",
+    "original": "S&W M36",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Rifle_Bipod",
+    "original": "Rifle Bipod",
+    "translation": "步枪脚架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Rifle_Flashlight",
+    "original": "Rifle Flashlight",
+    "translation": "步枪手电筒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Rossi92",
+    "original": "Rossi Model 92",
+    "translation": "罗西R92 杠杆枪机式步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Rugerm7722",
+    "original": "Ruger M77/22",
+    "translation": "鲁格M77步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SKS",
+    "original": "SKS",
+    "translation": "SKS半自动步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SPAS12",
+    "original": "Franchi SPAS-12",
+    "translation": "弗兰基SPAS-12 霰弹枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SPAS12_Stock_Detracted",
+    "original": "SPAS-12 Stock",
+    "translation": "SPAS-12枪托 (折叠)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SPAS12_Stock_Extended",
+    "original": "SPAS-12 Stock",
+    "translation": "SPAS-12枪托 (延长)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shotgun",
+    "original": "Mossberg 500",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.ShotgunSawnoff",
+    "original": "Sawed-off Mossberg 500",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.ShotgunShells",
+    "original": "Shotgun Shells",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.ShotgunShellsBox",
+    "original": "Box of Shotgun Shells",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.ShotgunSilencer",
+    "original": "Shotgun Suppressor",
+    "translation": "霰弹枪消音器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ShotgunStock",
+    "original": "Shotgun Stock",
+    "translation": "霰弹枪托",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Silencer_PopBottle",
+    "original": "Bottle Suppressor",
+    "translation": "瓶子消音器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Silencer_PopBottle_Broken",
+    "original": "Bottle Suppressor(Broken)",
+    "translation": "损坏消音器 (塑料瓶)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Sling",
+    "original": "Two Point Rifle Sling (Black)",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Sling_Camo",
+    "original": "Two Point Rifle Sling (Woodland)",
+    "translation": "两点式步枪吊带 (森林)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Sling_Leather",
+    "original": "Two Point Rifle Sling (Leather)",
+    "translation": "两点式步枪吊带 (皮革)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Sling_Olive",
+    "original": "Two Point Rifle Sling (Olive)",
+    "translation": "两点式步枪吊带 (橄榄)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Solvent",
+    "original": "WD-40",
+    "translation": "WD40工业润滑油",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TacticalStock",
+    "original": "Tactical Stock",
+    "translation": "战术枪托",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Toothbrush",
+    "original": "Toothbrush",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.TritiumSights",
+    "original": "Tritium Pistol Sights",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.UZI",
+    "original": "UZI Carbine",
+    "translation": "UZI冲锋枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.UZIMag",
+    "original": "UZI Carbine Magazine",
+    "translation": "UZI弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.UZIMag_Attachment",
+    "original": "UZI Magazine",
+    "translation": "UZI弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.UZI_Stock_Detracted",
+    "original": "UZI Stock",
+    "translation": "UZI枪托 (折叠)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.UZI_Stock_Extended",
+    "original": "UZI Stock",
+    "translation": "UZI枪托 (延长)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.VarmintRifle",
+    "original": "Remington Model 700",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.Winchester73",
+    "original": "Winchester 73",
+    "translation": "温彻斯特1873",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Winchester94",
+    "original": "Winchester Model 1894",
+    "translation": "温彻斯特1894",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Winchester94_Sawn",
+    "original": "Sawed-off Winchester Model 1894",
+    "translation": "温彻斯特1894 (锯短)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.picatinnyACOGAdapter",
+    "original": "Rail Adapter for ACOG 4x32",
+    "translation": "ACOG瞄准镜轨道",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.x2Scope",
+    "original": "ACOG x2 Scope",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.x4-x12Scope",
+    "original": "x4-x12 Scope",
+    "translation": "4-12倍变倍瞄具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.x4Scope",
+    "original": "ACOG 4x32",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "OpenCartonOfBullets_Firearms",
+    "original": "Open Carton Of Bullets (12 Boxes)",
+    "translation": "开箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Clean_gun_part",
+    "original": "Clean gun part",
+    "translation": "清理枪械部件",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ConvertAmmo",
+    "original": "Convert ammo to exchangeable caliber.",
+    "translation": "清理枪支",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Convert_to_.223",
+    "original": "Convert to .223",
+    "translation": "转换成.223弹药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Convert_to_.308",
+    "original": "Convert to .308",
+    "translation": "转换成.308弹药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Convert_to_.357",
+    "original": "Convert to .357",
+    "translation": "转换成.357弹药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Convert_to_.38",
+    "original": "Convert to .38 Special",
+    "translation": "转换为.38特种弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Convert_to_5.56x45mm",
+    "original": "Convert to 5.56x45mm",
+    "translation": "转换成5.56弹药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Convert_to_7.62x51mm",
+    "original": "Convert to 7.62x51mm",
+    "translation": "转换成7.62弹药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DetractStock",
+    "original": "Detract Stock",
+    "translation": "折叠枪托",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ExtendStock",
+    "original": "Extend Stock",
+    "translation": "加长枪托",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeImprovisedBottleSilencer",
+    "original": "Make Improvised Bottle Silencer",
+    "translation": "制作临时塑料瓶消音器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeImprovisedFlashlightSilencer",
+    "original": "Make Improvised Flashlight Silencer",
+    "translation": "制作临时手电筒消音器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeImprovisedGunCleaningKit",
+    "original": "Make Improvised Gun Cleaning Kit",
+    "translation": "制作简易枪械清理工具",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenCartonOfBullets_Firearms",
+    "original": "Open Carton Of Bullets_Firearms",
+    "translation": "打开子弹纸盒 (枪械)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Place10mmBulletsInBox",
+    "original": "Place 50 10mm Auto Rounds in a box",
+    "translation": "装盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Place223AmmoInBox",
+    "original": "Place 50 .223 Rounds in a box",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Place3006BulletsInBox",
+    "original": "Place 20 .30-06 Rounds in a box",
+    "translation": "装盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Place308AmmoInBox",
+    "original": "Place 20 .308 Rounds in a box",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Place357BulletsInBox",
+    "original": "Place 50 .357 Rounds in a box",
+    "translation": "装盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Place38SpecialBulletsInBox",
+    "original": "Place 50 .38 Special Rounds in a box",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Place4440BulletsInBox",
+    "original": "Place 50 .44-40 WCF Rounds in a box",
+    "translation": "装盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Place44MagnumBulletsInBox",
+    "original": "Place 20 .44 Magnum Rounds in a box",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Place45AutoBulletsInBox",
+    "original": "Place 50 .45 ACP Rounds in a box",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Place556AmmoInBox",
+    "original": "Place 50 5.56x45mm Rounds in a box",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_Place762x39AmmoInBox",
+    "original": "Place 20 7.62x39mm Rounds in a box",
+    "translation": "装盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Place762x51AmmoInBox",
+    "original": "Place 20 7.62x51mm Rounds in a box",
+    "translation": "装盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Place9mmBulletsInBox",
+    "original": "Place 50 9x19mm Rounds in a box",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_PlaceBoxesOf762x39BulletsAmmoInCarton",
+    "original": "Place 12 Boxes of 7.62x39mm Rounds in a carton",
+    "translation": "弹药装箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PlaceBoxesOf762x51BulletsAmmoInCarton",
+    "original": "Place 12 Boxes of 7.62x51mm Rounds in a carton",
+    "translation": "弹药装箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PlaceBoxesOfBullets10mmAmmoInCarton",
+    "original": "Place 12 Boxes of 10mm Auto Rounds in a carton",
+    "translation": "弹药装箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PlaceBoxesOfBullets22AmmoInCarton",
+    "original": "Place 12 Boxes of .22 LR Rounds in a carton",
+    "translation": "弹药装箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PlaceBoxesOfBullets3006AmmoInCarton",
+    "original": "Place 12 Boxes of .30-06 Rounds in a carton",
+    "translation": "弹药装箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PlaceBoxesOfBullets357AmmoInCarton",
+    "original": "Place 12 Boxes of .357 Rounds in a carton",
+    "translation": "弹药装箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PlaceBoxesOfBullets4440AmmoInCarton",
+    "original": "Place 12 Boxes of .44-40 WCF Rounds in a carton",
+    "translation": "弹药装箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PlaceBullets22InBox",
+    "original": "Place 50 .22 LR Rounds in a Box",
+    "translation": "装盒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PlaceShotgunShellsInBox",
+    "original": "Place 25 12ga Shells in a box",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_PutGripOnRIS",
+    "original": "Put Grip On RIS",
+    "translation": "组合配件",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PutScopeOnAdapter",
+    "original": "Put scope on rail adapter",
+    "translation": "瞄准器安装导轨上",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RemoveGripRISAdapter",
+    "original": "Remove Grip RIS Adapter",
+    "translation": "拆开配件",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RepairFirearm",
+    "original": "Clean Firearm",
+    "translation": "清理枪支",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RepairFirearmImprovised",
+    "original": "Clean Firearm",
+    "translation": "清理枪支",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_convertMagazine",
+    "original": "convert Magazine",
+    "translation": "转换弹匣",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_firearmsOpenBoxOfBullets20",
+    "original": "Open Box of Bullets",
+    "translation": "打开",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_firearmsOpenBoxOfBullets50",
+    "original": "Open Box of Bullets",
+    "translation": "打开",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_firearmsSawOffRifle",
+    "original": "Saw Off Rifle",
+    "translation": "锯短",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_firearmsSawOffShotgun",
+    "original": "Saw Off Shotgun",
+    "translation": "枪管锯短",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms",
+    "original": "Firearms B42",
+    "translation": "枪械",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_FirearmsSpawns",
+    "original": "Firearms B42 - Spawns",
+    "translation": "枪支B42 - 生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_BottleSuppressorBreakChance",
+    "original": "Bottle Suppressor Break Chance",
+    "translation": "塑料瓶消音器破损",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_BottleSuppressorBreakChance_tooltip",
+    "original": "Overall chance of an improvised suppressor breaking, even on low there is still a chance that it breaks on the first use.",
+    "translation": "简易消音器断裂的总体概率,即使是低概率,在第一次使用时仍有概率断裂",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_BreakChance_option1",
+    "original": "One Use",
+    "translation": "一次使用",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_BreakChance_option2",
+    "original": "High",
+    "translation": "高",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_BreakChance_option3",
+    "original": "Medium",
+    "translation": "中等",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_BreakChance_option4",
+    "original": "Low",
+    "translation": "低",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_FlashlightSuppressorBreakChance",
+    "original": "Flashlight Suppressor Break Chance",
+    "translation": "手电筒消音器破损",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_FlashlightSuppressorBreakChance_tooltip",
+    "original": "Overall chance of an improvised suppressor breaking, even on low there is still a chance that it breaks on the first use.",
+    "translation": "简易消音器断裂的总体概率,即使是低概率,第一次使用时仍有可能断裂",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_HearingLoss",
+    "original": "Firearms Damage Hearing",
+    "translation": "枪支损伤听力",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_HearingLossChance",
+    "original": "Hearing Loss Chance",
+    "translation": "听力损失概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_HearingLossChance_option1",
+    "original": "1/1",
+    "translation": "1/1",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_HearingLossChance_option2",
+    "original": "1/25",
+    "translation": "1/25",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_HearingLossChance_option3",
+    "original": "1/50",
+    "translation": "1/50",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_HearingLossChance_option4",
+    "original": "1/100",
+    "translation": "1/100",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_HearingLossChance_tooltip",
+    "original": "Overall chance hearing loss per shot fired.",
+    "translation": "每次射击导致听力损失的总体概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_HearingLoss_tooltip",
+    "original": "With this activated there is a chance of hearing loss while using firearms without proper hearing protection.",
+    "translation": "激活此选项后,使用枪支时如果没有适当的听力保护,可能会出现听力损失",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_ImprovisedSuppressors",
+    "original": "Improvised Suppressors",
+    "translation": "自制消音器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_ImprovisedSuppressors_tooltip",
+    "original": "Whether improvised suppressors are craftable, even if this option is not checked the recipe will show up in-game they just won't be craftable.",
+    "translation": "自制消音器是否可制作,即使未选中此选项,配方也会在游戏中显示,只是无法制作",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_LootSuppressor",
+    "original": "Suppressors",
+    "translation": "消音器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_ScrewdriverReq",
+    "original": "Screwdriver Requirement",
+    "translation": "螺丝刀要求",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_ScrewdriverReq_tooltip",
+    "original": "Whether or not a screwdriver is required to put attachments on firearms.",
+    "translation": "在枪械上安装附件时是否需要螺丝刀",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_Service",
+    "original": "Advanced Firearms Repair",
+    "translation": "高级枪支维修",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_Service_tooltip",
+    "original": "This option enables a more advanced system of repairing firearms.",
+    "translation": "此选项启用更高级的枪支维修系统",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnAK47",
+    "original": "AK-47",
+    "translation": "AK-47",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnAK47_tooltip",
+    "original": "Whether or not AK47 rifles spawn.",
+    "translation": "AK47 步枪是否生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnAKM",
+    "original": "AKM",
+    "translation": "AKM自动步枪",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnAKM_tooltip",
+    "original": "Whether AKM Rifles spawns.",
+    "translation": "是否生成AKM自动步枪。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnAR15",
+    "original": "AR-15",
+    "translation": "AR-15",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnAR15_tooltip",
+    "original": "Whether AR-15 Rifles spawns.",
+    "translation": "AR-15 步枪是否生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnAnaconda",
+    "original": "Colt Anaconda",
+    "translation": "柯尔特蟒蛇",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnAnaconda_tooltip",
+    "original": "Whether Colt Anaconda Revolvers spawn.",
+    "translation": "柯尔特蟒蛇 左轮手枪是否生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnColtAce",
+    "original": "Colt Ace",
+    "translation": "Colt Ace",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnColtAce_tooltip",
+    "original": "Whether M16A2 Assault Rifles spawn.",
+    "translation": "M16A2 突击步枪是否生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnColtDelta",
+    "original": "Colt Delta",
+    "translation": "柯尔特三角洲手枪",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnColtDelta_tooltip",
+    "original": "Whether the Colt Delta 10mm Auto spawns.",
+    "translation": "是否生成柯尔特三角洲10mm自动手枪。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnColtPeacemaker",
+    "original": "Colt Single Action Army",
+    "translation": "柯尔特陆军左轮",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnColtPeacemaker_tooltip",
+    "original": "Whether Colt Single Action Army Revolvers and the associated .44-40 WCF ammo are spawned.",
+    "translation": "柯尔特陆军左轮手枪和相关的 .44-40 WCF 弹药是否生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnColtScout",
+    "original": "Colt Single Action Frontier Scout .22 LR",
+    "translation": "柯尔特边境侦察兵",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnColtScout_tooltip",
+    "original": "Whether the Colt Single Action Frontier Scout and the associated .22 LR ammo spawns.",
+    "translation": "柯尔特边境侦察兵 和相关 .22 LR 弹药是否生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnFNFal",
+    "original": "FN Fal",
+    "translation": "FN Fal",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnFNFal_tooltip",
+    "original": "Whether the FN Fal spawns.",
+    "translation": "FN Fal 是否生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnG3",
+    "original": "H&K G3",
+    "translation": "H&K G3",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnG3_tooltip",
+    "original": "Whether the H&K G3 spawns.",
+    "translation": "H&K G3 是否生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnGlock17",
+    "original": "Glock 17",
+    "translation": "Glock 17",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnGlock17_tooltip",
+    "original": "Whether Glock 17 Pistols and their magazines spawn.",
+    "translation": "Glock 17 手枪及其弹匣是否生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnHandgunSuppressors",
+    "original": "Handgun Suppressors",
+    "translation": "手枪消音器刷新",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnHandgunSuppressors_tooltip",
+    "original": "Whether or not handgun suppressors(9mm, .45 ACP) can be found in the world.",
+    "translation": "在这个世界上是否可以找到手枪消音器 (9毫米,.45ACP)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnICA19",
+    "original": "ICA19",
+    "translation": "ICA19",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnICA19_tooltip",
+    "original": "Whether to spawn the iconic ICA19 from the Hitman series.",
+    "translation": "是否生成 杀手 系列中的标志性 ICA19",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnM16A2",
+    "original": "M16A2",
+    "translation": "M16A2",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnM1Garand",
+    "original": "M1 Garand",
+    "translation": "M1 加兰德",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnM1Garand_tooltip",
+    "original": "Whether M1Garand rifles spawn.",
+    "translation": "M1 加兰德步枪是否生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnM24",
+    "original": "M24",
+    "translation": "M24",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnM24_tooltip",
+    "original": "Whether M24 Rifles spawns.",
+    "translation": "M24 是否生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnM37",
+    "original": "Ithaca 37",
+    "translation": "Ithaca 37",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnM37_tooltip",
+    "original": "Whether the Ithaca 37 spawns.",
+    "translation": "Ithaca 37 是否生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnM4",
+    "original": "M4",
+    "translation": "M4突击步枪",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnM4_tooltip",
+    "original": "Whether M4 Assault Rifles spawn.",
+    "translation": "是否生成M4突击步枪。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnM60",
+    "original": "M60",
+    "translation": "M60",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnM60_tooltip",
+    "original": "Whether the M60 spawns.",
+    "translation": "M60 是否生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnM733",
+    "original": "Colt Commando",
+    "translation": "柯尔特突击步枪",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnM733_tooltip",
+    "original": "Whether Colt Commando Assault Rifles spawn.",
+    "translation": "柯尔特 突击步枪是否生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnMAC10",
+    "original": "MAC-10",
+    "translation": "MAC-10",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnMAC10_tooltip",
+    "original": "Whether or not MAC-10 SMGs spawn.",
+    "translation": "MAC-10 SMG 是否生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnMP5",
+    "original": "MP5",
+    "translation": "MP5",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnMP5_tooltip",
+    "original": "Whether or not MP5 SMGs spawn.",
+    "translation": "MP5 SMG 是否生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnMarlin1894",
+    "original": "Marlin Model 1894",
+    "translation": "马林1894型",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnMarlin1894_tooltip",
+    "original": "Whether Marlin Model 1894 lever action rifles spawn.",
+    "translation": "是否生成马林1894型拉杆式步枪。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnMossberg500",
+    "original": "Mossberg 590",
+    "translation": "莫斯伯格 590",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnMossberg500Tactical",
+    "original": "Mossberg 590A1 Tactical",
+    "translation": "莫斯伯格 590A1 战术",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnMossberg500Tactical_tooltip",
+    "original": "Whether the Mossberg 590A1 Tactical Shotgun spawns.",
+    "translation": "莫斯伯格 590A1 战术霰弹枪是否生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnMossberg500_tooltip",
+    "original": "Whether the Mossberg 590 Shotgun spawns.",
+    "translation": "莫斯伯格 590 霰弹枪是否生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnPython",
+    "original": "Colt Python",
+    "translation": "柯尔特蟒蛇",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnPython_tooltip",
+    "original": "Whether Colt Python Revolvers spawn.",
+    "translation": "柯尔特蟒蛇 左轮手枪是否生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnRemington870",
+    "original": "Remington 870",
+    "translation": "雷明顿 870",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnRemington870_tooltip",
+    "original": "Whether the Remington 870 Shotgun spawns.",
+    "translation": "雷明顿 870 霰弹枪是否生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnRevolverSuppressors",
+    "original": "Revolver Suppressors",
+    "translation": "左轮消音器刷新",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnRevolverSuppressors_tooltip",
+    "original": "Whether or not .38 Special & .357 caliber suppressors can be found in the world.",
+    "translation": "是否能在世界范围内找到左轮消音器 (.38/.357)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnRifleSuppressors",
+    "original": "Rifle Suppressors",
+    "translation": "步枪消音器刷新",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnRifleSuppressors_tooltip",
+    "original": "Whether or not rifle suppressors(.22 LR, .223/5.56x45mm, and .308/7.62x51mm) can be found in the world.",
+    "translation": "世界上是否可以找到步枪消音器<br> (.22LR/.223/5.56x45mm/.308/7.62x51mm)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnRossi92",
+    "original": "Rossi Model 92",
+    "translation": "罗西92",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnRossi92_tooltip",
+    "original": "Whether Rossi Model 92 lever action rifles and the associated .357 ammo are spawned.",
+    "translation": "是否生成 罗西92 杠杆式步枪和相关的 .357 弹药",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnRuger22",
+    "original": "Ruger Model 77 .22 LR",
+    "translation": "Ruger Model 77 .22 LR",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnRuger22_tooltip",
+    "original": "Whether Ruger Model 77 Rifles using the caliber .22 LR spawn.",
+    "translation": "使用 .22 LR 口径的 Ruger Model 77 步枪是否生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnSKS",
+    "original": "SKS",
+    "translation": "SKS",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnSKS_tooltip",
+    "original": "Whether or not SKS rifles spawn.",
+    "translation": "SKS 步枪是否生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnSPAS12",
+    "original": "SPAS12/LAW12",
+    "translation": "SPAS12/LAW12",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnSPAS12_tooltip",
+    "original": "Whether or not SPAS12 and LAW12 spawn.",
+    "translation": "SPAS12 和 LAW12 是否生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnShotgunSuppressors",
+    "original": "Shotgun Suppressors",
+    "translation": "霰弹枪消音器刷新",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnShotgunSuppressors_tooltip",
+    "original": "Whether or not shotgun suppressors can be found in the world.",
+    "translation": "世界上是否能找到霰弹枪消音器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnSuppressors",
+    "original": "Suppressors",
+    "translation": "消音器刷新",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnSuppressors_tooltip",
+    "original": "Whether or not any suppressors can be found in the world.",
+    "translation": "在这个世界上是否能找到任何消音器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnUZI",
+    "original": "UZI",
+    "translation": "UZI",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnUZI_tooltip",
+    "original": "Whether or not UZI SMGs spawn.",
+    "translation": "是否生成 UZI SMG",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnWinchester94",
+    "original": "Winchester Model 1894",
+    "translation": "温彻斯特 '94",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnWinchester94_tooltip",
+    "original": "Whether Winchester Model 1894 lever action rifles are spawned.",
+    "translation": "是否生成 温彻斯特 '94 杠杆式步枪和相关的 .44-40 WCF 弹药",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorBreak",
+    "original": "Improvised Suppressor Breakage",
+    "translation": "简易消音器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorBreak_tooltip",
+    "original": "With this activated improvised will not break no matter what the break chance is.",
+    "translation": "激活此功能后,无论破损概率是多少,简易消音器都不会破损",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectiveness10mm",
+    "original": "10mm Auto Suppressor Effectiveness",
+    "translation": "10mm 消音器效果",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectiveness10mm_tooltip",
+    "original": "How effective a suppressor is on a firearm that uses 10mm Auto rounds.",
+    "translation": "消音器在使用 10mm弹药的枪支上的有效性",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectiveness22",
+    "original": ".22 LR Suppressor Effectiveness",
+    "translation": "22 LR消音器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectiveness223",
+    "original": ".223 and 5.56x45mm Suppressor Effectiveness",
+    "translation": "223/5.56x45mm消音器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectiveness223_tooltip",
+    "original": "How effective a suppressor is on a firearm that uses .223 and 5.56x45mm rounds.",
+    "translation": "使用.223/5.56x45mm子弹的枪械的消音器效果",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectiveness22_tooltip",
+    "original": "How effective a suppressor is on a firearm that uses .22 LR rounds.",
+    "translation": "使用.22 LR子弹的枪械的消音如何",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectiveness308",
+    "original": ".308 and 7.62x51mm Suppressor Effectiveness",
+    "translation": "308/7.62x51mm消音器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectiveness308_tooltip",
+    "original": "How effective a suppressor is on a firearm that uses .308 and 7.62x51mm rounds.",
+    "translation": "使用.308/7.62x51mm子弹的枪械的消音器效果",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectiveness38",
+    "original": ".38 Special Suppressor Effectiveness",
+    "translation": "38消音器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectiveness38_tooltip",
+    "original": "How effective a suppressor is on a firearm that uses .38 Special rounds.",
+    "translation": "消音器对使用.38子弹的枪械的消音效果",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectiveness44",
+    "original": ".44 Magnum Suppressor Effectiveness",
+    "translation": "44消音器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectiveness44_tooltip",
+    "original": "How effective a suppressor is on a firearm that uses .44 Magnum rounds.",
+    "translation": "消音器对使用.44子弹的枪械的消音效果",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectiveness45",
+    "original": ".45 ACP Suppressor Effectiveness",
+    "translation": "45ACP消音器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectiveness45_tooltip",
+    "original": "How effective a suppressor is on a firearm that uses .45 ACP rounds.",
+    "translation": "消音器对使用.45ACP子弹的枪械的消音效果",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectiveness9mm",
+    "original": "9mm Suppressor Effectiveness",
+    "translation": "9MM消音器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectiveness9mm_tooltip",
+    "original": "How effective a suppressor is on a firearm that uses 9mm rounds.",
+    "translation": "消音器对使用9MM子弹的枪械的消音效果",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectivenessImprovised",
+    "original": "Improvised Suppressor Effectiveness",
+    "translation": "简易消音器效果",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectivenessImprovised_tooltip",
+    "original": "How effective improvised suppressors are, on top of the effectiveness based on caliber.",
+    "translation": "基于口径的效果之上,简易消音器效果",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectivenessRevolver",
+    "original": "Revolver Suppressor Effectiveness",
+    "translation": "左轮消音器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectivenessRevolver_tooltip",
+    "original": "How effective suppressors are on revolvers are, on top of the effectiveness based on caliber.",
+    "translation": "基于口径的效果之上,左轮手枪上的消音器效果",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectivenessShotgunShells",
+    "original": "Shotgun Suppressor Effectiveness",
+    "translation": "霰弹消音器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectivenessShotgunShells_tooltip",
+    "original": "How effective a suppressor is on shotgun.",
+    "translation": "消音器对霰弹枪的效果",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectiveness_option1",
+    "original": "100%",
+    "translation": "100%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectiveness_option10",
+    "original": "10%",
+    "translation": "10%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectiveness_option2",
+    "original": "90%",
+    "translation": "90%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectiveness_option3",
+    "original": "80%",
+    "translation": "80%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectiveness_option4",
+    "original": "70%",
+    "translation": "70%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectiveness_option5",
+    "original": "60%",
+    "translation": "60%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectiveness_option6",
+    "original": "50%",
+    "translation": "50%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectiveness_option7",
+    "original": "40%",
+    "translation": "40%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectiveness_option8",
+    "original": "30%",
+    "translation": "30%",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Firearms_SuppressorEffectiveness_option9",
+    "original": "20%",
+    "translation": "20%",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_AmmoStock",
+    "original": "Decreases reload speed.",
+    "translation": "降低装填时间",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_AttachRISAdapter",
+    "original": "Attach this to a RIS Adapter to allow it to be put on a firearm.",
+    "translation": "将其连接至 RIS 适配,以便将其安装在枪支上",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Bipod",
+    "original": "Decreases recoil which in turn increases chance to hit.",
+    "translation": "减少后坐力,从而增加命中率",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Compensator",
+    "original": "Decreases recoil which in turn increases chance to hit.",
+    "translation": "减少后坐力,从而增加命中率",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ExtendableStock",
+    "original": "Decreases recoil which in turn increases chance to hit. Can be detracted.",
+    "translation": "减少后坐力,增加命中概率,减少丧尸注意",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ImprovisedSilencer",
+    "original": "Suppresses the sound of a firing gun better than nothing.",
+    "translation": "总比没有消音器来减小射击声音好吧",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_RISAdapter",
+    "original": "Will allow grips to be attached on an M4 with a picatinny rail.",
+    "translation": "允许将握把安装在带有导轨的 M4 上",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_CleanGun",
+    "original": "Service firearm.",
+    "translation": "军用枪械",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_ConvertAmmo",
+    "original": "Converts between exchangeable ammo calibers.",
+    "translation": "在可更换的弹药口径之间进行转换",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_DetractStock",
+    "original": "Inreases recoil but lowers weight.",
+    "translation": "增加后坐力,减轻重量",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_ExtendStock",
+    "original": "Decreases recoil but raises weight.",
+    "translation": "减少后坐力,增加重量",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_ImprovisedSilencer",
+    "original": "Suppresses the sound of a firing gun better than nothing.",
+    "translation": "抑制枪声,聊胜于无",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_RISAdapter",
+    "original": "Changes the attachment on the RIS Adapter.",
+    "translation": "更改 RIS 适配器上的附件",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Recipe_ScopeAdapter",
+    "original": "Will allow scope to be attached on firearms with a picatinny rail.",
+    "translation": "可将瞄准镜安装到带有皮卡汀尼导轨的枪支上",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_ServiceFirearms",
+    "original": "Can be used to service firearms.",
+    "translation": "可用于维修枪械",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Silencer",
+    "original": "Suppresses the sound of a firing gun.",
+    "translation": "减少射击时发出的声音",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_TacticalStock",
+    "original": "Decreases recoil which in turn increases chance to hit.",
+    "translation": "减少后坐力,增加命中概率",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_Firearms_keyBind_FireMode",
+    "original": "Change Firemode",
+    "translation": "改变射击模式",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_Firearms_keyBind_FireMode_tooltip",
+    "original": "Changes firemode of equipped firearm if alternative firemodes are available.",
+    "translation": "如果有可用的替代射击模式,则改变所装备枪支的射击模式",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_Firearms_keyBind_StockMode",
+    "original": "Extend/Detract Stock",
+    "translation": "延长/缩短枪托",
+    "stage": 1
+  },
+  {
+    "key": "UI_options_Firearms_keyBind_StockMode_tooltip",
+    "original": "Extends/Detracts stock of equipped firearm.",
+    "translation": "延长/缩短所装备枪支的枪托",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_Ammunition",
+    "original": "======Original Text Missing====",
+    "translation": "弹药",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_AmmunitionBox",
+    "original": "======Original Text Missing====",
+    "translation": "弹药/盒装",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_AssaultRifle223",
+    "original": "======Original Text Missing====",
+    "translation": "突击步枪/.223",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_AssaultRifle308",
+    "original": "======Original Text Missing====",
+    "translation": "突击步枪/.308",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_AssaultRifle556",
+    "original": "======Original Text Missing====",
+    "translation": "突击步枪/5.56x45mm",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_AssaultRifle762",
+    "original": "======Original Text Missing====",
+    "translation": "突击步枪/7.62x51mm",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_AssaultRifle762x39",
+    "original": "======Original Text Missing====",
+    "translation": "突击步枪/7.62x39mm",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_Canister",
+    "original": "======Original Text Missing====",
+    "translation": "弹药筒",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_MG762",
+    "original": "======Original Text Missing====",
+    "translation": "机枪/7.62x51mm",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_Magazine223",
+    "original": "======Original Text Missing====",
+    "translation": "弹匣/.223",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_Magazine308",
+    "original": "======Original Text Missing====",
+    "translation": "弹匣/.308",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_Magazine44",
+    "original": "======Original Text Missing====",
+    "translation": "弹匣/.44",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_Magazine45",
+    "original": "======Original Text Missing====",
+    "translation": "弹匣/.45",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_Magazine556",
+    "original": "======Original Text Missing====",
+    "translation": "弹匣/5.56x45mm",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_Magazine762",
+    "original": "======Original Text Missing====",
+    "translation": "弹匣/7.62x51mm",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_Magazine762x39",
+    "original": "======Original Text Missing====",
+    "translation": "弹匣/7.62x39mm",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_Magazine9mm",
+    "original": "======Original Text Missing====",
+    "translation": "弹匣/9mm",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_Rifle22",
+    "original": "======Original Text Missing====",
+    "translation": "步枪/.22",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_Rifle223",
+    "original": "======Original Text Missing====",
+    "translation": "步枪/.223",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_Rifle308",
+    "original": "======Original Text Missing====",
+    "translation": "步枪/.308",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_Rifle44",
+    "original": "======Original Text Missing====",
+    "translation": "步枪/.44",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_Rifle4440",
+    "original": "======Original Text Missing====",
+    "translation": "步枪/.44-40",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_Rifle556",
+    "original": "======Original Text Missing====",
+    "translation": "步枪/5.56x45mm",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_Rifle762",
+    "original": "======Original Text Missing====",
+    "translation": "步枪/7.62x51mm",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_Rifle762x39",
+    "original": "======Original Text Missing====",
+    "translation": "步枪/7.62x39mm",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_Shotgun12ga",
+    "original": "======Original Text Missing====",
+    "translation": "霰弹枪/12G",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_SubMachine45",
+    "original": "======Original Text Missing====",
+    "translation": "冲锋枪/.45ACP",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_ItemCat_SubMachine9mm",
+    "original": "======Original Text Missing====",
+    "translation": "冲锋枪/9mm",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_SearchMode_Categories_OreCategory",
+    "original": "======Original Text Missing====",
+    "translation": "矿石",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.22LRBox",
+    "original": "======Original Text Missing====",
+    "translation": ".22LR弹药 (盒装)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.22LRBullets",
+    "original": "======Original Text Missing====",
+    "translation": ".22LR弹药",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.4440Box",
+    "original": "======Original Text Missing====",
+    "translation": ".44-40 WCF弹药 (盒装)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.4440Bullets",
+    "original": "======Original Text Missing====",
+    "translation": ".44-40 WCF弹药",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.44Silencer",
+    "original": "======Original Text Missing====",
+    "translation": ".44消音器",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.556Clip2",
+    "original": "======Original Text Missing====",
+    "translation": "5.56弹匣 (20发)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.AmmoCan223",
+    "original": "======Original Text Missing====",
+    "translation": ".223弹药罐",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.AmmoCan308",
+    "original": "======Original Text Missing====",
+    "translation": ".308 温彻斯特弹药箱",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.AmmoCan556",
+    "original": "======Original Text Missing====",
+    "translation": "5.56x45mm弹药箱",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.AmmoCan762",
+    "original": "======Original Text Missing====",
+    "translation": "7.62x51mm弹药箱",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.AmmoCan762x39",
+    "original": "======Original Text Missing====",
+    "translation": "7.62x39mm弹药箱",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.AmmoCan9mm",
+    "original": "======Original Text Missing====",
+    "translation": "9mm弹药箱",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.x2LeupoldScope",
+    "original": "======Original Text Missing====",
+    "translation": "Leupold 瞄准镜 (X2)",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Detract_Stock",
+    "original": "======Original Text Missing====",
+    "translation": "折叠枪托",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Extend_Stock",
+    "original": "======Original Text Missing====",
+    "translation": "展开枪托",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Improvised_Gun_Cleaning_Kit",
+    "original": "======Original Text Missing====",
+    "translation": "制作简易工具套件",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Improvised_Silencer",
+    "original": "======Original Text Missing====",
+    "translation": "制作简易消音器",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Open_Box_of_.22_LR_Ammo",
+    "original": "======Original Text Missing====",
+    "translation": "打开弹药盒",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Open_Box_of_.357_Ammo",
+    "original": "======Original Text Missing====",
+    "translation": "打开",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Open_Box_of_5.56_Ammo",
+    "original": "======Original Text Missing====",
+    "translation": "打开弹药盒",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Open_Box_of_5.56mm_Rounds",
+    "original": "======Original Text Missing====",
+    "translation": "打开弹药盒",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Open_Box_of_7.62x39mm_Ammo",
+    "original": "======Original Text Missing====",
+    "translation": "打开弹药盒",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Open_Box_of_7.62x51mm_Ammo",
+    "original": "======Original Text Missing====",
+    "translation": "打开弹药盒",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Place_.22_LR_Ammo_in_Box",
+    "original": "======Original Text Missing====",
+    "translation": "装盒",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Place_.357_Ammo_in_Box",
+    "original": "======Original Text Missing====",
+    "translation": "装盒",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Place_5.56_Ammo_in_Box",
+    "original": "======Original Text Missing====",
+    "translation": "装盒",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Place_5.56mm_Rounds_in_Box",
+    "original": "======Original Text Missing====",
+    "translation": "装盒",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Place_7.62x39mm_in_Box",
+    "original": "======Original Text Missing====",
+    "translation": "装盒",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Place_7.62x51mm_in_Box",
+    "original": "======Original Text Missing====",
+    "translation": "装盒",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_RemoveScopeAdapter",
+    "original": "======Original Text Missing====",
+    "translation": "瞄准器安装导轨上",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Saw_Off_Rifle",
+    "original": "======Original Text Missing====",
+    "translation": "锯短枪管",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnAmmoCans",
+    "original": "======Original Text Missing====",
+    "translation": "弹药箱再生",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnAmmoCans_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "弹药箱是否可以在容器中找到",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnWinchester73",
+    "original": "======Original Text Missing====",
+    "translation": "温彻斯特 '73",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_Firearms_SpawnWinchester73_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "是否生成 温彻斯特 '73 杠杆式步枪和相关的 .44-40 WCF 弹药",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_Magazine",
+    "original": "======Original Text Missing====",
+    "translation": "弹匣",
+    "stage": 2
+  },
+  {
+    "key": "Tooltip_Recipe_ConvertMag",
+    "original": "======Original Text Missing====",
+    "translation": "转换弹匣",
+    "stage": 2
+  }
+]

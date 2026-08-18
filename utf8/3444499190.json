@@ -1,0 +1,524 @@
+[
+  {
+    "key": "Farming_AppleTree",
+    "original": "Apple Tree",
+    "translation": "苹果树",
+    "stage": 1
+  },
+  {
+    "key": "Farming_CherryTree",
+    "original": "Cherry Tree",
+    "translation": "樱桃树",
+    "stage": 1
+  },
+  {
+    "key": "Farming_GrapeSeed",
+    "original": "Grapes Vines",
+    "translation": "葡萄藤",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_FermentationPot",
+    "original": "Fermentation Pot",
+    "translation": "发酵罐",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_Fermentationbarrel",
+    "original": "Fermentation barrel",
+    "translation": "发酵桶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_WoodenBarrel",
+    "original": "Wooden Barrel",
+    "translation": "木桶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AppleSaplingBox",
+    "original": "Apple Sapling Box",
+    "translation": "苹果树苗 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AppleTree",
+    "original": "Apple Sapling",
+    "translation": "苹果树苗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BigBochka",
+    "original": "Fermentation barrel",
+    "translation": "发酵桶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Bochka",
+    "original": "Wooden Barrel",
+    "translation": "木桶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BochkaBeer",
+    "original": "A barrel of beer",
+    "translation": "一桶啤酒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BochkaCider",
+    "original": "A barrel of cider",
+    "translation": "一桶苹果酒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BochkaMaturingBeer",
+    "original": "A barrel of maturing beer",
+    "translation": "一桶正在酿造的啤酒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BochkaMaturingCider",
+    "original": "A barrel of maturing cider",
+    "translation": "一桶正在酿造的苹果酒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BochkaMaturingWhiskey",
+    "original": "A barrel of maturing whiskey",
+    "translation": "一桶正在酿造的威士忌",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BochkaMaturingWine",
+    "original": "A barrel of maturing wine",
+    "translation": "一桶正在酿造的葡萄酒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BochkaWhiskey",
+    "original": "A barrel of whiskey",
+    "translation": "一桶威士忌",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BochkaWine",
+    "original": "A barrel of wine",
+    "translation": "一桶葡萄酒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CherrySaplingBox",
+    "original": "Cherry Sapling Box",
+    "translation": "樱桃树苗 (盒装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CherryTree",
+    "original": "Cherry Sapling",
+    "translation": "樱桃树苗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FermentatingWhiskeyWort",
+    "original": "Fermentating Wort (In progress)",
+    "translation": "正在发酵的麦汁 (进行中)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FermnentatedWhiskeyWort",
+    "original": "Fermentating Wort (Ready)",
+    "translation": "正在发酵的麦汁 (已完成)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GrapeSeed",
+    "original": "Grape Seed",
+    "translation": "葡萄种子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Kastrulya",
+    "original": "Fermentation Pot",
+    "translation": "发酵罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MaturingVinegarJar",
+    "original": "A jar of maturing vinegar",
+    "translation": "一罐正在酿造的醋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MaturingYeastJar",
+    "original": "A jar of maturing yeast",
+    "translation": "一罐正在成熟的酵母",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RockSalt",
+    "original": "Rock Salt",
+    "translation": "岩盐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SugarBase",
+    "original": "Sugar Base",
+    "translation": "糖基",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.VinegarJar",
+    "original": "A jar of vinegar",
+    "translation": "一罐醋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WhiskeyPowder",
+    "original": "Grinded Wort",
+    "translation": "研磨麦汁",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WhiskeyWort",
+    "original": "Wort Base",
+    "translation": "麦汁基质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.YeastJar",
+    "original": "A jar of yeast",
+    "translation": "一罐酵母",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.driedmalt",
+    "original": "Dried Malt",
+    "translation": "干麦芽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.germinatingMalt",
+    "original": "Germinating malt (In progress)",
+    "translation": "正在发芽的麦芽 (进行中)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.germinatingMalt1",
+    "original": "Sprouted malt",
+    "translation": "发芽的麦芽",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Distill_whiskey",
+    "original": "Distill whiskey",
+    "translation": "蒸馏威士忌",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Dry_malt",
+    "original": "Dry malt",
+    "translation": "干麦芽",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Fermentate_Cider",
+    "original": "Fermentate Cider",
+    "translation": "发酵苹果酒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Fermentate_Wine",
+    "original": "Fermentate Wine",
+    "translation": "发酵葡萄酒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Fermentate_wort",
+    "original": "Fermentate wort",
+    "translation": "发酵麦芽汁",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Finish_making_beer",
+    "original": "Finish making beer",
+    "translation": "完成啤酒酿造",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Finish_making_cider",
+    "original": "Finish making cider",
+    "translation": "完成苹果酒酿造",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Finish_making_whiskey",
+    "original": "Finish making whiskey",
+    "translation": "完成威士忌酿造",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Finish_making_wine",
+    "original": "Finish making wine",
+    "translation": "完成葡萄酒酿造",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Germinate_Malt",
+    "original": "Germinate Malt",
+    "translation": "让麦芽发芽",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_10L_of_Apple_Juice",
+    "original": "Make 10 L of Apple Juice",
+    "translation": "制取 10 升苹果汁",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_10L_of_Grape_Juice",
+    "original": "Make 10 L of Grape Juice",
+    "translation": "制取 10 升葡萄汁",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_1L_of_Apple_Juice",
+    "original": "Make 1 L of Apple Juice",
+    "translation": "制取 1 升苹果汁",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_1L_of_Grape_Juice",
+    "original": "Make 1 L of Grape Juice",
+    "translation": "制取 1 升葡萄汁",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_5L_of_Apple_Juice",
+    "original": "Make 5 L of Apple Juice",
+    "translation": "制取 5 升苹果汁",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_5L_of_Grape_Juice",
+    "original": "Make 5 L of Grape Juice",
+    "translation": "制取 5 升葡萄汁",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Apple_Sapling",
+    "original": "Make Apple Sapling",
+    "translation": "制作苹果树苗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Cherry_Sapling",
+    "original": "Make Cherry Sapling",
+    "translation": "制作樱桃树苗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Fermentation_Barrel",
+    "original": "Make Fermentation Barrel",
+    "translation": "制作发酵桶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Fermentation_Pot",
+    "original": "Make Fermentation Pot",
+    "translation": "制作发酵罐",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Grape_Seed",
+    "original": "Make Grape Seed",
+    "translation": "制作葡萄籽",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Salt",
+    "original": "Make Salt",
+    "translation": "制作盐",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Sugar",
+    "original": "Make Sugar",
+    "translation": "制作糖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Sugar_Base",
+    "original": "Make Sugar Base",
+    "translation": "制作糖基",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Wooden_Barrel",
+    "original": "Make Wooden Barrel",
+    "translation": "制作木桶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_Yeast",
+    "original": "Make Yeast",
+    "translation": "制作酵母",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_powder_for_whiskey_wort",
+    "original": "Make powder for whiskey wort",
+    "translation": "制作威士忌麦汁粉末",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_vinegar_from_apple_juice",
+    "original": "Make vinegar from apple juice",
+    "translation": "用苹果汁制作醋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make_wort",
+    "original": "Make wort",
+    "translation": "制作麦汁",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Prepare_beer",
+    "original": "Prepare beer",
+    "translation": "准备啤酒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Remove_vinegar_from_jar",
+    "original": "Remove vinegar from jar",
+    "translation": "从罐子中取出醋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Remove_yeast_from_jar",
+    "original": "Remove yeast from jar",
+    "translation": "从罐子中取出酵母",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Unpack_Apple_Sapling",
+    "original": "Unpack Apple Sapling",
+    "translation": "解包苹果树苗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Unpack_Cherry_Sapling",
+    "original": "Unpack Cherry Sapling",
+    "translation": "打开樱桃树苗",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_driedmalt",
+    "original": "Grind into powdered wort",
+    "translation": "研磨麦芽汁",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_fermentatedwhiskeywort",
+    "original": "Distill for further aging into whiskey or pass through a sieve and leave to mature to obtain beer",
+    "translation": "蒸馏后进一步酿造成威士忌, 或过筛后酿造成啤酒",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_fermentatingwhiskeywort",
+    "original": "Leave for 24 hours to ferment",
+    "translation": "静置发酵 24 小时后再使用",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_germinatingmalt",
+    "original": "Leave it for 2 days before further use",
+    "translation": "放置 2 天后再使用",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_maturingbeerbarrel",
+    "original": "Leave for 3 days to ripen",
+    "translation": "放置 3 天后成熟",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_maturingwhiskeybarrel",
+    "original": "Leave for 4 days to ripen",
+    "translation": "放置 4 天后成熟",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_maturingwinebarrel",
+    "original": "Leave for 2 days to ripen",
+    "translation": "放置 2 天后成熟",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_readybarrel",
+    "original": "Pour into a barrel for storage and drinking",
+    "translation": "倒入桶中储存和饮用",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_sproutedmalt",
+    "original": "Dry the malt in a kiln",
+    "translation": "在窑中烘干麦芽",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_vinegarjar",
+    "original": "Remove the vinegar from the jar",
+    "translation": "从罐中取出醋",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_whiskeypowder",
+    "original": "Add to Fermentation Pot with 10 liters of water",
+    "translation": "将醋和 10 升水加入发酵罐",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_whiskeywort",
+    "original": "Cook on the stove until done, after cooking, pour into a fermentation barrel with yeast",
+    "translation": "在炉子上煮至熟透, 煮熟后倒入装有酵母的发酵桶",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_yeastjar",
+    "original": "Remove the yeast from the jar",
+    "translation": "从罐中取出酵母",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Farming Expansion",
+    "original": "Farming Expansion",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ItemName_Base.BeerWort",
+    "original": "======Original Text Missing====",
+    "translation": "啤酒麦芽汁",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.BeerPowder",
+    "original": "======Original Text Missing====",
+    "translation": "研磨麦芽汁",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Grapes_Seed",
+    "original": "======Original Text Missing====",
+    "translation": "制作葡萄种子",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Wort_Base",
+    "original": "======Original Text Missing====",
+    "translation": "制作麦芽汁基",
+    "stage": 2
+  }
+]

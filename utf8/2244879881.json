@@ -1,0 +1,140 @@
+[
+  {
+    "key": "IGUI_HotbarAttachment_Head",
+    "original": "Head",
+    "translation": "头部",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BatteryLamp",
+    "original": "Lamp",
+    "translation": "露营灯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Flare",
+    "original": "Flare",
+    "translation": "信号弹",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HeadTorch",
+    "original": "Head Flashlight",
+    "translation": "头戴式电筒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TorchBranch",
+    "original": "Torch",
+    "translation": "火把",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TorchBranchLit",
+    "original": "Lit Torch",
+    "translation": "火把 (点燃)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TorchChairLeg",
+    "original": "Torch",
+    "translation": "火把",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TorchChairLegLit",
+    "original": "Lit Torch",
+    "translation": "火把 (点燃)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TorchLongStick",
+    "original": "Torch",
+    "translation": "火把",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TorchLongStickLit",
+    "original": "Lit Torch",
+    "translation": "火把 (点燃)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TorchPlank",
+    "original": "Torch",
+    "translation": "火把",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TorchPlankLit",
+    "original": "Lit Torch",
+    "translation": "火把 (点燃)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TorchTableLeg",
+    "original": "Torch",
+    "translation": "火把",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TorchTableLegLit",
+    "original": "Lit Torch",
+    "translation": "火把 (点燃)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_LightTorch",
+    "original": "Light Torch",
+    "translation": "点燃火把",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeTorch",
+    "original": "Make Crude Torch",
+    "translation": "制作火把",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CandleLit",
+    "original": "======Original Text Missing====",
+    "translation": "蜡烛 (点燃)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Lighter",
+    "original": "======Original Text Missing====",
+    "translation": "打火机",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Add_Fuel_to_Gas_Lantern",
+    "original": "======Original Text Missing====",
+    "translation": "为提灯添加燃料",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Extinguish_Gas_Lantern",
+    "original": "======Original Text Missing====",
+    "translation": "熄灭提灯",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Insert_Battery_into_Flahlight",
+    "original": "======Original Text Missing====",
+    "translation": "将电视放进手电筒",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Insert_Battery_into_Lamp",
+    "original": "======Original Text Missing====",
+    "translation": "将电池放进露营灯",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Light_Gas_Lantern",
+    "original": "======Original Text Missing====",
+    "translation": "点燃提灯",
+    "stage": 2
+  }
+]

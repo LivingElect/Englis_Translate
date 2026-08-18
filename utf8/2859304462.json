@@ -1,0 +1,146 @@
+[
+  {
+    "key": "Moodles_Proteins_Bad_desc_lvl1",
+    "original": "Stop eating protein full food and wait.",
+    "translation": "最近可以少吃一些富含蛋白质的食物.",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Proteins_Bad_desc_lvl2",
+    "original": "Eat a bit more proteins.",
+    "translation": "多吃点蛋白质.",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Proteins_Bad_desc_lvl3",
+    "original": "Find some serious proteins source.",
+    "translation": "需要寻找能提供蛋白质的食物.",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Proteins_Bad_desc_lvl4",
+    "original": "Do you know what proteins are?",
+    "translation": "你多长时间没摄入过蛋白质了?",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Proteins_Bad_lvl1",
+    "original": "Overprotein",
+    "translation": "蛋白质过剩",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Proteins_Bad_lvl2",
+    "original": "Low energy",
+    "translation": "缺少能量",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Proteins_Bad_lvl3",
+    "original": "Low energy",
+    "translation": "缺少能量",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Proteins_Bad_lvl4",
+    "original": "Hypoproteinemia",
+    "translation": "低蛋白血症",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Proteins_Good_desc_lvl1",
+    "original": "Keep some proteins source at hand.",
+    "translation": "有稳定的蛋白质来源.",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Proteins_Good_desc_lvl2",
+    "original": "Another egg would do though.",
+    "translation": "多吃个鸡蛋就行.",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Proteins_Good_desc_lvl3",
+    "original": "It is time to exercise your strength.",
+    "translation": "是健身的好时机.",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Proteins_Good_desc_lvl4",
+    "original": "You're at your best. Don't eat more proteins though.",
+    "translation": "巅峰状态. 不过别再多吃蛋白质了.",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Proteins_Good_lvl1",
+    "original": "Ready for exercise",
+    "translation": "做好了锻炼准备",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Proteins_Good_lvl2",
+    "original": "Ready for exercise",
+    "translation": "做好了锻炼准备",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Proteins_Good_lvl3",
+    "original": "Ready for exercise",
+    "translation": "做好了锻炼准备",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Proteins_Good_lvl4",
+    "original": "Ready for exercise",
+    "translation": "做好了锻炼准备",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_Proteins_Value",
+    "original": "<br>%1 needs to be between 50 and 300.",
+    "translation": "<br>%1需要介于 50 和 300 之间.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ProteinsMoodle",
+    "original": "Mod Proteins Moodle",
+    "translation": "蛋白质状态 (模组)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ProteinsMoodle_EnableAtMaxStrength",
+    "original": "Visible at max strength",
+    "translation": "最大强度时可见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ProteinsMoodle_EnableAtMaxStrength_tooltip",
+    "original": "Even disabled, the worse moodle could be visible if your proteins are so low your recovery modifier is reduced.",
+    "translation": "即便处于禁用状态, 若蛋白质含量过低, 恢复速率降低, 那么仍然会把比较差的状态显示出来.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ProteinsMoodle_EnableOutOfHealthPanel",
+    "original": "Visible without health panel open",
+    "translation": "无需打开健康面板即可显示",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ProteinsMoodle_EnableOutOfHealthPanel_tooltip",
+    "original": "Even disabled, the worse moodle could be visible if your proteins are so low your recovery modifier is reduced.",
+    "translation": "即便处于禁用状态, 若蛋白质含量过低, 恢复速率降低, 那么仍然会把比较差的状态显示出来.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ProteinsMoodle_ShowProteinValue",
+    "original": "Show protein value",
+    "translation": "显示蛋白质摄入值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ProteinsMoodle_ShowProteinValue_tooltip",
+    "original": "Show protein value in the moodle tooltip.",
+    "translation": "在状态提示中显示蛋白质摄入值.",
+    "stage": 1
+  }
+]

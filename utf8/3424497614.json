@@ -1,0 +1,98 @@
+[
+  {
+    "key": "ItemName_Base.M548_Back_Cage2",
+    "original": "M548 Back Cage",
+    "translation": "M548货舱护栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M548_Back_Cage_Protection2",
+    "original": "M548 Back Cage Tarp",
+    "translation": "M548货舱护栏篷布",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M548_Door_Back2",
+    "original": "M548 Door Back",
+    "translation": "M548后车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M548_Front_Cage2",
+    "original": "M548 Front Cage",
+    "translation": "M548车顶护栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M548_Front_Cage_Protection2",
+    "original": "M548 Front Cage Tarp",
+    "translation": "M548车顶护栏篷布",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M548_Front_Door2",
+    "original": "M548 Front Door",
+    "translation": "M548前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M548_Front_Wind2",
+    "original": "M548 Front Window",
+    "translation": "M548前车窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M548_Muffer2",
+    "original": "M548 Muffer",
+    "translation": "M548消音器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M548_Seat_Front2",
+    "original": "M548 Seat Front",
+    "translation": "M548前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M548_Windshield2",
+    "original": "M548 Windshield",
+    "translation": "M548挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleNameM548",
+    "original": "======Original Text Missing====",
+    "translation": "M548履带式运输车",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehicleNameM548_Camo",
+    "original": "======Original Text Missing====",
+    "translation": "M548履带式运输车迷彩版",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehiclePartBack_Cage",
+    "original": "======Original Text Missing====",
+    "translation": "货舱护栏",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehiclePartBack_Cage_Protection",
+    "original": "======Original Text Missing====",
+    "translation": "货舱护栏篷布",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehiclePartFront_Cage",
+    "original": "======Original Text Missing====",
+    "translation": "车顶护栏",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_VehiclePartFront_Cage_Protection",
+    "original": "======Original Text Missing====",
+    "translation": "车顶护栏篷布",
+    "stage": 2
+  }
+]

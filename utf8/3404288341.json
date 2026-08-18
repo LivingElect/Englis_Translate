@@ -1,0 +1,20 @@
+[
+  {
+    "key": "Sandbox_ChairBarricade",
+    "original": "Chair Barricade",
+    "translation": "椅子路障",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ChairBarricade_DoorHealthMultiplier",
+    "original": "Door Health Multiplier",
+    "translation": "门的生命值乘数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ChairBarricade_DoorHealthMultiplier_tooltip",
+    "original": "Sets how much stronger a door becomes when barricaded with a chair (1.0 = no change, 2.0 = double health, etc)",
+    "translation": "设置用椅子挡住门时，门会变得有多坚固 (1.0=无变化，2.0=双倍生命值等)",
+    "stage": 1
+  }
+]

@@ -1,0 +1,812 @@
+[
+  {
+    "key": "ContextMenu_Holes",
+    "original": "Ripe Some Holes!",
+    "translation": "挖几个洞！",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_FrockinLace",
+    "original": "Frockin Lace",
+    "translation": "Frockin蕾丝装",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_FishnetToThreads",
+    "original": "Salvage Fishnet Scraps",
+    "translation": "回收渔网碎片",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_NylonToNothing",
+    "original": "Salvage Nylon Scraps",
+    "translation": "回收尼龙碎片",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RipFishnetClothing",
+    "original": "Rip Fishnet Clothing",
+    "translation": "拆解渔网布料",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RipNylonClothing",
+    "original": "Rip Nylon Clothing",
+    "translation": "拆解尼龙布料",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RipWornFishnetClothing",
+    "original": "Rip Worn Fishnet Clothing",
+    "translation": "拆解破旧渔网布料",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RipWornNylonClothing",
+    "original": "Rip Nylon Clothing",
+    "translation": "拆解破旧尼龙布料",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Layered_Skirt_HC",
+    "original": "======Original Text Missing====",
+    "translation": "棉质层叠裙 (高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Layered_Skirt_MC",
+    "original": "======Original Text Missing====",
+    "translation": "棉质层叠裙",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Gothic_Skirt",
+    "original": "======Original Text Missing====",
+    "translation": "棉质层叠迷你裙",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Gothic_Skirt_MC",
+    "original": "======Original Text Missing====",
+    "translation": "棉质层叠迷你裙 (高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Cotton_Gothic_Skirt_HC",
+    "original": "======Original Text Missing====",
+    "translation": "棉质层叠迷你裙 (较高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.CottonLace_Gothic_Skirt",
+    "original": "======Original Text Missing====",
+    "translation": "棉质层叠迷你裙 蕾丝镶边",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.CottonLace_Gothic_Skirt_MC",
+    "original": "======Original Text Missing====",
+    "translation": "棉质层叠迷你裙 蕾丝镶边 (高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.CottonLace_Gothic_Skirt_HC",
+    "original": "======Original Text Missing====",
+    "translation": "棉质层叠迷你裙 蕾丝镶边 (较高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.CottonWhite_Gothic_Skirt",
+    "original": "======Original Text Missing====",
+    "translation": "白色棉质层叠迷你裙",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.CottonWhite_Gothic_Skirt_HC",
+    "original": "======Original Text Missing====",
+    "translation": "白色棉质层叠迷你裙 (较高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Bodysuit",
+    "original": "======Original Text Missing====",
+    "translation": "渔网紧身衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Corset",
+    "original": "======Original Text Missing====",
+    "translation": "渔网紧身胸衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Lingerie",
+    "original": "======Original Text Missing====",
+    "translation": "渔网内衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Gloves_Long",
+    "original": "======Original Text Missing====",
+    "translation": "渔网长手套",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Gloves",
+    "original": "======Original Text Missing====",
+    "translation": "渔网手套",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Gloves_Designer",
+    "original": "======Original Text Missing====",
+    "translation": "设计师渔网长手套",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_TopCrop",
+    "original": "======Original Text Missing====",
+    "translation": "渔网露脐上衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Top",
+    "original": "======Original Text Missing====",
+    "translation": "渔网上衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Shorts",
+    "original": "======Original Text Missing====",
+    "translation": "渔网短裤",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Bolero",
+    "original": "======Original Text Missing====",
+    "translation": "渔网波列罗上衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Bolero_Short",
+    "original": "======Original Text Missing====",
+    "translation": "渔网波列罗上衣 (短袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Bolero_Shorter",
+    "original": "======Original Text Missing====",
+    "translation": "渔网波列罗上衣 (较短袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Leotard",
+    "original": "======Original Text Missing====",
+    "translation": "渔网连体紧身衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Leotard_MC",
+    "original": "======Original Text Missing====",
+    "translation": "渔网连体紧身衣 (中腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Leotard_HC",
+    "original": "======Original Text Missing====",
+    "translation": "渔网连体紧身衣 (高腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Leotard_Designer",
+    "original": "======Original Text Missing====",
+    "translation": "设计师渔网连体紧身衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Bandeau",
+    "original": "======Original Text Missing====",
+    "translation": "渔网抹胸上衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Bandeau_Tiny",
+    "original": "======Original Text Missing====",
+    "translation": "渔网抹胸上衣 (小款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_PleatedSkirt",
+    "original": "======Original Text Missing====",
+    "translation": "渔网百褶迷你裙",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Skirt_Beach",
+    "original": "======Original Text Missing====",
+    "translation": "渔网沙滩裙",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Skirt_Beach_Alt",
+    "original": "======Original Text Missing====",
+    "translation": "渔网沙滩裙 (大胆款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Leotard_Sleeves",
+    "original": "======Original Text Missing====",
+    "translation": "渔网连体紧身衣 (长袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Leotard_Sleeves_MC",
+    "original": "======Original Text Missing====",
+    "translation": "渔网连体紧身衣 (长袖中腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Leotard_Sleeves_HC",
+    "original": "======Original Text Missing====",
+    "translation": "渔网连体紧身衣 (长袖高腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_TightsHA",
+    "original": "======Original Text Missing====",
+    "translation": "渔网紧身裤",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_TightsHW",
+    "original": "======Original Text Missing====",
+    "translation": "渔网紧身裤 (高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Stockings",
+    "original": "======Original Text Missing====",
+    "translation": "渔网长袜",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Stockings_Suspender",
+    "original": "======Original Text Missing====",
+    "translation": "渔网长袜 (带吊袜带)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_StockingsShort",
+    "original": "======Original Text Missing====",
+    "translation": "渔网短袜",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_StockingsShort_Suspender",
+    "original": "======Original Text Missing====",
+    "translation": "渔网短袜 (带吊袜带)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Stockings_Designer",
+    "original": "======Original Text Missing====",
+    "translation": "设计师渔网长袜",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Stirrup_Stockings1",
+    "original": "======Original Text Missing====",
+    "translation": "渔网马镫袜1号",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Stirrup_Stockings2",
+    "original": "======Original Text Missing====",
+    "translation": "渔网马镫袜2号",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Stirrup_Stockings3",
+    "original": "======Original Text Missing====",
+    "translation": "渔网马镫袜3号",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Stirrup_Stockings4",
+    "original": "======Original Text Missing====",
+    "translation": "渔网马镫袜4号",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Stirrup_Stockings5",
+    "original": "======Original Text Missing====",
+    "translation": "渔网马镫袜5号",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Socks",
+    "original": "======Original Text Missing====",
+    "translation": "渔网短袜",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Socks_Short",
+    "original": "======Original Text Missing====",
+    "translation": "渔网短袜 (短款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Fishnet_Dress",
+    "original": "======Original Text Missing====",
+    "translation": "渔网连衣裙",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RFishnet_Bolero",
+    "original": "======Original Text Missing====",
+    "translation": "渔网波列罗上衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RFishnet_Bolero_Short",
+    "original": "======Original Text Missing====",
+    "translation": "渔网波列罗上衣 (短袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RFishnet_Bolero_Shorter",
+    "original": "======Original Text Missing====",
+    "translation": "渔网波列罗上衣 (较短袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RFishnet_Gloves_Long",
+    "original": "======Original Text Missing====",
+    "translation": "渔网长手套",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RFishnet_Gloves",
+    "original": "======Original Text Missing====",
+    "translation": "渔网手套",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RFishnet_TopCrop",
+    "original": "======Original Text Missing====",
+    "translation": "渔网露脐上衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RFishnet_Top",
+    "original": "======Original Text Missing====",
+    "translation": "渔网上衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RFishnet_Bandeau",
+    "original": "======Original Text Missing====",
+    "translation": "渔网抹胸上衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RFishnet_Bandeau_Tiny",
+    "original": "======Original Text Missing====",
+    "translation": "渔网抹胸上衣 (小款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RFishnet_TightsHA",
+    "original": "======Original Text Missing====",
+    "translation": "渔网紧身裤",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RFishnet_TightsHW",
+    "original": "======Original Text Missing====",
+    "translation": "渔网紧身裤 (高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RFishnet_Stockings",
+    "original": "======Original Text Missing====",
+    "translation": "渔网长袜",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RFishnet_Stockings_Suspender",
+    "original": "======Original Text Missing====",
+    "translation": "渔网长袜 (带吊袜带)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RFishnet_StockingsShort",
+    "original": "======Original Text Missing====",
+    "translation": "渔网短袜",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RFishnet_StockingsShort_Suspender",
+    "original": "======Original Text Missing====",
+    "translation": "渔网短袜 (带吊袜带)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RFishnet_Dress",
+    "original": "======Original Text Missing====",
+    "translation": "渔网连衣裙",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RFishnet_Skirt_Beach",
+    "original": "======Original Text Missing====",
+    "translation": "渔网沙滩裙",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RFishnet_Skirt_Beach_Alt",
+    "original": "======Original Text Missing====",
+    "translation": "渔网沙滩裙 (大胆款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_FrockinSplendor4_ToyBox",
+    "original": "======Original Text Missing====",
+    "translation": "华丽玩具盒",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Bag_FrockinSplendor4_GiftBag",
+    "original": "======Original Text Missing====",
+    "translation": "华丽礼品袋",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Lace_Fishnet_Bolero",
+    "original": "======Original Text Missing====",
+    "translation": "渔网波列罗上衣 蕾丝款",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Lace_Fishnet_Bolero_Short",
+    "original": "======Original Text Missing====",
+    "translation": "渔网波列罗上衣 蕾丝款 (短袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Lace_Fishnet_Bolero_Shorter",
+    "original": "======Original Text Missing====",
+    "translation": "渔网波列罗上衣 蕾丝款 (较短袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Lace_Fishnet_Stockings",
+    "original": "======Original Text Missing====",
+    "translation": "渔网长袜 蕾丝款",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Lace_Fishnet_StockingsShort",
+    "original": "======Original Text Missing====",
+    "translation": "渔网短袜 蕾丝款",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Lace_Fishnet_StockingsShorter",
+    "original": "======Original Text Missing====",
+    "translation": "渔网过膝袜 蕾丝款",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Lace_Fishnet_StockingsShortest",
+    "original": "======Original Text Missing====",
+    "translation": "渔网短袜 蕾丝款",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Lace_Fishnet_Tights",
+    "original": "======Original Text Missing====",
+    "translation": "渔网紧身裤 蕾丝款",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Lace_Fishnet_Tights_HW",
+    "original": "======Original Text Missing====",
+    "translation": "渔网紧身裤 蕾丝款 (高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_Bodysuit",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙紧身衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_Sleeves",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙泡泡袖",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_Bolero",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙波列罗上衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_Bolero_Short",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙波列罗上衣 (短袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_Bolero_Shorter",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙波列罗上衣 (较短袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_Long_Gloves",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙长手套",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_Long_Gloves_Designer",
+    "original": "======Original Text Missing====",
+    "translation": "设计师尼龙长手套",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_Stockings",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙长袜",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_Stockings_Suspender",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙长袜 (带吊袜带)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_StockingsShort",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙短袜",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_StockingsShort_Suspender",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙短袜 (带吊袜带)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_StockingsShorter",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙过膝袜",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_StockingsShorter2",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙过膝袜",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_Stockings_Designer",
+    "original": "======Original Text Missing====",
+    "translation": "设计师尼龙长袜",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_Tights",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙紧身裤",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_TightsHW",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙紧身裤 (高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_CropTop",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙露脐上衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_Top",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙上衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_CropTop_Sleeves_TINY",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙露脐上衣 (长袖超短款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_CropTop_Sleeves",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙露脐上衣 (长袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_Top_Sleeves",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙上衣 (长袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_Leotard",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙连体紧身衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_Leotard_MC",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙连体紧身衣 (中腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_Leotard_HC",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙连体紧身衣 (高腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_Leotard_Sleeves",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙连体紧身衣 长袖",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_Leotard_Sleeves_MC",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙连体紧身衣 长袖 (中腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Nylon_Leotard_Sleeves_HC",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙连体紧身衣 长袖 (高腰款)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.StockingsBlack",
+    "original": "======Original Text Missing====",
+    "translation": "长袜 黑色",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.StockingsBlackTrans",
+    "original": "======Original Text Missing====",
+    "translation": "长袜 透明",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.StockingsBlackSemiTrans",
+    "original": "======Original Text Missing====",
+    "translation": "长袜 半透明",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.StockingsWhite",
+    "original": "======Original Text Missing====",
+    "translation": "长袜 白色",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.TightsBlack",
+    "original": "======Original Text Missing====",
+    "translation": "紧身裤 黑色",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.TightsBlackTrans",
+    "original": "======Original Text Missing====",
+    "translation": "紧身裤 透明",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.TightsBlackSemiTrans",
+    "original": "======Original Text Missing====",
+    "translation": "紧身裤 半透明",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.TightsFishnets",
+    "original": "======Original Text Missing====",
+    "translation": "紧身裤 渔网款",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RNylon_Bolero",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙波列罗上衣",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RNylon_Bolero_Short",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙波列罗上衣 (短袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RNylon_Bolero_Shorter",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙波列罗上衣 (较短袖)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RNylon_Long_Gloves",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙长手套",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RNylon_Stockings",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙长袜",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RNylon_Stockings_Suspender",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙长袜 (带吊袜带)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RNylon_StockingsShort",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙短袜",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RNylon_StockingsShort_Suspender",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙短袜 (带吊袜带)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RNylon_StockingsShorter",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙过膝袜",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RNylon_StockingsShorter2",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙过膝袜",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RNylon_Tights",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙紧身裤",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.RNylon_TightsHW",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙紧身裤 (高腰)",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Scraps_Fishnet",
+    "original": "======Original Text Missing====",
+    "translation": "渔网碎片",
+    "stage": 2
+  },
+  {
+    "key": "ItemName_Base.Scraps_Nylon",
+    "original": "======Original Text Missing====",
+    "translation": "尼龙碎片",
+    "stage": 2
+  }
+]

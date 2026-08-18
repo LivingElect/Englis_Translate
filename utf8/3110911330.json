@@ -1,0 +1,890 @@
+[
+  {
+    "key": "IGUI_VehicleName87fordB700military",
+    "original": "'87 Ford B700 Military Bus",
+    "translation": "87款福特B700军用巴士",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName87fordB700prison",
+    "original": "'87 Ford B700 Prison Bus",
+    "translation": "87款福特B700监狱巴士",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName87fordB700school",
+    "original": "'87 Ford B700 School Bus",
+    "translation": "87款福特B700校车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName87fordF700bank",
+    "original": "'87 Ford F700 Armored Truck",
+    "translation": "87款福特F700装甲卡车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName87fordF700box",
+    "original": "'87 Ford F700 Box Truck",
+    "translation": "87款福特F700箱式卡车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName87fordF700swat",
+    "original": "'87 Ford F700 SWAT Van",
+    "translation": "87款福特F700特警车",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartB700BumperFront",
+    "original": "Front Bumper",
+    "translation": "前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartB700BumperRear",
+    "original": "Rear Bumper",
+    "translation": "后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartB700DoorFrontRightArmor",
+    "original": "Front Right Door Armor",
+    "translation": "右前车门装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartB700Generator",
+    "original": "Generator",
+    "translation": "发电机",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartB700Mudflaps",
+    "original": "Mudflaps",
+    "translation": "挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartB700RearArmor",
+    "original": "Rear Armor",
+    "translation": "后部装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartB700RoofLights",
+    "original": "Roof Lights",
+    "translation": "车顶灯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartB700Roofrack",
+    "original": "Roofrack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartB700SideLeftArmor",
+    "original": "Left Side Armor",
+    "translation": "左侧装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartB700SideRightArmor",
+    "original": "Right Side Armor",
+    "translation": "右侧装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartB700SpareTireOne",
+    "original": "Spare Tire",
+    "translation": "备胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartB700SpareTireTwo",
+    "original": "Spare Tire",
+    "translation": "备胎",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartB700StopSign",
+    "original": "Stop Sign",
+    "translation": "停车标志",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartB700Trunk",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartB700TrunkLeft",
+    "original": "Left Storage",
+    "translation": "左侧储物箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartB700TrunkRight",
+    "original": "Right Storage",
+    "translation": "右侧储物箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF700TrunkBN",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF700TrunkBX",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF700TrunkLeftBX",
+    "original": "Left Storage",
+    "translation": "左侧储物箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF700TrunkSW",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF700TrunkSWGuncabinet",
+    "original": "Gun Cabinet",
+    "translation": "枪柜",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartF700TrunkSWGunrack",
+    "original": "Gun Rack",
+    "translation": "枪架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatP1",
+    "original": "Seat 1",
+    "translation": "座椅1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatP10",
+    "original": "Seat 10",
+    "translation": "座椅10",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatP11",
+    "original": "Seat 11",
+    "translation": "座椅11",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatP12",
+    "original": "Seat 12",
+    "translation": "座椅12",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatP13",
+    "original": "Seat 13",
+    "translation": "座椅13",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatP14",
+    "original": "Seat 14",
+    "translation": "座椅14",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatP2",
+    "original": "Seat 2",
+    "translation": "座椅2",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatP3",
+    "original": "Seat 3",
+    "translation": "座椅3",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatP4",
+    "original": "Seat 4",
+    "translation": "座椅4",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatP5",
+    "original": "Seat 5",
+    "translation": "座椅5",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatP6",
+    "original": "Seat 6",
+    "translation": "座椅6",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatP7",
+    "original": "Seat 7",
+    "translation": "座椅7",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatP8",
+    "original": "Seat 8",
+    "translation": "座椅8",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartSeatP9",
+    "original": "Seat 9",
+    "translation": "座椅9",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartStorageLidLeft",
+    "original": "Left Storage Lid",
+    "translation": "左侧储物盖",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartStorageLidRight",
+    "original": "Right Storage Lid",
+    "translation": "右侧储物盖",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartWindows",
+    "original": "Windows",
+    "translation": "车窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordB700BullbarFrontA",
+    "original": "87 Ford B/F700 Front Bullbar",
+    "translation": "87款福特B/F700前防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordB700BumperFront0",
+    "original": "87 Ford B/F700 Front Bumper",
+    "translation": "87款福特B/F700前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordB700BumperFrontA",
+    "original": "87 Ford B/F700 Reinforced Front Bumper",
+    "translation": "87款福特B/F700加强型前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordB700BumperRear0",
+    "original": "87 Ford B700 Rear Bumper",
+    "translation": "87款福特B700后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordB700DoubleDoorArmor",
+    "original": "87 Ford B700 Side Window Armor",
+    "translation": "87款福特B700侧窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordB700DoubleDoors2",
+    "original": "87 Ford B700 Front Door",
+    "translation": "87款福特B700前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordB700DoubleTires2",
+    "original": "87 Ford B/F700 Double Tires",
+    "translation": "87款福特B/F700双轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordB700EngineDoor2",
+    "original": "87 Ford B/F700 Hood",
+    "translation": "87款福特B/F700引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordB700LargeSideArmor",
+    "original": "87 Ford B700 Large Side Armor",
+    "translation": "87款福特B700大型侧装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordB700LargeSideArmorPrison",
+    "original": "87 Ford B700 Prison Large Side Armor",
+    "translation": "87款福特B700监狱用大型侧装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordB700RearArmor",
+    "original": "87 Ford B700 Rear Windshield Armor",
+    "translation": "87款福特B700后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordB700RearDoor2",
+    "original": "87 Ford B700 Rear Door",
+    "translation": "87款福特B700后车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordB700RearSeat2",
+    "original": "dont spawn this",
+    "translation": "禁用部件",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordB700Roofrack2",
+    "original": "87 Ford B700 Roofrack",
+    "translation": "87款福特B700车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordB700Seat2",
+    "original": "87 Ford B700 Seat",
+    "translation": "87款福特B700座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordB700SideArmor",
+    "original": "87 Ford B700 Side Window Armor",
+    "translation": "87款福特B700侧窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordB700SideArmorPrison",
+    "original": "87 Ford B700 Prison Side Window Armor",
+    "translation": "87款福特B700监狱用侧窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordB700SideWindow2",
+    "original": "87 Ford B700 Side Window",
+    "translation": "87款福特B700侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordB700SideWindows2",
+    "original": "87 Ford B700 Side Windows",
+    "translation": "87款福特B700侧窗组",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordB700StopSign2",
+    "original": "87 Ford B700 School Stop Sign",
+    "translation": "87款福特B700校车停车标志",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordB700StorageLid2",
+    "original": "87 Ford B700 Storage Lid",
+    "translation": "87款福特B700储物盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordB700Tire2",
+    "original": "87 Ford B/F700 Tire",
+    "translation": "87款福特B/F700轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordB700Windshield2",
+    "original": "87 Ford B700 Windshield",
+    "translation": "87款福特B700挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordB700WindshieldArmor",
+    "original": "87 Ford B700 Windshield Armor",
+    "translation": "87款福特B700挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordB700WindshieldRear2",
+    "original": "87 Ford B700 Rear Windshield",
+    "translation": "87款福特B700后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordBF700Magazine",
+    "original": "87 Ford B/F700 Auto Manual",
+    "translation": "87款福特B/F700维修手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordF700ArmoredFrontDoor2",
+    "original": "87 Ford F700 Armored Front Door",
+    "translation": "87款福特F700前车门装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordF700ArmoredFrontSideWindow2",
+    "original": "87 Ford F700 Armored Front Side Window",
+    "translation": "87款福特F700前侧车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordF700ArmoredRearDoor2",
+    "original": "87 Ford F700 Armored Rear Door",
+    "translation": "87款福特F700后车门装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordF700ArmoredRearSideWindow2",
+    "original": "87 Ford F700 Armored Rear Side Window",
+    "translation": "87款福特F700后侧车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordF700ArmoredSmallWindow2",
+    "original": "87 Ford F700 Armored Small Window",
+    "translation": "87款福特F700小车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordF700ArmoredTrunkDoor2",
+    "original": "87 Ford F700 Armored Trunk Door",
+    "translation": "87款福特F700货斗尾门装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordF700ArmoredWindshield2",
+    "original": "87 Ford F700 Armored Windshield",
+    "translation": "87款福特F700挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordF700ArmoredWindshieldRear2",
+    "original": "87 Ford F700 Armored Rear Windshield",
+    "translation": "87款福特F700后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordF700BullbarFrontA",
+    "original": "87 Ford F700 Front Bullbar",
+    "translation": "87款福特F700前防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordF700BumperFront0",
+    "original": "87 Ford F700 Front Bumper",
+    "translation": "87款福特F700前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordF700BumperRear0",
+    "original": "87 Ford F700 SWAT Van Rear Bumper",
+    "translation": "87款福特F700特警车后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordF700BumperRear1",
+    "original": "87 Ford F700 Box Truck Rear Bumper",
+    "translation": "87款福特F700厢式货车后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordF700BumperRear2",
+    "original": "dont spawn this",
+    "translation": "请勿生成",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordF700FrontDoor2",
+    "original": "87 Ford F700 Front Door",
+    "translation": "87款福特F700前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordF700FrontSideWindow2",
+    "original": "87 Ford F700 Front Side Window",
+    "translation": "87款福特F700前侧车窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordF700GasTank2",
+    "original": "87 Ford F700 Gas Tank",
+    "translation": "87款福特F700油箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordF700MudflapsLarge2",
+    "original": "87 Ford F700 Large Mudflaps",
+    "translation": "87款福特F700大号挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordF700MudflapsSmall2",
+    "original": "87 Ford F700 Small Mudflaps",
+    "translation": "87款福特F700小号挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordF700RollTrunkDoor2",
+    "original": "87 Ford F700 Roll Trunk Door",
+    "translation": "87款福特F700卷帘货斗门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordF700RoofLights2",
+    "original": "87 Ford F700 Roof Lights",
+    "translation": "87款福特F700车顶灯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordF700Seat2",
+    "original": "87 Ford F700 Seat",
+    "translation": "87款福特F700座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordF700StorageLid2",
+    "original": "87 Ford F700 Storage Lid",
+    "translation": "87款福特F700储物箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordF700WindowFrontArmor",
+    "original": "87 Ford F700 Side Window Armor",
+    "translation": "87款福特F700侧车窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordF700Windshield2",
+    "original": "87 Ford F700 Windshield",
+    "translation": "87款福特F700挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordF700WindshieldArmor",
+    "original": "87 Ford F700 Windshield Armor",
+    "translation": "87款福特F700挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.87fordF700WindshieldRear2",
+    "original": "87 Ford F700 Rear Windshield",
+    "translation": "87款福特F700后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordB700.DismantleDoubleTires",
+    "original": "Dismantle 87 Ford B/F700 Double Tires",
+    "translation": "拆卸87年款福特B/F700双轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordB700.MakeDoubleDoorArmor",
+    "original": "Make 87 Ford B700 Double Door Armor",
+    "translation": "制造87款福特B700双开门装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordB700.MakeDoubleTires",
+    "original": "Make 87 Ford B/F700 Double Tires",
+    "translation": "制造87款福特B/F700双轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordB700.MakeFrontBullbar",
+    "original": "Make 87 Ford B700 Front Bullbar",
+    "translation": "制造87款福特B700前防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordB700.MakeFrontBumper",
+    "original": "Make 87 Ford B700 Front Bumper",
+    "translation": "制造87款福特B700前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordB700.MakeFrontDoubleDoors",
+    "original": "Make 87 Ford B700 Front Double Doors",
+    "translation": "制造87款福特B700前双开门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordB700.MakeFrontSeat",
+    "original": "Make 87 Ford B700 Front Seat",
+    "translation": "制造87款福特B700前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordB700.MakeFrontWindshield",
+    "original": "Make 87 Ford B700 Front Windshield",
+    "translation": "制造87款福特B700前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordB700.MakeGastank",
+    "original": "Make 87 Ford B/F700 Gastank",
+    "translation": "制造87款福特B/F700油箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordB700.MakeHood",
+    "original": "Make 87 Ford B/F700 Hood",
+    "translation": "制造87款福特B/F700引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordB700.MakeLargeSideArmor",
+    "original": "Make 87 Ford B700 Large Side Armor",
+    "translation": "制造87款福特B700大型侧装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordB700.MakeRearArmor",
+    "original": "Make 87 Ford B700 Rear Armor",
+    "translation": "制造87款福特B700后装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordB700.MakeRearBumper",
+    "original": "Make 87 Ford B700 Rear Bumper",
+    "translation": "制造87款福特B700后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordB700.MakeRearDoor",
+    "original": "Make 87 Ford B700 Rear Door",
+    "translation": "制造87款福特B700后车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordB700.MakeReinforcedFrontBumper",
+    "original": "Make 87 Ford B700 Reinforced Front Bumper",
+    "translation": "制造87款福特B700加强型前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordB700.MakeRoofrack",
+    "original": "Make 87 Ford B700 Roofrack",
+    "translation": "制造87款福特B700车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordB700.MakeSideArmor",
+    "original": "Make 87 Ford B700 Side Armor",
+    "translation": "制造87款福特B700侧装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordB700.MakeSideWindow",
+    "original": "Make 87 Ford B700 Side Window",
+    "translation": "制造87款福特B700侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordB700.MakeSideWindows",
+    "original": "Make 87 Ford B700 Side Windows",
+    "translation": "制造87款福特B700侧窗组",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordB700.MakeStopSign",
+    "original": "Make 87 Ford B700 Stop Sign",
+    "translation": "制造87款福特B700停车标志",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordB700.MakeStorageLid",
+    "original": "Make 87 Ford F700 Storage Lid",
+    "translation": "制造87款福特F700储物盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordB700.MakeTire",
+    "original": "Make 87 Ford B/F700 Tire",
+    "translation": "制造87款福特B/F700轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordB700.MakeWindshieldFrontArmor",
+    "original": "Make 87 Ford B700 Windshield Front Armor",
+    "translation": "制造87款福特B700挡风玻璃前装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordF700.MakeArmoredFrontDoor",
+    "original": "Make 87 Ford F700 Armored Front Door",
+    "translation": "制造87款福特F700装甲前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordF700.MakeArmoredRearDoor",
+    "original": "Make 87 Ford F700 Armored Rear Door",
+    "translation": "制造87款福特F700装甲后车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordF700.MakeArmoredTrunkDoor",
+    "original": "Make 87 Ford F700 Armored Trunk Door",
+    "translation": "制造87款福特F700装甲后备箱门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordF700.MakeFrontArmoredWindow",
+    "original": "Make 87 Ford F700 Front Armored Window",
+    "translation": "制造87款福特F700前防弹窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordF700.MakeFrontArmoredWindshield",
+    "original": "Make 87 Ford F700 Front Armored Windshield",
+    "translation": "制造87款福特F700前防弹挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordF700.MakeFrontBullbar",
+    "original": "Make 87 Ford F700 Front Bullbar",
+    "translation": "制造87款福特F700前防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordF700.MakeFrontBumper",
+    "original": "Make 87 Ford F700 Front Bumper",
+    "translation": "制造87款福特F700前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordF700.MakeFrontDoor",
+    "original": "Make 87 Ford F700 Front Door",
+    "translation": "制造87款福特F700前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordF700.MakeFrontSeat",
+    "original": "Make 87 Ford F700 Front Seat",
+    "translation": "制造87款福特F700前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordF700.MakeFrontSideWindow",
+    "original": "Make 87 Ford F700 Front Side Window",
+    "translation": "制造87款福特F700前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordF700.MakeFrontWindshield",
+    "original": "Make 87 Ford F700 Front Windshield",
+    "translation": "制造87款福特F700前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordF700.MakeFrontWindshieldArmor",
+    "original": "Make 87 Ford F700 Front Windshield Armor",
+    "translation": "制造87款福特F700前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordF700.MakeLargeMudflaps",
+    "original": "Make 87 Ford F700 Large Mudflaps",
+    "translation": "制造87款福特F700大型挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordF700.MakeRearArmoredWindow",
+    "original": "Make 87 Ford F700 Rear Armored Window",
+    "translation": "制造87款福特F700后防弹窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordF700.MakeRearArmoredWindshield",
+    "original": "Make 87 Ford F700 Rear Armored Windshield",
+    "translation": "制造87款福特F700后防弹挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordF700.MakeRearBumper",
+    "original": "Make 87 Ford F700 Rear Bumper",
+    "translation": "制造87款福特F700后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordF700.MakeRearBumper1",
+    "original": "Make 87 Ford F700 Rear Bumper1",
+    "translation": "制造87款福特F700后保险杠1型",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordF700.MakeRearWindshield",
+    "original": "Make 87 Ford F700 Rear Windshield",
+    "translation": "制造87款福特F700后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordF700.MakeRollDoor",
+    "original": "Make 87 Ford F700 Roll Door",
+    "translation": "制造87款福特F700卷帘门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordF700.MakeSideWindowArmor",
+    "original": "Make 87 Ford F700 Side Window Armor",
+    "translation": "制造87款福特F700侧窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordF700.MakeSmallArmoredWindow",
+    "original": "Make 87 Ford F700 Small Armored Window",
+    "translation": "制造87款福特F700小型防弹窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordF700.MakeSmallMudflaps",
+    "original": "Make 87 Ford F700 Small Mudflaps",
+    "translation": "制造87款福特F700小型挡泥板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_87fordF700.MakeStorageLid",
+    "original": "Make 87 Ford B700 Storage Lid",
+    "translation": "制造87款福特B700储物盖",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DAMN_AllowCashcowSpawns",
+    "original": "Enable preset '87 Ford F700 Armored Truck spawns",
+    "translation": "启用预设 '87 福特F700装甲卡车生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DAMN_AllowChonkerSpawns",
+    "original": "Enable preset '87 Ford F700 SWAT spawns",
+    "translation": "启用预设 '87 福特F700特警车生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DAMN_AllowMcBoxySpawns",
+    "original": "Enable preset '87 Ford F700 Box Truck spawns",
+    "translation": "启用预设 '87 福特F700箱式卡车生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DAMN_AllowMrBusSpawns",
+    "original": "Enable preset '87 Ford B700 spawns",
+    "translation": "启用预设 '87 福特B700校车生成",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Packing",
+    "original": "Packing",
+    "translation": "",
+    "stage": 0
+  }
+]

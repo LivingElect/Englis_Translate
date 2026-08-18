@@ -1,0 +1,200 @@
+[
+  {
+    "key": "ItemName_Base.Survival_CrushedStone",
+    "original": "Stone Pieces",
+    "translation": "石片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Survival_FlintFirestarter",
+    "original": "Flint Firestarter",
+    "translation": "燧石打火机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Survival_TorchBurning",
+    "original": "Torch",
+    "translation": "火把",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Survival_TorchBurnt",
+    "original": "Torch (Extinguished)",
+    "translation": "火把 (已熄灭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Survival_TorchFresh",
+    "original": "Torch (Fresh)",
+    "translation": "火把 (未使用)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SurvivalBreakSmoothFlatStoneintoStones",
+    "original": "Break Smooth Flat Stone into Stones",
+    "translation": "将光滑的扁平石头打碎成石块",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SurvivalCarveLongStickfromPlank",
+    "original": "Carve Long Stick",
+    "translation": "在木板上削制长棍",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SurvivalCrushStone",
+    "original": "Crush Stone",
+    "translation": "粉碎石头",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SurvivalCrushStonePiecesintoGravel",
+    "original": "Crush Stone Pieces into Gravel",
+    "translation": "将石片粉碎成砾石",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SurvivalDryGrass",
+    "original": "Dry Grass",
+    "translation": "干燥草",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SurvivalExtinguishTorch",
+    "original": "Extinguish Torch",
+    "translation": "熄灭火把",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SurvivalFileScrewsintoNails",
+    "original": "File Screws into Nails",
+    "translation": "将螺丝矬成钉子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SurvivalGrindScrewsintoNails",
+    "original": "Grind Screws into Nails",
+    "translation": "将螺丝磨成钉子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SurvivalKnapSmoothFlatStoneintoStones",
+    "original": "Knap Smooth Flat Stone into Stones",
+    "translation": "将光滑的扁平石头敲打成石块",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SurvivalKnapStoneintoStonePieces",
+    "original": "Knap Stone into Stone Pieces",
+    "translation": "将石头敲打成石片",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SurvivalKneadClay",
+    "original": "Make Clay",
+    "translation": "制作黏土",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SurvivalLightTorch",
+    "original": "Light Torch",
+    "translation": "点燃火把",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SurvivalLightTorchFire",
+    "original": "Light with Running Campfire/BBQ",
+    "translation": "用燃烧的营火/烧烤架点燃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SurvivalMakeCandle",
+    "original": "Make Candle",
+    "translation": "制作蜡烛",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SurvivalMakeFlintFirestarter",
+    "original": "Knap Flint Firestarter",
+    "translation": "敲击燧石制作打火机",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SurvivalMakeTorch",
+    "original": "Bind Torch",
+    "translation": "捆绑火把",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SurvivalMakeTorchWire",
+    "original": "Bind Torch with Wire",
+    "translation": "用铁丝捆绑火把",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SurvivalPutClayinSack",
+    "original": "Put Clay in Sack",
+    "translation": "将黏土装入麻袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SurvivalSewFabricRoll",
+    "original": "Sew Fabric Roll",
+    "translation": "缝制 布料卷",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SurvivalSewSheet",
+    "original": "Sew Sheet",
+    "translation": "缝制 床单",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SurvivalTwistRopefromTwine",
+    "original": "Twist Rope from Twine",
+    "translation": "将麻绳搓成绳子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SurvivalUnravelRopeforTwine",
+    "original": "Unravel Rope for Twine",
+    "translation": "解开绳子获取麻绳",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Survival_Torch",
+    "original": "Will equip to your hand when lit (Can be lit from running Campfire/BBQ).",
+    "translation": "点燃后会手持 (可从燃烧的营火/烧烤架点燃)。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_Survival_TorchBurning",
+    "original": "Will equip to your hand when extinguished (Can light Campfire/BBQ/Cigarettes).",
+    "translation": "熄灭后会手持 (可点燃营火/烧烤架/香烟)。",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Knapping",
+    "original": "Knapping",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_CraftCat_Masonry",
+    "original": "Masonry",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_CraftCat_Metalworking",
+    "original": "Metalworking",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_CraftCat_Pottery",
+    "original": "Pottery",
+    "translation": "",
+    "stage": 0
+  }
+]

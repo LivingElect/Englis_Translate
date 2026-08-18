@@ -1,0 +1,794 @@
+[
+  {
+    "key": "ItemName_Base.PackOf223Cartons",
+    "original": "Pack of .223 Cartons",
+    "translation": ".223子弹箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOf308Cartons",
+    "original": "Pack of .308 Cartons",
+    "translation": ".308子弹箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOf38Cartons",
+    "original": "Pack of .38 Special Cartons",
+    "translation": ".38子弹箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOf44Cartons",
+    "original": "Pack of .44 Magnum Cartons",
+    "translation": ".44子弹箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOf45Cartons",
+    "original": "Pack of .45 Auto Cartons",
+    "translation": ".45子弹箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOf556Cartons",
+    "original": "Pack of 5.56 Cartons",
+    "translation": "5.56mm子弹箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOf9mmCartons",
+    "original": "Pack of 9mm Cartons",
+    "translation": "9mm子弹箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfAlcoholBottles",
+    "original": "Pack of Alcohol Bottles",
+    "translation": "酒精瓶 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfAlcoholWipes",
+    "original": "Pack of Alcohol Wipes",
+    "translation": "酒精湿巾 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfBaseballBats",
+    "original": "Pack of Baseball Bats",
+    "translation": "棒球棒 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfBaseballBatsMetal",
+    "original": "Pack of Metal Baseball Bats",
+    "translation": "金属棒球棒 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfBetaBlockers",
+    "original": "Pack of Beta Blockers",
+    "translation": "β-阻断剂 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfCaffeinePills",
+    "original": "Pack of Caffeine Pills",
+    "translation": "维生素 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfCrisps",
+    "original": "Pack of Chips",
+    "translation": "薯片 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfCrowbars",
+    "original": "Pack of Crowbars",
+    "translation": "撬棍 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfDriedFoodstuff",
+    "original": "Pack of Dried Foodstuff",
+    "translation": "脱水食品 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfElectricalWire",
+    "original": "Pack of Electrical Wire",
+    "translation": "电线 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfFirefighterAxes",
+    "original": "Pack of Firefighter Axes",
+    "translation": "消防斧 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfGlue",
+    "original": "Pack of Glue",
+    "translation": "胶水 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfHatchets",
+    "original": "Pack of Hatchets",
+    "translation": "单手斧 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfIronBars",
+    "original": "Pack of Iron Bars",
+    "translation": "铁条 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfIronPipes",
+    "original": "Pack of Iron Pipes",
+    "translation": "金属管 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfKatanas",
+    "original": "Pack of Katanas",
+    "translation": "武士刀 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfLard",
+    "original": "Pack of Lard",
+    "translation": "猪油 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfLighters",
+    "original": "Pack of Lighters",
+    "translation": "打火机 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfMargarine",
+    "original": "Pack of Margarine",
+    "translation": "人造黄油 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfMatches",
+    "original": "Pack of Matches",
+    "translation": "火柴 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfOliveOil",
+    "original": "Pack of Olive Oil ",
+    "translation": "橄榄油 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfPainkillers",
+    "original": "Pack of Painkillers",
+    "translation": "止痛药 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfPlanks",
+    "original": "Pack of Planks",
+    "translation": "木板 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfRamen",
+    "original": "Pack of Dry Ramen Noodles",
+    "translation": "方便面 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfSalt",
+    "original": "Pack of Salt",
+    "translation": "食盐 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfScrapElectronics",
+    "original": "Pack of Scrap Electronics",
+    "translation": "电子废料 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfShotgunShellCartons",
+    "original": "Pack of Shotgun Shell Cartons",
+    "translation": "霰弹枪子弹箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfSleepingPills",
+    "original": "Pack of Sleeping Pills",
+    "translation": "安眠药 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfSmallSteelSheets",
+    "original": "Pack of Steel Sheets - Small",
+    "translation": "小金属板 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfSteelBars",
+    "original": "Pack of Steel Bars",
+    "translation": "钢条 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfSteelRods",
+    "original": "Pack of Steel Rods",
+    "translation": "金属棒 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfSteelSheets",
+    "original": "Pack of Steel Sheets",
+    "translation": "金属板 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfTea",
+    "original": "Pack of Tea",
+    "translation": "茶叶 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfVegetableOil",
+    "original": "Pack of Vegetable Oil",
+    "translation": "植物油 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfWoodAxes",
+    "original": "Pack of Wood Axes",
+    "translation": "伐木斧 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfWoodGlue",
+    "original": "Pack of Wood Glue",
+    "translation": "木胶 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PackOfYeast",
+    "original": "Pack of Yeast",
+    "translation": "酵母 (箱装)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOf223Cartons",
+    "original": "Make Pack Of223 Cartons",
+    "translation": "打包.223子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOf308Cartons",
+    "original": "Make Pack Of308 Cartons",
+    "translation": "打包.308子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOf38Cartons",
+    "original": "Make Pack Of38 Cartons",
+    "translation": "打包.38子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOf44Cartons",
+    "original": "Make Pack Of44 Cartons",
+    "translation": "打包.44子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOf45Cartons",
+    "original": "Make Pack Of45 Cartons",
+    "translation": "打包.45子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOf556Cartons",
+    "original": "Make Pack Of556 Cartons",
+    "translation": "打包5.56mm子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOf9mmCartons",
+    "original": "Make Pack Of9mm Cartons",
+    "translation": "打包9mm子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfAlcoholBottles",
+    "original": "Make Pack Of Alcohol Bottles",
+    "translation": "打包酒精瓶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfAlcoholWipes",
+    "original": "Make Pack Of Alcohol Wipes",
+    "translation": "打包酒精湿巾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfBaseballBats",
+    "original": "Make Pack Of Baseball Bats",
+    "translation": "打包棒球棒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfBaseballBatsMetal",
+    "original": "Make Pack Of Baseball Bats Metal",
+    "translation": "打包金属棒球棒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfBetaBlockers",
+    "original": "Make Pack Of Beta Blockers",
+    "translation": "打包β-阻断剂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfCaffeinePills",
+    "original": "Make Pack Of Caffeine Pills",
+    "translation": "打包维生素",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfCrisps",
+    "original": "Make Pack Of Crisps",
+    "translation": "打包薯片",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfCrowbars",
+    "original": "Make Pack Of Crowbars",
+    "translation": "打包撬棍",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfDriedFoodstuff",
+    "original": "Make Pack Of Dried Foodstuff",
+    "translation": "打包脱水食品",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfElectricalWire",
+    "original": "Make Pack Of Electrical Wire",
+    "translation": "打包电线",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfFirefighterAxes",
+    "original": "Make Pack Of Firefighter Axes",
+    "translation": "打包消防斧",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfGlue",
+    "original": "Make Pack Of Glue",
+    "translation": "打包胶水",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfHatchets",
+    "original": "Make Pack Of Hatchets",
+    "translation": "打包单手斧",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfIronBars",
+    "original": "Make Pack Of Iron Bars",
+    "translation": "打包铁条",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfIronPipes",
+    "original": "Make Pack Of Iron Pipes",
+    "translation": "打包金属管",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfKatanas",
+    "original": "Make Pack Of Katanas",
+    "translation": "打包武士刀",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfLard",
+    "original": "Make Pack Of Lard",
+    "translation": "打包猪油",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfLighters",
+    "original": "Make Pack Of Lighters",
+    "translation": "打包打火机",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfMargarine",
+    "original": "Make Pack Of Margarine",
+    "translation": "打包人造黄油",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfMatches",
+    "original": "Make Pack Of Matches",
+    "translation": "打包火柴",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfOliveOil",
+    "original": "Make Pack Of Olive Oil",
+    "translation": "打包橄榄油",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfPainkillers",
+    "original": "Make Pack Of Painkillers",
+    "translation": "打包止痛药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfPlanks",
+    "original": "Make Pack Of Planks",
+    "translation": "打包木板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfRamen",
+    "original": "Make Pack Of Ramen",
+    "translation": "打包方便面",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfSalt",
+    "original": "Make Pack Of Salt",
+    "translation": "打包食盐",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfScrapElectronics",
+    "original": "Make Pack Of Scrap Electronics",
+    "translation": "打包电子废料",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfShotgunShellCartons",
+    "original": "Make Pack Of Shotgun Shell Cartons",
+    "translation": "打包霰弹枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfSleepingPills",
+    "original": "Make Pack Of Sleeping Pills",
+    "translation": "打包安眠药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfSmallSteelSheets",
+    "original": "Make Pack Of Small Steel Sheets",
+    "translation": "打包小金属板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfSteelBars",
+    "original": "Make Pack Of Steel Bars",
+    "translation": "打包钢条",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfSteelRods",
+    "original": "Make Pack Of Steel Rods",
+    "translation": "打包金属棒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfSteelSheets",
+    "original": "Make Pack Of Steel Sheets",
+    "translation": "打包金属板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfTea",
+    "original": "Make Pack Of Tea",
+    "translation": "打包茶叶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfVegetableOil",
+    "original": "Make Pack Of Vegetable Oil",
+    "translation": "打包植物油",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfWoodAxes",
+    "original": "Make Pack Of Wood Axes",
+    "translation": "打包伐木斧",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfWoodGlue",
+    "original": "Make Pack Of Wood Glue",
+    "translation": "打包木胶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakePackOfYeast",
+    "original": "Make Pack Of Yeast",
+    "translation": "打包酵母",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOf223Cartons",
+    "original": "Open Pack Of223 Cartons",
+    "translation": "拆包.223子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOf308Cartons",
+    "original": "Open Pack Of308 Cartons",
+    "translation": "拆包.308子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOf38Cartons",
+    "original": "Open Pack Of38 Cartons",
+    "translation": "拆包.38子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOf44Cartons",
+    "original": "Open Pack Of44 Cartons",
+    "translation": "拆包.44子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOf45Cartons",
+    "original": "Open Pack Of45 Cartons",
+    "translation": "拆包.45子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOf556Cartons",
+    "original": "Open Pack Of556 Cartons",
+    "translation": "拆包5.56mm子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOf9mmCartons",
+    "original": "Open Pack Of9mm Cartons",
+    "translation": "拆包9mm子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfAlcoholBottles",
+    "original": "Open Pack Of Alcohol Bottles",
+    "translation": "拆包酒精瓶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfAlcoholWipes",
+    "original": "Open Pack Of Alcohol Wipes",
+    "translation": "拆包酒精湿巾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfBaseballBats",
+    "original": "Open Pack Of Baseball Bats",
+    "translation": "拆包棒球棒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfBaseballBatsMetal",
+    "original": "Open Pack Of Baseball Bats Metal",
+    "translation": "拆包金属棒球棒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfBetaBlockers",
+    "original": "Open Pack Of Beta Blockers",
+    "translation": "拆包β-阻断剂",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfCaffeinePills",
+    "original": "Open Pack Of Caffeine Pills",
+    "translation": "拆包维生素",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfCrisps",
+    "original": "Open Pack Of Crisps",
+    "translation": "拆包薯片",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfCrowbars",
+    "original": "Open Pack Of Crowbars",
+    "translation": "拆包撬棍",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfDriedFoodstuff",
+    "original": "Open Pack Of Dried Foodstuff",
+    "translation": "拆包脱水食品",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfElectricalWire",
+    "original": "Open Pack Of Electrical Wire",
+    "translation": "拆包电线",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfFirefighterAxes",
+    "original": "Open Pack Of Firefighter Axes",
+    "translation": "拆包消防斧",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfGlue",
+    "original": "Open Pack Of Glue",
+    "translation": "拆包胶水",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfHatchets",
+    "original": "Open Pack Of Hatchets",
+    "translation": "拆包单手斧",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfIronBars",
+    "original": "Open Pack Of Iron Bars",
+    "translation": "拆包铁条",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfIronPipes",
+    "original": "Open Pack Of Iron Pipes",
+    "translation": "拆包金属管",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfKatanas",
+    "original": "Open Pack Of Katanas",
+    "translation": "拆包武士刀",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfLard",
+    "original": "Open Pack Of Lard",
+    "translation": "拆包猪油",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfLighters",
+    "original": "Open Pack Of Lighters",
+    "translation": "拆包打火机",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfMargarine",
+    "original": "Open Pack Of Margarine",
+    "translation": "拆包人造黄油",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfMatches",
+    "original": "Open Pack Of Matches",
+    "translation": "拆包火柴",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfOliveOil",
+    "original": "Open Pack Of Olive Oil",
+    "translation": "拆包橄榄油",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfPainkillers",
+    "original": "Open Pack Of Painkillers",
+    "translation": "拆包止痛药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfPlanks",
+    "original": "Open Pack Of Planks",
+    "translation": "拆包木板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfRamen",
+    "original": "Open Pack Of Ramen",
+    "translation": "拆包方便面",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfSalt",
+    "original": "Open Pack Of Salt",
+    "translation": "拆包食盐",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfScrapElectronics",
+    "original": "Open Pack Of Scrap Electronics",
+    "translation": "拆包电子废料",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfShotgunShellCartons",
+    "original": "Open Pack Of Shotgun Shell Cartons",
+    "translation": "拆包霰弹枪子弹",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfSleepingPills",
+    "original": "Open Pack Of Sleeping Pills",
+    "translation": "拆包安眠药",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfSmallSteelSheets",
+    "original": "Open Pack Of Small Steel Sheets",
+    "translation": "拆包小金属板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfSteelBars",
+    "original": "Open Pack Of Steel Bars",
+    "translation": "拆包钢条",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfSteelRods",
+    "original": "Open Pack Of Steel Rods",
+    "translation": "拆包金属棒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfSteelSheets",
+    "original": "Open Pack Of Steel Sheets",
+    "translation": "拆包金属板",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfTea",
+    "original": "Open Pack Of Tea",
+    "translation": "拆包茶叶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfVegetableOil",
+    "original": "Open Pack Of Vegetable Oil",
+    "translation": "拆包植物油",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfWoodAxes",
+    "original": "Open Pack Of Wood Axes",
+    "translation": "拆包伐木斧",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfWoodGlue",
+    "original": "Open Pack Of Wood Glue",
+    "translation": "拆包木胶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenPackOfYeast",
+    "original": "Open Pack Of Yeast",
+    "translation": "拆包酵母",
+    "stage": 1
+  }
+]

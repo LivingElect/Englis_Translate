@@ -1,0 +1,446 @@
+[
+  {
+    "key": "ContextMenu_RandomAirdrops_UseFlare",
+    "original": "Use Flare",
+    "translation": "使用信号弹",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_ArrivalTime",
+    "original": "ETA is approximately 60 minutes.",
+    "translation": "预计到达时间约60分钟",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Intro_Alpha_1",
+    "original": "Alpha here. Ready to provide situational update. Over.",
+    "translation": "阿尔法呼叫。准备提供情况更新。完毕。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Intro_Alpha_2",
+    "original": "This is Alpha. Prepared to issue report details. Over.",
+    "translation": "这里是阿尔法。准备发送详细报告。完毕。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Intro_Alpha_3",
+    "original": "Alpha standing by. Ready for the situation assessment. Over.",
+    "translation": "阿尔法待命。准备进行形势评估。完毕。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Intro_Alpha_4",
+    "original": "Alpha reporting in. Set to deliver intel. Over.",
+    "translation": "阿尔法报告。准备传送情报。完毕。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Intro_Bravo_1",
+    "original": "Bravo here. Ready to deliver the report. Over.",
+    "translation": "布拉沃呼叫。准备发送报告。完毕。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Intro_Bravo_2",
+    "original": "This is Bravo. Prepared for transmission of the details. Over.",
+    "translation": "这里是布拉沃。准备传输详细信息。完毕。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Intro_Bravo_3",
+    "original": "Bravo standing by. Finalizing report now. Over.",
+    "translation": "布拉沃待命。正在完善报告。完毕。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Intro_Bravo_4",
+    "original": "Bravo reporting in. Report is ready for dispatch. Over.",
+    "translation": "布拉沃报告。报告已准备好发送。完毕。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Intro_Charlie_1",
+    "original": "Charlie here. Over.",
+    "translation": "查理呼叫。完毕。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Intro_Charlie_2",
+    "original": "Hey, it's Charlie. I'm all set to drop some info. Over.",
+    "translation": "嘿，我是查理。我已准备好发布信息。完毕。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Intro_Charlie_3",
+    "original": "Charlie on the line, report’s good to go. Over.",
+    "translation": "查理在线，报告已就绪。完毕。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Intro_Charlie_4",
+    "original": "Charlie reporting in. Everything’s ready to roll. Over.",
+    "translation": "查理报告。一切准备就绪。完毕。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Message_1",
+    "original": "Airdrop is going to be dropped",
+    "translation": "空投即将开始",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Message_2",
+    "original": "Airdrop is ready to be delivered",
+    "translation": "空投准备就绪",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Message_3",
+    "original": "Airdrop is en route",
+    "translation": "空投正在途中",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Message_4",
+    "original": "The airdrop will land shortly",
+    "translation": "空投即将着陆",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Outro_Alpha_1",
+    "original": "Alpha out. Maintain operational readiness. Over.",
+    "translation": "阿尔法结束通话。继续保持战备状态。完毕。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Outro_Alpha_2",
+    "original": "This is Alpha signing off. Continue to uphold mission integrity. Over.",
+    "translation": "阿尔法结束通话。继续执行任务指令。完毕。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Outro_Alpha_3",
+    "original": "Alpha clear. Ensure situational awareness at all times. Over.",
+    "translation": "阿尔法结束通话。始终保持战场态势感知。完毕。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Outro_Alpha_4",
+    "original": "Alpha signing off. Stay vigilant and proceed with caution. Over.",
+    "translation": "阿尔法结束通话。保持警惕谨慎行动。完毕。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Outro_Bravo_1",
+    "original": "Bravo out. Maintain focus and discipline in all tasks. Over.",
+    "translation": "布拉沃结束通话。继续专注严谨执行任务。完毕。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Outro_Bravo_2",
+    "original": "This is Bravo signing off. Remain alert and prepared. Over.",
+    "translation": "这里是布拉沃结束通话。保持警觉并做好战斗准备。完毕。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Outro_Bravo_3",
+    "original": "Bravo clear. Continue to operate with precision and integrity. Over.",
+    "translation": "布拉沃结束通话。继续精准可靠地执行任务。完毕。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Outro_Bravo_4",
+    "original": "Bravo signing off. Uphold safety and teamwork in all endeavors. Over.",
+    "translation": "布拉沃结束通话。在所有行动中确保安全与协作。完毕。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Outro_Charlie_1",
+    "original": "Charlie out. Proceed with diligence and professionalism. Over.",
+    "translation": "查理结束通话。请继续认真专业地执行任务。完毕。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Outro_Charlie_2",
+    "original": "This is Charlie signing off. Maintain focus and ensure communication. Over.",
+    "translation": "这里是查理结束通话。保持注意力并确保通讯畅通。完毕。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Outro_Charlie_3",
+    "original": "Charlie clear. Continue to prioritize objectives and safety. Over.",
+    "translation": "查理结束通话。继续优先处理目标和保障安全。完毕。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AirdropRadio_Outro_Charlie_4",
+    "original": "Charlie signing off. Stay committed to mission success. Over.",
+    "translation": "查理结束通话。请持续致力于任务成功。完毕。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Airdrop_Direction_East",
+    "original": "east",
+    "translation": "东方",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Airdrop_Direction_North",
+    "original": "north",
+    "translation": "北方",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Airdrop_Direction_NorthEast",
+    "original": "northeast",
+    "translation": "东北方",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Airdrop_Direction_NorthWest",
+    "original": "northwest",
+    "translation": "西北方",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Airdrop_Direction_South",
+    "original": "south",
+    "translation": "南方",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Airdrop_Direction_SouthEast",
+    "original": "southeast",
+    "translation": "东南方",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Airdrop_Direction_SouthWest",
+    "original": "southwest",
+    "translation": "西南方",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Airdrop_Direction_West",
+    "original": "west",
+    "translation": "西方",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Airdrop_Name_Brandenburg",
+    "original": "in Brandenburg",
+    "translation": "在勃兰登堡",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Airdrop_Name_Dixie",
+    "original": "in Dixie",
+    "translation": "在迪克西",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Airdrop_Name_Echo_Creek",
+    "original": "in Echo Creek",
+    "translation": "在回声溪",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Airdrop_Name_Ekron",
+    "original": "in Ekron",
+    "translation": "在以革伦",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Airdrop_Name_Fallas_Lake",
+    "original": "in Fallas Lake",
+    "translation": "在落日胡",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Airdrop_Name_Irvington",
+    "original": "in Irvington",
+    "translation": "在以革伦",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Airdrop_Name_Louis_Ville",
+    "original": "in Louisville",
+    "translation": "在路易斯维尔",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Airdrop_Name_Louis_Ville_Airport",
+    "original": "in Louisville's airport",
+    "translation": "在路易斯维尔机场",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Airdrop_Name_March_Ridge",
+    "original": "in March Ridge",
+    "translation": "在三月岭",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Airdrop_Name_Muldraugh",
+    "original": "in Muldraugh",
+    "translation": "在马尔德劳",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Airdrop_Name_Riverside",
+    "original": "in Riverside",
+    "translation": "在河畔镇",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Airdrop_Name_Rosewood",
+    "original": "in Rosewood",
+    "translation": "在罗斯伍德",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Airdrop_Name_Valley_Station",
+    "original": "in Valley Station",
+    "translation": "在山谷站",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Airdrop_Name_Water_Treatment_Plant",
+    "original": "in Water Treatment Plant",
+    "translation": "在净水厂",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Airdrop_Name_West_Point",
+    "original": "in West Point",
+    "translation": "在西点镇",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Airdrop_Plane_Seeing",
+    "original": "I see an airplane going somewhere",
+    "translation": "Wow！！！发现一架运输机正在飞往",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomAirdropsASV.SmokeFlare",
+    "original": "Smoke Flare",
+    "translation": "信号棒",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Airdrop",
+    "original": "Air Drop",
+    "translation": "空投",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RandomAirdrops_AirdropConsoleDebug",
+    "original": "Debug Cache",
+    "translation": "调试缓存日志",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RandomAirdrops_AirdropConsoleDebugCoordinates",
+    "original": "Debug Coordinates",
+    "translation": "调试坐标日志",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RandomAirdrops_AirdropConsoleDebugCoordinates_tooltip",
+    "original": "Print console debugging for coordinates airdrops when spawn, disabling that you cannot know in server-console.txt when and where the airdrop spawned.",
+    "translation": "当空投生成时打印坐标调试信息 (禁用此功能将无法通过 server-console.txt 获知空投生成的具体时间和位置)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RandomAirdrops_AirdropConsoleDebug_tooltip",
+    "original": "Print console debugging for cache airdrops.",
+    "translation": "在控制台打印空投缓存调试信息",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RandomAirdrops_AirdropDisableDespawn",
+    "original": "Disable Despawn",
+    "translation": "禁用空投消失",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RandomAirdrops_AirdropDisableDespawn_tooltip",
+    "original": "Removes the despawn in game hours system for airdrops.",
+    "translation": "移除空投的游戏内小时自动消失系统",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RandomAirdrops_AirdropDisableOldDespawn",
+    "original": "Disable Old Despawn",
+    "translation": "禁用旧版消失机制",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RandomAirdrops_AirdropDisableOldDespawn_tooltip",
+    "original": "Disables the despawn all airdrops system when the server/game start.",
+    "translation": "禁用服务器/游戏启动时立即清除所有空投的机制",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RandomAirdrops_AirdropFrequency",
+    "original": "Airdrop Frequency",
+    "translation": "空投生成频率 (强烈建议改成1！！！)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RandomAirdrops_AirdropFrequency_tooltip",
+    "original": "Chance to spawn any airdrop every in game hour. Spawns only once a day.",
+    "translation": "每小时生成空投的概率 (每天最多触发一次) ！！！",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RandomAirdrops_AirdropRemovalTimer",
+    "original": "Airdrop Removal Time",
+    "translation": "空投移除时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RandomAirdrops_AirdropRemovalTimer_tooltip",
+    "original": "In game hours until airdrop despawn",
+    "translation": "空投在游戏中存在的小时数 (超过后自动消失) ，用于模拟抢空投，提高紧迫性。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RandomAirdrops_AirdropTickCheck",
+    "original": "Airdrop Chunk Check Tick",
+    "translation": "空投区块检查间隔",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RandomAirdrops_AirdropTickCheck_tooltip",
+    "original": "This is the most performance important variable, impacts in how many ticks the server will WAIT to check player in area to spawn/olddespawn the airdrop (the airdrop doesnt spawn if player is not rendering it).",
+    "translation": "最重要的性能参数，影响服务器每隔多少tick检测玩家是否处于空投区域 (若玩家未渲染该区域则不会生成/保留空投) 默认即可。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RandomAirdrops_DefaultAirdropCoordinates",
+    "original": "Using Default Airdrop Coordinates",
+    "translation": " (萌新不要取消)使用默认空投坐标",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RandomAirdrops_DefaultAirdropCoordinates_tooltip",
+    "original": "If enabled - mod will use default coordinates table; <br> If disabled - it will use AirdropPosition.ini in lua folder of Zomboid. <BR> How to make custom spawn locations - read in mod description.",
+    "translation": "启用后 - 模组将使用默认坐标表；<br>禁用后 - 将使用 Zomboid lua 文件夹中的 AirdropPosition.ini 文件。<BR>如何创建自定义生成位置 - 请阅读模组说明。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RandomAirdrops_DefaultAirdropLootTable",
+    "original": "Using Default Airdrop Loot Table",
+    "translation": " (萌新不要取消)使用默认空投战利品表",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RandomAirdrops_DefaultAirdropLootTable_tooltip",
+    "original": "If enabled - mod will use default loot table; <br> If disabled - it will use AirdropLootTable.ini in lua folder of Zomboid. <BR> How to make custom loot table - read in mod description.",
+    "translation": "启用后 - 模组将使用默认战利品表；<br>禁用后 - 将使用 Zomboid lua 文件夹中的 AirdropLootTable.ini 文件。<BR>如何创建自定义战利品表 - 请阅读模组说明。",
+    "stage": 1
+  }
+]

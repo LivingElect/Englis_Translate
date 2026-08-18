@@ -1,0 +1,62 @@
+[
+  {
+    "key": "ContextMenu_P4Decoholic_AdjustPosition",
+    "original": "Adjust item position",
+    "translation": "调整物品位置",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4Decoholic_ChangeOverlay",
+    "original": "Change furniture display",
+    "translation": "更改家具显示",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4Decoholic_Default",
+    "original": "Default",
+    "translation": "默认",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4Decoholic_Empty",
+    "original": "Always Empty",
+    "translation": "总是空的",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4Decoholic_Options_OffsetRange_Name",
+    "original": "Offset Range",
+    "translation": "偏移范围",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4Decoholic_Options_OffsetRange_Tooltip",
+    "original": "You can extend the item's position offset range to span from negative to positive values.",
+    "translation": "你可以把项目的位置偏移范围扩展为从负值到正值.",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4Decoholic_Select",
+    "original": "Select",
+    "translation": "选择",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_P4Decoholic_EnableAdjustPosition",
+    "original": "======Original Text Missing====",
+    "translation": "启用调整物品位置",
+    "stage": 2
+  },
+  {
+    "key": "Sandbox_P4Decoholic_EnableAdjustPosition_tooltip",
+    "original": "======Original Text Missing====",
+    "translation": "启用调整物品位置功能. (Decoholic)",
+    "stage": 2
+  },
+  {
+    "key": "UI_P4Decoholic_Rotate",
+    "original": "======Original Text Missing====",
+    "translation": "* 更改旋转 (R) 会清除当前值.",
+    "stage": 2
+  }
+]

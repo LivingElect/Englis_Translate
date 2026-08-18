@@ -1,0 +1,2150 @@
+[
+  {
+    "key": "Fluid_Container_Aperol",
+    "original": "Aperol Bottle",
+    "translation": "阿佩罗酒瓶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_Bailey",
+    "original": "Bailey's Bottle",
+    "translation": "百利甜酒瓶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_BeerGlass",
+    "original": "Beer Glass",
+    "translation": "啤酒杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_BlueishColaGlass",
+    "original": "Blueish Cola Glass",
+    "translation": "淡蓝色可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_Bols",
+    "original": "Bols Bottle",
+    "translation": "波尔斯酒瓶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_BootGlass",
+    "original": "Boot Glass",
+    "translation": "靴形啤酒杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_Bundaberg",
+    "original": "Bundaberg Bottle",
+    "translation": "宾得宝饮料瓶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_Cachaca",
+    "original": "Cachaca Bottle",
+    "translation": "卡沙萨酒瓶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_CapriSunPouch",
+    "original": "CapriSun Pouch",
+    "translation": "果倍爽袋装饮料",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_Chalice",
+    "original": "Chalice",
+    "translation": "高脚杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_ChampagneGlass",
+    "original": "Champagne Glass",
+    "translation": "香槟杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_ChampagneWithSlice",
+    "original": "Champagne Glass with Slice",
+    "translation": "香槟杯 (带切片)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_ChampagneWithStraw",
+    "original": "Champagne Glass with Straw",
+    "translation": "香槟杯 (带吸管)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_CherryColaGlass",
+    "original": "Cherry Cola Glass",
+    "translation": "樱桃可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_ColaBottle",
+    "original": "Cola Bottle",
+    "translation": "可乐瓶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_ColaGlass",
+    "original": "Cola Glass",
+    "translation": "可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_CoupeGlass",
+    "original": "Coupe Glass",
+    "translation": "蝶形杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_CoupeWithIcecubes",
+    "original": "Coupe Glass with Ice",
+    "translation": "蝶形杯 (带冰块)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_CoupeWithSkewer",
+    "original": "Coupe Glass with Skewer",
+    "translation": "蝶形杯 (带签)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_CyanColaGlass",
+    "original": "Cyan Cola Glass",
+    "translation": "青色可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_DarkColaGlass",
+    "original": "Dark Cola Glass",
+    "translation": "深色可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_Fireball",
+    "original": "Fireball Bottle",
+    "translation": "火球酒瓶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_FluidTintTumbler",
+    "original": "Glass Cup",
+    "translation": "玻璃杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_GatoradeBottle",
+    "original": "Gatorade Bottle",
+    "translation": "佳得乐饮料瓶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_GreenColaGlass",
+    "original": "Green Cola Glass",
+    "translation": "绿色可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_Hennessy",
+    "original": "Hennessy Bottle",
+    "translation": "轩尼诗干邑酒瓶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_HurricaneGlass",
+    "original": "Hurricane Glass",
+    "translation": "飓风杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_HurricaneWithSlice",
+    "original": "Hurricane Glass with Slice",
+    "translation": "飓风杯 (带柠檬片)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_HurricaneWithUmbrella",
+    "original": "Hurricane Glass with Umbrella",
+    "translation": "飓风杯 (带伞饰)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_IceColaGlass",
+    "original": "Ice White Cola Glass",
+    "translation": "冰白色可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_IceWine",
+    "original": "IceWine Bottle",
+    "translation": "冰酒酒瓶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_Jeagermeister",
+    "original": "Jeagermeister Bottle",
+    "translation": "野格酒瓶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_Kvass",
+    "original": "Kvass Bottle",
+    "translation": "格瓦斯瓶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_LemonColaGlass",
+    "original": "Lemon Cola Glass",
+    "translation": "柠檬可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_MargaritaGlass",
+    "original": "Margarita Glass",
+    "translation": "玛格丽特杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_MargaritaWithStraw",
+    "original": "Margarita Glass with Straw",
+    "translation": "玛格丽特杯 (带吸管)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_MargaritaWithUmbrella",
+    "original": "Margarita Glass with Umbrella",
+    "translation": "玛格丽特杯 (带伞饰)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_MartiniGlass",
+    "original": "Martini Glass",
+    "translation": "马提尼杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_MartiniWithIcecubes",
+    "original": "Martini Glass with Ice",
+    "translation": "马提尼杯 (带冰块)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_MartiniWithSkewer",
+    "original": "Martini Glass with Skewer",
+    "translation": "马提尼杯 (带签)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_MilkshakeGlass",
+    "original": "Milkshake Glass",
+    "translation": "奶昔杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_MilkshakeGlassWithStraw",
+    "original": "Milkshake Glass with Straw",
+    "translation": "奶昔杯 (带吸管)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_MonsterCan",
+    "original": "Monster Can",
+    "translation": "魔爪饮料罐",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_Moonshine",
+    "original": "Moonshine Bottle",
+    "translation": "月光酒酒瓶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_Mouthwash",
+    "original": "Mouthwash",
+    "translation": "漱口水",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_MulledWine",
+    "original": "Mulled Wine Bottle",
+    "translation": "热红酒酒瓶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_OrangeColaGlass",
+    "original": "Orange Cola Glass",
+    "translation": "桔色可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_Ouzo",
+    "original": "Ouzo Bottle",
+    "translation": "乌佐酒瓶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_PinkColaGlass",
+    "original": "Pink Cola Glass",
+    "translation": "粉色可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_Pitcher",
+    "original": "Pitcher",
+    "translation": "酒壶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_PitcherKool",
+    "original": "Pitcher but Kool",
+    "translation": "酷炫酒壶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_PurpleColaGlass",
+    "original": "Purple Cola Glass",
+    "translation": "紫色可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_RainbowColaGlass",
+    "original": "Rainbow Cola Glass",
+    "translation": "彩虹可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_RedColaGlass",
+    "original": "Red Cola Glass",
+    "translation": "红色可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_RedbullCan",
+    "original": "Redbull Can",
+    "translation": "红牛饮料罐",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_RockGlass",
+    "original": "Rock Glass",
+    "translation": "古典杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_RocksWithIcecubes",
+    "original": "Rocks Glass with Ice",
+    "translation": "古典杯 (带冰块)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_RocksWithSkewer",
+    "original": "Rocks Glass with Skewer",
+    "translation": "古典杯 (带签)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_RosaColaGlass",
+    "original": "Rosa Cola Glass",
+    "translation": "玫瑰可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_Sake",
+    "original": "Sake Bottle",
+    "translation": "清酒瓶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_Sambuca",
+    "original": "Sambuca Bottle",
+    "translation": "桑布卡酒瓶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_SchnappsMint",
+    "original": "Schnapps Mint Bottle",
+    "translation": "薄荷力娇酒瓶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_SchnappsSigma",
+    "original": "Schnapps Sigma Bottle",
+    "translation": "瓜拉纳青柠力娇酒瓶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_ShotGlass",
+    "original": "Shot Glass",
+    "translation": "烈酒杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_Soju",
+    "original": "Soju Bottle",
+    "translation": "烧酒杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_SunnyD",
+    "original": "SunnyD Bottle",
+    "translation": "阳光每日饮料瓶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_Sunset",
+    "original": "Sunset Sarsaparilla Bottle",
+    "translation": "夕阳沙士酒瓶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_SyrupBottle",
+    "original": "Syrup Bottle",
+    "translation": "糖浆瓶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_TeaStraw",
+    "original": "Teacup with Straw",
+    "translation": "茶杯 (带吸管)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_TeaUmbrella",
+    "original": "Teacup with Umbrella",
+    "translation": "茶杯 (带伞饰)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_Tonic",
+    "original": "Tonic Waterbottle",
+    "translation": "汤力水瓶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_TumblerStraw",
+    "original": "Tumbler with Straw",
+    "translation": "玻璃杯 (带吸管)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_TumblerUmbrella",
+    "original": "Tumbler with Umbrella",
+    "translation": "玻璃杯 (带伞饰)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_WineStraw",
+    "original": "Wineglass with Straw",
+    "translation": "红酒杯 (带吸管)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_WineUmbrella",
+    "original": "Wineglass with Umbrella",
+    "translation": "红酒杯 (带伞饰)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Container_YellowColaGlass",
+    "original": "Yellow Cola Glass",
+    "translation": "黄色可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Aperol",
+    "original": "Aperol",
+    "translation": "阿佩罗酒",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Apple_Fizz",
+    "original": "Apple Fizz",
+    "translation": "苹果菲士",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Apple_Jack",
+    "original": "Apple Jack",
+    "translation": "苹果酒",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Apple_Mead",
+    "original": "Apple Mead",
+    "translation": "苹果蜜酒",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Appletini",
+    "original": "Appletini",
+    "translation": "苹果提尼",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Aviation",
+    "original": "Aviation",
+    "translation": "飞行",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_B52",
+    "original": "B52",
+    "translation": "B52轰炸机",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Baileys",
+    "original": "Baileys Irish Cream",
+    "translation": "百利甜爱尔兰奶油酒",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_BayBreeze",
+    "original": "Bay Breeze",
+    "translation": "海湾清风",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_BeesKnees",
+    "original": "Bee's Knees",
+    "translation": "蜂之膝",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Bellini",
+    "original": "Bellini",
+    "translation": "贝利尼酒",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Berry_Chocolate_Shake",
+    "original": "Berry Chocolate Shake",
+    "translation": "莓果巧克力奶昔",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_BlackOut",
+    "original": "Black Out",
+    "translation": "黑蒙",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Black_Russian",
+    "original": "Black Russian",
+    "translation": "黑俄罗斯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_BloodyMary",
+    "original": "Bloody Mary",
+    "translation": "血腥玛丽",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Blue_Lagoon",
+    "original": "Blue Lagoon",
+    "translation": "马耳他蓝湖",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Blueberry_Lime_Fizz",
+    "original": "Blueberry Lime Fizz",
+    "translation": "蓝莓酸橙菲士",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Bols",
+    "original": "Bols Triple-Sec",
+    "translation": "白橙皮",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Bubblegum_Bliss",
+    "original": "Bubblegum Bliss",
+    "translation": "泡泡糖极乐",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Bubbly_Surprise",
+    "original": "Bubbly Surprise",
+    "translation": "惊喜香槟",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Buzzing_Berry",
+    "original": "Buzzing Berry",
+    "translation": "兴奋莓果",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Cachaca",
+    "original": "Cachaça",
+    "translation": "卡萨莎",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Caipirinha",
+    "original": "Caipirinha",
+    "translation": "凯匹林纳",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_CapeCodder",
+    "original": "Cape Codder",
+    "translation": "鳕鱼角",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_CapriSun_FruitPunch",
+    "original": "Capri Sun Fruit Punch",
+    "translation": "果倍爽 (水果宾治)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_CapriSun_Orange",
+    "original": "Capri Sun Orange",
+    "translation": "果倍爽 (橙味)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_CapriSun_PacificCooler",
+    "original": "Capri Sun Pacific Cooler",
+    "translation": "果倍爽 (太平洋酷饮)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_ChocolateMilkshake",
+    "original": "Chocolate Milkshake",
+    "translation": "巧克力奶昔",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_ChocolateSyrup",
+    "original": "Chocolate Syrup",
+    "translation": "巧克力糖浆",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Chocolate_Orange_Bliss",
+    "original": "Chocolate Orange Bliss",
+    "translation": "巧克力橙子极乐",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Chocolate_Sweetheart",
+    "original": "Chocolate Sweetheart",
+    "translation": "巧克力甜心",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Citrus_Berry_Mix",
+    "original": "Citrus Berry Mix",
+    "translation": "柑橘浆果",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Cognac",
+    "original": "Cognac",
+    "translation": "干邑",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Cosmopolitan",
+    "original": "Cosmopolitan",
+    "translation": "大都会\"",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Cranberry_Spark",
+    "original": "Cranberry Spark",
+    "translation": "蔓越莓火花",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_CubaLibre",
+    "original": "Cuba Libre",
+    "translation": "自由古巴",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Dragonbreath",
+    "original": "Dragonbreath",
+    "translation": "龙息",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_DummyFluid1",
+    "original": "Dummy Fluid",
+    "translation": "代替液",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_EnergyDrink",
+    "original": "Energy Drink",
+    "translation": "能量饮料",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Espresso_Martini",
+    "original": "Espresso Martini",
+    "translation": "咖啡马提尼",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Fireball",
+    "original": "Fireball Whiskey",
+    "translation": "火球威士",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_French_75",
+    "original": "French 75",
+    "translation": "法兰西75\"",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Gatorade_Cool_Blue",
+    "original": "Gatorade Cool Blue",
+    "translation": "佳得乐 (冰蓝)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Gatorade_Fruit_Punch",
+    "original": "Gatorade Fruit Punch",
+    "translation": "佳得乐 (水果宾治)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Gatorade_Lemon-Lime",
+    "original": "Gatorade Lemon Lime",
+    "translation": "佳得乐 (柠檬酸橙)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Gatorade_Orange",
+    "original": "Gatorade Orange",
+    "translation": "佳得乐 (柑橘)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Gatorwine",
+    "original": "Gatorwine",
+    "translation": "佳得乐干红",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_GinAndTonic",
+    "original": "Gin & Tonic",
+    "translation": "金汤力",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Gin_Fizz",
+    "original": "Gin Fizz",
+    "translation": "金菲士",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Ginger_Punch",
+    "original": "Ginger Punch",
+    "translation": "姜汁宾治",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Ginger_Smash",
+    "original": "Ginger Smash",
+    "translation": "姜汁粉碎",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Golden_Ale",
+    "original": "Golden Ale",
+    "translation": "金色艾尔",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Honey_Citrus_Spritz",
+    "original": "Honey Citrus Spritz",
+    "translation": "蜂蜜柑橘斯普瑞兹",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_IceWine",
+    "original": "Ice Wine",
+    "translation": "冰酒",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Iced_Mocha_Mocktail",
+    "original": "Iced Mocha Mocktail",
+    "translation": "冰摩卡无酒精鸡尾酒",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_IrishCoffee",
+    "original": "Irish Coffee",
+    "translation": "爱尔兰咖啡",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_IrishTrashCan",
+    "original": "Irish Trash Can",
+    "translation": "爱尔兰垃圾桶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_JaegerBomb",
+    "original": "Jägerbomb",
+    "translation": "野格炸弹",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Jeagermeister",
+    "original": "Jägermeister",
+    "translation": "野格",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Jungle_Juice",
+    "original": "Jungle Juice",
+    "translation": "丛林果汁",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Kamikaze",
+    "original": "Kamikaze",
+    "translation": "神风",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_KoolAid_Cherry",
+    "original": "Kool-Aid Cherry",
+    "translation": "酷爱 (樱桃)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_KoolAid_Grape",
+    "original": "Kool-Aid Grape",
+    "translation": "酷爱 (葡萄)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_KoolAid_Orange",
+    "original": "Kool-Aid (Orange)",
+    "translation": "酷爱 (柑橘)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_KoolAid_PurplesaurusRex",
+    "original": "Kool-Aid Purplesaurus Rex",
+    "translation": "酷爱 (葡萄霸王龙)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_KoolAid_RockADileRed",
+    "original": "Kool-Aid Rock-a-dile Red",
+    "translation": "酷爱 (摇滚莓果)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_KoolAid_Strawberry",
+    "original": "Kool-Aid Strawberry",
+    "translation": "酷爱 (草莓)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_KoolAid_TropicalPunch",
+    "original": "Kool-Aid Tropical Punch",
+    "translation": "酷爱 (热带宾治)",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Kvass",
+    "original": "Kvass",
+    "translation": "格瓦斯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Lemon_Tea_Cooler",
+    "original": "Lemon Tea Cooler",
+    "translation": "冰凉柠檬茶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_LongIslandIcedTea",
+    "original": "Long Island Iced Tea",
+    "translation": "长岛冰茶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Mai_Tai",
+    "original": "Mai Tai",
+    "translation": "迈泰",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Manhattan",
+    "original": "Manhattan",
+    "translation": "曼哈顿",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Margarita",
+    "original": "Margarita",
+    "translation": "玛格丽特",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Martini",
+    "original": "Martini",
+    "translation": "马提尼",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Mimosa",
+    "original": "Mimosa",
+    "translation": "含羞草",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Mocha_Fusion",
+    "original": "Mocha Fusion",
+    "translation": "融合摩卡",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Mojito",
+    "original": "Mojito",
+    "translation": "莫吉托",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Moonshine",
+    "original": "Moonshine",
+    "translation": "月光酒",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Mouthwash",
+    "original": "Mint Mouthwash",
+    "translation": "薄荷漱口水",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_MulledWine",
+    "original": "Mulled Wine",
+    "translation": "热红酒",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Negroni",
+    "original": "Negroni",
+    "translation": "尼格罗尼",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Old_Fashioned",
+    "original": "Old Fashioned",
+    "translation": "古典",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Orchard_Delight",
+    "original": "Orchard Delight",
+    "translation": "果园乐事",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Ouzo",
+    "original": "Ouzo",
+    "translation": "乌佐",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Painkiller",
+    "original": "Painkiller",
+    "translation": "止痛药",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Pilk",
+    "original": "Pilk",
+    "translation": "脏可乐",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Pina_Colada",
+    "original": "Pina Colada",
+    "translation": "椰林飘香",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Port_Sangria",
+    "original": "Port Sangria",
+    "translation": "波特桑格利亚",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_PumpkinSpiceLatte",
+    "original": "Pumpkin Spice Latte",
+    "translation": "南瓜风味拿铁",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_PumpkinSyrup",
+    "original": "Pumpkin Syrup",
+    "translation": "南瓜糖浆",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Purple_Citrus_Pop",
+    "original": "Purple Citrus Pop",
+    "translation": "紫色柑橘气泡",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Radler",
+    "original": "Radler",
+    "translation": "拉德勒",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_RanchWater",
+    "original": "Ranch Water",
+    "translation": "牧场水",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Root_Beer",
+    "original": "Root Beer",
+    "translation": "根汁汽水",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Rum_Runner",
+    "original": "Rum Runner",
+    "translation": "朗姆使者",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Sake",
+    "original": "Sake",
+    "translation": "清酒",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Sambuca",
+    "original": "Sambuca",
+    "translation": "桑布卡",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Sarsaparilla",
+    "original": "Sarsaparilla",
+    "translation": "沙士",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_SchnappsMint",
+    "original": "Mint Schnapps",
+    "translation": "薄荷力娇酒",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_SchnappsSigma",
+    "original": "Guarana Lime Schnapps",
+    "translation": "瓜拉纳青柠力娇酒",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Screwdriver",
+    "original": "Screwdriver",
+    "translation": "螺丝起子",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_SeaBreeze",
+    "original": "Sea Breeze",
+    "translation": "海风",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_SexOnTheBeach",
+    "original": "Sex on the Beach",
+    "translation": "激情海岸",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Sidecar",
+    "original": "Sidecar",
+    "translation": "边车",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_SlipperyNipple",
+    "original": "Slippery Nipple",
+    "translation": "奶油珊布卡",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Soju",
+    "original": "Soju",
+    "translation": "烧酒",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Spiced_Tea_Spritzer",
+    "original": "Spiced Tea Spritzer",
+    "translation": "茶香斯普利兹",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_StrawberryMilkshake",
+    "original": "Strawberry Milkshake",
+    "translation": "草莓奶昔",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_StrawberrySyrup",
+    "original": "Strawberry Syrup",
+    "translation": "草莓糖浆",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Strawberry_Daiquiri",
+    "original": "Strawberry Daiquiri",
+    "translation": "草莓代基里",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Strawberry_Lemonade_Sparkler",
+    "original": "Strawberry Lemonade Sparkler",
+    "translation": "草莓柠檬汽水",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_SunnyD",
+    "original": "SunnyD",
+    "translation": "阳光每日",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Sunrise_Spritz",
+    "original": "Sunrise Spritz",
+    "translation": "日出斯普利兹",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_TequilaShot",
+    "original": "Tequila Shot",
+    "translation": "龙舌兰烈酒",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Tequila_Sunrise",
+    "original": "Tequila Sunrise",
+    "translation": "龙舌兰日出",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Tonic",
+    "original": "Tonic Water",
+    "translation": "汤力水",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Tropical_Bliss",
+    "original": "Tropical Bliss",
+    "translation": "热带极乐",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Tropical_Cooler",
+    "original": "Tropical Cooler",
+    "translation": "冰凉热带",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_VanillaMilkshake",
+    "original": "Vanilla Milkshake",
+    "translation": "香草奶昔",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Virgin_Bloody_Mary",
+    "original": "Virgin Bloody Mary",
+    "translation": "无酒精血腥玛丽",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Virgin_Cosmo",
+    "original": "Virgin Cosmo",
+    "translation": "无酒精大都会",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Virgin_Margarita",
+    "original": "Virgin Margarita",
+    "translation": "无酒精玛格丽特",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_VodkaRedBull",
+    "original": "Vodka Red Bull",
+    "translation": "伏特加红牛",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_WhiskeyHighball",
+    "original": "Whiskey Highball",
+    "translation": "威士忌高球",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Whiskey_Sour",
+    "original": "Whiskey Sour",
+    "translation": "威士忌酸",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_WhiteOut",
+    "original": "White Out",
+    "translation": "乳白天空",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_White_Lotus_Tea",
+    "original": "White Lotus Tea",
+    "translation": "白莲花茶",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_White_Russian",
+    "original": "White Russian",
+    "translation": "白俄罗斯",
+    "stage": 1
+  },
+  {
+    "key": "Fluid_Name_Zombie",
+    "original": "Zombie",
+    "translation": "僵尸",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.Aperol",
+    "original": "Aperol",
+    "translation": "阿佩罗酒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.Bailey",
+    "original": "Bailey",
+    "translation": "百利甜酒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.BeerGlass",
+    "original": "BeerGlass",
+    "translation": "啤酒杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.BlueishColaGlass",
+    "original": "BlueishColaGlass",
+    "translation": "淡蓝色可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.Bols",
+    "original": "Bols",
+    "translation": "波尔斯酒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.BootGlass",
+    "original": "BootGlass",
+    "translation": "靴形啤酒杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.Bundaberg",
+    "original": "Bundaberg",
+    "translation": "宾得宝",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.Cachaca",
+    "original": "Cachaca",
+    "translation": "卡莎萨",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.CapriSunFruit",
+    "original": "CapriSun Fruit Punch",
+    "translation": "果倍爽袋装饮料",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.CapriSunOrange",
+    "original": "CapriSun Orange",
+    "translation": "果倍爽 (柑桔)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.CapriSunPacific",
+    "original": "CapriSun Pacific Cooler",
+    "translation": "果倍爽太平洋酷饮",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.Chalice",
+    "original": "Chalice",
+    "translation": "高脚杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.ChampagneGlass",
+    "original": "ChampagneGlass",
+    "translation": "香槟杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.ChampagneWithSlice",
+    "original": "ChampagneWithSlice",
+    "translation": "香槟杯 (带切片)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.ChampagneWithStraw",
+    "original": "ChampagneWithStraw",
+    "translation": "香槟杯 (带吸管)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.CherryColaGlass",
+    "original": "CherryColaGlass",
+    "translation": "樱桃可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.CherryJar",
+    "original": "Cherry Jar",
+    "translation": "樱桃罐子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.ChocolateSyrup",
+    "original": "Chocolate Syrup",
+    "translation": "巧克力糖浆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.ColaBottle",
+    "original": "ColaBottle",
+    "translation": "可乐瓶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.ColaGlass",
+    "original": "ColaGlass",
+    "translation": "可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.CoupeGlass",
+    "original": "CoupeGlass",
+    "translation": "蝶形杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.CoupeWithIcecubes",
+    "original": "CoupeWithIcecubes",
+    "translation": "蝶形杯 (带冰块)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.CoupeWithSkewer",
+    "original": "CoupeWithSkewer",
+    "translation": "蝶形杯 (带签)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.CyanColaGlass",
+    "original": "CyanColaGlass",
+    "translation": "青色可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.DarkColaGlass",
+    "original": "DarkColaGlass",
+    "translation": "深色可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.Fireball",
+    "original": "Fireball",
+    "translation": "火球",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.Gatorade",
+    "original": "Gatorade",
+    "translation": "佳得乐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.GatoradeCool-Blue",
+    "original": "Gatorade Cool Blue",
+    "translation": "佳得乐 (冰蓝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.GatoradeFruit-Punch",
+    "original": "Gatorade Fruit Punch",
+    "translation": "佳得乐 (水果宾治)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.GatoradeLemon-Lime",
+    "original": "GatoradeLemon-Lime",
+    "translation": "佳得乐 (柠檬酸橙)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.GatoradeOrange",
+    "original": "Gatorade Orange",
+    "translation": "佳得乐 (柑橘)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.GreenColaGlass",
+    "original": "GreenColaGlass",
+    "translation": "绿色可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.Hennessy",
+    "original": "Hennessy",
+    "translation": "轩尼诗干邑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.HurricaneGlass",
+    "original": "HurricaneGlass",
+    "translation": "飓风杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.HurricaneWithSlice",
+    "original": "HurricaneWithSlice",
+    "translation": "飓风杯 (带切片)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.HurricaneWithUmbrella",
+    "original": "HurricaneWithUmbrella",
+    "translation": "飓风杯 (带伞饰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.IceColaGlass",
+    "original": "IceColaGlass",
+    "translation": "冰白色可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.IceWine",
+    "original": "IceWine",
+    "translation": "冰酒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.Icebag",
+    "original": "Icebag",
+    "translation": "冰袋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.Icecube",
+    "original": "Icecube",
+    "translation": "冰块",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.Icecube_Melted",
+    "original": "Icecube (Melted)",
+    "translation": "冰块 (融化)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.Jeagermeister",
+    "original": "Jeagermeister",
+    "translation": "野格",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.KoolAidPackageCherry",
+    "original": "KoolAid Package Cherry",
+    "translation": "酷爱 (樱桃) (整包)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.KoolAidPackageGrape",
+    "original": "KoolAid Package Grape",
+    "translation": "酷爱 (葡萄) (整包)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.KoolAidPackageOrange",
+    "original": "KoolAid Package Orange",
+    "translation": "酷爱 (柑橘) (整包)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.KoolAidPackagePurple",
+    "original": "KoolAid Package Purplesaurus Rex",
+    "translation": "酷爱 (葡萄霸王龙) (整包)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.KoolAidPackageRock",
+    "original": "KoolAid Package Rock-a-dile Red",
+    "translation": "酷爱 (摇滚莓果) (整包)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.KoolAidPackageStrawberry",
+    "original": "KoolAid Package Strawberry",
+    "translation": "酷爱 (草莓) (整包)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.KoolAidPackageTropical",
+    "original": "KoolAid Package Tropical Punch",
+    "translation": "酷爱 (热带宾治) (整包)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.Kvass",
+    "original": "Kvass",
+    "translation": "格瓦斯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.LemonColaGlass",
+    "original": "LemonColaGlass",
+    "translation": "柠檬可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.LemonSlice",
+    "original": "Lemon Slice",
+    "translation": "柠檬片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.LimeSlice",
+    "original": "Lime Slice",
+    "translation": "酸橙片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.MargaritaGlass",
+    "original": "MargaritaGlass",
+    "translation": "玛格丽特杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.MargaritaWithStraw",
+    "original": "MargaritaWithStraw",
+    "translation": "玛格丽特杯 (带吸管)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.MargaritaWithUmbrella",
+    "original": "MargaritaWithUmbrella",
+    "translation": "玛格丽特杯 (带伞饰)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.MartiniGlass",
+    "original": "MartiniGlass",
+    "translation": "马提尼杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.MartiniWithIcecubes",
+    "original": "MartiniWithIcecubes",
+    "translation": "马提尼杯 (带冰块)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.MartiniWithSkewer",
+    "original": "MartiniWithSkewer",
+    "translation": "马提尼杯 (带签)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.MilkshakeGlass",
+    "original": "MilkshakeGlass",
+    "translation": "奶昔杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.MilkshakeGlassStraw",
+    "original": "MilkshakeGlassStraw",
+    "translation": "奶昔杯 (带吸管)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.MintPackage",
+    "original": "Mint Package",
+    "translation": "薄荷 (整包)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.MonsterBlackCan",
+    "original": "Monster Energy",
+    "translation": "魔爪能量饮料",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.MonsterLocoCan",
+    "original": "Monster Energy Mango Loco",
+    "translation": "魔爪能量饮料 (疯狂芒果)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.MonsterPunchCan",
+    "original": "Monster Energy Pipeline Punch",
+    "translation": "魔爪能量饮料 (热带水果)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.MonsterWhiteCan",
+    "original": "Monster Energy Ultra Zero",
+    "translation": "魔爪能量饮料 (无糖)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.Moonshine",
+    "original": "Moonshine",
+    "translation": "月光酒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.Mouthwash",
+    "original": "Mouthwash",
+    "translation": "漱口水",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.MulledWine",
+    "original": "MulledWine",
+    "translation": "热红酒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.OrangeColaGlass",
+    "original": "OrangeColaGlass",
+    "translation": "橙色可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.OrangeSlice",
+    "original": "Orange Slice",
+    "translation": "橙子片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.Ouzo",
+    "original": "Ouzo",
+    "translation": "乌佐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.PineAppleSlice",
+    "original": "Pineapple Slice",
+    "translation": "菠萝片",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.PinkColaGlass",
+    "original": "PinkColaGlass",
+    "translation": "粉色可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.Pitcher",
+    "original": "Pitcher",
+    "translation": "水壶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.PitcherKool",
+    "original": "PitcherKool",
+    "translation": "酷炫水壶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.PumpkinSyrup",
+    "original": "Pumpkin Syrup",
+    "translation": "南瓜糖浆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.PurpleColaGlass",
+    "original": "PurpleColaGlass",
+    "translation": "紫色可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.RainbowColaGlass",
+    "original": "RainbowColaGlass",
+    "translation": "彩虹可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.RedColaGlass",
+    "original": "RedColaGlass",
+    "translation": "红色可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.RedbullCan",
+    "original": "Redbull Can",
+    "translation": "红牛罐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.RockGlass",
+    "original": "RockGlass",
+    "translation": "岩石杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.RocksWithIcecubes",
+    "original": "RocksWithIcecubes",
+    "translation": "古典杯 (带冰块)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.RocksWithSkewer",
+    "original": "RocksWithSkewer",
+    "translation": "古典杯 (带签)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.RosaColaGlass",
+    "original": "RosaColaGlass",
+    "translation": "玫瑰可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.Sake",
+    "original": "Sake",
+    "translation": "清酒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.Sambuca",
+    "original": "Sambuca",
+    "translation": "桑布卡",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.SchnappsMint",
+    "original": "SchnappsMint",
+    "translation": "薄荷力娇酒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.SchnappsSigma",
+    "original": "SchnappsSigma",
+    "translation": "西格玛力娇酒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.ShotGlass",
+    "original": "ShotGlass",
+    "translation": "烈酒杯",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.Skewer",
+    "original": "Skewer",
+    "translation": "签",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.SkewerPack",
+    "original": "Skewer Package",
+    "translation": "签 (整包)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.Soju",
+    "original": "Soju",
+    "translation": "烧酒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.StrawPackage",
+    "original": "Straw Package",
+    "translation": "吸管 (整包)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.StrawberrySyrup",
+    "original": "Strawberry Syrup",
+    "translation": "草莓糖浆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.SunnyD",
+    "original": "Sunny D",
+    "translation": "阳光每日",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.Sunset",
+    "original": "Sunset Sarsaparilla",
+    "translation": "日落沙士",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.TeaStraw",
+    "original": "TeaStraw",
+    "translation": "吸管 (茶用)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.TeaUmbrella",
+    "original": "TeaUmbrella",
+    "translation": "伞饰 (茶用)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.Tonic",
+    "original": "Tonic Water",
+    "translation": "汤力水",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.TumblerStraw",
+    "original": "TumblerStraw",
+    "translation": "吸管 (玻璃杯用)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.TumblerUmbrella",
+    "original": "TumblerUmbrella",
+    "translation": "伞饰 (玻璃杯用)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.UmbrellaPackage",
+    "original": "Cocktail Umbrella Package",
+    "translation": "鸡尾酒伞饰 (整包)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.WineStraw",
+    "original": "WineStraw",
+    "translation": "吸管 (酒用)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.WineUmbrella",
+    "original": "WineUmbrella",
+    "translation": "伞饰 (酒用)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Mixology.YellowColaGlass",
+    "original": "YellowColaGlass",
+    "translation": "黄色可乐杯",
+    "stage": 1
+  },
+  {
+    "key": "Print_Media_DixieGasCoke_info",
+    "original": "<type:parent, width:1240, height:1754><type:texture, x:0, y:0, texture:getTexture(\"media/textures/printMedia/FlyerPics/DixieGasCoke.png\"), width:1240, height:1754>",
+    "translation": "<type:parent, width:1240, height:1754>",
+    "stage": 1
+  },
+  {
+    "key": "Print_Media_DixieGasCoke_title",
+    "original": "Dixie Gas Coca Cola Advert",
+    "translation": "迪克西加油站可口可乐广告",
+    "stage": 1
+  },
+  {
+    "key": "Print_Media_ListerineConvenience_info",
+    "original": "<type:parent, width:1240, height:1754><type:texture, x:0, y:0, texture:getTexture(\"media/textures/printMedia/FlyerPics/ListerineConvenience.png\"), width:1240, height:1754>",
+    "translation": "<type:parent, width:1240, height:1754>",
+    "stage": 1
+  },
+  {
+    "key": "Print_Media_ListerineConvenience_title",
+    "original": "Listerine Advert",
+    "translation": "李施德林广告",
+    "stage": 1
+  },
+  {
+    "key": "Print_Text_DixieGasCoke_info",
+    "original": "Stop by on your next trip out of, or into Louisville and grab a nice cold refreshing glass bottle Coca Cola.",
+    "translation": "下次出入路易斯维尔时，请顺道过来喝一杯冰爽的可口可乐玻璃瓶装饮料。",
+    "stage": 1
+  },
+  {
+    "key": "Print_Text_DixieGasCoke_title",
+    "original": "Dixie Gas has Coca Cola",
+    "translation": "迪克西加油站可口可乐有售",
+    "stage": 1
+  },
+  {
+    "key": "Print_Text_ListerineConvenience_info",
+    "original": "Whether you keep it in your car glovebox or in your back pocket, Listerine keeps your mouth minty fresh for ANYTHING!",
+    "translation": "无论您将其存放在汽车手套箱还是后口袋中，李施德林都能让您的口气保持清新，应对任何场合！",
+    "stage": 1
+  },
+  {
+    "key": "Print_Text_ListerineConvenience_title",
+    "original": "Listerine keeps you minty fresh!",
+    "translation": "李施德林让您口气清新！",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AdornChampagneSlice",
+    "original": "Adorn Champagne Slice",
+    "translation": "装饰香槟杯 (加切片)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AdornChampagneStraw",
+    "original": "Adorn Champagne Straw",
+    "translation": "装饰香槟杯 (加吸管)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AdornCoupeIcecubes",
+    "original": "Adorn Coupe Icecubes",
+    "translation": "装饰碟形杯 (加冰块)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AdornCoupeSkewer",
+    "original": "Adorn Coupe Skewer",
+    "translation": "装饰碟形杯 (加签)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AdornHurricaneSlice",
+    "original": "Adorn Hurricane Slice",
+    "translation": "装饰飓风杯 (加切片)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AdornHurricaneUmbrella",
+    "original": "Adorn Hurricane Umbrella",
+    "translation": "装饰飓风杯 (加伞饰)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AdornMargaritaUmbrella",
+    "original": "Adorn Margarita Umbrella",
+    "translation": "装饰玛格丽特杯 (加伞饰)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AdornMartiniIcecubes",
+    "original": "Adorn Martini Icecubes",
+    "translation": "装饰马提尼杯 (加冰块)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AdornMartiniSkewer",
+    "original": "Adorn Martini Skewer",
+    "translation": "装饰马提尼杯 (加签)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AdornMilkshakeStraw",
+    "original": "Adorn Milkshake Straw",
+    "translation": "装饰奶昔杯 (加吸管)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AdornRocksIcecubes",
+    "original": "Adorn Rocks Icecubes",
+    "translation": "装饰古典杯 (加冰)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AdornRocksSkewer",
+    "original": "Adorn Rocks Skewer",
+    "translation": "装饰古典杯 (加签)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AdornTeacupUmbrella",
+    "original": "Adorn Teacup Umbrella",
+    "translation": "装饰茶杯 (加伞饰)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AdornTumblerUmbrella",
+    "original": "Adorn Tumbler Umbrella",
+    "translation": "装饰玻璃杯 (加伞饰)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AdornWineStraw",
+    "original": "Adorn Wine Straw",
+    "translation": "装饰葡萄酒杯 (加吸管)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AdornWineUmbrella",
+    "original": "Adorn Wine Umbrella",
+    "translation": "装饰葡萄酒杯 (加伞饰)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeKoolAidCherry_BeerGlass",
+    "original": "Make Kool Aid Cherry_Beer Glass",
+    "translation": "制作酷爱 (樱桃) (啤酒杯)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeKoolAidCherry_Pitcher",
+    "original": "Make Kool Aid Cherry_Pitcher",
+    "translation": "制作酷爱 (樱桃) (水壶)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeKoolAidCherry_PitcherKool",
+    "original": "Make Kool Aid Cherry_Pitcher Kool",
+    "translation": "制作酷爱樱桃 (酷炫水壶)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SliceLemon",
+    "original": "Slice Lemon",
+    "translation": "切片柠檬",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SliceLime",
+    "original": "Slice Lime",
+    "translation": "切片酸橙",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SliceOrange",
+    "original": "Slice Orange",
+    "translation": "切片柑橘",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SlicePineapple",
+    "original": "Slice Pineapple",
+    "translation": "切片菠萝",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_TakeACherry",
+    "original": "Take A Cherry",
+    "translation": "取一颗樱桃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_TakeAIcecube",
+    "original": "Take A Icecube",
+    "translation": "取一个冰块",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_TakeAMint",
+    "original": "Take A Mint",
+    "translation": "取一片薄荷",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_TakeASkewer",
+    "original": "Take A Skewer",
+    "translation": "取一根签",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_TakeAStraw",
+    "original": "Take A Straw",
+    "translation": "取一根吸管",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_TakeAUmbrella",
+    "original": "Take A Umbrella",
+    "translation": "取一个伞饰",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Mixology",
+    "original": "Mixology",
+    "translation": "调酒术",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Mixology_ItemChance",
+    "original": "Item Spawn Chance",
+    "translation": "物品生成几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Mixology_ItemChances_option1",
+    "original": "Insanely rare",
+    "translation": "极其罕见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Mixology_ItemChances_option2",
+    "original": "Extremely Rare",
+    "translation": "非常罕见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Mixology_ItemChances_option3",
+    "original": "Rare",
+    "translation": "罕见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Mixology_ItemChances_option4",
+    "original": "Normal",
+    "translation": "普通",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Mixology_ItemChances_option5",
+    "original": "Common",
+    "translation": "常见",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Mixology_ItemChances_option6",
+    "original": "Abundant",
+    "translation": "丰富",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Mixology_ItemChances_option7",
+    "original": "Absurdly Abundant",
+    "translation": "极其丰富",
+    "stage": 1
+  }
+]

@@ -1,0 +1,704 @@
+[
+  {
+    "key": "IGUI_PlayerText_PWPNXB_StringBreak",
+    "original": "String Snapped!",
+    "translation": "弓弦断裂！",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.BoltFletchings",
+    "original": "Crossbow Bolt Fletchings",
+    "translation": "弩箭箭羽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.BrokenBolt",
+    "original": "Crossbow Bolt(Broken)",
+    "translation": "弩箭 (损坏)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.BrokenIronBolt",
+    "original": "Metal Crossbow Bolt(Broken)",
+    "translation": "金属弩箭 (损坏)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.BrokenShortBolt",
+    "original": "Short Crossbow Bolt(Broken)",
+    "translation": "短弩箭 (损坏)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.BrokenShortIronBolt",
+    "original": "Metal Short Crossbow Bolt(Broken)",
+    "translation": "金属短弩箭 (损坏)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.CompoundCrossBow",
+    "original": "Compound Crossbow (Twine)",
+    "translation": "复合弩 (麻线)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.CompoundCrossBowIB",
+    "original": "Compound Crossbow (Twine/Metal Bolt)",
+    "translation": "复合弩 (麻线/金属弩箭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.CompoundCrossBowIBWire",
+    "original": "Compound Crossbow (Wire/Metal Bolt)",
+    "translation": "复合弩 (金属丝/金属弩箭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.CompoundCrossBowStringless",
+    "original": "Compound Crossbow (Stringless)",
+    "translation": "复合弩 (无弦)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.CompoundCrossBowWire",
+    "original": "Compound Crossbow (Wire)",
+    "translation": "复合弩 (金属丝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.CrossBowStock",
+    "original": "Crude Crossbow Stock",
+    "translation": "粗糙弩托",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.Crossbow",
+    "original": "Crude Crossbow (Twine)",
+    "translation": "粗糙弩 (麻线)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.CrossbowBook",
+    "original": "Historical Weapons (Crossbows)",
+    "translation": "历史兵器 (弩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.CrossbowIB",
+    "original": "Crude Crossbow (Twine/Metal Bolt)",
+    "translation": "粗制弩 (麻线/金属弩箭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.CrossbowIBWire",
+    "original": "Crude Crossbow (Wire/Metal Bolt)",
+    "translation": "粗制弩 (金属丝/金属弩箭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.CrossbowSling",
+    "original": "Sling (Crossbow)",
+    "translation": "弩用背带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.CrossbowStringless",
+    "original": "Crude Crossbow (Stringless)",
+    "translation": "粗制弩 (无弦)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.CrossbowWire",
+    "original": "Crude Crossbow (Wire)",
+    "translation": "粗制弩 (金属丝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.Crossbowx2Scope",
+    "original": "x2 Scope (Crossbow)",
+    "translation": "x2 瞄准镜 (弩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.Crossbowx4Scope",
+    "original": "x4 Scope (Crossbow)",
+    "translation": "x4 瞄准镜 (弩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.Crossbowx8Scope",
+    "original": "x8 Scope (Crossbow)",
+    "translation": "x8 瞄准镜 (弩)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.HandCrossBow",
+    "original": "Hand Crossbow (Twine)",
+    "translation": "手弩 (麻线)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.HandCrossBowIB",
+    "original": "Hand Crossbow (Twine/Metal Bolt)",
+    "translation": "手弩 (麻线/金属弩箭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.HandCrossBowIBStringless",
+    "original": "Hand Crossbow (Metal Bolt/Stringless)",
+    "translation": "手弩 (金属弩箭/无弦)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.HandCrossBowIBWire",
+    "original": "Hand Crossbow (Wire/Metal Bolt)",
+    "translation": "手弩 (金属丝/金属弩箭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.HandCrossBowMag",
+    "original": "Hand Crossbow Magazine",
+    "translation": "手弩弹匣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.HandCrossBowMagIB",
+    "original": "Hand Crossbow Magazine (Metal Bolts)",
+    "translation": "手弩弹匣 (金属弩箭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.HandCrossBowStock",
+    "original": "Hand Crossbow Stock",
+    "translation": "手弩弩托",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.HandCrossBowStringless",
+    "original": "Hand Crossbow (Stringless)",
+    "translation": "手弩 (无弦)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.HandCrossBowWire",
+    "original": "Hand Crossbow (Wire)",
+    "translation": "手弩 (金属丝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.ImprovedCrossBow",
+    "original": "Improved Crossbow (Twine)",
+    "translation": "改良弩 (麻线)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.ImprovedCrossBowIB",
+    "original": "Improved Crossbow (Twine/Metal Bolt)",
+    "translation": "改良弩 (麻线/金属弩箭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.ImprovedCrossBowIBWire",
+    "original": "Improved Crossbow (Wire/Metal Bolt)",
+    "translation": "改良弩 (金属丝/金属弩箭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.ImprovedCrossBowStock",
+    "original": "Improved Crossbow Stock",
+    "translation": "改良弩弩托",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.ImprovedCrossBowStringless",
+    "original": "Improved Crossbow (Stringless)",
+    "translation": "改良弩 (无弦)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.ImprovedCrossBowWire",
+    "original": "Improved Crossbow (Wire)",
+    "translation": "改良弩 (金属丝)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.IronBolt",
+    "original": "Metal Crossbow Bolt",
+    "translation": "金属弩箭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.IronBoltStack",
+    "original": "Stack of Metal Crossbow Bolts",
+    "translation": "金属弩箭捆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.ShortIronBolt",
+    "original": "Metal Short Crossbow Bolt",
+    "translation": "金属短弩箭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.ShortIronBoltStack",
+    "original": "Stack of Metal Short Crossbow Bolts",
+    "translation": "金属短弩箭捆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.ShortWoodBolt",
+    "original": "Short Crossbow Bolt",
+    "translation": "短弩箭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.ShortWoodBoltShaft",
+    "original": "Short Crossbow Bolt Shaft",
+    "translation": "短弩箭杆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.ShortWoodBoltStack",
+    "original": "Stack of Short Crossbow Bolts",
+    "translation": "短弩箭捆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.StoneBoltHead",
+    "original": "Crossbow Bolt Head",
+    "translation": "弩箭箭头",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.WoodBolt",
+    "original": "Crossbow Bolt",
+    "translation": "弩箭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.WoodBoltShaft",
+    "original": "Crossbow Bolt Shaft",
+    "translation": "弩箭杆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.WoodBoltStack",
+    "original": "Stack of Crossbow Bolts",
+    "translation": "弩箭捆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AssembleCrudeCrossbow",
+    "original": "Assemble Crude Crossbow",
+    "translation": "组装简易弩",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AssembleHandCrossbow",
+    "original": "Assemble Hand Crossbow",
+    "translation": "组装手弩",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AssembleImprovedCrossbow",
+    "original": "Assemble Improved Crossbow",
+    "translation": "组装改良弩",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AssembleShortWoodBolts",
+    "original": "Assemble Short Crossbow Bolts",
+    "translation": "组装短弩箭",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_AssembleWoodBolts",
+    "original": "Assemble Crossbow Bolts",
+    "translation": "组装弩箭",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CarveCrudeCrossbowStock",
+    "original": "Carve Crude Crossbow Stock",
+    "translation": "制作简易弩身",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CarveHandCrossbowStock",
+    "original": "Carve Hand Crossbow Stock",
+    "translation": "制作手弩弩身",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CarveImprovedCrossbowStock",
+    "original": "Carve Improved Crossbow Stock",
+    "translation": "制作改良弩身",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CarveShortWoodBoltShafts",
+    "original": "Carve Short Crossbow Bolt Shafts",
+    "translation": "削制短弩箭杆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CarveWoodBoltShafts",
+    "original": "Carve Crossbow Bolt Shafts",
+    "translation": "削制弩箭杆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ConvertToBase",
+    "original": "Convert to Base Attachment",
+    "translation": "转换为基本配件",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ConvertToCrossbow",
+    "original": "Convert to Crossbow Attachment",
+    "translation": "转换为弩用配件",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_FileDownBarIntoMetalBolts",
+    "original": "Make Metal Bolts from Bar",
+    "translation": "将金属条锉成金属弩箭",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_FileDownBarIntoShortMetalBolts",
+    "original": "Make Short Metal Bolts from Bar",
+    "translation": "将金属条锉成金属短弩箭",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ForgeMetalBoltHead",
+    "original": "Forge Crossbow Bolt Heads",
+    "translation": "锻造弩箭箭头",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ForgeMetalBolts",
+    "original": "Forge Metal Crossbow Bolts",
+    "translation": "锻造金属弩箭",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ForgeShortMetalBolts",
+    "original": "Forge Metal Short Crossbow Bolts",
+    "translation": "锻造金属短弩箭",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBoltFletchingsFromFeather",
+    "original": "Make Crossbow Bolt Fletchings From Feather",
+    "translation": "用羽毛制作箭羽",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBoltFletchingsFromMagazine",
+    "original": "Make Crossbow Bolt Fletchings From Magazine",
+    "translation": "用杂志制作箭羽",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBoltFletchingsFromSheetPaper",
+    "original": "Make Crossbow Bolt Fletchings From Paper",
+    "translation": "用纸张制作箭羽",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBoltHeadFromLid",
+    "original": "Make Crossbow Bolt Heads From Jar Lid",
+    "translation": "用罐盖制作弩箭箭头",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeBoltHeadFromTin",
+    "original": "Make Crossbow Bolt Heads From Tin Can",
+    "translation": "用锡罐制作弩箭箭头",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeHandCrossbowMagazine",
+    "original": "Make Hand Crossbow Magazine",
+    "translation": "制作手弩箭匣",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeStoneBoltHead",
+    "original": "Knap Crossbow Bolt Heads",
+    "translation": "打制石质弩箭箭头",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PlaceIronBoltsInStack",
+    "original": "Place Metal Crossbow Bolts in Stack",
+    "translation": "捆扎金属弩箭",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PlaceShortIronBoltsInStack",
+    "original": "Place Short Metal Crossbow Bolts in Stack",
+    "translation": "捆扎短金属弩箭",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PlaceShortWoodBoltsInStack",
+    "original": "Place Short Crossbow Bolts in Stack",
+    "translation": "捆扎短弩箭",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PlaceWoodBoltsInStack",
+    "original": "Place Crossbow Bolts in Stack",
+    "translation": "捆扎弩箭",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecycleBrokenBolts",
+    "original": "Recycle Broken Wood Bolts",
+    "translation": "回收损坏的木弩箭",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecycleBrokenMetalBolts",
+    "original": "Recycle Broken Crossbow Bolts",
+    "translation": "回收损坏弩箭",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RecycleBrokenShortMetalBolts",
+    "original": "Recycle Broken Crossbow Bolts",
+    "translation": "回收损坏短弩箭",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_StringCrossbowWithTwine",
+    "original": "String Crossbow with Twine",
+    "translation": "安装麻绳弩弦",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_StringCrossbowWithWire",
+    "original": "String Crossbow with Wire",
+    "translation": "安装金属弩弦",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_StringHandCrossbowWithTwine",
+    "original": "String Crossbow with Twine",
+    "translation": "安装手弩麻绳弦",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_StringHandCrossbowWithWire",
+    "original": "String Crossbow with Wire",
+    "translation": "用金属丝上弩弦",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnpackBoltsStack",
+    "original": "Unpack Stack of Crossbow Bolts",
+    "translation": "拆解弩箭捆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseMetalBolts",
+    "original": "Use Metal Bolts in Crossbow",
+    "translation": "装填金属弩箭",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseShortMetalBoltsCB",
+    "original": "Use Short Metal Bolts in Crossbow",
+    "translation": "装填短金属弩箭",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseShortMetalBoltsMag",
+    "original": "Use Short Metal Bolts in Crossbow Magazine",
+    "translation": "装填短金属弩箭 (箭匣)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseShortWoodBoltsCB",
+    "original": "Use Short Wood Bolts in Crossbow",
+    "translation": "装填短木弩箭",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseShortWoodBoltsMag",
+    "original": "Use Short Wood Bolts in Crossbow Magazine",
+    "translation": "装填短木弩箭 (箭匣)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UseWoodBolts",
+    "original": "Use Wood Bolts in Crossbow",
+    "translation": "装填木制弩箭",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB",
+    "original": "Pallontras Weapons - Crossbows",
+    "translation": "Pallontras 武器 - 弩",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB_BoltIBaseBreakChance",
+    "original": "Metal Bolt Base Break Chance",
+    "translation": "金属弩箭基础断裂几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB_BoltIBaseBreakChance_tooltip",
+    "original": "Base chance in % that Metal Bolts won't break",
+    "translation": "金属弩箭不会断裂的基础几率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB_BoltIBreakChanceScaling",
+    "original": "Metal Bolt Break Chance Scaling",
+    "translation": "金属弩箭断裂几率比例",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB_BoltIBreakChanceScaling_tooltip",
+    "original": "% Break chance increased by each maintenance level, default values at level 10 maintenance, means there's a 90% chance that the bolt won't break",
+    "translation": "断裂几率随每级维护技能增加百分比，默认在 10 级维护时，90% 的几率弩箭不会断裂",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB_BoltSIBaseBreakChance",
+    "original": "Metal Short Bolt Base Break Chance",
+    "translation": "金属短弩箭基础断裂几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB_BoltSIBaseBreakChance_tooltip",
+    "original": "Base chance in % that Short Metal Bolts won't break",
+    "translation": "金属短弩箭不会断裂的基础几率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB_BoltSIBreakChanceScaling",
+    "original": "Metal Short Bolt Break Chance Scaling",
+    "translation": "金属短弩箭断裂几率比例",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB_BoltSIBreakChanceScaling_tooltip",
+    "original": "% Break chance increased by each maintenance level, default values at level 10 maintenance, means there's a 95% chance that the bolt won't break",
+    "translation": "断裂几率随每级维护技能增加百分比，默认在 10 级维护时，95% 的几率弩箭不会断裂",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB_BoltSWBaseBreakChance",
+    "original": "Wood Short Bolt Base Break Chance",
+    "translation": "木短弩箭基础断裂几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB_BoltSWBaseBreakChance_tooltip",
+    "original": "Base chance in % that Short Wood Bolts won't break",
+    "translation": "木短弩箭不会断裂的基础几率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB_BoltSWBreakChanceScaling",
+    "original": "Wood Short Bolt Break Chance Scaling",
+    "translation": "木短弩箭断裂几率比例",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB_BoltSWBreakChanceScaling_tooltip",
+    "original": "% Break chance increased by each maintenance level, default values at level 10 maintenance, means there's a 80% chance that the bolt won't break",
+    "translation": "断裂几率随每级维护技能增加百分比，默认在 10 级维护时，80% 的几率弩箭不会断裂",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB_BoltWBaseBreakChance",
+    "original": "Wood Bolt Base Break Chance",
+    "translation": "木弩箭基础断裂几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB_BoltWBaseBreakChance_tooltip",
+    "original": "Base chance in % that Wood Bolts won't break",
+    "translation": "木弩箭不会断裂的基础几率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB_BoltWBreakChanceScaling",
+    "original": "Wood Bolt Break Chance Scaling",
+    "translation": "木弩箭断裂几率比例",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB_BoltWBreakChanceScaling_tooltip",
+    "original": "% Break chance increased by each maintenance level, default values at level 10 maintenance, means there's a 70% chance that the bolt won't break",
+    "translation": "断裂几率随每级维护技能增加百分比，默认在 10 级维护时，70% 的几率弩箭不会断裂",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB_CompoundCrossbowSpawnMult",
+    "original": "Compound Crossbow Spawn Chance Multiplier",
+    "translation": "复合弩生成几率倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB_CompoundCrossbowSpawnMult_tooltip",
+    "original": "Multiplier for Compound Crossbow spawn chance in loot",
+    "translation": "战利品中生成复合弩的几率倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB_CrossbowBookSpawnMult",
+    "original": "Crossbows Recipe Book Spawn Chance Multiplier",
+    "translation": "弩配方书生成几率倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB_CrossbowBookSpawnMult_tooltip",
+    "original": "Multiplier for Crossbow recipe book spawn chance in loot (this will do nothing if you have the remove recipe book submod)",
+    "translation": "战利品中生成弩配方书的几率倍数 (如果您使用了移除配方书子模组，此选项无效)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB_CrudeCrossbowSpawnMult",
+    "original": "Crude Crossbow Spawn Chance Multiplier",
+    "translation": "粗制弩生成几率倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB_CrudeCrossbowSpawnMult_tooltip",
+    "original": "Multiplier for Crude Crossbow spawn chance in loot (this will do nothing if you have the remove recipe book submod)",
+    "translation": "战利品中生成粗制弩的几率倍数 (如果您使用了移除配方书子模组，此选项无效)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB_HandCrossbowSpawnMult",
+    "original": "Hand Crossbow Spawn Chance Multiplier",
+    "translation": "手弩生成几率倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB_HandCrossbowSpawnMult_tooltip",
+    "original": "Multiplier for Hand Crossbow spawn chance in loot",
+    "translation": "战利品中生成手弩的几率倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB_ImprovedCrossbowSpawnMult",
+    "original": "Improved Crossbow Spawn Chance Multiplier",
+    "translation": "改良弩生成几率倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_PWPNXB_ImprovedCrossbowSpawnMult_tooltip",
+    "original": "Multiplier for Improved Crossbow spawn chance in loot",
+    "translation": "战利品中生成改良弩的几率倍数",
+    "stage": 1
+  }
+]

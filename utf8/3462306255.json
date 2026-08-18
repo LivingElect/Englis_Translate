@@ -1,0 +1,398 @@
+[
+  {
+    "key": "ItemName_Base.Diamond10",
+    "original": "Pile of 10 Diamonds",
+    "translation": "10颗钻石堆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Diamond100",
+    "original": "Bag of 100 Diamonds",
+    "translation": "1000颗钻石包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Diamond1000",
+    "original": "Briefcase of 1000 Diamonds",
+    "translation": "1000颗钻石手提箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Emerald10",
+    "original": "Pile of 10 Emeralds",
+    "translation": "10颗翡翠堆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Emerald100",
+    "original": "Bag of 100 Emeralds",
+    "translation": "100颗翡翠袋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Emerald1000",
+    "original": "Briefcase of 1000 Emeralds",
+    "translation": "1000颗翡翠手提箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Gold3Stack",
+    "original": "Stack of 3 Gold Ingots",
+    "translation": "3金锭堆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Gold9Stack",
+    "original": "Stack of 9 Gold Ingots",
+    "translation": "9金锭堆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GoldIngot_Weapon",
+    "original": "Gold Ingot",
+    "translation": "金锭 (武器级)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Money1000",
+    "original": "Stack of Money",
+    "translation": "钞票堆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Money10000",
+    "original": "Briefcase of Money",
+    "translation": "装满钱的手提箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_CashPallet",
+    "original": "Cash Stack Pallet",
+    "translation": "钞票托盘",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_GoldPallet",
+    "original": "Gold Bar Pallet",
+    "translation": "金条托盘",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mov_SilverPallet",
+    "original": "Silver Bar Pallet",
+    "translation": "银条托盘",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pearl",
+    "original": "Pearl",
+    "translation": "珍珠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pearl10",
+    "original": "Pile of 10 Pearls",
+    "translation": "10颗珍珠堆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pearl100",
+    "original": "Bag of 100 Pearls",
+    "translation": "100颗珍珠袋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pearl1000",
+    "original": "Briefcase of 1000 Pearls",
+    "translation": "1000颗珍珠手提箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Ruby10",
+    "original": "Pile of 10 Rubys",
+    "translation": "10颗红宝石堆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Ruby100",
+    "original": "Bag of 100 Rubys",
+    "translation": "100颗红宝石袋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Ruby1000",
+    "original": "Briefcase of 1000 Rubys",
+    "translation": "1000颗红宝石手提箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Sapphire10",
+    "original": "Pile of 10 Sapphires",
+    "translation": "10颗蓝宝石堆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Sapphire100",
+    "original": "Bag of 100 Sapphires",
+    "translation": "100颗蓝宝石袋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Sapphire1000",
+    "original": "Briefcase of 1000 Sapphires",
+    "translation": "1000颗蓝宝石手提箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Silver3Stack",
+    "original": "Stack of 3 Silver Ingots",
+    "translation": "3银锭堆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Silver9Stack",
+    "original": "Stack of 9 Silver Ingots",
+    "translation": "9银锭堆",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SilverIngot_Weapon",
+    "original": "Silver Ingot",
+    "translation": "银锭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TinyGoldScrap",
+    "original": "Small Gold Fragments",
+    "translation": "小金粒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TinySilverScrap",
+    "original": "Small Silver Fragments",
+    "translation": "小银粒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Breakdown9GoldIngotStack",
+    "original": "Breakdown9 Gold Ingot Stack",
+    "translation": "拆解9金锭堆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Breakdown9SilverIngotStack",
+    "original": "Breakdown9 Silver Ingot Stack",
+    "translation": "拆解9银锭堆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Cast_Ingot_From_Frangments",
+    "original": "Cast_Ingot_From_Frangments",
+    "translation": "用金属碎片铸造金属锭",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Cast_Ingot_From_Small_Bars",
+    "original": "Cast_Ingot_From_Small_Bars",
+    "translation": "用金属条铸造金属锭",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Combine_Small_Fragments_into_Scrap",
+    "original": "Combine_Small_Fragments_into_Scrap",
+    "translation": "用金属碎片铸造金属粒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DeconstructCashStackPallet",
+    "original": "Deconstruct Cash Stack Pallet",
+    "translation": "拆解钞票托盘",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DeconstructGoldIngotPallet",
+    "original": "Deconstruct Gold Ingot Pallet",
+    "translation": "拆解金锭托盘",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DeconstructSilverIngotPallet",
+    "original": "Deconstruct Silver Ingot Pallet",
+    "translation": "拆解银锭托盘",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_EmptyBagof100PreciousStones",
+    "original": "Empty Bagof100 Precious Stones",
+    "translation": "清空100颗宝石袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_EmptyBriefcaseof1000PreciousStones",
+    "original": "Empty Briefcaseof1000 Precious Stones",
+    "translation": "清空1000颗宝石手提箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_EmptyMoneyBriefcase",
+    "original": "Empty Money Briefcase",
+    "translation": "清空钞票手提箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_FireClayIngotMold",
+    "original": "Fire Clay Ingot Mold",
+    "translation": "烧制粘土锭模",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Ingots_are_not_a_Weapon",
+    "original": "Ingots_are_not_a_Weapon",
+    "translation": "金属锭并非武器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make3GoldIngotStack",
+    "original": "Make3 Gold Ingot Stack",
+    "translation": "制作3金锭堆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make3SilverIngotStack",
+    "original": "Make3 Silver Ingot Stack",
+    "translation": "制作3银锭堆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make9GoldIngotStack",
+    "original": "Make9 Gold Ingot Stack",
+    "translation": "制作9金锭堆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Make9SilverIngotStack",
+    "original": "Make9 Silver Ingot Stack",
+    "translation": "制作9银锭堆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeCashStackPallet",
+    "original": "Make Cash Stack Pallet",
+    "translation": "制作钞票托盘",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeGoldIngotPallet",
+    "original": "Make Gold Ingot Pallet",
+    "translation": "制作金锭托盘",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeMoneyBriefcase",
+    "original": "Make Money Briefcase",
+    "translation": "封装钞票手提箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeSilverIngotPallet",
+    "original": "Make Silver Ingot Pallet",
+    "translation": "制作银锭托盘",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeStackofMoney",
+    "original": "Make Stackof Money",
+    "translation": "捆扎钞票堆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeaBagof100PreciousStones",
+    "original": "Makea Bagof100 Precious Stones",
+    "translation": "装满100颗宝石袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeaBriefcaseof1000PreciousStones",
+    "original": "Makea Briefcaseof1000 Precious Stones",
+    "translation": "制作1000颗宝石手提箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeaPileof10PreciousStones",
+    "original": "Makea Pileof10 Precious Stones",
+    "translation": "制作10颗宝石堆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_PressIngotMold",
+    "original": "Press Ingot Mold",
+    "translation": "按压锭模",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RemovePearlsFromNecklace",
+    "original": "Remove Pearls From Necklace",
+    "translation": "从项链上取下珍珠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RemovePreciousStoneFromGoldJewelry",
+    "original": "Remove Precious Stone From Gold Jewelry",
+    "translation": "从金饰上取下宝石",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RemovePreciousStoneFromSilverJewelry",
+    "original": "Remove Precious Stone From Silver Jewelry",
+    "translation": "从银饰上取下宝石",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RemovePreciousStonesFromChoker",
+    "original": "Remove Precious Stones From Choker",
+    "translation": "从项圈上取下宝石",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_RemovePreciousStonesFromEarrings",
+    "original": "Remove Precious Stones From Earrings",
+    "translation": "从耳环上取下宝石",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Seperate3GoldIngotStack",
+    "original": "Seperate3 Gold Ingot Stack",
+    "translation": "拆分3金锭堆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Seperate3SilverIngotStack",
+    "original": "Seperate3 Silver Ingot Stack",
+    "translation": "拆分3银锭堆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SeperatePileof10PreciousStones",
+    "original": "Seperate Pileof10 Precious Stones",
+    "translation": "拆分10颗宝石堆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnstackMoney",
+    "original": "Unstack Money",
+    "translation": "拆分钞票堆",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Use_Ingot_as_a_Weapon",
+    "original": "Use_Ingot_as_a_Weapon",
+    "translation": "将金属锭当作武器使用",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Extra Money",
+    "original": "Extra Money",
+    "translation": "",
+    "stage": 0
+  }
+]

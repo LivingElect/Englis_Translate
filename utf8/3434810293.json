@@ -1,0 +1,230 @@
+[
+  {
+    "key": "IGUI_AnimalGroup_all",
+    "original": "All",
+    "translation": "全部",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AnimalGroup_chicken",
+    "original": "Chickens",
+    "translation": "鸡",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AnimalGroup_cow",
+    "original": "Cattle",
+    "translation": "牛",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AnimalGroup_deer",
+    "original": "Deer",
+    "translation": "鹿",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AnimalGroup_mouse",
+    "original": "Mice",
+    "translation": "家鼠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AnimalGroup_pig",
+    "original": "Pigs",
+    "translation": "猪",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AnimalGroup_rabbit",
+    "original": "Rabbits",
+    "translation": "兔子",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AnimalGroup_raccoon",
+    "original": "Raccoons",
+    "translation": "浣熊",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AnimalGroup_rat",
+    "original": "Rats",
+    "translation": "老鼠",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AnimalGroup_sheep",
+    "original": "Sheep",
+    "translation": "羊",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AnimalGroup_turkey",
+    "original": "Turkeys",
+    "translation": "火鸡",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AnimalMoodle_Adult_Tooltip",
+    "original": "Adult",
+    "translation": "成年期",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AnimalMoodle_Anxiety_Tooltip",
+    "original": "Stressed",
+    "translation": "紧张",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AnimalMoodle_Baby_Tooltip",
+    "original": "Baby",
+    "translation": "幼崽",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AnimalMoodle_Female_Tooltip",
+    "original": "Female",
+    "translation": "雌性",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AnimalMoodle_Geriatric_Tooltip",
+    "original": "Geriatric. Will continually lose health and die.",
+    "translation": "老年期.将不断失去健康值直至死亡",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AnimalMoodle_Health_Tooltip",
+    "original": "Low health",
+    "translation": "健康值低",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AnimalMoodle_Hungry_Tooltip",
+    "original": "Hungry",
+    "translation": "饥饿",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AnimalMoodle_Juvenile_Tooltip",
+    "original": "Juvenile",
+    "translation": "青年期",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AnimalMoodle_Male_Tooltip",
+    "original": "Male",
+    "translation": "雄性",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AnimalMoodle_Milk_Tooltip",
+    "original": "Ready to milk",
+    "translation": "可挤奶",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AnimalMoodle_Shear_Tooltip",
+    "original": "Ready to shear",
+    "translation": "可剪毛",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_AnimalMoodle_Thirsty_Tooltip",
+    "original": "Thirsty",
+    "translation": "口渴",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DesignationZone_Add_New_Zone",
+    "original": "Add zone",
+    "translation": "新增区域",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DesignationZone_Animals_Total",
+    "original": "Animals: %1",
+    "translation": "动物数量：%1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DesignationZone_Change_Icon",
+    "original": "Change icon",
+    "translation": "更换图标",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DesignationZone_ConnectedZones",
+    "original": "Connected zones:",
+    "translation": "连通区域：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DesignationZone_Dung",
+    "original": "Dung:",
+    "translation": "粪便：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DesignationZone_Feathers",
+    "original": "Feathers:",
+    "translation": "羽毛：",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DesignationZone_Pet_Animal",
+    "original": "Pet %1",
+    "translation": "互动 %1",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DesignationZone_Pet_Animals",
+    "original": "Pet animals",
+    "translation": "宠物互动",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DesignationZone_Reload_Zones",
+    "original": "Reload zones",
+    "translation": "重新加载区域",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DesignationZone_Search_Zones",
+    "original": "Search zones...",
+    "translation": "搜索区域...",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_DesignationZone_Value_Hidden",
+    "original": "Hidden",
+    "translation": "隐藏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Stop_Pet_Zone_Animals",
+    "original": "Stop Pet Animals",
+    "translation": "停止宠物互动",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Stop_Pet_Zone_Animals_Tooltip",
+    "original": "Hotkey to stop \\\"Pet animals\\\" in a zone action.",
+    "translation": "停止区域内\"宠物互动\"动作的热键",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_WeeezLivestockZonesExpanded_Title",
+    "original": "Livestock zones expanded",
+    "translation": "畜牧区扩展",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_animal_baby",
+    "original": "Baby",
+    "translation": "幼崽",
+    "stage": 1
+  }
+]

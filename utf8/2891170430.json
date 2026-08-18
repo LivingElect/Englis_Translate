@@ -1,0 +1,170 @@
+[
+  {
+    "key": "IGUI_SSXP_Description",
+    "original": "Here we will modify our prefered values. This is unique to each person, as this is a client-side mod.",
+    "translation": "在此修改个人偏好设置，此为客户端模组，设置仅对当前玩家有效",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_NegativeColor",
+    "original": "Color of the Negative Values:",
+    "translation": "负值颜色",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_NegativeColor_tooltip",
+    "original": "Will show the whole text in this color if the gained XP is negative",
+    "translation": "XP减少时显示的文本颜色",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_PositiveColor",
+    "original": "Color of the Positive Values:",
+    "translation": "正值颜色",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_PositiveColor_tooltip",
+    "original": "Will show the whole text in this color if the gained XP is positive",
+    "translation": "XP增长时显示的文本颜色",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_debugMode",
+    "original": "Debug Mode",
+    "translation": "调试模式",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_debugMode_tooltip",
+    "original": "If true, it will show all XP gained and lost without summing them and without any timer.",
+    "translation": "启用后将显示所有获得的XP值，不进行汇总且无时间限制",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_refreshMode",
+    "original": "Frequency:",
+    "translation": "刷新频率",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_refreshModeSeconds",
+    "original": "Real life seconds:",
+    "translation": "现实时间秒数",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_refreshModeSeconds_tooltip",
+    "original": "When Custom is selected, these are the seconds it will take to show the gained XP again.",
+    "translation": "自定义模式下XP提示的刷新间隔秒数",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_refreshMode_1",
+    "original": "Every Minute",
+    "translation": "每分钟",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_refreshMode_2",
+    "original": "Every Ten Minutes",
+    "translation": "每十分钟",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_refreshMode_3",
+    "original": "Every Hour",
+    "translation": "每小时",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_refreshMode_4",
+    "original": "Every Day",
+    "translation": "每天",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_refreshMode_5",
+    "original": "Custom",
+    "translation": "自定义",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_refreshMode_tooltip",
+    "original": "All options are on game time, except for Custom, this option is for real life seconds.",
+    "translation": "除自定义选项外，其他频率均按游戏内时间计算",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_refreshingOptions",
+    "original": "Refresh Options",
+    "translation": "刷新选项",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_secondsDescription",
+    "original": "This will only work if the Refresh mode is on Custom",
+    "translation": "仅在刷新频率设为自定义时生效",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_setPerks",
+    "original": "Active Skills",
+    "translation": "激活技能",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_showBoth",
+    "original": "Show Both",
+    "translation": "显示全部",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_showNumbers",
+    "original": "Show XP Values:",
+    "translation": "显示XP数值",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_showNumbers_tooltip",
+    "original": "If true, it will show the XP values.",
+    "translation": "启用后显示XP数值",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_showOnlyNegative",
+    "original": "Show Only Negative",
+    "translation": "仅显示负值",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_showOnlyNegative_tooltip",
+    "original": "If true, it will only show Negative Values.",
+    "translation": "启用后仅显示XP减少数值",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_showOnlyPositive",
+    "original": "Show Only Positive",
+    "translation": "仅显示正值",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_showOnlyPositive_tooltip",
+    "original": "If true, it will only show Positive Values.",
+    "translation": "启用后仅显示XP增长数值",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_showOptions",
+    "original": "Display Options",
+    "translation": "显示选项",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_SSXP_showPositiveOrNegative",
+    "original": "Show Only One Type:",
+    "translation": "显示类型",
+    "stage": 1
+  }
+]

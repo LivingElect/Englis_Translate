@@ -1,0 +1,80 @@
+[
+  {
+    "key": "Sandbox_eggonsWorthwileCars2",
+    "original": "Eggon's Worthwhile Cars 2.0",
+    "translation": "Eggon的实用车辆模组 2.0",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_eggonsWorthwileCars2_ApplyCapacityBalance",
+    "original": "Trunks: Apply Eggon's Capacity Balance",
+    "translation": "后备箱：应用 Eggon的容量平衡设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_eggonsWorthwileCars2_ApplyCapacityBalance_tooltip",
+    "original": "Trunk sizes will depend on the size of vehicle ranging from 25 to 300 for vanilla cars.",
+    "translation": "后备箱大小将取决于车辆尺寸，原版车辆的范围从 25 到 300 不等。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_eggonsWorthwileCars2_ApplyCapacityMultiplierToGloveBoxes",
+    "original": "Apply Capacity Multiplier to glove boxes",
+    "translation": "将容量倍数应用于手套箱",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_eggonsWorthwileCars2_ApplyCapacityMultiplierToSeats",
+    "original": "Apply Capacity Multiplier to seats",
+    "translation": "将容量倍数应用于座椅",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_eggonsWorthwileCars2_ApplyLoudnessBalance",
+    "original": "Apply Eggon's Loudness Balance",
+    "translation": "应用 Eggon 的引擎噪音平衡设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_eggonsWorthwileCars2_ApplyLoudnessBalance_tooltip",
+    "original": "Engine loudness will be more aligned with size of the car (the bigger car, the louder engine) and it's type - sports cars are loud too! <LINE> <LINE>Engine quality and muffler will still impact the overall loudness. <LINE> <LINE>The loudness range remains the same as is for vanilla (just different cars will be loudest).",
+    "translation": "引擎噪音将更符合车辆尺寸 (车越大，引擎声越大) 及其类型——跑车也会很吵！ <LINE> 引擎质量和消音器仍会影响总体噪音水平。 <LINE> 噪音范围与原版游戏保持一致 (只是最吵的车辆会有所不同) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_eggonsWorthwileCars2_ApplyPowerBalance",
+    "original": "Apply Eggon's Engine Power Balance",
+    "translation": "应用Eggon的引擎功率平衡设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_eggonsWorthwileCars2_ApplyPowerBalance_tooltip",
+    "original": "Engine power will be modified for some cars for additional flavor.",
+    "translation": "将为部分车辆修改引擎功率以增添特色。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_eggonsWorthwileCars2_CapacityChangeRate",
+    "original": "Trunks: capacity loss rate multiplier",
+    "translation": "后备箱：容量损失率倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_eggonsWorthwileCars2_CapacityChangeRate_tooltip",
+    "original": "Regulates how quickly will a trunk's capacity decrease depending on its damage. E.g.: <LINE>0 means no capacity loss regardless of trunk's damage. <LINE>1 means standard vanilla rate. <LINE>0.5 means 50% of vanilla rate (capacity is lost slower). <LINE>2 means 200% of vanilla rate (capacity is lost faster).",
+    "translation": "控制后备箱容量随其损坏度下降的速度。例如： <LINE> 0 表示无论后备箱损坏程度如何，容量都不会损失。 <LINE> 1 表示原版游戏的标准速率。 <LINE> 0.5 表示原版速率的 50% (容量损失更慢) 。 <LINE> 2 表示原版速率的 200% (容量损失更快) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_eggonsWorthwileCars2_CapacityMultiplier",
+    "original": "Trunks: capacity multiplier",
+    "translation": "后备箱：容量倍数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_eggonsWorthwileCars2_CapacityMultiplier_tooltip",
+    "original": "Number by which all trunks' base capacities will be multiplied. E.g.: <LINE>1 means no change. <LINE>0.5 will reduce capacities by 50%. <LINE>2 will increase capacities by 100%. <LINE>\"Base capacities\" means either Eggon's balance (if you ticked the checkbox above) or vanilla (if not).",
+    "translation": "所有后备箱基础容量都将乘以此数值。例如： <LINE> 1 表示无变化。 <LINE> 0.5将使容量减少50%。 <LINE> 2将使容量增加 100%。 <LINE> “基础容量”指的是要么是Eggon的平衡设置 (如果勾选了上方复选框) ，要么是原版设置 (如果未勾选) 。",
+    "stage": 1
+  }
+]

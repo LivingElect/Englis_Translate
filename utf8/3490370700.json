@@ -1,0 +1,356 @@
+[
+  {
+    "key": "IGUI_VehicleName73fordFalconPS",
+    "original": "'73 Ford Falcon Pursuit Special Imported",
+    "translation": "73款福特猎鹰追击特仕版进口版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName73fordFalconPSlhd",
+    "original": "'73 Ford Falcon Pursuit Special Converted",
+    "translation": "73款福特猎鹰追击特仕版改装版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName73fordFalconXBGT",
+    "original": "'73 Ford Falcon XB GT Imported",
+    "translation": "73款福特猎鹰XB GT进口版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehicleName73fordFalconXBGTlhd",
+    "original": "'73 Ford Falcon XB GT Converted",
+    "translation": "73款福特猎鹰XB GT改装版",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFLC73Roofrack",
+    "original": "Roofrack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFLC73Storage",
+    "original": "Extended Storage",
+    "translation": "扩展储物箱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartFLC73Trunk",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconBullbarFrontA",
+    "original": "73 Fold Falcon XB Bullbar",
+    "translation": "73款福特猎鹰XB防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconBumperFront0",
+    "original": "73 Fold Falcon XB Front Bumper",
+    "translation": "73款福特猎鹰XB前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconBumperFrontA",
+    "original": "73 Fold Falcon XB Reinforced Front Bumper",
+    "translation": "73款福特猎鹰XB加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconBumperRear",
+    "original": "73 Fold Falcon XB Rear Bumper",
+    "translation": "73款福特猎鹰XB后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconEngineDoor3",
+    "original": "73 Fold Falcon XB Hood",
+    "translation": "73款福特猎鹰XB引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconFrontDoor3",
+    "original": "73 Fold Falcon XB Front Door",
+    "translation": "73款福特猎鹰XB前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconFrontSideWindow3",
+    "original": "73 Fold Falcon XB Front Side Window",
+    "translation": "73款福特猎鹰XB前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconFrontWindowArmor",
+    "original": "73 Fold Falcon XB Front Window Armor",
+    "translation": "73款福特猎鹰XB前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconMagazine",
+    "original": "73 Fold Falcon XB Auto Manual",
+    "translation": "73款福特猎鹰XB汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconPSBumperFront0",
+    "original": "Pursuit Special Reinforced Front Bumper Mk1",
+    "translation": "追击特仕版加固前保险杠 Mk1",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconPSBumperFront1",
+    "original": "Pursuit Special Reinforced Front Bumper Mk2",
+    "translation": "追击特仕版加固前保险杠 Mk2",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconPSEngineDoor3",
+    "original": "Pursuit Special Hood",
+    "translation": "追击特仕版引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconPSMuffler3",
+    "original": "Pursuit Special Muffler",
+    "translation": "追击特仕版消声器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconPSStorage",
+    "original": "Pursuit Special Extended Storage",
+    "translation": "追击特仕版扩展储物箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconPSTire3",
+    "original": "Pursuit Special Tire",
+    "translation": "追击特仕版轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconRearSideWindow3",
+    "original": "73 Fold Falcon XB Rear Side Window",
+    "translation": "73款福特猎鹰XB后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconRearWindowArmor",
+    "original": "73 Fold Falcon XB Rear Window Armor",
+    "translation": "73款福特猎鹰XB后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconRearWindshield3",
+    "original": "73 Fold Falcon XB Rear Windshield",
+    "translation": "73款福特猎鹰XB后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconSeatFront3",
+    "original": "73 Fold Falcon XB Front Seat",
+    "translation": "73款福特猎鹰XB前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconSeatRear3",
+    "original": "73 Fold Falcon XB Rear Seat",
+    "translation": "73款福特猎鹰XB后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconSpoiler0",
+    "original": "73 Fold Falcon XB Spoiler",
+    "translation": "73款福特猎鹰XB后扰流板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconSpoilerRoof1",
+    "original": "73 Fold Falcon XB Roof Spoiler",
+    "translation": "73款福特猎鹰XB车顶扰流板",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconTire3",
+    "original": "73 Fold Falcon XB Tire",
+    "translation": "73款福特猎鹰XB轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconTrunkDoor3",
+    "original": "73 Fold Falcon XB Trunk Lid",
+    "translation": "73款福特猎鹰XB后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconWindshield3",
+    "original": "73 Fold Falcon XB Windshield",
+    "translation": "73款福特猎鹰XB前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconWindshieldArmor",
+    "original": "73 Fold Falcon XB Windshield Armor",
+    "translation": "73款福特猎鹰XB前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.73fordFalconWindshieldRearArmor",
+    "original": "73 Fold Falcon XB Rear Windshield Armor",
+    "translation": "73款福特猎鹰XB后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_73fordFalcon.MakeFrontBullbar",
+    "original": "Make 73 Fold Falcon XB Front Bullbar",
+    "translation": "制造73款福特猎鹰XB前防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_73fordFalcon.MakeFrontBumper",
+    "original": "Make 73 Fold Falcon XB Front Bumper",
+    "translation": "制造73款福特猎鹰XB前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_73fordFalcon.MakeFrontDoor",
+    "original": "Make 73 Fold Falcon XB Front Door",
+    "translation": "制造73款福特猎鹰XB前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_73fordFalcon.MakeFrontReinforcedBumper",
+    "original": "Make 73 Fold Falcon XB Front Reinforced Bumper",
+    "translation": "制造73款福特猎鹰XB加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_73fordFalcon.MakeFrontReinforcedBumperPS1",
+    "original": "Make Pursuit Special Front Reinforced Bumper Mk1",
+    "translation": "制造73款福特猎鹰追击特仕版加固前保险杠 Mk1",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_73fordFalcon.MakeFrontReinforcedBumperPS2",
+    "original": "Make Pursuit Special Front Reinforced Bumper Mk2",
+    "translation": "制造73款福特猎鹰追击特仕版加固前保险杠 Mk2",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_73fordFalcon.MakeFrontSeat",
+    "original": "Make 73 Fold Falcon XB Front Seat",
+    "translation": "制造73款福特猎鹰XB前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_73fordFalcon.MakeFrontSideWindow",
+    "original": "Make 73 Fold Falcon XB Front Side Window",
+    "translation": "制造73款福特猎鹰XB前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_73fordFalcon.MakeFrontWindowArmor",
+    "original": "Make 73 Fold Falcon XB Front Window Armor",
+    "translation": "制造73款福特猎鹰XB前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_73fordFalcon.MakeFrontWindshield",
+    "original": "Make 73 Fold Falcon XB Front Windshield",
+    "translation": "制造73款福特猎鹰XB前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_73fordFalcon.MakeFrontWindshieldArmor",
+    "original": "Make 73 Fold Falcon XB Front Windshield Armor",
+    "translation": "制造73款福特猎鹰XB前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_73fordFalcon.MakeHood",
+    "original": "Make 73 Fold Falcon XB Hood",
+    "translation": "制造73款福特猎鹰XB引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_73fordFalcon.MakeHoodPS",
+    "original": "Make Pursuit Special Hood",
+    "translation": "制造73款福特猎鹰追击特仕版引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_73fordFalcon.MakeMufflerPS",
+    "original": "Make Pursuit Special Muffler",
+    "translation": "制造73款福特猎鹰追击特仕版消声器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_73fordFalcon.MakeRearBumper",
+    "original": "Make 73 Fold Falcon XB Rear Bumper",
+    "translation": "制造73款福特猎鹰XB后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_73fordFalcon.MakeRearSeat",
+    "original": "Make 73 Fold Falcon XB Rear Seat",
+    "translation": "制造73款福特猎鹰XB后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_73fordFalcon.MakeRearSideWindow",
+    "original": "Make 73 Fold Falcon XB Rear Side Window",
+    "translation": "制造73款福特猎鹰XB后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_73fordFalcon.MakeRearWindowArmor",
+    "original": "Make 73 Fold Falcon XB Rear Window Armor",
+    "translation": "制造73款福特猎鹰XB后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_73fordFalcon.MakeRearWindshield",
+    "original": "Make 73 Fold Falcon XB Rear Windshield",
+    "translation": "制造73款福特猎鹰XB后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_73fordFalcon.MakeRearWindshieldArmor",
+    "original": "Make 73 Fold Falcon XB Rear Windshield Armor",
+    "translation": "制造73款福特猎鹰XB后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_73fordFalcon.MakeRoofrack",
+    "original": "Make Small Vintage Roofrack",
+    "translation": "制造73款福特猎鹰小型复古车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_73fordFalcon.MakeStoragePS",
+    "original": "Make Pursuit Special Extended Storage",
+    "translation": "制造73款福特猎鹰追击特仕版扩展储物箱",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_73fordFalcon.MakeTire",
+    "original": "Make 73 Fold Falcon XB Tire",
+    "translation": "制造73款福特猎鹰XB轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_73fordFalcon.MakeTirePS",
+    "original": "Make Pursuit Special Tire",
+    "translation": "制造73款福特猎鹰追击特仕版轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_73fordFalcon.MakeTrunkLid",
+    "original": "Make 73 Fold Falcon XB Trunk Lid",
+    "translation": "制造73款福特猎鹰XB后备箱盖",
+    "stage": 1
+  }
+]

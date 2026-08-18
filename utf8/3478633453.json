@@ -1,0 +1,290 @@
+[
+  {
+    "key": "IGUI_VehicleName04vwTouran",
+    "original": "'04 Volkswagen Touran",
+    "translation": "'04款大众途安",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartTOU04Roofrack",
+    "original": "Roofrack",
+    "translation": "车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartTOU04Trunk",
+    "original": "Trunk Storage",
+    "translation": "后备箱",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.04vwTouranBackSideWindow1",
+    "original": "04 Volkswagen Touran Back Side Window",
+    "translation": "04款大众途安尾侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.04vwTouranBackWindowArmor",
+    "original": "04 Volkswagen Touran Back Window Armor",
+    "translation": "04款大众途安尾窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.04vwTouranBullbarFrontA",
+    "original": "04 Volkswagen Touran Front Bullbar",
+    "translation": "04款大众途安前防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.04vwTouranBumperFront0",
+    "original": "04 Volkswagen Touran Front Bumper",
+    "translation": "04款大众途安前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.04vwTouranBumperFrontA",
+    "original": "04 Volkswagen Touran Reinforced Front Bumper",
+    "translation": "04款大众途安加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.04vwTouranBumperRear0",
+    "original": "04 Volkswagen Touran Rear Bumper",
+    "translation": "04款大众途安后保险杠",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.04vwTouranEngineDoor1",
+    "original": "04 Volkswagen Touran Hood",
+    "translation": "04款大众途安引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.04vwTouranFrontDoor1",
+    "original": "04 Volkswagen Touran Front Door",
+    "translation": "04款大众途安前车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.04vwTouranFrontSeat1",
+    "original": "04 Volkswagen Touran Seat",
+    "translation": "04款大众途安前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.04vwTouranFrontSideWindow1",
+    "original": "04 Volkswagen Touran Front Side Window",
+    "translation": "04款大众途安前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.04vwTouranFrontWindowArmor",
+    "original": "04 Volkswagen Touran Front Window Armor",
+    "translation": "04款大众途安前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.04vwTouranMagazine",
+    "original": "04 Volkswagen Touran Auto Manual",
+    "translation": "04款大众途安汽车手册",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.04vwTouranRearDoor1",
+    "original": "04 Volkswagen Touran Rear Door",
+    "translation": "04款大众途安后车门",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.04vwTouranRearSeat1",
+    "original": "04 Volkswagen Touran Rear Seat",
+    "translation": "04款大众途安后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.04vwTouranRearSideWindow1",
+    "original": "04 Volkswagen Touran Rear Side Window",
+    "translation": "04款大众途安后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.04vwTouranRearWindowArmor",
+    "original": "04 Volkswagen Touran Rear Window Armor",
+    "translation": "04款大众途安后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.04vwTouranTire1",
+    "original": "04 Volkswagen Touran Tire",
+    "translation": "04款大众途安轮胎",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.04vwTouranTrunkDoor1",
+    "original": "04 Volkswagen Touran Trunk Lid",
+    "translation": "04款大众途安后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.04vwTouranWindshield1",
+    "original": "04 Volkswagen Touran Windshield",
+    "translation": "04款大众途安前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.04vwTouranWindshieldArmor",
+    "original": "04 Volkswagen Touran Windshield Armor",
+    "translation": "04款大众途安前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.04vwTouranWindshieldRear1",
+    "original": "04 Volkswagen Touran Rear Windshield",
+    "translation": "04款大众途安后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.04vwTouranWindshieldRearArmor",
+    "original": "04 Volkswagen Touran Rear Windshield Armor",
+    "translation": "04款大众途安后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_04vwTouran.MakeBackSideWindow",
+    "original": "Make 04 Volkswagen Touran Back Side Window",
+    "translation": "制造04款大众途安尾侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_04vwTouran.MakeBackWindowArmor",
+    "original": "Make 04 Volkswagen Touran Back Window Armor",
+    "translation": "制造04款大众途安尾窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_04vwTouran.MakeFrontBullbarA",
+    "original": "Make 04 Volkswagen Touran Front Bullbar",
+    "translation": "制造04款大众途安前防撞护栏",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_04vwTouran.MakeFrontDoor",
+    "original": "Make 04 Volkswagen Touran Front Door",
+    "translation": "制造04款大众途安前车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_04vwTouran.MakeFrontSeat",
+    "original": "Make 04 Volkswagen Touran Front Seat",
+    "translation": "制造04款大众途安前排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_04vwTouran.MakeFrontSideWindow",
+    "original": "Make 04 Volkswagen Touran Front Side Window",
+    "translation": "制造04款大众途安前侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_04vwTouran.MakeFrontWindowArmor",
+    "original": "Make 04 Volkswagen Touran Front Window Armor",
+    "translation": "制造04款大众途安前窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_04vwTouran.MakeFrontWindshield",
+    "original": "Make 04 Volkswagen Touran Front Windshield",
+    "translation": "制造04款大众途安前挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_04vwTouran.MakeFrontWindshieldArmor",
+    "original": "Make 04 Volkswagen Touran Front Windshield Armor",
+    "translation": "制造04款大众途安前挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_04vwTouran.MakeHood",
+    "original": "Make 04 Volkswagen Touran Hood",
+    "translation": "制造04款大众途安引擎盖",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_04vwTouran.MakeModernLargeRoofrack",
+    "original": "Make Modern Large Roofrack",
+    "translation": "制造04款大众途安现代大型车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_04vwTouran.MakeModernSmallRoofrack",
+    "original": "Make Modern Small Roofrack",
+    "translation": "制造04款大众途安现代小型车顶行李架",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_04vwTouran.MakeRearDoor",
+    "original": "Make 04 Volkswagen Touran Rear Door",
+    "translation": "制造04款大众途安后车门",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_04vwTouran.MakeRearSeat",
+    "original": "Make 04 Volkswagen Touran Rear Seat",
+    "translation": "制造04款大众途安后排座椅",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_04vwTouran.MakeRearSideWindow",
+    "original": "Make 04 Volkswagen Touran Rear Side Window",
+    "translation": "制造04款大众途安后侧窗",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_04vwTouran.MakeRearWindowArmor",
+    "original": "Make 04 Volkswagen Touran Rear Window Armor",
+    "translation": "制造04款大众途安后窗装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_04vwTouran.MakeRearWindshield",
+    "original": "Make 04 Volkswagen Touran Rear Windshield",
+    "translation": "制造04款大众途安后挡风玻璃",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_04vwTouran.MakeRearWindshieldArmor",
+    "original": "Make 04 Volkswagen Touran Rear Windshield Armor",
+    "translation": "制造04款大众途安后挡风玻璃装甲",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_04vwTouran.MakeReinforcedBumper",
+    "original": "Make 04 Volkswagen Touran Reinforced Bumper",
+    "translation": "制造04款大众途安加固前保险杠",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_04vwTouran.MakeTire",
+    "original": "Make 04 Volkswagen Touran Tire",
+    "translation": "制造04款大众途安轮胎",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_04vwTouran.MakeTrunkLid",
+    "original": "Make 04 Volkswagen Touran Trunk Lid",
+    "translation": "制造04款大众途安后备箱盖",
+    "stage": 1
+  },
+  {
+    "key": "UI_CraftCat_Armoring",
+    "original": "Armoring",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "UI_CraftCat_Mechanical",
+    "original": "Mechanical",
+    "translation": "",
+    "stage": 0
+  }
+]

@@ -1,0 +1,278 @@
+[
+  {
+    "key": "ItemName_TWeapons.CHockeyStick",
+    "original": "Carbon Fiber Hockey Stick",
+    "translation": "碳纤维曲棍球棒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TWeapons.CHockeyStickWire",
+    "original": "Carbon Fiber Hockey Stick - Barbed Wire",
+    "translation": "带铁丝网的曲棍球棒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TWeapons.HalberdAxe",
+    "original": "Halberd - Axe",
+    "translation": "戟 - 斧",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TWeapons.HalberdSpear",
+    "original": "Halberd - Spear",
+    "translation": "戟 - 矛",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TWeapons.LongSword",
+    "original": "Long Sword",
+    "translation": "长剑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TWeapons.MilitaryKnife",
+    "original": "Military Knife",
+    "translation": "军用刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TWeapons.SpearTBlade",
+    "original": "Spear With Ninja Sword",
+    "translation": "带战术忍者刀的长矛",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TWeapons.SpearTKnife",
+    "original": "Spear with Hunting Knife",
+    "translation": "带战术刀的长矛",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TWeapons.SpearTMachete",
+    "original": "Spear With Tactical Machete",
+    "translation": "带战术砍刀的长矛",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TWeapons.TacticalAxe",
+    "original": "Tactical Axe",
+    "translation": "战术斧",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TWeapons.TacticalBlade",
+    "original": "Tactical Ninja Sword",
+    "translation": "战术忍者刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TWeapons.TacticalKnife",
+    "original": "Tactical Knife",
+    "translation": "战术刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TWeapons.TacticalMachete",
+    "original": "Tactical Machete",
+    "translation": "战术砍刀",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_TWeapons.TacticalTomahawk",
+    "original": "Tactical Tomahawk",
+    "translation": "战术战斧",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_BarbedWireCHockeyStick",
+    "original": "Barbed Wire C Hockey Stick",
+    "translation": "给碳纤维冰球棍缠绕铁丝网",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_BindTacticalSpear",
+    "original": "Bind Tactical Spear",
+    "translation": "给长矛加装战术武器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_DuctTapeTacticalSpear",
+    "original": "Duct Tape Tactical Spear",
+    "translation": "用胶带固定战术长矛",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_HalberdAxeMode",
+    "original": "Halberd Axe Mode",
+    "translation": "切换为戟斧模式",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_HalberdSpearMode",
+    "original": "Halberd Spear Mode",
+    "translation": "切换为戟矛模式",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeHalberd1",
+    "original": "Make Halberd1",
+    "translation": "制作戟 (方式一)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeHalberd2",
+    "original": "Make Halberd2",
+    "translation": "制作戟 (方式二)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_TWReclaimFromSpear",
+    "original": "TW Reclaim From Spear",
+    "translation": "从长矛上回收战术武器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_WireTacticalSpear",
+    "original": "Wire Tactical Spear",
+    "translation": "用铁丝给长矛加装战术武器",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Add_Wire_to_Carbon_Hockey_Stick",
+    "original": "======Original Text Missing====",
+    "translation": "给碳素曲棍球杆加装钢丝绳",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Attach_Ninja_Sword_to_Spear",
+    "original": "======Original Text Missing====",
+    "translation": "将忍者刀绑到长矛上",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Attach_Tactical_Knife_to_Spear",
+    "original": "======Original Text Missing====",
+    "translation": "将战术刀绑到长矛上",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Attach_Tactical_Machete_to_Spear",
+    "original": "======Original Text Missing====",
+    "translation": "将战术砍刀绑到长矛上",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Butcher_Bird",
+    "original": "======Original Text Missing====",
+    "translation": "处理鸟类",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Butcher_Rabbit",
+    "original": "======Original Text Missing====",
+    "translation": "处理兔子",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Butcher_Small_Animal",
+    "original": "======Original Text Missing====",
+    "translation": "处理小型动物",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Create_Spear",
+    "original": "======Original Text Missing====",
+    "translation": "制作长矛",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Drill_Plank",
+    "original": "======Original Text Missing====",
+    "translation": "在木板上钻孔",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Halberd_Axe_Mode",
+    "original": "======Original Text Missing====",
+    "translation": "戟：斧模式",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Halberd_Spear_Mode",
+    "original": "======Original Text Missing====",
+    "translation": "戟：矛模式",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Fishing_Rod",
+    "original": "======Original Text Missing====",
+    "translation": "制作钓竿",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Halberd",
+    "original": "======Original Text Missing====",
+    "translation": "制作戟",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Make_Stake",
+    "original": "======Original Text Missing====",
+    "translation": "制作木桩",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Reclaim_Ninja_Sword_from_Spear",
+    "original": "======Original Text Missing====",
+    "translation": "从长矛上取下忍者刀",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Reclaim_Tactical_Knife_from_Spear",
+    "original": "======Original Text Missing====",
+    "translation": "从长矛上取下战术刀",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Reclaim_Tactical_Machete_from_Spear",
+    "original": "======Original Text Missing====",
+    "translation": "从长矛上取下战术砍刀",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Slice_Bread",
+    "original": "======Original Text Missing====",
+    "translation": "切面包",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Slice_Fillet",
+    "original": "======Original Text Missing====",
+    "translation": "切鱼片",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Slice_Frog",
+    "original": "======Original Text Missing====",
+    "translation": "处理青蛙",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Slice_Ham",
+    "original": "======Original Text Missing====",
+    "translation": "切火腿",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Slice_Pie",
+    "original": "======Original Text Missing====",
+    "translation": "切馅饼",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Slice_Watermelon",
+    "original": "======Original Text Missing====",
+    "translation": "切西瓜",
+    "stage": 2
+  }
+]

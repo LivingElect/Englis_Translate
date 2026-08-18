@@ -1,0 +1,776 @@
+[
+  {
+    "key": "ContextMenu_IdentifyAll",
+    "original": "All",
+    "translation": "识别全部",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_IdentifyHalf",
+    "original": "Half",
+    "translation": "识别部分",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_StudyPlant",
+    "original": "Study",
+    "translation": "研究植物",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_StudyPlantTT",
+    "original": "Study berries and mushrooms to learn to differentiate which ones are poisonous.",
+    "translation": "研究浆果和蘑菇，学会辨别哪些是有毒的。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_PlantStudyAlreadyDone",
+    "original": "I have already studied this.",
+    "translation": "我已经研究过这个了。",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_PlantStudyDone",
+    "original": "Done.",
+    "translation": "研究完成了。",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_dtitems.DTAngerBook1",
+    "original": "Emotional intelligence: Anger. Vol 1",
+    "translation": "情绪管理:愤怒 Vol.1",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_dtitems.DTAngerBook2",
+    "original": "Emotional intelligence: Anger. Vol 2",
+    "translation": "情绪管理:愤怒 Vol.2",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_dtitems.DTAngerBook3",
+    "original": "Emotional intelligence: Anger. Vol 3",
+    "translation": "情绪管理:愤怒 Vol.3",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_dtitems.DTAngerBook4",
+    "original": "Emotional intelligence: Anger. Vol 4",
+    "translation": "情绪管理:愤怒 Vol.4",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_dtitems.DTAngerBook5",
+    "original": "Emotional intelligence: Anger. Vol 5",
+    "translation": "情绪管理:愤怒 Vol.5",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_dtitems.DTBoredomBook1",
+    "original": "Emotional intelligence: Boredom. Vol 1",
+    "translation": "情绪管理:无聊 Vol.1",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_dtitems.DTBoredomBook2",
+    "original": "Emotional intelligence: Boredom. Vol 2",
+    "translation": "情绪管理:无聊 Vol.2",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_dtitems.DTBoredomBook3",
+    "original": "Emotional intelligence: Boredom. Vol 3",
+    "translation": "情绪管理:无聊 Vol.3",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_dtitems.DTBoredomBook4",
+    "original": "Emotional intelligence: Boredom. Vol 4",
+    "translation": "情绪管理:无聊 Vol.4",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_dtitems.DTBoredomBook5",
+    "original": "Emotional intelligence: Boredom. Vol 5",
+    "translation": "情绪管理:无聊 Vol.5",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_dtitems.DTStressBook1",
+    "original": "Emotional intelligence: Stress. Vol 1",
+    "translation": "情绪管理:压力 Vol.1",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_dtitems.DTStressBook2",
+    "original": "Emotional intelligence: Stress. Vol 2",
+    "translation": "情绪管理:压力 Vol.2",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_dtitems.DTStressBook3",
+    "original": "Emotional intelligence: Stress. Vol 3",
+    "translation": "情绪管理:压力 Vol.3",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_dtitems.DTStressBook4",
+    "original": "Emotional intelligence: Stress. Vol 4",
+    "translation": "情绪管理:压力 Vol.4",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_dtitems.DTStressBook5",
+    "original": "Emotional intelligence: Stress. Vol 5",
+    "translation": "情绪管理:压力 Vol.5",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_dtitems.DTUnhappynessBook1",
+    "original": "Emotional intelligence: Unhappyness. Vol 1",
+    "translation": "情绪管理:不开心 Vol.1",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_dtitems.DTUnhappynessBook2",
+    "original": "Emotional intelligence: Unhappyness. Vol 2",
+    "translation": "情绪管理:不开心 Vol.2",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_dtitems.DTUnhappynessBook3",
+    "original": "Emotional intelligence: Unhappyness. Vol 3",
+    "translation": "情绪管理:不开心 Vol.3",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_dtitems.DTUnhappynessBook4",
+    "original": "Emotional intelligence: Unhappyness. Vol 4",
+    "translation": "情绪管理:不开心 Vol.4",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_dtitems.DTUnhappynessBook5",
+    "original": "Emotional intelligence: Unhappyness. Vol 5",
+    "translation": "情绪管理:不开心 Vol.5",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_dtemallergy_Bad_desc_lvl1",
+    "original": "Sporadic sneezing and coughing.",
+    "translation": "偶尔打喷嚏和咳嗽。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_dtemallergy_Bad_desc_lvl2",
+    "original": "Frequent sneezing and coughing, itching in various parts of the body. You feel pain from scratching.",
+    "translation": "频繁地打喷嚏和咳嗽，身体多处发痒。抓挠会感到疼痛。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_dtemallergy_Bad_desc_lvl3",
+    "original": "Itching almost all over the body. The pain increases a lot.",
+    "translation": "几乎全身都在发痒。疼痛感大幅增加。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_dtemallergy_Bad_desc_lvl4",
+    "original": "The allergy has taken over your whole body. You are suffocating, your fatigue, tiredness and health decrease.",
+    "translation": "过敏反应已遍布全身。你感到窒息，体力、精力与生命值都在下降。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_dtemallergy_Bad_lvl1",
+    "original": "Allergy",
+    "translation": "过敏",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_dtemallergy_Bad_lvl2",
+    "original": "Allergy",
+    "translation": "过敏",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_dtemallergy_Bad_lvl3",
+    "original": "Allergy",
+    "translation": "过敏",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_dtemallergy_Bad_lvl4",
+    "original": "Allergy",
+    "translation": "过敏",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_dtembloodlust_Bad_desc_lvl1",
+    "original": "You start thinking about your next victim.",
+    "translation": "你开始寻思下一个受害者了。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_dtembloodlust_Bad_desc_lvl2",
+    "original": "Long time without killing anyone, your mood is affected.",
+    "translation": "有段时间没杀戮了，你的心情受到了影响。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_dtembloodlust_Bad_desc_lvl3",
+    "original": "Too long without killing anyone, your mood is affected even more.",
+    "translation": "太久没有杀戮了，你的心情变得更糟了。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_dtembloodlust_Bad_desc_lvl4",
+    "original": "In danger of developing permanent mood problems.",
+    "translation": "有可能会产生永久性的情绪问题。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_dtembloodlust_Bad_lvl1",
+    "original": "Bloodlust",
+    "translation": "嗜血",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_dtembloodlust_Bad_lvl2",
+    "original": "Bloodlust",
+    "translation": "嗜血",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_dtembloodlust_Bad_lvl3",
+    "original": "Bloodlust",
+    "translation": "嗜血",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_dtembloodlust_Bad_lvl4",
+    "original": "Bloodlust",
+    "translation": "嗜血",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_dtemcaffeine_Bad_desc_lvl1",
+    "original": "No caffeine in the body. You are in a bad mood.",
+    "translation": "体内缺乏咖啡因。你的心情很差。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_dtemcaffeine_Bad_lvl1",
+    "original": "Addiction to caffeine",
+    "translation": "咖啡因成瘾",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_dtemcaffeine_Good_desc_lvl1",
+    "original": "Caffeine in the body. You are in a good mood.",
+    "translation": "体内含有咖啡因。你的心情很好。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_dtemcaffeine_Good_lvl1",
+    "original": "Addiction to caffeine",
+    "translation": "咖啡因成瘾",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_dtemoverdose_Bad_desc_lvl2",
+    "original": "Slight agitation and sweating.",
+    "translation": "轻微的焦躁和出汗。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_dtemoverdose_Bad_desc_lvl3",
+    "original": "You feel a little drowsy.",
+    "translation": "你感到有些昏昏欲睡。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_dtemoverdose_Bad_desc_lvl4",
+    "original": "High intoxication, danger of death.",
+    "translation": "严重中毒，有生命危险。",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_dtemoverdose_Bad_lvl2",
+    "original": "Overdose",
+    "translation": "药物过量",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_dtemoverdose_Bad_lvl3",
+    "original": "Overdose",
+    "translation": "药物过量",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_dtemoverdose_Bad_lvl4",
+    "original": "Overdose",
+    "translation": "药物过量",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DTEM",
+    "original": "Dynamic Traits and Expanded Moodles",
+    "translation": "动态特质与扩展情绪",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DTEM_EnableOverdoseMechanic",
+    "original": "Enable overdose mechanic.",
+    "translation": "启用药物过量机制。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DTEM_EnablePillsTraitsDevelopmentInGame",
+    "original": "Enable being able to develop Nervous Wreck and Melancholic during the game.",
+    "translation": "允许在游戏中后天形成“神经衰弱”和“忧郁”特质。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_AddictedToCaffeine",
+    "original": "Addicted to caffeine",
+    "translation": "咖啡因成瘾",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_AddictedToCaffeineDesc",
+    "original": "Irritability, stress and fatigue when not consuming caffeine.",
+    "translation": "缺乏咖啡因时会感到烦躁、紧张和疲劳。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Alcoholic",
+    "original": "Alcoholic",
+    "translation": "嗜酒如命",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_AlcoholicDesc",
+    "original": "You need alcohol flowing through your veins to feel good.",
+    "translation": "你需要酒精流淌在血管里才能感觉良好。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_AmateurElectrician",
+    "original": "Amateur electrician",
+    "translation": "业余电工",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_AmateurElectricianDesc",
+    "original": "You have practiced enough, you are ready to connect generators.",
+    "translation": "你已经练习得够多了，可以连接发电机了。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Anorexy",
+    "original": "Anorexia",
+    "translation": "厌食症",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_AnorexyDesc",
+    "original": "Eating disorder. Intense fear of gaining weight.",
+    "translation": "一种进食障碍。极度害怕体重增加。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Bloodlust",
+    "original": "Bloodlust",
+    "translation": "嗜血",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BloodlustDesc",
+    "original": "Uncontrollable desire to kill. Your mood will be affected if you don't get victims.",
+    "translation": "无法控制的杀戮欲望。如果没有猎物，你的心情就会受到影响。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BrittleKnees",
+    "original": "Brittle Knees",
+    "translation": "膝盖脆弱",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_BrittleKneesDesc",
+    "original": "Your condition is terrible, your fitness is very reduced.",
+    "translation": "你的身体状况极差，体能大幅降低。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Fibromyalgia",
+    "original": "Fibromyalgia",
+    "translation": "纤维肌痛",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_FibromyalgiaDesc",
+    "original": "Fibromyalgia.",
+    "translation": "纤维肌痛症。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Flabby",
+    "original": "Flabby",
+    "translation": "体格虚弱",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_FlabbyDesc",
+    "original": "Your condition is bad, your fitness is reduced.",
+    "translation": "你的身体状况很差，体格有所下降。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Flimsy",
+    "original": "Flimsy",
+    "translation": "力量虚弱",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_FlimsyDesc",
+    "original": "Your condition is bad, your strength is reduced.",
+    "translation": "你的身体状况很差，力量有所下降。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Frail",
+    "original": "Frail",
+    "translation": "力量孱弱",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_FrailDesc",
+    "original": "Your condition is terrible, your strength is very reduced.",
+    "translation": "你的身体状况极差，力量非常孱弱。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Melancholic",
+    "original": "Melancholic",
+    "translation": "忧郁",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_MelancholicDesc",
+    "original": "Feelings of hopelessness are constant. Sad situations affect you more strongly.",
+    "translation": "绝望感如影随形。悲伤的情景对你的影响更强烈。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_NervousWreck",
+    "original": "Nervous Wreck",
+    "translation": "神经衰弱",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_NervousWreckDesc",
+    "original": "You are anxious by nature. Stressful situations affect you more strongly.",
+    "translation": "你天性焦虑。充满压力的环境对你的影响更强烈。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Nightmares",
+    "original": "Nightmares",
+    "translation": "噩梦缠身",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_NightmaresDesc",
+    "original": "You suffer nightmares more often than others.",
+    "translation": "你比其他人更容易做噩梦。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_PhysicallyActive",
+    "original": "Physically Active",
+    "translation": "活力充沛",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_PhysicallyActiveDesc",
+    "original": "Energetic person. Spending energy makes you feel good.",
+    "translation": "精力旺盛的人。消耗能量让你感觉良好。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_PillsAllergy",
+    "original": "Allergic to pills",
+    "translation": "药物过敏",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_PillsAllergyDesc",
+    "original": "Taking pills is not good for you. Perhaps the books are friendlier.",
+    "translation": "吃药对你没好处。也许书本是更友好的选择。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Pluviophile",
+    "original": "Pluviophile",
+    "translation": "喜雨者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_PluviophileDesc",
+    "original": "You love the rain. Your mood improves by being under it.",
+    "translation": "你热爱雨天。待在雨中能改善你的心情。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Pluviophobia",
+    "original": "Pluviophobia",
+    "translation": "恐雨症",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_PluviophobiaDesc",
+    "original": "You hate the rain. Your mood worsens by being under it.",
+    "translation": "你讨厌雨天。待在雨中会使你的心情恶化。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Prodigy",
+    "original": "Prodigy",
+    "translation": "天赋异禀",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ProdigyDesc",
+    "original": "You train Strength and Fitness faster than other people.",
+    "translation": "你训练力量和体格的速度比别人快。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_Sedentary",
+    "original": "Sedentary",
+    "translation": "久坐不动",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_SedentaryDesc",
+    "original": "Inactive lifestyle. You don't like wasting energy.",
+    "translation": "习惯于不活跃的生活方式。你不喜欢浪费能量。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_WildPlantsAllergy",
+    "original": "Allergic to wild plants",
+    "translation": "野生植物过敏",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_WildPlantsAllergyDesc",
+    "original": "Wild plants generate allergies, some more, some less. Better to avoid them.",
+    "translation": "野生植物会让你过敏，有的轻微，有的严重。最好避开它们。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_amcarpenter",
+    "original": "Carpenter",
+    "translation": "木匠学徒",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_amcarpenterdesc",
+    "original": "提升学习木工的效率。",
+    "translation": "提升学习木工的效率。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_amcook",
+    "original": "Scullion",
+    "translation": "厨房帮工",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_amcookdesc",
+    "original": "提升食物制作的效率和最终品质。",
+    "translation": "提升食物制作的效率和最终品质。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_amelectrician",
+    "original": "Electrical-technician",
+    "translation": "电气技师",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_amelectriciandesc",
+    "original": " 提升电气设备的维修、安装与操作效率。",
+    "translation": " 提升电气设备的维修、安装与操作效率。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_amforager",
+    "original": "Forager",
+    "translation": "觅食者",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_amforagerdesc",
+    "original": "野外觅食相关基础技能加成，可提升植物识别与采集效率",
+    "translation": "野外觅食相关基础技能加成，可提升植物识别与采集效率",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ammechanic",
+    "original": "Auto Mechanic",
+    "translation": "汽车技工",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ammechanicdesc",
+    "original": "提升车辆维修、保养与改装的效率。",
+    "translation": "提升车辆维修、保养与改装的效率。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ammetalworker",
+    "original": "Metalwelder",
+    "translation": "金属焊工",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_ammetalworkerdesc",
+    "original": "提升金属制品的制作、维修与加固效率。",
+    "translation": "提升金属制品的制作、维修与加固效率。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_amtrapper",
+    "original": "Trapper",
+    "translation": "陷阱猎人",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_amtrapperdesc",
+    "original": "提升陷阱的制作效率与捕获成功率。",
+    "translation": "提升陷阱的制作效率与捕获成功率。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_cutter",
+    "original": "Cutter",
+    "translation": "劈砍专精",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_cutterdesc",
+    "original": "提升斧头、砍刀等武器的挥砍速度，并降低其耐久消耗。",
+    "translation": "提升斧头、砍刀等武器的挥砍速度，并降低其耐久消耗。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_durabile",
+    "original": "Durability",
+    "translation": "经久耐用",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_durabiledesc",
+    "original": "你使用的所有工具、武器和装备耐久度消耗得更慢。",
+    "translation": "你使用的所有工具、武器和装备耐久度消耗得更慢。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_gunfan",
+    "original": "Shooter",
+    "translation": "枪手",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_gunfandesc",
+    "original": "提升所有枪械的瞄准、换弹速度和射击稳定性。",
+    "translation": "提升所有枪械的瞄准、换弹速度和射击稳定性。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_lightfooted",
+    "original": "Lightfooted",
+    "translation": "轻手轻脚",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_lightfooteddesc",
+    "original": "大幅降低移动时发出的声响，让你更难被察觉。",
+    "translation": "大幅降低移动时发出的声响，让你更难被察觉。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_nimble",
+    "original": "Nimble",
+    "translation": "身手敏捷",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_nimbledesc",
+    "original": "提升近战中的攻击和移动速度，更容易从围攻中脱身。",
+    "translation": "提升近战中的攻击和移动速度，更容易从围攻中脱身。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_shortbladefan",
+    "original": "Piercer",
+    "translation": "短刀专精",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_shortbladefandesc",
+    "original": "提升匕首、小刀等短刃武器的攻击速度与暴击率。",
+    "translation": "提升匕首、小刀等短刃武器的攻击速度与暴击率。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_shortbluntfan",
+    "original": "Crusher",
+    "translation": "短棍专精",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_shortbluntfandesc",
+    "original": "提升锤子、棍棒等短钝武器的伤害，并增加击倒或造成敌人硬直的概率。",
+    "translation": "提升锤子、棍棒等短钝武器的伤害，并增加击倒或造成敌人硬直的概率。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_sneaky",
+    "original": "Sneaky",
+    "translation": "鬼鬼祟祟",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_sneakydesc",
+    "original": "你在潜行时更不容易被敌人看到和听到。",
+    "translation": "你在潜行时更不容易被敌人看到和听到。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_spearman",
+    "original": "Lancer",
+    "translation": "长矛专精",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_spearmandesc",
+    "original": "有效提升长矛类武器的攻击距离和命中率。",
+    "translation": "有效提升长矛类武器的攻击距离和命中率。",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_swordsman",
+    "original": "Swordsman",
+    "translation": "剑术专精",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_swordsmandesc",
+    "original": "提升长剑类武器的攻击伤害和挥舞速度，并略微增加格挡效率。",
+    "translation": "提升长剑类武器的攻击伤害和挥舞速度，并略微增加格挡效率。",
+    "stage": 1
+  }
+]

@@ -1,0 +1,266 @@
+[
+  {
+    "key": "ItemName_Base.Caution_Backpack_Radio",
+    "original": "Caution Radio Backpack",
+    "translation": "警戒无线电背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Caution_Balaclava",
+    "original": "Caution Balaclava",
+    "translation": "警戒面罩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Caution_Boots",
+    "original": "Caution Boots",
+    "translation": "警戒靴子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Caution_BulletproofVest",
+    "original": "Caution Plate Carrier",
+    "translation": "警戒防弹背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Caution_Cap",
+    "original": "Caution Cap",
+    "translation": "警戒帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Caution_DarkZoneBag",
+    "original": "Caution Contamination Container [Large]",
+    "translation": "警戒污染隔离箱 [大型]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Caution_DarkZoneCanister_BeltLeft",
+    "original": "Caution Contamination Canister [Small]",
+    "translation": "警戒污染隔离罐 [左]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Caution_DarkZoneCanister_BeltRight",
+    "original": "Caution Contamination Canister [Small]",
+    "translation": "警戒污染隔离罐 [右]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Caution_DarkZonePack",
+    "original": "Caution Contamination Container [Medium]",
+    "translation": "警戒污染隔离箱 [中型]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Caution_ElbowPads",
+    "original": "Caution Elbow Pads",
+    "translation": "警戒护肘",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Caution_GasMask",
+    "original": "Caution Gas Mask",
+    "translation": "警戒防毒面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Caution_Gloves",
+    "original": "Caution Gloves",
+    "translation": "警戒手套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Caution_HeavyKneePads",
+    "original": "Caution Knee Pads [Heavy]",
+    "translation": "警戒护膝 [重型]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Caution_Helmet_Rook_FaceShield",
+    "original": "Caution Helmet [Visor]",
+    "translation": "警戒头盔 [防护面罩]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Caution_Helmet_Rook_FaceShieldUp",
+    "original": "Caution Helmet [Visor]",
+    "translation": "警戒头盔 [面罩抬起]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Caution_KneePads",
+    "original": "Caution Knee Pads",
+    "translation": "警戒护膝",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Caution_LightJacket",
+    "original": "Caution Jacket",
+    "translation": "警戒夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Caution_LightJacket_RolledUpSleeves",
+    "original": "Caution Jacket",
+    "translation": "警戒夹克 [卷袖]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Caution_Pants",
+    "original": "Caution Pants",
+    "translation": "警戒长裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Caution_Pants_Tuck",
+    "original": "Caution Pants",
+    "translation": "警戒长裤[收紧裤脚]",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Caution_ShoulderPads",
+    "original": "Caution Shoulder Pads",
+    "translation": "警戒护肩",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Caution_Backpack",
+    "original": "Caution Backpack",
+    "translation": "制作警戒背包",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Caution_Balaclava",
+    "original": "Caution Balaclava",
+    "translation": "制作警戒面罩",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Caution_Boots",
+    "original": "Caution Boots",
+    "translation": "制作警戒靴子",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Caution_Bulletproof_Vest",
+    "original": "Caution Bulletproof Vest",
+    "translation": "制作警戒防弹背心",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Caution_Cap",
+    "original": "Caution Cap",
+    "translation": "制作警戒帽",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Caution_Elbow_Pads",
+    "original": "Caution Elbow Pads",
+    "translation": "制作警戒护肘",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Caution_Gas_Mask",
+    "original": "Caution Gas Mask",
+    "translation": "制作警戒防毒面具",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Caution_Gloves",
+    "original": "Caution Gloves",
+    "translation": "制作警戒手套",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Caution_Jacket",
+    "original": "Caution Jacket",
+    "translation": "制作警戒夹克",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Caution_Knee_Pads",
+    "original": "Caution Knee Pads",
+    "translation": "制作警戒护膝",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Caution_Pants",
+    "original": "Caution Pants",
+    "translation": "制作警戒长裤",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Caution_Shoulder_Pads",
+    "original": "Caution Shoulder Pads",
+    "translation": "制作警戒护肩",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_JordanalSpawns.Caution_UnitChance",
+    "original": "Caution Unit spawn chance in percentage for medical areas",
+    "translation": "医疗区域警戒单位生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_JordanalSpawns.Caution_UnitChance_Army",
+    "original": "Caution Unit spawn chance in percentage for military areas",
+    "translation": "军事区域警戒单位生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_JordanalSpawns.Caution_UnitChance_Army_tooltip",
+    "original": "Its percentual, but it does share its chance with other outfits, so at 100 you will never get only zombies with this outfits",
+    "translation": "此概率会与其他服装共享生成权重，设为100%时该服装僵尸仍不会独占刷新",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_JordanalSpawns.Caution_UnitChance_General",
+    "original": "Caution Unit spawn chance in percentage for general areas",
+    "translation": "普通区域警戒单位生成概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_JordanalSpawns.Caution_UnitChance_General_tooltip",
+    "original": "Its percentual, but it does share its chance with other outfits, so at 100 you will never get only zombies with this outfits",
+    "translation": "此概率会与其他服装共享生成权重，设为100%时该服装僵尸仍不会独占刷新",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_JordanalSpawns.Caution_UnitChance_tooltip",
+    "original": "Its percentual, but it does share its chance with other outfits, so at 100 you will never get only zombies with this outfits",
+    "translation": "此概率会与其他服装共享生成权重，设为100%时该服装僵尸仍不会独占刷新",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Caution_Visor_Helmet_[Rook]",
+    "original": "======Original Text Missing====",
+    "translation": "制作警戒面罩头盔 [堡垒]",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Caution_Knee_Pads_[Heavy]",
+    "original": "======Original Text Missing====",
+    "translation": "制作警戒护膝 [重型]",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Caution_Container_[Large]",
+    "original": "======Original Text Missing====",
+    "translation": "制作警戒容器 [大型]",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Caution_Container_[Medium]",
+    "original": "======Original Text Missing====",
+    "translation": "制作警戒容器 [中型]",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Caution_Container_[Small]",
+    "original": "======Original Text Missing====",
+    "translation": "制作警戒容器 [小型]",
+    "stage": 2
+  }
+]

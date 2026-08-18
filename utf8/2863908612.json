@@ -1,0 +1,152 @@
+[
+  {
+    "key": "Moodles_SixthSense_Bad_lvl1",
+    "original": "There is someone quite close",
+    "translation": "有人离我不远.",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_SixthSense_Bad_lvl2",
+    "original": "There is someone close",
+    "translation": "有人离我挺近的.",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_SixthSense_Bad_lvl3",
+    "original": "There is someone very close",
+    "translation": "有人离我很近了",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_SixthSense_Bad_lvl4",
+    "original": "I have a bad feeling about this",
+    "translation": "感觉不太对头.",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_SixthSense_Custom",
+    "original": "There is someone within %1 meters.",
+    "translation": "%1 米范围内有人.",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_SixthSense_Good_lvl1",
+    "original": "There is someone around",
+    "translation": "附近有人.",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_SixthSense_Good_lvl2",
+    "original": "There is someone not too far",
+    "translation": "不远处有人.",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_SixthSense_Good_lvl3",
+    "original": "There is someone in the distance",
+    "translation": "远处有人.",
+    "stage": 1
+  },
+  {
+    "key": "Moodles_SixthSense_Good_lvl4",
+    "original": "I'm not alone out there",
+    "translation": "我并不是这里的唯一一个\\\"人\\\".",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BalanceTraits_SixthSense",
+    "original": "Sixth Sense",
+    "translation": "第六感",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Moodles",
+    "original": "Modded Moodles",
+    "translation": "第六感设置",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Moodles_SixthSenseDaysSurvived",
+    "original": "Days Survived required",
+    "translation": "所需的生存天数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Moodles_SixthSenseDaysSurvived_tooltip",
+    "original": "How many days a character must survive to unlock Sixth Sense. If set to 0, this unlock condition will be ignored.",
+    "translation": "角色需要生存多少天才能解锁第六感. 如果设为 0, 那么会忽略此解锁条件.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Moodles_SixthSenseDynamic",
+    "original": "Sixth Sense is dynamic",
+    "translation": "第六感动态解锁",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Moodles_SixthSenseDynamic_tooltip",
+    "original": "There are 3 unlock conditions, which you can customize below. Setting everything to 0 will pretty much make trait free, but you play as you want. Recommended values are set to default.",
+    "translation": "共有三个可自定义的解锁条件. 将条件设为 0 会忽略对应的条件, 玩家可以根据自己的喜好加以调整. 默认值是模组的建议值.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Moodles_SixthSenseKillsRequired",
+    "original": "Zombie Kills required",
+    "translation": "所需击杀僵尸的数目",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Moodles_SixthSenseKillsRequired_tooltip",
+    "original": "How many zombie kills a character must have to unlock Sixth Sense. If set to 0, this unlock condition will be ignored.",
+    "translation": "需要击杀多少僵尸才能解锁第六感. 如果设为 0, 那么会忽略此解锁条件.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Moodles_SixthSenseLevelsRequired",
+    "original": "Lightfooted + Nimble levels required",
+    "translation": "所需的轻巧+敏捷等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Moodles_SixthSenseLevelsRequired_tooltip",
+    "original": "How many total levels in Lightfooted and Nimble you need to get to unlock Sixth Sense. If set to 0, this unlock condition will be ignored.",
+    "translation": "需要轻巧+敏捷等级总计达到多少级才能解锁第六感. 如果设为 0, 那么会忽略此解锁条件.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Moodles_SixthSenseWorksOnHumans",
+    "original": "SixthSense trait works on humans",
+    "translation": "第六感对人类生效",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_Moodles_SixthSenseWorksOnHumans_tooltip",
+    "original": "Deactivate if you intend to play cooperatively only.",
+    "translation": "Deactivate if you intend to play cooperatively only.",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_SixthSense_Key",
+    "original": "Sixth Sense",
+    "translation": "第六感",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_SixthSense",
+    "original": "Sixth Sense",
+    "translation": "第六感",
+    "stage": 1
+  },
+  {
+    "key": "UI_trait_SixthSenseDesc",
+    "original": "You can feel when somebody is around. <BR> A moodle indicates the distance of the closest humanoid being.",
+    "translation": "你能感受到附近是否有人. <BR> 状态栏会提示你离最近的人型生物有多近.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_BalanceTraits",
+    "original": "======Original Text Missing====",
+    "translation": "第六感平衡特质",
+    "stage": 2
+  }
+]

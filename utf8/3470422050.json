@@ -1,0 +1,266 @@
+[
+  {
+    "key": "ContextMenu_AttachHolsterToBeltLeft",
+    "original": "Attach To Belt Left Side",
+    "translation": "装备到左侧腰带",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_AttachHolsterToBeltRight",
+    "original": "Attach To Belt Right Side",
+    "translation": "装备到右侧腰带",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_AttachHolsterToHipArmorLeft",
+    "original": "Attach To Left Hip Armor",
+    "translation": "装备到左胯装甲",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_AttachHolsterToHipArmorRight",
+    "original": "Attach To Right Hip Armor",
+    "translation": "装备到右胯装甲",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_AttachHolsterToHipLeft",
+    "original": "Attach To Left Hip",
+    "translation": "装备到左胯部",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_AttachHolsterToHipRight",
+    "original": "Attach To Right Hip",
+    "translation": "装备到右胯部",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_AttachPouchToHipLeft",
+    "original": "Attach To Left Side",
+    "translation": "装备到左侧",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_AttachPouchToHipLeftOnArmor",
+    "original": "Attach To Left Side On Armor",
+    "translation": "装备到装甲左侧",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_AttachPouchToHipRight",
+    "original": "Attach To Right Side",
+    "translation": "装备到右侧",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_AttachPouchToHipRightOnArmor",
+    "original": "Attach To Right Side On Armor",
+    "translation": "装备到装甲右侧",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_AttachSheathToBack",
+    "original": "Attach To Back",
+    "translation": "装备到背部",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_AttachSheathToBeltLeft",
+    "original": "Attach To Belt Left Side",
+    "translation": "装备到左侧腰带",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_AttachSheathToBeltRight",
+    "original": "Attach To Belt Right Side",
+    "translation": "装备到右侧腰带",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_AttachSheathToHipArmorLeft",
+    "original": "Attach To Left Hip Armor",
+    "translation": "装备到左胯装甲",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_AttachSheathToHipArmorRight",
+    "original": "Attach To Right Hip Armor",
+    "translation": "装备到右胯装甲",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_AttachSheathToHipLeft",
+    "original": "Attach To Left Hip",
+    "translation": "装备到左胯部",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_AttachSheathToHipRight",
+    "original": "Attach To Right Hip",
+    "translation": "装备到右胯部",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_DownHoodieOpen",
+    "original": "Hood Down Open",
+    "translation": "放下兜帽敞开",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ShirtFemale",
+    "original": "Female",
+    "translation": "女款",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ShirtMan",
+    "original": "Man",
+    "translation": "男款",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UpHoodieOpen",
+    "original": "Hood Up Open",
+    "translation": "竖起兜帽敞开",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HotbarAttachment_KATTAJ1BackSheath",
+    "original": "Back Sheath",
+    "translation": "背部刀鞘",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HotbarAttachment_KATTAJ1HelmetWithMount",
+    "original": "KATTAJ1 Helmet Mount",
+    "translation": "KATTAJ1头盔支架",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HotbarAttachment_KATTAJ1beltLeftHolster",
+    "original": "Belt Holster Left",
+    "translation": "左侧腰带枪套",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HotbarAttachment_KATTAJ1beltLeftSheath",
+    "original": "Belt Sheath Left",
+    "translation": "左侧腰带刀鞘",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HotbarAttachment_KATTAJ1beltRightHolster",
+    "original": "Belt Holster Right",
+    "translation": "右侧腰带枪套",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HotbarAttachment_KATTAJ1beltRightSheath",
+    "original": "Belt Sheath Right",
+    "translation": "右侧腰带刀鞘",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HotbarAttachment_KATTAJ1hipArmorLeftHolster",
+    "original": "Hip Holster On Armor Left",
+    "translation": "左侧装甲胯部枪套",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HotbarAttachment_KATTAJ1hipArmorLeftSheath",
+    "original": "Hip Sheath On Armor Left",
+    "translation": "左侧装甲胯部刀鞘",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HotbarAttachment_KATTAJ1hipArmorRightHolster",
+    "original": "Hip Holster On Armor Right",
+    "translation": "右侧装甲胯部枪套",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HotbarAttachment_KATTAJ1hipArmorRightSheath",
+    "original": "Hip Sheath On Armor Right",
+    "translation": "右侧装甲胯部刀鞘",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HotbarAttachment_KATTAJ1hipLeftHolster",
+    "original": "Hip Holster Left",
+    "translation": "左侧胯部枪套",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HotbarAttachment_KATTAJ1hipLeftSheath",
+    "original": "Hip Sheath Left",
+    "translation": "左侧胯部刀鞘",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HotbarAttachment_KATTAJ1hipRightHolster",
+    "original": "Hip Holster Right",
+    "translation": "右侧胯部枪套",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_HotbarAttachment_KATTAJ1hipRightSheath",
+    "original": "Hip Sheath Right",
+    "translation": "右侧胯部刀鞘",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_KATTAJ1_ArmsProtectionLower",
+    "original": "Arms Protection Lower",
+    "translation": "前臂护甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_KATTAJ1_ArmsProtectionUpper",
+    "original": "Arms Protection Upper",
+    "translation": "上臂护甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_KATTAJ1_BulletproofVest",
+    "original": "Bulletproof Vest",
+    "translation": "防弹背心",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_KATTAJ1_LegsProtectionLower",
+    "original": "Legs Protection Lower",
+    "translation": "小腿护甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_KATTAJ1_LegsProtectionUpper",
+    "original": "Legs Protection Upper",
+    "translation": "大腿护甲",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.KATTAJ1_TacticalFlashlight",
+    "original": "Tactical Flashlight",
+    "translation": "战术手电筒",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_KATTAJ1_InsertBattery",
+    "original": "KATTAJ1 Insert Battery",
+    "translation": "装入电池",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_KATTAJ1_RemoveBattery",
+    "original": "KATTAJ1 Remove Battery",
+    "translation": "取出电池",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_KATTAJ1_TacticalFlashlight",
+    "original": "Flashlight manufactured by KATTAJ1 Industries. Provides light where it's completely gone. Durable and reliable. Can be mounted on some KATTAJ1 helmets",
+    "translation": "KATTAJ1工业制造的战术手电筒。在完全黑暗的环境中提供照明。坚固耐用且性能可靠。可安装在部分KATTAJ1头盔上",
+    "stage": 1
+  }
+]

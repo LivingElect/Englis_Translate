@@ -1,0 +1,302 @@
+[
+  {
+    "key": "Sandbox_DecreasingVehicleCondition",
+    "original": "Time Decreases Car Condition",
+    "translation": "时间降低车辆状况",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionBatteryChanceMultiplier",
+    "original": "Battery Chances multiplier",
+    "translation": "电瓶概率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionBatteryChanceMultiplier_tooltip",
+    "original": "Chance is checked to decrease battery charge<br>Chance is checked to remove battery<br>Chance is checked to damage battery<br>",
+    "translation": "检查减少电量的概率<br>检查移除电瓶的概率<br>检查损坏电瓶的概率<br>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionBrakeChanceMultiplier",
+    "original": "Brakes Chance Multiplier",
+    "translation": "刹车系统概率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionBrakehanceMultiplier_tooltip",
+    "original": "Chance is checked to damage breakes<br>",
+    "translation": "检查损坏刹车系统的概率<br>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionBreakLocks",
+    "original": "Check chance to break locks",
+    "translation": "检查破坏门锁的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionDamageParts",
+    "original": "Check chance to damage vehicle parts",
+    "translation": "检查损坏车辆零件的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionDefaultChanceMultiplier",
+    "original": "Default Chance Multiplier",
+    "translation": "默认概率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionDefaultChanceMultiplier_tooltip",
+    "original": "For custom modded item types : if  the vehicle part somehow doesn't belong to any other categories above, this chance is applied<br>Chance is checked to damage part<br>",
+    "translation": "针对自定义模组零件类型: 如果车辆零件不属于上述任何类别, 则应用此概率<br>检查损坏零件的概率<br>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionDeflateTires",
+    "original": "Check chance to deflate tires",
+    "translation": "检查轮胎泄气的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionDoorChanceMultiplier",
+    "original": "Doors Chances Multiplier",
+    "translation": "车门概率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionDoorChanceMultiplier_tooltip",
+    "original": "Chance is checked to break lock<br>Chance is checked to damage door<br>",
+    "translation": "检查破坏门锁的概率<br>检查损坏车门的概率<br>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionEngineChanceMultiplier",
+    "original": "Engine Chance Multiplier",
+    "translation": "发动机概率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionEngineChanceMultiplier_tooltip",
+    "original": "Chance is checked to damage engine<br>",
+    "translation": "检查损坏发动机的概率<br>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionEngineDoorChanceMultiplier",
+    "original": "Engine Door Chances Multiplier",
+    "translation": "发动机盖概率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionEngineDoorChanceMultiplier_tooltip",
+    "original": "Chance is checked to remove engine door<br>Chance is checked to damage engine door<br>",
+    "translation": "检查移除发动机盖的概率<br>检查损坏发动机盖的概率<br>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionGasTankChanceMultiplier",
+    "original": "Gas Tank Chance Multiplier",
+    "translation": "油箱概率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionGasTankChanceMultiplier_tooltip",
+    "original": "Chance is checked to damage gas tank<br>",
+    "translation": "检查损坏油箱的概率<br>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionGloveBoxChanceMultiplier",
+    "original": "Glovebox Chances Multiplier",
+    "translation": "手套箱概率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionGloveBoxChanceMultiplier_tooltip",
+    "original": "Chance is checked to damage glovebox<br>",
+    "translation": "检查损坏手套箱的概率<br>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionHeadlightChanceMultiplier",
+    "original": "Headlight Chances Multiplier",
+    "translation": "车头灯概率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionHeadlightChanceMultiplier_tooltip",
+    "original": "Chance is checked to remove headlight<br>Chance is checked to damage headlight<br>",
+    "translation": "检查移除车头灯的概率<br>检查损坏车头灯的概率<br>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionMaxChance",
+    "original": "Peak chance to damage/remove parts (%)",
+    "translation": "零件损坏/移除峰值概率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionMaxChance_tooltip",
+    "original": "Applied after and on peak day. (Applied on EACH part!)<br>Must be higher than the starting chance option!",
+    "translation": "在峰值天数及之后应用. (针对每个零件!)<br>必须高于起始概率选项!",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionMufflerChanceMultiplier",
+    "original": "Muffler Chances Multiplier",
+    "translation": "消音器概率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionMufflerChanceMultiplier_tooltip",
+    "original": "Chance is checked to remove muffler<br>Chance is checked to damage muffler<br>",
+    "translation": "检查移除消音器的概率<br>检查损坏消音器的概率<br>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionOriginalChance",
+    "original": "Starting chance to damage/remove parts (%)",
+    "translation": "零件损坏/移除起始概率 (%)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionOriginalChance_tooltip",
+    "original": "Applied before and on start day. (Applied on EACH part!)<br>Must be lower than the peak chance option!",
+    "translation": "在起始天数及之前应用. (针对每个零件!)<br>必须低于峰值概率选项!",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionPeakDay",
+    "original": "Peak Day",
+    "translation": "峰值天数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionPeakDay_tooltip",
+    "original": "The day the chance to damage/remove parts will stop incrasing, and after which the peak chance is always applied.<br>Must be higher than the start day option!",
+    "translation": "零件损坏/移除概率停止增加的天数, 在此天数之后始终应用峰值概率.<br>必须大于起始天数选项!",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionRadioChanceMultiplier",
+    "original": "Radio Chances Multiplier",
+    "translation": "收音机概率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionRadioChanceMultiplier_tooltip",
+    "original": "Chance is checked to damage radio<br>",
+    "translation": "检查损坏收音机的概率<br>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionReduceBatteryLife",
+    "original": "Check chance to decrease battery charge",
+    "translation": "检查减少电量的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionRemoveParts",
+    "original": "Check chance to remove vehicle parts",
+    "translation": "检查移除车辆零件的概率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionSeatChanceMultiplier",
+    "original": "Seat Chances Multiplier",
+    "translation": "座椅概率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionSeatChanceMultiplier_tooltip",
+    "original": "Chance is checked to remove seat<br>",
+    "translation": "检查移除座椅的概率<br>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionStartDay",
+    "original": "Start Day",
+    "translation": "起始天数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionStartDay_tooltip",
+    "original": "The day the chance to damage/remove parts starts increasing, and before which the start chance is always applied. (for EACH vehicle part, when the vehicle spawns)",
+    "translation": "零件损坏/移除概率开始增加的天数, 在此天数之前始终应用起始概率.<br> (针对每个车辆零件, 在车辆生成时生效)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionSuspensionChanceMultiplier",
+    "original": "Suspensions Chance Multiplier",
+    "translation": "悬挂系统概率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionSuspensionChanceMultiplier_tooltip",
+    "original": "Chance is checked to damage suspension<br>",
+    "translation": "检查损坏悬挂系统的概率<br>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionTireChanceMultiplier",
+    "original": "Tires Chances Multiplier",
+    "translation": "轮胎概率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionTireChanceMultiplier_tooltip",
+    "original": "Chance is checked to deflate tire<br>Chance is checked to remove tire<br>Chance is checked to damage tire<br>",
+    "translation": "检查轮胎泄气的概率<br>检查移除轮胎的概率<br>检查损坏轮胎的概率<br>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionTrunkChanceMultiplier",
+    "original": "Trunk Chances Multiplier",
+    "translation": "后备箱概率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionTrunkChanceMultiplier_tooltip",
+    "original": "Chance is checked to damage trunk<br>",
+    "translation": "检查损坏后备箱的概率<br>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionTrunkDoorChanceMultiplier",
+    "original": "Trunk Door Chances Multiplier",
+    "translation": "后备箱门概率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionTrunkDoorChanceMultiplier_tooltip",
+    "original": "Chance is checked to break lock<br>Chance is checked to remove trunk door<br>Chance is checked to damage trunk door<br>",
+    "translation": "检查破坏门锁的概率<br>检查移除后备箱门的概率<br>检查损坏后备箱门的概率<br>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionWindowChanceMultiplier",
+    "original": "Windows Chances Multiplier",
+    "translation": "车窗概率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionWindowChanceMultiplier_tooltip",
+    "original": "Chance is checked to remove window<br>Chance is checked to damage window<br>",
+    "translation": "检查移除车窗的概率<br>检查损坏车窗的概率<br>",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionWindshieldChanceMultiplier",
+    "original": "Windshields Chances Multiplier",
+    "translation": "挡风玻璃概率倍率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_DecreasingVehicleConditionWindshieldChanceMultiplier_tooltip",
+    "original": "Chance is checked to remove windshield<br>Chance is checked to damage windshield<br>",
+    "translation": "检查移除挡风玻璃的概率<br>检查损坏挡风玻璃的概率<br>",
+    "stage": 1
+  }
+]

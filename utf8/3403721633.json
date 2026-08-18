@@ -1,0 +1,56 @@
+[
+  {
+    "key": "Sandbox_NEPSDDebugMode",
+    "original": "Enable debug mode",
+    "translation": "启用调试模式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NEPSDDebugMode_tooltip",
+    "original": "Prints additional debug information to console",
+    "translation": "在控制台输出额外的调试信息",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NEPSDRateChangeDown",
+    "original": "Decrease Modifier",
+    "translation": "不适感减少系数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NEPSDRateChangeDown_tooltip",
+    "original": "Multiply discomfort decrease by this amount",
+    "translation": "将不适感的减少速度乘以这个系数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NEPSDRateChangeUp",
+    "original": "Increase Modifier",
+    "translation": "不适感增加系数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NEPSDRateChangeUp_tooltip",
+    "original": "Multiply discomfort increase by this amount",
+    "translation": "将不适感的增加速度乘以这个系数",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NEPSDTicksBetweenChecks",
+    "original": "Ticks between checks",
+    "translation": "检查间隔时间 (ticks)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NEPSDTicksBetweenChecks_tooltip",
+    "original": "Lower values will smooth changes, but at the cost of performamce.",
+    "translation": "数值越小变化越平滑，但会影响游戏性能",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_NepSlowDiscomfort",
+    "original": "Nepenthe's Slower Discomfort",
+    "translation": "Nepenthe减缓不适感",
+    "stage": 1
+  }
+]

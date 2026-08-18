@@ -1,0 +1,38 @@
+[
+  {
+    "key": "ConvertingTrashBagToGarbageBag",
+    "original": "Converting TrashBag To GarbageBag",
+    "translation": "转换垃圾袋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ConvertingTrashBagToGarbageBag",
+    "original": "Converting Trash Bag To Garbage Bag",
+    "translation": "转换垃圾袋",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RollBackRainCollectorBarrel",
+    "original": "RollBack Rain Collector Barrel",
+    "translation": "雨水收集桶版本回滚",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RollBackRainCollectorBarrel_PassRainCheck",
+    "original": "Fixing the Rain Update Bug",
+    "translation": "修复下雨更新BUG",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RollBackRainCollectorBarrel_PassRainCheck_tooltip",
+    "original": "Currently, in version 42, water in rain barrel is updated only while it is raining <LINE>If you move to a region with rain barrel after the rain has stopped in another area, <LINE>the water that should have accumulated during the rain will not update and will instead be updated all at once the next time it rains. Enabling this option fixes this issue. <LINE>However, as the status of rain barrel is checked every 10 minutes, there may be slight frame drops depending on the number of rain barrels",
+    "translation": "当前在42版本中，雨水桶中的水量只在下雨时更新<LINE>如果你在某个区域雨停后，移动到另一个有雨水桶的区域，<LINE>那么本该在下雨时收集到的雨水将不会更新，而是会等到下一次下雨时才一次性补上。启用此选项可以修复该问题。<LINE>但是，由于系统会每10分钟检查一次雨水桶的状态，因此根据雨水桶的数量，可能会出现轻微的掉帧现象。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RollBackRainCollectorBarrel_SnowIsWater",
+    "original": "Allow snow to fill the rain collector barrel",
+    "translation": "允许雪填充雨水收集桶",
+    "stage": 1
+  }
+]

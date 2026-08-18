@@ -1,0 +1,44 @@
+[
+  {
+    "key": "IGUI_RISKY_PARTY",
+    "original": "Party",
+    "translation": "队伍",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RISKY_PARTY_ADD_MEMBER",
+    "original": "Add Member",
+    "translation": "添加成员",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RISKY_PARTY_ASK",
+    "original": "Ask",
+    "translation": "要求",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RISKY_PARTY_TO_FOLLOW",
+    "original": "to follow",
+    "translation": "跟随",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RISKY_PARTY_TO_STOP_FOLLOW",
+    "original": "to stop follow",
+    "translation": "停止跟随",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_OPTION_PARTY_MENU",
+    "original": "Open Party Menu",
+    "translation": "打开队伍菜单",
+    "stage": 1
+  },
+  {
+    "key": "UI_optionscreen_binding_OPTION_PARTY_SYSTEM",
+    "original": "Party System",
+    "translation": "队伍系统",
+    "stage": 1
+  }
+]

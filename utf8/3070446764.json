@@ -1,0 +1,116 @@
+[
+  {
+    "key": "ContextMenu_P4Excalibolg_CheckExcalibolg",
+    "original": "Check the Excalibolg",
+    "translation": "查看圣剑波尔格",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4Excalibolg.P4AngelHalo",
+    "original": "Angel Halo",
+    "translation": "天使光环",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4Excalibolg.P4ExcalibolgBook",
+    "original": "Legend of Bludgeoning Angel",
+    "translation": "扑杀天使★传说",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4Excalibolg.P4ExcalibolgT1",
+    "original": "Excalibolg++",
+    "translation": "圣剑波尔格++",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4Excalibolg.P4ExcalibolgT2",
+    "original": "Excalibolg+",
+    "translation": "圣剑波尔格+",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4Excalibolg.P4ExcalibolgT3",
+    "original": "Excalibolg",
+    "translation": "圣剑波尔格",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4UpgradeExcalibolg1",
+    "original": "Upgrade Excalibolg",
+    "translation": "升级圣剑波尔格",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_P4UpgradeExcalibolg2",
+    "original": "Upgrade Excalibolg",
+    "translation": "升级圣剑波尔格",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_P4Excalibolg_WorldSpawn",
+    "original": "Excalibolg World Spawn",
+    "translation": "圣剑波尔格世界生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_P4Excalibolg_WorldSpawn_tooltip",
+    "original": "Enables world spawn for Excalibolg.",
+    "translation": "启用圣剑波尔格的世界生成功能",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_P4AngelHalo",
+    "original": "While equipped, the decaying corpse's health impact is completely nullified.",
+    "translation": "装备时完全免疫尸体造成的健康危害。",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_P4Excalibolg",
+    "original": "The more you use it, the better it performs when equipped.",
+    "translation": "熟练度越高，装备时的性能提升越大。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4Excalibolg_CheckExcalibolg_Lv1",
+    "original": "I didn't feel any particular...",
+    "translation": "完全感受不到任何变化...",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4Excalibolg_CheckExcalibolg_Lv2",
+    "original": "I feel more comfortable in my hands...",
+    "translation": "似乎开始逐渐顺手了...",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4Excalibolg_CheckExcalibolg_Lv3",
+    "original": "I feel very comfortable using it!",
+    "translation": "感觉已经相当熟练了！",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4Excalibolg_CheckExcalibolg_Lv4",
+    "original": "It feels as if it is part of the limb!",
+    "translation": "简直就像身体的一部分！",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4Excalibolg_CheckExcalibolg_Lv5",
+    "original": "This feels like... a Bludgeoning Angel!?",
+    "translation": "这种感觉...是扑杀天使！？",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4Excalibolg_Options_ShowXp_Name",
+    "original": "Show Experience",
+    "translation": "显示经验值",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4Excalibolg_Options_ShowXp_Tooltip",
+    "original": "When the checkbox is turned ON, the current experience information will also be displayed when you check the Excalibolg.",
+    "translation": "勾选此项后，查看圣剑波尔格时将显示当前经验值信息。",
+    "stage": 1
+  }
+]

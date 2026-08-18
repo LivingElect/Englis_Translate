@@ -1,0 +1,2252 @@
+[
+  {
+    "key": "ConvertATAFrontRoofLightItem",
+    "original": "Cut Rooflight",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "ConvertATARoofLightItem",
+    "original": "Cut Front Rooflight",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "CutHeavyChain",
+    "original": "Cut Heavy Chain",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "IGUI_ATA2_Bullbar_Large",
+    "original": "Large Bullbar",
+    "translation": "大型防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATA2_Bullbar_Large_Spiked",
+    "original": "Spiked Large Bullbar",
+    "translation": "尖刺大型防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATA2_Bullbar_Medium",
+    "original": "Medium Bullbar",
+    "translation": "中型防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATA2_Bullbar_Small",
+    "original": "Small Bullbar",
+    "translation": "小型防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATA2_Bullbar_Truck",
+    "original": "Truck Bullbar",
+    "translation": "卡车防撞栏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATA2_Plow",
+    "original": "Plow",
+    "translation": "铲板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATA2_Plow_Rusted",
+    "original": "Rusted Plow",
+    "translation": "锈蚀铲板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATA2_Plow_Spiked",
+    "original": "Spiked Plow",
+    "translation": "尖刺铲板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ATA2_Plow_Spiked_Rusted",
+    "original": "Rusted Spiked Plow",
+    "translation": "锈蚀尖刺铲板",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningCategory_protectionAccessories",
+    "original": "Accessories",
+    "translation": "配件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningCategory_protectionEngineMods",
+    "original": "Engine Upgrades",
+    "translation": "引擎升级",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningCategory_protectionHeavy",
+    "original": "Heavy",
+    "translation": "重型防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningCategory_protectionHeavyRusted",
+    "original": "Rusted Heavy",
+    "translation": "锈蚀重型防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningCategory_protectionHeavySpiked",
+    "original": "Spiked Heavy",
+    "translation": "尖刺重型防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningCategory_protectionHeavySpikedRusted",
+    "original": "Rusted Spiked Heavy",
+    "translation": "锈蚀尖刺重型防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningCategory_protectionLight",
+    "original": "Light",
+    "translation": "轻型防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningCategory_protectionLightRusted",
+    "original": "Rusted Light",
+    "translation": "锈蚀轻型防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningCategory_protectionLightSpiked",
+    "original": "Spiked Light",
+    "translation": "尖刺轻型防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningCategory_protectionLightSpikedRusted",
+    "original": "Rusted Spiked Light",
+    "translation": "锈蚀尖刺轻型防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningCategory_protectionMods",
+    "original": "Modifications",
+    "translation": "改装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningCategory_protectionPaper",
+    "original": "Paper",
+    "translation": "纸",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningCategory_protectionPaperSpiked",
+    "original": "Spiked Paper",
+    "translation": "纸质尖刺",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningCategory_protectionReinforced",
+    "original": "Reinforced",
+    "translation": "强化防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_TuningCategory_protectionReinforcedRusted",
+    "original": "Rusted Reinforced",
+    "translation": "锈蚀强化防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2AirScoop",
+    "original": "Air Scoop",
+    "translation": "进气口",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2AirScoopLarge",
+    "original": "Large Air Scoop",
+    "translation": "大型进气口",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2AirScoopLargeRound",
+    "original": "Large Round Air Scoop",
+    "translation": "大型圆形进气口",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2AirScoopLargeRoundRusted",
+    "original": "Rusted Large Round Air Scoop",
+    "translation": "锈蚀大型圆形进气口",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2AirScoopLargeRusted",
+    "original": "Rusted Large Air Scoop",
+    "translation": "锈蚀大型进气口",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2AirScoopMedium",
+    "original": "Medium Air Scoop",
+    "translation": "中型进气口",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2AirScoopMediumRusted",
+    "original": "Rusted Medium Air Scoop",
+    "translation": "锈蚀中型进气口",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2AirScoopNone",
+    "original": "Supercharger",
+    "translation": "增压器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2AirScoopPiped",
+    "original": "Piped Air Scoop",
+    "translation": "管道式进气口",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2AirScoopPipedPaper",
+    "original": "Paper Piped Air Scoop",
+    "translation": "纸质管道式进气口",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2AirScoopPipedRusted",
+    "original": "Rusted Piped Air Scoop",
+    "translation": "锈蚀管道式进气口",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2AirScoopSmall",
+    "original": "Small Air Scoop",
+    "translation": "小型进气口",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2AirScoopSmallRound",
+    "original": "Small Round Air Scoop",
+    "translation": "小型圆形进气口",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2AirScoopSmallRoundRusted",
+    "original": "Rusted Small Round Air Scoop",
+    "translation": "锈蚀小型圆形进气口",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2AirScoopSmallRusted",
+    "original": "Rusted Small Air Scoop",
+    "translation": "锈蚀小型进气口",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2Megaphone",
+    "original": "Megaphone",
+    "translation": "扩音器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2PoliceAntenna",
+    "original": "Police Antenna",
+    "translation": "警用天线",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2PoliceAntennaCenter",
+    "original": "Center Police Antenna",
+    "translation": "中部警用天线",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2PoliceAntennaFull",
+    "original": "Full Police Antennas",
+    "translation": "全套警用天线",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2PoliceAntennaLeft",
+    "original": "Left Police Antenna",
+    "translation": "左侧警用天线",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2PoliceAntennaOuter",
+    "original": "Outer Police Antennas",
+    "translation": "外部警用天线",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2PoliceAntennaRight",
+    "original": "Right Police Antenna",
+    "translation": "右侧警用天线",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorFrontLeftHeavy",
+    "original": "Heavy Front Left Door Protection",
+    "translation": "重型左前门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorFrontLeftHeavyRusted",
+    "original": "Rusted Heavy Front Left Door Protection",
+    "translation": "锈蚀重型左前门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorFrontLeftHeavySpiked",
+    "original": "Spiked Heavy Front Left Door Protection",
+    "translation": "尖刺重型左前门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorFrontLeftHeavySpikedRusted",
+    "original": "Rusted Spiked Heavy Front Left Door Protection",
+    "translation": "锈蚀尖刺重型左前门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorFrontLeftLight",
+    "original": "Light Front Left Door Protection",
+    "translation": "轻型左前门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorFrontLeftLightRusted",
+    "original": "Rusted Light Front Left Door Protection",
+    "translation": "锈蚀轻型左前门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorFrontLeftLightSpiked",
+    "original": "Spiked Light Front Left Door Protection",
+    "translation": "尖刺轻型左前门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorFrontLeftLightSpikedRusted",
+    "original": "Rusted Spiked Light Front Left Door Protection",
+    "translation": "锈蚀尖刺轻型左前门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorFrontLeftPaper",
+    "original": "Paper Front Left Door Protection",
+    "translation": "左前门纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorFrontLeftPaperSpiked",
+    "original": "Spiked Paper Front Left Door Protection",
+    "translation": "左前门尖刺纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorFrontLeftReinforced",
+    "original": "Reinforced Front Left Door Protection",
+    "translation": "强化左前门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorFrontLeftReinforcedRusted",
+    "original": "Rusted Reinforced Front Left Door Protection",
+    "translation": "锈蚀强化左前门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorFrontRightHeavy",
+    "original": "Heavy Front Right Door Protection",
+    "translation": "重型右前门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorFrontRightHeavyRusted",
+    "original": "Rusted Heavy Front Right Door Protection",
+    "translation": "锈蚀重型右前门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorFrontRightHeavySpiked",
+    "original": "Spiked Heavy Front Right Door Protection",
+    "translation": "尖刺重型右前门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorFrontRightHeavySpikedRusted",
+    "original": "Rusted Spiked Heavy Front Right Door Protection",
+    "translation": "锈蚀尖刺重型右前门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorFrontRightLight",
+    "original": "Light Front Right Door Protection",
+    "translation": "轻型右前门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorFrontRightLightRusted",
+    "original": "Rusted Light Front Right Door Protection",
+    "translation": "锈蚀轻型右前门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorFrontRightLightSpiked",
+    "original": "Spiked Light Front Right Door Protection",
+    "translation": "尖刺轻型右前门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorFrontRightLightSpikedRusted",
+    "original": "Rusted Spiked Light Front Right Door Protection",
+    "translation": "锈蚀尖刺轻型右前门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorFrontRightPaper",
+    "original": "Paper Front Right Door Protection",
+    "translation": "右前门纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorFrontRightPaperSpiked",
+    "original": "Spiked Paper Front Right Door Protection",
+    "translation": "右前门尖刺纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorFrontRightReinforced",
+    "original": "Reinforced Front Right Door Protection",
+    "translation": "强化右前门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorFrontRightReinforcedRusted",
+    "original": "Rusted Reinforced Front Right Door Protection",
+    "translation": "锈蚀强化右前门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorMiddleLeftHeavy",
+    "original": "Heavy Middle Left Door Protection",
+    "translation": "重型左中门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorMiddleLeftHeavyRusted",
+    "original": "Rusted Heavy Middle Left Door Protection",
+    "translation": "锈蚀重型左中门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorMiddleLeftHeavySpiked",
+    "original": "Spiked Heavy Middle Left Door Protection",
+    "translation": "尖刺重型左中门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorMiddleLeftHeavySpikedRusted",
+    "original": "Rusted Spiked Heavy Middle Left Door Protection",
+    "translation": "锈蚀尖刺重型左中门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorMiddleLeftLight",
+    "original": "Light Middle Left Door Protection",
+    "translation": "轻型左中门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorMiddleLeftLightRusted",
+    "original": "Rusted Light Middle Left Door Protection",
+    "translation": "锈蚀轻型左中门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorMiddleLeftLightSpiked",
+    "original": "Spiked Light Middle Left Door Protection",
+    "translation": "尖刺轻型左中门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorMiddleLeftLightSpikedRusted",
+    "original": "Rusted Spiked Light Middle Left Door Protection",
+    "translation": "锈蚀尖刺轻型左中门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorMiddleLeftPaper",
+    "original": "Paper Middle Left Door Protection",
+    "translation": "左中门纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorMiddleLeftPaperSpiked",
+    "original": "Spiked Paper Middle Left Door Protection",
+    "translation": "左中门尖刺纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorMiddleLeftReinforced",
+    "original": "Reinforced Middle Left Door Protection",
+    "translation": "强化左中门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorMiddleLeftReinforcedRusted",
+    "original": "Rusted Reinforced Middle Left Door Protection",
+    "translation": "锈蚀强化左中门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorMiddleRightHeavy",
+    "original": "Heavy Middle Right Door Protection",
+    "translation": "重型右中门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorMiddleRightHeavyRusted",
+    "original": "Rusted Heavy Middle Right Door Protection",
+    "translation": "锈蚀重型右中门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorMiddleRightHeavySpiked",
+    "original": "Spiked Heavy Middle Right Door Protection",
+    "translation": "尖刺重型右中门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorMiddleRightHeavySpikedRusted",
+    "original": "Rusted Spiked Heavy Middle Right Door Protection",
+    "translation": "锈蚀尖刺重型右中门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorMiddleRightLight",
+    "original": "Light Middle Right Door Protection",
+    "translation": "轻型右中门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorMiddleRightLightRusted",
+    "original": "Rusted Light Middle Right Door Protection",
+    "translation": "锈蚀轻型右中门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorMiddleRightLightSpiked",
+    "original": "Spiked Light Middle Right Door Protection",
+    "translation": "尖刺轻型右中门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorMiddleRightLightSpikedRusted",
+    "original": "Rusted Spiked Light Middle Right Door Protection",
+    "translation": "锈蚀尖刺轻型右中门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorMiddleRightPaper",
+    "original": "Paper Middle Right Door Protection",
+    "translation": "右中门纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorMiddleRightPaperSpiked",
+    "original": "Spiked Paper Middle Right Door Protection",
+    "translation": "右中门尖刺纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorMiddleRightReinforced",
+    "original": "Reinforced Middle Right Door Protection",
+    "translation": "强化右中门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorMiddleRightReinforcedRusted",
+    "original": "Rusted Reinforced Middle Right Door Protection",
+    "translation": "锈蚀强化右中门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorRearLeftHeavy",
+    "original": "Heavy Rear Left Door Protection",
+    "translation": "重型左后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorRearLeftHeavyRusted",
+    "original": "Rusted Heavy Rear Left Door Protection",
+    "translation": "锈蚀重型左后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorRearLeftHeavySpiked",
+    "original": "Spiked Heavy Rear Left Door Protection",
+    "translation": "尖刺重型左后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorRearLeftHeavySpikedRusted",
+    "original": "Rusted Spiked Heavy Rear Left Door Protection",
+    "translation": "锈蚀尖刺重型左后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorRearLeftLight",
+    "original": "Light Rear Left Door Protection",
+    "translation": "轻型左后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorRearLeftLightRusted",
+    "original": "Rusted Light Rear Left Door Protection",
+    "translation": "锈蚀轻型左后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorRearLeftLightSpiked",
+    "original": "Spiked Light Rear Left Door Protection",
+    "translation": "尖刺轻型左后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorRearLeftLightSpikedRusted",
+    "original": "Rusted Spiked Light Rear Left Door Protection",
+    "translation": "锈蚀尖刺轻型左后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorRearLeftPaper",
+    "original": "Paper Rear Left Door Protection",
+    "translation": "左后门纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorRearLeftPaperSpiked",
+    "original": "Spiked Paper Rear Left Door Protection",
+    "translation": "左后门尖刺纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorRearLeftReinforced",
+    "original": "Reinforced Rear Left Door Protection",
+    "translation": "强化左后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorRearLeftReinforcedRusted",
+    "original": "Rusted Reinforced Rear Left Door Protection",
+    "translation": "锈蚀强化左后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorRearRightHeavy",
+    "original": "Heavy Rear Right Door Protection",
+    "translation": "重型右后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorRearRightHeavyRusted",
+    "original": "Rusted Heavy Rear Right Door Protection",
+    "translation": "锈蚀重型右后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorRearRightHeavySpiked",
+    "original": "Spiked Heavy Rear Right Door Protection",
+    "translation": "尖刺重型右后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorRearRightHeavySpikedRusted",
+    "original": "Rusted Spiked Heavy Rear Right Door Protection",
+    "translation": "锈蚀尖刺重型右后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorRearRightLight",
+    "original": "Light Rear Right Door Protection",
+    "translation": "轻型右后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorRearRightLightRusted",
+    "original": "Rusted Light Rear Right Door Protection",
+    "translation": "锈蚀轻型右后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorRearRightLightSpiked",
+    "original": "Spiked Light Rear Right Door Protection",
+    "translation": "尖刺轻型右后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorRearRightLightSpikedRusted",
+    "original": "Rusted Spiked Light Rear Right Door Protection",
+    "translation": "锈蚀尖刺轻型右后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorRearRightPaper",
+    "original": "Paper Rear Right Door Protection",
+    "translation": "右后门纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorRearRightPaperSpiked",
+    "original": "Spiked Paper Rear Right Door Protection",
+    "translation": "右后门尖刺纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorRearRightReinforced",
+    "original": "Reinforced Rear Right Door Protection",
+    "translation": "强化右后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorRearRightReinforcedRusted",
+    "original": "Rusted Reinforced Rear Right Door Protection",
+    "translation": "锈蚀强化右后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorsRearHeavy",
+    "original": "Heavy Rear Door Protection",
+    "translation": "重型后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorsRearHeavyRusted",
+    "original": "Rusted Heavy Rear Door Protection",
+    "translation": "锈蚀重型后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorsRearHeavySpiked",
+    "original": "Spiked Heavy Rear Door Protection",
+    "translation": "尖刺重型后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorsRearHeavySpikedRusted",
+    "original": "Rusted Spiked Heavy Rear Door Protection",
+    "translation": "锈蚀尖刺重型后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorsRearLight",
+    "original": "Light Rear Door Protection",
+    "translation": "轻型后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorsRearLightRusted",
+    "original": "Rusted Light Rear Door Protection",
+    "translation": "锈蚀轻型后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorsRearLightSpiked",
+    "original": "Spiked Light Rear Door Protection",
+    "translation": "尖刺轻型后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorsRearLightSpikedRusted",
+    "original": "Rusted Spiked Light Rear Door Protection",
+    "translation": "锈蚀尖刺轻型后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorsRearPaper",
+    "original": "Paper Rear Door Protection",
+    "translation": "后门纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorsRearPaperSpiked",
+    "original": "Spiked Paper Rear Door Protection",
+    "translation": "后门尖刺纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorsRearReinforced",
+    "original": "Reinforced Rear Door Protection",
+    "translation": "强化后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionDoorsRearReinforcedRusted",
+    "original": "Rusted Reinforced Rear Door Protection",
+    "translation": "锈蚀强化后门防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionHoodHeavy",
+    "original": "Heavy Hood Protection",
+    "translation": "重型引擎盖防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionHoodHeavyRusted",
+    "original": "Rusted Heavy Hood Protection",
+    "translation": "锈蚀重型引擎盖防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionHoodHeavyRustedScoop",
+    "original": "Rusted Scooped Heavy Hood Protection",
+    "translation": "锈蚀带进气口的重型引擎盖防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionHoodHeavyScoop",
+    "original": "Scooped Heavy Hood Protection",
+    "translation": "带进气口的重型引擎盖防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionHoodHeavySpiked",
+    "original": "Spiked Heavy Hood Protection",
+    "translation": "尖刺重型引擎盖防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionHoodHeavySpikedRusted",
+    "original": "Rusted Spiked Heavy Hood Protection",
+    "translation": "锈蚀尖刺重型引擎盖防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionHoodHeavySpikedRustedScoop",
+    "original": "Rusted Scooped Spiked Heavy Hood Protection",
+    "translation": "锈蚀带进气口的尖刺重型引擎盖防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionHoodHeavySpikedScoop",
+    "original": "Scooped Spiked Heavy Hood Protection",
+    "translation": "带进气口的尖刺重型引擎盖防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionHoodLight",
+    "original": "Light Hood Protection",
+    "translation": "轻型引擎盖防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionHoodLightRusted",
+    "original": "Rusted Light Hood Protection",
+    "translation": "锈蚀轻型引擎盖防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionHoodLightRustedScoop",
+    "original": "Rusted Scooped Light Hood Protection",
+    "translation": "锈蚀带进气口的轻型引擎盖防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionHoodLightScoop",
+    "original": "Scooped Light Hood Protection",
+    "translation": "带进气口的轻型引擎盖防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionHoodLightSpiked",
+    "original": "Spiked Light Hood Protection",
+    "translation": "尖刺轻型引擎盖防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionHoodLightSpikedRusted",
+    "original": "Rusted Spiked Light Hood Protection",
+    "translation": "锈蚀尖刺轻型引擎盖防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionHoodLightSpikedRustedScoop",
+    "original": "Rusted Scooped Spiked Light Hood Protection",
+    "translation": "锈蚀带进气口的尖刺轻型引擎盖防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionHoodLightSpikedScoop",
+    "original": "Scooped Spiked Light Hood Protection",
+    "translation": "带进气口的尖刺轻型引擎盖防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionHoodPaper",
+    "original": "Paper Hood Protection",
+    "translation": "引擎盖纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionHoodPaperScoop",
+    "original": "Scooped Paper Hood Protection",
+    "translation": "引擎盖纸质进气口防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionHoodPaperSpiked",
+    "original": "Spiked Paper Hood Protection",
+    "translation": "引擎盖尖刺纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionHoodPaperSpikedScoop",
+    "original": "Scooped Spiked Paper Hood Protection",
+    "translation": "引擎盖尖刺纸质进气口防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionHoodReinforced",
+    "original": "Reinforced Hood Protection",
+    "translation": "强化引擎盖防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionHoodReinforcedRusted",
+    "original": "Rusted Reinforced Hood Protection",
+    "translation": "锈蚀强化引擎盖防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionHoodReinforcedRustedScoop",
+    "original": "Rusted Scooped Reinforced Hood Protection",
+    "translation": "锈蚀带进气口的强化引擎盖防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionHoodReinforcedScoop",
+    "original": "Scooped Reinforced Hood Protection",
+    "translation": "带进气口的强化引擎盖防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionTrunkHeavy",
+    "original": "Heavy Trunk Protection",
+    "translation": "重型后备箱防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionTrunkHeavyRusted",
+    "original": "Rusted Heavy Trunk Protection",
+    "translation": "锈蚀重型后备箱防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionTrunkHeavySpiked",
+    "original": "Spiked Heavy Trunk Protection",
+    "translation": "尖刺重型后备箱防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionTrunkHeavySpikedRusted",
+    "original": "Rusted Spiked Heavy Trunk Protection",
+    "translation": "锈蚀尖刺重型后备箱防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionTrunkLight",
+    "original": "Light Trunk Protection",
+    "translation": "轻型后备箱防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionTrunkLightRusted",
+    "original": "Rusted Light Trunk Protection",
+    "translation": "锈蚀轻型后备箱防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionTrunkLightSpiked",
+    "original": "Spiked Light Trunk Protection",
+    "translation": "尖刺轻型后备箱防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionTrunkLightSpikedRusted",
+    "original": "Rusted Spiked Light Trunk Protection",
+    "translation": "锈蚀尖刺轻型后备箱防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionTrunkPaper",
+    "original": "Paper Trunk Protection",
+    "translation": "后备箱纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionTrunkPaperSpiked",
+    "original": "Spiked Paper Trunk Protection",
+    "translation": "后备箱尖刺纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionTrunkReinforced",
+    "original": "Reinforced Trunk Protection",
+    "translation": "强化后备箱防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionTrunkReinforcedRusted",
+    "original": "Rusted Reinforced Trunk Protection",
+    "translation": "锈蚀强化后备箱防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowFrontLeftHeavy",
+    "original": "Heavy Window Front Left Protection",
+    "translation": "重型左前窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowFrontLeftHeavyRusted",
+    "original": "Rusted Heavy Window Front Left Protection",
+    "translation": "锈蚀重型左前窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowFrontLeftHeavySpiked",
+    "original": "Spiked Heavy Window Front Left Protection",
+    "translation": "尖刺重型左前窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowFrontLeftHeavySpikedRusted",
+    "original": "Rusted Spiked Heavy Window Front Left Protection",
+    "translation": "锈蚀尖刺重型左前窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowFrontLeftLight",
+    "original": "Light Window Front Left Protection",
+    "translation": "轻型左前窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowFrontLeftLightRusted",
+    "original": "Rusted Light Window Front Left Protection",
+    "translation": "锈蚀轻型左前窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowFrontLeftLightSpiked",
+    "original": "Spiked Light Window Front Left Protection",
+    "translation": "尖刺轻型左前窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowFrontLeftLightSpikedRusted",
+    "original": "Rusted Spiked Light Window Front Left Protection",
+    "translation": "锈蚀尖刺轻型左前窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowFrontLeftPaper",
+    "original": "Paper Window Front Left Protection",
+    "translation": "左前窗纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowFrontLeftPaperSpiked",
+    "original": "Spiked Paper Window Front Left Protection",
+    "translation": "左前窗尖刺纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowFrontLeftReinforced",
+    "original": "Reinforced Window Front Left Protection",
+    "translation": "强化左前窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowFrontLeftReinforcedRusted",
+    "original": "Rusted Reinforced Window Front Left Protection",
+    "translation": "锈蚀强化左前窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowFrontRightHeavy",
+    "original": "Heavy Window Front Right Protection",
+    "translation": "重型右前窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowFrontRightHeavyRusted",
+    "original": "Rusted Heavy Window Front Right Protection",
+    "translation": "锈蚀重型右前窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowFrontRightHeavySpiked",
+    "original": "Spiked Heavy Window Front Right Protection",
+    "translation": "尖刺重型右前窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowFrontRightHeavySpikedRusted",
+    "original": "Rusted Spiked Heavy Window Front Right Protection",
+    "translation": "锈蚀尖刺重型右前窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowFrontRightLight",
+    "original": "Light Window Front Right Protection",
+    "translation": "轻型右前窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowFrontRightLightRusted",
+    "original": "Rusted Light Window Front Right Protection",
+    "translation": "锈蚀轻型右前窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowFrontRightLightSpiked",
+    "original": "Spiked Light Window Front Right Protection",
+    "translation": "尖刺轻型右前窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowFrontRightLightSpikedRusted",
+    "original": "Rusted Spiked Light Window Front Right Protection",
+    "translation": "锈蚀尖刺轻型右前窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowFrontRightPaper",
+    "original": "Paper Window Front Right Protection",
+    "translation": "右前窗纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowFrontRightPaperSpiked",
+    "original": "Spiked Paper Window Front Right Protection",
+    "translation": "右前窗尖刺纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowFrontRightReinforced",
+    "original": "Reinforced Window Front Right Protection",
+    "translation": "强化右前窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowFrontRightReinforcedRusted",
+    "original": "Rusted Reinforced Window Front Right Protection",
+    "translation": "锈蚀强化右前窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowMiddleLeftHeavy",
+    "original": "Heavy Window Middle Left Protection",
+    "translation": "重型左中窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowMiddleLeftHeavyRusted",
+    "original": "Rusted Heavy Window Middle Left Protection",
+    "translation": "锈蚀重型左中窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowMiddleLeftHeavySpiked",
+    "original": "Spiked Heavy Window Middle Left Protection",
+    "translation": "尖刺重型左中窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowMiddleLeftHeavySpikedRusted",
+    "original": "Rusted Spiked Heavy Window Middle Left Protection",
+    "translation": "锈蚀尖刺重型左中窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowMiddleLeftLight",
+    "original": "Light Window Middle Left Protection",
+    "translation": "轻型左中窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowMiddleLeftLightRusted",
+    "original": "Rusted Light Window Middle Left Protection",
+    "translation": "锈蚀轻型左中窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowMiddleLeftLightSpiked",
+    "original": "Spiked Light Window Middle Left Protection",
+    "translation": "尖刺轻型左中窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowMiddleLeftLightSpikedRusted",
+    "original": "Rusted Spiked Light Window Middle Left Protection",
+    "translation": "锈蚀尖刺轻型左中窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowMiddleLeftPaper",
+    "original": "Paper Window Middle Left Protection",
+    "translation": "左中窗纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowMiddleLeftPaperSpiked",
+    "original": "Spiked Paper Window Middle Left Protection",
+    "translation": "左中窗尖刺纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowMiddleLeftReinforced",
+    "original": "Reinforced Window Middle Left Protection",
+    "translation": "强化左中窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowMiddleLeftReinforcedRusted",
+    "original": "Rusted Reinforced Window Middle Left Protection",
+    "translation": "锈蚀强化左中窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowMiddleRightHeavy",
+    "original": "Heavy Window Middle Right Protection",
+    "translation": "重型右中窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowMiddleRightHeavyRusted",
+    "original": "Rusted Heavy Window Middle Right Protection",
+    "translation": "锈蚀重型右中窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowMiddleRightHeavySpiked",
+    "original": "Spiked Heavy Window Middle Right Protection",
+    "translation": "尖刺重型右中窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowMiddleRightHeavySpikedRusted",
+    "original": "Rusted Spiked Heavy Window Middle Right Protection",
+    "translation": "锈蚀尖刺重型右中窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowMiddleRightLight",
+    "original": "Light Window Middle Right Protection",
+    "translation": "轻型右中窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowMiddleRightLightRusted",
+    "original": "Rusted Light Window Middle Right Protection",
+    "translation": "锈蚀轻型右中窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowMiddleRightLightSpiked",
+    "original": "Spiked Light Window Middle Right Protection",
+    "translation": "尖刺轻型右中窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowMiddleRightLightSpikedRusted",
+    "original": "Rusted Spiked Light Window Middle Right Protection",
+    "translation": "锈蚀尖刺轻型右中窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowMiddleRightPaper",
+    "original": "Paper Window Middle Right Protection",
+    "translation": "右中窗纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowMiddleRightPaperSpiked",
+    "original": "Spiked Paper Window Middle Right Protection",
+    "translation": "右中窗尖刺纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowMiddleRightReinforced",
+    "original": "Reinforced Window Middle Right Protection",
+    "translation": "强化右中窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowMiddleRightReinforcedRusted",
+    "original": "Rusted Reinforced Window Middle Right Protection",
+    "translation": "锈蚀强化右中窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearHeavy",
+    "original": "Heavy Rear window Protection",
+    "translation": "重型后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearHeavyRusted",
+    "original": "Rusted Heavy Rear window Protection",
+    "translation": "锈蚀重型后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearHeavySpiked",
+    "original": "Spiked Heavy Rear window Protection",
+    "translation": "尖刺重型后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearHeavySpikedRusted",
+    "original": "Rusted Spiked Heavy Rear window Protection",
+    "translation": "锈蚀尖刺重型后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearLeftHeavy",
+    "original": "Heavy Window Rear Left Protection",
+    "translation": "重型左后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearLeftHeavyRusted",
+    "original": "Rusted Heavy Window Rear Left Protection",
+    "translation": "锈蚀重型左后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearLeftHeavySpiked",
+    "original": "Spiked Heavy Window Rear Left Protection",
+    "translation": "尖刺重型左后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearLeftHeavySpikedRusted",
+    "original": "Rusted Spiked Heavy Window Rear Left Protection",
+    "translation": "锈蚀尖刺重型左后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearLeftLight",
+    "original": "Light Window Rear Left Protection",
+    "translation": "轻型左后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearLeftLightRusted",
+    "original": "Rusted Light Window Rear Left Protection",
+    "translation": "锈蚀轻型左后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearLeftLightSpiked",
+    "original": "Spiked Light Window Rear Left Protection",
+    "translation": "尖刺轻型左后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearLeftLightSpikedRusted",
+    "original": "Rusted Spiked Light Window Rear Left Protection",
+    "translation": "锈蚀尖刺轻型左后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearLeftPaper",
+    "original": "Paper Window Rear Left Protection",
+    "translation": "左后窗纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearLeftPaperSpiked",
+    "original": "Spiked Paper Window Rear Left Protection",
+    "translation": "左后窗尖刺纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearLeftReinforced",
+    "original": "Reinforced Window Rear Left Protection",
+    "translation": "强化左后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearLeftReinforcedRusted",
+    "original": "Rusted Reinforced Window Rear Left Protection",
+    "translation": "锈蚀强化左后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearLight",
+    "original": "Light Rear window Protection",
+    "translation": "轻型后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearLightRusted",
+    "original": "Rusted Light Rear window Protection",
+    "translation": "锈蚀轻型后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearLightSpiked",
+    "original": "Spiked Light Rear window Protection",
+    "translation": "尖刺轻型后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearLightSpikedRusted",
+    "original": "Rusted Spiked Light Rear window Protection",
+    "translation": "锈蚀尖刺轻型后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearPaper",
+    "original": "Paper Rear window Protection",
+    "translation": "后窗纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearPaperSpiked",
+    "original": "Spiked Paper Rear window Protection",
+    "translation": "后窗尖刺纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearReinforced",
+    "original": "Reinforced Rear window Protection",
+    "translation": "强化后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearReinforcedRusted",
+    "original": "Rusted Reinforced Rear window Protection",
+    "translation": "锈蚀强化后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearRightHeavy",
+    "original": "Heavy Window Rear Right Protection",
+    "translation": "重型右后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearRightHeavyRusted",
+    "original": "Rusted Heavy Window Rear Right Protection",
+    "translation": "锈蚀重型右后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearRightHeavySpiked",
+    "original": "Spiked Heavy Window Rear Right Protection",
+    "translation": "尖刺重型右后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearRightHeavySpikedRusted",
+    "original": "Rusted Spiked Heavy Window Rear Right Protection",
+    "translation": "锈蚀尖刺重型右后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearRightLight",
+    "original": "Light Window Rear Right Protection",
+    "translation": "轻型右后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearRightLightRusted",
+    "original": "Rusted Light Window Rear Right Protection",
+    "translation": "锈蚀轻型右后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearRightLightSpiked",
+    "original": "Spiked Light Window Rear Right Protection",
+    "translation": "尖刺轻型右后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearRightLightSpikedRusted",
+    "original": "Rusted Spiked Light Window Rear Right Protection",
+    "translation": "锈蚀尖刺轻型右后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearRightPaper",
+    "original": "Paper Window Rear Right Protection",
+    "translation": "右后窗纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearRightPaperSpiked",
+    "original": "Spiked Paper Window Rear Right Protection",
+    "translation": "右后窗尖刺纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearRightReinforced",
+    "original": "Reinforced Window Rear Right Protection",
+    "translation": "强化右后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindowRearRightReinforcedRusted",
+    "original": "Rusted Reinforced Window Rear Right Protection",
+    "translation": "锈蚀强化右后窗防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindshieldHeavy",
+    "original": "Heavy Windshield Protection",
+    "translation": "重型挡风玻璃防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindshieldHeavyRusted",
+    "original": "Rusted Heavy Windshield Protection",
+    "translation": "锈蚀重型挡风玻璃防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindshieldHeavySpiked",
+    "original": "Spiked Heavy Windshield Protection",
+    "translation": "尖刺重型挡风玻璃防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindshieldHeavySpikedRusted",
+    "original": "Rusted Spiked Heavy Windshield Protection",
+    "translation": "锈蚀尖刺重型挡风玻璃防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindshieldLight",
+    "original": "Light Windshield Protection",
+    "translation": "轻型挡风玻璃防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindshieldLightRusted",
+    "original": "Rusted Light Windshield Protection",
+    "translation": "锈蚀轻型挡风玻璃防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindshieldLightSpiked",
+    "original": "Spiked Light Windshield Protection",
+    "translation": "尖刺轻型挡风玻璃防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindshieldLightSpikedRusted",
+    "original": "Rusted Spiked Light Windshield Protection",
+    "translation": "锈蚀尖刺轻型挡风玻璃防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindshieldPaper",
+    "original": "Paper Windshield Protection",
+    "translation": "挡风玻璃纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindshieldPaperSpiked",
+    "original": "Spiked Paper Windshield Protection",
+    "translation": "挡风玻璃尖刺纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindshieldRearHeavy",
+    "original": "Heavy Rear Windshield Protection",
+    "translation": "重型后挡风玻璃防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindshieldRearHeavyRusted",
+    "original": "Rusted Heavy Rear Windshield Protection",
+    "translation": "锈蚀重型后挡风玻璃防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindshieldRearHeavySpiked",
+    "original": "Spiked Heavy Rear Windshield Protection",
+    "translation": "尖刺重型后挡风玻璃防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindshieldRearHeavySpikedRusted",
+    "original": "Rusted Spiked Heavy Rear Windshield Protection",
+    "translation": "锈蚀尖刺重型后挡风玻璃防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindshieldRearLight",
+    "original": "Light Rear Windshield Protection",
+    "translation": "轻型后挡风玻璃防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindshieldRearLightRusted",
+    "original": "Rusted Light Rear Windshield Protection",
+    "translation": "锈蚀轻型后挡风玻璃防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindshieldRearLightSpiked",
+    "original": "Spiked Light Rear Windshield Protection",
+    "translation": "尖刺轻型后挡风玻璃防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindshieldRearLightSpikedRusted",
+    "original": "Rusted Spiked Light Rear Windshield Protection",
+    "translation": "锈蚀尖刺轻型后挡风玻璃防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindshieldRearPaper",
+    "original": "Paper Rear Windshield Protection",
+    "translation": "后挡风玻璃纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindshieldRearPaperSpiked",
+    "original": "Spiked Paper Rear Windshield Protection",
+    "translation": "后挡风玻璃尖刺纸质防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindshieldRearReinforced",
+    "original": "Reinforced Rear Windshield Protection",
+    "translation": "强化后挡风玻璃防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindshieldRearReinforcedRusted",
+    "original": "Rusted Reinforced Rear Windshield Protection",
+    "translation": "锈蚀强化后挡风玻璃防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindshieldReinforced",
+    "original": "Reinforced Windshield Protection",
+    "translation": "强化挡风玻璃防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2ProtectionWindshieldReinforcedRusted",
+    "original": "Rusted Reinforced Windshield Protection",
+    "translation": "锈蚀强化挡风玻璃防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RadioAntenna",
+    "original": "Radio Antenna",
+    "translation": "收音机天线",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofLightbar",
+    "original": "Roof Lightbar",
+    "translation": "车顶灯条",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofLightbarBox1",
+    "original": "Lockdown Squad 6 XL Lightbar",
+    "translation": "盒式灯条",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofLightbarBox2",
+    "original": "Danger Systems 900 Lightbar",
+    "translation": "替代盒式灯条",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofLightbarBox3",
+    "original": "Elite Road Eagle Lightbar",
+    "translation": "精锐路鹰灯条",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofLightbarDouble",
+    "original": "Elite Eye-Catcher Gyrophare",
+    "translation": "双旋转灯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofLightbarFlat",
+    "original": "Supernova Edge Lightbar",
+    "translation": "超新星边缘灯条",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofLightbarMegaphone",
+    "original": "Blues Megaphone",
+    "translation": "布鲁斯扩音器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofLightbarMegaphoneRusted",
+    "original": "Rusted Blues Megaphone",
+    "translation": "生锈的布鲁斯扩音器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofLightbarNormal",
+    "original": "Elite Slipstream Lightbar",
+    "translation": "普通灯条",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofLightbarSingle",
+    "original": "Elite Sunbeam Gyrophare",
+    "translation": "单旋转灯",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofLightbarV1",
+    "original": "Elite Victory Code 1 Lightbar",
+    "translation": "V型灯条",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofLightbarV2",
+    "original": "Elite Victory Code 2 Lightbar",
+    "translation": "替代V型灯条",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofTaxiAdvert",
+    "original": "Taxi Advert",
+    "translation": "出租车广告",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofTaxiAdvertInsurance",
+    "original": "Insurance Taxi Advert",
+    "translation": "保险出租车广告",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofTaxiAdvertSpiffo",
+    "original": "Spiffo Taxi Advert",
+    "translation": "斯皮菲出租车广告",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofTaxiAdvertWokNRolls",
+    "original": "Wok N Rolls Taxi Advert",
+    "translation": "炒锅卷饼出租车广告",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2RoofTaxiSign",
+    "original": "Taxi Sign",
+    "translation": "出租车标志",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2Snorkel",
+    "original": "Snorkel",
+    "translation": "涉水喉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2SnorkelLeft",
+    "original": "Left Snorkel",
+    "translation": "左侧涉水喉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2SnorkelNone",
+    "original": "Air Filter",
+    "translation": "空气过滤器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2SnorkelRight",
+    "original": "Right Snorkel",
+    "translation": "右侧涉水喉",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_VehiclePartATA2Turret",
+    "original": "Gun Turret",
+    "translation": "炮塔",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ConvertATAFrontRoofLightItem",
+    "original": "Convert ATA Front Roof Light Item",
+    "translation": "转换 ATA 前顶灯物品",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ConvertATARoofLightItem",
+    "original": "Convert ATA Roof Light Item",
+    "translation": "转换 ATA 顶灯物品",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CutHeavyChain",
+    "original": "Cut Heavy Chain",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Recipe_RemoveHeavyChain",
+    "original": "Remove Heavy Chain",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "RemoveHeavyChain",
+    "original": "Cut Heavy Chain Hook",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_SVUC",
+    "original": "Standardized Vehicle Upgrades 3",
+    "translation": "标准化车辆升级 3",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionBullbarLargeGasUsage",
+    "original": "Large Bullbar Gas Usage",
+    "translation": "大型防撞栏油耗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionBullbarLargeGasUsage_tooltip",
+    "original": "Multiplier for extra gas to use when a large bullbar's installed. Set to 0 to disable.",
+    "translation": "安装大型防撞栏时额外油耗的乘数。设置为 0 禁用。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionBullbarLargeHealthDelta",
+    "original": "Large Bullbar Damage",
+    "translation": "大型防撞栏损伤",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionBullbarLargeHealthDelta_tooltip",
+    "original": "How much damage to deal to large bullbars when they repair a part.",
+    "translation": "修复部件时对大型防撞栏造成的损伤值. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionBullbarMediumGasUsage",
+    "original": "Medium Bullbar Gas Usage",
+    "translation": "中型防撞栏油耗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionBullbarMediumGasUsage_tooltip",
+    "original": "Multiplier for extra gas to use when a medium bullbar's installed. Set to 0 to disable.",
+    "translation": "安装中型防撞栏时额外油耗的乘数。设置为 0 禁用。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionBullbarMediumHealthDelta",
+    "original": "Medium Bullbar Damage",
+    "translation": "中型防撞栏损伤",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionBullbarMediumHealthDelta_tooltip",
+    "original": "How much damage to deal to medium bullbars when they repair a part.",
+    "translation": "修复部件时对中型防撞栏造成的损伤值. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionBullbarSmallGasUsage",
+    "original": "Small Bullbar Gas Usage",
+    "translation": "小型防撞栏油耗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionBullbarSmallGasUsage_tooltip",
+    "original": "Multiplier for extra gas to use when a small bullbar's installed. Set to 0 to disable.",
+    "translation": "安装小型防撞栏时额外油耗的乘数。设置为 0 禁用。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionBullbarSmallHealthDelta",
+    "original": "Small Bullbar Damage",
+    "translation": "小型防撞栏损伤",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionBullbarSmallHealthDelta_tooltip",
+    "original": "How much damage to deal to small bullbars when they repair a part.",
+    "translation": "修复部件时对小型防撞栏造成的损伤值. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionEngineLargeGasUsage",
+    "original": "Large Air Scoop Gas Usage",
+    "translation": "大型进气口油耗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionEngineLargeGasUsage_tooltip",
+    "original": "Multiplier for extra gas to use when a large air scoop's installed. Set to 0 to disable.",
+    "translation": "安装大型进气口时额外油耗的乘数。设置为 0 禁用。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionEngineLargePowerIncrease",
+    "original": "Large Air Scoop Horsepower Boost",
+    "translation": "大型进气口马力提升",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionEngineLargePowerIncrease_tooltip",
+    "original": "How much horsepower to add when a large air scoop's installed.",
+    "translation": "安装大型进气口时增加的马力值. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionEngineMediumGasUsage",
+    "original": "Medium Air Scoop Gas Usage",
+    "translation": "中型进气口油耗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionEngineMediumGasUsage_tooltip",
+    "original": "Multiplier for extra gas to use when a medium air scoop's installed. Set to 0 to disable.",
+    "translation": "安装中型进气口时额外油耗的乘数。设置为 0 禁用。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionEngineMediumPowerIncrease",
+    "original": "Medium Air Scoop Horsepower Boost",
+    "translation": "中型进气口马力提升",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionEngineMediumPowerIncrease_tooltip",
+    "original": "How much horsepower to add when a medium air scoop's installed.",
+    "translation": "安装中型进气口时增加的马力值. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionEngineNonePowerIncrease",
+    "original": "Supercharger Horsepower Boost",
+    "translation": "增压器马力提升",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionEngineNonePowerIncrease_tooltip",
+    "original": "How much horsepower to add when an air scoop's installed.",
+    "translation": "安装进气口时增加的马力值. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionEnginePipedGasUsage",
+    "original": "Piped Air Scoop Gas Usage",
+    "translation": "管道式进气口油耗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionEnginePipedGasUsage_tooltip",
+    "original": "Multiplier for extra gas to use when a piped air scoop's installed. Set to 0 to disable.",
+    "translation": "安装管道式进气口时额外油耗的乘数。设置为 0 禁用。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionEnginePipedPowerIncrease",
+    "original": "Piped Air Scoop Horsepower Boost",
+    "translation": "管道式进气口马力提升",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionEnginePipedPowerIncrease_tooltip",
+    "original": "How much horsepower to add when a piped air scoop's installed.",
+    "translation": "安装管道式进气口时增加的马力值. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionEngineSmallGasUsage",
+    "original": "Small Air Scoop Gas Usage",
+    "translation": "小型进气口油耗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionEngineSmallGasUsage_tooltip",
+    "original": "Multiplier for extra gas to use when a small air scoop's installed. Set to 0 to disable.",
+    "translation": "安装小型进气口时额外油耗的乘数。设置为 0 禁用。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionEngineSmallPowerIncrease",
+    "original": "Small Air Scoop Horsepower Boost",
+    "translation": "小型进气口马力提升",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionEngineSmallPowerIncrease_tooltip",
+    "original": "How much horsepower to add when a small air scoop's installed.",
+    "translation": "安装小型进气口时增加的马力值. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionEngineSnorkelGasUsage",
+    "original": "Snorkel Gas Usage",
+    "translation": "涉水喉油耗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionEngineSnorkelGasUsage_tooltip",
+    "original": "Multiplier for extra gas to use when a snorkel's installed. Set to 0 to disable.",
+    "translation": "安装涉水喉时额外油耗的乘数。设置为 0 禁用。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionEngineSnorkelNonePowerIncrease",
+    "original": "Air Filter Horsepower Boost",
+    "translation": "空气过滤器马力提升",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionEngineSnorkelNonePowerIncrease_tooltip",
+    "original": "How much horsepower to add when a snorkel's installed.",
+    "translation": "安装涉水喉时增加的马力值. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionEngineSnorkelPowerIncrease",
+    "original": "Snorkel Horsepower Boost",
+    "translation": "涉水喉马力提升",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionEngineSnorkelPowerIncrease_tooltip",
+    "original": "How much horsepower to add when a snorkel's installed.",
+    "translation": "安装涉水喉时增加的马力值. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionHealthTriger",
+    "original": "Protection Health Trigger",
+    "translation": "防护耐久度触发值",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionHealthTriger_tooltip",
+    "original": "The part HP has to drop below this number to be repaired.",
+    "translation": "部件耐久度必须低于此值才会触发修复. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionHeavyGasUsage",
+    "original": "Heavy Armor Gas Usage",
+    "translation": "重型装甲油耗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionHeavyGasUsage_tooltip",
+    "original": "Multiplier for extra gas to use when heavy armor's installed. Set to 0 to disable.",
+    "translation": "安装重型装甲时额外油耗的乘数。设置为 0 禁用。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionHeavyHealthDelta",
+    "original": "Heavy Armor Damage",
+    "translation": "重型装甲损伤",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionHeavyHealthDelta_tooltip",
+    "original": "How much damage to deal to heavy armor when it repairs a part.",
+    "translation": "修复部件时对重型装甲造成的损伤值. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionLightGasUsage",
+    "original": "Light Armor Gas Usage",
+    "translation": "轻型装甲油耗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionLightGasUsage_tooltip",
+    "original": "Multiplier for extra gas to use when light armor's installed. Set to 0 to disable.",
+    "translation": "安装轻型装甲时额外油耗的乘数。设置为 0 禁用。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionLightHealthDelta",
+    "original": "Light Armor Damage",
+    "translation": "轻型装甲损伤",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionLightHealthDelta_tooltip",
+    "original": "How much damage to deal to light armor when it repairs a part.",
+    "translation": "修复部件时对轻型装甲造成的损伤值. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionModsGasUsage",
+    "original": "Modifications Gas Usage",
+    "translation": "改装件油耗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionModsGasUsage_tooltip",
+    "original": "Multiplier for extra gas to use when modifications are installed. Set to 0 to disable.",
+    "translation": "安装改装件时额外油耗的乘数。设置为 0 禁用。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionPlowGasUsage",
+    "original": "Plow Gas Usage",
+    "translation": "雪犁油耗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionPlowGasUsage_tooltip",
+    "original": "Multiplier for extra gas to use when a plow's installed. Set to 0 to disable.",
+    "translation": "安装雪犁时额外油耗的乘数。设置为 0 禁用。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionPlowHealthDelta",
+    "original": "Plow Damage",
+    "translation": "铲板损伤",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionPlowHealthDelta_tooltip",
+    "original": "How much damage to deal to plows when they repair a part.",
+    "translation": "修复部件时对铲板造成的损伤值. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionReinforcedGasUsage",
+    "original": "Reinforced Armor Gas Usage",
+    "translation": "强化装甲油耗",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionReinforcedGasUsage_tooltip",
+    "original": "Multiplier for extra gas to use when reinforced armor's installed. Set to 0 to disable.",
+    "translation": "安装强化装甲时额外油耗的乘数。设置为 0 禁用。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionReinforcedHealthDelta",
+    "original": "Reinforced Armor Damage",
+    "translation": "强化装甲损伤",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionReinforcedHealthDelta_tooltip",
+    "original": "How much damage to deal to reinforced armor when it repairs a part.",
+    "translation": "修复部件时对强化装甲造成的损伤值. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionWheelsHealthDelta",
+    "original": "Wheel Chains Damage",
+    "translation": "防滑链损伤",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_protectionWheelsHealthDelta_tooltip",
+    "original": "How much damage to deal to wheel chains when they repair a part.",
+    "translation": "修复部件时对防滑链造成的损伤值. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_timeHeavy",
+    "original": "Heavy Armor Install Time",
+    "translation": "重型装甲安装时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_timeHeavy_tooltip",
+    "original": "How long it takes to install and uninstall heavy armor.",
+    "translation": "安装和拆卸重型装甲所需的时间. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_timeLight",
+    "original": "Light Armor Install Time",
+    "translation": "轻型装甲安装时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_timeLight_tooltip",
+    "original": "How long it takes to install and uninstall light armor.",
+    "translation": "安装和拆卸轻型装甲所需的时间. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_timeMods",
+    "original": "How long it takes to install and uninstall modifications.",
+    "translation": "安装和拆卸改装所需的时间. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_timePaper",
+    "original": "Paper Armor Install Time",
+    "translation": "纸质装甲安装时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_timePaper_tooltip",
+    "original": "How long it takes to install and uninstall paper armor.",
+    "translation": "安装和卸载纸质装甲所需的时间。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_timeReinforced",
+    "original": "Reinforced Armor Install Time",
+    "translation": "强化装甲安装时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_timeReinforced_tooltip",
+    "original": "How long it takes to install and uninstall reinforced armor.",
+    "translation": "安装和拆卸强化装甲所需的时间. ",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_timeWheels",
+    "original": "Wheel Chains Install Time",
+    "translation": "防滑链安装时间",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SVUC_timeWheels_tooltip",
+    "original": "How long it takes to install and uninstall wheel chains.",
+    "translation": "安装和拆卸防滑链所需的时间. ",
+    "stage": 1
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "key": "ContextMenu_P4SoundScouter_CheckScouter",
+    "original": "Check the Scouter Display",
+    "translation": "查看音波探测器显示",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4SoundScouter_ObtainScouter",
+    "original": "Obtain the Sound Scouter",
+    "translation": "获取音波探测器",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_P4SoundScouter_ObtainScouterTooltip",
+    "original": "Each character can only obtain once.",
+    "translation": "每个角色仅可获取一次。",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_P4SoundScouter.P4SoundScouter",
+    "original": "Sound Scouter",
+    "translation": "音波探测器",
+    "stage": 1
+  },
+  {
+    "key": "Tooltip_item_P4SoundScouter",
+    "original": "Equipping this will allow you to visualize sound.<br>To display the interface, use the menu while equipped.",
+    "translation": "装备后可可视化音波。<br>要显示音波探测器界面，请保持装备状态并进行菜单操作。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SoundScouter_Options_ShowScouter_Name",
+    "original": "Scouter Panel Display",
+    "translation": "显示音波探测器面板",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SoundScouter_Options_ShowScouter_Tooltip",
+    "original": "When the Sound Scouter is equipped, the Scouter Panel will display automatically.",
+    "translation": "装备音波探测器时自动显示探测器界面。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SoundScouter_Options_ShowSoundCircle_Name",
+    "original": "Sound Circles Display",
+    "translation": "显示声音范围圈",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SoundScouter_Options_ShowSoundCircle_Tooltip",
+    "original": "When the Sound Scouter is equipped, the Sound Circles will be displayed.",
+    "translation": "装备音波探测器时显示声音范围 (圆形标记) 。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SoundScouter_Options_ShowSoundPin_Name",
+    "original": "Sound Pins Display",
+    "translation": "显示声音标记",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SoundScouter_Options_ShowSoundPin_Tooltip",
+    "original": "When the Sound Scouter is equipped, the Sound Pins will be displayed.",
+    "translation": "装备音波探测器时显示声音标记 (点状标记) 。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SoundScouter_Options_SoundVolumeActivate_Name",
+    "original": "Sound Volume (Activated)",
+    "translation": "音效音量 (探测器启动时)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SoundScouter_Options_SoundVolumeActivate_Tooltip",
+    "original": "You can adjust the sound volume when the Sound Scouter is activated.",
+    "translation": "可调整音波探测器启动时的提示音音量。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SoundScouter_Options_SoundVolumeDeactivate_Name",
+    "original": "Sound Volume (Deactivated)",
+    "translation": "音效音量 (探测器关闭时)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SoundScouter_Options_SoundVolumeDeactivate_Tooltip",
+    "original": "You can adjust the sound volume when the Sound Scouter is deactivated.",
+    "translation": "可调整音波探测器关闭时的提示音音量。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SoundScouter_Options_SoundVolumeRecording_Name",
+    "original": "Sound Volume (Recording Toggle)",
+    "translation": "音效音量 (探测器记录切换时)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SoundScouter_Options_SoundVolumeRecording_Tooltip",
+    "original": "You can adjust the sound volume when the Sound Scouter Recording is toggled.",
+    "translation": "可调整音波探测器记录功能切换时的提示音音量。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SoundScouter_Options_SoundVolumeToggle_Name",
+    "original": "Sound Volume (Display Toggle)",
+    "translation": "音效音量 (探测器切换显示时)",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SoundScouter_Options_SoundVolumeToggle_Tooltip",
+    "original": "You can adjust the sound volume when the Sound Scouter Display is toggled.",
+    "translation": "可调整音波探测器界面切换时的提示音音量。",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SoundScouter_Options_SoundVolume_ListItem1",
+    "original": "Off",
+    "translation": "关闭",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SoundScouter_Options_SoundVolume_ListItem10",
+    "original": "90%",
+    "translation": "90%",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SoundScouter_Options_SoundVolume_ListItem11",
+    "original": "100%",
+    "translation": "100%",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SoundScouter_Options_SoundVolume_ListItem2",
+    "original": "10%",
+    "translation": "10%",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SoundScouter_Options_SoundVolume_ListItem3",
+    "original": "20%",
+    "translation": "20%",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SoundScouter_Options_SoundVolume_ListItem4",
+    "original": "30%",
+    "translation": "30%",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SoundScouter_Options_SoundVolume_ListItem5",
+    "original": "40%",
+    "translation": "40%",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SoundScouter_Options_SoundVolume_ListItem6",
+    "original": "50%",
+    "translation": "50%",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SoundScouter_Options_SoundVolume_ListItem7",
+    "original": "60%",
+    "translation": "60%",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SoundScouter_Options_SoundVolume_ListItem8",
+    "original": "70%",
+    "translation": "70%",
+    "stage": 1
+  },
+  {
+    "key": "UI_P4SoundScouter_Options_SoundVolume_ListItem9",
+    "original": "80%",
+    "translation": "80%",
+    "stage": 1
+  }
+]

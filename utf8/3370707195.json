@@ -1,0 +1,2900 @@
+[
+  {
+    "key": "IGUI_ItemCat_ammunitionFirearm",
+    "original": "Ammunition - Firearm",
+    "translation": "弹药-子弹",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_ammunitionMagazine",
+    "original": "Ammunition - Magazine",
+    "translation": "弹药-弹匣",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_ammunitionRanged",
+    "original": "Ammunition - Ranged",
+    "translation": "弹药-远程",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_characterHair",
+    "original": "Character - Hair",
+    "translation": "角色-美发",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_characterHygieneFitness",
+    "original": "Character - Hygiene",
+    "translation": "角色-卫生/健身",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_characterMakeup",
+    "original": "Character - Makeup",
+    "translation": "角色-化妆",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_cleaningComponent",
+    "original": "Cleaning - Component",
+    "translation": "清洁-组件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_clothingAccessory_beltHolster",
+    "original": "Clothing - Accessory - Belt",
+    "translation": "服装-配饰-腰带/枪套",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_clothingAccessory_ears",
+    "original": "Clothing - Accessory - Ears",
+    "translation": "服装-配饰-耳朵",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_clothingAccessory_eyes",
+    "original": "Clothing - Accessory - Eyes",
+    "translation": "服装-配饰-眼睛",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_clothingAccessory_head",
+    "original": "Clothing - Accessory - Head",
+    "translation": "服装-配饰-头部",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_clothingAccessory_keyring",
+    "original": "Clothing - Accessory - Keyring",
+    "translation": "服装-配饰-钥匙圈",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_clothingAccessory_neck",
+    "original": "Clothing - Accessory - Neck",
+    "translation": "服装-配饰-颈部",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_clothingAccessory_wearable",
+    "original": "Clothing - Accessory - Wearable",
+    "translation": "服装-配饰-其他",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_clothingArms",
+    "original": "Clothing - Arms",
+    "translation": "服装-手臂",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_clothingBottom",
+    "original": "Clothing - Bottom",
+    "translation": "服装-下装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_clothingFootwear",
+    "original": "Clothing - Footwear",
+    "translation": "服装-鞋类",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_clothingHands",
+    "original": "Clothing - Hands",
+    "translation": "服装-手部",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_clothingLegs",
+    "original": "Clothing - Legs",
+    "translation": "服装-腿部",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_clothingOuterwear",
+    "original": "Clothing - Outerwear",
+    "translation": "服装-外套",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_clothingProtection",
+    "original": "Clothing - Protection",
+    "translation": "服装-防护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_clothingTop",
+    "original": "Clothing - Top",
+    "translation": "服装-上衣",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_clothingUndergarment",
+    "original": "Clothing - Undergarment",
+    "translation": "服装-内衣",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_collectableMemento",
+    "original": "Collectable - Memento",
+    "translation": "收藏-纪念品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_collectablePlushie",
+    "original": "Collectable - Plushie",
+    "translation": "收藏-毛绒玩具",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_constructionCarpentry",
+    "original": "Construction - Carpentry",
+    "translation": "建筑-木工",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_constructionLightBulb",
+    "original": "Construction - Light Bulb",
+    "translation": "建筑-灯泡",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_constructionMasonry",
+    "original": "Construction - Masonry",
+    "translation": "建筑-砖石",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_constructionMaterial",
+    "original": "Construction - Material",
+    "translation": "建筑-材料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_constructionPaint",
+    "original": "Construction - Paint",
+    "translation": "建筑-油漆",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_constructionWallpaper",
+    "original": "Construction - Wallpaper",
+    "translation": "建筑-墙纸",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_constructionWelding",
+    "original": "Construction - Welding",
+    "translation": "建筑-焊接",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_containerAmmunition",
+    "original": "Container - Ammunition",
+    "translation": "容器-弹药",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_containerCooking",
+    "original": "Container - Cooking",
+    "translation": "容器-烹饪",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_containerGeneral",
+    "original": "Container - General",
+    "translation": "容器-通用",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_containerLiquid",
+    "original": "Container - Liquid",
+    "translation": "容器-液体",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_containerWearable",
+    "original": "Container - Wearable",
+    "translation": "容器-背包",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_cookingIngredient",
+    "original": "Cooking - Ingredient",
+    "translation": "烹饪-配料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_cookingServing",
+    "original": "Cooking - Serving",
+    "translation": "烹饪-餐盘",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_cookingUtensil",
+    "original": "Cooking - Utensil",
+    "translation": "烹饪-餐具",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingCarpentry",
+    "original": "Crafting - Carpentry",
+    "translation": "制造-木工",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingCarpentry_material",
+    "original": "Crafting - Carpentry",
+    "translation": "制造-木工-材料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingCarpentry_unfinished",
+    "original": "Crafting - Carpentry - Unfinished",
+    "translation": "制造-木工-半成品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingCarving",
+    "original": "Crafting - Carving",
+    "translation": "制造-雕刻",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingCarving_material",
+    "original": "Crafting - Carving",
+    "translation": "制造-雕刻-材料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingCarving_unfinished",
+    "original": "Crafting - Carving - Unfinished",
+    "translation": "制造-雕刻-半成品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingElectrical",
+    "original": "Crafting - Electrical",
+    "translation": "制造-电工",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingElectrical_material",
+    "original": "Crafting - Electrical",
+    "translation": "制造-电工-材料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingElectrical_unfinished",
+    "original": "Crafting - Electrical - Unfinished",
+    "translation": "制造-电工-半成品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingGlassmaking",
+    "original": "Crafting - Glassmaking",
+    "translation": "制造-玻璃",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingGlassmaking_material",
+    "original": "Crafting - Glassmaking",
+    "translation": "制造-玻璃-材料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingGlassmaking_unfinished",
+    "original": "Crafting - Glassmaking - Unfinished",
+    "translation": "制造-玻璃-半成品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingKnapping",
+    "original": "Crafting - Knapping",
+    "translation": "制造-石器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingKnapping_material",
+    "original": "Crafting - Knapping",
+    "translation": "制造-石器-材料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingKnapping_unfinished",
+    "original": "Crafting - Knapping - Unfinished",
+    "translation": "制造-石器-半成品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingMasonry",
+    "original": "Crafting - Masonry",
+    "translation": "制造-砖石",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingMasonry_material",
+    "original": "Crafting - Masonry",
+    "translation": "制造-砖石-材料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingMasonry_unfinished",
+    "original": "Crafting - Masonry - Unfinished",
+    "translation": "制造-砖石-半成品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingMetalworking",
+    "original": "Crafting - Metalworking",
+    "translation": "制造-金工",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingMetalworking_material",
+    "original": "Crafting - Metalworking ",
+    "translation": "制造-金工-材料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingMetalworking_unfinished",
+    "original": "Crafting - Metalworking - Unfinished",
+    "translation": "制造-金工-半成品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingMold",
+    "original": "Crafting - Mold",
+    "translation": "制造-模具",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingPottery",
+    "original": "Crafting - Pottery",
+    "translation": "制造-陶器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingPottery_material",
+    "original": "Crafting - Pottery",
+    "translation": "制造-陶器-材料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingPottery_unfinished",
+    "original": "Crafting - Pottery - Unfinished",
+    "translation": "制造-陶器-半成品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingStation",
+    "original": "Crafting - Station",
+    "translation": "制造-工作站",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingTailoring",
+    "original": "Crafting - Tailoring",
+    "translation": "制造-裁缝",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingTailoring_cloth",
+    "original": "Crafting - Tailoring - Cloth",
+    "translation": "制造-裁缝-布料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingTailoring_denim",
+    "original": "Crafting - Tailoring - Denim",
+    "translation": "制造-裁缝-牛仔布",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingTailoring_leather",
+    "original": "Crafting - Tailoring - Leather",
+    "translation": "制造-裁缝-皮革",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingTailoring_unfinished",
+    "original": "Crafting - Tailoring - Unfinished",
+    "translation": "制造-裁缝-半成品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingWelding",
+    "original": "Crafting - Welding",
+    "translation": "制造-焊接",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingWelding_material",
+    "original": "Crafting - Welding",
+    "translation": "制造-焊接-材料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_craftingWelding_unfinished",
+    "original": "Crafting - Welding - Unfinished",
+    "translation": "制造-焊接-半成品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_drugMaterial",
+    "original": "Drug - Material",
+    "translation": "烟草-材料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_drugNarcotic",
+    "original": "Drug - Narcotic",
+    "translation": "烟草-麻醉品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_drugRecreational",
+    "original": "Drug - Recreational",
+    "translation": "烟草-成品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_drugUnfinished",
+    "original": "Drug - Unfinished",
+    "translation": "烟草-半成品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_entertainmentAudio",
+    "original": "Entertainment - Audio",
+    "translation": "娱乐-音频",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_entertainmentAudio_cassette",
+    "original": "Entertainment - Audio - Cassette",
+    "translation": "娱乐-音频-卡带",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_entertainmentAudio_vinyl",
+    "original": "Entertainment - Audio - Vinyl",
+    "translation": "娱乐-音频-黑胶",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_entertainmentInstrument",
+    "original": "Entertainment - Instrument",
+    "translation": "娱乐-乐器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_entertainmentTabletop",
+    "original": "Entertainment - Tabletop",
+    "translation": "娱乐-桌面",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_entertainmentVideo",
+    "original": "Entertainment - Video",
+    "translation": "娱乐-视频",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_farmingMaterial",
+    "original": "Farming - Material",
+    "translation": "耕作-材料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_farmingSeed",
+    "original": "Farming - Seed",
+    "translation": "耕种-种子",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_farmingTreatment",
+    "original": "Farming - Treatment",
+    "translation": "耕作-农药",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_foodBeverage",
+    "original": "Food - Beverage",
+    "translation": "食物-饮料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_foodBeverage_alcoholic",
+    "original": "Food - Beverage - Alcoholic",
+    "translation": "食物-饮料-酒精",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_foodBeverage_alcoholicBase",
+    "original": "Food - Beverage - Alcoholic (Base)",
+    "translation": "食物-饮料-酒精 (基础)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_foodBeverage_alcoholicPrepared",
+    "original": "Food - Beverage - Alcoholic (Prepared)",
+    "translation": "食物-饮料-酒精 (调制)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_foodNonPerishable",
+    "original": "Food - Non-Perishable",
+    "translation": "食物-耐保存",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_foodNonPerishable_candySnack",
+    "original": "Food - Non-Perishable - Snack",
+    "translation": "食物-耐保存-糖果/零食",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_foodNonPerishable_cannedJarred",
+    "original": "Food - Non-Perishable - Preserved",
+    "translation": "食物-耐保存-罐装/瓶装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_foodNonPerishable_condiment",
+    "original": "Food - Non-Perishable - Condiment",
+    "translation": "食物-耐保存-调味品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_foodNonPerishable_ingredient",
+    "original": "Food - Non-Perishable - Ingredient",
+    "translation": "食物-耐保存-配料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_foodNonPerishable_spice",
+    "original": "Food - Non-Perishable - Seasoning",
+    "translation": "食物-耐保存-香料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_foodPerishable",
+    "original": "Food - Perishable",
+    "translation": "食物-易变质",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_foodPerishable_condiment",
+    "original": "Food - Perishable - Condiment",
+    "translation": "食物-易变质-调味品",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_foodPerishable_fruit",
+    "original": "Food - Perishable - Fruit",
+    "translation": "食物-易变质-水果",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_foodPerishable_ingredient",
+    "original": "Food - Perishable - Ingredient",
+    "translation": "食物-易变质-配料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_foodPerishable_meat",
+    "original": "Food - Perishable - Meat",
+    "translation": "食物-易变质-肉类",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_foodPerishable_spice",
+    "original": "Food - Perishable - Seasoning",
+    "translation": "食物-易变质-香料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_foodPerishable_vegetable",
+    "original": "Food - Perishable - Vegetable",
+    "translation": "食物-易变质-蔬菜",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_furnitureComfort",
+    "original": "Furniture - Comfort",
+    "translation": "家具-舒适",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_furnitureCooking",
+    "original": "Furniture - Cooking",
+    "translation": "家具-烹饪",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_furnitureDecorative",
+    "original": "Furniture - Decorative",
+    "translation": "家具-装饰",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_furnitureDoor",
+    "original": "Furniture - Door",
+    "translation": "家具-门",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_furnitureElectronic",
+    "original": "Furniture - Electronic",
+    "translation": "家具-电器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_furnitureFitness",
+    "original": "Furniture - Fitness",
+    "translation": "家具-健身",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_furnitureHeating",
+    "original": "Furniture - Heating",
+    "translation": "家具-加热",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_furnitureLighting",
+    "original": "Furniture - Lighting",
+    "translation": "家具-照明",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_furnitureMiscellaneous",
+    "original": "Furniture - Miscellaneous",
+    "translation": "家具-杂项",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_furniturePlumbing",
+    "original": "Furniture - Plumbing",
+    "translation": "家具-管道",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_furnitureRefrigeration",
+    "original": "Furniture - Refrigeration",
+    "translation": "家具-制冷",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_furnitureSeating",
+    "original": "Furniture - Seating",
+    "translation": "家具-座位",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_furnitureStorage",
+    "original": "Furniture - Storage",
+    "translation": "家具-储藏",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_furnitureSurface",
+    "original": "Furniture - Surface",
+    "translation": "家具-表面",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_furnitureWall",
+    "original": "Furniture - Wall",
+    "translation": "家具-墙壁",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_furnitureWindow",
+    "original": "Furniture - Window",
+    "translation": "家具-窗户",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_husbandryAnimalCare",
+    "original": "Husbandry - Animal Care",
+    "translation": "养殖-动物护理",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_husbandryAnimalPart",
+    "original": "Husbandry - Animal Part",
+    "translation": "养殖-动物部分",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_husbandryFeed",
+    "original": "Husbandry - Feed",
+    "translation": "养殖-饲料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_husbandryMaterial",
+    "original": "Husbandry - Material",
+    "translation": "养殖-材料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_junkMiscellaneous",
+    "original": "Junk - Miscellaneous",
+    "translation": "垃圾-杂项",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_junkMoney",
+    "original": "Junk - Money",
+    "translation": "垃圾-钱",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_junkSports",
+    "original": "Junk - Sports",
+    "translation": "垃圾-运动",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_literatureCartography",
+    "original": "Literature - Cartography",
+    "translation": "文学-制图",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_literatureExperience",
+    "original": "Literature - Experience",
+    "translation": "文学-技能",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_literatureReadable",
+    "original": "Literature - Readable",
+    "translation": "文学-可读",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_literatureRecipe",
+    "original": "Literature - Recipe",
+    "translation": "文学-配方",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_literatureWriteable",
+    "original": "Literature - Writeable",
+    "translation": "文学-可写",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_maintenanceHandleHead",
+    "original": "Maintenance - Handle/Head",
+    "translation": "维护-手柄/头部",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_maintenanceRepair",
+    "original": "Maintenance - Repair",
+    "translation": "维护-修理",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_maintenanceRepair_firearm",
+    "original": "Maintenance - Repair - Firearm",
+    "translation": "维护-修理-枪械",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_mechanicsVehicleAddition",
+    "original": "Mechanics - Vehicle Addition",
+    "translation": "机械-车辆改装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_mechanicsVehicleMaintenance",
+    "original": "Mechanics - Vehicle Maintenance",
+    "translation": "机械-车辆维护",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_mechanicsVehiclePart",
+    "original": "Mechanics - Vehicle Part",
+    "translation": "机械-车辆部件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_medicalFirstAid",
+    "original": "Medical - First Aid",
+    "translation": "医疗-急救",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_medicalMaterial",
+    "original": "Medical - Material",
+    "translation": "医疗-材料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_medicalTreatment",
+    "original": "Medical - Treatment",
+    "translation": "医疗-药物",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_medicalWearable",
+    "original": "Medical - Wearable",
+    "translation": "医疗-其他",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_placeableCorpse",
+    "original": "Placeable - Corpse",
+    "translation": "可放置-尸体",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_placeableMiscellaneous",
+    "original": "Placeable - Miscellaneous",
+    "translation": "可放置-杂项",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_placeablePower",
+    "original": "Placeable - Power",
+    "translation": "可放置-电源",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_securityDoorKey",
+    "original": "Security - Door Key",
+    "translation": "安全-门钥匙",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_securityItemKey",
+    "original": "Security - Item Key",
+    "translation": "安全-物品钥匙",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_securityLock",
+    "original": "Security - Lock",
+    "translation": "安全-锁定",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_securityVehicleKey",
+    "original": "Security - Vehicle Key",
+    "translation": "汽车钥匙",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_survivalCamping",
+    "original": "Survival - Camping",
+    "translation": "生存-露营",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_survivalCommunication",
+    "original": "Survival - Communication",
+    "translation": "生存-通信",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_survivalFishing",
+    "original": "Survival - Fishing",
+    "translation": "生存-钓鱼",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_survivalFishing_baitLure",
+    "original": "Survival - Fishing - Bait",
+    "translation": "生存-钓鱼-诱饵/诱饵",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_survivalFishing_material",
+    "original": "Survival - Fishing",
+    "translation": "生存-钓鱼-材料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_survivalForaging",
+    "original": "Survival - Foraging",
+    "translation": "生存-觅食",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_survivalLighting",
+    "original": "Survival - Lighting",
+    "translation": "生存-照明",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_survivalMaterial",
+    "original": "Survival - Material",
+    "translation": "生存-材料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_survivalTracking",
+    "original": "Survival - Tracking",
+    "translation": "生存-追踪",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_survivalTracking_baitLure",
+    "original": "Survival - Tracking - Bait",
+    "translation": "生存-追踪-诱饵/诱饵",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_survivalTracking_material",
+    "original": "Survival - Tracking",
+    "translation": "生存-追踪-材料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_survivalTrapping",
+    "original": "Survival - Trapping",
+    "translation": "生存-诱捕",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_survivalTrapping_baitLure",
+    "original": "Survival - Trapping - Bait",
+    "translation": "生存-诱捕-诱饵/诱饵",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_survivalTrapping_material",
+    "original": "Survival - Trapping - Material",
+    "translation": "生存-诱捕-材料",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_toolCarpentry",
+    "original": "Tool - Carpentry",
+    "translation": "工具-木工",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_toolCarving",
+    "original": "Tool - Carving",
+    "translation": "工具-雕刻",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_toolCleaning",
+    "original": "Tool - Cleaning",
+    "translation": "工具-清洁",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_toolConstruction",
+    "original": "Tool - Construction",
+    "translation": "工具-建筑",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_toolCooking",
+    "original": "Tool - Cooking",
+    "translation": "工具-烹饪",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_toolElectrical",
+    "original": "Tool - Electrical",
+    "translation": "工具-电工",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_toolFarming",
+    "original": "Tool - Farming",
+    "translation": "工具-农业",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_toolFishing",
+    "original": "Tool - Fishing",
+    "translation": "工具-钓鱼",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_toolGlassmaking",
+    "original": "Tool - Glassmaking",
+    "translation": "工具-玻璃",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_toolKnapping",
+    "original": "Tool - Knapping",
+    "translation": "工具-石器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_toolLiterature",
+    "original": "Tool - Literature",
+    "translation": "工具-文学",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_toolMasonry",
+    "original": "Tool - Masonry",
+    "translation": "工具-石工",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_toolMechanics",
+    "original": "Tool - Mechanics",
+    "translation": "工具-机械",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_toolMedical",
+    "original": "Tool - Medical",
+    "translation": "工具-医疗",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_toolMetalworking",
+    "original": "Tool - Metalworking",
+    "translation": "工具-金工",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_toolPottery",
+    "original": "Tool - Pottery",
+    "translation": "工具-陶器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_toolSurvival",
+    "original": "Tool - Survival",
+    "translation": "工具-生存",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_toolTailoring",
+    "original": "Tool - Tailoring",
+    "translation": "工具-裁缝",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_toolWelding",
+    "original": "Tool - Welding",
+    "translation": "工具-焊接",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponAttachment",
+    "original": "Weapon - Attachment",
+    "translation": "武器-附件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponAttachment_firearm",
+    "original": "Weapon - Attachment - Firearm",
+    "translation": "武器-附件-枪械",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponAttachment_nonfirearm",
+    "original": "Weapon - Attachment - Non-Firearm",
+    "translation": "武器-附件-近战",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponAxe",
+    "original": "Weapon - Axe",
+    "translation": "武器-斧头",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponAxe_crafted",
+    "original": "Weapon - Axe - Crafted",
+    "translation": "武器-斧头-自制",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponAxe_improvised",
+    "original": "Weapon - Axe - Improvised",
+    "translation": "武器-斧头-临时",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponBlade",
+    "original": "Weapon - Blade",
+    "translation": "武器-刃器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponBlade_crafted",
+    "original": "Weapon - Blade - Crafted",
+    "translation": "武器-刃器-自制",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponBlade_improvised",
+    "original": "Weapon - Blade - Improvised",
+    "translation": "武器-刃器-临时",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponBlunt",
+    "original": "Weapon - Blunt",
+    "translation": "武器-钝器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponBlunt_crafted",
+    "original": "Weapon - Blunt - Crafted",
+    "translation": "武器-钝器-自制",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponBlunt_improvised",
+    "original": "Weapon - Blunt - Improvised",
+    "translation": "武器-钝器-临时",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponBomb",
+    "original": "Weapon - Bomb",
+    "translation": "武器-投掷",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponBomb_explosive",
+    "original": "Weapon - Bomb - Explosive",
+    "translation": "武器-投掷-爆炸物",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponBomb_improvised",
+    "original": "Weapon - Bomb - Improvised",
+    "translation": "武器-投掷-鞭炮",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponBomb_incendiary",
+    "original": "Weapon - Bomb - Incendiary",
+    "translation": "武器-投掷-燃烧弹",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponFirearm",
+    "original": "Weapon - Firearm",
+    "translation": "武器-枪械",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponFirearm_10X25MM",
+    "original": "Weapon - Firearm (10x25mm)",
+    "translation": "武器-枪械 (10x25mm)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponFirearm_12G",
+    "original": "Weapon - Firearm (12ga)",
+    "translation": "武器-枪械 (12号霰弹)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponFirearm_5P45X39MM",
+    "original": "Weapon - Firearm (5.45x39mm)",
+    "translation": "武器-枪械 (5.45x39mm)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponFirearm_5P56X45MM",
+    "original": "Weapon - Firearm (5.56x45mm)",
+    "translation": "武器-枪械 (5.56x45mm)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponFirearm_7P62X39MM",
+    "original": "Weapon - Firearm (7.62x39mm)",
+    "translation": "武器-枪械 (7.62x39mm)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponFirearm_7P62X51MM",
+    "original": "Weapon - Firearm (7.62x51mm)",
+    "translation": "武器-枪械 (7.62x51mm)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponFirearm_7P62X54MM",
+    "original": "Weapon - Firearm (7.62x54mm)",
+    "translation": "武器-枪械 (7.62x54mm)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponFirearm_9X19MM",
+    "original": "Weapon - Firearm (9x19mm)",
+    "translation": "武器-枪械 (9x19mm)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponFirearm_9X39MM",
+    "original": "Weapon - Firearm (9x39mm)",
+    "translation": "武器-枪械 (9x39mm)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponFirearm_P22",
+    "original": "Weapon - Firearm (.22)",
+    "translation": "武器-枪械 (.22)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponFirearm_P223",
+    "original": "Weapon - Firearm (.223)",
+    "translation": "武器-枪械 (.223)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponFirearm_P3006",
+    "original": "Weapon - Firearm (.30-06)",
+    "translation": "武器-枪械 (.30-06)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponFirearm_P308",
+    "original": "Weapon - Firearm (.308)",
+    "translation": "武器-枪械 (.308)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponFirearm_P357",
+    "original": "Weapon - Firearm (.357)",
+    "translation": "武器-枪械 (.357)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponFirearm_P38",
+    "original": "Weapon - Firearm (.38)",
+    "translation": "武器-枪械 (.38)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponFirearm_P44",
+    "original": "Weapon - Firearm (.44)",
+    "translation": "武器-枪械 (.44)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponFirearm_P4440",
+    "original": "Weapon - Firearm (.44-40)",
+    "translation": "武器-枪械 (.44-40)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponFirearm_P45",
+    "original": "Weapon - Firearm (.45)",
+    "translation": "武器-枪械 (.45)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponFirearm_P50",
+    "original": "Weapon - Firearm (.50)",
+    "translation": "武器-枪械 (.50)",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponPart",
+    "original": "Weapon - Part",
+    "translation": "武器-零件",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponPart_firearm",
+    "original": "Weapon - Part - Firearm",
+    "translation": "武器-零件-枪械",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponPart_nonfirearm",
+    "original": "Weapon - Part - Non-Firearm",
+    "translation": "武器-零件-近战",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponRanged",
+    "original": "Weapon - Ranged",
+    "translation": "武器-远程",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponRanged_crafted",
+    "original": "Weapon - Ranged - Crafted",
+    "translation": "武器-远程-自制",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponRanged_improvised",
+    "original": "Weapon - Ranged - Improvised",
+    "translation": "武器-远程-临时",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponSpear",
+    "original": "Weapon - Spear",
+    "translation": "武器-长矛",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponSpear_crafted",
+    "original": "Weapon - Spear - Crafted",
+    "translation": "武器-长矛-自制",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponSpear_improvised",
+    "original": "Weapon - Spear - Improvised",
+    "translation": "武器-长矛-临时",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponThrown",
+    "original": "Weapon - Thrown",
+    "translation": "武器-投掷",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponThrown_crafted",
+    "original": "Weapon - Thrown - Crafted",
+    "translation": "武器-投掷-自制",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_weaponThrown_improvised",
+    "original": "Weapon - Thrown - Improvised",
+    "translation": "武器-投掷-临时",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AK47",
+    "original": "AK-47 Assault Rifle",
+    "translation": "AK-47 突击步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AR15",
+    "original": "AR-15 Semi-Automatic Rifle",
+    "translation": "AR-15 半自动步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AssaultRifle",
+    "original": "M16A1 Assault Rifle",
+    "translation": "M16A1 突击步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.AssaultRifle2",
+    "original": "M14 Battle Rifle",
+    "translation": "M14 战斗步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BlackWhiteTile",
+    "original": "Tiles - Black and White",
+    "translation": "地砖 - 黑白",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BlueTile",
+    "original": "Tiles - Blue",
+    "translation": "地砖 - 蓝色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BlueWhiteTile",
+    "original": "Tiles - Blue and White",
+    "translation": "地砖 - 蓝白",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.BrownStoneTIle",
+    "original": "Tiles - Brown Stone",
+    "translation": "地砖 - 棕色石质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ClassicRedBricks",
+    "original": "Tiles - Red Brick",
+    "translation": "地砖 - 红砖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ColtAce",
+    "original": "Colt Ace Semi-Automatic Pistol",
+    "translation": "柯尔特 Ace 半自动手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ColtAnaconda",
+    "original": "Colt Anaconda Revolver",
+    "translation": "柯尔特巨蟒左轮手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ColtPeacemaker",
+    "original": "Colt Single Action Army Revolver",
+    "translation": "柯尔特单动式陆军左轮手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ColtPython",
+    "original": "Colt Python Revolver",
+    "translation": "柯尔特蟒蛇左轮手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ColtPythonHunter",
+    "original": "Colt Python Hunter Revolver",
+    "translation": "柯尔特蟒蛇狩猎左轮手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ColtSingleAction22",
+    "original": "Colt Single Action Frontier Scout Revolver",
+    "translation": "柯尔特单动式前线行军左轮手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_00",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_01",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_02",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_03",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_04",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_05",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_10",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_11",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_12",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_13",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_14",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_15",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_20",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_21",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_22",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_23",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_24",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_25",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_B_00",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_B_01",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_B_02",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_B_03",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_B_04",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_B_10",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_B_11",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_B_12",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_B_13",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_B_14",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_B_20",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_B_21",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_B_22",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_B_23",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_B_24",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_C_00",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_C_01",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_C_02",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_C_03",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_C_04",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_C_10",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_C_11",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_C_12",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_C_13",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_C_14",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_C_20",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_C_21",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_C_22",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_C_23",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_C_24",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_D_00",
+    "original": "T-shirt - Sleeveless",
+    "translation": "T 恤 - 无袖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_D_01",
+    "original": "T-shirt - Sleeveless",
+    "translation": "T 恤 - 无袖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_D_02",
+    "original": "T-shirt - Sleeveless",
+    "translation": "T 恤 - 无袖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_D_03",
+    "original": "T-shirt - Sleeveless",
+    "translation": "T 恤 - 无袖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_D_04",
+    "original": "T-shirt - Sleeveless",
+    "translation": "T 恤 - 无袖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_E_00",
+    "original": "T-shirt - Sleeveless",
+    "translation": "T 恤 - 无袖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_E_01",
+    "original": "T-shirt - Sleeveless",
+    "translation": "T 恤 - 无袖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_E_02",
+    "original": "T-shirt - Sleeveless",
+    "translation": "T 恤 - 无袖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_E_03",
+    "original": "T-shirt - Sleeveless",
+    "translation": "T 恤 - 无袖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Cotton_Shirt_E_04",
+    "original": "T-shirt - Sleeveless",
+    "translation": "T 恤 - 无袖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DoubleBarrelShotgun",
+    "original": "Rossi Overland Coach Shotgun",
+    "translation": "罗西\\\"跋涉\\\"中折式霰弹枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.DoubleBarrelShotgunSawnoff",
+    "original": "Rossi Overland Coach Shotgun - Sawed-off",
+    "translation": "罗西\\\"跋涉\\\"中折式霰弹枪 - 锯短",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FN_FAL",
+    "original": "FN FAL Battle Rifle",
+    "translation": "FN FAL 战斗步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.G3",
+    "original": "H&K G3 Battle Rifle",
+    "translation": "H&K G3 战斗步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Glock17",
+    "original": "Glock 17 Semi-Automatic Pistol",
+    "translation": "Glock 17 半自动手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GreenStoneTile",
+    "original": "Tiles - Green Stone",
+    "translation": "地砖 - 绿色石质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GreenTile",
+    "original": "Tiles - Green",
+    "translation": "地砖 - 绿色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GreenWhiteTile",
+    "original": "Tiles - Green and White",
+    "translation": "地砖 - 绿白",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.GreyTile",
+    "original": "Tiles - Grey",
+    "translation": "地砖 - 灰色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HamRadio1",
+    "original": "Radio - HAM",
+    "translation": "民用无线电台 - 昂科公司",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HamRadio2",
+    "original": "Radio - Military",
+    "translation": "军用无线电台",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HamRadioMakeShift",
+    "original": "Radio - Makeshift HAM",
+    "translation": "自制无线电台",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HolePuncher",
+    "original": "Holepunch",
+    "translation": "打孔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HuntingRifle",
+    "original": "Remington Model 788 Bolt-Action Rifle",
+    "translation": "雷明顿 788 型栓动步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.HuntingRifle_Sawn",
+    "original": "Remington Model 788 Bolt-Action Rifle - Sawed-off",
+    "translation": "雷明顿 788 型栓动步枪 - 锯短",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ICA19",
+    "original": "ICA19 Silverballer Tactical Pistol",
+    "translation": "ICA19 银色舞者战术手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ICA19_Gold",
+    "original": "ICA19 Goldballer Tactical Pistol",
+    "translation": "ICA19 金色舞者战术手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.LAW12",
+    "original": "Franchi LAW-12 Combat Shotgun",
+    "translation": "弗兰基 LAW-12 战斗霰弹枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M16A2",
+    "original": "M16A2 Assault Rifle",
+    "translation": "M16A2 突击步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M1Garand",
+    "original": "M1 Garand Semi-Automatic Rifle",
+    "translation": "M1 加兰德半自动步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M24Rifle",
+    "original": "M24 Sniper Rifle",
+    "translation": "M24 狙击步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M37",
+    "original": "Ithaca 37 Shotgun",
+    "translation": "伊萨卡 37 型霰弹枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M37Sawnoff",
+    "original": "Ithaca 37 Shotgun - Sawed-off",
+    "translation": "伊萨卡 37 型霰弹枪 - 锯短",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M60",
+    "original": "M60 Machine Gun",
+    "translation": "M60 机枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.M733",
+    "original": "Colt CAR-15 Assault Rifle",
+    "translation": "Colt CAR-15 突击步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP5",
+    "original": "H&K MP5A1 Submachine Gun",
+    "translation": "H&K MP5A1 冲锋枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP510",
+    "original": "H&K MP5/10 Submachine Gun",
+    "translation": "H&K MP5/10 冲锋枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.MP5SD",
+    "original": "H&K MP5SD Submachine Gun",
+    "translation": "H&K MP5SD 冲锋枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mac10",
+    "original": "Ingram MAC 10 Submachine Gun",
+    "translation": "英格拉姆 MAC 10 冲锋枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mossberg500",
+    "original": "Mossberg 590 Pump-Action Shotgun",
+    "translation": "莫斯伯格 590 泵动式霰弹枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Mossberg500Tactical",
+    "original": "Mossberg 590A1 Tactical Pump-Action Shotgun",
+    "translation": "莫斯伯格 590A1 战术泵动式霰弹枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintBeige",
+    "original": "Paint - Beige",
+    "translation": "油漆 - 米黄色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintCamoGreen",
+    "original": "Paint - Camo Green",
+    "translation": "油漆 - 迷彩绿",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintDarkGrey",
+    "original": "Paint - Dark Grey",
+    "translation": "油漆 - 深灰",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintDustBlue",
+    "original": "Paint - Dusty Blue",
+    "translation": "油漆 - 灰蓝",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintDustGreen",
+    "original": "Paint - Dusty Green",
+    "translation": "油漆 - 灰绿",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintDustLilac",
+    "original": "Paint - Dusty Lilac",
+    "translation": "油漆 - 灰丁香紫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintDustOrange",
+    "original": "Paint - Dusty Orange",
+    "translation": "油漆 - 灰橙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintIvory",
+    "original": "Paint - Ivory",
+    "translation": "油漆 - 象牙白",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintLightOrange",
+    "original": "Paint - Light Orange",
+    "translation": "油漆 - 浅橙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintLightYellow",
+    "original": "Paint - Light Yellow",
+    "translation": "油漆 - 浅黄",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintLime",
+    "original": "Paint - Lime",
+    "translation": "油漆 - 酸橙绿",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintMagenta",
+    "original": "Paint - Magenta",
+    "translation": "油漆 - 洋红",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintMidBlue",
+    "original": "Paint - Medium Blue",
+    "translation": "油漆 - 中蓝",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintMidGreen",
+    "original": "Paint - Medium Green",
+    "translation": "油漆 - 中绿",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintPeach",
+    "original": "Paint - Peach",
+    "translation": "油漆 - 桃色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintViolet",
+    "original": "Paint - Violet",
+    "translation": "油漆 - 紫罗兰",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PaintWine",
+    "original": "Paint - Wine",
+    "translation": "油漆 - 酒红",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.PinkTile",
+    "original": "Tiles - Pink",
+    "translation": "地砖 - 粉色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pistol",
+    "original": "Beretta M9 Semi-Automatic Pistol",
+    "translation": "贝瑞塔 M9 半自动手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pistol2",
+    "original": "Colt M1911 Semi-Automatic Pistol",
+    "translation": "柯尔特 M1911 半自动手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Pistol3",
+    "original": "Desert Eagle Semi-Automatic Pistol",
+    "translation": "沙漠之鹰半自动手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RadioBlack",
+    "original": "Radio - ValuTech",
+    "translation": "廉科牌收音机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RadioMakeShift",
+    "original": "Radio - Makeshift",
+    "translation": "自制收音机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RadioRed",
+    "original": "Radio - Premium Technologies",
+    "translation": "昂科牌收音机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.RedStoneTile",
+    "original": "Tiles - Red Stone",
+    "translation": "地砖 - 红色石质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Remington870Sawnoff",
+    "original": "Remington Model 870 Pump-Action Shotgun - Sawed-off",
+    "translation": "雷明顿 M870 式霰弹枪 - 锯短",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Remington870Wood",
+    "original": "Remington Model 870 Pump-Action Shotgun",
+    "translation": "雷明顿 M870 式霰弹枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Revolver_Long",
+    "original": "Magnum Revolver",
+    "translation": "马格南左轮手枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Rossi92",
+    "original": "Rossi Model '92 Lever-Action Rifle",
+    "translation": "罗西 '92 型杠杆式步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Rugerm7722",
+    "original": "Ruger M77/22 Bolt-Action Rifle",
+    "translation": "儒格 M77/22 栓动步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SKS",
+    "original": "SKS Semi-Automatic Rifle",
+    "translation": "SKS 半自动步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.SPAS12",
+    "original": "Franchi SPAS-12 Combat Shotgun",
+    "translation": "弗兰基 SPAS-12 式霰弹枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Shotgun",
+    "original": "Mossberg 500 Pump-Action Shotgun",
+    "translation": "莫斯伯格 500 泵动式霰弹枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.ShotgunSawnoff",
+    "original": "Mossberg 500 Pump-Action Shotgun - Sawed-off",
+    "translation": "莫斯伯格 500 泵动式霰弹枪 - 锯短",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_00",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_01",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_02",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_03",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_04",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_05",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_10",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_11",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_12",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_13",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_14",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_15",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_20",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_21",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_22",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_23",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_24",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_25",
+    "original": "T-shirt - Long",
+    "translation": "T 恤 - 长款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_B_00",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_B_01",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_B_02",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_B_03",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_B_04",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_B_10",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_B_11",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_B_12",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_B_13",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_B_14",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_B_20",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_B_21",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_B_22",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_B_23",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_B_24",
+    "original": "T-shirt - Short",
+    "translation": "T 恤 - 短款",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_C_00",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_C_01",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_C_02",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_C_03",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_C_04",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_C_10",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_C_11",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_C_12",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_C_13",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_C_14",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_C_20",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_C_21",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_C_22",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_C_23",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_C_24",
+    "original": "T-shirt - Cropped",
+    "translation": "T 恤 - 露脐",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_D_00",
+    "original": "T-shirt - Sleeveless",
+    "translation": "T 恤 - 无袖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_D_01",
+    "original": "T-shirt - Sleeveless",
+    "translation": "T 恤 - 无袖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_D_02",
+    "original": "T-shirt - Sleeveless",
+    "translation": "T 恤 - 无袖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_D_03",
+    "original": "T-shirt - Sleeveless",
+    "translation": "T 恤 - 无袖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_D_04",
+    "original": "T-shirt - Sleeveless",
+    "translation": "T 恤 - 无袖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_E_00",
+    "original": "T-shirt - Sleeveless",
+    "translation": "T 恤 - 无袖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_E_01",
+    "original": "T-shirt - Sleeveless",
+    "translation": "T 恤 - 无袖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_E_02",
+    "original": "T-shirt - Sleeveless",
+    "translation": "T 恤 - 无袖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_E_03",
+    "original": "T-shirt - Sleeveless",
+    "translation": "T 恤 - 无袖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.T_Cotton_Shirt_E_04",
+    "original": "T-shirt - Sleeveless",
+    "translation": "T 恤 - 无袖",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TaylorsvilleMap",
+    "original": "Map: Taylorsville",
+    "translation": "地图: 泰勒斯维尔",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TvAntique",
+    "original": "Television - Antique",
+    "translation": "复古电视机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TvBlack",
+    "original": "Television - ValuTech",
+    "translation": "廉科牌电视机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.TvWideScreen",
+    "original": "Television - Premium Technologies",
+    "translation": "昂科牌电视机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.UZI",
+    "original": "UZI Carbine Submachine Gun",
+    "translation": "UZI 卡宾冲锋枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.VarmintRifle",
+    "original": "Remington Model 700 Bolt-Action Rifle",
+    "translation": "雷明顿 700 栓动步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WalkieTalkie1",
+    "original": "Walkie Talkie - Toys-R-Mine",
+    "translation": "漫淘玩具对讲机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WalkieTalkie2",
+    "original": "Walkie Talkie - ValuTech",
+    "translation": "廉科牌对讲机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WalkieTalkie3",
+    "original": "Walkie Talkie - Premium Technologies",
+    "translation": "昂科牌对讲机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WalkieTalkie4",
+    "original": "Walkie Talkie - Tactical",
+    "translation": "战术对讲机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WalkieTalkie5",
+    "original": "Walkie Talkie - Military",
+    "translation": "军用对讲机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WalkieTalkieMakeShift",
+    "original": "Walkie Talkie - Makeshift",
+    "translation": "自制对讲机",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WarmingSweater",
+    "original": "Sweater - Knit Round Neck",
+    "translation": "毛衣 - 针织圆领",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WarmingSweater2",
+    "original": "Sweater - Knit Round Neck",
+    "translation": "毛衣 - 针织圆领",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WarmingSweater3",
+    "original": "Sweater - Knit Round Neck",
+    "translation": "毛衣 - 针织圆领",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WhiteBlockTile",
+    "original": "Tiles - White Block",
+    "translation": "地砖 - 白色石质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WhiteBlueTile",
+    "original": "Tiles - White and Blue",
+    "translation": "地砖 - 白蓝",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WhiteNarrowTile",
+    "original": "Tiles - White Narrow",
+    "translation": "地砖 - 白色窄形",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WhiteStoneTile",
+    "original": "Tiles - White Stone",
+    "translation": "地砖 - 白色石质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WhiteTile",
+    "original": "Tiles - White",
+    "translation": "地砖 - 白色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Winchester73",
+    "original": "Winchester Model 1873 Lever-Action Rifle",
+    "translation": "温彻斯特 1873 型杠杆式步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.Winchester94",
+    "original": "Winchester Model 1894 Lever-Action Rifle",
+    "translation": "温彻斯特 1894 型杠杆式步枪",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WoodStainDWallnut",
+    "original": "Wood Stain - Dark Walnut",
+    "translation": "木材着色剂 - 深胡桃木色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WoodStainGOak",
+    "original": "Wood Stain - Golden Oak",
+    "translation": "木材着色剂 - 金橡木色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WoodStainJacobean",
+    "original": "Wood Stain - Jacobean",
+    "translation": "木材着色剂 - 黑栎木色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WoodStainRChestnut",
+    "original": "Wood Stain - Red Chestnut",
+    "translation": "木材着色剂 - 红栗木",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WoodStainROak",
+    "original": "Wood Stain - Red Oak",
+    "translation": "木材着色剂 - 红橡木",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WoodStainWOak",
+    "original": "Wood Stain - Weathered Oak",
+    "translation": "木材着色剂 - 风化橡木色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.YellowStoneTile",
+    "original": "Tiles - Yellow Stone",
+    "translation": "地砖 - 黄色石质",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.YellowTile",
+    "original": "Tiles - Yellow",
+    "translation": "地砖 - 黄色",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.AdvancedNoiseMakerRemoteV1",
+    "original": "Noise Generator - Medium-Range with Remote",
+    "translation": "噪音发生器 - 中距离 (遥控)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.AdvancedNoiseMakerRemoteV2",
+    "original": "Noise Generator - Long-Range with Remote",
+    "translation": "噪音发生器 - 长距离 (遥控)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.AdvancedNoiseMakerRemoteV3",
+    "original": "Noise Generator - Very Long-Range with Remote",
+    "translation": "噪音发生器 - 特长距离 (遥控)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.AdvancedNoiseMakerSensorV1",
+    "original": "Noise Generator - Medium-Range with Sensor",
+    "translation": "噪音发生器 - 中距离 (感应)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.AdvancedNoiseMakerSensorV2",
+    "original": "Noise Generator - Long-Range with Sensor",
+    "translation": "噪音发生器 - 长距离 (感应)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.AdvancedNoiseMakerSensorV3",
+    "original": "Noise Generator - Very Long-Range with Sensor",
+    "translation": "噪音发生器 - 特长距离 (感应)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.AdvancedNoiseMakerV1",
+    "original": "Noise Generator - Medium-Range",
+    "translation": "噪音发生器 - 中距离",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.AdvancedNoiseMakerV2",
+    "original": "Noise Generator - Long-Range",
+    "translation": "噪音发生器 - 长距离",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.AdvancedNoiseMakerV3",
+    "original": "Noise Generator - Very Long-Range",
+    "translation": "噪音发生器 - 特长距离",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.AdvancedRemoteCraftedV1",
+    "original": "Remote Control - Short-Range",
+    "translation": "远程遥控器 - 短距离",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.AdvancedRemoteCraftedV2",
+    "original": "Remote Control - Medium-Range",
+    "translation": "远程遥控器 - 中距离",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.AdvancedRemoteCraftedV3",
+    "original": "Remote Control - Long-Range",
+    "translation": "远程遥控器 - 长距离",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.CircuitDiagramAmplifier",
+    "original": "Circuit Diagram: Amplifier",
+    "translation": "电路图: 放大器",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.CircuitDiagramHamRadio",
+    "original": "Circuit Diagram: HAM Radio",
+    "translation": "电路图: 业余无线电",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.CircuitDiagramRadio",
+    "original": "Circuit Diagram: Consumer Radio",
+    "translation": "电路图: 消费级无线电",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.ElectronicsDismantleMagazine",
+    "original": "Magazine: Hobby Electronics Monthly - Recyling Old Projects",
+    "translation": "杂志: 业余电子月刊 - 旧物回收",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.ManualANoisemakerV1",
+    "original": "Magazine: Hobby Electronics Monthly - Amplifier Circuits Special",
+    "translation": "杂志: 业余电子月刊 - 放大器电路特辑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.ManualANoisemakerV2",
+    "original": "Magazine: Hobby Electronics Monthly - Low Voltage Alarms",
+    "translation": "杂志: 业余电子月刊 - 低电压警报",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.ManualMotionSensor",
+    "original": "Magazine: Hobby Electronics Monthly - Using Wires to Catch the Bad Guys",
+    "translation": "杂志: 业余电子月刊 - 用电线防御不法之徒",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.ManualRemote",
+    "original": "Magazine: Hobby Electronics Monthly - What's in Your Remote?",
+    "translation": "杂志: 业余电子月刊 - 遥控器里有什么？",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.ManualTV",
+    "original": "Magazine: Hobby Electronics Monthly - Inside of a Tube Television",
+    "translation": "杂志: 业余电子月刊 - 显像管电视机内部",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.RadioUpgradeMag1",
+    "original": "Magazine: Hobby Electronics Monthly - Anatomy of a Store Radio",
+    "translation": "杂志: 业余电子月刊 - 商店收音机剖析",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.RadioUpgradeMag2",
+    "original": "Magazine: Hobby Electronics Monthly - Walkie Talkies Special",
+    "translation": "杂志: 业余电子月刊 - 对讲机特辑",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_LWBetterElectronics.RadioUpgradeMagV3",
+    "original": "Magazine: Hobby Electronics Monthly - Creating Your Own HAM",
+    "translation": "杂志: 业余电子月刊 - 制作你自己的无线电台",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.BrokenBolt",
+    "original": "Crossbow Bolt (Broken)",
+    "translation": "断弩箭",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_PWPNXB.CrossbowBook",
+    "original": "Textbook: Historical Weapons - Crossbows",
+    "translation": "教科书: 历史武器 -弩",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_ItemCat_ecurityVehicleKey",
+    "original": "======Original Text Missing====",
+    "translation": "安全-车辆钥匙",
+    "stage": 2
+  }
+]

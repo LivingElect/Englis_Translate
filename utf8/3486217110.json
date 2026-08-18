@@ -1,0 +1,254 @@
+[
+  {
+    "key": "IGUI_CraftingFilters_CanCraft",
+    "original": "Can Craft",
+    "translation": "可制作",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CraftingFilters_GivesXP",
+    "original": "+XP",
+    "translation": "+经验",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CraftingFilters_PartialMatch",
+    "original": "Have Items",
+    "translation": "材料足够",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CraftingFilters_ShowAllVersion",
+    "original": "All Qualities",
+    "translation": "所有品质",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_ALL",
+    "original": "All Recipes",
+    "translation": "所有配方",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Ammunition",
+    "original": "Ammunition",
+    "translation": "弹药",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Armor",
+    "original": "Armor",
+    "translation": "护甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Armoring",
+    "original": "Armoring",
+    "translation": "车辆装甲",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Assembly",
+    "original": "Assembly",
+    "translation": "组装",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Blacksmithing",
+    "original": "Blacksmithing",
+    "translation": "锻造",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Blade",
+    "original": "Blades",
+    "translation": "刀剑",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Carpentry",
+    "original": "Carpentry",
+    "translation": "木工",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Carving",
+    "original": "Carving",
+    "translation": "雕刻",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Cooking",
+    "original": "Cooking",
+    "translation": "烹饪",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Cookware",
+    "original": "Cookware",
+    "translation": "炊具",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Debug",
+    "original": "Debug",
+    "translation": "调试",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Electrical",
+    "original": "Electrical",
+    "translation": "电工",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Farming",
+    "original": "Farming",
+    "translation": "农业",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Favourites",
+    "original": "Favourites",
+    "translation": "收藏夹",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Fishing",
+    "original": "Fishing",
+    "translation": "钓鱼",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Furniture",
+    "original": "Furniture",
+    "translation": "家具",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Glassmaking",
+    "original": "Glassmaking",
+    "translation": "玻璃工艺",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Knapping",
+    "original": "Knapping",
+    "translation": "打制石器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Masonry",
+    "original": "Masonry",
+    "translation": "砖石工艺",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Mechanical",
+    "original": "Mechanical",
+    "translation": "机械",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Medical",
+    "original": "Medical",
+    "translation": "医疗",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Metalworking",
+    "original": "Metalworking",
+    "translation": "金属加工",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Miscellaneous",
+    "original": "Miscellaneous",
+    "translation": "其他",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Outdoors",
+    "original": "Outdoors",
+    "translation": "户外",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Packing",
+    "original": "Packing",
+    "translation": "打包",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Pottery",
+    "original": "Pottery",
+    "translation": "陶艺",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Recycling",
+    "original": "Recycling",
+    "translation": "回收",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Repair",
+    "original": "Repair",
+    "translation": "修理",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_SkillJournal",
+    "original": "Skill Journal",
+    "translation": "技能日志",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Survival",
+    "original": "Survival",
+    "translation": "野外生存",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Tailoring",
+    "original": "Tailoring",
+    "translation": "裁缝",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Tools",
+    "original": "Tools",
+    "translation": "工具",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Weaponry",
+    "original": "Weaponry",
+    "translation": "武器",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_RecipeCategories_Welding",
+    "original": "Welding",
+    "translation": "焊接",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_CraftingUI_FilterCanCraft",
+    "original": "======Original Text Missing====",
+    "translation": "可制作",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_CraftingUI_FilterGivesXP",
+    "original": "======Original Text Missing====",
+    "translation": "+经验",
+    "stage": 2
+  },
+  {
+    "key": "IGUI_CraftingUI_FilterPartialMatch",
+    "original": "======Original Text Missing====",
+    "translation": "材料足够",
+    "stage": 2
+  }
+]

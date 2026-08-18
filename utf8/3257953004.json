@@ -1,0 +1,140 @@
+[
+  {
+    "key": "Sandbox_KnowYourCalories",
+    "original": "Know Your Calories!",
+    "translation": "了解你的卡路里！",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KnowYourCalories_NeedCookingLevelForCalories",
+    "original": "Needed Cooking Level to see Calories",
+    "translation": "查看卡路里所需的烹饪等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KnowYourCalories_NeedCookingLevelForCalories_tooltip",
+    "original": "The level of your cooking skill needed to show calorie information. \\nSet to 0 if you want to always know your calories. \\nSet to 11 to only show your calories if you have the Nutritionist Trait (requires enabling the option 'Nutritionist Trait')",
+    "translation": "显示卡路里信息所需的烹饪技能等级。\\n设置为 0 表示始终显示卡路里。\\n设置为 11 表示仅在拥有营养师特质时显示卡路里 (需要启用“营养师特质”选项) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KnowYourCalories_NeedCookingLevelForOthers",
+    "original": "Needed Cooking Level to see other nutrients",
+    "translation": "查看其他营养素所需的烹饪等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KnowYourCalories_NeedCookingLevelForOthers_tooltip",
+    "original": "The level of your cooking skill needed to show carb and fats information (\\\"others\\\"). \\nSet to 0 if you want to always know these nutrients. \\nSet to 11 to only show fats and carbs if you have the Nutritionist Trait (requires enabling the option 'Nutritionist Trait')",
+    "translation": "显示碳水化合物和脂肪信息 (“其他”) 所需的烹饪技能等级。\\n设置为 0 表示始终显示这些营养素。\\n设置为 11 表示仅在拥有营养师特质时显示脂肪和碳水化合物 (需要启用“营养师特质”选项) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KnowYourCalories_NeedCookingLevelForProteins",
+    "original": "Needed Cooking Level to see Proteins",
+    "translation": "查看蛋白质所需的烹饪等级",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KnowYourCalories_NeedCookingLevelForProteins_tooltip",
+    "original": "The level of your cooking skill needed to show protein information. \\nSet to 0 if you want to always know your proteins. \\nSet to 11 to only show your proteins if you have the Nutritionist Trait (requires enabling the option 'Nutritionist Trait')",
+    "translation": "显示蛋白质信息所需的烹饪技能等级。\\n设置为 0 表示始终显示蛋白质。\\n设置为 11 表示仅在拥有营养师特质时显示蛋白质 (需要启用“营养师特质”选项) 。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KnowYourCalories_NeedNutritionist",
+    "original": "Nutritionist Trait",
+    "translation": "营养师特质",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KnowYourCalories_NeedNutritionist_tooltip",
+    "original": "When enabled, shows calorie information if you have the Nutritionist Trait, even if your cooking level is lower than the specified below.",
+    "translation": "启用时，如果你拥有营养师特质，即使烹饪等级低于下方指定的等级，也会显示卡路里信息。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KnowYourCalories_ProgressBarDescription",
+    "original": "Show Nutrient description",
+    "translation": "显示营养素描述",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KnowYourCalories_ProgressBarDescription_tooltip",
+    "original": "<RGB:1,0.95,0>[Only will be used if Progress Bar is activated] <RGB:1,1,1>\\nWhen enabled, a box will appear when hovering your mouse over each bar, this box will show you the calories and nutrients in number form.",
+    "translation": "<RGB:1,0.95,0>[仅在启用进度条时生效] <RGB:1,1,1>\\n启用时，将鼠标悬停在每个进度条上会显示一个框，框中会以数字形式显示卡路里和营养素。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KnowYourCalories_Rounding",
+    "original": "Calorie Rounding",
+    "translation": "卡路里舍入",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KnowYourCalories_Rounding_option1",
+    "original": "Exact Calories",
+    "translation": "精确卡路里",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KnowYourCalories_Rounding_option2",
+    "original": "Around 10 calories",
+    "translation": "约 10 卡路里",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KnowYourCalories_Rounding_option3",
+    "original": "Around 100 calories",
+    "translation": "约 100 卡路里",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KnowYourCalories_Rounding_option4",
+    "original": "Around 1000 calories",
+    "translation": "约 1000 卡路里",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KnowYourCalories_Rounding_tooltip",
+    "original": "Determines how exact are the calories shown.\\nExamples:\\n- Exact Calories: 2133 calories\\n- Around 10 calories: 2130 calories\\n- Around 100 calories: 2100 calories\\n- Around 1000 calories: 2000 calories",
+    "translation": "决定卡路里显示的精确度。\\n示例：\\n- 精确卡路里：2133 卡路里\\n- 约 10 卡路里：2130 卡路里\\n- 约 100 卡路里：2100 卡路里\\n- 约 1000 卡路里：2000 卡路里",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KnowYourCalories_UseProgressBar",
+    "original": "Progress Bar",
+    "translation": "进度条",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_KnowYourCalories_UseProgressBar_tooltip",
+    "original": "When enabled, will show your calories and other nutrients as a progress bar. If disabled, you will see them as a number.",
+    "translation": "启用时，将以进度条形式显示卡路里和其他营养素。禁用时，将以数字形式显示。",
+    "stage": 1
+  },
+  {
+    "key": "UI_Calories",
+    "original": "Calories",
+    "translation": "卡路里",
+    "stage": 1
+  },
+  {
+    "key": "UI_Carbohydrates",
+    "original": "Carbs",
+    "translation": "碳水化合物",
+    "stage": 1
+  },
+  {
+    "key": "UI_Fats",
+    "original": "Fats",
+    "translation": "脂肪",
+    "stage": 1
+  },
+  {
+    "key": "UI_Proteins",
+    "original": "Proteins",
+    "translation": "蛋白质",
+    "stage": 1
+  }
+]

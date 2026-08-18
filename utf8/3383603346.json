@@ -1,0 +1,152 @@
+[
+  {
+    "key": "ItemName_NV.FMA_GP_NVG_18",
+    "original": "FMA GP NVG 18",
+    "translation": "FMA GP NVG 18",
+    "stage": 1
+  },
+  {
+    "key": "UI_NV_BRIGHTNESS",
+    "original": "[NV] Brightness",
+    "translation": "[夜视镜] 亮度",
+    "stage": 1
+  },
+  {
+    "key": "UI_NV_CHARGE",
+    "original": "[NV] Battery Status: ",
+    "translation": "[夜视镜] 电池状态: ",
+    "stage": 1
+  },
+  {
+    "key": "UI_NV_DIGITAL",
+    "original": "Digital Mode",
+    "translation": "数显模式",
+    "stage": 1
+  },
+  {
+    "key": "UI_NV_FILTER",
+    "original": "[NV] Filter",
+    "translation": "[夜视镜] 滤镜",
+    "stage": 1
+  },
+  {
+    "key": "UI_NV_FULLY_CHARGED",
+    "original": "Item is fully charged",
+    "translation": "电量已满",
+    "stage": 1
+  },
+  {
+    "key": "UI_NV_HI",
+    "original": "High",
+    "translation": "高",
+    "stage": 1
+  },
+  {
+    "key": "UI_NV_INFRARED",
+    "original": "Infrared Mode",
+    "translation": "红外模式",
+    "stage": 1
+  },
+  {
+    "key": "UI_NV_KEYMAP",
+    "original": "Night Vision",
+    "translation": "夜间模式",
+    "stage": 1
+  },
+  {
+    "key": "UI_NV_LINEAR_BLUR",
+    "original": "Linear Blur Mode",
+    "translation": "线性模糊模式",
+    "stage": 1
+  },
+  {
+    "key": "UI_NV_LOW",
+    "original": "Low",
+    "translation": "低",
+    "stage": 1
+  },
+  {
+    "key": "UI_NV_MAX",
+    "original": "Very High",
+    "translation": "很高",
+    "stage": 1
+  },
+  {
+    "key": "UI_NV_MED",
+    "original": "Medium",
+    "translation": "中",
+    "stage": 1
+  },
+  {
+    "key": "UI_NV_MIN",
+    "original": "Very Low",
+    "translation": "很低",
+    "stage": 1
+  },
+  {
+    "key": "UI_NV_MOMKEYMAP",
+    "original": "NVG",
+    "translation": "夜视镜",
+    "stage": 1
+  },
+  {
+    "key": "UI_NV_NEED_BATTERY",
+    "original": "Need a battery to recharge",
+    "translation": "充电需要电池",
+    "stage": 1
+  },
+  {
+    "key": "UI_NV_NOISELESS",
+    "original": "Noiseless Mode",
+    "translation": "降噪模式",
+    "stage": 1
+  },
+  {
+    "key": "UI_NV_NOT_BROKEN",
+    "original": "Item is not broken",
+    "translation": "物品未损坏",
+    "stage": 1
+  },
+  {
+    "key": "UI_NV_OPERATION",
+    "original": "Operation not allowed",
+    "translation": "不允许实施该操作",
+    "stage": 1
+  },
+  {
+    "key": "UI_NV_REPAIR",
+    "original": "[NV] Repair",
+    "translation": "[夜视镜] 维修",
+    "stage": 1
+  },
+  {
+    "key": "UI_NV_RETRO",
+    "original": "Retro Mode",
+    "translation": "复古模式",
+    "stage": 1
+  },
+  {
+    "key": "UI_NV_STEALTH",
+    "original": "Stealth Mode",
+    "translation": "潜行模式",
+    "stage": 1
+  },
+  {
+    "key": "UI_NV_THERMAL",
+    "original": "Thermal Mode",
+    "translation": "发热模式",
+    "stage": 1
+  },
+  {
+    "key": "UI_NV_TOGGLE",
+    "original": "Toggle On/Off",
+    "translation": "切换开关状态",
+    "stage": 1
+  },
+  {
+    "key": "UI_NV_ULT",
+    "original": "Ultra",
+    "translation": "超高",
+    "stage": 1
+  }
+]

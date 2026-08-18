@@ -1,0 +1,80 @@
+[
+  {
+    "key": "Sandbox_MoreImmersiveVehicles",
+    "original": "More Immersive Vehicles",
+    "translation": "更多沉浸式车辆",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ParkOpenedDoorChance",
+    "original": "Chance of open door in parking stall",
+    "translation": "停车位车门开启几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ParkOpenedDoorChance_tooltip",
+    "original": "Chance of an open door on a car that appeared in the parking stall.",
+    "translation": "出现在停车位的车辆车门开启的几率。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ParkOpenedTrunkDoorChance",
+    "original": "Chance of an open trunk in the parking stall",
+    "translation": "停车位后备箱开启几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ParkOpenedTrunkDoorChance_tooltip",
+    "original": "Chance of an open trunk at a car that appeared in the parking stall.",
+    "translation": "出现在停车位的车辆后备箱开启的几率。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ParkOpenedWindowChance",
+    "original": "Chance of an open window in the parking stall",
+    "translation": "停车位车窗开启几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ParkOpenedWindowChance_tooltip",
+    "original": "Chance of an open window at a car that appeared in the parking stall.",
+    "translation": "出现在停车位的车辆车窗开启的几率。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RoadOpenedDoorChance",
+    "original": "Chance of an open door on the road",
+    "translation": "道路车辆车门开启几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RoadOpenedDoorChance_tooltip",
+    "original": "Chance of an open door at a car that appeared on the road or in a traffic jam.",
+    "translation": "出现在道路或交通堵塞中的车辆车门开启的几率。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RoadOpenedTrunkDoorChance",
+    "original": "Chance of an open trunk on the road",
+    "translation": "道路车辆后备箱开启几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RoadOpenedTrunkDoorChance_tooltip",
+    "original": "Chance of an open trunk at a car that appeared on the road or in a traffic jam.",
+    "translation": "出现在道路或交通堵塞中的车辆后备箱开启的几率。",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RoadOpenedWindowChance",
+    "original": "Chance of an open window on the road",
+    "translation": "道路车辆车窗开启几率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_RoadOpenedWindowChance_tooltip",
+    "original": "Chance of an open window at a car that appeared on the road or in a traffic jam.",
+    "translation": "出现在道路或交通堵塞中的车辆车窗开启的几率。",
+    "stage": 1
+  }
+]

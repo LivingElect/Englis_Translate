@@ -1,0 +1,212 @@
+[
+  {
+    "key": "IGUI_FakeBook_Open",
+    "original": "It's not a book, it's a box!",
+    "translation": "这不是本书, 是个盒子!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_CalloutZ1New",
+    "original": "RHOAARR!",
+    "translation": "啊嗷嗷嗷嗷嗷!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_CalloutZ1Sneak",
+    "original": "rrr..",
+    "translation": "噗噗噗..",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_CalloutZ2New",
+    "original": "GAAAAAAAH!",
+    "translation": "嘎啊啊啊啊啊啊!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_CalloutZ2Sneak",
+    "original": "shh..",
+    "translation": "沙沙沙..",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_CalloutZ3New",
+    "original": "UUURRGH!",
+    "translation": "啊啊啊啊啊!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_PlayerText_CalloutZ3Sneak",
+    "original": "krr..",
+    "translation": "吱吱吱..",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Spawn_Investigate",
+    "original": "I've found a %1!",
+    "translation": "我找到了%1!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Spawn_InvestigateStart",
+    "original": "This is not supposed to be here..",
+    "translation": "这玩意不应该出现在这儿的..",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Spawn_Tooltip1",
+    "original": "Something is fishy..",
+    "translation": "事有蹊跷..",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Spawn_Tooltip2",
+    "original": "That seems strange?!",
+    "translation": "怪事一桩?!",
+    "stage": 1
+  },
+  {
+    "key": "IGUI_Spawn_Tooltip3",
+    "original": "That's unusual!",
+    "translation": "这可不常见!",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.FakeBook",
+    "original": "Book",
+    "translation": "书",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ColorEnum_option1",
+    "original": "Disable",
+    "translation": "禁用",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ColorEnum_option10",
+    "original": "Silver",
+    "translation": "银色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ColorEnum_option11",
+    "original": "Gray",
+    "translation": "灰色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ColorEnum_option12",
+    "original": "Maroon",
+    "translation": "栗色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ColorEnum_option13",
+    "original": "Olive",
+    "translation": "橄榄绿",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ColorEnum_option14",
+    "original": "Green",
+    "translation": "绿色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ColorEnum_option15",
+    "original": "Purple",
+    "translation": "紫色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ColorEnum_option16",
+    "original": "Teal",
+    "translation": "青色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ColorEnum_option17",
+    "original": "Navy",
+    "translation": "深蓝色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ColorEnum_option18",
+    "original": "OrangeRed",
+    "translation": "橙红色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ColorEnum_option19",
+    "original": "DarkOrange",
+    "translation": "深橙色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ColorEnum_option2",
+    "original": "Black",
+    "translation": "黑色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ColorEnum_option20",
+    "original": "Orange",
+    "translation": "橙色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ColorEnum_option21",
+    "original": "Gold",
+    "translation": "金色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ColorEnum_option22",
+    "original": "Azure",
+    "translation": "天蓝色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ColorEnum_option3",
+    "original": "White",
+    "translation": "白色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ColorEnum_option4",
+    "original": "Red",
+    "translation": "红色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ColorEnum_option5",
+    "original": "Lime",
+    "translation": "黄绿色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ColorEnum_option6",
+    "original": "Blue",
+    "translation": "蓝色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ColorEnum_option7",
+    "original": "Yellow",
+    "translation": "黄色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ColorEnum_option8",
+    "original": "Cyan",
+    "translation": "青绿色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_ColorEnum_option9",
+    "original": "Magenta",
+    "translation": "洋红色",
+    "stage": 1
+  }
+]

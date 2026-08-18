@@ -1,0 +1,50 @@
+[
+  {
+    "key": "ItemName_KickScooter.KickScooter",
+    "original": "Kick Scooter",
+    "translation": "滑板车",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_KickScooter.KickScooterFlames",
+    "original": "Kick Scooter - Flames",
+    "translation": "火焰纹滑板车",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_KickScooter.KickScooterFlames_Folded",
+    "original": "Kick Scooter - Flames (Folded)",
+    "translation": "火焰纹滑板车 (折叠状态)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_KickScooter.KickScooter_Folded",
+    "original": "Kick Scooter (Folded)",
+    "translation": "滑板车 (折叠状态)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_FoldScooter",
+    "original": "Fold Scooter",
+    "translation": "折叠滑板车",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_FoldScooterFlames",
+    "original": "Fold Scooter",
+    "translation": "折叠滑板车",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnfoldScooter",
+    "original": "Unfold Scooter",
+    "translation": "展开滑板车",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UnfoldScooterFlames",
+    "original": "Unfold Scooter",
+    "translation": "展开滑板车",
+    "stage": 1
+  }
+]

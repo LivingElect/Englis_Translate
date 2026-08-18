@@ -1,0 +1,1718 @@
+[
+  {
+    "key": "ContextMenu_Button",
+    "original": "Buttoned",
+    "translation": "扣上纽扣",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_DownRibbon",
+    "original": "With Sailor Suit",
+    "translation": "系在水手服上",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_HikeUp",
+    "original": "Short",
+    "translation": "短款",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LetOut",
+    "original": "Long",
+    "translation": "长款",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Unbutton",
+    "original": "Unbuttoned",
+    "translation": "解开纽扣",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Unzip",
+    "original": "Unzipped",
+    "translation": "拉开拉链",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_UpRibbon",
+    "original": "With Jacket",
+    "translation": "系在外套上",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Zip",
+    "original": "Zipped",
+    "translation": "拉上拉链",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Cute_Blazer",
+    "original": "Cute Blazer",
+    "translation": "可爱西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Cute_CollarBlack",
+    "original": "Cute Collar",
+    "translation": "可爱领巾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Cute_CollarBlue",
+    "original": "Cute Collar",
+    "translation": "可爱领巾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Cute_CollarRed",
+    "original": "Cute Collar",
+    "translation": "可爱领巾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Cute_Facemask",
+    "original": "Cute Face Mask",
+    "translation": "可爱口罩",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Cute_Hoodie",
+    "original": "Cute Hoodie",
+    "translation": "可爱连帽衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Cute_PonchoGura",
+    "original": "Gura's Poncho",
+    "translation": "古拉斗篷",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Cute_PonchoGuraDOWN",
+    "original": "Gura's Poncho",
+    "translation": "古拉斗篷",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer2ButtonBeige",
+    "original": "Two-Button Blazer",
+    "translation": "双排扣西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer2ButtonBeigeCrest",
+    "original": "Crested Two-Button Blazer",
+    "translation": "双排扣胸章西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer2ButtonBeigeUnbtn",
+    "original": "Two-Button Blazer",
+    "translation": "双排扣西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer2ButtonBeigeUnbtnCrest",
+    "original": "Crested Two-Button Blazer",
+    "translation": "双排扣胸章西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer2ButtonBlack",
+    "original": "Two-Button Blazer",
+    "translation": "双排扣西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer2ButtonBlackCrest",
+    "original": "Crested Two-Button Blazer",
+    "translation": "双排扣胸章西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer2ButtonBlackUnbtn",
+    "original": "Two-Button Blazer",
+    "translation": "双排扣西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer2ButtonBlackUnbtnCrest",
+    "original": "Crested Two-Button Blazer",
+    "translation": "双排扣胸章西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer2ButtonBlackWhite",
+    "original": "Two-Button Blazer",
+    "translation": "双排扣西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer2ButtonBlackWhiteCrest",
+    "original": "Crested Two-Button Blazer",
+    "translation": "双排扣胸章西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer2ButtonBlackWhiteUnbtn",
+    "original": "Two-Button Blazer",
+    "translation": "双排扣西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer2ButtonBlackWhiteUnbtnCrest",
+    "original": "Crested Two-Button Blazer",
+    "translation": "双排扣胸章西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer2ButtonBlue",
+    "original": "Two-Button Blazer",
+    "translation": "双排扣西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer2ButtonBlueCrest",
+    "original": "Crested Two-Button Blazer",
+    "translation": "双排扣胸章西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer2ButtonBlueUnbtn",
+    "original": "Two-Button Blazer",
+    "translation": "双排扣西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer2ButtonBlueUnbtnCrest",
+    "original": "Crested Two-Button Blazer",
+    "translation": "双排扣胸章西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer3ButtonBeige",
+    "original": "Three-Button Blazer",
+    "translation": "三排扣西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer3ButtonBeigeCrest",
+    "original": "Crested Three-Button Blazer",
+    "translation": "三排扣胸章西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer3ButtonBeigeUnbtn",
+    "original": "Three-Button Blazer",
+    "translation": "三排扣西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer3ButtonBeigeUnbtnCrest",
+    "original": "Crested Three-Button Blazer",
+    "translation": "三排扣胸章西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer3ButtonBlack",
+    "original": "Three-Button Blazer",
+    "translation": "三排扣西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer3ButtonBlackCrest",
+    "original": "Crested Three-Button Blazer",
+    "translation": "三排扣胸章西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer3ButtonBlackUnbtn",
+    "original": "Three-Button Blazer",
+    "translation": "三排扣西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer3ButtonBlackUnbtnCrest",
+    "original": "Crested Three-Button Blazer",
+    "translation": "三排扣胸章西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer3ButtonBlackWhite",
+    "original": "Three-Button Blazer",
+    "translation": "三排扣西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer3ButtonBlackWhiteCrest",
+    "original": "Crested Three-Button Blazer",
+    "translation": "三排扣胸章西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer3ButtonBlackWhiteUnbtn",
+    "original": "Three-Button Blazer",
+    "translation": "三排扣西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer3ButtonBlackWhiteUnbtnCrest",
+    "original": "Crested Three-Button Blazer",
+    "translation": "三排扣胸章西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer3ButtonBlue",
+    "original": "Three-Button Blazer",
+    "translation": "三排扣西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer3ButtonBlueCrest",
+    "original": "Crested Three-Button Blazer",
+    "translation": "三排扣胸章西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer3ButtonBlueUnbtn",
+    "original": "Three-Button Blazer",
+    "translation": "三排扣西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Blazer3ButtonBlueUnbtnCrest",
+    "original": "Crested Three-Button Blazer",
+    "translation": "三排扣胸章西装外套",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Rashguard",
+    "original": "Rashguard",
+    "translation": "轻质运动防晒衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_RashguardUnbtn",
+    "original": "Rashguard",
+    "translation": "轻质运动防晒衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SailorBlackBlack",
+    "original": "Long Sleeve Sailor Suit",
+    "translation": "长袖水手服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SailorShortBlackBlack",
+    "original": "Sailor Suit",
+    "translation": "短袖水手服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SailorShortWhiteBlack",
+    "original": "Sailor Suit",
+    "translation": "短袖水手服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SailorShortWhiteBlue",
+    "original": "Sailor Suit",
+    "translation": "短袖水手服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SailorWhiteBlack",
+    "original": "Long Sleeve Sailor Suit",
+    "translation": "长袖水手服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SailorWhiteBlue",
+    "original": "Long Sleeve Sailor Suit",
+    "translation": "长袖水手服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Shirt",
+    "original": "Long Sleeve School Shirt",
+    "translation": "长袖校服衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_ShirtShort",
+    "original": "School Shirt",
+    "translation": "短袖校服衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SkirtBlack",
+    "original": "School Skirt",
+    "translation": "女生校服裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SkirtBlackLong",
+    "original": "Long School Skirt",
+    "translation": "长款校服裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SkirtBlackShort",
+    "original": "School Skirt",
+    "translation": "女生迷你校服裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SkirtBlue",
+    "original": "School Skirt",
+    "translation": "校服裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SkirtBlueLong",
+    "original": "Long School Skirt",
+    "translation": "长款校服裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SkirtBlueShort",
+    "original": "School Skirt",
+    "translation": "短款校服裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SkirtWhiteShort",
+    "original": "Tennis Skirt",
+    "translation": "网球裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_Sukumizu",
+    "original": "School Swimsuit",
+    "translation": "女生学校泳衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SukumizuComp",
+    "original": "Competition Swimsuit",
+    "translation": "女生比赛泳衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SukumizuNewType",
+    "original": "School Swimsuit",
+    "translation": "女生学校泳衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SukumizuWhite",
+    "original": "School Swimsuit",
+    "translation": "女生学校泳衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SukumizuWhiteComp",
+    "original": "Competition Swimsuit",
+    "translation": "女生比赛泳衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SukumizuWhiteNewType",
+    "original": "School Swimsuit",
+    "translation": "女生学校泳衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SweaterBabyBlue",
+    "original": "School Sweater",
+    "translation": "校服毛衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SweaterBeige",
+    "original": "School Sweater",
+    "translation": "校服毛衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SweaterBlack",
+    "original": "School Sweater",
+    "translation": "校服毛衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SweaterGrey",
+    "original": "School Sweater",
+    "translation": "校服毛衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SweaterNavyBlue",
+    "original": "School Sweater",
+    "translation": "校服毛衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SweaterShortBabyBlue",
+    "original": "School Sweater Vest",
+    "translation": "校服针织背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SweaterShortBeige",
+    "original": "School Sweater Vest",
+    "translation": "校服针织背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SweaterShortBlack",
+    "original": "School Sweater Vest",
+    "translation": "校服针织背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SweaterShortGrey",
+    "original": "School Sweater Vest",
+    "translation": "校服针织背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.FemaleUniform_SweaterShortNavyBlue",
+    "original": "School Sweater Vest",
+    "translation": "校服针织背心",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.GymUniform_Bloomers",
+    "original": "School Bloomers",
+    "translation": "体育灯笼裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.GymUniform_PoloShirt",
+    "original": "Polo Shirt",
+    "translation": "Polo 衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.GymUniform_PoloShirtShort",
+    "original": "Sleeveless Polo Shirt",
+    "translation": "无袖 Polo 衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.GymUniform_Shirt",
+    "original": "School Gym Shirt",
+    "translation": "体育校服衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.GymUniform_Shorts",
+    "original": "School Sport Shorts",
+    "translation": "体育短裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.GymUniform_TracksuitPantsBlue",
+    "original": "School Tracksuit Pants",
+    "translation": "校服运动裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.GymUniform_TracksuitPantsRed",
+    "original": "School Tracksuit Pants",
+    "translation": "校服运动裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.GymUniform_TracksuitTopBlue",
+    "original": "School Tracksuit Top",
+    "translation": "校服运动上衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.GymUniform_TracksuitTopBlueUnbtn",
+    "original": "School Tracksuit Top",
+    "translation": "校服运动上衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.GymUniform_TracksuitTopRed",
+    "original": "School Tracksuit Top",
+    "translation": "校服运动上衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.GymUniform_TracksuitTopRedUnbtn",
+    "original": "School Tracksuit Top",
+    "translation": "校服运动上衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.MaleUniform_Gakuran",
+    "original": "Gakuran",
+    "translation": "男生立领校服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.MaleUniform_GakuranUnbtn",
+    "original": "Gakuran",
+    "translation": "男生立领校服",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.MaleUniform_Sukumizu",
+    "original": "School Swim Trunks",
+    "translation": "男生学校泳裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.MaleUniform_Trousers",
+    "original": "School Trousers",
+    "translation": "男生校服裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.MaleUniform_TrousersBlue",
+    "original": "School Trousers",
+    "translation": "男生校服裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Shoes_Loafers",
+    "original": "Loafers",
+    "translation": "乐福鞋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Shoes_Uwabaki",
+    "original": "Uwabaki",
+    "translation": "室内鞋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Socks_CrewWhite",
+    "original": "Crew Socks",
+    "translation": "团队袜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Socks_KneeHighBlack",
+    "original": "Knee-High Socks",
+    "translation": "过膝袜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Socks_KneeHighWhite",
+    "original": "Knee-High Socks",
+    "translation": "过膝袜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Socks_OverKneeBlack",
+    "original": "Over-the-Knee Socks",
+    "translation": "大腿袜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Socks_OverKneeWhite",
+    "original": "Over-the-Knee Socks",
+    "translation": "大腿袜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Stockings_CuteBlack",
+    "original": "Cute Stockings",
+    "translation": "可爱长袜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Stockings_CuteBlackSemiTrans",
+    "original": "Cute Stockings Semi Transparent",
+    "translation": "可爱长袜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Stockings_CuteBlackTrans",
+    "original": "Cute Stockings Transparent",
+    "translation": "可爱长袜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Stockings_CuteWhite",
+    "original": "Cute Stockings",
+    "translation": "可爱长袜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_NecktieBlack",
+    "original": "School Necktie",
+    "translation": "校服领带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_NecktieBlue",
+    "original": "School Necktie",
+    "translation": "校服领带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_NecktiePink",
+    "original": "School Necktie",
+    "translation": "校服领带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_NecktieRed",
+    "original": "School Necktie",
+    "translation": "校服领带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_NecktieWhite",
+    "original": "School Necktie",
+    "translation": "校服领带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_NecktieYellow",
+    "original": "School Necktie",
+    "translation": "校服领带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_RibbonBlack",
+    "original": "Ribbon Tie",
+    "translation": "缎带领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_RibbonBlackHi",
+    "original": "Ribbon Tie",
+    "translation": "缎带领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_RibbonBlue",
+    "original": "Ribbon Tie",
+    "translation": "缎带领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_RibbonBlueHi",
+    "original": "Ribbon Tie",
+    "translation": "缎带领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_RibbonPink",
+    "original": "Ribbon Tie",
+    "translation": "缎带领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_RibbonPinkHi",
+    "original": "Ribbon Tie",
+    "translation": "缎带领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_RibbonRed",
+    "original": "Ribbon Tie",
+    "translation": "缎带领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_RibbonRedHi",
+    "original": "Ribbon Tie",
+    "translation": "缎带领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_RibbonSingleBlack",
+    "original": "Single Ribbon Tie",
+    "translation": "单缎带领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_RibbonSingleBlackHi",
+    "original": "Single Ribbon Tie",
+    "translation": "单缎带领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_RibbonSingleBlue",
+    "original": "Single Ribbon Tie",
+    "translation": "单缎带领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_RibbonSingleBlueHi",
+    "original": "Single Ribbon Tie",
+    "translation": "单缎带领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_RibbonSinglePink",
+    "original": "Single Ribbon Tie",
+    "translation": "单缎带领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_RibbonSinglePinkHi",
+    "original": "Single Ribbon Tie",
+    "translation": "单缎带领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_RibbonSingleRed",
+    "original": "Single Ribbon Tie",
+    "translation": "单缎带领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_RibbonSingleRedHi",
+    "original": "Single Ribbon Tie",
+    "translation": "单缎带领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_RibbonSingleWhite",
+    "original": "Single Ribbon Tie",
+    "translation": "单缎带领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_RibbonSingleWhiteHi",
+    "original": "Single Ribbon Tie",
+    "translation": "单缎带领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_RibbonSingleYellow",
+    "original": "Single Ribbon Tie",
+    "translation": "单缎带领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_RibbonSingleYellowHi",
+    "original": "Single Ribbon Tie",
+    "translation": "单缎带领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_RibbonWhite",
+    "original": "Ribbon Tie",
+    "translation": "缎带领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_RibbonWhiteHi",
+    "original": "Ribbon Tie",
+    "translation": "缎带领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_RibbonYellow",
+    "original": "Ribbon Tie",
+    "translation": "缎带领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_RibbonYellowHi",
+    "original": "Ribbon Tie",
+    "translation": "缎带领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_StringBlack",
+    "original": "String Tie",
+    "translation": "绳结领带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_StringBlackHi",
+    "original": "String Tie",
+    "translation": "绳结领带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_StringBlue",
+    "original": "String Tie",
+    "translation": "绳结领带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_StringBlueHi",
+    "original": "String Tie",
+    "translation": "绳结领带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_StringPink",
+    "original": "String Tie",
+    "translation": "绳结领带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_StringPinkHi",
+    "original": "String Tie",
+    "translation": "绳结领带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_StringRed",
+    "original": "String Tie",
+    "translation": "绳结领带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_StringRedHi",
+    "original": "String Tie",
+    "translation": "绳结领带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_StringWhite",
+    "original": "String Tie",
+    "translation": "绳结领带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_StringWhiteHi",
+    "original": "String Tie",
+    "translation": "绳结领带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_StringYellow",
+    "original": "String Tie",
+    "translation": "绳结领带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_StringYellowHi",
+    "original": "String Tie",
+    "translation": "绳结领带",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_TriangleBlack",
+    "original": "Triangle Tie",
+    "translation": "三角领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_TriangleBlue",
+    "original": "Triangle Tie",
+    "translation": "三角领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_TriangleButterflyBlack",
+    "original": "Butterfly Triangle Tie",
+    "translation": "蝶形三角领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_TriangleButterflyBlue",
+    "original": "Butterfly Triangle Tie",
+    "translation": "蝶形三角领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_TriangleButterflyPink",
+    "original": "Butterfly Triangle Tie",
+    "translation": "蝶形三角领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_TriangleButterflyRed",
+    "original": "Butterfly Triangle Tie",
+    "translation": "蝶形三角领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_TriangleButterflyWhite",
+    "original": "Butterfly Triangle Tie",
+    "translation": "蝶形三角领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_TriangleButterflyYellow",
+    "original": "Butterfly Triangle Tie",
+    "translation": "蝶形三角领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_TrianglePink",
+    "original": "Triangle Tie",
+    "translation": "三角领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_TriangleRed",
+    "original": "Triangle Tie",
+    "translation": "三角领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_TriangleSmallBlack",
+    "original": "Small-Ribboned Triangle Tie",
+    "translation": "小三角领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_TriangleSmallBlue",
+    "original": "Small-Ribboned Triangle Tie",
+    "translation": "小三角领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_TriangleSmallPink",
+    "original": "Small-Ribboned Triangle Tie",
+    "translation": "小三角领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_TriangleSmallRed",
+    "original": "Small-Ribboned Triangle Tie",
+    "translation": "小三角领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_TriangleSmallWhite",
+    "original": "Small-Ribboned Triangle Tie",
+    "translation": "小三角领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_TriangleSmallYellow",
+    "original": "Small-Ribboned Triangle Tie",
+    "translation": "小三角领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_TriangleWhite",
+    "original": "Triangle Tie",
+    "translation": "三角领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.Tie_TriangleYellow",
+    "original": "Triangle Tie",
+    "translation": "三角领结",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.TriangleTieBlack",
+    "original": "Triangle Tie",
+    "translation": "三角领巾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.TriangleTieBlue",
+    "original": "Triangle Tie",
+    "translation": "三角领巾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.TriangleTiePink",
+    "original": "Triangle Tie",
+    "translation": "三角领巾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.TriangleTieRed",
+    "original": "Triangle Tie",
+    "translation": "三角领巾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.TriangleTieWhite",
+    "original": "Triangle Tie",
+    "translation": "三角领巾",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_seifuku.TriangleTieYellow",
+    "original": "Triangle Tie",
+    "translation": "三角领巾",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_ShortenSchoolSkirt",
+    "original": "Shorten School Skirt",
+    "translation": "改短校裙",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_TieButterflyKnot",
+    "original": "Tie Butterfly Knot",
+    "translation": "系蝴蝶结",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_TieSmallRibbonKnot",
+    "original": "Tie Small Ribbon Knot",
+    "translation": "系小缎带结",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_TieTriangleKnot",
+    "original": "Tie Triangle Knot",
+    "translation": "系三角结",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_UntieTriangleTie",
+    "original": "Untie Triangle Tie",
+    "translation": "解开三角领结",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut",
+    "original": "School's Out",
+    "translation": "学校放假了 (校服)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_BlazerColor",
+    "original": "Blazer Color",
+    "translation": "学校外套颜色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_BlazerColor_option1",
+    "original": "All",
+    "translation": "所有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_BlazerColor_option2",
+    "original": "Black",
+    "translation": "黑色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_BlazerColor_option3",
+    "original": "Black / White",
+    "translation": "黑色 / 白色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_BlazerColor_option4",
+    "original": "Blue",
+    "translation": "蓝色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_BlazerColor_option5",
+    "original": "Beige",
+    "translation": "浅褐色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_BlazerColor_tooltip",
+    "original": "The color blazer worn by student zombies, if/when they wear them.",
+    "translation": "学生僵尸穿西装外套的颜色 (如果/当他们穿的时候)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_BlazerStyle",
+    "original": "Blazer Style",
+    "translation": "学校外套样式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_BlazerStyle_option1",
+    "original": "All",
+    "translation": "所有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_BlazerStyle_option2",
+    "original": "NyanCat's Cute Blazer",
+    "translation": "NyanCat的可爱西装外套",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_BlazerStyle_option3",
+    "original": "2-Button",
+    "translation": "二排扣",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_BlazerStyle_option4",
+    "original": "3-Button",
+    "translation": "三排扣",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_BlazerStyle_tooltip",
+    "original": "The style of blazer worn by student zombies, if/when they wear them.\\nMen will not wear NyanCat's blazer.",
+    "translation": "学生僵尸穿的西装外套样式 (如果/当他们穿的时候)<br>男人不会穿 NyanCat 的西装外套.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_BottomColor",
+    "original": "Bottom Color",
+    "translation": "下身颜色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_BottomColor_option1",
+    "original": "Both",
+    "translation": "都有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_BottomColor_option2",
+    "original": "Black",
+    "translation": "黑色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_BottomColor_option3",
+    "original": "Blue",
+    "translation": "蓝色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_BottomColor_tooltip",
+    "original": "The color skirt/trousers worn by student zombies.",
+    "translation": "学生僵尸穿的裙子/裤子颜色.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_BottomStyle",
+    "original": "Bottom Style",
+    "translation": "下身样式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_BottomStyle_option1",
+    "original": "Both",
+    "translation": "都有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_BottomStyle_option2",
+    "original": "Short",
+    "translation": "短裙",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_BottomStyle_option3",
+    "original": "Long ('80s Style)",
+    "translation": "长裙 (80's 款式)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_BottomStyle_tooltip",
+    "original": "The style skirt worn by student zombies.\\nLong skirts are ankle-length. Short skirts can be worn knee-length or hiked in.",
+    "translation": "学生僵尸穿的裙子样式.<br>长裙子长度及脚踝. 短裙可以穿及膝或远足.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_DefaultRatio",
+    "original": "Truancy Rate",
+    "translation": "旷课率",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_DefaultRatio_tooltip",
+    "original": "Multiplies the chance of student zombies appearing in the general (default) zombie population. Increase this to see more student zombies outside school.\\nThis is a MULTIPLIER, not a percentage: some normal zombies will still appear, even with high values. Location-specific zombies (e.g., prisoner zombies) are unaffected.",
+    "translation": "乘以学生僵尸在普通 (默认) 僵尸种群中的出现几率. 提高此值将在学校外看到更多学生僵尸. <br>这是一个倍率, 而非百分比: 即使设置较高值, 仍会出现一些普通僵尸. 特定地点的僵尸 (例如: 囚犯僵尸) 不受影响.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_GenderRatio",
+    "original": "Gender Ratio",
+    "translation": "性别比例",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_GenderRatio_option1",
+    "original": "All Male",
+    "translation": "全部男性",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_GenderRatio_option2",
+    "original": "Mostly Male",
+    "translation": "男性居多",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_GenderRatio_option3",
+    "original": "50/50",
+    "translation": "50/50",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_GenderRatio_option4",
+    "original": "Mostly Female",
+    "translation": "女性居多",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_GenderRatio_option5",
+    "original": "All Female",
+    "translation": "全部女性",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_GenderRatio_tooltip",
+    "original": "Ratio of males to females among student zombies.\\nThis only applies to zombies in schools; student zombies spawned in the default pool will be 50/50.",
+    "translation": "学生僵尸男女比例.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_GymsuitStyle",
+    "original": "Gym Uniform Style",
+    "translation": "运动服风格",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_GymsuitStyle_option1",
+    "original": "All",
+    "translation": "所有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_GymsuitStyle_option2",
+    "original": "Shirt & Bloomers",
+    "translation": "衬衫 & 灯笼裤",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_GymsuitStyle_option3",
+    "original": "Polo & Skirt",
+    "translation": "Polo衫 & 短裙",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_GymsuitStyle_option4",
+    "original": "Tracksuit",
+    "translation": "运动套装",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_GymsuitStyle_tooltip",
+    "original": "The style of gym uniform worn by student zombies. Boys will wear shorts instead of skirts/bloomers.",
+    "translation": "学生僵尸穿着的运动服风格. 男生将穿着短裤而非裙子/灯笼裤.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_RibbonColor",
+    "original": "Tie Color",
+    "translation": "领带颜色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_RibbonColor_option1",
+    "original": "All",
+    "translation": "所有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_RibbonColor_option2",
+    "original": "Black",
+    "translation": "黑色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_RibbonColor_option3",
+    "original": "White",
+    "translation": "白色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_RibbonColor_option4",
+    "original": "Blue",
+    "translation": "蓝色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_RibbonColor_option5",
+    "original": "Pink",
+    "translation": "粉色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_RibbonColor_option6",
+    "original": "Red",
+    "translation": "红色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_RibbonColor_option7",
+    "original": "Yellow",
+    "translation": "黄色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_RibbonColor_tooltip",
+    "original": "The color tie worn by student zombies.\\nNyanCat's Blazer does not support modular ribbons; zombies wearing it ignore this option.",
+    "translation": "学生僵尸系的领带颜色.<br>NyanCat 的西装外套不支持模组丝带; 穿着它的僵尸忽略这个选项.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_RibbonStyleBlazer",
+    "original": "Blazer/Sweater Tie Style",
+    "translation": "学校外套 / 毛衣领带风格",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_RibbonStyleBlazer_option1",
+    "original": "Any",
+    "translation": "所有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_RibbonStyleBlazer_option2",
+    "original": "Necktie",
+    "translation": "领带",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_RibbonStyleBlazer_option3",
+    "original": "Ribbon Tie",
+    "translation": "丝带领巾",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_RibbonStyleBlazer_option4",
+    "original": "Single Ribbon Tie",
+    "translation": "单丝带领带",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_RibbonStyleBlazer_option5",
+    "original": "String Tie",
+    "translation": "系带",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_RibbonStyleBlazer_tooltip",
+    "original": "The tie worn by female student zombies with blazers and sweaters.\\nMen always wear neckties. Zombies wearing NyanCat's Blazer ignore this option.",
+    "translation": "女学生僵尸穿西装外套和毛衣时系的领巾.<br>男人总是打领带. 穿着 NyanCat 西装外套的僵尸会忽略此选项.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_RibbonStyleSailor",
+    "original": "Sailor Tie Style",
+    "translation": "水手服领带款式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_RibbonStyleSailor_option1",
+    "original": "Any",
+    "translation": "所有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_RibbonStyleSailor_option2",
+    "original": "Any Triangle Tie",
+    "translation": "所有三角领巾",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_RibbonStyleSailor_option3",
+    "original": "Classic Triangle Tie",
+    "translation": "经典三角领巾",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_RibbonStyleSailor_option4",
+    "original": "Butterfly Triangle Tie",
+    "translation": "蝴蝶三角领巾",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_RibbonStyleSailor_option5",
+    "original": "Small-Ribboned Triangle Tie",
+    "translation": "小丝带三角领巾",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_RibbonStyleSailor_option6",
+    "original": "Ribbon Tie",
+    "translation": "丝带领巾",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_RibbonStyleSailor_option7",
+    "original": "Single Ribbon Tie",
+    "translation": "单丝带领巾",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_RibbonStyleSailor_option8",
+    "original": "String Tie",
+    "translation": "系带",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_RibbonStyleSailor_tooltip",
+    "original": "The tie worn by student zombies with sailor suits.",
+    "translation": "水手服学生僵尸系的领带.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SailorColor",
+    "original": "Sailor Color",
+    "translation": "水手服颜色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SailorColor_option1",
+    "original": "All",
+    "translation": "所有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SailorColor_option2",
+    "original": "White / Black",
+    "translation": "白色 / 黑色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SailorColor_option3",
+    "original": "White / Blue",
+    "translation": "白色 / 蓝色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SailorColor_option4",
+    "original": "Black / Black",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SailorColor_tooltip",
+    "original": "The color/style sailor suit worn by student zombies, if/when they wear them.\\nOptions are in shirt / collar format, e.g. White / Black is white with a black collar.",
+    "translation": "学生僵尸穿的水手服颜色/款式 (如果/当他们穿的时候)<br>选项是衬衫/衣领格式, 例如 白色 / 黑色 是白色带黑色的衣领.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SeifukuStyle",
+    "original": "Uniform Style",
+    "translation": "制服样式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SeifukuStyle_option1",
+    "original": "All",
+    "translation": "所有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SeifukuStyle_option2",
+    "original": "Blazers",
+    "translation": "学校外套",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SeifukuStyle_option3",
+    "original": "Sailor Suits / Gakuran",
+    "translation": "水手服 / 学生制服",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SeifukuStyle_option4",
+    "original": "Sweaters",
+    "translation": "毛衣",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SeifukuStyle_tooltip",
+    "original": "The style of uniform worn by student zombies.",
+    "translation": "学生僵尸穿的制服样式.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SpawnChanceModifier",
+    "original": "Spawn Chance Modifier",
+    "translation": "生成率修改器",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SpawnChanceModifier_tooltip",
+    "original": "School's Out item spawn chances are multiplied by this number, modifying their chance of appearing in the world.\\nChange this if you feel like uniform components appear too frequently or not enough.",
+    "translation": "本模组物品的生成率乘以这个数字, 修改它们出现在世界上的几率.<br>如果你觉得制服组件出现得太频繁或不够多, 请更改此设置.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SpawnChanceToggle",
+    "original": "Clothing Spawns in World",
+    "translation": "校服在世界中生成",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SpawnChanceToggle_tooltip",
+    "original": "School's Out items will spawn in world containers like lockers, dressers, etc.",
+    "translation": "\"学校放假了\" 物品将在世界中的容器内生成, 例如储物柜、梳妆台等.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SweaterColor",
+    "original": "Sweater Color",
+    "translation": "毛衣颜色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SweaterColor_option1",
+    "original": "All",
+    "translation": "所有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SweaterColor_option2",
+    "original": "Black",
+    "translation": "黑色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SweaterColor_option3",
+    "original": "Grey",
+    "translation": "灰色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SweaterColor_option4",
+    "original": "Navy Blue",
+    "translation": "海蓝色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SweaterColor_option5",
+    "original": "Baby Blue",
+    "translation": "淡蓝色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SweaterColor_option6",
+    "original": "Beige",
+    "translation": "浅褐色",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SweaterColor_tooltip",
+    "original": "The color sweater worn by student zombies, if/when they wear them.",
+    "translation": "学生僵尸穿的彩色毛衣 (如果/当他们穿的时候)",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SwimsuitStyle",
+    "original": "Swimsuit Style",
+    "translation": "泳衣样式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SwimsuitStyle_option1",
+    "original": "Both",
+    "translation": "都有",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SwimsuitStyle_option2",
+    "original": "Old Type",
+    "translation": "旧式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SwimsuitStyle_option3",
+    "original": "New Type",
+    "translation": "新式",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SwimsuitStyle_tooltip",
+    "original": "The style of swimsuit worn by female student zombies. New type sukumizu have a higher cut than the old type.\\nThis also affects item rarity: non-approved sukumizu types will be harder to find.",
+    "translation": "学生僵尸穿的泳衣样式. 新式泳衣比旧式具有更高的腰部剪裁.<br>这也会影响物品稀有度: 未经批准的泳衣类型将更难找到.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_UseSeifukuZombies",
+    "original": "Dress Code Enforced",
+    "translation": "强制着装要求",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_UseSeifukuZombies_tooltip",
+    "original": "Student zombies in schools, etc. will wear Japanese-style student uniforms.\\nDeselect this to spawn vanilla student zombies instead.",
+    "translation": "学校等地方的学生僵尸会穿日式学生制服.<br>取消选择此选项则生成原版学生僵尸.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_UseVanillaZombies",
+    "original": "Exchange Students",
+    "translation": "交换学生",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_UseVanillaZombies_tooltip",
+    "original": "Japanese-style student zombies will spawn alongside vanilla student zombies.\\nRequires Dress Code Enforced.",
+    "translation": "日式学生僵尸将与原版学生僵尸一起生成.<br>需要开启强制着装要求.",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_WhiteSwimsuitToggle",
+    "original": "White Swimsuits",
+    "translation": "白色泳衣",
+    "stage": 1
+  },
+  {
+    "key": "Sandbox_SchoolsOut_WhiteSwimsuitToggle_tooltip",
+    "original": "Female student swimmers will wear white sukumizu instead of blue.\\nThis also affects item rarity: sukumizu in non-approved colors will be harder to find.",
+    "translation": "女学生游泳者将穿白色泳衣, 而不是蓝色.<br>这也会影响物品的稀有性: 未经批准颜色的泳衣将更难找到.",
+    "stage": 1
+  },
+  {
+    "key": "ShortenSchoolSkirt",
+    "original": "Shorten School Skirt",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "TieButterflyKnot",
+    "original": "Tie Butterfly Knot",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "TieSmallRibbonKnot",
+    "original": "Tie Small Ribbon Knot",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "TieTriangleKnot",
+    "original": "Tie Triangle Knot",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Tooltip_TriangleTie",
+    "original": "A versatile accessory worn with a sailor suit. Must be tied before it can be worn.",
+    "translation": "一种搭配水手服的多功能配饰. 必须系好才能穿.",
+    "stage": 1
+  },
+  {
+    "key": "UntieTriangleTie",
+    "original": "Untie Triangle Tie",
+    "translation": "",
+    "stage": 0
+  },
+  {
+    "key": "Sandbox_SchoolsOut_SailorColor_option",
+    "original": "======Original Text Missing====",
+    "translation": "黑色 / 黑色",
+    "stage": 2
+  }
+]

@@ -1,0 +1,686 @@
+[
+  {
+    "key": "ContextMenu_2d",
+    "original": "Flat Texture",
+    "translation": "平面纹理",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_3d",
+    "original": "3D Model",
+    "translation": "3D模型",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Back",
+    "original": "Wear on Back",
+    "translation": "穿在后面",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ClosedHoodieDown",
+    "original": "Closed Jacket Hoodie Down",
+    "translation": "扣起并放下兜帽",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_ClosedHoodieUp",
+    "original": "Closed Jacket Hoodie Up",
+    "translation": "扣起并戴上兜帽",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Face",
+    "original": "Wear on Face",
+    "translation": "戴在脸上",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Female",
+    "original": "For Female",
+    "translation": "女性专用",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FrontLeft",
+    "original": "Wear on Front Left",
+    "translation": "穿在左前",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_FrontRight",
+    "original": "Wear on Front Right",
+    "translation": "穿在右前",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Left",
+    "original": "Wear on Left",
+    "translation": "穿在左侧",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_LeftThigh",
+    "original": "Wear on Left Thigh",
+    "translation": "穿在左大腿",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Male",
+    "original": "For Male",
+    "translation": "男性专用",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_OpenHoodieDown",
+    "original": "Open Jacket Hoodie Down",
+    "translation": "敞开并放下兜帽",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_OpenHoodieUp",
+    "original": "Open Jacket Hoodie Up",
+    "translation": "敞开并戴上兜帽",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Right",
+    "original": "Wear on Right",
+    "translation": "穿在右侧",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_RightThigh",
+    "original": "Wear on Right Thigh",
+    "translation": "穿在右大腿",
+    "stage": 1
+  },
+  {
+    "key": "ContextMenu_Side",
+    "original": "Wear on Side",
+    "translation": "穿在侧边",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.AnimeShader",
+    "original": "Evil Aura (Eyes)",
+    "translation": "邪恶气场 (眼睛)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.BlackBouffantDress",
+    "original": "Black Bouffant Dress",
+    "translation": "黑色蓬蓬裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.BrightsJacket2HoodieClosed",
+    "original": "Long Jacket - Padded with Fur",
+    "translation": "毛领加棉长款夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.BrightsJacket2HoodieOpen",
+    "original": "Long Jacket - Padded with Fur",
+    "translation": "毛领加棉长款夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.BrightsJacket2NoHoodieClosed",
+    "original": "Long Jacket - Padded with Fur",
+    "translation": "毛领加棉长款夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.BrightsJacket2NoHoodieOpen",
+    "original": "Long Jacket - Padded with Fur",
+    "translation": "毛领加棉长款夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.BrightsJacketHoodieClosed",
+    "original": "Long Jacket - Padded",
+    "translation": "加棉长款夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.BrightsJacketHoodieOpen",
+    "original": "Long Jacket - Padded",
+    "translation": "加棉长款夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.BrightsJacketNoHoodieClosed",
+    "original": "Long Jacket - Padded",
+    "translation": "加棉长款夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.BrightsJacketNoHoodieOpen",
+    "original": "Long Jacket - Padded",
+    "translation": "加棉长款夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.CustomHoodieDown",
+    "original": "Hoodie - Custom Pattern",
+    "translation": "连帽衫 (定制图案)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.CustomHoodieUp",
+    "original": "Hoodie - Custom Pattern",
+    "translation": "连帽衫 (定制图案)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.CustomPantsRC",
+    "original": "Pants - Custom Pattern",
+    "translation": "裤子 - 定制图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.CustomShirt",
+    "original": "Shirt - Custom Pattern",
+    "translation": "衬衫 - 定制图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.CustomStocking",
+    "original": "Stocking",
+    "translation": "长袜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.CustomTightPants",
+    "original": "Tight Pants - Custom Pattern",
+    "translation": "紧身裤 - 定制图案",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.CuteSocks",
+    "original": "Cute Socks",
+    "translation": "可爱袜子",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.CuteStocking",
+    "original": "Stocking",
+    "translation": "长袜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.DefinentlyNotGlasses",
+    "original": "\\\"Definently Not\\\" Glasses",
+    "translation": "\"绝对不是\"眼镜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.DenimShortsExtra",
+    "original": "Denim Extra Shorts",
+    "translation": "超短牛仔短裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.DolphinShorts",
+    "original": "Dolphin Shorts",
+    "translation": "海豚短裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.DressChristmas",
+    "original": "Christmas Dress",
+    "translation": "圣诞裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.DressV1",
+    "original": "Backless Dress",
+    "translation": "露背连衣裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.FlowerLeft",
+    "original": "Plastic Rose",
+    "translation": "玫瑰 (塑料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.FlowerRight",
+    "original": "Plastic Rose",
+    "translation": "玫瑰 (塑料)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.HalfHoodieDown",
+    "original": "Half Hoodie",
+    "translation": "半拉链连帽卫衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.HalfHoodieUp",
+    "original": "Half Hoodie",
+    "translation": "半拉链连帽卫衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.HanabiMask",
+    "original": "Fox Mask",
+    "translation": "狐狸面具",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.HanabiMaskSide",
+    "original": "Fox Mask(Side)",
+    "translation": "狐狸面具 (侧)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.Hat_OrangeHead",
+    "original": "Plastic Orange",
+    "translation": "塑料橙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.HeadDecorHanabiBack",
+    "original": "Butterfly Ribbon (Back)",
+    "translation": "蝴蝶结丝带 (后)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.HeadDecorHanabiLeft",
+    "original": "Butterfly Ribbon (Left)",
+    "translation": "蝴蝶结丝带 (左)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.HeadDecorHanabiRight",
+    "original": "Butterfly Ribbon (Right)",
+    "translation": "蝴蝶结丝带 (右)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.HeadDecorHertaFrontLeft",
+    "original": "Herta's Flower (Front Left)",
+    "translation": "赫塔的花饰 (前左)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.HeadDecorHertaFrontRight",
+    "original": "Herta's Flower  (Front Right)",
+    "translation": "赫塔的花饰 (前右)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.HeadDecorHertaLeft",
+    "original": "Herta's Flower (Left)",
+    "translation": "赫塔的花饰 (左)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.HeadDecorHertaRight",
+    "original": "Herta's Flower  (Right)",
+    "translation": "赫塔的花饰 (右)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.HuTaoGhost",
+    "original": "Friendly Spirit",
+    "translation": "友好幽灵",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.HuTaoShirt",
+    "original": "Comfy Shirt",
+    "translation": "舒适衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.HuTaoShoes",
+    "original": "Leather Loafer Shoes",
+    "translation": "皮革乐福鞋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.JapaneseUmbrellaClosed",
+    "original": "Japanese Style Umbrella (Closed)",
+    "translation": "日式伞 (关闭)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.JapaneseUmbrellaOpen",
+    "original": "Japanese Style Umbrella (Open)",
+    "translation": "日式伞 (打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.LeftThighRibbon",
+    "original": "Thigh Ribbon (L)",
+    "translation": "大腿丝带 (左)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.MikuBikini_2D",
+    "original": "Bikini",
+    "translation": "比基尼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.MikuBikini_3D",
+    "original": "Bikini",
+    "translation": "比基尼",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.MikuFumoL",
+    "original": "Hatsune Miku Fumo",
+    "translation": "初音未来玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.MikuFumoR",
+    "original": "Hatsune Miku Fumo",
+    "translation": "初音未来玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.NoShoulderShirt",
+    "original": "Oversized Tube Top Shirt",
+    "translation": "超大挂脖上衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.OneShoulderShirt",
+    "original": "One Shoulder Shirt",
+    "translation": "单肩衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.OverTheKneeSocksTint",
+    "original": "Over The Knee Socks",
+    "translation": "过膝袜",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.PantsWithShoulderStrapsDenim",
+    "original": "Denim Construction Pants",
+    "translation": "牛仔工装裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.PantsWithShoulderStrapsTINT",
+    "original": "Construction Pants",
+    "translation": "工装裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.PowerFumoL",
+    "original": "Power Fumo",
+    "translation": "帕瓦玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.PowerFumoR",
+    "original": "Power Fumo",
+    "translation": "帕瓦玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.RCShorts",
+    "original": "Sport Shorts",
+    "translation": "运动短裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.RandomPants",
+    "original": "Tight Pants",
+    "translation": "紧身裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.RightThighRibbon",
+    "original": "Thigh Ribbon (R)",
+    "translation": "大腿丝带 (右)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.ShortCropTopFemale",
+    "original": "Crop Top - Custom",
+    "translation": "露脐上衣 - 定制",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.ShortCropTopMale",
+    "original": "Crop Top - Custom",
+    "translation": "露脐上衣 - 定制",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.ShortCutoutShirt",
+    "original": "Short Cutout Shirt",
+    "translation": "短款镂空衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.ShortCutoutSweater",
+    "original": "Short Cutout Sweater",
+    "translation": "短款镂空毛衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.ShortSkirtRC",
+    "original": "Short Skirt (Custom)",
+    "translation": "短裙 (定制)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.ShortSkirtRCTINT",
+    "original": "Short Skirt",
+    "translation": "短裙",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.SilkDressV1",
+    "original": "Bodycon Dress (V1)",
+    "translation": "紧身连衣裙 (V1)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.SilkDressV2",
+    "original": "Bodycon Dress (V2)",
+    "translation": "紧身连衣裙 (V2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.SmallJacket",
+    "original": "Small Jacket",
+    "translation": "小夹克",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.SparkleFumoL",
+    "original": "Sparkle Fumo",
+    "translation": "花火玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.SparkleFumoR",
+    "original": "Sparkle Fumo",
+    "translation": "花火玩偶",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.SparklingShoes",
+    "original": "Slingback Shoes",
+    "translation": "后绊带鞋",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.SteamGirlBackpack",
+    "original": "Steam Backpack",
+    "translation": "蒸汽背包",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.SteamGirlHat",
+    "original": "Steam Cap",
+    "translation": "蒸汽帽",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.SteamGirlShirt",
+    "original": "Steam Shirt",
+    "translation": "蒸汽衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.SteamGirlShorts",
+    "original": "Steam Shorts",
+    "translation": "蒸汽短裤",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.TubeTopShirtTint",
+    "original": "Tube Top Shirt",
+    "translation": "挂脖上衣",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.VirginKiller3DV1",
+    "original": "Sweater V-Killer (V1)",
+    "translation": "毛衣V-Killer (V1)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.VirginKiller3DV1Mil",
+    "original": "\\\"Military\\\" V-Killer (V1)",
+    "translation": "\"军事\"V-Killer (V1)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.VirginKiller3DV1Moo",
+    "original": "Cow Pattern V-Killer (V1)",
+    "translation": "奶牛图案V-Killer (V1)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.VirginKiller3DV2",
+    "original": "Sweater V-Killer (V2)",
+    "translation": "毛衣V-Killer (V2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.VirginKiller3DV2Mil",
+    "original": "\\\"Military\\\" V-Killer (V2)",
+    "translation": "\"军事\"V-Killer (V2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.VirginKiller3DV2Moo",
+    "original": "Cow Pattern V-Killer (V2)",
+    "translation": "奶牛图案V-Killer (V2)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.VirginKiller3DV3",
+    "original": "Sweater V-Killer (V3)",
+    "translation": "毛衣V-Killer (V3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.VirginKiller3DV3Mil",
+    "original": "\\\"Military\\\" V-Killer (V3)",
+    "translation": "\"军事\"V-Killer (V3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.VirginKiller3DV3Moo",
+    "original": "Cow Pattern V-Killer (V3)",
+    "translation": "奶牛图案V-Killer (V3)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.VirginKillerCamo",
+    "original": "\\\"Military\\\" V-Killer Shirt",
+    "translation": "\"军事\"V-Killer衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.VirginKillerFlat",
+    "original": "V-Killer Shirt",
+    "translation": "V-Killer衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.VirginKillerLatex",
+    "original": "Latex V-Killer Shirt",
+    "translation": "乳胶V-Killer衬衫",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_RandomClothing.WhiteBouffantDress",
+    "original": "White Bouffant Dress",
+    "translation": "白色蓬蓬裙",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_CloseJapaneseUmbrella",
+    "original": "Close Japanese Umbrella",
+    "translation": "收起日式伞",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenJapaneseUmbrella",
+    "original": "Open Japanese Umbrella",
+    "translation": "打开日式伞",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewMikuFumo",
+    "original": "Sew Miku Fumo",
+    "translation": "缝制 初音未来玩偶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewPowerFumo",
+    "original": "Sew Power Fumo",
+    "translation": "缝制 力量玩偶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_SewSparkleFumo",
+    "original": "Sew Sparkle Fumo",
+    "translation": "缝制 闪耀玩偶",
+    "stage": 1
+  },
+  {
+    "key": "SewMikuFumo",
+    "original": "Sew Hatsune Miku Fumo",
+    "translation": "缝制 初音未来玩偶",
+    "stage": 1
+  },
+  {
+    "key": "SewPowerFumo",
+    "original": "Sew Power Fumo",
+    "translation": "缝制 力量玩偶",
+    "stage": 1
+  },
+  {
+    "key": "SewSparkleFumo",
+    "original": "Sew Sparkle Fumo",
+    "translation": "缝制 闪耀玩偶",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_Close_Japanese_Umbrella",
+    "original": "======Original Text Missing====",
+    "translation": "收起和风伞",
+    "stage": 2
+  },
+  {
+    "key": "Recipe_Open_Japanese_Umbrella",
+    "original": "======Original Text Missing====",
+    "translation": "打开和风伞",
+    "stage": 2
+  }
+]

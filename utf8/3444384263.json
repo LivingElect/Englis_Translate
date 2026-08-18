@@ -1,0 +1,62 @@
+[
+  {
+    "key": "ItemName_Base.CannedEgg2Trex",
+    "original": "Egg marinated Jar",
+    "translation": "玻璃罐 (腌鸡蛋)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedEgg2_OpenTrex",
+    "original": "Opened Egg marinated Jar",
+    "translation": "玻璃罐 (腌鸡蛋) (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedEggTrex",
+    "original": "Egg Jar",
+    "translation": "玻璃罐 (鸡蛋)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.CannedEgg_OpenTrex",
+    "original": "Opened Egg Jar",
+    "translation": "玻璃罐 (鸡蛋) (已打开)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WaterPotEggjarpreparation_Trex",
+    "original": "Cooking Pot with Egg preparation",
+    "translation": "蒸煮锅 (鸡蛋)",
+    "stage": 1
+  },
+  {
+    "key": "ItemName_Base.WaterPotForgedEggjarpreparation_Trex",
+    "original": "Cooking Pot with Egg preparation",
+    "translation": "蒸煮锅 (鸡蛋)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeEggTrex",
+    "original": "Make Egg Trex",
+    "translation": "准备鸡蛋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeEggjarpreparation_Trex",
+    "original": "Make Eggjarpreparation_Trex",
+    "translation": "准备鸡蛋",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_MakeJarEggTrex",
+    "original": "Make Jar Egg Trex",
+    "translation": "制作玻璃罐 (鸡蛋)",
+    "stage": 1
+  },
+  {
+    "key": "Recipe_OpenJarOfEggTrex",
+    "original": "Open Jar Of Egg Trex",
+    "translation": "打开玻璃罐 (鸡蛋)",
+    "stage": 1
+  }
+]
